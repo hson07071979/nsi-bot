@@ -2533,5 +2533,44 @@
   "top": false,
   "chan": "D/E 8.36 > 4.0",
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "DXS",
+  "quy": "Q3/26",
+  "ngay": "2026-10-30",
+  "gia0": 4790.0,
+  "diem": 0,
+  "rel": null,
+  "np4": -64.4,
+  "roe": null,
+  "top": false,
+  "chan": "CFO < 0",
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "GAS",
+  "quy": "Q3/26",
+  "ngay": "2026-10-30",
+  "gia0": 78000.0,
+  "diem": 10,
+  "rel": null,
+  "np4": 21.9,
+  "roe": null,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "HDB",
+  "quy": "Q3/26",
+  "ngay": "2026-10-30",
+  "gia0": 22400.0,
+  "diem": 10,
+  "rel": null,
+  "np4": 33.0,
+  "roe": null,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
