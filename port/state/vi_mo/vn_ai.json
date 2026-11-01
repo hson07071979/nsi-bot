@@ -1,6 +1,6 @@
 {
- "ngay": "2026-10-29",
- "luc": "2026-10-29T11:33+07:00",
+ "ngay": "2026-11-01",
+ "luc": "2026-11-01T13:29+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -9,31 +9,31 @@
  "loi_model": {},
  "loai": {
   "ls_huy_dong_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu",
-  "von_ngoai_vn": "thiếu"
+  "dau_tu_cong_vn": "thiếu",
+  "tpcp_10y_vn": "thiếu"
  },
  "bien": {
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
    "dv": "%/năm",
-   "gia_tri": 10.9,
-   "ky": "09/2026",
-   "ngay": "2026-10-24",
+   "gia_tri": 11.0,
+   "ky": "10/2026",
+   "ngay": "2026-10-26",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất cho vay bình quân tháng 9/2026 lên tới 10,9%/năm. — tin: \"Lãi suất ngân hàng tháng 9/2026: Cho vay bình quân lên tới 10,9%/năm - Tạp chí điện tử Thương Trường\"",
-   "nguon": "Tạp chí điện tử Thương Trường 2026-10-24 (tin RSS)"
+   "ly_do": "Lãi suất cho vay bình quân gần 11%/năm. — tin: \"[Video] Lãi suất tiết kiệm giảm, lãi vay bình quân gần 11%/năm - Báo Nhân Dân điện tử\"",
+   "nguon": "Báo Nhân Dân điện tử 2026-10-26 (tin RSS)"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 3.5,
-   "ky": "16/10/2026",
-   "ngay": "2026-10-16",
-   "xu_huong": "giam",
+   "gia_tri": 3.95,
+   "ky": "30/10/2026",
+   "ngay": "2026-10-30",
+   "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất VND liên ngân hàng qua đêm giảm còn 3,5%/năm. — tin: \"Lãi suất ngân hàng ngày 16/10/2026: Lãi suất VND liên ngân hàng qua đêm giảm còn 3,5%/năm - Báo Hà Tĩnh\"",
-   "nguon": "Báo Hà Tĩnh 2026-10-16 (tin RSS)"
+   "ly_do": "Lãi suất liên ngân hàng VND qua đêm giảm xuống 3,95%/năm. — tin: \"Lãi suất liên ngân hàng VND qua đêm giảm xuống 3,95%/năm - Báo Công Lý\"",
+   "nguon": "Báo Công Lý 2026-10-30 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -55,7 +55,8 @@
    "xu_huong": "tang",
    "xu_huong_tu": "model",
    "ly_do": "Giải ngân vốn đầu tư công đạt 65,9% kế hoạch. — tin: \"Giải ngân vốn đầu tư công đạt 65,9% kế hoạch, một số bộ, cơ quan chậm tiến độ - Báo Lào Cai điện tử\"",
-   "nguon": "Báo Lào Cai điện tử 2026-10-28 (tin RSS)"
+   "nguon": "Báo Lào Cai điện tử 2026-10-28 (tin RSS)",
+   "loi": "2026-11-01: thiếu — giữ số cũ"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -76,7 +77,7 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 9 tháng đầu năm 2026 tăng 13,4% so với cùng kỳ.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 9T/2026 tăng 13,4% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -87,7 +88,7 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Kim ngạch xuất khẩu hàng hoá 9 tháng năm 2026 tăng 24,5% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hoá 9T/2026 tăng 24,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "pmi_vn": {
@@ -98,7 +99,7 @@
    "ngay": "2026-10-01",
    "xu_huong": "giam",
    "xu_huong_tu": "model",
-   "ly_do": "PMI giảm xuống 51,9 điểm trong tháng 9. — tin: \"PMI giảm xuống 51,9 điểm, ngành sản xuất Việt Nam vẫn duy trì tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI giảm xuống 51,9 điểm, ngành sản xuất Việt Nam vẫn duy trì tăng trưởng. — tin: \"PMI giảm xuống 51,9 điểm, ngành sản xuất Việt Nam vẫn duy trì tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-10-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -109,7 +110,7 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện lũy kế 9 tháng năm 2026 đạt 21,07 tỷ USD, tăng 12,1% so với cùng kỳ.",
+   "ly_do": "Vốn FDI thực hiện lũy kế 9T/2026 đạt 21,07 tỷ USD, tăng so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "gdp_vn": {
@@ -120,8 +121,19 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "GDP quý III/2026 tăng 9,95% so với cùng kỳ năm trước, cao hơn mức 8,15% của quý I và 8,81% của quý II.",
+   "ly_do": "GDP quý III/2026 tăng 9,95% so với cùng kỳ năm trước, cao hơn quý II (8,81%).",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
+  },
+  "von_ngoai_vn": {
+   "ten": "Dòng vốn ngoại vào chứng khoán VN",
+   "dv": "nghìn tỷ đồng (+ mua ròng, − bán ròng)",
+   "gia_tri": -20.8,
+   "ky": "10/2026",
+   "ngay": "2026-10-31",
+   "xu_huong": "giam",
+   "xu_huong_tu": "code (dấu)",
+   "ly_do": "Khối ngoại bán ròng kỷ lục hơn 20.800 tỷ đồng trong tháng 10. — tin: \"Khối ngoại bán ròng kỷ lục hơn 20.800 tỷ đồng trong tháng 10, cao nhất từ đầu năm - Tin nhanh chứng khoán\"",
+   "nguon": "Tin nhanh chứng khoán 2026-10-31 (tin RSS)"
   }
  }
 }
