@@ -2572,5 +2572,18 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "VHC",
+  "quy": "Q3/26",
+  "ngay": "2026-11-02",
+  "gia0": 47500.0,
+  "diem": 0,
+  "rel": null,
+  "np4": -21.0,
+  "roe": null,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]

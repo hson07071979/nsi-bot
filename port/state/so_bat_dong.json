@@ -158,5 +158,25 @@
   "ly_do_may": "cấu trúc MA: giá -0.2% so với MA50, -12.5% so với MA200",
   "gia0": 9.46,
   "vni0": 1755.61
+ },
+ {
+  "ma": "IDC",
+  "may": "daily",
+  "ngay": "2026-11-02",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -2.4% so với MA50, -11.3% so với MA200",
+  "gia0": 32.6,
+  "vni0": 1710.72
+ },
+ {
+  "ma": "MWG",
+  "may": "daily",
+  "ngay": "2026-11-02",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -1.0% so với MA50, -6.3% so với MA200",
+  "gia0": 72.4,
+  "vni0": 1710.72
  }
 ]
