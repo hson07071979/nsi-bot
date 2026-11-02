@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-01",
- "luc": "2026-11-01T13:29+07:00",
+ "ngay": "2026-11-02",
+ "luc": "2026-11-02T13:29+07:00",
  "so_bien": 31,
  "lay_duoc": 31,
  "bien": {
@@ -158,20 +158,20 @@
    "ten": "Dầu Brent",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 113.43,
+   "gia_tri": 117.64,
    "ngay_so": "2026-10-30",
    "nguon": "yahoo:BZ=F",
-   "thay_doi": 10.934,
+   "thay_doi": 15.051,
    "do": "pct",
    "cua_so": 20,
-   "z": 1.04,
+   "z": 1.43,
    "xu_huong": "tang",
-   "thay_doi_5": -2.819,
+   "thay_doi_5": 0.788,
    "doi_chieu": {
     "nguon": "fred:DCOILBRENTEU",
     "ngay_so": "2026-10-27",
     "gia_tri": 123.1,
-    "lech_pct": -7.86
+    "lech_pct": -4.44
    }
   },
   "wti": {
@@ -232,29 +232,29 @@
    "ten": "Đồng (COMEX)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 6.482,
+   "gia_tri": 6.4585,
    "ngay_so": "2026-10-30",
    "nguon": "yahoo:HG=F",
-   "thay_doi": -0.154,
+   "thay_doi": -0.516,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.02,
+   "z": -0.07,
    "xu_huong": "ngang",
-   "thay_doi_5": 0.093
+   "thay_doi_5": -0.27
   },
   "hrc_my": {
    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 1398.0,
+   "gia_tri": 1347.0,
    "ngay_so": "2026-10-30",
    "nguon": "yahoo:HRC=F",
-   "thay_doi": 9.647,
+   "thay_doi": 5.647,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.88,
+   "z": 0.52,
    "xu_huong": "tang",
-   "thay_doi_5": 8.204
+   "thay_doi_5": 4.257
   },
   "quang_sat_ngay": {
    "ten": "Quặng sắt (SGX)",
@@ -330,15 +330,15 @@
    "ten": "Sữa bột gầy (CME)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 194.0,
+   "gia_tri": 200.5,
    "ngay_so": "2026-10-30",
    "nguon": "yahoo:GNF=F",
-   "thay_doi": -2.964,
+   "thay_doi": 0.288,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.47,
+   "z": 0.05,
    "xu_huong": "ngang",
-   "thay_doi_5": -3.0
+   "thay_doi_5": 0.25
   },
   "quang_sat": {
    "ten": "Quặng sắt (IMF, tháng)",
@@ -492,7 +492,7 @@
    "nguon": "fred:DCOILBRENTEU",
    "ngay_so": "2026-10-27",
    "gia_tri": 123.1,
-   "lech_pct": -7.86
+   "lech_pct": -4.44
   },
   "khi_hh": {
    "nguon": "fred:DHHNGSP",
