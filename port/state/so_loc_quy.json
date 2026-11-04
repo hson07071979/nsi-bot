@@ -2767,5 +2767,44 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "DPG",
+  "quy": "Q3/26",
+  "ngay": "2026-11-04",
+  "gia0": 32000.0,
+  "diem": 31,
+  "rel": 0.606,
+  "np4": 36.8,
+  "roe": 15.0,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "HUT",
+  "quy": "Q3/26",
+  "ngay": "2026-11-04",
+  "gia0": 12700.0,
+  "diem": 7,
+  "rel": 1.0,
+  "np4": -37.5,
+  "roe": 2.5,
+  "top": false,
+  "chan": "CFO < 0",
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "KOS",
+  "quy": "Q3/26",
+  "ngay": "2026-11-04",
+  "gia0": 3930.0,
+  "diem": 6,
+  "rel": null,
+  "np4": 10.6,
+  "roe": null,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]

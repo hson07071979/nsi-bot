@@ -40,7 +40,7 @@
   "HHV": "Q3/26",
   "HPG": "Q3/26",
   "HSG": "Q3/26",
-  "HUT": "Q2/26",
+  "HUT": "Q3/26",
   "IDC": "Q3/26",
   "KBC": "Q3/26",
   "KDC": "Q3/26",
@@ -110,21 +110,25 @@
   "CSV": "Q3/26",
   "DHC": "Q3/26",
   "VVS": "Q3/26",
-  "KOS": "Q2/26"
+  "KOS": "Q3/26",
+  "DPG": "Q3/26"
  },
  "top": [
   "MSN",
   "NT2",
   "PAN",
   "MWG",
-  "DGW",
   "BSR",
-  "VGC",
+  "DGW",
   "HPG",
   "ANV",
-  "FPT"
+  "FPT",
+  "GVR"
  ],
  "mua": "Q3/26",
  "khoi_tao": "2026-10-22",
- "lan_cuoi": null
+ "lan_cuoi": {
+  "tieu_de": "Lọc quý Q3/26: 1 mã mới lọt top 10",
+  "noi_dung": "#10 GVR — 34/40 · P/E bằng 0.565× mức thường thấy · LN 4 quý 34.5% · ROE 14.1% · đã có luận điểm · ⚠ lãi bất thường\nRời top: VGC\n102/110 mã TOP110 đã có số Q3/26. Mở /port → Lọc quý. Mã lọt lọc chưa vào port — cần pitch + debate lúc review."
+ }
 }
