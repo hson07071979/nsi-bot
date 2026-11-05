@@ -59,6 +59,7 @@ CFG = dict(
   miss_prob=0.0, miss_seed=1, force_miss=None,   # missed-signal stress
   stage1=None,              # two-stage entry: fraction bought at signal close w/o Cond9
   log_cands=False,          # record every same-day candidate set (ranking research)
+  chot_phut=None,           # R48: chot lenh do bang nen 1 phut truoc HHMM (PROD 1425); None = dong cua nhu cu
   # LENH HARD (28/10/2026, hard.py): khoa cfg 'hard_orders' — KHONG khai bao o day de prod_config_hash
   # (sha cua CFG + PROD) giu nguyen. Chi lan chay chinh cua produce2 truyen vao; preset / robustness /
   # walk-forward khong co lenh tay.
@@ -167,6 +168,55 @@ def mc_hieu_luc(d):
     g=np.full_like(x,np.nan); g[1:]=x[:-1]
     _CACHE['_mc_eff']=(MC,g)
     return g
+
+_PHUT_F='data/phut_chot.json'
+def phut_chot():
+    """{ma: {ngay: [hm, gia, cao, thap, kl, gtgd]}} — trang thai luy ke truoc gio chot (signal_spec.trang_thai_phut),
+    gia THO. Khong co file -> {} (moi phien xep bang so dong cua nhu cu)."""
+    if '_phut' not in _CACHE:
+        try: _CACHE['_phut']=json.load(open(_PHUT_F))
+        except Exception: _CACHE['_phut']={}
+    return _CACHE['_phut']
+
+def chot_rows(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
+    """R48 — ung vien lenh do CHOT TRUOC 14:25 cua phien i (signal_spec.chot_du, dung chung voi live).
+    rows_close: ung vien dong cua (screen, bo DK9) -> biet toi ma chot con du DK1-8 khong.
+    oi_ok = DK9 dong cua dat VA dong cua van du DK1-8; khong thi lenh do truot -> ban T+sell_from."""
+    import signal_spec as _SP
+    from spec_export import sp_ma as _spm
+    PH=phut_chot(); ds=str(d['cal'][i])
+    if not PH or i<1: return []
+    S=d['sym']; PC=d['PriceClose']; AC=d['AdjClose']; PB=d['PriceBasic']
+    cr={r['sym'] for r in rows_close}
+    _OI=_oi_arr(d, I, C); out=[]
+    for sym, by in PH.items():
+        st=by.get(ds)
+        if not st or sym in held: continue
+        j=_SYMJ(d).get(sym)
+        if j is None: continue
+        if not (PC[i,j]==PC[i,j] and AC[i,j]==AC[i,j] and AC[i,j]>0): continue
+        sp=_spm(d, I, tls, sect, C, i-1, j, day, MCE=MCE, rng=RNG)
+        if sp is None: continue
+        ar=float(PC[i,j]/AC[i,j])
+        res=_SP.chot_du(sp, st, float(PB[i,j]), C, ar=ar)
+        if not res['ok']: continue
+        oi=float(_OI[i,j])
+        out.append(dict(sc=float(res['score']),j=int(j),sym=sym,rmul=float(sp['rmul']),
+                        bm=(1.2 if base_rng[i,j]<=0.10 else 1.0),pts=dict(sp.get('pts_static') or {}),
+                        base=float(base_rng[i,j]),oi=oi,oi_ok=bool(oi>=C['ordimb_min']) and (sym in cr),
+                        volr=float(res['volr']),rs=float(sp.get('rs_prev') or 0.0),mom=float(sp.get('mom_prev') or 0.0),
+                        pct=float(res['pct']),sector=sect.get(sym,'Khác'),
+                        fund=float(sum((sp.get('pts_static') or {}).get(k,0) for k in ('C1','C2','C3','A1','A2'))),
+                        liq=float(I['tvma20'][i-1,j]) if not np.isnan(I['tvma20'][i-1,j]) else 0.0,_day=ds,
+                        fill_adj=float(res['gia'])/ar, fill_raw=float(res['gia']), chot=int(res['phut']),
+                        dat_dk18_dong_cua=(sym in cr)))
+    return out
+
+def _SYMJ(d):
+    k=id(d['sym'])
+    if _CACHE.get('_symj_k')!=k:
+        _CACHE['_symj']={str(x):n for n,x in enumerate(d['sym'])}; _CACHE['_symj_k']=k
+    return _CACHE['_symj']
 
 def load():
     if 'd' not in _CACHE:
@@ -456,6 +506,8 @@ def _run_core(cfg=None, log=True):
         return cash
     TV=d['TotalValue']; MC=mc_hieu_luc(d); V=d['Volume']
     base_rng=(I['base_hi']-I['base_lo'])/np.where(I['base_lo']>0,I['base_lo'],np.nan)
+    _MCE=mc_gan_nhat(d) if C.get('chot_phut') else None          # R48 chot 14:25 (spec_export.sp_ma)
+    _RNG=((AH-AL_)/np.where(AC>0,AC,np.nan)) if C.get('chot_phut') else None
     if int(C.get('base_len',30))!=30:          # research knob: indicators are built with 30
         base_rng=_base_rng_len(d, int(C['base_len']))
     shelf_rng=(I['sh_hi']-I['sh_lo'])/np.where(I['sh_lo']>0,I['sh_lo'],np.nan)
@@ -666,6 +718,17 @@ def _run_core(cfg=None, log=True):
                 if _need > min(cash, nav*C['max_total']-_inv): _rmode='score_wave'
             _RANK_SEED[0]=int(C.get('rank_seed',0) or 0); _VW[0]=C.get('rank_w')
             rank_rows(rows, _rmode, {q.sector for q in pos.values()})
+            # R48 CHOT 14:25: ung vien du DK1-8 truoc gio chot (nen phut) dung TRUOC, xep cung cong thuc;
+            # ung vien chi du luc dong cua xep sau (= mua do ATC nhu cu khi khong ai du truoc gio chot).
+            if C.get('chot_phut'):
+                _rc=chot_rows(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
+                if _rc:
+                    rank_rows(_rc, _rmode, {q.sector for q in pos.values()})
+                    _cs={r['sym'] for r in _rc}
+                    # phan con lai xep RIENG trong nhom cua no (= live_scan.danh_dau_max_unconf)
+                    _rest=[r for r in rows if r['sym'] not in _cs]
+                    rank_rows(_rest, _rmode, {q.sector for q in pos.values()})
+                    rows=_rc+_rest
             day_log=[] if C.get('log_cands') and rows else None
             for _uu, rw in enumerate(rows, 1):
                 j=rw['j']; sym=rw['sym']; sc=rw['sc']; rmul=rw['rmul']; bm=rw['bm']; pts=rw['pts']
@@ -711,6 +774,7 @@ def _run_core(cfg=None, log=True):
                     continue
                 # gia khop: mac dinh dong cua phien tin hieu.
                 ei=i; fill=AC[i,j]
+                if rw.get('fill_adj') is not None: fill=float(rw['fill_adj'])   # R48: gia luc chot 14:25
                 mode=C.get('entry_mode','close')      # close | next_open | next_vwap | signal_high | same_vwap
                 if C.get('entry_next_open'): mode='next_open'
                 if mode=='signal_high': fill=AH[i,j]
@@ -741,6 +805,7 @@ def _run_core(cfg=None, log=True):
                     _raw=float(_raw) if _raw==_raw else float(fill*_ar)
                 else:
                     _raw=round(float(fill*_ar)/10)*10 if (_ar==_ar and _ar>0) else float(PX[ei,j])
+                if rw.get('fill_raw') is not None: _raw=float(rw['fill_raw'])
                 pos[sym]=Pos(sym=sym,j=int(j),ei=ei,epx=float(px),sh=sh,peak=0.0,b20=0,b10=0,
                              part=False,pyr=False,sector=secn,bo_low=float(AL_[i,j]),
                              stage=(1 if two else 0), oi_ok=rw['oi_ok'], tgt=float(tgt),
@@ -748,11 +813,12 @@ def _run_core(cfg=None, log=True):
                              x0=_expo(pos, sym, secn, i, nav, sh*px), xp=None, hard=None, adds=[])
                 if day_log is not None: day_log[-1].update(taken=True,why=None,size=round(sh*px/nav,4))
                 if log: sigs.append(dict(date=str(cal[i]),sym=sym,score=round(float(sc),1),
-                    px=round(float(PX[i,j])/1000,2),light=R['light'][i],sector=secn,pts=pts,
+                    px=round(float(rw.get('fill_raw') or PX[i,j])/1000,2),light=R['light'][i],sector=secn,pts=pts,
                     size_pct=round(sh*px/nav*100,2),theo_pct=round(A['theoretical']/nav*100,2),
                     binding=A['binding'],ordimb=(round(rw['oi'],3) if rw['oi']==rw['oi'] else None),rmul=float(rmul),
-                    base=round(float(rw['base']),4),raw_px=float(PX[i,j]),mode=mode,
-                    uu_tien=_uu,n_ung_vien=len(rows),volr=round(float(rw['volr']),2)))
+                    base=round(float(rw['base']),4),raw_px=float(rw.get('fill_raw') or PX[i,j]),mode=('chot' if rw.get('chot') else mode),
+                    uu_tien=_uu,n_ung_vien=len(rows),volr=round(float(rw['volr']),2),
+                    chot=rw.get('chot'), dat_dk18_dong_cua=rw.get('dat_dk18_dong_cua')))
             if day_log is not None: cands_log.append(dict(date=str(cal[i]),i=i,light=R['light'][i],cands=day_log))
         # ---------- LOP 9: PYRAMID ----------
         for sym,p in list(pos.items()):

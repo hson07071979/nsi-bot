@@ -124,7 +124,15 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # Luu y: walk-forward chon tren 2019-22 ra Vol/TB20 don, o 2023-26 chi bang PROD cu.
           # Mot dinh nghia: engine2.rank_rows; so ghi tien theo thu tu bo may (signals_today.uu_tien);
           # live_scan + trang dung allocator.xep_uu_tien (cung cong thuc).
-          rank_mode='score_volr')
+          rank_mode='score_volr',
+          # CHOT LENH DO 14:25 (anh Son duyet 05/11/2026, research R47/R48): ma du ĐK1-8 voi KL KHOP THAT
+          # tinh toi 14:25 (nen 1 phut Vietcap, data/phut_chot.json) -> xep diem+Vol -> #1 giu luot, mua gia
+          # 14:25; khong ma nao du -> mua do ATC theo so dong cua nhu cu. Toi cham DK9 + DK1-8 dong cua.
+          # Ly do: phien 04/11 chuong bao TCH 14:28 (anh Son mua) nhung bo may xep bang so dong cua chon HAH
+          # (du KL nho thoa thuan) -> bao luc dong cua thi khong vao lenh duoc. Khung co nen phut 01/2025-11/2026:
+          # 14:25 +127,1% vs dong cua +128,7%, 6 thang +3,4% vs +2,9%; chot som kem (14:20 +120%, 14:15 +110%).
+          # Mot dinh nghia: signal_spec.chot_du (engine2 + live_scan). Phien chua co nen phut -> nhu cu.
+          chot_phut=1425)
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -507,7 +515,7 @@ if __name__=='__main__':
         'cb_enable', 'stage1', 'entry_mode', 'entry_next_open', 'hs_from', 'sell_from', 'fill_ratio',
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
-        'max_unconf', 'unconf_count')}
+        'max_unconf', 'unconf_count', 'chot_phut')}
 
     import hashlib as _hl
     _full = dict(E.CFG); _full.update(PROD)

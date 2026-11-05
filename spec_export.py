@@ -83,35 +83,62 @@ def export(d, I, tls, sect, C, i, next_day=None, scan_n=None, syms_extra=()):
     for j, s in enumerate(S):
         if not (live[j] and (x[j] >= cut_scan or s in syms_extra)):
             continue
-        if not (PC[i, j] == PC[i, j]) or PC[i, j] <= 0:
-            continue
-        hi30 = np.nanmax(AC[lo_:i + 1, j]); lo30 = np.nanmin(AC[lo_:i + 1, j])
-        base = float((hi30 - lo30) / lo30) if (lo30 == lo30 and lo30 > 0 and (i - lo_ + 1) >= blen) else None
-        tl = tls.get(s)
-        f = as_of(tl, next_day) if tl else None
-        if f is None:
-            # engine2.screen: khong co BCTC -> `continue` truoc canslim_score: KHONG co diem
-            blocked, why, rmul, npg, pts = True, 'Chưa có BCTC', 0.0, None, None
-        else:
-            blocked, why, rmul = risk_gate(s, f)
-            npg = f.get('npat_yoy')
-            _, p = canslim_score(f, None, 0.0, None, None, None)
-            pts = {k: p.get(k, 0) for k in STATIC}
-        vs, vc = _s19(V[:, j], i)
-        ts, tc = _s19(TV[:, j], i)
-        rs_, rc = _s19(rng[:, j], i)
-        out[s] = dict(
-            thr=float(I['thr'][j]), ref=_f(PC[i, j]),
-            vol_s19=vs, vol_c19=vc, tv_s19=ts, tv_c19=tc, rng_s19=rs_, rng_c19=rc,
-            hi52_249=_f(np.nanmax(AH[max(0, i - 248):i + 1, j])),
-            c250=_f(AC[i - 249, j]) if i >= 249 else None,
-            c60=_f(AC[i - 59, j]) if i >= 59 else None,
-            shares=_f(MC[i, j] / PC[i, j]) if (MC[i, j] == MC[i, j] and PC[i, j] > 0) else None,
-            # R45 (PROD 04/11/2026): dieu kien von hoa cua phien i+1 dung SO NAY (von hoa phien t-1) = engine2.mc_hieu_luc
-            mc_last=_f(MCE[i, j]),
-            nbars_prev=int(I['nbars'][i, j]), nbars=int(I['nbars'][i, j]) + 1,
-            base=base, blocked=bool(blocked), block_why=(why or None) if blocked else None,
-            rmul=float(rmul), npat_yoy=_f(npg), pts_static=pts or {}, funda=pts is not None,
-            sector=sect.get(s, 'Khác'), in_topn_prev=bool(x[j] >= cut),
-        )
+        sp = sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=MCE, rng=rng, topn_cut=cut)
+        if sp is not None:
+            out[s] = sp
     return out, U
+
+
+def sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=None, rng=None, topn_cut=None):
+    """Dac ta MOT ma cho phien i+1 (so den het phien i) — dung chung cho export() (live) va
+    engine2 chot 14:25 (R48) de hai ben tinh chot_du tren CUNG dau vao. None = khong co gia phien i."""
+    S = d['sym']; s = str(S[j])
+    AC, AH = d['AdjClose'], d['AdjHigh']
+    V, TV, MC, PC = d['Volume'], d['TotalValue'], d['MarketCap'], d['PriceClose']
+    if not (PC[i, j] == PC[i, j]) or PC[i, j] <= 0:
+        return None
+    if MCE is None:
+        import engine2 as _E2
+        MCE = _E2.mc_gan_nhat(d)
+    if rng is None:
+        rng = (d['AdjHigh'] - d['AdjLow']) / np.where(AC > 0, AC, np.nan)
+    if topn_cut is None:
+        top_n = int(C.get('top_n', 120))
+        x = np.where(np.isnan(I['tvma20'][i]), -1.0, I['tvma20'][i])
+        m = min(top_n, int((x > 0).sum()))
+        topn_cut = float(np.partition(x, -m)[-m]) if m else float('inf')
+    xj = I['tvma20'][i, j]
+    xj = -1.0 if xj != xj else float(xj)
+    blen = int(C.get('base_len', 30))
+    lo_ = max(0, i - blen + 1)
+    hi30 = np.nanmax(AC[lo_:i + 1, j]); lo30 = np.nanmin(AC[lo_:i + 1, j])
+    base = float((hi30 - lo30) / lo30) if (lo30 == lo30 and lo30 > 0 and (i - lo_ + 1) >= blen) else None
+    tl = tls.get(s)
+    f = as_of(tl, next_day) if tl else None
+    if f is None:
+        # engine2.screen: khong co BCTC -> `continue` truoc canslim_score: KHONG co diem
+        blocked, why, rmul, npg, pts = True, 'Chưa có BCTC', 0.0, None, None
+    else:
+        blocked, why, rmul = risk_gate(s, f)
+        npg = f.get('npat_yoy')
+        _, p = canslim_score(f, None, 0.0, None, None, None)
+        pts = {k: p.get(k, 0) for k in STATIC}
+    vs, vc = _s19(V[:, j], i)
+    ts, tc = _s19(TV[:, j], i)
+    rs_, rc = _s19(rng[:, j], i)
+    return dict(
+        thr=float(I['thr'][j]), ref=_f(PC[i, j]),
+        vol_s19=vs, vol_c19=vc, tv_s19=ts, tv_c19=tc, rng_s19=rs_, rng_c19=rc,
+        hi52_249=_f(np.nanmax(AH[max(0, i - 248):i + 1, j])),
+        c250=_f(AC[i - 249, j]) if i >= 249 else None,
+        c60=_f(AC[i - 59, j]) if i >= 59 else None,
+        shares=_f(MC[i, j] / PC[i, j]) if (MC[i, j] == MC[i, j] and PC[i, j] > 0) else None,
+        # R45 (PROD 04/11/2026): dieu kien von hoa cua phien i+1 dung SO NAY (von hoa phien t-1) = engine2.mc_hieu_luc
+        mc_last=_f(MCE[i, j]),
+        nbars_prev=int(I['nbars'][i, j]), nbars=int(I['nbars'][i, j]) + 1,
+        base=base, blocked=bool(blocked), block_why=(why or None) if blocked else None,
+        rmul=float(rmul), npat_yoy=_f(npg), pts_static=pts or {}, funda=pts is not None,
+        sector=sect.get(s, 'Khác'), in_topn_prev=bool(xj >= topn_cut),
+        # R48 chot 14:25: RS / Momentum cua phien i (= "phien truoc" cua phien chot)
+        rs_prev=_f(I['rs'][i, j]), mom_prev=_f(I['mom3'][i, j]),
+    )

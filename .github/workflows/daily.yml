@@ -244,6 +244,30 @@ jobs:
             data/ngay_cong_bo.json
           key: bctc-${{ github.run_id }}-${{ github.run_attempt }}
 
+      # CHOT LENH DO 14:25 (R48, anh Son duyet 05/11/2026): bo may xep lenh do bang trang thai
+      # tinh toi 14:25 (nen 1 phut Vietcap) — giong chuong live. Ban trong repo (lich su) + ban
+      # dem truoc (cache) + lam moi 10 phien gan nhat. Hong nguon thi giu file cu, khong chan
+      # day chuyen; phien thieu nen phut thi bo may xep bang so dong cua (in canh bao).
+      - name: Lấy nến phút đêm trước
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: data/phut_chot_dem.json
+          key: phut-${{ github.run_id }}
+          restore-keys: phut-
+
+      - name: Cào nến phút lúc 14:25 (Vietcap)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python phut_chot.py && cp data/phut_chot.json data/phut_chot_dem.json
+
+      - name: Cất nến phút cho đêm sau
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/phut_chot_dem.json
+          key: phut-${{ github.run_id }}-${{ github.run_attempt }}
+
       # Kéo các file SỐNG từ trang public về. Ba file đầu để nhúng ảnh chụp vào
       # index.html — mở file bằng đường dẫn trên máy vẫn thấy danh mục, không
       # trắng trang. Không tải được cũng không sao, trang tự lùi về đọc máy chủ.

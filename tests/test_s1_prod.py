@@ -99,6 +99,10 @@ def test_exit_rules_replay_reproduces_every_engine_exit():
         if any(t.get('pyr_date') for t in rows):
             continue
         j = J[sym]; ei = cal.index(ent); epx = AC[ei, j] * (1 + C['fee_buy'])
+        # R48 chot 14:25: gia vao = gia THO luc chot (entry_raw) quy ve gia dieu chinh, khong phai gia dong cua
+        _er = rows[0].get('entry_raw')
+        if _er == _er and _er and d['PriceClose'][ei, j] > 0:
+            epx = float(_er) * AC[ei, j] / d['PriceClose'][ei, j] * (1 + C['fee_buy'])
         probe = rows[-1]['reason'].startswith('Cond9')
         peak = 0.0; b10 = b20 = 0; part = False; fired = []
         for i in range(ei + 1, len(cal)):

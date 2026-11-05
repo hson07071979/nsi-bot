@@ -676,6 +676,11 @@ function apCoMayChu(h, sv, t) {
   h.n_ung_vien = (sv && sv.n_ung_vien) || null;
   // mã đã báo MUA DÒ trong phiên: không tự biến mất khi trượt 1 điều kiện (04/11/2026)
   h.da_bao_do = !!(sv && sv.da_bao_do);
+  // CHỐT 14:25 (05/11/2026): mã chốt lúc 14:25 = lệnh dò; trước 14:25 chỉ là đang dẫn, chưa mua
+  h.chot = (sv && sv.chot) || null;
+  h.chot_gia = (sv && sv.chot_gia) || null;
+  h.cho_chot = (sv && sv.cho_chot) || null;
+  if (h.cho_chot) h.mua_do = false;
   // mua đỏ chỉ khi giá real-time VẪN đủ mọi điều kiện đo được trong phiên (ngoài ĐK9);
   // giá tụt khỏi ngưỡng sau lần quét của máy chủ -> quay về Sắp đủ
   const conThieu = (h.miss || []).filter(k => !ODK9.test(k));
@@ -883,7 +888,7 @@ function pageLiveTrucTiep(root, L) {
       <th style="text-align:center" title="Nhiều mã cùng đủ điểm mua: mua theo thứ tự này (điểm CANSLIM + Vol/TB20, giống bộ máy)">Thứ tự mua</th>
       <th>Còn thiếu</th></tr></thead><tbody>
       ${list.map(h => `<tr>
-        <td class="sym">${esc(h.sym)}${h.khong_mua ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : h.level === 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>' : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
+        <td class="sym">${esc(h.sym)}${h.khong_mua ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : h.level === 'MUA_DO' ? (h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
         <td class="muted" style="font-size:13px">${(h.name || '').slice(0, 34)}</td>
         <td style="text-align:right">${h.price}</td>
         <td style="text-align:right;font-weight:660" class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</td>
@@ -899,6 +904,8 @@ function pageLiveTrucTiep(root, L) {
           : '<span class="muted">—</span>'}</td>
         <td class="muted" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${h.ordimb.toFixed(2)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
           h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
+          : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1425)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`
+          : h.cho_chot ? `Đang dẫn theo khối lượng dự phóng — <b>chưa mua</b>. ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')} chốt bằng khối lượng khớp thật${h.miss.length ? ' · lúc này thiếu: ' + h.miss.join(' · ') : ''}`
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`
           : h.dang_cam ? '<b>Hệ thống đang cầm mã này — không mua thêm.</b> Luật thoát xem ở Danh mục hệ thống.'
           : h.da_bao_do && h.level === 'SAP_DU' && !h.uu_tien ? `<b>Đã báo mua dò trong phiên, giờ thiếu:</b> ${h.miss.length ? h.miss.join(' · ') : '—'} · chấm lại bằng số đóng cửa tối nay; không đủ thì bán 100% ATC T+${cpV('sell_from', 3)} nếu đã mua`
