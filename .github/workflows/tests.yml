@@ -53,6 +53,8 @@ jobs:
         run: python tests/test_rank_r38.py
       - name: Vốn hoá phiên trước (R45, engine = live)
         run: python tests/test_von_hoa_t1.py
+      - name: Chốt lệnh dò 14:25 (R48, engine = live; bỏ qua khi không có data/fa.npz)
+        run: python tests/test_chot_parity.py
       - name: Lệnh Hard (khuôn lệnh; phần bộ máy tự bỏ qua khi không có data/fa.npz)
         run: python tests/test_hard.py
       - name: Lọc port — chấm mốc, sổ bất đồng, hồ sơ máy + cú pháp trang /port
