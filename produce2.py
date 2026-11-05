@@ -296,8 +296,9 @@ if __name__=='__main__':
                                sector=x['sector'],light=x['light'],ordimb=x['ordimb'],rmul=x['rmul'],
                                base=x['base'],size_pct_engine=x['size_pct'],
                                cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
-                               uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'))
-                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close')=='close']
+                               uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'))
+                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in ('close','chot')]
     # 10 phien gan nhat: de so ghi tien XU LY BU dung thu tu neu lo mot dem dung trang
     _rec=[str(x) for x in cal[-30:]]
     out['light_by_date']={d_:R['light'][len(cal)-30+k] for k,d_ in enumerate(_rec)}
@@ -305,8 +306,9 @@ if __name__=='__main__':
                                 sector=x['sector'],light=x['light'],ordimb=x['ordimb'],rmul=x['rmul'],
                                 base=x['base'],size_pct_engine=x['size_pct'],
                                 cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
-                                uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'))
-                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close')=='close']
+                                uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'))
+                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in ('close','chot')]
     out['blocked']={k:int(v) for k,v in r['blocked'].items()}
     # SO HE THONG (bo may) o phien cuoi: NAV HIEN TAI + tien mat + vi the. Chuong
     # Telegram va trang web tinh "vao bao nhieu % NAV / bao nhieu tien" tren CHINH
