@@ -184,7 +184,8 @@ function tinhLaiTinHieuVPS() {
   Object.keys(R).forEach(sym => {
     const t = L[sym], r = R[sym];
     if (!t || !r || !r.price || !r.ref) return;
-    if (t.state !== 'cho' && t.state !== 'fa' && !svMua[sym] && !(svm[sym] && svm[sym].mua_do)) return;
+    const _bd = !!(svm[sym] && svm[sym].da_bao_do);     // đã báo mua dò trong phiên (04/11/2026)
+    if (t.state !== 'cho' && t.state !== 'fa' && !svMua[sym] && !(svm[sym] && svm[sym].mua_do) && !_bd) return;
 
     const pct = r.price / r.ref - 1;
     const volr = t.vma20 ? r.vol / t.vma20 : 0;
@@ -216,9 +217,12 @@ function tinhLaiTinHieuVPS() {
     else if (cho && n4 >= 3) lvl = 'SAP_DU';
     else if (pct * 100 >= ((LIVE.data || {}).de_mat_pct || 2.5)) lvl = 'DE_MAT';
     else if (cho && (volr >= 1.5 || pct * 100 >= t.thr * 0.5)) lvl = 'THEO_DOI';
+    // mã đã báo mua dò không tự biến mất: ít nhất 'Sắp đủ', ghi thêm điều kiện máy chủ chấm trượt
+    if (_bd && (!lvl || lvl === 'DE_MAT' || lvl === 'THEO_DOI')) lvl = 'SAP_DU';
     if (!lvl) return;
 
-    const miss = Object.keys(cond).filter(k => !cond[k]);
+    const miss = Object.keys(cond).filter(k => !cond[k]).concat(_bd ? ((svm[sym].miss || [])
+      .filter(k => !/^(Biên độ|Khối lượng|GTGD phiên|Đóng cửa|Cỡ lệnh mua)/.test(k))) : []);
     hits.push({
       sym, name: t.name, level: lvl, fa: t.state === 'fa',
       price: +(r.price / 1000).toFixed(2), ref: +(r.ref / 1000).toFixed(2),

@@ -38,7 +38,7 @@ const BK = {
   I:    ['I — GTGD bình quân 20 phiên', 'tỷ',       '>=', 'cs'],
   Mom:  ['Momentum 3 tháng',            '%',        'thang', 'cs'],
   UNI:  ['Thuộc TOP thanh khoản',       'có/không', '>=', 'cg'],
-  MC:   ['Vốn hoá',                     'tỷ',       '>=', 'cg'],
+  MC:   ['Vốn hoá phiên trước',         'tỷ',       '>=', 'cg'],
   GT:   ['GTGD bình quân 20 phiên',     'tỷ',       '>=', 'cg'],
   NEN:  ['Biên độ nền 30 phiên',        '%',        '<=', 'cg'],
   VOLAT:['Biên độ dao động TB20',       '%',        '>=', 'cg'],
@@ -674,6 +674,8 @@ function apCoMayChu(h, sv, t) {
   // thứ tự ưu tiên khi nhiều mã cùng nổ (điểm + Vol/TB20, máy chủ xếp — 22/10/2026)
   h.uu_tien = (sv && sv.uu_tien) || null;
   h.n_ung_vien = (sv && sv.n_ung_vien) || null;
+  // mã đã báo MUA DÒ trong phiên: không tự biến mất khi trượt 1 điều kiện (04/11/2026)
+  h.da_bao_do = !!(sv && sv.da_bao_do);
   // mua đỏ chỉ khi giá real-time VẪN đủ mọi điều kiện đo được trong phiên (ngoài ĐK9);
   // giá tụt khỏi ngưỡng sau lần quét của máy chủ -> quay về Sắp đủ
   const conThieu = (h.miss || []).filter(k => !ODK9.test(k));
@@ -699,7 +701,8 @@ function tinhLaiTinHieu() {
     const t = L[sym], r = R[sym];
     if (!t || !r || !r.price || !r.ref) return;
     const _sv = ((LIVE.server || {}).hits || []).some(h => h.sym === sym && h.level === 'MUA' && h.prod_ok);
-    if (t.state !== 'cho' && t.state !== 'fa' && !_sv && !(_svm[sym] && _svm[sym].mua_do)) return;
+    const _bd = !!(_svm[sym] && _svm[sym].da_bao_do);
+    if (t.state !== 'cho' && t.state !== 'fa' && !_sv && !(_svm[sym] && _svm[sym].mua_do) && !_bd) return;
     const pct = r.price / r.ref - 1;
     const volr = t.vma20 ? r.vol / t.vma20 : 0;
     // Điều kiện 7 — cỡ lệnh mua so cỡ lệnh bán. Phải có, không thì lớp real-time
@@ -725,6 +728,8 @@ function tinhLaiTinHieu() {
     else if (cho && n >= 4) lvl = 'SAP_DU';
     else if (pct * 100 >= (LIVE.data || {}).de_mat_pct || pct * 100 >= 2.5) lvl = 'DE_MAT';
     else if (cho && (volr >= 1.5 || pct * 100 >= t.thr * 0.5)) lvl = 'THEO_DOI';
+    // đã báo mua dò trong phiên -> ít nhất ở 'Sắp đủ', ghi rõ thiếu gì (04/11/2026)
+    if (_bd && (!lvl || lvl === 'DE_MAT' || lvl === 'THEO_DOI')) lvl = 'SAP_DU';
     if (!lvl) return;
     hits.push({
       sym, name: t.name, level: lvl, fa: t.state === 'fa',
@@ -733,7 +738,8 @@ function tinhLaiTinHieu() {
       volr: +volr.toFixed(2), volr_proj: +volr.toFixed(2), need_vol: t.need_vol,
       vol: r.vol, gtgd: +(r.tv / 1e9).toFixed(1), gtgd_proj: +(r.tv / 1e9).toFixed(1),
       score: t.score, base: t.base, ordimb: +oi.toFixed(2), ordimb_min: oiMin, cond, realtime_mapped: true,
-      miss: Object.keys(cond).filter(k => !cond[k]),
+      miss: Object.keys(cond).filter(k => !cond[k]).concat(_bd ? ((_svm[sym].miss || [])
+        .filter(k => !/^(Biên độ|Khối lượng|GTGD phiên|Đóng cửa|Cỡ lệnh mua)/.test(k))) : []),
     });
     apCoMayChu(hits[hits.length - 1], _svm[sym], t);
   });
@@ -850,7 +856,18 @@ function pageLiveTrucTiep(root, L) {
   const mua = muaHet.filter(h => !h.khong_mua).sort(theoUu);
   const khongMua = muaHet.filter(h => h.khong_mua).sort(theoUu);
   const cam = L.hits.filter(h => h.level === 'DANG_CAM');
-  const sap = xepDuKien(L.hits.filter(h => h.level === 'SAP_DU'));
+  // Nhóm 'Sắp đủ' (04/11/2026 — tách nhưng ghi rõ): số 'dự kiến' chỉ đánh trong các mã CHƯA có thứ tự
+  // thật (mã đang mua dò mang số của máy chủ, không còn hai cái #1); mỗi mã ghi thêm nếu đủ thì đứng
+  // trước hay sau mã đang giữ lượt mua dò — cùng công thức điểm + Vol/TB20 với bộ máy.
+  const giuLuot = L.hits.find(h => h.uu_tien === 1 && !h.khong_mua && !h.dang_cam);
+  const sapHet = L.hits.filter(h => h.level === 'SAP_DU');
+  const sap = sapHet.filter(h => h.uu_tien).sort(theoUu).concat(xepDuKien(sapHet.filter(h => !h.uu_tien)));
+  if (giuLuot) sap.forEach(h => {
+    if (h.uu_tien || h.sym === giuLuot.sym) return;
+    const a = hangPT([h, giuLuot], 'score'), b = hangPT([h, giuLuot], 'volr');
+    const d = (a.get(h.sym) + b.get(h.sym)) - (a.get(giuLuot.sym) + b.get(giuLuot.sym));
+    h.so_voi_giu = { sym: giuLuot.sym, truoc: d > 0 || (d === 0 && h.sym < giuLuot.sym) };
+  });
   const dem = L.hits.filter(h => h.level === 'DE_MAT');
   const theo = L.hits.filter(h => h.level === 'THEO_DOI');
   const smul = { XANH: 1.0, VANG: 0.6, CAM: 0.35, DO: 0.2 }[last.light];
@@ -866,7 +883,7 @@ function pageLiveTrucTiep(root, L) {
       <th style="text-align:center" title="Nhiều mã cùng đủ điểm mua: mua theo thứ tự này (điểm CANSLIM + Vol/TB20, giống bộ máy)">Thứ tự mua</th>
       <th>Còn thiếu</th></tr></thead><tbody>
       ${list.map(h => `<tr>
-        <td class="sym">${esc(h.sym)}${h.khong_mua ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : h.level === 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>' : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}</td>
+        <td class="sym">${esc(h.sym)}${h.khong_mua ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : h.level === 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>' : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
         <td class="muted" style="font-size:13px">${(h.name || '').slice(0, 34)}</td>
         <td style="text-align:right">${h.price}</td>
         <td style="text-align:right;font-weight:660" class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</td>
@@ -878,12 +895,13 @@ function pageLiveTrucTiep(root, L) {
           h.uu_tien ? (h.khong_mua
             ? `<span class="muted" style="font-weight:700">#${h.uu_tien}/${h.n_ung_vien}</span><div class="muted" style="font-size:11px">hết lượt</div>`
             : `<span style="font-size:17px;font-weight:780;color:var(--critical)">#${h.uu_tien}</span><span class="muted">/${h.n_ung_vien}</span>${h.uu_tien === 1 ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA TRƯỚC</div>' : ''}`)
-          : h.uu_tien_du_kien ? `<span style="font-weight:700">#${h.uu_tien_du_kien}</span><span class="muted">/${h.n_du_kien}</span><div class="muted" style="font-size:11px">dự kiến</div>`
+          : h.uu_tien_du_kien ? `<span style="font-weight:700">#${h.uu_tien_du_kien}</span><span class="muted">/${h.n_du_kien}</span><div class="muted" style="font-size:11px">dự kiến</div>${h.so_voi_giu ? `<div style="font-size:11px;font-weight:650${h.so_voi_giu.truoc ? ';color:var(--critical)' : ''}" class="${h.so_voi_giu.truoc ? '' : 'muted'}">nếu đủ: ${h.so_voi_giu.truoc ? 'vượt ' + esc(h.so_voi_giu.sym) : 'sau ' + esc(h.so_voi_giu.sym)}</div>` : ''}`
           : '<span class="muted">—</span>'}</td>
         <td class="muted" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${h.ordimb.toFixed(2)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
           h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`
           : h.dang_cam ? '<b>Hệ thống đang cầm mã này — không mua thêm.</b> Luật thoát xem ở Danh mục hệ thống.'
+          : h.da_bao_do && h.level === 'SAP_DU' && !h.uu_tien ? `<b>Đã báo mua dò trong phiên, giờ thiếu:</b> ${h.miss.length ? h.miss.join(' · ') : '—'} · chấm lại bằng số đóng cửa tối nay; không đủ thì bán 100% ATC T+${cpV('sell_from', 3)} nếu đã mua`
           : (h.miss.length ? h.miss.join(' · ') : '—')}</td>
       </tr>`).join('')}
     </tbody></table></div>`;

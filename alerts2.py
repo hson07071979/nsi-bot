@@ -115,7 +115,7 @@ def build(cfg=None):
     i = len(cal) - 1          # dòng cuối = phiên hôm nay (luỹ kế tới lúc cào)
     p = max(i - 1, 0)         # dòng hôm qua — dùng cho mọi trung bình, để dữ liệu
                               # dở dang của hôm nay không làm loãng TB20
-    AC = d['AdjClose']; MC = d['MarketCap']; TV = d['TotalValue']; V = d['Volume']
+    AC = d['AdjClose']; MC = E.mc_hieu_luc(d); TV = d['TotalValue']; V = d['Volume']   # R45
     PX = d['PriceClose']; B = d['PriceBasic']; PH = d['PriceHigh']; PLo = d['PriceLow']
     base_rng = (I['base_hi'] - I['base_lo']) / np.where(I['base_lo'] > 0, I['base_lo'], np.nan)
     R = build_regime(d, I, C)

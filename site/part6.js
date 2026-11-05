@@ -1,7 +1,7 @@
 
 function pageSystem(root){
   const gates=[
-   [0,'Vũ trụ cổ phiếu','Mã này có đủ lớn và đủ lịch sử để phân tích không?',`HOSE + HNX (loại UPCOM) · vốn hoá &gt; 1.000 tỷ · ≥ 250 phiên lịch sử · ≥ 4 quý báo cáo liên tiếp · <b>chỉ TOP ${cpTop()} thanh khoản</b>, xếp hạng lại từng phiên.`,'B'],
+   [0,'Vũ trụ cổ phiếu','Mã này có đủ lớn và đủ lịch sử để phân tích không?',`HOSE + HNX (loại UPCOM) · vốn hoá phiên trước &gt; 1.000 tỷ · ≥ 250 phiên lịch sử · ≥ 4 quý báo cáo liên tiếp · <b>chỉ TOP ${cpTop()} thanh khoản</b>, xếp hạng lại từng phiên.`,'B'],
    [1,'Cổng rủi ro','Doanh nghiệp này có nguy cơ vỡ nợ không?','<b>Quyền phủ quyết tuyệt đối.</b> ICR &lt; 1,5 → chặn. CFO &lt; 0 → chặn. D/E &gt; 4,0 → chặn. Riêng ngân hàng: NPL &gt; 3% hoặc CAR &lt; 8% → chặn. ICR 1,5–2,5 → cờ vàng, cỡ vị thế × 0,5.','A'],
    [2,'Chấm điểm CANSLIM','Nó có đang tăng trưởng thật không?','Thang 100 điểm — <b>cơ bản 55đ + kỹ thuật 45đ</b>. LNST YoY ≥ 25% (15đ) · <b>doanh thu YoY ≥ 15% (15đ — mới)</b> · tăng tốc QoQ (+5đ) · CAGR 3 năm ≥ 20% (10đ) · <b>ROE ≥ 17% (10đ — mới)</b> · cách đỉnh 52 tuần ≤ 15% (10đ) · volume ≥ 1,2× (5đ) · RS ≥ 70 (15đ) · GTGD ≥ 15 tỷ (10đ) · <b>return 3 tháng (tối đa 5đ — mới)</b>. Điểm cao nhất thực tế trong 1.213 mã là 89,2 — thang 100 gần như không ai chạm trần. Điểm <b>không</b> phải điều kiện vào lệnh, chỉ là sàn mềm + xếp hạng.','A'],
    [3,'Nền giá','Giá đã tích luỹ đủ chặt chưa?',`Nền ${cpV('base_len',30)} phiên trước điểm mua, biên độ nền <b>≤ ${cpNen()}%</b>. Nền càng chặt thì cỡ vị thế càng lớn (≤ 10% → × 1,2).`,'A'],

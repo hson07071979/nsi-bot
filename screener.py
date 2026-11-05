@@ -47,7 +47,7 @@ def screen(as_of_date=None):
     d,I,tls,sect = E.load()
     S=[str(x) for x in d['sym']]; cal=d['cal']; i=len(cal)-1
     day = as_of_date or dt.date.fromisoformat(str(cal[i]))
-    AC=d['AdjClose']; PX=d['PriceClose']; MC=d['MarketCap']; TV=d['TotalValue']
+    AC=d['AdjClose']; PX=d['PriceClose']; MC=E.mc_hieu_luc(d); TV=d['TotalValue']   # R45: von hoa trong/0 -> so gan nhat
     # ⚠️ NEN GIA PHAI TINH CHO PHIEN KE TIEP, KHONG PHAI PHIEN VUA CHOT.
     # `I['base_hi']` = shift(rmax(AC,30),1) — tuc nen tai dong k la cua so 30 phien
     # TRUOC dong k. Vay nen dung cho phien KE TIEP chinh la cua so ket thuc tai

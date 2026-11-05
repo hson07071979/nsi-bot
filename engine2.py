@@ -140,6 +140,34 @@ def rank_rows(rows, mode='score', held_sectors=()):
     return rows
 
 _CACHE={}
+def mc_gan_nhat(d):
+    """Von hoa > 0 gan nhat tinh TOI HET phien i (MarketCap trong / 0 -> so truoc do). Cache theo mang."""
+    MC=d['MarketCap']
+    c=_CACHE.get('_mc_ff')
+    if c is not None and c[0] is MC: return c[1]
+    x=MC.astype(np.float32).copy()
+    x[~(x>0)]=np.nan
+    for i in range(1,x.shape[0]):
+        m=np.isnan(x[i])
+        if m.any(): x[i,m]=x[i-1,m]
+    _CACHE['_mc_ff']=(MC,x)
+    return x
+
+def mc_hieu_luc(d):
+    """VON HOA DUNG CHO DIEU KIEN 'Von hoa >= 1.000 ty' — PROD tu R45 (04/11/2026, anh Son chot):
+    von hoa cua phien t-1 (so DA CHOT, khong bi FireAnt dien tre nhu TCH 04/11/2026); phien t-1
+    trong / 0 -> so > 0 gan nhat truoc do. Backtest 2019-11/2026: +1.232,4%, PF 5,11, DD 10,72%,
+    215 lenh (PROD cu +1.174,9%, PF 4,87, 216 lenh — khac duy nhat KSB 20/02/2020).
+    signal_spec.evaluate() dung sp['mc_last'] = mc_gan_nhat phien t-1 (spec_export) -> parity.
+    Den thi truong (regime2) van dung MarketCap goc: KHONG doi."""
+    MC=d['MarketCap']
+    c=_CACHE.get('_mc_eff')
+    if c is not None and c[0] is MC: return c[1]
+    x=mc_gan_nhat(d)
+    g=np.full_like(x,np.nan); g[1:]=x[:-1]
+    _CACHE['_mc_eff']=(MC,g)
+    return g
+
 def load():
     if 'd' not in _CACHE:
         d=fa_build(); _CACHE['d']=d
@@ -157,7 +185,7 @@ def screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day, held=(),
     """THE production entry screen for session i (every condition except capital).
     Single source of truth: run() calls it, and tests/test_parity.py compares the
     live scanner's signal_spec.evaluate() against it session by session."""
-    S=d['sym']; AC=d['AdjClose']; AH=d['AdjHigh']; AL_=d['AdjLow']; MC=d['MarketCap']; TV=d['TotalValue']
+    S=d['sym']; AC=d['AdjClose']; AH=d['AdjHigh']; AL_=d['AdjLow']; MC=mc_hieu_luc(d); TV=d['TotalValue']
     uni = TOPN[i] if TOPN is not None else np.ones(len(S),dtype=bool)
     _volok = I['volr'][i]>=C['vol_floor']
     if C.get('ceil_vol_floor') is not None:     # research: closes AT the ceiling may pass on less volume
@@ -426,7 +454,7 @@ def _run_core(cfg=None, log=True):
                  pct_thuc=round(float(sh*px/nav*100),2),sector=secn,
                  rang_buoc=(None if binding=='muon' else AL.REASON_VI.get(binding,binding)))
         return cash
-    TV=d['TotalValue']; MC=d['MarketCap']; V=d['Volume']
+    TV=d['TotalValue']; MC=mc_hieu_luc(d); V=d['Volume']
     base_rng=(I['base_hi']-I['base_lo'])/np.where(I['base_lo']>0,I['base_lo'],np.nan)
     if int(C.get('base_len',30))!=30:          # research knob: indicators are built with 30
         base_rng=_base_rng_len(d, int(C['base_len']))

@@ -90,7 +90,8 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
     today = dt.date.fromisoformat(cal[i])
     NM = _names()
     LOAI = _loai()          # ma anh Son loai thu cong trong loai.txt
-    MC, TV, AC = d['MarketCap'], d['TotalValue'], d['AdjClose']
+    import engine2 as _E2
+    MC, TV, AC = _E2.mc_hieu_luc(d), d['TotalValue'], d['AdjClose']   # R45: von hoa trong/0 -> so gan nhat
     # ⚠️ NEN GIA PHAI TINH CHO PHIEN KE TIEP, KHONG PHAI PHIEN VUA CHOT.
     # `I['base_hi']` = shift(rmax(AC,30),1) — tuc nen tai dong k la cua so 30 phien
     # TRUOC dong k. Vay nen dung cho phien KE TIEP chinh la cua so ket thuc tai

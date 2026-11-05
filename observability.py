@@ -112,7 +112,7 @@ def watch78(d, I, tls, sect, C, i, held=(), today_signals=()):
     from engine import as_of, risk_gate, canslim_score
     from vn300 import build_topn
     assert not C.get('use_cond8') and not (C.get('dk5_hi', 0) > C.get('dk5_lo', 0)), 'cond8/DK5 bat: cap nhat GATES'
-    S = d['sym']; AC = d['AdjClose']; TV = d['TotalValue']; MC = d['MarketCap']
+    S = d['sym']; AC = d['AdjClose']; TV = d['TotalValue']; MC = __import__('engine2').mc_hieu_luc(d)   # R45: = cong mua
     day = dt.date.fromisoformat(str(d['cal'][i]))
     base_rng = E.prep_masks(d, I, C)[0]
     thr = _thr(d, I, C)

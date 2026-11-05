@@ -56,7 +56,7 @@ class Ctx:
     def engine(self, t, j, day):
         """Every production condition of engine2.screen() for (t, j), with values."""
         d, I, C = self.d, self.I, self.C
-        AC, AH, AL, MC, TV = d['AdjClose'], d['AdjHigh'], d['AdjLow'], d['MarketCap'], d['TotalValue']
+        AC, AH, AL, MC, TV = d['AdjClose'], d['AdjHigh'], d['AdjLow'], E.mc_hieu_luc(d), d['TotalValue']
         s = self.S[j]
         tl = self.tls.get(s); f = as_of(tl, day) if tl else None
         ok = dict(uni=bool(self.TOPN[t, j]), pct=bool(self.trig[t, j]), vol=bool(I['volr'][t, j] >= C['vol_floor']),

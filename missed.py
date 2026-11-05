@@ -58,7 +58,7 @@ def events(d, I, tls, C, start=START):
     assert C.get('cfo_mode', 'hard') == 'hard'
     E.reset_research_state()
     cal = [str(x) for x in d['cal']]; S = d['sym']
-    AC = d['AdjClose']; TV = d['TotalValue']; MC = d['MarketCap']
+    AC = d['AdjClose']; TV = d['TotalValue']; MC = __import__('engine2').mc_hieu_luc(d)   # R45: = cong mua
     base_rng = E.prep_masks(d, I, C)[0]
     from observability import _thr
     thr = _thr(d, I, C)

@@ -52,6 +52,8 @@ def export(d, I, tls, sect, C, i, next_day=None, scan_n=None, syms_extra=()):
     next_day = next_day or next_weekday(dt.date.fromisoformat(cal[i]))
     AC, AH, AL = d['AdjClose'], d['AdjHigh'], d['AdjLow']
     V, TV, MC, PC = d['Volume'], d['TotalValue'], d['MarketCap'], d['PriceClose']
+    import engine2 as _E2
+    MCE = _E2.mc_gan_nhat(d)          # R45: von hoa > 0 gan nhat tinh toi phien i = 'phien t-1' cua phien i+1
     rng = (AH - AL) / np.where(AC > 0, AC, np.nan)          # == fa_ind.indicators
     blen = int(C.get('base_len', 30))
     # base for session i+1 = window of `base_len` sessions ENDING at i (engine: shift(rmax,1))
@@ -105,6 +107,8 @@ def export(d, I, tls, sect, C, i, next_day=None, scan_n=None, syms_extra=()):
             c250=_f(AC[i - 249, j]) if i >= 249 else None,
             c60=_f(AC[i - 59, j]) if i >= 59 else None,
             shares=_f(MC[i, j] / PC[i, j]) if (MC[i, j] == MC[i, j] and PC[i, j] > 0) else None,
+            # R45 (PROD 04/11/2026): dieu kien von hoa cua phien i+1 dung SO NAY (von hoa phien t-1) = engine2.mc_hieu_luc
+            mc_last=_f(MCE[i, j]),
             nbars_prev=int(I['nbars'][i, j]), nbars=int(I['nbars'][i, j]) + 1,
             base=base, blocked=bool(blocked), block_why=(why or None) if blocked else None,
             rmul=float(rmul), npat_yoy=_f(npg), pts_static=pts or {}, funda=pts is not None,

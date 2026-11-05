@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "git_sha": "79848a51c4640d964d58414c3a41500c0eecf21f",
+  "data_asof": "2026-11-04",
+  "prod_config_hash": "a9ad20d69c2f",
+  "generated": "2026-11-05T07:02:35Z",
+  "experiment_version": "audit-2026-09-23",
+  "status": "CURRENT",
+  "run": "R47 TH1 Vol truoc"
+ },
+ "rows": [
+  {
+   "name": "PROD (diem+Vol, hoa->ma)",
+   "metrics": {
+    "trades": 215,
+    "per_year": 27.5,
+    "total_return": 11.9076,
+    "cagr": 0.3867,
+    "maxdd": 0.1072,
+    "winrate": 0.5302,
+    "avg_win": 11.89,
+    "avg_loss": -2.95,
+    "rr": 4.03,
+    "pf": 4.9,
+    "expectancy": 4.92,
+    "sharpe": 2.22,
+    "final_nav": 12907594752
+   },
+   "deal_metrics": {
+    "deals": 215,
+    "winrate": 0.5302,
+    "avg_win": 11.89,
+    "avg_loss": -2.95,
+    "rr": 4.03,
+    "pf": 4.9,
+    "expectancy": 4.92
+   },
+   "unique_deals": 215,
+   "p2019_2022": {
+    "ret": 2.9833,
+    "maxdd": 0.0744,
+    "sharpe": 2.63,
+    "pf": 6.83
+   },
+   "p2023_2026": {
+    "ret": 2.2405,
+    "maxdd": 0.1072,
+    "sharpe": 1.9,
+    "pf": 4.51
+   },
+   "yearly": {
+    "2019": 0.0248,
+    "2020": 0.7937,
+    "2021": 1.268,
+    "2022": -0.0445,
+    "2023": 0.0274,
+    "2024": 0.3688,
+    "2025": 0.6694,
+    "2026": 0.3803
+   },
+   "concentration": {
+    "top1": 0.172,
+    "top3": 0.378,
+    "top5": 0.49,
+    "top6": 0.525,
+    "top10": 0.649,
+    "top20": 0.811
+   }
+  },
+  {
+   "name": "TH1 Vol truoc, chenh<=0,3x xet diem",
+   "metrics": {
+    "trades": 213,
+    "per_year": 27.2,
+    "total_return": 10.9189,
+    "cagr": 0.3726,
+    "maxdd": 0.1108,
+    "winrate": 0.5164,
+    "avg_win": 12.15,
+    "avg_loss": -2.92,
+    "rr": 4.16,
+    "pf": 4.65,
+    "expectancy": 4.86,
+    "sharpe": 2.17,
+    "final_nav": 11918864384
+   },
+   "deal_metrics": {
+    "deals": 213,
+    "winrate": 0.5164,
+    "avg_win": 12.15,
+    "avg_loss": -2.92,
+    "rr": 4.16,
+    "pf": 4.65,
+    "expectancy": 4.86
+   },
+   "unique_deals": 213,
+   "p2019_2022": {
+    "ret": 2.8063,
+    "maxdd": 0.075,
+    "sharpe": 2.55,
+    "pf": 5.88
+   },
+   "p2023_2026": {
+    "ret": 2.1314,
+    "maxdd": 0.1108,
+    "sharpe": 1.87,
+    "pf": 4.36
+   },
+   "yearly": {
+    "2019": 0.0248,
+    "2020": 0.7992,
+    "2021": 1.1614,
+    "2022": -0.0449,
+    "2023": 0.0242,
+    "2024": 0.3653,
+    "2025": 0.6624,
+    "2026": 0.347
+   },
+   "concentration": {
+    "top1": 0.176,
+    "top3": 0.363,
+    "top5": 0.482,
+    "top6": 0.519,
+    "top10": 0.645,
+    "top20": 0.81
+   }
+  },
+  {
+   "name": "TH1 Vol truoc, chenh<=0,5x xet diem",
+   "metrics": {
+    "trades": 213,
+    "per_year": 27.2,
+    "total_return": 10.9919,
+    "cagr": 0.3737,
+    "maxdd": 0.1109,
+    "winrate": 0.5164,
+    "avg_win": 12.15,
+    "avg_loss": -2.9,
+    "rr": 4.19,
+    "pf": 4.74,
+    "expectancy": 4.87,
+    "sharpe": 2.17,
+    "final_nav": 11991948288
+   },
+   "deal_metrics": {
+    "deals": 213,
+    "winrate": 0.5164,
+    "avg_win": 12.15,
+    "avg_loss": -2.9,
+    "rr": 4.19,
+    "pf": 4.74,
+    "expectancy": 4.87
+   },
+   "unique_deals": 213,
+   "p2019_2022": {
+    "ret": 2.8077,
+    "maxdd": 0.0746,
+    "sharpe": 2.55,
+    "pf": 5.9
+   },
+   "p2023_2026": {
+    "ret": 2.1494,
+    "maxdd": 0.1109,
+    "sharpe": 1.87,
+    "pf": 4.46
+   },
+   "yearly": {
+    "2019": 0.0248,
+    "2020": 0.7992,
+    "2021": 1.1614,
+    "2022": -0.0445,
+    "2023": 0.0242,
+    "2024": 0.3651,
+    "2025": 0.6724,
+    "2026": 0.3469
+   },
+   "concentration": {
+    "top1": 0.176,
+    "top3": 0.364,
+    "top5": 0.483,
+    "top6": 0.52,
+    "top10": 0.645,
+    "top20": 0.81
+   }
+  },
+  {
+   "name": "TH1 Vol truoc, chenh<=0,7x xet diem",
+   "metrics": {
+    "trades": 213,
+    "per_year": 27.2,
+    "total_return": 11.106,
+    "cagr": 0.3754,
+    "maxdd": 0.1108,
+    "winrate": 0.5211,
+    "avg_win": 12.06,
+    "avg_loss": -2.89,
+    "rr": 4.17,
+    "pf": 4.78,
+    "expectancy": 4.9,
+    "sharpe": 2.18,
+    "final_nav": 12105986048
+   },
+   "deal_metrics": {
+    "deals": 213,
+    "winrate": 0.5211,
+    "avg_win": 12.06,
+    "avg_loss": -2.89,
+    "rr": 4.17,
+    "pf": 4.78,
+    "expectancy": 4.9
+   },
+   "unique_deals": 213,
+   "p2019_2022": {
+    "ret": 2.8448,
+    "maxdd": 0.074,
+    "sharpe": 2.57,
+    "pf": 6.17
+   },
+   "p2023_2026": {
+    "ret": 2.1487,
+    "maxdd": 0.1108,
+    "sharpe": 1.87,
+    "pf": 4.46
+   },
+   "yearly": {
+    "2019": 0.0248,
+    "2020": 0.7992,
+    "2021": 1.1815,
+    "2022": -0.0441,
+    "2023": 0.0242,
+    "2024": 0.3646,
+    "2025": 0.6724,
+    "2026": 0.3471
+   },
+   "concentration": {
+    "top1": 0.176,
+    "top3": 0.365,
+    "top5": 0.482,
+    "top6": 0.518,
+    "top10": 0.644,
+    "top20": 0.809
+   }
+  },
+  {
+   "name": "TH1 chi Vol (nguong 0)",
+   "metrics": {
+    "trades": 214,
+    "per_year": 27.4,
+    "total_return": 11.3431,
+    "cagr": 0.3788,
+    "maxdd": 0.1108,
+    "winrate": 0.5374,
+    "avg_win": 11.6,
+    "avg_loss": -2.9,
+    "rr": 4.0,
+    "pf": 4.71,
+    "expectancy": 4.89,
+    "sharpe": 2.19,
+    "final_nav": 12343100416
+   },
+   "deal_metrics": {
+    "deals": 214,
+    "winrate": 0.5374,
+    "avg_win": 11.6,
+    "avg_loss": -2.9,
+    "rr": 4.0,
+    "pf": 4.71,
+    "expectancy": 4.89
+   },
+   "unique_deals": 214,
+   "p2019_2022": {
+    "ret": 3.0036,
+    "maxdd": 0.0751,
+    "sharpe": 2.66,
+    "pf": 6.82
+   },
+   "p2023_2026": {
+    "ret": 2.083,
+    "maxdd": 0.1108,
+    "sharpe": 1.84,
+    "pf": 4.28
+   },
+   "yearly": {
+    "2019": 0.0248,
+    "2020": 0.7992,
+    "2021": 1.2736,
+    "2022": -0.0449,
+    "2023": 0.0274,
+    "2024": 0.3693,
+    "2025": 0.6293,
+    "2026": 0.3451
+   },
+   "concentration": {
+    "top1": 0.18,
+    "top3": 0.368,
+    "top5": 0.485,
+    "top6": 0.522,
+    "top10": 0.647,
+    "top20": 0.797
+   }
+  }
+ ]
+}
