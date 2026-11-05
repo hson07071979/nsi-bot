@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-04",
- "luc": "2026-11-04T13:44+07:00",
+ "ngay": "2026-11-05",
+ "luc": "2026-11-05T14:09+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -9,7 +9,7 @@
  "loi_model": {},
  "loai": {
   "ls_huy_dong_vn": "thiếu",
-  "ls_cho_vay_vn": "số mới lấy (2026-10-24) cũ hơn số đang có (2026-10-26)",
+  "ls_cho_vay_vn": "thiếu",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
@@ -23,18 +23,19 @@
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Lãi vay bình quân gần 11%/năm trong tháng 10/2026. — tin: \"[Video] Lãi suất tiết kiệm giảm, lãi vay bình quân gần 11%/năm - Báo Nhân Dân điện tử\"",
-   "nguon": "Báo Nhân Dân điện tử 2026-10-26 (tin RSS)"
+   "nguon": "Báo Nhân Dân điện tử 2026-10-26 (tin RSS)",
+   "loi": "2026-11-05: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 4.8,
-   "ky": "03/11/2026",
-   "ngay": "2026-11-03",
+   "gia_tri": 3.7,
+   "ky": "04/11/2026",
+   "ngay": "2026-11-04",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất qua đêm phiên 3/11 neo ở mức 4,8%. — tin: \"Phiên 3/11: Ngân hàng Nhà nước hút ròng 7.800 tỷ đồng, lãi suất qua đêm neo 4,8% - nguoiquansat.vn\"",
-   "nguon": "nguoiquansat.vn 2026-11-03 (tin RSS)"
+   "ly_do": "Phiên 4/11, lãi suất qua đêm neo mức 3,7% khi NHNN hút ròng 7.143 tỷ đồng. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
+   "nguon": "nguoiquansat.vn 2026-11-04 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -44,19 +45,19 @@
    "ngay": "2026-10-06",
    "xu_huong": "giam",
    "xu_huong_tu": "model",
-   "ly_do": "Tăng trưởng tín dụng của nền kinh tế tính đến 28/09/2026 đạt 10,89% so với cuối năm trước, thấp hơn mức 13,37% của cùng kỳ năm trước.",
+   "ly_do": "Tăng trưởng tín dụng tính đến 28/9/2026 đạt 10,89% so với cuối năm trước, thấp hơn mức tăng 13,37% của cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
    "gia_tri": 74.1,
-   "ky": "10 tháng/2026",
-   "ngay": "2026-11-03",
-   "xu_huong": "giam",
+   "ky": "10 tháng năm 2026",
+   "ngay": "2026-11-04",
+   "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Giải ngân vốn đầu tư công đạt 74,1% kế hoạch sau 10 tháng. — tin: \"Giải ngân vốn đầu tư công đạt 74,1% kế hoạch sau 10 tháng - Thời báo Tài chính Việt Nam\"",
-   "nguon": "Thời báo Tài chính Việt Nam 2026-11-03 (tin RSS)"
+   "ly_do": "10 tháng năm 2026, giải ngân vốn đầu tư công đạt 74,1% kế hoạch. — tin: \"10 tháng năm 2026, giải ngân vốn đầu tư công đạt 74,1% kế hoạch - Báo Đấu thầu\"",
+   "nguon": "Báo Đấu thầu 2026-11-04 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -66,7 +67,7 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "CPI tháng 09/2026 tăng 5,08% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng 9/2026 tăng 5,08% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -95,11 +96,11 @@
    "ten": "PMI sản xuất VN",
    "dv": "điểm",
    "gia_tri": 52.3,
-   "ky": "10/2026",
+   "ky": "tháng 10/2026",
    "ngay": "2026-11-03",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 10/2026 đạt 52,3 điểm. — tin: \"PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí - Thuonghieucongluan.com.vn\"",
+   "ly_do": "PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí. — tin: \"PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí - Thuonghieucongluan.com.vn\"",
    "nguon": "Thuonghieucongluan.com.vn 2026-11-03 (tin RSS)"
   },
   "fdi_vn": {
@@ -121,7 +122,7 @@
    "ngay": "2026-10-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "GDP quý III/2026 tăng 9,95% so với cùng kỳ năm trước, cao hơn mức tăng của quý I và quý II.",
+   "ly_do": "GDP quý III/2026 tăng 9,95% so với cùng kỳ năm trước, cao hơn mức tăng 8,81% của quý II.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội quý III và 9 tháng năm 2026"
   },
   "von_ngoai_vn": {
@@ -134,7 +135,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Khối ngoại bán ròng hơn 500 tỷ đồng trong tháng 11. — tin: \"Khối ngoại bán ròng hơn 500 tỷ đồng, tâm điểm nhóm cổ phiếu ngân hàng - Thời báo Tài chính Việt Nam\"",
    "nguon": "Thời báo Tài chính Việt Nam 2026-11-02 (tin RSS)",
-   "loi": "2026-11-04: thiếu — giữ số cũ"
+   "loi": "2026-11-05: thiếu — giữ số cũ"
   }
  }
 }

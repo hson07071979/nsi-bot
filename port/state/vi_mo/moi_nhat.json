@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-04",
- "luc": "2026-11-04T13:44+07:00",
+ "ngay": "2026-11-05",
+ "luc": "2026-11-05T14:09+07:00",
  "so_bien": 31,
  "lay_duoc": 31,
  "bien": {
@@ -8,33 +8,33 @@
    "ten": "Lợi suất trái phiếu Mỹ 10 năm",
    "dv": "%",
    "kieu": "ngay",
-   "gia_tri": 4.91,
-   "ngay_so": "2026-11-02",
+   "gia_tri": 4.95,
+   "ngay_so": "2026-11-03",
    "nguon": "fred:DGS10",
-   "thay_doi": -0.37,
+   "thay_doi": -0.36,
    "do": "diem",
    "cua_so": 20,
-   "z": -1.57,
+   "z": -1.49,
    "xu_huong": "giam",
-   "thay_doi_5": -0.09,
+   "thay_doi_5": -0.04,
    "doi_chieu": {
     "nguon": "yahoo:^TNX",
-    "ngay_so": "2026-11-03",
-    "gia_tri": 4.952,
-    "lech_pct": -0.85
+    "ngay_so": "2026-11-04",
+    "gia_tri": 4.894,
+    "lech_pct": 1.14
    }
   },
   "us2y": {
    "ten": "Lợi suất trái phiếu Mỹ 2 năm",
    "dv": "%",
    "kieu": "ngay",
-   "gia_tri": 4.59,
-   "ngay_so": "2026-11-02",
+   "gia_tri": 4.61,
+   "ngay_so": "2026-11-03",
    "nguon": "fred:DGS2",
-   "thay_doi": -0.24,
+   "thay_doi": -0.23,
    "do": "diem",
    "cua_so": 20,
-   "z": -0.94,
+   "z": -0.91,
    "xu_huong": "giam",
    "thay_doi_5": -0.09
   },
@@ -43,7 +43,7 @@
    "dv": "%",
    "kieu": "ngay",
    "gia_tri": 3.88,
-   "ngay_so": "2026-11-02",
+   "ngay_so": "2026-11-03",
    "nguon": "fred:DFF",
    "thay_doi": 0.0,
    "do": "diem",
@@ -56,15 +56,15 @@
    "ten": "Chỉ số đô la Mỹ (DXY)",
    "dv": "điểm",
    "kieu": "ngay",
-   "gia_tri": 101.87,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 101.51,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:DX-Y.NYB",
-   "thay_doi": 0.039,
+   "thay_doi": -0.714,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.02,
+   "z": -0.4,
    "xu_huong": "ngang",
-   "thay_doi_5": -0.44
+   "thay_doi_5": -0.665
   },
   "usd_rong": {
    "ten": "Đô la Mỹ so với rổ rộng (Fed)",
@@ -84,15 +84,15 @@
    "ten": "Tỷ giá USD/VND",
    "dv": "đồng",
    "kieu": "ngay",
-   "gia_tri": 25750.0,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 25761.0,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:VND=X",
-   "thay_doi": -0.927,
+   "thay_doi": -0.877,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.84,
+   "z": -0.78,
    "xu_huong": "giam",
-   "thay_doi_5": -0.352
+   "thay_doi_5": -0.275
   },
   "usdcny": {
    "ten": "Tỷ giá USD/CNY",
@@ -109,236 +109,236 @@
    "thay_doi_5": -0.246,
    "doi_chieu": {
     "nguon": "yahoo:CNY=X",
-    "ngay_so": "2026-11-03",
-    "gia_tri": 6.648,
-    "lech_pct": 0.09
+    "ngay_so": "2026-11-04",
+    "gia_tri": 6.6701,
+    "lech_pct": -0.24
    }
   },
   "vix": {
    "ten": "Chỉ số sợ hãi VIX",
    "dv": "điểm",
    "kieu": "ngay",
-   "gia_tri": 21.15,
-   "ngay_so": "2026-11-02",
+   "gia_tri": 20.83,
+   "ngay_so": "2026-11-03",
    "nguon": "fred:VIXCLS",
-   "thay_doi": 5.63,
+   "thay_doi": 5.82,
    "do": "diem",
    "cua_so": 20,
-   "z": 0.64,
+   "z": 0.69,
    "xu_huong": "tang",
-   "thay_doi_5": 2.76,
+   "thay_doi_5": 3.31,
    "doi_chieu": {
     "nguon": "yahoo:^VIX",
-    "ngay_so": "2026-11-03",
-    "gia_tri": 20.83,
-    "lech_pct": 1.54
+    "ngay_so": "2026-11-04",
+    "gia_tri": 16.61,
+    "lech_pct": 25.41
    }
   },
   "spx": {
    "ten": "S&P 500",
    "dv": "điểm",
    "kieu": "ngay",
-   "gia_tri": 7541.4,
-   "ngay_so": "2026-11-02",
+   "gia_tri": 7568.92,
+   "ngay_so": "2026-11-03",
    "nguon": "fred:SP500",
-   "thay_doi": -2.991,
+   "thay_doi": -3.197,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.73,
+   "z": -0.82,
    "xu_huong": "giam",
-   "thay_doi_5": -1.763,
+   "thay_doi_5": -1.99,
    "doi_chieu": {
     "nguon": "yahoo:^GSPC",
-    "ngay_so": "2026-11-03",
-    "gia_tri": 7568.9199,
-    "lech_pct": -0.36
+    "ngay_so": "2026-11-04",
+    "gia_tri": 7688.6201,
+    "lech_pct": -1.56
    }
   },
   "brent": {
    "ten": "Dầu Brent",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 103.6,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 94.62,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:BZ=F",
-   "thay_doi": 3.003,
+   "thay_doi": -5.569,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.29,
-   "xu_huong": "ngang",
-   "thay_doi_5": -9.027,
+   "z": -0.53,
+   "xu_huong": "giam",
+   "thay_doi_5": -17.95,
    "doi_chieu": {
     "nguon": "fred:DCOILBRENTEU",
-    "ngay_so": "2026-10-27",
-    "gia_tri": 123.1,
-    "lech_pct": -15.84
+    "ngay_so": "2026-11-03",
+    "gia_tri": 107.03,
+    "lech_pct": -11.59
    }
   },
   "wti": {
    "ten": "Dầu WTI",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 96.09,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 88.12,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:CL=F",
-   "thay_doi": 7.435,
+   "thay_doi": -0.181,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.67,
-   "xu_huong": "tang",
-   "thay_doi_5": -3.814,
+   "z": -0.02,
+   "xu_huong": "ngang",
+   "thay_doi_5": -14.263,
    "doi_chieu": {
     "nguon": "fred:DCOILWTICO",
-    "ngay_so": "2026-10-27",
-    "gia_tri": 103.37,
-    "lech_pct": -7.04
+    "ngay_so": "2026-11-03",
+    "gia_tri": 99.64,
+    "lech_pct": -11.56
    }
   },
   "khi_hh": {
    "ten": "Khí tự nhiên Henry Hub",
    "dv": "USD/MMBtu",
    "kieu": "ngay",
-   "gia_tri": 2.895,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 2.959,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:NG=F",
-   "thay_doi": -7.033,
+   "thay_doi": -7.618,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.44,
+   "z": -0.41,
    "xu_huong": "ngang",
-   "thay_doi_5": 7.341,
+   "thay_doi_5": 5.041,
    "doi_chieu": {
     "nguon": "fred:DHHNGSP",
-    "ngay_so": "2026-10-27",
-    "gia_tri": 2.76,
-    "lech_pct": 4.89
+    "ngay_so": "2026-11-03",
+    "gia_tri": 2.63,
+    "lech_pct": 12.51
    }
   },
   "vang": {
    "ten": "Vàng thế giới",
    "dv": "USD/oz",
    "kieu": "ngay",
-   "gia_tri": 3940.3999,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 4073.0,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:GC=F",
-   "thay_doi": -5.892,
+   "thay_doi": -1.635,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.27,
-   "xu_huong": "giam",
-   "thay_doi_5": -3.294
+   "z": -0.36,
+   "xu_huong": "ngang",
+   "thay_doi_5": 0.528
   },
   "dong": {
    "ten": "Đồng (COMEX)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 6.3785,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 6.403,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:HG=F",
-   "thay_doi": -3.275,
+   "thay_doi": -2.933,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.53,
-   "xu_huong": "giam",
-   "thay_doi_5": -3.677
+   "z": -0.45,
+   "xu_huong": "ngang",
+   "thay_doi_5": -3.591
   },
   "hrc_my": {
    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 1360.0,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 1355.0,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:HRC=F",
-   "thay_doi": 6.583,
+   "thay_doi": 6.275,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.62,
+   "z": 0.57,
    "xu_huong": "tang",
-   "thay_doi_5": 5.263
+   "thay_doi_5": 0.818
   },
   "quang_sat_ngay": {
    "ten": "Quặng sắt (SGX)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 91.03,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 91.95,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:TIO=F",
-   "thay_doi": -0.165,
+   "thay_doi": 0.9,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.02,
+   "z": 0.11,
    "xu_huong": "ngang",
-   "thay_doi_5": 0.364
+   "thay_doi_5": 1.378
   },
   "duong": {
    "ten": "Đường thô",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 18.33,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 18.47,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:SB=F",
-   "thay_doi": -11.96,
+   "thay_doi": -11.33,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.57,
+   "z": -1.51,
    "xu_huong": "giam",
-   "thay_doi_5": -4.531
+   "thay_doi_5": -4.498
   },
   "bong": {
    "ten": "Bông",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 77.04,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 78.11,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:CT=F",
-   "thay_doi": -0.568,
+   "thay_doi": 2.372,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.07,
+   "z": 0.3,
    "xu_huong": "ngang",
-   "thay_doi_5": -1.307
+   "thay_doi_5": -0.051
   },
   "ngo": {
    "ten": "Ngô (CBOT)",
    "dv": "US cent/giạ",
    "kieu": "ngay",
-   "gia_tri": 442.5,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 444.25,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:ZC=F",
-   "thay_doi": -12.894,
+   "thay_doi": -11.504,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.89,
+   "z": -1.67,
    "xu_huong": "giam",
-   "thay_doi_5": -1.393
+   "thay_doi_5": -1.66
   },
   "kho_dau": {
    "ten": "Khô đậu tương (CBOT)",
    "dv": "USD/short ton",
    "kieu": "ngay",
-   "gia_tri": 318.0,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 318.6,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:ZM=F",
-   "thay_doi": -10.017,
+   "thay_doi": -12.927,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.4,
+   "z": -1.73,
    "xu_huong": "giam",
-   "thay_doi_5": -4.961
+   "thay_doi_5": -5.094
   },
   "sua_bot": {
    "ten": "Sữa bột gầy (CME)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 200.5,
-   "ngay_so": "2026-11-03",
+   "gia_tri": 207.75,
+   "ngay_so": "2026-11-04",
    "nguon": "yahoo:GNF=F",
-   "thay_doi": -0.125,
+   "thay_doi": 3.487,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.02,
-   "xu_huong": "ngang",
-   "thay_doi_5": 0.25
+   "z": 0.56,
+   "xu_huong": "tang",
+   "thay_doi_5": 3.875
   },
   "quang_sat": {
    "ten": "Quặng sắt (IMF, tháng)",
@@ -482,24 +482,34 @@
   }
  },
  "lech_nguon": {
+  "vix": {
+   "nguon": "yahoo:^VIX",
+   "ngay_so": "2026-11-04",
+   "gia_tri": 16.61,
+   "lech_pct": 25.41
+  },
   "brent": {
    "nguon": "fred:DCOILBRENTEU",
-   "ngay_so": "2026-10-27",
-   "gia_tri": 123.1,
-   "lech_pct": -15.84
+   "ngay_so": "2026-11-03",
+   "gia_tri": 107.03,
+   "lech_pct": -11.59
   },
   "wti": {
    "nguon": "fred:DCOILWTICO",
-   "ngay_so": "2026-10-27",
-   "gia_tri": 103.37,
-   "lech_pct": -7.04
+   "ngay_so": "2026-11-03",
+   "gia_tri": 99.64,
+   "lech_pct": -11.56
   },
   "khi_hh": {
    "nguon": "fred:DHHNGSP",
-   "ngay_so": "2026-10-27",
-   "gia_tri": 2.76,
-   "lech_pct": 4.89
+   "ngay_so": "2026-11-03",
+   "gia_tri": 2.63,
+   "lech_pct": 12.51
   }
  },
- "loi_nguon": []
+ "loi_nguon": [
+  "https://stooq.com/q/d/l/ {'s': 'dx.f', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=dx.f&i=d (Caused by ConnectTim",
+  "https://stooq.com/q/d/l/ {'s': 'usdvnd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=usdvnd&i=d (Caused by ConnectT",
+  "https://stooq.com/q/d/l/ {'s': 'xauusd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=xauusd&i=d (Caused by ConnectT"
+ ]
 }
