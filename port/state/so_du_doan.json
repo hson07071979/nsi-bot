@@ -2863,5 +2863,57 @@
    "br50": 0.375,
    "vni": 1733.02
   }
+ },
+ {
+  "id": "FPT-daily-2026-11-05",
+  "ngay": "2026-11-05",
+  "ma": "FPT",
+  "nguon": "daily",
+  "chieu": -1,
+  "gia0": 52.9,
+  "vni0": 1740.73,
+  "dac_trung": {
+   "gia": 52.9,
+   "pe": 10.72,
+   "pb": 2.69,
+   "pe_rel": 0.5,
+   "pb_rel": 0.47,
+   "roe": 26.5,
+   "ny": 13.7,
+   "ry": -17.1,
+   "rs": 9.0,
+   "diem": 25.6,
+   "diem_cb": 15,
+   "nganh": "Công nghệ Thông tin",
+   "den": "CAM",
+   "br50": 0.386,
+   "vni": 1740.73
+  }
+ },
+ {
+  "id": "VCB-daily-2026-11-05",
+  "ngay": "2026-11-05",
+  "ma": "VCB",
+  "nguon": "daily",
+  "chieu": -1,
+  "gia0": 54.2,
+  "vni0": 1740.73,
+  "dac_trung": {
+   "gia": 54.2,
+   "pe": 11.3,
+   "pb": 1.89,
+   "pe_rel": 0.75,
+   "pb_rel": 0.7,
+   "roe": 17.9,
+   "ny": 64.7,
+   "ry": 47.6,
+   "rs": 53.9,
+   "diem": 61.4,
+   "diem_cb": 45,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.386,
+   "vni": 1740.73
+  }
  }
 ]
