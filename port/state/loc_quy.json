@@ -71,7 +71,7 @@
   "PVS": "Q3/26",
   "PVT": "Q3/26",
   "REE": "Q2/26",
-  "SAB": "Q2/26",
+  "SAB": "Q3/26",
   "SBT": "Q3/26",
   "SHB": "Q3/26",
   "SHS": "Q3/26",
@@ -111,7 +111,8 @@
   "DHC": "Q3/26",
   "VVS": "Q3/26",
   "KOS": "Q3/26",
-  "DPG": "Q3/26"
+  "DPG": "Q3/26",
+  "BSI": "Q3/26"
  },
  "top": [
   "MSN",
@@ -120,12 +121,15 @@
   "MWG",
   "BSR",
   "DGW",
-  "DHC",
   "HPG",
   "ANV",
-  "FPT"
+  "FPT",
+  "GVR"
  ],
  "mua": "Q3/26",
  "khoi_tao": "2026-10-22",
- "lan_cuoi": null
+ "lan_cuoi": {
+  "tieu_de": "Lọc quý Q3/26: 1 mã mới lọt top 10",
+  "noi_dung": "#10 GVR — 34/40 · P/E bằng 0.575× mức thường thấy · LN 4 quý 34.5% · ROE 14.1% · đã có luận điểm · ⚠ lãi bất thường\nRời top: DHC\n102/110 mã TOP110 đã có số Q3/26. Mở /port → Lọc quý. Mã lọt lọc chưa vào port — cần pitch + debate lúc review."
+ }
 }

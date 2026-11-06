@@ -2806,5 +2806,31 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "BSI",
+  "quy": "Q3/26",
+  "ngay": "2026-11-06",
+  "gia0": 29100.0,
+  "diem": 14,
+  "rel": 0.631,
+  "np4": -3.6,
+  "roe": 8.3,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "SAB",
+  "quy": "Q3/26",
+  "ngay": "2026-11-06",
+  "gia0": 42600.0,
+  "diem": 30,
+  "rel": 0.78,
+  "np4": 7.4,
+  "roe": 22.2,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
