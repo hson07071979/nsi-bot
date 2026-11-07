@@ -40,14 +40,16 @@ def pc(x):
     return None if x is None else round(x * 100, 1)
 
 
-def build(asof=None):
-    fu = parse_funda('data/funda_raw2.json')
+def build(asof=None, luong='bot', path='data/funda_raw2.json'):
+    """luong='bot' (trang web, mac dinh) | 'co_ban' (Loc port + Ho so DN: dung quy moi
+    tu phien sau ngay cong bo, khong cho san 45 ngay — anh Son chot 07/11/2026)."""
+    fu = parse_funda(path, luong=luong)
     if asof is None:
         d = json.load(open('data/site_data2.json', encoding='utf-8'))
         asof = dt.date.fromisoformat(d['asof'])
 
     try:
-        tuoi = json.load(open('data/funda_age.json', encoding='utf-8'))
+        tuoi = json.load(open(os.path.join(os.path.dirname(path) or '.', 'funda_age.json'), encoding='utf-8'))
     except Exception:
         tuoi = {}
 

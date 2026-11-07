@@ -75,8 +75,9 @@ def _port_gia():
 
 
 def _funda_rows(D: dict):
-    """BCTC theo quý có ngày được dùng (avail). Có funda_raw2.json thì đọc đúng cách của bot (prep.parse_funda,
-    không nhìn trước); không có thì lấy 12 quý của trang web, coi như đã công bố (chỉ dùng cho nhận định hôm nay)."""
+    """BCTC theo quý có ngày được dùng (avail). Có funda_raw2.json thì đọc qua prep.parse_funda LUỒNG CƠ BẢN
+    (anh Sơn 07/11/2026: quý mới dùng từ phiên sau ngày công bố, không chờ sàn 45 ngày của bot; vẫn không nhìn
+    trước); không có thì lấy 12 quý của trang web, coi như đã công bố (chỉ dùng cho nhận định hôm nay)."""
     f = Path(os.environ.get('FUNDA_RAW') or REPO / 'data' / 'funda_raw2.json')
     if f.exists():
         import sys
@@ -85,7 +86,8 @@ def _funda_rows(D: dict):
         try:
             os.chdir(REPO)
             import prep
-            return prep.parse_funda(str(f)), json.loads(f.read_text(encoding='utf-8')), 'funda_raw2.json'
+            return (prep.parse_funda(str(f), luong='co_ban'), json.loads(f.read_text(encoding='utf-8')),
+                    'funda_raw2.json (luồng cơ bản: dùng từ phiên sau ngày công bố)')
         finally:
             os.chdir(cwd)
     out = {}

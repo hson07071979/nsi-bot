@@ -39,19 +39,19 @@ KHOP_NGAY = 3
 SAN_NGAY = 45
 _ngay_cache = {}
 
-# ---- MO SOM 1 LAN (anh Son yeu cau 07/11/2026): Q3/2026 dung tu phien 06/11 ----
-# KHONG doi luat: moi quy khac van san 45 ngay. Rieng quy trong MO_SOM duoc dung
-# tu ngay "tu" (thay vi 14/11) neu da cong bo truoc do. Vi ngay dung >= 06/11
-# (phien cuoi da cao) nen lich su backtest TRUOC 06/11 giu nguyen tung con so. Tat: MO_SOM = None.
-# Can cu: R36b (07/11) — ban san 10 ngay thua chu yeu do 1 lenh (VIX 02/07/2025
-# ket tien), khong phai do so som lam tin hieu te di. Luat lau dai: cho R36c.
-MO_SOM = dict(quy=(2026, 3), tu=dt.date(2026, 11, 6))
+# ---- HAI LUONG (anh Son chot 07/11/2026) ----
+#   'bot'    = bo may tin hieu (backtest, chuong, trang web, watchlist): quy moi dung tu
+#              het quy + SAN_NGAY (45 ngay) nhu cu — KHONG doi.
+#   'co_ban' = Loc port + Ho so DN (+ Bo tam soat khi build): dung ngay PHIEN SAU ngay
+#              BCTC duoc dang lan dau, de review / viet lai luan diem som. Van khong nhin
+#              truoc (ngay cong bo that), van cho du 3 phan (cho_du_phan).
+LUONG = ('bot', 'co_ban')
 
-def _mo_som(y, q, nd, avail):
-    """Ngay dung sau khi ap MO_SOM. nd = ngay cong bo (date) hoac None."""
-    if not MO_SOM or (y, q) != MO_SOM['quy'] or nd is None: return avail
+def _ngay_dung(y, q, nd, avail, luong):
+    """Ngay dung theo luong. nd = ngay cong bo lan dau (date) hoac None."""
+    if luong != 'co_ban' or nd is None: return avail
     if nd <= qend(y, q): return avail          # ngay cong bo vo ly -> giu san cu
-    return min(avail, max(nd + dt.timedelta(days=1), MO_SOM['tu']))
+    return min(avail, nd + dt.timedelta(days=1))
 
 def _ngay_file():
     if NGAY_FILE not in _ngay_cache:
@@ -77,7 +77,8 @@ def ngay_dau(ung_vien, y, q):
     if len(ds) == 1: return ds[0][0], ds[0][1]
     return ds[-1][0], 'lech:' + ds[-1][1]
 
-def parse_funda(path='data/funda_raw.json'):
+def parse_funda(path='data/funda_raw.json', luong='bot'):
+    assert luong in LUONG, luong
     raw=json.load(open(path))
     out={}
     for s,d in raw.items():
@@ -136,7 +137,7 @@ def parse_funda(path='data/funda_raw.json'):
                     v=dict(v); v['y']=y; v['q']=q
                     # phien SAU ngay dang, khong som hon het quy + SAN_NGAY
                     v['avail'] = max(nd + dt.timedelta(days=1), qend(y,q) + dt.timedelta(days=SAN_NGAY))
-                    v['avail'] = _mo_som(y, q, nd, v['avail'])
+                    v['avail'] = _ngay_dung(y, q, nd, v['avail'], luong)
                     v['nguon_ngay'] = ng
                     v['phan']=sorted(phan.get((y,q),()))
                     v['pub_is'] = nd.isoformat()
@@ -153,7 +154,7 @@ def parse_funda(path='data/funda_raw.json'):
             # backtest dep len. Day ngay dung ve moc som nhat co the tin duoc.
             som_nhat = qend(y,q)+dt.timedelta(days=45)
             if avail < som_nhat: avail = som_nhat
-            if pd_: avail = _mo_som(y, q, dt.date(*map(int,pd_.split('-'))), avail)
+            if pd_: avail = _ngay_dung(y, q, dt.date(*map(int,pd_.split('-'))), avail, luong)
             v=dict(v); v['y']=y; v['q']=q; v['avail']=avail
             v['phan']=sorted(phan.get((y,q),()))
             if pub_is.get((y,q)): v['pub_is']=pub_is[(y,q)]

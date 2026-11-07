@@ -45,16 +45,7 @@ def test_du_phan_khong_doi():
     rows = _parse({'X': _ma(*[_quy(*q) for q in LICH], _quy(2026, 3, '2026-10-24'))})['X']
     m = rows[-1]
     assert (m['y'], m['q']) == (2026, 3) and 'thieu_phan' not in m
-    import prep
-    # MO_SOM (07/11/2026): rieng Q3/2026 dung tu 06/11; tat cong tac -> san 45 ngay 14/11
-    assert m['avail'] == (dt.date(2026, 11, 6) if prep.MO_SOM else dt.date(2026, 11, 14)), m['avail']
-    cu = prep.MO_SOM
-    try:
-        prep.MO_SOM = None
-        m2 = _parse({'X': _ma(*[_quy(*q) for q in LICH], _quy(2026, 3, '2026-10-24'))})['X'][-1]
-        assert m2['avail'] == dt.date(2026, 11, 14), m2['avail']   # san 45 ngay hien hanh van giu
-    finally:
-        prep.MO_SOM = cu
+    assert m['avail'] == dt.date(2026, 11, 14)          # san 45 ngay hien hanh van giu
 
 
 @test

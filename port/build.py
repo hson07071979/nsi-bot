@@ -399,10 +399,37 @@ def kiem_tra_luan(t: dict) -> list[str]:
     return thieu
 
 
+def _funda_co_ban(D: dict) -> None:
+    """HAI LUỒNG (anh Sơn chốt 07/11/2026): trang web giữ chuỗi 12 quý theo luồng bot (sàn 45 ngày). Lọc port +
+    Hồ sơ DN thay bằng chuỗi LUỒNG CƠ BẢN — quý mới dùng từ phiên sau ngày công bố — để review và viết lại luận
+    điểm ngay khi có BCTC. Không có data/funda_raw2.json (cache trượt) thì giữ chuỗi của trang, không hỏng."""
+    f = ROOT.parent / 'data' / 'funda_raw2.json'
+    if not f.exists() or not D.get('asof'):
+        print('luồng cơ bản: không có funda_raw2.json — dùng chuỗi 12 quý của trang (sàn 45 ngày)')
+        return
+    sys.path.insert(0, str(ROOT.parent))
+    cwd = os.getcwd()
+    try:
+        os.chdir(ROOT.parent)
+        import funda_series
+        moi = funda_series.build(asof=date.fromisoformat(str(D['asof'])[:10]), luong='co_ban', path=str(f))
+    except Exception as e:  # noqa: BLE001
+        print(f'luồng cơ bản: lỗi {e!r} — dùng chuỗi 12 quý của trang')
+        return
+    finally:
+        os.chdir(cwd)
+    cu = D.get('funda') or {}
+    doi = [s for s in moi if (moi[s].get('q') or [None])[-1] != ((cu.get(s) or {}).get('q') or [None])[-1]]
+    D['funda'] = {**cu, **moi}
+    D['funda_luong'] = 'co_ban'
+    print(f'luồng cơ bản: {len(moi)} mã, {len(doi)} mã có quý mới hơn trang web (vd {doi[:8]})')
+
+
 def build(now: datetime | None = None) -> dict:
     now = now or datetime.now(VN)
     D = load_site()
     asof = D.get('asof')
+    _funda_co_ban(D)
     luan = load_luan()
     reps = tin_reports(now.date())          # gồm cả bản tin sáng nay (có thể mới hơn asof trang web)
     daily = tin_json('out/daily/latest.json', {})
