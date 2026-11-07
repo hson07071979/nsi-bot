@@ -40,7 +40,7 @@ from produce2 import PROD as _PROD
 # max_pos_n, nen chuong bao tinh co vi the bang cau hinh mac dinh (max_pos 20%)
 # trong khi bo may that chay 50%. Dung bao gio go lai bang tay nua.
 # `top_n` phai lay tu PROD, khong duoc go tay — xem ghi chu o dong build_topn ben duoi.
-_CO = {k: _PROD[k] for k in ('base_size', 'max_pos', 'max_total', 'max_pos_n', 'size_map', 'top_n')}
+_CO = {k: _PROD.get(k) for k in ('base_size', 'max_pos', 'max_total', 'max_pos_n', 'size_map', 'top_n', 'nth_mul')}
 
 # LECH CU DA SUA 21/09/2026: dong nay tung de base_range=0.20 trong khi bo may
 # chay 0.18 — lop chuong NOI HON lop backtest, dung cai bay so kien truc ghi ba

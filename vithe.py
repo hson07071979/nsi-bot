@@ -71,7 +71,8 @@ def co_vi_the(light, rmul=1.0, base_rng=None, cfg=None,
     """
     C = dict(base_size=0.42, max_pos=0.50, max_total=1.0, max_pos_n=12,
              min_size=0.02, max_sector=MAX_SECTOR,
-             size_map={'XANH': 1.0, 'VANG': 0.6, 'CAM': 0.35, 'DO': 0.2})
+             size_map={'XANH': 1.0, 'VANG': 0.6, 'CAM': 0.35, 'DO': 0.2},
+             nth_mul=None)
     C.update({k: v for k, v in (cfg or {}).items() if k in C})
 
     smul = float(C['size_map'].get(light, 0.0))
@@ -105,8 +106,19 @@ def co_vi_the(light, rmul=1.0, base_rng=None, cfg=None,
     elif base_rng is not None:
         vs.append('Nền giá %s (trên 10%%) nên không được thưởng ×1,2.' % _pc(base_rng))
 
+    # LENH THU 3 x0,5 (PROD tu phien 10/11/2026, anh Son chot 08/11): dang cam >= nth_mul[0] ma -> x nth_mul[1].
+    # Trang / chuong mo ta PHIEN KE TIEP (>= 10/11) nen khong can xet ngay hieu luc (nth_tu) o day.
+    ten_nen = 'cỡ nền'
+    _nm = C.get('nth_mul')
+    if _nm and (so_ma_dang_cam or 0) >= int(_nm[0]):
+        co_nen *= float(_nm[1])
+        ten_nen = 'lệnh thứ %d ×%s' % (int(_nm[0]) + 1, str(float(_nm[1])).replace('.', ','))
+        vs.append('Đang cầm %d mã (từ %d mã trở lên) nên lệnh mới ×%s → %s.'
+                  % (so_ma_dang_cam, int(_nm[0]), str(float(_nm[1])).replace('.', ','), _pc(co_nen)))
+
     # --- nam cai tran, lay cai thap nhat ---
-    ung_vien = [('cỡ nền', co_nen, 'cỡ nền sau khi nhân đèn và rủi ro'),
+    ung_vien = [(ten_nen, co_nen, 'cỡ nền sau khi nhân đèn và rủi ro' if ten_nen == 'cỡ nền'
+                 else 'đang cầm từ %d mã trở lên' % int(_nm[0])),
                 ('trần mỗi mã', C['max_pos'],
                  'không mã nào được vượt %s NAV' % _pc(C['max_pos']))]
     if tong_dang_cam is not None:
@@ -138,7 +150,7 @@ def co_vi_the(light, rmul=1.0, base_rng=None, cfg=None,
                   % (ten, _pc(pct), _pc(C['min_size'])))
         vao, pct = False, 0.0
     else:
-        chat = [t for t in ung_vien if t[0] != 'cỡ nền' and abs(t[1] - pct) < 1e-12]
+        chat = [t for t in ung_vien if t[0] != ten_nen and abs(t[1] - pct) < 1e-12]
         if ten == 'cỡ nền':
             vs.append('→ Vào %s NAV. Không chạm trần nào.' % _pc(pct))
         else:

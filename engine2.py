@@ -757,13 +757,18 @@ def _run_core(cfg=None, log=True):
                 else:                                   # ban CU, giu lai de chay A/B
                     tot=sum(AC[i,q.j]*q.sh for q in pos.values())
                     sec=sum(AC[i,q.j]*q.sh for q in pos.values() if q.sector==secn)
+                # LENH THU 3 x0,5 (PROD tu 10/11/2026, anh Son chot 08/11, R49): dang cam >= nth_mul[0] ma
+                # thi lenh moi x nth_mul[1]. nth_tu = ngay hieu luc (phien truoc do giu luat cu).
+                _nm=C.get('nth_mul')
+                _lm=smul*(float(_nm[1]) if (_nm and len(pos)>=int(_nm[0])
+                                            and (not C.get('nth_tu') or str(cal[i])>=str(C['nth_tu']))) else 1.0)
                 if tot/nav>=_mtot:
                     if day_log is not None: day_log[-1]['why']='max_total'
                     break
                 _cfgA=dict(C, max_pos_n=10**9, max_total=_mtot)
                 if C.get('wave_cap') and _WV is not None and _WV[i,j]: _cfgA['sector_cap']=float(C['wave_cap'])
                 A=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rmul,
-                                  base_rng=rw['base'], cfg=_cfgA, light_mul=smul)
+                                  base_rng=rw['base'], cfg=_cfgA, light_mul=_lm)
                 tgt=A['actual']
                 if not A['ok']:
                     if day_log is not None: day_log[-1]['why']=A['binding']

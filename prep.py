@@ -37,11 +37,25 @@ NGAY_DA_NGUON = True
 NGAY_FILE = 'data/ngay_cong_bo.json'
 KHOP_NGAY = 3
 SAN_NGAY = 45
+# ---- SAN 10 NGAY TU PHIEN 10/11/2026 (anh Son chot 08/11/2026, R49/R49b) ----
+# PROD moi = san 10 ngay + lenh thu 3 x0,5 (engine2 nth_mul). Ap tu SAN_MOI[1], GIU NGUYEN lich su:
+# quy nao theo luat cu (het quy + SAN_NGAY) da dung duoc TRUOC ngay hieu luc thi khong doi; quy nao
+# theo luat cu chi dung duoc tu ngay hieu luc tro di thi dung theo san moi (het quy + 10 ngay), nhung
+# khong som hon ngay hieu luc. Tat: SAN_MOI = None (= luat 45 ngay thuan, dung cho nghien cuu).
+SAN_MOI = (10, dt.date(2026, 11, 10))
 _ngay_cache = {}
+
+
+def _san(y, q, nd):
+    """Ngay dung cho luong bot (nguon da nguon). nd = ngay cong bo lan dau."""
+    cu = max(nd + dt.timedelta(days=1), qend(y, q) + dt.timedelta(days=SAN_NGAY))
+    if SAN_MOI and cu >= SAN_MOI[1]:
+        return max(nd + dt.timedelta(days=1), qend(y, q) + dt.timedelta(days=int(SAN_MOI[0])), SAN_MOI[1])
+    return cu
 
 # ---- HAI LUONG (anh Son chot 07/11/2026) ----
 #   'bot'    = bo may tin hieu (backtest, chuong, trang web, watchlist): quy moi dung tu
-#              het quy + SAN_NGAY (45 ngay) nhu cu — KHONG doi.
+#              het quy + SAN_NGAY (45 ngay); tu 10/11/2026 la het quy + 10 ngay (SAN_MOI).
 #   'co_ban' = Loc port + Ho so DN (+ Bo tam soat khi build): dung ngay PHIEN SAU ngay
 #              BCTC duoc dang lan dau, de review / viet lai luan diem som. Van khong nhin
 #              truoc (ngay cong bo that), van cho du 3 phan (cho_du_phan).
@@ -136,7 +150,7 @@ def parse_funda(path='data/funda_raw.json', luong='bot'):
                 if nd is not None and ng not in ('vc', 'lech:vc'):
                     v=dict(v); v['y']=y; v['q']=q
                     # phien SAU ngay dang, khong som hon het quy + SAN_NGAY
-                    v['avail'] = max(nd + dt.timedelta(days=1), qend(y,q) + dt.timedelta(days=SAN_NGAY))
+                    v['avail'] = _san(y, q, nd)   # san 45 ngay; san 10 ngay tu SAN_MOI[1]
                     v['avail'] = _ngay_dung(y, q, nd, v['avail'], luong)
                     v['nguon_ngay'] = ng
                     v['phan']=sorted(phan.get((y,q),()))

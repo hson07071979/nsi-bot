@@ -132,7 +132,12 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # (du KL nho thoa thuan) -> bao luc dong cua thi khong vao lenh duoc. Khung co nen phut 01/2025-11/2026:
           # 14:25 +127,1% vs dong cua +128,7%, 6 thang +3,4% vs +2,9%; chot som kem (14:20 +120%, 14:15 +110%).
           # Mot dinh nghia: signal_spec.chot_du (engine2 + live_scan). Phien chua co nen phut -> nhu cu.
-          chot_phut=1425)
+          chot_phut=1425,
+          # LENH THU 3 x0,5 + SAN 10 NGAY (anh Son chot 08/11/2026, R49/R49b, ap tu phien 10/11/2026,
+          # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
+          # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
+          # bo luat 'khong giam co lenh do' cho lenh thu 3 tro di).
+          nth_mul=(2, 0.5), nth_tu='2026-11-10')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -517,7 +522,7 @@ if __name__=='__main__':
         'cb_enable', 'stage1', 'entry_mode', 'entry_next_open', 'hs_from', 'sell_from', 'fill_ratio',
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
-        'max_unconf', 'unconf_count', 'chot_phut')}
+        'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu')}
 
     import hashlib as _hl
     _full = dict(E.CFG); _full.update(PROD)

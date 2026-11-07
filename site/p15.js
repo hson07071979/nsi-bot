@@ -364,7 +364,7 @@ function pageHieuQua(root) {
         <li><b>Điểm mua</b> — đủ cả 8 điều kiện trong <i>cùng một phiên</i>.</li>
         <li><b>Đèn thị trường</b> — bối cảnh chung quyết định đánh mạnh cỡ nào.</li>
         <li><b>Lọc ngành</b> — không mở lệnh mới khi nhóm ngành đã chạm 30% NAV (lệnh nhồi có thể đẩy ngành vượt 30% — hiện rõ ở cột % tài khoản).</li>
-        <li><b>Cỡ vị thế</b> — 42% NAV × hệ số đèn × hệ số rủi ro.</li>
+        <li><b>Cỡ vị thế</b> — 42% NAV × hệ số đèn × hệ số rủi ro; đang cầm từ 2 mã thì lệnh mới ×0,5 (từ phiên 10/11/2026).</li>
         <li><b>Bộ thoát</b> — bảy luật, kiểm theo thứ tự mỗi phiên.</li>
       </ol>
       <p class="muted">Chi tiết đầy đủ từng lớp: <a href="#hethong">Hệ thống 9 lớp →</a></p>

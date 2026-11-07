@@ -47,8 +47,10 @@ jobs:
         run: python tests/test_nguong_phien.py
       - name: Mùa báo cáo (chờ đủ 3 phần, mượn số đêm trước, nhật ký BCTC)
         run: python tests/test_mua_bao_cao.py
-      - name: Hai luồng BCTC (bot sàn 45 ngày · Lọc port + Hồ sơ DN dùng ngay khi công bố)
+      - name: Hai luồng BCTC (bot sàn 45 ngày, từ 10/11/2026 sàn 10 · Lọc port + Hồ sơ DN dùng ngay khi công bố)
         run: python tests/test_hai_luong.py
+      - name: PROD R49 (sàn 10 ngày + lệnh thứ 3 ×0,5 từ phiên 10/11/2026)
+        run: python tests/test_prod_r49.py
       - name: Nút vượt cổng dòng tiền (đúng sàn + đúng phiên, file hỏng vẫn chặn)
         run: python tests/test_vuot.py
       - name: Thứ tự ưu tiên điểm + Vol/TB20 (engine = allocator = live)
