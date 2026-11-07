@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""MO_SOM (07/11/2026): chi Q3/2026 dung som, tu 07/11; moi quy khac giu san 45 ngay."""
+"""MO_SOM (07/11/2026): chi Q3/2026 dung som, tu 06/11; moi quy khac giu san 45 ngay."""
 import os, sys, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import prep
@@ -7,10 +7,10 @@ import prep
 D = dt.date
 
 
-def test_q3_2026_dung_tu_07_11():
+def test_q3_2026_dung_tu_06_11():
     san = prep.qend(2026, 3) + dt.timedelta(days=45)          # 14/11
     assert san == D(2026, 11, 14)
-    assert prep._mo_som(2026, 3, D(2026, 10, 28), san) == D(2026, 11, 7)
+    assert prep._mo_som(2026, 3, D(2026, 10, 28), san) == D(2026, 11, 6)
     assert prep._mo_som(2026, 3, D(2026, 11, 8), san) == D(2026, 11, 9)
     assert prep._mo_som(2026, 3, D(2026, 11, 20), D(2026, 11, 21)) == D(2026, 11, 21)
 
@@ -36,10 +36,10 @@ def test_tat_cong_tac():
         prep.MO_SOM = cu
 
 
-def test_khong_ngay_nao_truoc_07_11():
+def test_khong_ngay_nao_truoc_06_11():
     for d in range(1, 46):
         nd = prep.qend(2026, 3) + dt.timedelta(days=d)
-        assert prep._mo_som(2026, 3, nd, D(2026, 11, 14)) >= D(2026, 11, 7)
+        assert prep._mo_som(2026, 3, nd, D(2026, 11, 14)) >= D(2026, 11, 6)
 
 
 if __name__ == '__main__':

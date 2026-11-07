@@ -39,13 +39,13 @@ KHOP_NGAY = 3
 SAN_NGAY = 45
 _ngay_cache = {}
 
-# ---- MO SOM 1 LAN (anh Son yeu cau 07/11/2026): Q3/2026 dung tu phien 07/11 ----
+# ---- MO SOM 1 LAN (anh Son yeu cau 07/11/2026): Q3/2026 dung tu phien 06/11 ----
 # KHONG doi luat: moi quy khac van san 45 ngay. Rieng quy trong MO_SOM duoc dung
-# tu ngay 'tu' (thay vi 14/11) neu da cong bo truoc do. Vi ngay dung >= 07/11
-# nen lich su backtest TRUOC 07/11 giu nguyen tung con so. Tat: MO_SOM = None.
+# tu ngay "tu" (thay vi 14/11) neu da cong bo truoc do. Vi ngay dung >= 06/11
+# (phien cuoi da cao) nen lich su backtest TRUOC 06/11 giu nguyen tung con so. Tat: MO_SOM = None.
 # Can cu: R36b (07/11) — ban san 10 ngay thua chu yeu do 1 lenh (VIX 02/07/2025
 # ket tien), khong phai do so som lam tin hieu te di. Luat lau dai: cho R36c.
-MO_SOM = dict(quy=(2026, 3), tu=dt.date(2026, 11, 7))
+MO_SOM = dict(quy=(2026, 3), tu=dt.date(2026, 11, 6))
 
 def _mo_som(y, q, nd, avail):
     """Ngay dung sau khi ap MO_SOM. nd = ngay cong bo (date) hoac None."""
