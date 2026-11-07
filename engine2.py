@@ -730,6 +730,7 @@ def _run_core(cfg=None, log=True):
                     rank_rows(_rest, _rmode, {q.sector for q in pos.values()})
                     rows=_rc+_rest
             day_log=[] if C.get('log_cands') and rows else None
+            _rot_n=[0]
             for _uu, rw in enumerate(rows, 1):
                 j=rw['j']; sym=rw['sym']; sc=rw['sc']; rmul=rw['rmul']; bm=rw['bm']; pts=rw['pts']
                 secn=rw['sector']
@@ -757,13 +758,43 @@ def _run_core(cfg=None, log=True):
                 else:                                   # ban CU, giu lai de chay A/B
                     tot=sum(AC[i,q.j]*q.sh for q in pos.values())
                     sec=sum(AC[i,q.j]*q.sh for q in pos.values() if q.sector==secn)
+                # R49 (nghien cuu, mac dinh TAT) — lenh thu n nho hon: dang cam >= n ma thi co x mul.
+                _nm=C.get('nth_mul'); _lm=smul*(float(_nm[1]) if (_nm and len(pos)>=int(_nm[0])) else 1.0)
+                # R49 (nghien cuu, mac dinh TAT) — DOI NGUA: tin hieu moi bi kep vi day von (max_total/cash)
+                # chi vao duoc < rot_short x co ly thuyet -> ban ATC ma YEU NHAT dang cam (lai thap nhat,
+                # da ve tai khoan T+sell_from, khong phai lenh do chua xac nhan, khong phai lenh Hard),
+                # roi tinh lai co lenh. rot_mode: 'lo' = chi ban ma dang lo; 'duoi5' = lai < 5%; 'bat_ky'.
+                if C.get('rot_mode') and _rot_n[0] < int(C.get('rot_per_day',1)):
+                    _cfgR=dict(C, max_pos_n=10**9, max_total=_mtot)
+                    _A0=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rmul,
+                                        base_rng=rw['base'], cfg=_cfgR, light_mul=_lm)
+                    _full=tot/nav>=_mtot
+                    if _full or (_A0['binding'] in ('max_total','cash') and _A0['actual'] < float(C.get('rot_short',0.5))*_A0['theoretical']):
+                        _g=lambda q: AC[i,q.j]*(1-C['fee_sell']-SS)/q.epx-1
+                        _el=[(s_,q) for s_,q in pos.items() if s_!=sym and getattr(q,'stage',0) in (0,2)
+                             and not getattr(q,'hard',None) and i-q.ei>=C.get('sell_from',2) and not np.isnan(AC[i,q.j])]
+                        if C['rot_mode']=='lo': _el=[e for e in _el if _g(e[1])<=0]
+                        elif C['rot_mode']=='duoi5': _el=[e for e in _el if _g(e[1])<0.05]
+                        if _el:
+                            s_,q=min(_el, key=lambda e: _g(e[1])); op=AC[i,q.j]
+                            got=q.sh*op*(1-C['fee_sell']-SS); cash+=got
+                            trades.append(dict(sym=str(s_),sector=q.sector,entry=str(cal[q.ei]),exit=str(cal[i]),
+                                  entry_px=round(float(q.epx),2),exit_px=round(float(op),2),held=int(i-q.ei),
+                                  entry_raw=round(float(getattr(q,'eraw',np.nan)),2),
+                                  exit_raw=round(float(d['PriceClose'][i,q.j]),2),x0=getattr(q,'x0',None),
+                                  pnl_pct=round(float(op*(1-C['fee_sell']-SS)/q.epx-1)*100,2),
+                                  pnl_vnd=round(float(got-q.sh*q.epx)),reason='R49 đổi ngựa — nhường vốn cho '+str(sym),
+                                  sh=int(q.sh),frac=1.0,light=R['light'][q.ei],peak=round(float(q.peak)*100,1)))
+                            del pos[s_]; _rot_n[0]+=1
+                            tot=sum(_dg(q) for q in pos.values())
+                            sec=sum(_dg(q) for q in pos.values() if q.sector==secn)
                 if tot/nav>=_mtot:
                     if day_log is not None: day_log[-1]['why']='max_total'
                     break
                 _cfgA=dict(C, max_pos_n=10**9, max_total=_mtot)
                 if C.get('wave_cap') and _WV is not None and _WV[i,j]: _cfgA['sector_cap']=float(C['wave_cap'])
                 A=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rmul,
-                                  base_rng=rw['base'], cfg=_cfgA, light_mul=smul)
+                                  base_rng=rw['base'], cfg=_cfgA, light_mul=_lm)
                 tgt=A['actual']
                 if not A['ok']:
                     if day_log is not None: day_log[-1]['why']=A['binding']
