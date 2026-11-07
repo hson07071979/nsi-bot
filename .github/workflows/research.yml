@@ -48,6 +48,7 @@ jobs:
           NSEED: '30'
           NSEED_FINAL: '120'
           PROCS: '4'
+          R49B: '1'
         run: python research/${{ github.event.inputs.script || 'r37_mc_sizing.py' }}
       - name: Lưu kết quả
         if: always()

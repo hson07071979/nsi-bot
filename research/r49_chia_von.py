@@ -30,7 +30,7 @@ if not os.path.exists(prep.NGAY_FILE):
     import subprocess
     subprocess.run([sys.executable, 'fetch_ngay_cong_bo.py'], check=True)
 
-BIEN = {
+_BIEN_DU = {
     'base': {},
     'B_tran90': dict(max_total=0.90),
     'B_tran80': dict(max_total=0.80),
@@ -40,6 +40,16 @@ BIEN = {
     'A_duoi5': dict(rot_mode='duoi5'),
     'A_batky': dict(rot_mode='bat_ky'),
 }
+# R49b: gop C_thu3_50 + A_duoi5 (chi chay khi R49B=1)
+_BIEN_B = {
+    'base': {},
+    'C_thu3_50': dict(nth_mul=(2, 0.50)),
+    'A_duoi5': dict(rot_mode='duoi5'),
+    'C50_A5': dict(nth_mul=(2, 0.50), rot_mode='duoi5'),
+    'C70_A5': dict(nth_mul=(2, 0.70), rot_mode='duoi5'),
+}
+BIEN = _BIEN_B if os.environ.get('R49B') == '1' else _BIEN_DU
+if os.environ.get('R49B') == '1': OUT = 'evidence/r49b_gop.json'
 _E = None; _C = None
 
 
