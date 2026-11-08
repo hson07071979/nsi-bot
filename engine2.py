@@ -730,6 +730,7 @@ def _run_core(cfg=None, log=True):
                     rank_rows(_rest, _rmode, {q.sector for q in pos.values()})
                     rows=_rc+_rest
             day_log=[] if C.get('log_cands') and rows else None
+            _rot_n=[0]
             for _uu, rw in enumerate(rows, 1):
                 j=rw['j']; sym=rw['sym']; sc=rw['sc']; rmul=rw['rmul']; bm=rw['bm']; pts=rw['pts']
                 secn=rw['sector']
@@ -762,6 +763,38 @@ def _run_core(cfg=None, log=True):
                 _nm=C.get('nth_mul')
                 _lm=smul*(float(_nm[1]) if (_nm and len(pos)>=int(_nm[0])
                                             and (not C.get('nth_tu') or str(cal[i])>=str(C['nth_tu']))) else 1.0)
+                # DOI NGUA (PROD tu 10/11/2026, anh Son chot 08/11, R49b 'A_duoi5'): tin hieu moi bi kep vi
+                # day von (tran tong / tien mat) chi vao duoc < rot_short x co ly thuyet -> ban HET ma lai
+                # thap nhat dang cam (lai < 5% neu rot_mode='duoi5'; dang lo neu 'lo'; bat ky neu 'bat_ky'),
+                # da ve tai khoan (T+sell_from), khong phai lenh do chua xac nhan / da truot, khong phai Hard.
+                # Toi da rot_per_day lan/phien. Chi doi khi tien giai phong du de lenh moi qua cong.
+                # Backtest ban o gia dong cua; chay that: chuong bao ban cung luc chot 14:25 (anh Son chon).
+                _doi=None
+                if (C.get('rot_mode') and _rot_n[0] < int(C.get('rot_per_day',1))
+                        and (not C.get('rot_tu') or str(cal[i])>=str(C['rot_tu']))):
+                    _cfgR=dict(C, max_pos_n=10**9, max_total=_mtot)
+                    _A0=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rmul,
+                                        base_rng=rw['base'], cfg=_cfgR, light_mul=_lm)
+                    if AL.can_doi_ngua(_A0, tot, nav, _cfgR):
+                        _g=lambda q: AC[i,q.j]*(1-C['fee_sell']-SS)/q.epx-1
+                        _ch=AL.chon_doi_ngua([dict(sym=s_, gain=float(_g(q)), held=int(i-q.ei),
+                                                   stage=getattr(q,'stage',0), hard=getattr(q,'hard',None))
+                                              for s_,q in pos.items() if not np.isnan(AC[i,q.j])], _cfgR, bo=(sym,))
+                        if _ch:
+                            s_=_ch['sym']; q=pos[s_]; op=AC[i,q.j]
+                            got=q.sh*op*(1-C['fee_sell']-SS); cash+=got
+                            _doi=dict(sym=str(s_), px=float(d['PriceClose'][i,q.j]), pnl_pct=round(float(_g(q))*100,2))
+                            trades.append(dict(sym=str(s_),sector=q.sector,entry=str(cal[q.ei]),exit=str(cal[i]),
+                                  entry_px=round(float(q.epx),2),exit_px=round(float(op),2),held=int(i-q.ei),
+                                  entry_raw=round(float(getattr(q,'eraw',np.nan)),2),
+                                  exit_raw=round(float(d['PriceClose'][i,q.j]),2),x0=getattr(q,'x0',None),
+                                  pnl_pct=round(float(op*(1-C['fee_sell']-SS)/q.epx-1)*100,2),
+                                  pnl_vnd=round(float(got-q.sh*q.epx)),reason='Đổi ngựa — nhường vốn cho '+str(sym),
+                                  sh=int(q.sh),frac=1.0,light=R['light'][q.ei],peak=round(float(q.peak)*100,1)))
+                            del pos[s_]; _rot_n[0]+=1
+                            tot=sum(_dg(q) for q in pos.values())
+                            sec=sum(_dg(q) for q in pos.values() if q.sector==secn)
+                            # (co lenh moi giu he so x0,5 tinh TRUOC khi ban — dung nhu R49b da kiem)
                 if tot/nav>=_mtot:
                     if day_log is not None: day_log[-1]['why']='max_total'
                     break
@@ -823,7 +856,7 @@ def _run_core(cfg=None, log=True):
                     binding=A['binding'],ordimb=(round(rw['oi'],3) if rw['oi']==rw['oi'] else None),rmul=float(rmul),
                     base=round(float(rw['base']),4),raw_px=float(rw.get('fill_raw') or PX[i,j]),mode=('chot' if rw.get('chot') else mode),
                     uu_tien=_uu,n_ung_vien=len(rows),volr=round(float(rw['volr']),2),
-                    chot=rw.get('chot'), dat_dk18_dong_cua=rw.get('dat_dk18_dong_cua')))
+                    chot=rw.get('chot'), dat_dk18_dong_cua=rw.get('dat_dk18_dong_cua'), ban_doi=_doi))
             if day_log is not None: cands_log.append(dict(date=str(cal[i]),i=i,light=R['light'][i],cands=day_log))
         # ---------- LOP 9: PYRAMID ----------
         for sym,p in list(pos.items()):

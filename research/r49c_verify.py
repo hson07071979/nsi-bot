@@ -20,12 +20,14 @@ def chay(san_moi, over):
 
 
 rn, mn = chay((10, dt.date(2026, 11, 10)), {})
-ro, mo = chay(None, dict(nth_mul=None, nth_tu=None))
-ra, ma = chay((10, dt.date(2019, 1, 1)), dict(nth_tu=None))
+ro, mo = chay(None, dict(nth_mul=None, nth_tu=None, rot_mode=None))
+ra, ma = chay((10, dt.date(2019, 1, 1)), dict(nth_tu=None, rot_mode=None))
+rb, mb = chay((10, dt.date(2019, 1, 1)), dict(nth_tu=None, rot_tu=None))
 k = lambda r: [(t['sym'], t['entry'], t['exit'], t['sh'], t['pnl_vnd']) for t in r['trades']]
 trung = k(rn) == k(ro) and [x[1] for x in rn['eq']] == [x[1] for x in ro['eq']]
 pos = lambda r: sorted((p.sym, int(p.sh)) for p in r['pos'].values())
-out = dict(asof=str(rn['cal'][-1]), trung_lich_su=trung, moi=mn, cu=mo, ap_tu_2019=ma,
+_dn = [{k: t[k] for k in ('sym','entry','exit','pnl_pct','reason')} for t in rb['trades'] if 'Đổi ngựa' in str(t.get('reason'))]
+out = dict(asof=str(rn['cal'][-1]), trung_lich_su=trung, moi=mn, cu=mo, c50_tu_2019=ma, c50_doi_ngua_tu_2019=mb, doi_ngua=_dn,
            vi_the_moi=pos(rn), vi_the_cu=pos(ro))
 print(json.dumps(out, ensure_ascii=False, default=str, indent=1))
 os.makedirs('evidence', exist_ok=True)

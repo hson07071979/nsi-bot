@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""PROD R49 (anh Son chot 08/11/2026): san 10 ngay + lenh thu 3 x0,5, ap tu phien 10/11/2026, giu nguyen lich su."""
+"""PROD R49 (anh Son chot 08/11/2026): san 10 ngay + lenh thu 3 x0,5 + doi ngua (R49b A_duoi5),
+ap tu phien 10/11/2026, giu nguyen lich su."""
 import os, sys, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -73,5 +74,58 @@ def test_chuong_doc_nth_tu_prod():
     assert alerts2._CO.get('nth_mul') == (2, 0.5)
 
 
+@test
+def test_prod_doi_ngua():
+    from produce2 import PROD
+    assert PROD['rot_mode'] == 'duoi5' and PROD['rot_short'] == 0.5 and PROD['rot_per_day'] == 1
+    assert PROD['rot_tu'] == '2026-11-10'
+
+
+@test
+def test_allocator_lenh_thu_3_theo_so_ma():
+    import allocator as AL
+    cf = dict(nth_mul=(2, 0.5))
+    a = AL.entry_target(1e9, 1e9, 0, 0, 1, 'XANH', cfg=cf)
+    b = AL.entry_target(1e9, 1e9, 0, 0, 2, 'XANH', cfg=cf)
+    assert abs(a['theoretical'] - 0.42e9) < 1 and abs(b['theoretical'] - 0.21e9) < 1
+    # engine2 goi voi n_open=0 -> khong nhan hai lan
+    assert abs(AL.entry_target(1e9, 1e9, 0, 0, 0, 'XANH', cfg=cf)['theoretical'] - 0.42e9) < 1
+    assert abs(AL.entry_target(1e9, 1e9, 0, 0, 5, 'XANH', cfg={})['theoretical'] - 0.42e9) < 1
+
+
+@test
+def test_chon_doi_ngua():
+    import allocator as AL
+    cf = dict(rot_mode='duoi5', sell_from=3)
+    P = [dict(sym='A', gain=0.02, held=5, stage=0), dict(sym='B', gain=-0.01, held=2, stage=0),   # B chua ve tk
+         dict(sym='C', gain=-0.04, held=6, stage=1), dict(sym='D', gain=0.12, held=9, stage=2),   # C lenh do cho
+         dict(sym='E', gain=-0.02, held=8, stage=0, hard='mua'), dict(sym='F', gain=0.049, held=3, stage=2)]
+    assert AL.chon_doi_ngua(P, cf)['sym'] == 'A'
+    assert AL.chon_doi_ngua(P, dict(cf, rot_mode='lo')) is None
+    assert AL.chon_doi_ngua(P, dict(cf, rot_mode='bat_ky'))['sym'] == 'A'
+    assert AL.chon_doi_ngua(P, dict(cf, rot_mode=None)) is None
+    assert AL.chon_doi_ngua(P, cf, bo=('A',))['sym'] == 'F'
+
+
+@test
+def test_can_doi_ngua():
+    import allocator as AL
+    cf = dict(rot_mode='duoi5', nth_mul=(2, 0.5))
+    A = AL.entry_target(1e9, 1e8, 9e8, 0, 3, 'XANH', cfg=cf)           # co 21%, chi con 10% (tran tong)
+    assert A['binding'] in ('max_total', 'cash') and AL.can_doi_ngua(A, 9e8, 1e9, cf)
+    A = AL.entry_target(1e9, 1.8e8, 8.2e8, 0, 3, 'XANH', cfg=cf)        # con 18% >= 50% x 21% -> khong doi
+    assert not AL.can_doi_ngua(A, 8.2e8, 1e9, cf)
+    assert AL.can_doi_ngua(A, 1e9, 1e9, cf)                              # tong da cham tran
+    assert not AL.can_doi_ngua(A, 9e8, 1e9, dict(cf, rot_mode=None))
+
+
+@test
+def test_engine_doi_ngua_co_ngay():
+    s = open(os.path.join(ROOT, 'engine2.py'), encoding='utf-8').read()
+    assert "AL.can_doi_ngua(" in s and "AL.chon_doi_ngua(" in s and "C['rot_tu']" in s and 'ban_doi=_doi' in s
+    p = open(os.path.join(ROOT, 'produce2.py'), encoding='utf-8').read()
+    assert p.count("ban_doi=x.get('ban_doi')") == 2 and "'cost_raw':" in p and "'stage':" in p
+
+
 if __name__ == '__main__':
-    print('%d/%d passed' % (len(OK), 7))
+    print('%d/%d passed' % (len(OK), 12))

@@ -137,7 +137,12 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
           # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
           # bo luat 'khong giam co lenh do' cho lenh thu 3 tro di).
-          nth_mul=(2, 0.5), nth_tu='2026-11-10')
+          nth_mul=(2, 0.5), nth_tu='2026-11-10',
+          # DOI NGUA (anh Son chot 08/11/2026, R49b 'A_duoi5', ap tu phien 10/11/2026): tin hieu moi bi kep
+          # von (< 50% co ly thuyet vi tran tong / tien mat) -> ban het ma lai thap nhat (< 5%, da ve tk
+          # T+3, khong phai lenh do chua xac nhan / Hard), toi da 1 lan/phien. allocator.can_doi_ngua /
+          # chon_doi_ngua. Backtest ca ky (san 10 + C50 + doi ngua tu 2019): +1.131% · DD 10,1% · PF 4,98.
+          rot_mode='duoi5', rot_short=0.5, rot_per_day=1, rot_tu='2026-11-10')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -302,7 +307,7 @@ if __name__=='__main__':
                                base=x['base'],size_pct_engine=x['size_pct'],
                                cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
-                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'))
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi'))
                           for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in ('close','chot')]
     # 10 phien gan nhat: de so ghi tien XU LY BU dung thu tu neu lo mot dem dung trang
     _rec=[str(x) for x in cal[-30:]]
@@ -312,7 +317,7 @@ if __name__=='__main__':
                                 base=x['base'],size_pct_engine=x['size_pct'],
                                 cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                 uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
-                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'))
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi'))
                            for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in ('close','chot')]
     out['blocked']={k:int(v) for k,v in r['blocked'].items()}
     # SO HE THONG (bo may) o phien cuoi: NAV HIEN TAI + tien mat + vi the. Chuong
@@ -327,6 +332,13 @@ if __name__=='__main__':
                                # cac lan MUA THEM [phien, so co] (nhoi / Hard) — trang tinh phan chua ve tai khoan
                                'adds':[[str(cal[ia]),int(a)] for (ia,a) in (getattr(p,'adds',None) or [])],
                                'probe_fail':bool(getattr(p,'stage',0)==3 or (getattr(p,'stage',0)==1 and not getattr(p,'oi_ok',True))),
+                               # doi ngua (R49b): giai doan lenh + gia von theo gia THO phien cuoi + lai sau phi ban
+                               # -> chuong 14:25 tinh lai ma yeu nhat bang gia trong phien (allocator.chon_doi_ngua)
+                               'stage':int(getattr(p,'stage',0) or 0),
+                               'cost_raw':(round(float(p.epx*r['d']['PriceClose'][-1,p.j]/r['d']['AdjClose'][-1,p.j]),1)
+                                           if (r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] and r['d']['AdjClose'][-1,p.j]>0) else None),
+                               'gain':(round(float(r['d']['AdjClose'][-1,p.j]*(1-_CF['fee_sell']-(_CF['slip'] if _CF.get('slip_sell') is None else float(_CF['slip_sell'])))/p.epx-1),5)
+                                       if r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] else None),
                                'value':round(float(r['d']['AdjClose'][-1,p.j] if r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] else p.epx)*int(p.sh))}
                               for p in r['pos'].values()]}
     # ---- KE HOACH BAN PHIEN TOI (03/10/2026, anh Son): moi ma dang cam, phien toi gia dong cua
@@ -522,7 +534,8 @@ if __name__=='__main__':
         'cb_enable', 'stage1', 'entry_mode', 'entry_next_open', 'hs_from', 'sell_from', 'fill_ratio',
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
-        'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu')}
+        'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu',
+        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu')}
 
     import hashlib as _hl
     _full = dict(E.CFG); _full.update(PROD)
