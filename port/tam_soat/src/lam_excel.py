@@ -259,7 +259,7 @@ def hag():
     rong_cot(ws, [46, 14, 12, 12, 12, 12, 12, 50])
     d = tinh.hag_dinh_gia()
     r = tieu_de(ws, 1, 'HAG — ĐỊNH GIÁ BẰNG 3 CÁCH (giá ngày 06/11/2026)')
-    r = ghi_chu(ws, r, 'Ô màu vàng là hệ số tự chọn, có giải thích bên cạnh. Kết quả cuối = trung bình 3 cách.', merge_to=8)
+    r = ghi_chu(ws, r, 'Ô màu vàng là hệ số tự chọn, có giải thích bên cạnh. Trình bày từng cách, không lấy trung bình (từ bản 2.2).', merge_to=8)
     r += 1
     r = dau_bang(ws, r, ['Thông số', 'Giá trị', '', '', '', '', '', 'Nguồn'])
     P = {}
@@ -271,6 +271,13 @@ def hag():
     tso('Số cổ phiếu (triệu)', HAG['so_cp'], 'cp', fmt=SO1, nguon='Vietcap IQ')
     tso('EPS 2026 sau loại khoản một lần (đ)', f'={SH_UT}!D{q4_backup["eps26"]}', 'eps26', nguon='sheet Ước tính, kịch bản cơ sở')
     tso('EPS 2027 ước (đ)', f'={SH_UT}!D{n7["eps27"]}', 'eps27', nguon='sheet Ước tính, kịch bản cơ sở')
+    tso('Nợ vay 30/09/2026', HAG['vay'], 'vay', fmt=SO1, nguon='BCTC Q3/26: ngắn hạn 5.472,8 + dài hạn 3.250,7')
+    tso('Tiền và tương đương tiền', HAG['tien'], 'tien', fmt=SO1, nguon='BCTC TM 4.1')
+    tso('Tiền gửi có kỳ hạn', HAG['tien_gui'], 'gui', fmt=SO1, nguon='BCTC TM 5 (bản 2.3 ghi nhầm 1.572,2 — gồm cả cho vay)')
+    tso('Cho bên ngoài vay ngắn hạn + lãi phải thu', HAG['cho_vay'] + HAG['lai_cho_vay'], 'cv', fmt=SO1, nguon='BCTC TM 5: 1.055,9 + 116,3')
+    tso('Hệ số thu hồi khoản cho vay', 1.0, 'th', fmt='0.00', fill=VANG, nguon='giả định — chưa kiểm khả năng trả của bên vay')
+    tso('Hợp đồng hợp tác kinh doanh dài hạn + lãi', HAG['hop_tac'], 'bcc', fmt=SO1, nguon='BCTC TM 5: 1.251,5 + 29,5')
+    tso('Hệ số tính hợp tác kinh doanh', 0.0, 'hbcc', fmt='0.00', fill=VANG, nguon='cơ sở 0: chưa biết giá trị và lịch thu')
     tso('Vốn chủ sở hữu công ty mẹ 30/09/2026', HAG['vcsh_me'], 'vcsh', fmt=SO1, nguon='BCTC Q3/26: VCSH 17.590,7 − cổ đông không kiểm soát 1.646,5')
     tso('Giá trị sổ sách/cp cuối 2026 ước (đ)', f'=({P["vcsh"]}+{SH_UT}!D{q4_backup["me"]})/{P["cp"]}*1000', 'bv', nguon='VCSH mẹ 30/09 + lãi Q4 ước')
     r += 1
@@ -339,7 +346,8 @@ def hag():
         he_so_cell[t] = f'C{r}'; r += 1
     o(ws, r, 1, 'Tổng giá trị các mảng', bold=True, fill=XAM); o(ws, r, 4, f'=SUM(D{s0}:D{r-1})', fmt=SO1, bold=True, fill=XAM)
     P['ev'] = f'D{r}'; r += 1
-    o(ws, r, 1, 'Trừ nợ ròng (vay 8.723,5 − tiền 87,3 − tiền gửi 1.572,2)'); o(ws, r, 4, -round(d['no_rong'], 1), fmt=SO1)
+    o(ws, r, 1, 'Trừ nợ ròng (vay − tiền − tiền gửi), cộng cho vay × hệ số thu hồi và hợp tác KD × hệ số')
+    o(ws, r, 4, f'=-({P["vay"]}-{P["tien"]}-{P["gui"]})+{P["cv"]}*{P["th"]}+{P["bcc"]}*{P["hbcc"]}', fmt=SO1)
     P['nr'] = f'D{r}'; r += 1
     o(ws, r, 1, 'Tỷ lệ thiểu số áp lên giá trị (xấp xỉ theo tỷ trọng lợi nhuận — chưa tách theo công ty con)'); o(ws, r, 3, 0.14, fmt=PT, fill=VANG); o(ws, r, 4, f'=-({P["ev"]}+{P["nr"]})*C{r}', fmt=SO1)
     P['ts'] = f'D{r}'; r += 1
@@ -423,19 +431,21 @@ def hag():
             o(ws, r, 2 + j, v, fmt=SO1, bold=bold, fill=(VANG if vals is not None and key not in ('lnst',) else fill))
         o(ws, r, 5, nguon, italic=True, wrap=True)
         R[key] = r; r += 1
-    o(ws, r, 1, 'Tiền đầu kỳ dùng được'); o(ws, r, 2, g['tien_dau'], fmt=SO1, fill=VANG); o(ws, r, 5, 'Tiền 87,3 + tiền gửi có kỳ hạn 1.572,2 (30/09/2026); chưa biết phần bị cầm cố', italic=True, wrap=True)
+    o(ws, r, 1, 'Tiền đầu kỳ dùng được'); o(ws, r, 2, g['tien_dau'], fmt=SO1, fill=VANG); o(ws, r, 5, 'Tiền 87,3 (TM 4.1) + tiền gửi có kỳ hạn 400 (TM 5) ngày 30/09/2026. Không gồm 1.172,2 tỷ cho vay + lãi (bản 2.3 gộp nhầm)', italic=True, wrap=True)
     R['dau'] = r; r += 1
     hang('LNST ước (kịch bản cơ sở)', 'lnst', [f"={SH_UT}!D{q4_backup['lnst']}", f"={SH_UT}!D{n7['lnst']}", None], nguon='Q4 và 2027 từ sheet Ước tính; 2028 = 2027 × (1 + tăng trưởng)')
     ws.cell(R['lnst'], 4, f'=C{R["lnst"]}*(1+{g["lnst_2028_tang"]})')
     hang('+ Khấu hao', 'kh', [g['khau_hao'][k] for k in ky], nguon='9T/26: 445 tỷ')
     hang('± Vốn lưu động', 'vld', [g['von_luu_dong'][k] for k in ky], nguon='giả định')
     hang('→ Tiền tự tạo ra (proxy)', 'tao', f=f'#{R["lnst"]}+#{R["kh"]}+#{R["vld"]}', bold=True)
+    hang('+ Thu hồi cho bên ngoài vay', 'thv', [g['thu_hoi_cho_vay'][k] for k in ky], nguon='1.172,2 tỷ (TM 5), giả định thu 50% 2027, 50% 2028 — chưa kiểm khả năng trả')
+    hang('+ Tiền HGI chào bán cổ phiếu', 'ipo', [g['hgi_ipo'][k] for k in ky], nguon='TM 4.2, 35: 1.139 tỷ giải tỏa 07/10/2026; tiền của HGI (HAG 74,79%), dùng theo phương án chào bán')
     hang('− Chi đầu tư', 'capex', [g['capex'][k] for k in ky], nguon='9T/26: 1.774 tỷ (~590/quý); chưa chứng minh khớp kế hoạch cà phê 5.300 tỷ')
     hang('− Cho vay ròng ra ngoài', 'cv', [g['cho_vay_rong'][k] for k in ky], nguon='9T/26: ~920 tỷ; giả định dừng')
     hang('− Trả gốc dài hạn đã biết', 'tg', [g['tra_goc_dai_han'][k] for k in ky], nguon='trái phiếu 1.000 tỷ đáo hạn 08/2028')
     for j, c in enumerate('CD'):
         ws.cell(R['dau'], 3 + j, f'={"BC"[j]}{R["dau"]+11}').number_format = SO1
-    hang('→ Tiền trước vay mới', 'tv', f=f'#{R["dau"]}+#{R["tao"]}-#{R["capex"]}-#{R["cv"]}-#{R["tg"]}', bold=True)
+    hang('→ Tiền trước vay mới', 'tv', f=f'#{R["dau"]}+#{R["tao"]}+#{R["thv"]}+#{R["ipo"]}-#{R["capex"]}-#{R["cv"]}-#{R["tg"]}', bold=True)
     o(ws, r, 1, 'Tiền tối thiểu giữ lại'); o(ws, r, 2, g['tien_toi_thieu'], fmt=SO1, fill=VANG); R['min'] = r; r += 1
     hang('+ Vay mới cần thêm', 'vay', f=f'MAX(0,$B${R["min"]}-#{R["tv"]})', bold=True)
     hang('→ Tiền cuối kỳ', 'cuoi', f=f'#{R["tv"]}+#{R["vay"]}', bold=True, fill=XAM)
@@ -443,13 +453,25 @@ def hag():
     for j, c in enumerate('CD'):
         ws.cell(R['dau'], 3 + j, f'={"BC"[j]}{R["cuoi"]}').number_format = SO1
     r += 1
-    r = tieu_de(ws, r, 'Vay mới cần thêm đến hết 2028 theo kịch bản (tính bằng Python từ cùng giả định)')
-    r = dau_bang(ws, r, ['Kịch bản lãi', 'Chi đầu tư giữ nhịp, dừng cho vay', 'Chi đầu tư × 1,5', 'Tiếp tục cho vay ~1.200 tỷ/năm'])
-    for kb, tkb in (('thap', 'Thấp'), ('co_so', 'Cơ sở'), ('cao', 'Cao')):
-        o(ws, r, 1, tkb)
-        for j, (ch, cv) in enumerate(((1, 0), (1.5, 0), (1, 1200))):
-            o(ws, r, 2 + j, round(sum(x['vay'] for x in tinh.hag_lich_tien(kb, ch, cv)), 1), fmt=SO1)
+    r = tieu_de(ws, r, 'Vay mới cần thêm đến hết 2028 theo kịch bản (công thức, đọc các dòng giả định bên trên)')
+    r = dau_bang(ws, r, ['Kịch bản', 'Hệ số thu hồi cho vay', 'Hệ số tiền HGI', 'Hệ số chi đầu tư', 'Cho vay mới/năm', 'Vay thêm — lãi thấp', 'Vay thêm — lãi cơ sở', 'Vay thêm — lãi cao'])
+    rong_cot(ws, [52, 14, 14, 14, 16, 16, 16, 16])
+    def cf(cot, lnst, rr):
+        return (f'({lnst}+{cot}{R["kh"]}+{cot}{R["vld"]}+$B{rr}*{cot}{R["thv"]}+$C{rr}*{cot}{R["ipo"]}'
+                f'-$D{rr}*{cot}{R["capex"]}-({cot}{R["cv"]}+$E{rr}*{1/4 if cot == "B" else 1})-{cot}{R["tg"]})')
+    for ten, th, hg, ch, cvm in tinh.HAG_KICH_BAN_TIEN:
+        o(ws, r, 1, ten, bold=True)
+        for j, v in enumerate((th, hg, ch, cvm)):
+            o(ws, r, 2 + j, v, fmt='0.00' if j < 3 else SO1, fill=VANG)
+        for j, uc in enumerate('CDE'):
+            l4 = f'{SH_UT}!{uc}{q4_backup["lnst"]}'; l7 = f'{SH_UT}!{uc}{n7["lnst"]}'; l8 = f'{SH_UT}!{uc}{n7["lnst"]}*(1+{g["lnst_2028_tang"]})'
+            S = f'$B${R["dau"]}'; m = f'$B${R["min"]}'
+            c1, c2, c3 = cf('B', l4, r), cf('C', l7, r), cf('D', l8, r)
+            f = f'=MAX(0,{m}-({S}+{c1}),{m}-({S}+{c1}+{c2}),{m}-({S}+{c1}+{c2}+{c3}))'
+            o(ws, r, 6 + j, f, fmt=SO1, bold=True)
         r += 1
+    r = ghi_chu(ws, r, 'Mỗi ô = vay thêm lũy kế cần để tiền không xuống dưới mức tối thiểu ở cuối Q4/2026, 2027, 2028. Đổi bất kỳ dòng giả định nào ở bảng trên thì bảng này đổi theo. '
+                     'Tất cả kịch bản giả định ngân hàng tiếp tục đảo 5.473 tỷ nợ ngắn hạn — chưa có lịch đáo hạn từng khoản.', merge_to=8)
 
     # ---------------- Sheet HAG cũ: nối ước tính và giá về sheet mới
     wb['PT theo nganh']['S26'] = "Q3'2026: xem sheet 'Mảng kinh doanh' (đủ doanh thu, giá vốn theo mảng từ thuyết minh 27–28 BCTC Q3/2026)."
@@ -483,6 +505,7 @@ def hag():
                 'Q4/2026 (cột R) lấy từ sheet "Ước tính Q4-26 & 2027" (ước từng mảng: diện tích × năng suất × giá). '
                 'Giá dự kiến (ô J4) lấy từ sheet "Định giá" (trung bình P/E, P/B, cộng từng mảng). P/E chọn đổi từ 15 xuống 10.')
     them_nguon(wb)
+    wb._external_links = []
     out = DST.format(m='HAG')
     wb.save(out)
     return out
@@ -651,7 +674,9 @@ def kdh():
     o(ws, r, 1, '+ Tiền và đầu tư ngắn hạn'); o(ws, r, 4, f'={P["tien"]}', fmt=SO1); r += 1
     o(ws, r, 1, '− Nợ vay'); o(ws, r, 4, f'=-{P["vay"]}', fmt=SO1); r += 1
     o(ws, r, 1, '− Cổ đông không kiểm soát'); o(ws, r, 4, f'=-{P["ts"]}', fmt=SO1); r += 1
-    o(ws, r, 1, 'Giá trị tài sản ròng (RNAV)', bold=True); o(ws, r, 4, f'=SUM(D{r-4}:D{r-1})', fmt=SO1, bold=True); P['rnav'] = f'D{r}'; r += 1
+    o(ws, r, 1, '− Thuế TNDN hoãn lại phải trả (gồm 517,2 tỷ từ đánh giá lại An Lập)'); o(ws, r, 3, 1.0, fmt='0.00', fill=VANG); o(ws, r, 4, f'=-{KDH_THUE_HOAN_LAI}*C{r}', fmt=SO1)
+    o(ws, r, 8, 'BCTC Q3/26 thuyết minh 31.3', italic=True); r += 1
+    o(ws, r, 1, 'Giá trị tài sản ròng (RNAV)', bold=True); o(ws, r, 4, f'=SUM(D{r-5}:D{r-1})', fmt=SO1, bold=True); P['rnav'] = f'D{r}'; r += 1
     o(ws, r, 1, 'RNAV / cổ phiếu (đ)', bold=True); o(ws, r, 4, f'={P["rnav"]}/{P["cp"]}*1000', fmt=SO, bold=True, fill=XAM); P['rcp'] = f'D{r}'; r += 1
     o(ws, r, 1, 'Giá hiện tại bằng bao nhiêu % RNAV'); o(ws, r, 4, f'={P["gia"]}/{P["rcp"]}', fmt=PT); r += 1
     o(ws, r, 1, 'Chiết khấu chọn', bold=True); o(ws, r, 4, 0.37, fmt=PT, fill=VANG)
@@ -717,7 +742,8 @@ def kdh():
     r = ghi_chu(ws, r, 'Đây là giá trị hôm nay, không phải giá mục tiêu tương lai; không dùng để tính lợi suất mỗi năm.', merge_to=8)
     o(ws, r, 1, 'So với giá hiện tại'); o(ws, r, 2, f'={P["gh"]}/{P["gia"]}-1', fmt=PT); P['up'] = f'B{r}'; r += 1
     r = ghi_chu(ws, r, 'Quy tắc quyết định: giá hoặc sự kiện chỉ kích hoạt XEM LẠI. MUA chỉ khi đủ: BCTC đầy đủ đã kiểm, luận điểm chưa bị bác, giá trị cập nhật cao hơn giá ≥ 25%, không pha loãng mới.', merge_to=8)
-    o(ws, r, 1, 'Độ nhạy: nếu cộng thêm tồn kho tăng 4.273 tỷ (bản trước) → giá trị ước tính (đ)'); o(ws, r, 2, round(tinh.kdh_dinh_gia(them_htk=True)['gia_hop']), fmt=SO); r += 2
+    o(ws, r, 1, 'Độ nhạy: nếu cộng thêm 4.273 tỷ (cách của bản 2.1) → giá trị ước tính (đ)')
+    o(ws, r, 2, f'=(({P["rnav"]}+{KDH_HTK_TANG})/{P["cp"]}*1000*(1-{P["ck"]}))*0.5+{P["g2"]}*0.5', fmt=SO); r += 2
     r = tieu_de(ws, r, 'Độ nhạy — Giá theo RNAV: chiết khấu (dòng) × phần trừ rủi ro Tân Tạo (cột)')
     hr = r
     r = dau_bang(ws, r, ['Chiết khấu \\ trừ Tân Tạo', 0, 0.3, 0.5])
@@ -732,6 +758,45 @@ def kdh():
         r += 1
     r = ghi_chu(ws, r, 'Giá hiện tại 15.100 đ. Ô nào thấp hơn giá hiện tại nghĩa là với giả định đó cổ phiếu đang đắt.', merge_to=8)
 
+    # ---------------- Nợ vay và tồn kho theo dự án (BCTC Q3/2026)
+    import datetime as _dt
+    ws = wb.create_sheet('Nợ & tồn kho', 4)
+    rong_cot(ws, [16, 12, 12, 12, 12] + [11] * 8 + [48])
+    r = tieu_de(ws, 1, 'KDH — VAY THEO TỪNG KHOẢN VÀ LỊCH TRẢ GỐC (BCTC Q3/2026, thuyết minh 23)')
+    r = ghi_chu(ws, r, 'Thuyết minh chỉ ghi khoảng thời gian trả gốc; lịch theo năm dưới đây GIẢ ĐỊNH trả đều theo số ngày trong khoảng đó (công thức). Bản scan đọc bằng OCR — tổng dư nợ khớp 17.776 tỷ.', merge_to=14)
+    nam = list(range(2026, 2034))
+    r = dau_bang(ws, r + 1, ['Ngân hàng', 'Khoản', 'Dư nợ (tỷ)', 'Bắt đầu trả', 'Kết thúc'] + [str(y) for y in nam] + ['Mục đích'])
+    v0 = r
+    for nh, kh, du, bd, kt, md in KDH_VAY:
+        o(ws, r, 1, nh); o(ws, r, 2, kh); o(ws, r, 3, du, fmt=SO1)
+        o(ws, r, 4, _dt.date.fromisoformat(bd), fmt='dd/mm/yyyy', fill=VANG); o(ws, r, 5, _dt.date.fromisoformat(kt), fmt='dd/mm/yyyy', fill=VANG)
+        for j, y in enumerate(nam):
+            f = (f'=IF($E{r}=$D{r},IF(YEAR($D{r})={y},$C{r},0),'
+                 f'$C{r}*MAX(0,MIN($E{r},DATE({y},12,31))-MAX($D{r},DATE({y},1,1))+1)/($E{r}-$D{r}+1))')
+            o(ws, r, 6 + j, f, fmt=SO)
+        o(ws, r, 14, md, italic=True, wrap=True)
+        r += 1
+    o(ws, r, 1, 'Tổng', bold=True, fill=XAM); o(ws, r, 3, f'=SUM(C{v0}:C{r-1})', fmt=SO1, bold=True, fill=XAM)
+    for j in range(len(nam)):
+        c_ = get_column_letter(6 + j)
+        o(ws, r, 6 + j, f'=SUM({c_}{v0}:{c_}{r-1})', fmt=SO, bold=True, fill=XAM)
+    rt = r; r += 1
+    o(ws, r, 1, 'Tỷ trọng 2028–2029'); o(ws, r, 3, f'=(H{rt}+I{rt})/C{rt}', fmt=PT); r += 1
+    o(ws, r, 1, 'Tiền + tiền gửi 30/09/2026'); o(ws, r, 3, KDH['tien'] + KDH['dt_nh'], fmt=SO1); r += 2
+    r = ghi_chu(ws, r, 'Auditor dẫn BSC 05/11/2026: ~64% dư nợ trả gốc trong 2028–2029 (có lẽ tính theo năm bắt đầu trả). Cách trả đều cho tỷ trọng thấp hơn — chưa đối chiếu được báo cáo BSC.', merge_to=14)
+    r += 1
+    r = tieu_de(ws, r, 'Tồn kho (bất động sản dở dang) theo dự án — thuyết minh 10 (tỷ đồng)')
+    r = dau_bang(ws, r, ['Dự án', '', '30/09/2026', '31/12/2025', 'Tăng'])
+    h0 = r
+    for ten, a1, a0 in KDH_HTK_DU_AN:
+        o(ws, r, 1, ten); ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=2)
+        o(ws, r, 3, a1, fmt=SO1); o(ws, r, 4, a0, fmt=SO1); o(ws, r, 5, f'=C{r}-D{r}', fmt=SO1); r += 1
+    o(ws, r, 1, 'Tổng', bold=True, fill=XAM)
+    for c_ in 'CDE':
+        o(ws, r, ' CDE'.index(c_) + 2, f'=SUM({c_}{h0}:{c_}{r-1})', fmt=SO1, bold=True, fill=XAM)
+    r += 1
+    r = ghi_chu(ws, r, 'Lãi vay vốn hóa vào tồn kho 9T/2026: 822,0 tỷ. Toàn bộ quyền sử dụng đất các dự án trên đã thế chấp cho khoản vay (TM 10).', merge_to=14)
+
     # ---------------- Sheet KDH cũ
     h = wb['KDH'] if 'KDH' in wb.sheetnames else None
     if h is not None:
@@ -745,6 +810,7 @@ def kdh():
         h['T37'] = ('Ghi chú (cập nhật 08/11/2026): Q4/2026 (cột R) lấy từ sheet "Ước tính Q4-26 & 2027" (Gladia: số căn × lãi mỗi căn; phần tự làm). '
                     'Giá dự kiến (ô J4) lấy từ sheet "Định giá" (RNAV trừ chiết khấu 37% và P/B 1,1; mỗi cách 50%).')
     them_nguon(wb)
+    wb._external_links = []
     out = DST.format(m='KDH')
     wb.save(out)
     return out

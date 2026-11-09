@@ -8,7 +8,11 @@ GIA_NGAY = '06/11/2026'
 HAG = dict(
     ma='HAG', ten='CTCP Hoàng Anh Gia Lai (HAGL)', gia=13600, so_cp=1267.399283,  # triệu cp
     vcsh_me=17590.7 - 1646.5,  # VCSH 30/09/2026 trừ lợi ích cổ đông không kiểm soát
-    vay=5472.8 + 3250.7, tien=87.3, tien_gui=1572.2,
+    vay=5472.8 + 3250.7, tien=87.3, tien_gui=400.0,
+    # Thuyết minh 5 BCTC Q3/2026 (đầu tư nắm giữ đến ngày đáo hạn): bản 2.3 gộp nhầm cả 1.572,2 tỷ là tiền gửi.
+    cho_vay=1055.9, lai_cho_vay=116.3,          # cho vay ngắn hạn (Souk Houng Heang Savannakhet 431,4; TACN Đông Gia Lai 178,9; khác 445,6) + lãi phải thu
+    hop_tac=1251.5 + 29.5,                       # hợp đồng hợp tác kinh doanh dài hạn (Stung Treng 670; Savannakhet 316; Cà phê Champa 250; khác) + lãi
+    hgi_ipo=1139.0,                              # TM 4.2: tiền nhận từ HGI chào bán cổ phiếu, tài khoản phong tỏa, giải tỏa 07/10/2026 (đồng thời là khoản phải trả 1.139 ở TM 24)
 )
 
 # Doanh thu, giá vốn theo mảng (tỷ). Nguồn: 2021–2025 sheet 'PT theo nganh' của file mẫu (lấy từ thuyết minh BCTC năm);
@@ -134,13 +138,13 @@ KDH = dict(
 # Dự án và quỹ đất. Nguồn ghi từng dòng.
 KDH_DU_AN = [
     dict(ten='Gladia by the Waters – thấp tầng (Clarita + Emeria)', noi='Bình Trưng (Thủ Đức cũ)', ha='11,8 (cả dự án)',
-         sp='226 căn (159 Clarita + 67 Emeria)', so_huu='49% (từ 23/06/2026; trước đó 51%)',
+         sp='226 căn (159 Clarita + 67 Emeria)', so_huu='48,95% (từ 23/06/2026; trước đó 50,95%)',
          tien_do='Đã có sổ hồng (25/01/2026). Bàn giao lũy kế 95 căn đến 30/09/2026; ~60% đã bán (đến Q2/26).',
          doanh_thu='Đang ghi từ Q3/2025. Q4/26: 15 căn; 2027: 30 căn.',
          loi_nhuan='~18 tỷ lãi/căn ở cấp dự án (sau thuế) → ~8,85 tỷ/căn phần KDH (Q3/26: 132,7 tỷ lãi liên doanh / 15 căn).',
          nguon='Vietcap IQ qua 24hmoney (Q3/26); HSC qua elibook (08/2026); nhadautu 27/01/2026; BSC 08/2025'),
     dict(ten='Gladia Heights – cao tầng', noi='Bình Trưng (Thủ Đức cũ)', ha='trong 11,8 ha',
-         sp='616 căn hộ + 23 căn thương mại', so_huu='49%',
+         sp='616 căn hộ + 23 căn thương mại', so_huu='48,95%',
          tien_do='Giấy phép xây dựng 02/02/2026; xong phần móng (07/2026). Mở bán 01/08/2026 ~500 căn, >90% khách đặt mua, giá trị ~4.000 tỷ. Đợt 2 dự kiến Q4/2026.',
          doanh_thu='Bàn giao từ Q4/2027.',
          loi_nhuan='Doanh thu cả dự án ~6.000 tỷ, lợi nhuận ~2.000 tỷ (cấp dự án) → phần KDH ~980 tỷ, ghi 2027–2028. Giá rao bán 83–91 triệu/m².',
@@ -169,9 +173,9 @@ KDH_DU_AN = [
     dict(ten='Phong Phú 2 (MBS gọi Green Village)', noi='Bình Chánh', ha='132,9 (61 ha thương phẩm)',
          sp='Nhà ở', so_huu='100%', tien_do='Đã giải phóng mặt bằng; pháp lý đang làm.',
          doanh_thu='Chưa có lịch.', loi_nhuan='MBS: giá sổ sách 4.661 tỷ.', nguon='BSC 08/2025; MBS 30/10/2025 (tên gọi cần đối chiếu)'),
-    dict(ten='An Lập (Cát Lái)', noi='Cát Lái (Thủ Đức cũ)', ha='8,2', sp='Nhà ở', so_huu='99%',
-         tien_do='Mua Q1/2026 với giá ~2.553 tỷ; đã có quy hoạch 1/500. Ghi lãi mua rẻ 285 tỷ ở Q1/26.',
-         doanh_thu='Chưa có lịch.', loi_nhuan='Tính theo giá mua 2.553 tỷ.', nguon='DSC báo cáo Q1/2026; BCTC Q1/26'),
+    dict(ten='An Lập (khu nhà ở phường Cát Lái)', noi='Cát Lái (Thủ Đức cũ); BCTC xếp nhóm Bình Trưng Đông', ha='8,2', sp='Nhà ở', so_huu='99%',
+         tien_do='Mua 02/03/2026 giá 2.552,8 tỷ; tại ngày mua: hàng tồn kho theo giá trị hợp lý 5.429,5 tỷ, kèm nợ OCB 2.100 tỷ và thuế hoãn lại 517,2 tỷ; lãi mua rẻ 285,2 tỷ. Có quy hoạch 1/500. Tồn kho 30/09/2026: 5.566,8 tỷ.',
+         doanh_thu='Chưa có lịch.', loi_nhuan='Tính theo giá sổ sách 5.566,8 tỷ (đã gồm phần đánh giá lại); nợ và thuế hoãn lại trừ ở dòng chung.', nguon='BCTC Q3/26 thuyết minh 4.1, 10, 23'),
     dict(ten='Mả Lạng và Chợ Gà – Gạo (dự án BT, trung tâm TP.HCM)', noi='Quận 1 cũ', ha='~4,01',
          sp='Chỉnh trang đô thị (đổi đất lấy hạ tầng)', so_huu='Đang lập quy hoạch',
          tien_do='Được giao lập quy hoạch (05/2026). Hạn mức tín dụng VietinBank ~13.500 tỷ ký 22/10/2026.',
@@ -182,7 +186,7 @@ KDH_DU_AN = [
 # (quý, doanh thu, LNTT, thuế cả quý, NCI, LN mẹ, khoản một lần trước thuế, mô tả, thuế tối thiểu gắn khoản, thuế tối đa gắn khoản)
 KDH_CAU_NOI = [
     ('Q1/26', 281.4, 355.7, 28.6, 45.7, 281.4, 285.2, 'lãi mua rẻ An Lập (thu nhập kế toán, thường không chịu thuế)', 0.0, 0.0),
-    ('Q2/26', 160.6, 802.1, 30.3, 20.2, 751.6, 896.3, 'ghi nhận lại 875 tỷ lãi 2023 khi mất quyền kiểm soát Gladia + 22 tỷ lãi bán 2% vốn', 0.0, 30.3),
+    ('Q2/26', 160.6, 802.1, 30.3, 20.2, 751.6, 896.3, 'ghi nhận lại 874,7 tỷ lãi cũ khi mất quyền kiểm soát Bình Trưng Mới + 21,6 tỷ lãi bán 2% vốn (TM 4.3); TM 31: không có thuế trong lãi lỗ gắn khoản này', 0.0, 0.0),
     ('Q3/26', 41.4, 189.0, 20.3, -6.9, 175.6, 129.4, 'bồi thường chấm dứt hợp đồng đất', 0.0, 20.3),
 ]
 KDH_LN_QUY = [  # (quý, doanh thu, LN mẹ, sau loại (thấp), sau loại (cao), ghi chú)
@@ -208,7 +212,7 @@ KDH_GD_27 = [
     ('gl_lai', 'Lãi phần KDH mỗi căn', 'tỷ/căn', 7.5, 8.85, 10.0, 'Q3/26.'),
     ('gh_tl', 'Gladia Heights: tỷ lệ bàn giao trong 2027', '%', 0, 35, 60, 'Bàn giao từ Q4/2027 (CafeF 30/07/2026) → chỉ một phần rơi vào 2027.'),
     ('gh_ln', 'Gladia Heights: lợi nhuận cả dự án', 'tỷ', 1700, 2000, 2200, 'CafeF/elibook 08/2026: ~2.000 tỷ.'),
-    ('gh_sh', 'Phần KDH', '%', 49, 49, 49, 'Sau khi bán 2% vốn (23/06/2026).'),
+    ('gh_sh', 'Phần KDH', '%', 48.95, 48.95, 48.95, 'BCTC Q3/26 thuyết minh 4.3, 15: 48,95% từ 23/06/2026.'),
     ('kcn_ha', 'KCN Lê Minh Xuân: diện tích cho thuê trong năm', 'ha', 5, 15, 25, 'Giả định; kinh doanh từ 2027 (BSC, Vietcap).'),
     ('kcn_gia', 'Giá thuê đất KCN (trả một lần)', 'triệu đ/m²', 4.5, 5.5, 6.5, 'Giả định ~200–250 USD/m² cho KCN TP.HCM — cần kiểm lại bằng báo cáo thị trường.'),
     ('kcn_bien', 'Biên gộp KCN', '%', 25, 35, 45, 'Tiền sử dụng đất 2.689 tỷ / ~102 ha ≈ 2,6 triệu/m² + hạ tầng (MBS).'),
@@ -222,17 +226,39 @@ KDH_GD_27 = [
 ]
 
 # RNAV: giá trị từng dự án (tỷ), cột: tên, giá trị MBS, phần KDH, cách tính, nguồn
-KDH_RNAV = [
+# RNAV bản 2.4: dự án định giá bằng giá sổ sách lấy theo thuyết minh 10 BCTC Q3/2026 (30/09/2026);
+# dự án định giá bằng chiết khấu dòng tiền giữ theo MBS 30/10/2025 (chưa cập nhật theo ngày — ghi rõ).
+KDH_RNAV = [  # (tên, giá trị gốc, hệ số, cách tính, nguồn)
     ('Gladia: lãi còn lại phần KDH, chiết khấu theo lịch bàn giao (12%/năm)', None, 'tính riêng',
-     'thấp tầng 15 căn Q4/26, 30 căn 2027, 86 căn 2028 × 18,05 tỷ; cao tầng 2.000 tỷ: 35% năm 2027, 65% năm 2028; × 49%', 'Tự tính từ BCTC Q3/26, 24hmoney, CafeF'),
-    ('Khoản đầu tư vào liên doanh Gladia (giá sổ sách)', 1276.5, 1.0, 'giá sổ sách', 'BCTC Q3/26'),
-    ('The Solina', 3090, 1.0, 'MBS: chiết khấu dòng tiền', 'MBS 30/10/2025'),
-    ('Phong Phú 2 / Green Village', 4661, 1.0, 'MBS: giá sổ sách', 'MBS 30/10/2025'),
-    ('Tân Tạo (đã trừ 30% rủi ro pháp lý)', 25352, 0.7, 'MBS: chiết khấu dòng tiền × 70%', 'MBS 30/10/2025; NSI trừ 30%'),
-    ('KCN Lê Minh Xuân mở rộng', 1982, 1.0, 'MBS: chiết khấu dòng tiền', 'MBS 30/10/2025'),
-    ('Bình Trưng – Bình Trưng Đông', 7146, 1.0, 'MBS: giá sổ sách', 'MBS 30/10/2025'),
-    ('An Lập (Cát Lái)', 2553, 1.0, 'giá mua Q1/2026', 'DSC Q1/2026'),
-    ('Dự án khác', 2742, 1.0, 'MBS: giá sổ sách', 'MBS 30/10/2025'),
+     'thấp tầng 15 căn Q4/26, 30 căn 2027, 86 căn 2028; cao tầng 2.000 tỷ: 35% 2027, 65% 2028; × 48,95%', 'Tự tính từ BCTC Q3/26, 24hmoney, CafeF'),
+    ('Khoản đầu tư vào liên doanh Gladia (vốn góp 1.143,7 + lãi đã ghi 132,7)', 1276.5, 1.0, 'giá sổ sách, chiết khấu đến mốc hoàn vốn giả định', 'BCTC Q3/26 thuyết minh 15'),
+    ('The Solina (11A)', 3090, 1.0, 'MBS: chiết khấu dòng tiền (10/2025)', 'MBS 30/10/2025'),
+    ('Tân Tạo (đã trừ 30% rủi ro pháp lý)', 25352, 0.7, 'MBS: chiết khấu dòng tiền (10/2025) × 70%', 'MBS 30/10/2025; NSI trừ 30%'),
+    ('KCN Lê Minh Xuân mở rộng', 1982, 1.0, 'MBS: chiết khấu dòng tiền (10/2025)', 'MBS 30/10/2025'),
+    ('Bình Trưng Đông (Bình Trưng 5.037,9 + Đoàn Nguyên 3.527,8)', 8565.7, 1.0, 'giá sổ sách 30/09/2026', 'BCTC Q3/26 thuyết minh 10'),
+    ('An Lập (khu nhà ở phường Cát Lái; BCTC xếp nhóm Bình Trưng Đông)', 5566.8, 1.0, 'giá sổ sách 30/09/2026 (giá trị hợp lý lúc mua 5.429,5 + chi thêm)', 'BCTC Q3/26 thuyết minh 4.1, 10'),
+    ('Phong Phú 2', 1959.7, 1.0, 'giá sổ sách 30/09/2026', 'BCTC Q3/26 thuyết minh 10'),
+    ('Các dự án khác', 2283.6, 1.0, 'giá sổ sách 30/09/2026', 'BCTC Q3/26 thuyết minh 10'),
+]
+KDH_THUE_HOAN_LAI = 1056.1  # thuế TNDN hoãn lại phải trả 30/09/2026 (gồm 517,2 từ mua An Lập theo giá trị hợp lý)
+KDH_HTK_DU_AN = [  # thuyết minh 10 (ngàn tỷ → tỷ): (dự án, 30/09/2026, 31/12/2025)
+    ('Khang Phúc – Khu dân cư Tân Tạo', 9377.9, 8680.5), ('An Lập – Bình Trưng Đông', 5566.8, 0.0),
+    ('Bình Trưng – Bình Trưng Đông', 5037.9, 4825.1), ('Đoàn Nguyên – Bình Trưng Đông', 3527.8, 3482.7),
+    ('Khang Phúc – Khu dân cư Bình Hưng 11A (The Solina)', 2158.3, 2005.1), ('Khang Phúc – Khu định cư Phong Phú 2', 1959.7, 1891.5),
+    ('Các dự án khác', 2283.6, 2374.3),
+]
+KDH_VAY = [  # thuyết minh 23 (tỷ): (ngân hàng, khoản, dư nợ, bắt đầu trả gốc, kết thúc, mục đích)
+    ('OCB Q4', 'ngắn hạn', 1479.0, '2027-04-20', '2027-04-20', 'nhận chuyển nhượng đất xã Bình Hưng'),
+    ('Bên liên quan', 'ngắn hạn', 172.0, '2027-06-30', '2027-06-30', 'vay bên liên quan (kỳ hạn chưa ghi — giả định trong 12 tháng)'),
+    ('OCB Q4', 'dài hạn 1', 2100.0, '2028-10-26', '2030-01-28', 'dự án nhà ở phường Cát Lái (An Lập)'),
+    ('OCB Phú Nhuận', 'dài hạn 1', 605.0, '2030-03-25', '2033-06-19', 'đất xã Bình Hưng'),
+    ('OCB Phú Nhuận', 'dài hạn 2', 1165.0, '2030-03-25', '2033-06-29', 'nhận chuyển nhượng vốn Bình Trưng Mới'),
+    ('MB', 'dài hạn 1', 3025.4, '2028-07-25', '2032-05-07', 'KCN Lê Minh Xuân GĐ1, 11A GĐ1, Tân Tạo A'),
+    ('MB', 'dài hạn 2', 2815.4, '2029-03-25', '2033-01-19', 'KCN Lê Minh Xuân GĐ2–3, 11A GĐ2, Tân Tạo A'),
+    ('MB', 'dài hạn 3', 479.8, '2029-06-25', '2033-03-31', 'góp vốn Công ty TNHH Tư vấn Quốc tế'),
+    ('VietinBank', 'dài hạn 1', 3015.7, '2027-02-24', '2031-02-24', 'Tân Tạo – Khu A'),
+    ('VietinBank', 'dài hạn 2', 219.3, '2028-04-01', '2030-04-01', 'Đoàn Nguyên – Bình Trưng Đông cao tầng'),
+    ('VietinBank', 'dài hạn 3', 2700.0, '2029-09-25', '2033-09-25', 'nhà ở Bình Trưng, Cát Lái'),
 ]
 KDH_HTK_TANG = 29912.7 - 23086.4 - 2553  # chỉ dùng trong độ nhạy (A18)
 

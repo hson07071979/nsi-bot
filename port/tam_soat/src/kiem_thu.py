@@ -106,11 +106,18 @@ ghi('T09', 'Quét lỗi công thức cả hai file (sau tính lại bằng Libre
 
 # T11
 def s11(wb):
-    w = wb['Lịch tiền']; rr = row_of(w, '− Chi đầu tư'); w.cell(rr, 3).value = 3600
+    w = wb['Lịch tiền']
+    for lab in ('+ Thu hồi cho bên ngoài vay', '+ Tiền HGI chào bán'):
+        rr = row_of(w, lab)
+        for c in (2, 3, 4): w.cell(rr, c).value = 0
 W = tinh_lai('HAG', s11, 't11')
-rv = row_of(W['Lịch tiền'], '+ Vay mới cần thêm')
-ghi('T11', 'HAG: chi đầu tư 2027 2.400 → 3.600 tỷ, lịch tiền phát hiện cần vay', H0['Lịch tiền'].cell(rv, 3).value, round(W['Lịch tiền'].cell(rv, 3).value, 1), W['Lịch tiền'].cell(rv, 3).value > 0,
-    'mô hình giả định vay được; chưa có ràng buộc hạn mức')
+w0, w1 = H0['Lịch tiền'], W['Lịch tiền']
+rv = row_of(w1, '+ Vay mới cần thêm')
+tong1 = sum(w1.cell(rv, c).value for c in (2, 3, 4)); tong0 = sum(w0.cell(rv, c).value for c in (2, 3, 4))
+rk = row_of(w0, 'Cơ sở')
+ghi('T11', 'HAG: bỏ thu hồi cho vay và tiền HGI trong lịch tiền (giữ tiền đầu kỳ 487,3) → lịch tiền phát hiện cần vay; bảng kịch bản đọc công thức',
+    round(tong0, 1), round(tong1, 1), abs(tong1 - 784.8) < 2 and abs(w1.cell(rk, 7).value - tong1) < 1,
+    'khớp phép thử của auditor (~785 tỷ); ô kịch bản “Cơ sở” cũng đổi theo vì là công thức. Chưa có ràng buộc hạn mức vay')
 
 KQ.append(dict(test='T10', mo_ta='Đối chiếu P/E, P/B lịch sử giữa sheet Định giá và sheet cũ', truoc='', sau='', ket_qua='CHƯA KIỂM',
                ghi_chu='Sheet cũ dùng P/E Vietstock (2025: 9,17); sheet mới dùng giá điều chỉnh VNDirect + EPS Vietcap (10,48). Chưa hòa giải.'))

@@ -72,7 +72,7 @@ LN_9T_HAG_LOI = HAG_LN_9T_SAU_LOAI  # 850,7: LN mẹ 9T/26 sau khi loại miễn
 LN_9T_HAG_BC = 1125.5635 + 900.1796 + 405.796
 
 
-def hag_dinh_gia(pe=10.0, pb=1.1, kb='co_so', he_so_chuoi=8.0, he_so_sr=10.0, he_so_xdcb=0.0, nci=0.14):
+def hag_dinh_gia(pe=10.0, pb=1.1, kb='co_so', he_so_chuoi=8.0, he_so_sr=10.0, he_so_xdcb=0.0, nci=0.14, thu_hoi=1.0, he_bcc=0.0):
     q4 = hag_q4(kb)
     n27 = hag_27(kb)
     sc = HAG['so_cp']
@@ -102,7 +102,8 @@ def hag_dinh_gia(pe=10.0, pb=1.1, kb='co_so', he_so_chuoi=8.0, he_so_sr=10.0, he
             ('Chăn nuôi, nhà xưởng đang xây', 765.0 + 79.8 + 96.3, 0.5, 'giá gốc × 0,5 — mảng heo đã thu hẹp')]
     tong_ev = sum(x[3] for x in gt) + sum(v * h for _, v, h, _ in xdcb)
     no_rong = HAG['vay'] - HAG['tien'] - HAG['tien_gui']
-    truoc_ts = tong_ev - no_rong
+    tstc = (HAG['cho_vay'] + HAG['lai_cho_vay']) * thu_hoi + HAG['hop_tac'] * he_bcc
+    truoc_ts = tong_ev - no_rong + tstc
     ts = truoc_ts * nci
     von_cp = truoc_ts - ts
     gia_sotp = von_cp / sc * 1000
@@ -111,14 +112,15 @@ def hag_dinh_gia(pe=10.0, pb=1.1, kb='co_so', he_so_chuoi=8.0, he_so_sr=10.0, he
     gia_pb_lt = pb_ly_thuyet * bv26
     gia_pb_nganh = 0.77 * bv26
     gia_hop = (gia_pe + gia_pb + gia_sotp) / 3
-    return dict(roe27=roe27, pb_lt=pb_ly_thuyet, gia_pb_lt=gia_pb_lt, gia_pb_nganh=gia_pb_nganh, q4=q4, n27=n27, eps26=eps26, eps27=eps27, bv26=bv26, gia_pe=gia_pe, gia_pb=gia_pb,
+    return dict(tstc=tstc, roe27=roe27, pb_lt=pb_ly_thuyet, gia_pb_lt=gia_pb_lt, gia_pb_nganh=gia_pb_nganh, q4=q4, n27=n27, eps26=eps26, eps27=eps27, bv26=bv26, gia_pe=gia_pe, gia_pb=gia_pb,
                 sotp=gt, xdcb=xdcb, tong_ev=tong_ev, no_rong=no_rong, ts=ts, von_cp=von_cp,
                 gia_sotp=gia_sotp, gia_hop=gia_hop, pe=pe, pb=pb)
 
 
 # ------------------------------------------------------------ KDH định giá
 GL_CON_LAI = 226 - 95
-GL_LAI_CAN_DA = 132.7 / 0.49 / 15  # lãi cấp dự án mỗi căn
+SH_GL = 0.4895
+GL_LAI_CAN_DA = 132.7 / SH_GL / 15  # lãi cấp dự án mỗi căn
 
 
 # Ngày định giá: 30/09/2026. Mốc dòng tiền = giữa kỳ ghi nhận; giả định tiền về cùng lúc ghi lãi (chưa xác minh).
@@ -138,9 +140,9 @@ def gladia_lich(ck=0.12, lai_can=None, lai_cao=2000.0):
     for ten, sl, loai, moc, t in GL_LICH:
         if loai == 'can':
             n = sl if sl is not None else GL_CON_LAI - 45
-            goc = n * lc * 0.49
+            goc = n * lc * SH_GL
         else:
-            goc = sl * lai_cao * 0.49
+            goc = sl * lai_cao * SH_GL
         rows.append((ten, moc, t, goc, 1 / (1 + ck) ** t, goc / (1 + ck) ** t))
     return rows
 
@@ -150,7 +152,7 @@ def gladia_pv(ck=0.12, lai_can=None):
     return sum(r[3] for r in rows), sum(r[5] for r in rows)
 
 
-def kdh_rnav(cat_tan_tao=0.30, ck_lai=0.12, them_htk=False, he_von=1.0):
+def kdh_rnav(cat_tan_tao=0.30, ck_lai=0.12, them_htk=False, he_von=1.0, he_dtl=1.0):
     goc, gl = gladia_pv(ck_lai)
     rows = []
     for ten, v, he, cach, nguon in KDH_RNAV:
@@ -166,7 +168,7 @@ def kdh_rnav(cat_tan_tao=0.30, ck_lai=0.12, them_htk=False, he_von=1.0):
     if them_htk:
         rows.append(('Tiền đổ thêm vào dự án từ 10/2025 (độ nhạy)', KDH_HTK_TANG, 'HTK tăng trừ An Lập', 'BCTC'))
     tong = sum(r[1] for r in rows)
-    rnav = tong + KDH['tien'] + KDH['dt_nh'] - KDH['vay'] - KDH['thieu_so']
+    rnav = tong + KDH['tien'] + KDH['dt_nh'] - KDH['vay'] - KDH['thieu_so'] - KDH_THUE_HOAN_LAI * he_dtl
     return dict(rows=rows, tong=tong, rnav=rnav, cp=rnav / KDH['so_cp'] * 1000, gl_goc=goc)
 
 
@@ -182,36 +184,64 @@ def kdh_dinh_gia(ck_rnav=0.37, pb=1.1, cat_tan_tao=0.30, them_htk=False, he_von=
                 ck_hien=1 - KDH['gia'] / r['cp'], n27=n27)
 
 
-HAG_TIEN_GD = {  # giả định lịch tiền (tỷ). Ghi rõ là proxy.
-    'tien_dau': 87.3 + 1572.2,  # tiền + tiền gửi có kỳ hạn 30/09/2026 (chưa trừ phần bị cầm cố — chưa biết)
+KY = ('Q4/26', '2027', '2028')
+HAG_TIEN_GD = {  # giả định lịch tiền (tỷ). Proxy, ghi rõ.
+    'tien_dau': 87.3 + 400.0,  # tiền + tiền gửi có kỳ hạn 30/09/2026 (TM 4.1, 5)
     'tien_toi_thieu': 500.0,
-    'khau_hao': {'Q4/26': 150.0, '2027': 600.0, '2028': 650.0},  # 9T/26: 445 tỷ
+    'hgi_ipo': {'Q4/26': 1139.0, '2027': 0.0, '2028': 0.0},  # TM 4.2: giải tỏa 07/10/2026 — tiền của HGI (HAG còn 74,79%), dùng theo phương án chào bán
+    'thu_hoi_cho_vay': {'Q4/26': 0.0, '2027': 586.1, '2028': 586.1},  # 1.172,2 tỷ cho vay + lãi, giả định thu 50%/50% 2027–2028
+    'khau_hao': {'Q4/26': 150.0, '2027': 600.0, '2028': 650.0},
     'von_luu_dong': {'Q4/26': 0.0, '2027': -300.0, '2028': -300.0},
-    'capex': {'Q4/26': 600.0, '2027': 2400.0, '2028': 1800.0},  # 9T/26: 1.774 tỷ (~590/quý)
-    'cho_vay_rong': {'Q4/26': 0.0, '2027': 0.0, '2028': 0.0},  # 9T/26: ~920 tỷ — giả định dừng
-    'tra_goc_dai_han': {'Q4/26': 0.0, '2027': 0.0, '2028': 1000.0},  # trái phiếu 1.000 tỷ 08/2028
-    'lnst_2028_tang': 0.30,  # giả định LNST 2028 = 2027 × 1,3 (cà phê vào số)
+    'capex': {'Q4/26': 600.0, '2027': 2400.0, '2028': 1800.0},
+    'cho_vay_rong': {'Q4/26': 0.0, '2027': 0.0, '2028': 0.0},
+    'tra_goc_dai_han': {'Q4/26': 0.0, '2027': 0.0, '2028': 1000.0},
+    'lnst_2028_tang': 0.30,
 }
+HAG_KICH_BAN_TIEN = [  # (tên, hệ số thu hồi cho vay, hệ số tiền HGI, hệ số chi đầu tư, cho vay mới/năm)
+    ('Cơ sở', 1.0, 1.0, 1.0, 0.0),
+    ('Không thu hồi được cho vay', 0.0, 1.0, 1.0, 0.0),
+    ('Không thu hồi + không dùng tiền HGI', 0.0, 0.0, 1.0, 0.0),
+    ('Chi đầu tư × 1,5', 1.0, 1.0, 1.5, 0.0),
+    ('Tiếp tục cho vay ~1.200 tỷ/năm', 1.0, 1.0, 1.0, 1200.0),
+]
 
 
-def hag_lich_tien(kb='co_so', capex_he=1.0, cho_vay=0.0):
+def hag_lich_tien(kb='co_so', capex_he=1.0, cho_vay=0.0, thu_hoi=1.0, hgi=1.0):
     g = HAG_TIEN_GD
     lnst = {'Q4/26': hag_q4(kb)['lnst'], '2027': hag_27(kb)['lnst']}
     lnst['2028'] = lnst['2027'] * (1 + g['lnst_2028_tang'])
     out, dau = [], g['tien_dau']
-    for k in ('Q4/26', '2027', '2028'):
+    for k in KY:
+        th = g['thu_hoi_cho_vay'][k] * thu_hoi
+        ipo = g['hgi_ipo'][k] * hgi
         tao = lnst[k] + g['khau_hao'][k] + g['von_luu_dong'][k]
         capex = g['capex'][k] * capex_he
         cv = g['cho_vay_rong'][k] + (cho_vay if k != 'Q4/26' else cho_vay / 4)
         chi = capex + cv + g['tra_goc_dai_han'][k]
-        truoc_vay = dau + tao - chi
+        truoc_vay = dau + tao + th + ipo - chi
         vay = max(0.0, g['tien_toi_thieu'] - truoc_vay)
         cuoi = truoc_vay + vay
-        out.append(dict(ky=k, dau=dau, lnst=lnst[k], kh=g['khau_hao'][k], vld=g['von_luu_dong'][k], tao=tao,
-                        capex=capex, cho_vay=cv, tra_goc=g['tra_goc_dai_han'][k], chi=chi,
-                        truoc_vay=truoc_vay, vay=vay, cuoi=cuoi))
+        out.append(dict(ky=k, dau=dau, lnst=lnst[k], kh=g['khau_hao'][k], vld=g['von_luu_dong'][k], tao=tao, thu_hoi=th, ipo=ipo,
+                        capex=capex, cho_vay=cv, tra_goc=g['tra_goc_dai_han'][k], chi=chi, truoc_vay=truoc_vay, vay=vay, cuoi=cuoi))
         dau = cuoi
     return out
+
+
+def kdh_lich_no():
+    """Phân bổ trả gốc đều theo thời gian giữa ngày bắt đầu và kết thúc (giả định — thuyết minh chỉ ghi khoảng thời gian)."""
+    import datetime as dt
+    nam = {}
+    for nh, kh, du, bd, kt, md in KDH_VAY:
+        a = dt.date.fromisoformat(bd); b = dt.date.fromisoformat(kt)
+        if a == b:
+            nam[a.year] = nam.get(a.year, 0) + du
+            continue
+        tong = (b - a).days
+        for y in range(a.year, b.year + 1):
+            s_ = max(a, dt.date(y, 1, 1)); e_ = min(b, dt.date(y, 12, 31))
+            if e_ >= s_:
+                nam[y] = nam.get(y, 0) + du * ((e_ - s_).days + 1) / (tong + 1)
+    return dict(sorted(nam.items()))
 
 
 def hag_nguoc(gia=None):

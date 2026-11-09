@@ -34,7 +34,7 @@ HAG_MO_TA = [
     ('Tiền và nợ (30/09/2026)',
      'Vốn chủ sở hữu (phần công ty mẹ) 15.944 tỷ. Nợ vay 8.724 tỷ: ngắn hạn 5.473 tỷ (OCB khoảng 3.843 tỷ, TPBank 674, '
      'HDBank 259, ngân hàng Lào/Campuchia), dài hạn 3.251 tỷ (gồm trái phiếu 2.000 tỷ đáo hạn 2029 và 1.000 tỷ đáo hạn 2028, '
-     'OCBS thu xếp). Tiền mặt chỉ 87 tỷ, tiền gửi có kỳ hạn 1.572 tỷ. Lãi vay quý 3: 248 tỷ.\n'
+     'OCBS thu xếp). Tiền mặt chỉ 87 tỷ, tiền gửi có kỳ hạn 400 tỷ. HAG còn cho bên ngoài vay ngắn hạn 1.056 tỷ (+116 tỷ lãi phải thu) và góp 1.252 tỷ vào hợp đồng hợp tác kinh doanh dài hạn (thuyết minh 5). Lãi vay quý 3: 248 tỷ.\n'
      'Năm 2026 DATC miễn 1.534,5 tỷ lãi trái phiếu cũ (Q1 ~750 tỷ, Q2 ~784 tỷ) — khoản một lần, không lặp lại. '
      'Tiền đang nằm trong vườn chưa cho thu: chi phí xây dựng dở dang 10.525 tỷ (cà phê 3.920; vườn cây ăn quả 5.664; '
      'chăn nuôi 765). 9 tháng 2026 tiền từ kinh doanh chỉ 353 tỷ, chi đầu tư 1.702 tỷ → phần thiếu phải đi vay.'),
@@ -81,8 +81,8 @@ HAG_MOC = [
     ('04/2029', 'Đáo hạn lô trái phiếu 2.000 tỷ', 'Cần tiền trả nợ hoặc đảo nợ'),
 ]
 
-HAG_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (công bố 30/10/2026). Phiên bản 2.3 (09/11/2026, sửa theo tái audit và audit Excel). '
-                  'Chưa xác minh: thuế và phần thiểu số của khoản miễn lãi DATC; diện tích sầu riêng cho trái 2026 (600 hay 1.200 ha); bản đồ vườn đang cho trái và vườn dở dang; lịch nợ đến hạn.')
+HAG_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (công bố 30/10/2026). Phiên bản 2.4 (09/11/2026). '
+                  'Còn mở (P0): thuế và thiểu số của khoản miễn lãi DATC; bản đồ vườn đang cho trái và vườn dở dang; lịch đáo hạn từng khoản vay ngắn hạn; khả năng thu hồi 1.172 tỷ cho vay. Khi còn P0 mở, trang không phát sinh đề xuất MUA.')
 
 HAG_KET_LUAN = ('THEO DÕI — CHƯA THẤY BIÊN AN TOÀN trong kịch bản cơ sở. Các cách định giá cho 6.500–14.200 đ (giá 13.600 đ); '
                 'chỉ khi cộng toàn bộ vườn dở dang (chưa loại trùng) mới lên ~16.700 đ. Ở giá này, P/E 10 đòi lãi 2027 ~1.720 tỷ, cao hơn ước tính 1.394 tỷ.')
@@ -95,8 +95,10 @@ HAG_PITCH = (
     'Hai con số là hai kịch bản, chưa có thuyết minh thuế để chốt. Lý do giảm: quý 2 bán chuối kém và chi phí lãi vay tăng (~195 tỷ/quý ở 6 tháng đầu, 248 tỷ ở quý 3).\n\n'
     'Quý 3 lãi 406 tỷ, biên gộp 46%. Quý 4 là quý thu sầu riêng Lào trái vụ; ước tính cơ sở lãi quý 4 khoảng 430 tỷ (kịch bản thấp 164, cao 763 — đổi cùng lúc nhiều giả định). '
     'Riêng diện tích sầu riêng cho trái 600 ha thay vì 1.200 ha làm lãi quý 4 giảm khoảng 88 tỷ.\n\n'
-    'Năm 2027 ước lãi khoảng 1.390 tỷ (1.100 đ/cổ phiếu). Lịch tiền: nếu chi đầu tư giữ nhịp 9 tháng qua (~2.400 tỷ/năm) và HAG dừng cho vay ra ngoài, tiền tự tạo ra đủ trả đầu tư đến 2028 mà không cần vay ròng thêm — với điều kiện ngân hàng tiếp tục đảo 5.473 tỷ nợ ngắn hạn. '
-    'Nếu đẩy nhanh cà phê (chi gấp 1,5 lần) hoặc tiếp tục cho vay ~1.200 tỷ/năm như 9 tháng qua, phải vay thêm khoảng 2.000–2.300 tỷ; kịch bản lãi thấp thì thiếu 2.700–5.400 tỷ.\n\n'
+    'Năm 2027 ước lãi khoảng 1.390 tỷ (1.100 đ/cổ phiếu). Tiền: bản 2.3 coi 1.660 tỷ là tiền và tiền gửi — sai. Theo thuyết minh 5, chỉ có 87 tỷ tiền và 400 tỷ tiền gửi; 1.172 tỷ còn lại là tiền HAG cho bên ngoài vay (lớn nhất là Souk Houng Heang Savannakhet 431 tỷ) và lãi phải thu. '
+    'Thêm 1.139 tỷ tiền HGI (công ty con, HAG còn 74,79%) thu từ chào bán cổ phiếu, giải tỏa ngày 07/10/2026 — tiền này dùng theo phương án chào bán của HGI. '
+    'Lịch tiền: nếu thu hồi được cho vay trong 2027–2028 và dùng tiền HGI cho đầu tư, HAG không cần vay thêm (kịch bản lãi cơ sở). Nếu không thu hồi được cho vay và không tính tiền HGI, cần vay thêm ~785 tỷ; đẩy nhanh cà phê (×1,5) cần ~870 tỷ; kịch bản lãi thấp cần 1.500–4.200 tỷ. '
+    'Tất cả giả định ngân hàng tiếp tục đảo 5.473 tỷ nợ ngắn hạn.\n\n'
     'Định giá trong kịch bản cơ sở: P/E 10 → 11.000 đ; P/B ngang DBC, PAN (0,77) → 9.950 đ; P/B theo lợi nhuận trên vốn ~8,5% → 6.500 đ; P/B 1,1 → 14.200 đ; cộng từng mảng (không tính vườn dở dang) → 12.800 đ. '
     'Đọc ngược: ở 13.600 đ, P/E 10 đòi lãi 2027 khoảng 1.720 tỷ (≈ sầu riêng Lào 11 tấn/ha thay vì 6), P/E 12 đòi khoảng 1.440 tỷ (≈ 6,7 tấn/ha). '
     'Số sầu riêng quý 4 (BCTC cuối tháng 1/2027) là dữ liệu sắp có giúp phân biệt. Theo dõi, không mua.'
@@ -104,12 +106,12 @@ HAG_PITCH = (
 
 HAG_RUI_RO = [
     'Sầu riêng Lào quý 4: 600 ha thay vì 1.200 ha → lãi quý 4 giảm ~88 tỷ; năng suất 2,5 tấn/ha → giảm thêm.',
-    'Tài trợ: phụ thuộc ngân hàng đảo 5.473 tỷ nợ ngắn hạn (OCB ~3.843 tỷ). Nếu tiếp tục cho vay ra ngoài như 9T (~920 tỷ) hoặc đẩy nhanh cà phê thì cần thêm ~2.000 tỷ.',
+    'Thanh khoản: tiền thật chỉ 487 tỷ; 1.172 tỷ nằm ở khoản cho bên ngoài vay (thu hồi chưa chắc) và nợ ngắn hạn 5.473 tỷ phải đảo hằng năm. Không thu hồi được cho vay và không dùng tiền HGI → cần vay thêm ~785 tỷ đến 2028 (kịch bản lãi cơ sở).',
     'Phụ thuộc Trung Quốc: giá chuối, kiểm dịch, đóng cửa khẩu đánh thẳng vào mảng tạo ra ~70% doanh thu.',
 ]
 
 HAG_DOI_Y = [
-    'Ba trạng thái tách riêng: (1) trạng thái nghiên cứu (chưa nghiệm thu / đủ dữ liệu); (2) kết luận phân tích (Theo dõi / Mua / Loại); (3) hành động danh mục (do anh Sơn duyệt).',
+    'Ba trạng thái tách riêng: (1) trạng thái nghiên cứu (chưa nghiệm thu / đủ dữ liệu); (2) kết luận phân tích (Theo dõi / Mua / Loại); (3) hành động danh mục (do anh Sơn duyệt). Cổng: còn bất kỳ mục P0 nào mở thì không được đề xuất MUA, dù giá thấp hơn giá trị bao nhiêu.',
     'Kích hoạt XEM LẠI (không tự đổi kết luận): BCTC quý mới; giá đi ra ngoài khoảng định giá; phát hành cổ phiếu hoặc vay mới lớn; lãi sau loại một lần thấp hơn cùng kỳ ≥ 30% (so cùng mùa vụ, không dùng ngưỡng tuyệt đối).',
     'Chỉ đề xuất MUA khi đủ: đủ dữ liệu (thuyết minh thuế, bản đồ vườn); luận điểm chưa bị bác; giá thị trường thấp hơn giá trị các cách trong kịch bản cơ sở ≥ 20% — ngưỡng này là biên an toàn cho sai số mô hình, CHƯA hiệu chỉnh bằng dữ liệu; lịch tiền không cần huy động vốn làm giảm giá trị mỗi cổ phiếu.',
     'Đề xuất LOẠI khi luận điểm bị bác: chuối mất biên gộp (< 40% hai quý cùng mùa), không đảo được nợ ngắn hạn, hoặc huy động vốn ở giá làm giảm giá trị mỗi cổ phiếu. Khi tín hiệu MUA và LOẠI cùng có: giữ Theo dõi và xem lại.',
@@ -128,7 +130,7 @@ HAG_NUMBERS = [
     ('Lãi quý 3/2026', '406 tỷ', '−2% so cùng kỳ; biên gộp 45,6% (Q3/25: 40,2%)'),
     ('Ước lãi quý 4/2026', '431 tỷ', 'thấp 164 – cao 763; nếu chỉ 600 ha sầu riêng: ~343'),
     ('Ước lãi 2027', '1.394 tỷ', 'EPS 1.100 đ; lợi nhuận trên vốn ~8,5%'),
-    ('Nợ vay / tiền + tiền gửi', '8.724 / 1.660 tỷ', 'nợ ngắn hạn 5.473 tỷ phải đảo; 9T cho vay ra ngoài ròng ~920 tỷ'),
+    ('Nợ vay / tiền + tiền gửi', '8.724 / 487 tỷ', 'cho bên ngoài vay 1.172 tỷ (gồm lãi); nợ ngắn hạn 5.473 tỷ phải đảo'),
     ('Giá đang hàm ý', 'lãi 2027 ~1.720 tỷ ở P/E 10', '≈ sầu riêng Lào 11 tấn/ha (cơ sở 6)'),
     ('Các cách định giá (cơ sở)', '6.500 – 14.200 đ', 'P/E 11.000 · P/B ngành 9.950 · P/B theo ROE 6.500 · P/B 1,1 14.200 · từng mảng 12.800'),
 ]
@@ -146,10 +148,14 @@ HAG_CHUOI = [  # (biến số, cơ chế, độ trễ, chỉ tiêu kiểm, ngư�
 ]
 
 HAG_TAI_TRO = [
-    ('Tiền từ kinh doanh 9T/2026 (đã trừ tiền lãi trả)', '353 tỷ', 'BCTC: Q1 144,6; Q2 74,1; Q3 134,7'),
+    ('Tiền và tương đương tiền 30/09/2026', '87,3 tỷ', 'BCTC TM 4.1'),
+    ('Tiền gửi có kỳ hạn', '400,0 tỷ', 'BCTC TM 5'),
+    ('Cho bên ngoài vay ngắn hạn + lãi phải thu', '1.055,9 + 116,3 tỷ', 'TM 5: Souk Houng Heang Savannakhet 431,4; TACN Đông Gia Lai 178,9; khác 445,6 — không phải tiền gửi'),
+    ('Hợp đồng hợp tác kinh doanh dài hạn + lãi', '1.251,5 + 29,5 tỷ', 'TM 5: Stung Treng 670; Savannakhet 316; Cà phê Champa 250 — không tính vào thanh khoản'),
+    ('Tiền HGI chào bán cổ phiếu (phong tỏa 30/09)', '1.139,0 tỷ', 'TM 4.2, 24, 35: giải tỏa 07/10/2026; đồng thời là khoản phải trả tới khi tăng vốn (08/10)'),
+    ('Tiền từ kinh doanh 9T/2026 (đã trừ tiền lãi trả)', '353 tỷ', 'BCTC lưu chuyển tiền'),
     ('Tiền lãi vay đã trả 9T', '956 tỷ', 'nằm trong dòng trên, không trừ lần nữa'),
     ('Chi xây dựng, mua tài sản 9T', '1.774 tỷ', 'BCTC (~590 tỷ/quý)'),
-    ('Cho vay ròng 9T (chi cho vay − thu hồi)', '~920 tỷ', 'BCTC: chi 3.010, thu hồi 2.090 — cần thuyết minh bên vay là ai'),
 ]
 
 HAG_OCBS = ('So với OCBS (cập nhật Q1/2026, cùng cơ sở lãi công ty mẹ): 2027F OCBS 5.160 tỷ vs NSI 1.394 tỷ. '
@@ -169,7 +175,7 @@ KDH_MO_TA = [
      '(quý 3: 132,7 tỷ). Đây là phần lãi được ghi nhận, chưa chắc là tiền đã chuyển về KDH — tiền chỉ về khi liên doanh chia cổ tức hoặc hoàn vốn. Vì vậy doanh thu hợp nhất 41 tỷ của quý 3 không có nghĩa là không bán được hàng.'),
     ('Lãi các năm tới đến từ đâu',
      '2026–2027: gần như chỉ Gladia thấp tầng (còn 131 căn chưa bàn giao; quý 3 cho thấy khoảng 8,85 tỷ lãi phần KDH mỗi căn — mới có 1 quý để suy ra, nên chỉ là ước tạm).\n'
-     'Q4/2027–2028: Gladia Heights (616 căn hộ; lợi nhuận cả dự án ~2.000 tỷ, KDH hưởng 49% ≈ 980 tỷ).\n'
+     'Q4/2027–2028: Gladia Heights (616 căn hộ; lợi nhuận cả dự án ~2.000 tỷ, KDH hưởng 48,95% ≈ 980 tỷ).\n'
      '2027: KCN Lê Minh Xuân mở rộng bắt đầu cho thuê.\n'
      '2028: Bình Trưng Đông và The Solina bắt đầu bàn giao.\n'
      '2028–2033: Tân Tạo (330 ha) — dự án lớn nhất, chiếm khoảng một nửa giá trị công ty.'),
@@ -181,7 +187,7 @@ KDH_MO_TA = [
      'Khách hàng: người mua ở và nhà đầu tư cá nhân thu nhập cao ở TP.HCM, thêm khách Hà Nội. '
      'Đối thủ: Vinhomes, Nam Long, Novaland, Đất Xanh, Phát Đạt, Gamuda Land, CapitaLand.'),
     ('Tiền và nợ (30/09/2026)',
-     'Vốn chủ sở hữu (phần công ty mẹ) 18.784 tỷ. Nợ vay 17.776 tỷ, tăng 75% so với đầu năm (chủ yếu dài hạn 16.125 tỷ) để mua An Lập, '
+     'Vốn chủ sở hữu (phần công ty mẹ) 18.784 tỷ. Nợ vay 17.776 tỷ, tăng 75% so với đầu năm (chủ yếu dài hạn 16.125 tỷ; trả gốc rải từ 2027 đến 2033 — thuyết minh 23) để mua An Lập (kèm 2.100 tỷ nợ OCB của An Lập), '
      'nộp tiền sử dụng đất và giải phóng mặt bằng. Tiền 6.199 tỷ. Hàng tồn kho (đất, nhà đang làm) 29.913 tỷ = 69% tổng tài sản.\n'
      'Lãi vay 9 tháng khoảng 862 tỷ nhưng ~822 tỷ được cộng vào giá trị dự án (không hiện trên lãi lỗ). Chi phí này vẫn là thật — '
      'sẽ làm giá vốn dự án cao lên khi bàn giao.'),
@@ -198,35 +204,35 @@ KDH_MOC = [
     ('2028–2033', 'Tân Tạo bàn giao theo giai đoạn; KCN Lê Minh Xuân cho thuê đến 2032', 'Nguồn lãi dài hạn chính'),
 ]
 
-KDH_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (báo chí đưa tin 02–03/11/2026; ngày công bố chính thức chưa xác minh). Phiên bản 2.3 (09/11/2026, sửa theo tái audit và audit Excel). '
-                  'Chưa có BCTC PDF đầy đủ: chưa xác minh thuế từng khoản một lần, tồn kho theo dự án, lịch nợ đến hạn, tiền về từ liên doanh Gladia.')
+KDH_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (công bố 30/10/2026, bản scan đã đọc bằng OCR — có thể lệch chữ số, đã đối chiếu tổng). Phiên bản 2.4 (09/11/2026). '
+                  'Còn mở (P0): giá trị các dự án chiết khấu dòng tiền vẫn lấy MBS 10/2025; lịch chia tiền liên doanh Gladia; cơ cấu căn Gladia. Khi còn P0 mở, trang không phát sinh đề xuất MUA.')
 
-KDH_KET_LUAN = ('THEO DÕI — giá gần giá trị ước tính. RNAV khoảng 24.200 đ/cp; giá 15.100 đ thấp hơn 37,5%, ngang mức chiết khấu ~37% (nguồn chưa có bảng gốc). '
-                'Giá trị ước tính hôm nay ~15.900 đ, chỉ cao hơn giá ~5%. Lãi sau loại khoản một lần chưa chốt được dấu vì thiếu thuyết minh thuế.')
+KDH_KET_LUAN = ('THEO DÕI — giá trị chưa đủ vững để làm chuẩn. RNAV ~24.400 đ/cp (dự án sổ sách cập nhật theo BCTC Q3/2026); giá 15.100 đ thấp hơn 38%. '
+                'Giá trị ước tính hôm nay ~16.000 đ (+6%), nhưng chỉ đổi mức trừ Tân Tạo từ 30% lên 50% là xuống ~14.700 đ (−3%).')
 
 KDH_PITCH = (
     'Khang Điền là công ty giữ đất sạch ở TP.HCM, kiếm tiền theo từng đợt bàn giao nhà. Năm 2026 trông xấu trên giấy: doanh thu 9 tháng chỉ 483 tỷ (−83%) '
     'và lợi nhuận 1.209 tỷ phần lớn đến từ khoản một lần — lãi mua rẻ An Lập 285 tỷ, ghi nhận lại 875 tỷ lãi cũ và 22 tỷ lãi bán vốn khi Gladia chuyển sang liên doanh, 129 tỷ bồi thường đất. '
-    'Loại các khoản đó ra lãi bao nhiêu phụ thuộc thuế gắn với từng khoản: nếu không chịu thuế, 9 tháng lỗ ~102 tỷ; nếu gánh hết thuế báo cáo, lỗ ~52 tỷ; nếu chịu 20% (phép thử), lãi ~103 tỷ. '
-    'Chưa có thuyết minh thuế nên chưa chốt. Nhận định chưa kiểm: lãi mua rẻ và khoản ghi nhận lại lãi cũ thường không phát sinh thuế trong kỳ, nên khả năng nghiêng về hai kịch bản đầu.\n\n'
+    'Thuyết minh thuế (31) cho thấy: thuế hiện hành 9 tháng chỉ 89 tỷ, thuế hoãn lại vào lãi lỗ là thu nhập 10 tỷ; khoản thuế hoãn lại 273 tỷ liên quan việc mất quyền kiểm soát Bình Trưng Mới chỉ nằm ở bảng cân đối. '
+    'Nghĩa là khoản lãi 896 tỷ quý 2 không gánh thuế trong lãi lỗ. Loại các khoản một lần, 9 tháng lỗ khoảng 82–102 tỷ (chênh do chưa biết thuế của khoản bồi thường quý 3).\n\n'
     'Doanh thu thấp phần lớn do cách ghi sổ: từ quý 3, Gladia — dự án duy nhất đang bàn giao — chỉ hiện ở dòng lãi liên doanh. '
-    'Quý 3 bàn giao 15 căn, KDH ghi nhận 132,7 tỷ lãi (chưa chắc tiền đã về). Còn 131 căn thấp tầng. '
-    'Gladia Heights mở bán 01/08/2026 khoảng 500 căn, hơn 90% có khách đặt, ~4.000 tỷ; cả dự án dự kiến lãi ~2.000 tỷ, KDH hưởng 49%, ghi Q4/2027–2028. '
+    'Quý 3 bàn giao 15 căn, KDH ghi nhận 132,7 tỷ lãi — thuyết minh 15 cho thấy khoản này nằm trong giá trị khoản đầu tư (1.143,7 vốn góp + 132,7 lãi), chưa chia tiền về. Còn 131 căn thấp tầng. '
+    'Gladia Heights mở bán 01/08/2026 khoảng 500 căn, hơn 90% có khách đặt, ~4.000 tỷ; cả dự án dự kiến lãi ~2.000 tỷ, KDH hưởng 48,95%, ghi Q4/2027–2028. '
     'Tin này có từ tháng 8; bản luận điểm 29/10 đã bỏ sót.\n\n'
     'Ước lãi quý 4/2026 khoảng 59 tỷ; năm 2027 khoảng 570 tỷ. Lãi lớn về từ 2028.\n\n'
-    'Định giá: cộng giá trị từng dự án (bảng MBS 10/2025; Gladia tính theo lịch bàn giao, chiết khấu từng mốc; khoản vốn trong liên doanh chiết khấu đến mốc hoàn vốn giả định 09/2028; thêm An Lập; trừ 30% Tân Tạo; trừ nợ) '
-    'ra khoảng 24.200 đ/cổ phiếu. Giá 15.100 đ thấp hơn 37,5%, ngang mức thị trường thường trả. Kết hợp P/B 1,1, giá trị hôm nay ~15.900 đ — biên an toàn ~5%. '
-    'Chưa tính giá mục tiêu ở ngày tương lai nên không kết luận lợi suất mỗi năm. Nợ vay 17.776 tỷ và Tân Tạo chiếm ~40% giá trị dự án là hai điểm yếu. Theo dõi.'
+    'Định giá: dự án định giá theo sổ sách (Bình Trưng Đông, An Lập, Phong Phú 2, khác) lấy số 30/09/2026 trong thuyết minh 10; dự án chiết khấu dòng tiền (Tân Tạo, Solina, Lê Minh Xuân) vẫn lấy MBS 10/2025, Tân Tạo trừ thêm 30%; Gladia tính theo lịch bàn giao; trừ nợ, thiểu số và 1.056 tỷ thuế hoãn lại phải trả. '
+    'RNAV khoảng 24.400 đ/cổ phiếu. Kết hợp P/B 1,1, giá trị hôm nay ~16.000 đ — chỉ cao hơn giá ~6%, và mức trừ Tân Tạo 50% đã đủ làm con số này thấp hơn giá. '
+    'Nợ: 17.776 tỷ; theo thuyết minh 23, trả gốc 2027 khoảng 2.300 tỷ (OCB 1.479 tỷ đến hạn 20/04/2027, VietinBank Tân Tạo bắt đầu trả 02/2027), nhỏ hơn tiền mặt 6.199 tỷ. Theo dõi.'
 )
 
 KDH_RUI_RO = [
     'Khách Gladia Heights chậm thanh toán hoặc bỏ cọc nếu lãi vay mua nhà tăng lại → lãi 2027–2028 lùi.',
-    'Tân Tạo chiếm ~40% tổng giá trị dự án: trừ 50% thay vì 30% làm giá trị giảm ~4.100 đ/cổ phiếu.',
-    'Nợ vay 17.776 tỷ, trả lãi 9T 862 tỷ tiền mặt; lịch nợ đến hạn chưa có. Bán chậm thì áp lực trả nợ.',
+    'Tân Tạo chiếm ~40% tổng giá trị dự án: trừ 50% thay vì 30% đưa giá trị ước tính từ ~16.000 xuống ~14.700 đ (thấp hơn giá).',
+    'Nợ vay 17.776 tỷ; trả gốc 2029–2031 mỗi năm 3.000–4.100 tỷ (giả định trả đều theo kỳ hạn ghi trong thuyết minh 23) — cần dự án bán đúng hẹn.',
 ]
 
 KDH_DOI_Y = [
-    'Ba trạng thái tách riêng: trạng thái nghiên cứu; kết luận phân tích; hành động danh mục (anh Sơn duyệt).',
+    'Ba trạng thái tách riêng: trạng thái nghiên cứu; kết luận phân tích; hành động danh mục (anh Sơn duyệt). Cổng: còn mục P0 mở thì không đề xuất MUA.',
     'Kích hoạt XEM LẠI: Gladia Heights đợt 2 (Q4/2026); Bình Trưng Đông mở bán (dự kiến Q1/2027); Tân Tạo xong giải phóng mặt bằng; giá ra ngoài khoảng độ nhạy; vay tăng > 15% trong 1 quý; phát hành cổ phiếu.',
     'Chỉ đề xuất MUA khi đủ: BCTC đầy đủ đã kiểm (thuế, tồn kho theo dự án, lịch nợ); luận điểm chưa bị bác; giá thấp hơn giá trị ước tính hôm nay ≥ 25% (biên an toàn chưa hiệu chỉnh, cao hơn HAG vì phải chờ lãi đến 2028); phát hành mới (nếu có) ở giá không làm giảm RNAV mỗi cổ phiếu.',
     'Đề xuất LOẠI khi luận điểm bị bác: Gladia Heights đợt 2 bán dưới 50% và người mua trả trước giảm; không đảo được nợ đến hạn; Bình Trưng Đông hoặc The Solina trễ quá 2 quý không có lý do pháp lý rõ. Tín hiệu trái chiều: giữ Theo dõi và xem lại.',
@@ -234,19 +240,20 @@ KDH_DOI_Y = [
 
 KDH_THAY_DOI = [
     'Kết luận vẫn “Theo dõi”. Lý do nâng từ “Loại” (29/10): thông tin Gladia Heights mà bản 29/10 bỏ sót.',
-    'Lãi 9 tháng sau loại một lần: bản 2.1 viết “−52 đến −102 tỷ, dấu âm chắc chắn” dựa trên lập luận “thuế cả quý là trần” — RÚT LẠI (thuế báo cáo là số ròng, không phải trần). Nay trình bày 3 kịch bản thuế, chưa chốt dấu.',
-    'Gladia: chiết khấu từng mốc có ngày và số mũ; khoản vốn trong liên doanh chiết khấu đến 09/2028 (bản 2.1 cộng nguyên giá sổ sách). RNAV 24.400 → 24.200 đ/cp.',
-    'Rút câu “~3%/năm, thấp hơn lãi tiền gửi” (trộn giá trị hôm nay với giá bán tương lai).',
+    'Bản 2.4 đọc BCTC Q3/2026 đầy đủ (bản 2.3 ghi “chưa có” — sai, BCTC công bố 30/10 trên trang KDH).',
+    'Thuế: dùng thuyết minh 31 thay suy luận; kịch bản 20% quý 2 không khớp thuyết minh. Lãi 9T sau loại một lần: −82 đến −102 tỷ.',
+    'RNAV: dự án sổ sách dùng số 30/09/2026; An Lập theo giá trị hợp lý lúc mua (bản trước dùng giá mua 2.553 tỷ trong khi đã trừ cả 2.100 tỷ nợ An Lập mang theo); trừ thêm thuế hoãn lại 1.056 tỷ; tỷ lệ Gladia 48,95%. RNAV 24.200 → 24.400 đ/cp.',
+    'Thêm lịch trả gốc theo năm từ thuyết minh 23.',
 ]
 
 KDH_NUMBERS = [
-    ('Lãi 9T/2026 báo cáo / sau loại một lần', '1.209 / −102 đến +103 tỷ', '3 kịch bản thuế; chưa chốt dấu'),
-    ('Lãi Gladia ghi nhận quý 3/2026', '132,7 tỷ', '15 căn → ~8,85 tỷ/căn (suy từ 1 quý); chưa chắc tiền đã về'),
-    ('Gladia Heights đợt 1', '~500 căn, >90% đặt, ~4.000 tỷ', 'lãi cả dự án ~2.000 tỷ, KDH 49%, ghi Q4/2027–2028'),
+    ('Lãi 9T/2026 báo cáo / sau loại một lần', '1.209 / −82 đến −102 tỷ', 'thuế theo thuyết minh 31; chênh do thuế khoản bồi thường Q3'),
+    ('Lãi Gladia ghi nhận quý 3/2026', '132,7 tỷ', 'nằm trong khoản đầu tư 1.276,5 tỷ, chưa chia tiền về'),
+    ('Gladia Heights đợt 1', '~500 căn, >90% đặt, ~4.000 tỷ', 'lãi cả dự án ~2.000 tỷ, KDH 48,95%, ghi Q4/2027–2028'),
     ('Ước lãi quý 4/2026 / năm 2027', '59 / 567 tỷ', 'cả năm 2026 báo cáo ~1.267 tỷ'),
-    ('Nợ vay / tiền', '17.776 / 6.199 tỷ', 'nợ +75% so đầu năm; trả lãi 9T 862 tỷ'),
-    ('RNAV / giá hiện tại', '~24.200 / 15.100 đ', 'giá thấp hơn RNAV 37,5%; P/B 1,0'),
-    ('Giá trị ước tính hôm nay', '~15.900 đ (+5%)', 'RNAV trừ 37% (15.200) · P/B 1,1 (16.600)'),
+    ('Nợ vay / tiền / trả gốc 2027', '17.776 / 6.199 / ~2.300 tỷ', 'thuyết minh 23; phân bổ đều theo kỳ hạn là giả định'),
+    ('RNAV / giá hiện tại', '~24.400 / 15.100 đ', 'giá thấp hơn RNAV 38%; P/B 1,0'),
+    ('Giá trị ước tính hôm nay', '~16.000 đ (+6%)', 'trừ Tân Tạo 50% → ~14.700 đ (−3%)'),
 ]
 
 KDH_CHUOI = [
@@ -262,13 +269,12 @@ KDH_CHUOI = [
 ]
 
 KDH_TAI_TRO = [
-    ('Tiền từ kinh doanh 9T/2026', '470 tỷ', 'BCTC: Q1 −634; Q2 −845; Q3 +1.949 (phải trả tăng 2.543 — cần thuyết minh)'),
-    ('Tiền lãi vay đã trả 9T', '862 tỷ', 'BCTC lưu chuyển tiền'),
-    ('Tiền mặt 30/09/2026', '6.199 tỷ', 'BCTC'),
-    ('Hạn mức tín dụng VietinBank', '~13.500 tỷ', '24hmoney/Vietcap IQ 22/10/2026 — chưa rõ dành cho dự án nào'),
-    ('Nợ đến hạn theo năm', 'chưa có dữ liệu', 'cần thuyết minh vay trong BCTC đầy đủ'),
-    ('Vốn cần cho Bình Trưng Đông, Solina, Tân Tạo đến 2028', 'chưa có dữ liệu', 'cần tài liệu ĐHĐCĐ/nhà đầu tư'),
-    ('Tiền về từ liên doanh Gladia', 'chưa có dữ liệu', 'lãi ghi nhận ≠ cổ tức nhận; cần thuyết minh khoản đầu tư liên kết'),
+    ('Tiền từ kinh doanh 9T/2026', '470 tỷ', 'BCTC: Q1 −634; Q2 −845; Q3 +1.949 (phải trả tăng 2.531 — gồm 1.000 tỷ “phải trả khác” tăng, chưa rõ bản chất)'),
+    ('Tiền lãi vay đã trả 9T / lãi vay vốn hóa 9T', '862 / 822 tỷ', 'BCTC lưu chuyển tiền; thuyết minh 10'),
+    ('Tiền mặt + tiền gửi 30/09/2026', '6.483,8 tỷ', 'BCTC'),
+    ('Hạn mức tín dụng VietinBank', '~13.500 tỷ', '24hmoney/Vietcap IQ 22/10/2026 — hạn mức không phải tiền khả dụng'),
+    ('Vốn góp thành lập Khang Phúc An (08/2026)', '2.500 tỷ', 'thuyết minh 4.4 — chưa rõ dùng cho dự án nào'),
+    ('Tiền về từ liên doanh Gladia', 'chưa có', 'thuyết minh 15: chưa chia lãi; lịch hoàn vốn chưa công bố'),
 ]
 
 NHAT_KY = [  # (ngày, mã, phiên bản, nội dung)
@@ -277,11 +283,13 @@ NHAT_KY = [  # (ngày, mã, phiên bản, nội dung)
     ('07/11/2026', 'HAG', 'tầm soát 1', 'Dự báo Q4/26 lãi mẹ 394 tỷ (tăng trưởng chung). Khóa trong port/tam_soat/du_bao_khoa.json.'),
     ('08/11/2026', 'HAG, KDH', 'tầm soát 2', 'Ước từ dưới lên: HAG Q4/26 431 tỷ; KDH Q4/26 59 tỷ. Khóa trong port/tam_soat/du_bao_khoa.json.'),
     ('08/11/2026', 'HAG, KDH', 'tầm soát 2.1', 'Sửa theo audit 28 mục. Số dự báo quý 4 không đổi.'),
+    ('09/11/2026', 'HAG, KDH', 'tầm soát 2.4', 'Sửa theo audit 10 vòng (chiều 09/11): HAG tách tiền 487 tỷ khỏi 1.172 tỷ cho vay; lịch tiền có thu hồi cho vay, tiền HGI và 5 kịch bản (công thức); KDH đọc BCTC Q3 đầy đủ: thuế theo TM 31, RNAV dùng sổ sách 30/09/2026, lịch trả gốc TM 23. Số dự báo quý 4 không đổi.'),
     ('09/11/2026', 'HAG, KDH', 'tầm soát 2.3', 'Sửa theo audit Excel E01–E09: một cầu nối lãi HAG (thêm HNG ở sheet HAG), định giá từng mảng và định giá ngược nối công thức, lịch Gladia nối sheet Ước tính, số cổ phiếu dùng chung, độ nhạy đọc ô tiêu đề, lỗ không tạo lợi ích thuế, dọn 21 ô lỗi mẫu gốc, thêm sheet Nguồn. Chạy 10/12 phép thử trên LibreOffice.'),
     ('09/11/2026', 'HAG, KDH', 'tầm soát 2.2', 'Sửa theo tái audit: rút “thuế là trần”, rút “vườn 0,5 là loại trùng”, lịch Gladia có số mũ, lịch tiền HAG tự khớp, rút “3%/năm”, quy tắc ba trạng thái. Đưa lên /port/tam-soat. Số dự báo quý 4 không đổi.'),
 ]
 
 NGUON_CHUNG = [
+    ('BCTC hợp nhất Q3/2026 KDH (công bố 30/10/2026; thuyết minh 4, 10, 15, 23, 31) — bản scan, đọc bằng OCR', 'https://www.khangdien.com.vn/wp-content/uploads/2026/10/20261030-kdh-bctc-hop-nhat-q32026-giai-trinh-sign.pdf'),
     ('BCTC hợp nhất Q3/2026 HAG (thuyết minh 27–28; công bố 30/10/2026 theo trang cổ đông HAGL)', 'https://hagl.com.vn/co-dong'),
     ('Dữ liệu tài chính quý, năm HAG, KDH (Vietcap IQ, lấy 07–08/11/2026)', 'https://trading.vietcap.com.vn'),
     ('OCBS: HAG báo cáo lần đầu 31/03/2026 và cập nhật Q1/2026', 'https://ocbs.com.vn/upload/files/HAG%20Bao%20cao%20cap%20nhat%20Q1_2026.pdf'),
@@ -303,7 +311,7 @@ NGUON_CHUNG = [
 ]
 
 CAN_SON_GUI = [
-    'KDH: BCTC hợp nhất Q3/2026 bản PDF đầy đủ (thuyết minh hàng tồn kho theo từng dự án, khoản đầu tư vào Bình Trưng Mới, chi tiết vay) — tôi không tải được.',
+    'Đã có (09/11): BCTC Q3/2026 đầy đủ của KDH — tải từ khangdien.com.vn, bản scan, đã OCR.',
     'KDH: tài liệu ĐHĐCĐ 2026 hoặc bản trình bày nhà đầu tư mới nhất (giá bán, tổng doanh thu dự kiến từng dự án, lịch mở bán).',
     'KDH: một báo cáo CTCK năm 2026 có bảng định giá từng dự án (MBS/Vietcap/HSC) để thay bảng MBS 10/2025.',
     'HAG: tài liệu nhà đầu tư Q3/2026 hoặc biên bản họp có sản lượng chuối, sầu riêng theo quý (BCTC không ghi sản lượng).',
@@ -356,6 +364,26 @@ EXCEL_AUDIT = [  # (mục, nội dung, trạng thái, bằng chứng)
     ('Vòng 4', 'Lỗ tạo lợi ích thuế ở HAG', 'Đã sửa', 'LNST = LNTT − MAX(LNTT,0) × thuế'),
     ('Vòng 8', 'Lịch tiền', 'Một phần', 'HAG có sheet Lịch tiền (T11); chưa có lịch đáo hạn, ràng buộc hạn mức. KDH chặn'),
     ('Vòng 10', 'TODAY(), sổ nguồn', 'Một phần', 'J2 ghi ngày dữ liệu cố định; thêm sheet Nguồn có link; thiếu trang/thuyết minh từng số'),
+]
+
+AUDIT_10V = [  # audit 10 vòng chiều 09/11/2026 — (phát hiện, mức, trạng thái, bằng chứng)
+    ('HAG: 1.660 tỷ coi là tiền + tiền gửi', 'P0', 'Đã sửa', 'Đã kiểm thuyết minh 5: tiền 87,3 + tiền gửi 400; 1.055,9 cho vay + 116,3 lãi phải thu tách riêng, có hệ số thu hồi'),
+    ('HAG: tiền phong tỏa 1.139 tỷ', 'P0', 'Đã sửa', 'TM 4.2, 24, 35: tiền HGI chào bán cổ phiếu, giải tỏa 07/10 — dòng riêng trong lịch tiền, có kịch bản không dùng'),
+    ('HAG: “đủ tiền đến 2028 không cần vay”', 'P0', 'Rút lại', 'Kịch bản không thu hồi cho vay + không dùng tiền HGI: cần vay thêm 785 tỷ (khớp phép thử của auditor)'),
+    ('HAG Lịch tiền B20:D22 nhập cứng', 'P0', 'Đã sửa', 'Bảng 5 kịch bản × 3 mức lãi bằng công thức đọc các dòng giả định'),
+    ('HAG Định giá D51 nợ ròng nhập cứng', 'P0', 'Đã sửa', 'Nợ ròng = vay − tiền − tiền gửi (ô tham số) + cho vay × hệ số thu hồi + hợp tác KD × hệ số'),
+    ('KDH: bỏ sót BCTC Q3 đầy đủ', 'P0', 'Đã sửa', 'Tải từ khangdien.com.vn (công bố 30/10), OCR; dùng TM 4, 10, 15, 23, 31'),
+    ('KDH: thuế khoản một lần', 'P0', 'Một phần', 'TM 31: khoản 896 tỷ Q2 không có thuế trong lãi lỗ; Q3 còn khoảng. Lãi 9T sau loại: −82 đến −102 tỷ'),
+    ('KDH: RNAV chưa hòa giải theo dữ liệu gốc', 'P0', 'Một phần', 'Dự án sổ sách dùng TM 10 (30/09/2026), trừ thuế hoãn lại 1.056 tỷ; dự án chiết khấu dòng tiền vẫn MBS 10/2025'),
+    ('KDH: lịch nợ', 'P0', 'Một phần', 'Có bảng 11 khoản vay và lịch trả theo năm (công thức, giả định trả đều); chưa ghép với dòng tiền dự án'),
+    ('KDH: vốn liên doanh + lãi Gladia', 'P0', 'Một phần', 'TM 15: 1.276,5 = vốn góp 1.143,7 + lãi đã ghi 132,7 → lãi còn lại (tương lai) không trùng với lãi đã ghi; lịch chia tiền chưa có'),
+    ('KDH: 15.912 đ không vững (Tân Tạo 50% → −3%)', '—', 'Đồng ý', 'Ghi vào kết luận và rủi ro; độ nhạy giữ trên trang'),
+    ('KDH B76 nhập cứng', 'P1', 'Đã sửa', 'Công thức theo RNAV, chiết khấu, P/B'),
+    ('HTML hiện 0,0000 cho tỷ lệ', 'P1', 'Đã sửa', 'Tab Số liệu Excel đọc định dạng ô: ô % hiển thị %'),
+    ('HAG Định giá A2 còn ghi “trung bình 3 cách”', 'P2', 'Đã sửa', ''),
+    ('Liên kết ngoài từ file mẫu', 'P2', 'Đã sửa', 'Xóa khỏi workbook khi lưu'),
+    ('BSC 05/11/2026 (KDH 2027 ~690 tỷ; 64% nợ 2028–2029)', '—', 'Chưa kiểm', 'Chưa tải được báo cáo BSC để lập cầu nối'),
+    ('Cổng nghiệm thu', 'P1', 'Đã thêm', 'Còn mục P0 mở thì không đề xuất MUA (ghi ở quy tắc quyết định và đầu trang)'),
 ]
 
 _END = 1

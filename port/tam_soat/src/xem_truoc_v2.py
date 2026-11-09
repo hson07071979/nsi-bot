@@ -171,20 +171,22 @@ def trang_hag():
     s += f'<p class="src">{E(HAG_OCBS)}</p>'
     s += '<h2 id="hag-tien">Dòng tiền và nhu cầu tài trợ</h2><h4>9 tháng 2026 (thực tế)</h4>' + bang(['Khoản', 'Số', 'Nguồn / ghi chú'], [[E(a), f'<b>{E(b)}</b>', E(c)] for a, b, c in HAG_TAI_TRO])
     L = tinh.hag_lich_tien('co_so')
-    dong = [('Tiền đầu kỳ dùng được', 'dau'), ('LNST ước (đã trừ lãi vay)', 'lnst'), ('+ Khấu hao', 'kh'), ('± Vốn lưu động', 'vld'),
-            ('= Tiền tự tạo ra (proxy, không phải tiền từ kinh doanh đã ước đủ)', 'tao'), ('− Chi đầu tư (giữ nhịp 9T)', 'capex'),
+    dong = [('Tiền đầu kỳ dùng được (tiền 87 + tiền gửi 400)', 'dau'), ('LNST ước (đã trừ lãi vay)', 'lnst'), ('+ Khấu hao', 'kh'), ('± Vốn lưu động', 'vld'),
+            ('= Tiền tự tạo ra (proxy, không phải tiền từ kinh doanh đã ước đủ)', 'tao'), ('+ Thu hồi cho bên ngoài vay (giả định 50%/50%)', 'thu_hoi'),
+            ('+ Tiền HGI chào bán cổ phiếu (giải tỏa 07/10)', 'ipo'), ('− Chi đầu tư (giữ nhịp 9T)', 'capex'),
             ('− Cho vay ròng ra ngoài', 'cho_vay'), ('− Trả gốc dài hạn đã biết', 'tra_goc'), ('= Tiền trước vay mới', 'truoc_vay'),
             ('+ Vay mới cần để giữ tối thiểu 500 tỷ', 'vay'), ('= Tiền cuối kỳ', 'cuoi')]
     rows = [[('<b>' + E(t) + '</b>') if t.startswith('=') else E(t)] + [so(r[k]) for r in L] for t, k in dong]
-    s += '<h4>Lịch tiền Q4/2026–2028, kịch bản cơ sở (tỷ, tự khớp: mỗi cột cuối kỳ = đầu kỳ cột sau)</h4>' + bang(['', 'Q4/2026', '2027', '2028'], rows, 'so')
+    s += '<h4>Lịch tiền Q4/2026–2028, kịch bản cơ sở (tỷ, tự khớp: cuối kỳ = đầu kỳ cột sau)</h4>' + bang(['', 'Q4/2026', '2027', '2028'], rows, 'so')
     rows = []
-    for kb, tkb in (('thap', 'Lãi thấp'), ('co_so', 'Lãi cơ sở'), ('cao', 'Lãi cao')):
-        rows.append([tkb] + [so(sum(r['vay'] for r in tinh.hag_lich_tien(kb, ch, cv))) for ch, cv in ((1, 0), (1.5, 0), (1, 1200))])
-    s += '<h4>Vay mới cần thêm đến hết 2028 theo kịch bản (tỷ)</h4>' + bang(['', 'Chi đầu tư giữ nhịp, dừng cho vay', 'Chi đầu tư × 1,5 (đẩy nhanh cà phê)', 'Tiếp tục cho vay ~1.200 tỷ/năm'], rows, 'so')
-    g = tinh.HAG_TIEN_GD
-    s += ('<p class="src">Giả định: tiền đầu kỳ = tiền 87 + tiền gửi có kỳ hạn 1.572 tỷ (chưa biết phần bị cầm cố); khấu hao 600–650 tỷ/năm (9T: 445); vốn lưu động −300 tỷ/năm; '
-          'chi đầu tư 600 (Q4) / 2.400 / 1.800 tỷ (9T: 1.774) — chưa chứng minh khớp kế hoạch cà phê 5.300 tỷ; LNST 2028 = 2027 × 1,3; trả trái phiếu 1.000 tỷ 08/2028. '
-          'Lãi vay đã nằm trong LNST nên không trừ lần nữa. Nợ ngắn hạn 5.473 tỷ giả định được đảo — đây là rủi ro lớn nhất, chưa có lịch đáo hạn. Lãi vay 2027 trong mô hình lợi nhuận là giả định riêng, chưa nối với dư nợ trong bảng này.</p>')
+    for ten, th, hg, ch, cvm in tinh.HAG_KICH_BAN_TIEN:
+        rows.append([E(ten)] + [so(sum(r['vay'] for r in tinh.hag_lich_tien(kb, ch, cvm, th, hg))) for kb in tinh.KB])
+    s += '<h4>Vay mới cần thêm lũy kế đến hết 2028 (tỷ)</h4>' + bang(['Kịch bản', 'Lãi thấp', 'Lãi cơ sở', 'Lãi cao'], rows, 'so')
+    s += ('<p class="src">Bản 2.3 coi 1.660 tỷ là tiền và tiền gửi — sai: 1.172 tỷ trong đó là khoản cho bên ngoài vay và lãi phải thu (thuyết minh 5). '
+          'Tiền HGI 1.139 tỷ thuộc công ty con HGI (HAG còn 74,79%), dùng theo phương án chào bán; trước ngày tăng vốn (08/10) cũng là khoản phải trả cùng số. '
+          'Giả định khác: khấu hao 600–650 tỷ/năm (9T: 445); vốn lưu động −300 tỷ/năm; chi đầu tư 600 / 2.400 / 1.800 tỷ (9T: 1.774) — chưa khớp được với kế hoạch cà phê 5.300 tỷ; LNST 2028 = 2027 × 1,3; trả trái phiếu 1.000 tỷ 08/2028. '
+          'Lãi vay đã nằm trong LNST nên không trừ lại. Mọi kịch bản giả định ngân hàng đảo 5.473 tỷ nợ ngắn hạn — chưa có lịch đáo hạn từng khoản. '
+          'Kết luận: chưa chứng minh được HAG tự tài trợ đến 2028; kết quả phụ thuộc thu hồi cho vay và cách dùng tiền HGI.</p>')
     # valuation
     s += '<h2 id="hag-dg">Định giá</h2>'
     ng = tinh.hag_nguoc()
@@ -200,7 +202,8 @@ def trang_hag():
     rows = [[E(t), so(v), so(h, 1), f'<b>{so(g)}</b>', E(c)] for t, v, h, g, c in d['sotp']]
     rows += [[E(t), so(v), so(h, 1), f'<b>{so(v*h)}</b>', E(c)] for t, v, h, c in d['xdcb']]
     rows += [['<b>Tổng giá trị các mảng</b>', '', '', f'<b>{so(d["tong_ev"])}</b>', ''],
-             ['Trừ nợ ròng (vay 8.724 − tiền 87 − tiền gửi 1.572)', '', '', so(-d['no_rong']), ''],
+             ['Trừ nợ ròng (vay 8.724 − tiền 87 − tiền gửi 400)', '', '', so(-d['no_rong']), ''],
+             ['Cộng cho bên ngoài vay + lãi (1.172) × hệ số thu hồi 1,0; hợp tác KD dài hạn (1.281) × 0', '', '', so(d['tstc']), 'thu hồi chưa kiểm'],
              ['Trừ phần cổ đông thiểu số (14%)', '', '', so(-d['ts']), ''],
              ['<b>Giá trị cho cổ đông HAG → mỗi cổ phiếu</b>', '', '', f'<b>{so(d["von_cp"])} tỷ → {so(d["gia_sotp"])} đ</b>', '']]
     s += '<h3>Cách 3 — Cộng giá trị từng mảng</h3>' + bang(['Mảng', 'Lãi hoạt động 2027 sau thuế / chi phí đã bỏ', 'Hệ số', 'Giá trị (tỷ)', 'Cách tính'], rows, 'so')
@@ -251,10 +254,12 @@ def trang_kdh():
     s += bang(['9 tháng 2026', '(a)', '(b)', '(c)'], [['Lãi mẹ sau loại khoản một lần', so(t9[0], 1), so(t9[1], 1), so(t9[2], 1)]], 'so')
     rows = [[f'<b>{q}</b>', so(lntt, 1), so(th, 1), so(nci, 1), so(me, 1), so(mot, 1), E(mt)] for q, dt, lntt, th, nci, me, mot, mt, tmin, tmax in KDH_CAU_NOI]
     s += ('<h4>Số gốc từng quý (tỷ)</h4>' + bang(['Quý', 'LNTT', 'Thuế báo cáo (ròng)', 'Thiểu số', 'Lãi mẹ', 'Khoản một lần trước thuế', 'Khoản'], rows, 'so') +
-          '<p class="src">Ba cột là ba kịch bản thuế, không phải cận đã chứng minh. Thuế trên báo cáo là số ròng (thuế hiện hành, hoãn lại, điều chỉnh bù trừ), nên không thể suy ra thuế của từng khoản từ tổng — '
-          'bản 2.1 viết “thuế cả quý là trần” là sai, đã rút. (c) là phép thử của auditor (khoản Q1 lãi mua rẻ giữ 0%), không phải thuế thực tế. '
-          'Nhận định chưa kiểm: lãi mua rẻ và khoản ghi nhận lại lãi cũ thường không phát sinh thuế trong kỳ → nghiêng về (a)/(b). Cần thuyết minh thuế hiện hành/hoãn lại, pháp nhân và phần thiểu số. '
-          'HSC tính 6 tháng lỗ ~4 tỷ; chưa có bảng HSC để hòa giải.</p>')
+          '<p class="src"><b>Theo thuyết minh 31 (BCTC Q3/2026):</b> thuế hiện hành 9 tháng 89,2 tỷ (quý 3: 22,3); thuế hoãn lại ghi vào lãi lỗ 9 tháng là thu nhập 10,1 tỷ. '
+          'Khoản thuế hoãn lại 272,7 tỷ “do thoái vốn công ty con dẫn đến mất quyền kiểm soát” chỉ nằm ở bảng cân đối, không có dòng tương ứng trong lãi lỗ; thuế hoãn lại 517,2 tỷ của An Lập ghi qua hợp nhất kinh doanh, cũng không qua lãi lỗ. '
+          'Vì vậy khoản 896,3 tỷ quý 2 không gánh thuế trong lãi lỗ — cột (c) quý 2 (thuế 179 tỷ) không khớp thuyết minh; (a) = (b) cho quý 2. '
+          'Quý 3: thuế hiện hành 22,3 tỷ tính trên thu nhập chịu thuế cả pháp nhân, chưa tách được phần của khoản bồi thường → giữ khoảng (a)–(b). '
+          'Khoản 874,7 tỷ là lãi cũ nằm trong lợi nhuận chưa phân phối của cổ đông công ty mẹ (thuyết minh 4.3, 24.1) → thuộc 100% công ty mẹ. '
+          'Bản scan đọc bằng OCR — số đã đối chiếu với tổng trên báo cáo. HSC tính 6 tháng lỗ ~4 tỷ; chưa có bảng HSC để hòa giải.</p>')
     s += '<h4>Lãi sau loại khoản một lần theo quý — kịch bản (a) (tỷ)</h4>' + cot_bar([x[0] for x in ln], [x[3] for x in ln])
     s += '<h2 id="kdh-ut">Ước tính quý 4/2026 và năm 2027 (theo từng dự án)</h2>'
     s += '<p>Cách làm: lãi Gladia = số căn bàn giao × lãi phần KDH mỗi căn (đi qua dòng lãi liên doanh, đã sau thuế). Phần KDH tự làm = lãi gộp − chi phí bán hàng, quản lý − lãi vay không vốn hóa + doanh thu tài chính, trừ thuế.</p>'
@@ -280,7 +285,18 @@ def trang_kdh():
     s += ('<p class="src">Lãi Gladia (thấp tầng, cao tầng) đã là lãi sau thuế của liên doanh. 8,85 tỷ/căn suy từ 1 quý (15 căn) — chưa kiểm cơ cấu loại căn; là ước tạm. '
           'CTCK dự báo (2025) lãi 2027 khoảng 1.468–1.932 tỷ; khác ngày dự báo và phạm vi (khi đó Gladia còn hợp nhất 51%), nên không so trực tiếp.</p>')
     s += '<h2 id="kdh-tien">Dòng tiền và nhu cầu tài trợ</h2>' + bang(['Khoản', 'Số', 'Nguồn / ghi chú'], [[E(a), f'<b>{E(b)}</b>', E(c)] for a, b, c in KDH_TAI_TRO])
-    s += '<p class="src">Phần “chưa có dữ liệu” bị chặn vì thiếu BCTC PDF đầy đủ và tài liệu nhà đầu tư; không giả định vốn luôn sẵn.</p>'
+    s += '<p class="src">Lịch trả gốc từng khoản ở bảng “Vay theo từng khoản” bên dưới. Chưa ghép được với dòng tiền thu từ dự án theo năm (cần lịch mở bán và thu tiền) — không giả định vốn luôn sẵn.</p>'
+    rows = [[E(t), so(a1, 1), so(a0, 1), so(a1 - a0, 1)] for t, a1, a0 in KDH_HTK_DU_AN]
+    rows.append(['<b>Tổng</b>', f'<b>{so(sum(x[1] for x in KDH_HTK_DU_AN),1)}</b>', f'<b>{so(sum(x[2] for x in KDH_HTK_DU_AN),1)}</b>', ''])
+    s += '<h3>Tồn kho theo dự án (thuyết minh 10, tỷ)</h3>' + bang(['Dự án', '30/09/2026', '31/12/2025', 'Tăng'], rows, 'so')
+    s += '<p class="src">Lãi vay vốn hóa vào tồn kho 9T: 822 tỷ. Quyền sử dụng đất các dự án đã thế chấp cho khoản vay. An Lập vào sổ theo giá trị hợp lý 5.429,5 tỷ lúc mua (02/03/2026), kèm nợ OCB 2.100 tỷ.</p>'
+    L = tinh.kdh_lich_no()
+    rows = [[E(nh), E(kh), so(du, 1), f'{bd[8:]}/{bd[5:7]}/{bd[:4]}', f'{kt[8:]}/{kt[5:7]}/{kt[:4]}', E(md)] for nh, kh, du, bd, kt, md in KDH_VAY]
+    s += '<h3>Vay theo từng khoản (thuyết minh 23)</h3>' + bang(['Ngân hàng', 'Khoản', 'Dư nợ (tỷ)', 'Bắt đầu trả gốc', 'Kết thúc', 'Mục đích'], rows, 'nho')
+    tong = sum(L.values())
+    s += bang(['Trả gốc theo năm (tỷ)'] + [str(y) for y in L], [['Giả định trả đều trong khoảng thời gian'] + [so(v) for v in L.values()]], 'so')
+    s += (f'<p class="src">Năm 2027 phải trả ~{so(L.get(2027,0))} tỷ (OCB 1.479 tỷ đến hạn 20/04/2027; VietinBank Tân Tạo bắt đầu trả 24/02/2027), nhỏ hơn tiền mặt 6.484 tỷ. '
+          f'Theo cách trả đều, 2028–2029 chiếm {pt((L.get(2028,0)+L.get(2029,0))/tong,0)}; auditor dẫn BSC 05/11/2026 là ~64% (có thể tính theo năm bắt đầu trả) — chưa đối chiếu được báo cáo BSC.</p>')
     s += '<h2 id="kdh-dg">Định giá</h2>'
     r = d['r']
     rows = [[E(t), f'<b>{so(v)}</b>', E(c), f'<span class="src">{E(n)}</span>'] for t, v, c, n in r['rows']]
@@ -288,13 +304,14 @@ def trang_kdh():
              ['+ Tiền và đầu tư ngắn hạn', so(KDH['tien'] + KDH['dt_nh']), '', 'BCTC Q3/26'],
              ['− Nợ vay', so(-KDH['vay']), '', 'BCTC Q3/26'],
              ['− Cổ đông không kiểm soát', so(-KDH['thieu_so']), '', 'BCTC Q3/26'],
+             ['− Thuế TNDN hoãn lại phải trả', so(-KDH_THUE_HOAN_LAI), 'gồm 517,2 tỷ từ đánh giá lại An Lập', 'BCTC Q3/26 TM 31.3'],
              ['<b>Giá trị tài sản ròng → mỗi cổ phiếu</b>', f'<b>{so(r["rnav"])} tỷ → {so(r["cp"])} đ</b>', '', '1.245,3 triệu cp']]
     gl = tinh.gladia_lich()
     s += ('<h3>Gladia: lịch lãi còn lại phần KDH (ngày định giá 30/09/2026, chiết khấu 12%/năm)</h3>' +
           bang(['Đợt', 'Mốc giả định', 't (năm)', 'Lãi phần KDH (tỷ)', 'Hệ số 1/1,12^t', 'Giá trị hôm nay (tỷ)'],
                [[E(a), E(m), so(t, 3), so(v, 1), so(f, 3), so(p, 1)] for a, m, t, v, f, p in gl] +
                [['<b>Cộng</b>', '', '', f'<b>{so(sum(x[3] for x in gl),1)}</b>', '', f'<b>{so(sum(x[5] for x in gl),1)}</b>']], 'so') +
-          f'<p class="src">Lãi/căn thấp tầng 18,05 tỷ cấp dự án (= 132,7 ÷ 49% ÷ 15, suy từ 1 quý). Mốc = giữa kỳ ghi nhận; giả định tiền về KDH cùng lúc ghi lãi (chưa kiểm — tiền chỉ về khi liên doanh chia). '
+          f'<p class="src">Lãi/căn thấp tầng 18,07 tỷ cấp dự án (= 132,7 ÷ 48,95% ÷ 15, suy từ 1 quý). Mốc = giữa kỳ ghi nhận; giả định tiền về KDH cùng lúc ghi lãi (chưa kiểm — tiền chỉ về khi liên doanh chia). '
           f'Khoản đầu tư liên doanh theo sổ sách 1.276,5 tỷ (vốn góp + lãi đã ghi) chiết khấu đến mốc hoàn vốn giả định 30/09/2028 (t = 2) → {so(KDH["ts_lk"]/1.12**2,1)} tỷ. '
           'Chưa biết thành phần giá sổ sách, vốn phải góp thêm, nợ ở liên doanh và tỷ lệ phân phối — chưa chứng minh được hai khoản không trùng (A19 mở).</p>')
     s += '<h3>Cách 1 — Giá trị tài sản ròng (RNAV): cộng giá trị từng dự án, cộng tiền, trừ nợ và thiểu số</h3>' + bang(['Dự án', 'Giá trị (tỷ)', 'Cách tính', 'Nguồn'], rows, 'so')
@@ -338,16 +355,21 @@ def trang_excel():
             rows = []
             maxc = 0
             for row in ws.iter_rows(max_col=min(ws.max_column, 30)):
-                v = [c.value for c in row]
-                if any(x not in (None, '') for x in v):
-                    last = max(j for j, x in enumerate(v) if x not in (None, ''))
+                v = [c for c in row]
+                if any(c.value not in (None, '') for c in v):
+                    last = max(j for j, c in enumerate(v) if c.value not in (None, ''))
                     maxc = max(maxc, last + 1)
                     rows.append(v)
-            def f(x):
+            def f(c):
+                if c is None: return ''
+                x = c.value
+                fm = c.number_format or ''
+                if isinstance(x, (int, float)) and not isinstance(x, bool) and '%' in fm:
+                    return pt(x, 1)
                 if x is None: return ''
                 if isinstance(x, bool): return str(x)
                 if isinstance(x, float):
-                    if abs(x) < 1 and x != 0: return so(x, 4)
+                    if abs(x) < 1 and x != 0: return so(x, 3)
                     return so(x, 1) if abs(x) < 1000 else so(x, 0)
                 if isinstance(x, int): return so(x, 0)
                 if isinstance(x, (datetime.date, datetime.datetime)): return x.strftime('%d/%m/%Y')
@@ -393,13 +415,14 @@ def main():
     chung = ('<section id="nguon"><h1>Nguồn và tài liệu cần thêm</h1><h2>Nguồn đã dùng</h2><ol>' + nguon + '</ol>'
              '<h2>Tài liệu tôi chưa tải được — nhờ anh Sơn gửi</h2><ul>' + gui + '</ul>'
              '<h2>Nhật ký phiên bản và dự báo đã khóa</h2>' + nk +
+             '<h2>Audit 10 vòng (chiều 09/11/2026) — trạng thái</h2>' + bang(['Phát hiện', 'Mức', 'Trạng thái', 'Bằng chứng'], [[E(a), E(b), f'<b>{E(c)}</b>', E(d)] for a, b, c, d in AUDIT_10V], 'nho') +
              '<h2>Audit Excel 09/11/2026 — trạng thái</h2>' + bang(['Mục', 'Nội dung', 'Trạng thái', 'Bằng chứng'], [[E(a), E(b), f'<b>{E(c)}</b>', E(d)] for a, b, c, d in EXCEL_AUDIT], 'nho') +
              '<h2>Phép thử T01–T12 (chạy trên bản sao, tính lại bằng LibreOffice)</h2>' + bang(['Test', 'Thao tác', 'Trước', 'Sau', 'Kết quả', 'Ghi chú'],
                  [[E(k['test']), E(k['mo_ta']), E(str(k['truoc'])), E(str(k['sau'])), f"<b>{E(k['ket_qua'])}</b>", E(k['ghi_chu'])] for k in __import__('json').load(open('/home/claude/gs/out/v2/kiem_thu.json'))], 'nho') +
              '<h2>Trạng thái 28 mục audit (chấm lại 09/11/2026 theo bằng chứng)</h2>' + bang(['Mục', 'Mức', 'Trạng thái', 'Ghi chú'], [[E(a), E(b), f'<b>{E(c)}</b>', E(d)] for a, b, c, d in AUDIT], 'nho') +
              '<h2>Cách đọc</h2><div class="note">Đơn vị: tỷ đồng, trừ khi ghi khác. “Sau loại khoản một lần” = lợi nhuận báo cáo trừ các khoản một lần (miễn lãi, thanh lý HNG, lãi mua rẻ, ghi nhận lại lãi cũ, bồi thường) theo kịch bản thuế ghi kèm — chưa phải lợi nhuận chuẩn hóa đầy đủ. '
              'Giả định là ô màu vàng trong Excel; mọi sheet Excel hiển thị lại ở tab “Số liệu Excel”. Trạng thái: nghiên cứu — chưa nghiệm thu.</div></section>')
-    body = (f'<header><b>Tầm soát — bản 2.3 · 09/11/2026 · nghiên cứu, chưa nghiệm thu</b>'
+    body = (f'<header><b>Tầm soát — bản 2.4 · 09/11/2026 · nghiên cứu, chưa nghiệm thu</b>'
             '<button class="on" data-t="hag">HAG</button><button data-t="kdh">KDH</button><button data-t="xl">Số liệu Excel</button><button data-t="nguon">Nguồn</button></header>'
             f'<main><section id="hag" class="on">{trang_hag()}</section><section id="kdh">{trang_kdh()}</section>{trang_excel()}{chung}</main>')
     js = ('<script>document.querySelectorAll("header button").forEach(b=>b.onclick=()=>{document.querySelectorAll("header button").forEach(x=>x.classList.toggle("on",x===b));'
