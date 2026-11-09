@@ -3123,5 +3123,57 @@
    "br50": 0.384,
    "vni": 1725.36
   }
+ },
+ {
+  "id": "HPG-daily-2026-11-06",
+  "ngay": "2026-11-06",
+  "ma": "HPG",
+  "nguon": "daily",
+  "chieu": 1,
+  "gia0": 21.2,
+  "vni0": 1725.36,
+  "dac_trung": {
+   "gia": 21.2,
+   "pe": 6.52,
+   "pb": 1.2,
+   "pe_rel": 0.45,
+   "pb_rel": 0.72,
+   "roe": 19.7,
+   "ny": 106.0,
+   "ry": 70.9,
+   "rs": 49.0,
+   "diem": 52.3,
+   "diem_cb": 40,
+   "nganh": "Tài nguyên Cơ bản",
+   "den": "CAM",
+   "br50": 0.384,
+   "vni": 1725.36
+  }
+ },
+ {
+  "id": "MWG-daily-2026-11-06",
+  "ngay": "2026-11-06",
+  "ma": "MWG",
+  "nguon": "daily",
+  "chieu": -1,
+  "gia0": 73.7,
+  "vni0": 1725.36,
+  "dac_trung": {
+   "gia": 73.7,
+   "pe": 9.75,
+   "pb": 2.3,
+   "pe_rel": 0.43,
+   "pb_rel": 0.66,
+   "roe": 29.7,
+   "ny": 74.7,
+   "ry": 32.0,
+   "rs": 56.2,
+   "diem": 73.8,
+   "diem_cb": 55,
+   "nganh": "Bán lẻ",
+   "den": "CAM",
+   "br50": 0.384,
+   "vni": 1725.36
+  }
  }
 ]
