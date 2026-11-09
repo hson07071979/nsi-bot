@@ -227,7 +227,7 @@ async function _vuGhi(ds, msg) {
     const r = await fetch(url, { method: 'PUT', headers: H,
       body: JSON.stringify({ message: msg, content: b64, sha: sha || undefined }) });
     if (!r.ok) throw new Error((await r.json()).message || r.status);
-    _vuSay(`<b>Đã ghi.</b> ${esc(msg)}. Có hiệu lực ở lượt chạy kế tiếp của bot (21:00 / 01:23, hoặc bấm Run workflow ở tab Actions).`, true);
+    _vuSay(`<b>Đã ghi.</b> ${esc(msg)}. Có hiệu lực ở lượt chạy kế tiếp của bot (sáng 7:30–9:00, hoặc bấm Run workflow ở tab Actions).`, true);
   } catch (e) {
     _vuSay(`<b>Ghi không được.</b> ${esc(e.message)}. Thường là mã truy cập hết hạn hoặc thiếu quyền <b>Contents: Read and write</b>.`);
   }
