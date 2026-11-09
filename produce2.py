@@ -137,12 +137,12 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
           # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
           # bo luat 'khong giam co lenh do' cho lenh thu 3 tro di).
-          nth_mul=(2, 0.5), nth_tu='2026-11-10',
+          nth_mul=(2, 0.5), nth_tu=None,   # 09/11: ap tu dau (truoc: '2026-11-10')
           # DOI NGUA (anh Son chot 08/11/2026, R49b 'A_duoi5', ap tu phien 10/11/2026): tin hieu moi bi kep
           # von (< 50% co ly thuyet vi tran tong / tien mat) -> ban het ma lai thap nhat (< 5%, da ve tk
           # T+3, khong phai lenh do chua xac nhan / Hard), toi da 1 lan/phien. allocator.can_doi_ngua /
           # chon_doi_ngua. Backtest ca ky (san 10 + C50 + doi ngua tu 2019): +1.131% · DD 10,1% · PF 4,98.
-          rot_mode='duoi5', rot_short=0.5, rot_per_day=1, rot_tu='2026-11-10')
+          rot_mode='duoi5', rot_short=0.5, rot_per_day=1, rot_tu=None)   # 09/11: ap tu dau
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),

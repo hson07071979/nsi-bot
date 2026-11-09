@@ -17,21 +17,28 @@ def test(f):
 @test
 def test_cau_hinh_prod():
     from produce2 import PROD
-    assert PROD['nth_mul'] == (2, 0.5) and PROD['nth_tu'] == '2026-11-10'
-    assert prep.SAN_NGAY == 45 and prep.SAN_MOI == (10, D(2026, 11, 10))
+    assert PROD['nth_mul'] == (2, 0.5) and PROD['nth_tu'] is None
+    assert prep.SAN_NGAY == 45 and prep.SAN_MOI == (10, D(2000, 1, 1))
 
 
 @test
-def test_san_giu_lich_su():
-    # quy da dung duoc truoc 10/11 theo luat cu -> khong doi
-    assert prep._san(2026, 2, D(2026, 7, 28)) == D(2026, 8, 14)
-    assert prep._san(2025, 1, D(2025, 4, 20)) == D(2025, 5, 15)
+def test_san_10_tu_dau():
+    # 09/11/2026: ap tu dau -> moi quy dung luat 10 ngay
+    assert prep._san(2026, 2, D(2026, 7, 28)) == D(2026, 7, 29)
+    assert prep._san(2025, 1, D(2025, 4, 5)) == D(2025, 4, 10)
+    assert prep._san(2026, 3, D(2026, 10, 29)) == D(2026, 10, 30)
+    # co che ngay hieu luc van dung neu dat lai
+    cu = prep.SAN_MOI
+    try:
+        prep.SAN_MOI = (10, D(2026, 11, 10))
+        assert prep._san(2026, 3, D(2026, 10, 29)) == D(2026, 11, 10)
+        assert prep._san(2026, 2, D(2026, 7, 28)) == D(2026, 8, 14)
+    finally:
+        prep.SAN_MOI = cu
 
 
 @test
-def test_san_moi_tu_10_11():
-    # Q3/26 cong bo 29/10: luat cu 14/11 -> nay 10/11 (khong som hon ngay hieu luc)
-    assert prep._san(2026, 3, D(2026, 10, 29)) == D(2026, 11, 10)
+def test_san_moi_cac_truong_hop():
     # cong bo muon 12/11 -> phien sau ngay cong bo
     assert prep._san(2026, 3, D(2026, 11, 12)) == D(2026, 11, 13)
     # Q4/26 cong bo 20/01/2027: het quy + 10 = 10/01, phien sau cong bo 21/01
@@ -78,7 +85,7 @@ def test_chuong_doc_nth_tu_prod():
 def test_prod_doi_ngua():
     from produce2 import PROD
     assert PROD['rot_mode'] == 'duoi5' and PROD['rot_short'] == 0.5 and PROD['rot_per_day'] == 1
-    assert PROD['rot_tu'] == '2026-11-10'
+    assert PROD['rot_tu'] is None
 
 
 @test

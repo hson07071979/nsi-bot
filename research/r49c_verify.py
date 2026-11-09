@@ -32,4 +32,5 @@ out = dict(asof=str(rn['cal'][-1]), trung_lich_su=trung, moi=mn, cu=mo, c50_tu_2
 print(json.dumps(out, ensure_ascii=False, default=str, indent=1))
 os.makedirs('evidence', exist_ok=True)
 json.dump(out, open('evidence/r49c_verify.json', 'w', encoding='utf-8'), ensure_ascii=False, default=str, indent=1)
-assert trung, 'LICH SU LECH'
+# 09/11: PROD ap tu dau -> 'moi' phai bang ban ap tu 2019 co doi ngua (~ +1.130,6%)
+assert abs(mn['total_return'] - mb['total_return']) < 1e-9, 'PROD MOI KHAC BAN AP TU 2019'
