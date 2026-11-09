@@ -536,6 +536,7 @@ def build(now: datetime | None = None) -> dict:
 
 TRANG = Path(__file__).resolve().parent / 'trang_port.html'
 TRANG_HO_SO = Path(__file__).resolve().parent / 'trang_ho_so.html'
+TRANG_TAM_SOAT = Path(__file__).resolve().parent / 'trang_tam_soat.html'  # 09/11/2026: tầm soát HAG, KDH (bản nghiên cứu)
 CHUNG_JS = Path(__file__).resolve().parent / 'chung_ho_so.js'
 
 
@@ -564,6 +565,8 @@ def kv_put(bundle: dict) -> bool:
             ('port/html', doc_trang(TRANG), 'text/html'),
             # 28/10/2026: trang Hồ sơ doanh nghiệp — Worker phục vụ /port/ho-so từ port/page/ho-so
             ('port/page/ho-so', doc_trang(TRANG_HO_SO), 'text/html'),
+            # 09/11/2026: trang Tầm soát — Worker phục vụ /port/tam-soat từ port/page/tam-soat
+            ('port/page/tam-soat', doc_trang(TRANG_TAM_SOAT), 'text/html'),
             ('port/page/ho-so/data', json.dumps(dict(asof=bundle.get('asof'), cap_nhat=bundle.get('cap_nhat'),
                                                      ho_so=bundle.get('ho_so'),
                                                      # 29/10/2026: luận điểm đầy đủ + danh sách giải ngân để trang hồ sơ
