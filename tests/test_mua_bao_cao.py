@@ -153,7 +153,9 @@ def test_da_nguon_bat_tat():
     with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as f:
         json.dump(ngay, f); pn = f.name
     cu = (prep.NGAY_DA_NGUON, prep.NGAY_FILE, prep.SAN_NGAY)
+    _sm = prep.SAN_MOI
     try:
+        prep.SAN_MOI = None   # test nay kiem rieng co che SAN_NGAY 10/45; PROD 09/11/2026 = san 10 tu dau (SAN_MOI)
         prep.NGAY_DA_NGUON = False; prep._ngay_cache.clear()
         tat = {(r['y'], r['q']): r['avail'] for r in _parse(raw)['X']}
         prep.NGAY_DA_NGUON, prep.NGAY_FILE, prep.SAN_NGAY = True, pn, 10; prep._ngay_cache.clear()
@@ -163,7 +165,7 @@ def test_da_nguon_bat_tat():
         prep.NGAY_FILE = pn + '.khong-co'; prep._ngay_cache.clear()
         mat_file = {(r['y'], r['q']): r['avail'] for r in _parse(raw)['X']}
     finally:
-        prep.NGAY_DA_NGUON, prep.NGAY_FILE, prep.SAN_NGAY = cu; prep._ngay_cache.clear(); os.remove(pn)
+        prep.NGAY_DA_NGUON, prep.NGAY_FILE, prep.SAN_NGAY = cu; prep.SAN_MOI = _sm; prep._ngay_cache.clear(); os.remove(pn)
     # bien the C: Q2/2026 ban dau 28/07 -> keo ve moc 45 ngay 14/08 (cach cu 22/08)
     assert c[(2026, 2)] == dt.date(2026, 8, 14), c[(2026, 2)]
     # mat file ngay cong bo -> tu lui ve cach cu, khong hong
