@@ -39,7 +39,7 @@ def _hag_kq(dong, g):
     dt = sum(v[0] for v in dong.values())
     lng = sum(v[0] * v[1] / 100 for v in dong.values())
     lntt = lng - g['cp_bh'] - g['lai_vay'] + g['tc_thu'] + g['khac']
-    lnst = lntt * (1 - g['thue'] / 100)
+    lnst = lntt - max(lntt, 0) * g['thue'] / 100  # lỗ không tạo lợi ích thuế
     me = lnst * (1 - g['ts'] / 100)
     return dict(dong=dong, dt=dt, lng=lng, lntt=lntt, lnst=lnst, me=me, g=g)
 
@@ -69,7 +69,7 @@ def kdh_27(kb):
 
 # ------------------------------------------------------------ HAG định giá
 LN_9T_HAG_LOI = HAG_LN_9T_SAU_LOAI  # 850,7: LN mẹ 9T/26 sau khi loại miễn lãi DATC và lãi HNG
-LN_9T_HAG_BC = 1125.6 + 900.2 + 405.8
+LN_9T_HAG_BC = 1125.5635 + 900.1796 + 405.796
 
 
 def hag_dinh_gia(pe=10.0, pb=1.1, kb='co_so', he_so_chuoi=8.0, he_so_sr=10.0, he_so_xdcb=0.0, nci=0.14):

@@ -81,7 +81,7 @@ HAG_MOC = [
     ('04/2029', 'Đáo hạn lô trái phiếu 2.000 tỷ', 'Cần tiền trả nợ hoặc đảo nợ'),
 ]
 
-HAG_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (công bố 30/10/2026). Phiên bản 2.2 (09/11/2026, sửa theo tái audit). '
+HAG_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (công bố 30/10/2026). Phiên bản 2.3 (09/11/2026, sửa theo tái audit và audit Excel). '
                   'Chưa xác minh: thuế và phần thiểu số của khoản miễn lãi DATC; diện tích sầu riêng cho trái 2026 (600 hay 1.200 ha); bản đồ vườn đang cho trái và vườn dở dang; lịch nợ đến hạn.')
 
 HAG_KET_LUAN = ('THEO DÕI — CHƯA THẤY BIÊN AN TOÀN trong kịch bản cơ sở. Các cách định giá cho 6.500–14.200 đ (giá 13.600 đ); '
@@ -198,7 +198,7 @@ KDH_MOC = [
     ('2028–2033', 'Tân Tạo bàn giao theo giai đoạn; KCN Lê Minh Xuân cho thuê đến 2032', 'Nguồn lãi dài hạn chính'),
 ]
 
-KDH_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (báo chí đưa tin 02–03/11/2026; ngày công bố chính thức chưa xác minh). Phiên bản 2.2 (09/11/2026, sửa theo tái audit). '
+KDH_TRANG_THAI = ('NGHIÊN CỨU — CHƯA NGHIỆM THU. Số liệu đến BCTC hợp nhất Q3/2026 (báo chí đưa tin 02–03/11/2026; ngày công bố chính thức chưa xác minh). Phiên bản 2.3 (09/11/2026, sửa theo tái audit và audit Excel). '
                   'Chưa có BCTC PDF đầy đủ: chưa xác minh thuế từng khoản một lần, tồn kho theo dự án, lịch nợ đến hạn, tiền về từ liên doanh Gladia.')
 
 KDH_KET_LUAN = ('THEO DÕI — giá gần giá trị ước tính. RNAV khoảng 24.200 đ/cp; giá 15.100 đ thấp hơn 37,5%, ngang mức chiết khấu ~37% (nguồn chưa có bảng gốc). '
@@ -277,6 +277,7 @@ NHAT_KY = [  # (ngày, mã, phiên bản, nội dung)
     ('07/11/2026', 'HAG', 'tầm soát 1', 'Dự báo Q4/26 lãi mẹ 394 tỷ (tăng trưởng chung). Khóa trong port/tam_soat/du_bao_khoa.json.'),
     ('08/11/2026', 'HAG, KDH', 'tầm soát 2', 'Ước từ dưới lên: HAG Q4/26 431 tỷ; KDH Q4/26 59 tỷ. Khóa trong port/tam_soat/du_bao_khoa.json.'),
     ('08/11/2026', 'HAG, KDH', 'tầm soát 2.1', 'Sửa theo audit 28 mục. Số dự báo quý 4 không đổi.'),
+    ('09/11/2026', 'HAG, KDH', 'tầm soát 2.3', 'Sửa theo audit Excel E01–E09: một cầu nối lãi HAG (thêm HNG ở sheet HAG), định giá từng mảng và định giá ngược nối công thức, lịch Gladia nối sheet Ước tính, số cổ phiếu dùng chung, độ nhạy đọc ô tiêu đề, lỗ không tạo lợi ích thuế, dọn 21 ô lỗi mẫu gốc, thêm sheet Nguồn. Chạy 10/12 phép thử trên LibreOffice.'),
     ('09/11/2026', 'HAG, KDH', 'tầm soát 2.2', 'Sửa theo tái audit: rút “thuế là trần”, rút “vườn 0,5 là loại trùng”, lịch Gladia có số mũ, lịch tiền HAG tự khớp, rút “3%/năm”, quy tắc ba trạng thái. Đưa lên /port/tam-soat. Số dự báo quý 4 không đổi.'),
 ]
 
@@ -339,6 +340,22 @@ AUDIT = [  # (mục, mức, trạng thái theo bằng chứng, ghi chú) — ch�
     ('A26', 'P1', 'Một phần', 'Dự báo quý 4 lưu trong git (port/tam_soat/du_bao_khoa.json); chưa có chấm tự động.'),
     ('A27', 'P1', 'Chưa làm', '15 câu hỏi, quản trị (cho vay ròng 920 tỷ của HAG), lịch sử 12 quý.'),
     ('A28', 'P1/P2', 'Một phần', 'Trang đưa lên /port/tam-soat; mọi sheet Excel hiển thị trong tab “Số liệu Excel”. Chưa có cập nhật quý tự động.'),
+]
+
+EXCEL_AUDIT = [  # (mục, nội dung, trạng thái, bằng chứng)
+    ('E01', 'HAG: sheet HAG O28 chưa trừ lãi HNG 46,4 tỷ', 'Đã sửa', 'O28 = N7 − 750.500 − 46.400; 9T = 850,635 tỷ; sheet Ước tính lấy 9T từ HAG!O28:Q28 (T01)'),
+    ('E02', 'Dòng 28 trộn số báo cáo và sau loại', 'Một phần', 'Đổi nhãn B28 ở cả hai file; chưa tách thành hai chuỗi riêng'),
+    ('E03', '“Thuế cả quý là trần”, “cận trên”', 'Đã sửa phần lời', 'Rút cả hai; bảng sau loại nối công thức với cầu nối (T02). Thuế thật vẫn chặn — cần thuyết minh'),
+    ('E04', 'HAG Định giá B36:B39 nhập tay', 'Đã sửa', 'Nối công thức (lãi gộp − chi phí phân bổ) × (1 − thuế) từ sheet Ước tính (T03)'),
+    ('E05', 'KDH Gladia 2.138,9 × 0,8536 nhập tay', 'Đã sửa', 'Lịch 5 đợt lấy số căn, lãi/căn, % bàn giao từ sheet Ước tính; hệ số = PV ÷ gốc (T05, T06)'),
+    ('E06', 'Số cổ phiếu, độ nhạy dùng hằng số', 'Đã sửa', 'EPS chia ô Định giá!B6; độ nhạy đọc ô tiêu đề (T07, T08)'),
+    ('E07', 'Định giá ngược C62:C64 nhập tay', 'Đã sửa', 'Công thức động (T04: 13.600 → 15.000 cho 11,395 → 14,298 tấn/ha)'),
+    ('E08', 'Vườn dở dang và thiểu số trong định giá từng mảng', 'Một phần — chặn', 'Cơ sở vườn = 0, thiểu số thành ô giả định; cần bản đồ vườn và giá trị từng công ty con'),
+    ('E09', 'KDH vốn liên doanh + lãi còn lại; RNAV trộn ngày 2025/2026', 'Một phần — chặn', 'Vốn liên doanh chiết khấu đến mốc t (ô giả định); chưa có lịch hoàn vốn và roll-forward từng dự án'),
+    ('Vòng 1', '21 ô #REF!/#DIV/0! ở PT theo nganh', 'Đã sửa', 'Chia 0 trả nhãn “không có số”; ô mất tham chiếu thay bằng nhãn (T09: 0 lỗi)'),
+    ('Vòng 4', 'Lỗ tạo lợi ích thuế ở HAG', 'Đã sửa', 'LNST = LNTT − MAX(LNTT,0) × thuế'),
+    ('Vòng 8', 'Lịch tiền', 'Một phần', 'HAG có sheet Lịch tiền (T11); chưa có lịch đáo hạn, ràng buộc hạn mức. KDH chặn'),
+    ('Vòng 10', 'TODAY(), sổ nguồn', 'Một phần', 'J2 ghi ngày dữ liệu cố định; thêm sheet Nguồn có link; thiếu trang/thuyết minh từng số'),
 ]
 
 _END = 1

@@ -7,9 +7,24 @@ from xl import *
 from so_lieu_v2 import *
 from noi_dung import *
 import tinh
+CP = "'Định giá'!$B$6"
 
 SRC = '/home/claude/gs/out/GS_{m} - Tam soat cp - 11.2026.xlsx'
 DST = '/home/claude/gs/out/v2/GS_{m} - Tam soat cp - 11.2026.xlsx'
+
+
+def them_nguon(wb):
+    ws = wb.create_sheet('Nguồn')
+    rong_cot(ws, [8, 70, 70, 22])
+    r = tieu_de(ws, 1, 'SỔ NGUỒN (bản 2.3, 09/11/2026)')
+    r = dau_bang(ws, r + 1, ['Mã', 'Tài liệu', 'Đường dẫn', 'Lấy ngày'])
+    for i, (t, u) in enumerate(NGUON_CHUNG, 1):
+        o(ws, r, 1, f'S{i:02d}'); o(ws, r, 2, t, wrap=True)
+        c = o(ws, r, 3, u)
+        if u.startswith('http'):
+            c.hyperlink = u
+        o(ws, r, 4, '07–09/11/2026'); r += 1
+    ghi_chu(ws, r + 1, 'Chưa có số trang/thuyết minh cho từng số; chưa có cột kỳ, ngày công bố, điều chỉnh hồi tố cho từng nguồn — việc của vòng sau.', merge_to=4)
 
 
 def lam_thong_tin_chung(wb, ten, mo_ta, bang_cot, bang, moc, tieu, vi_tri=0):
@@ -121,7 +136,7 @@ def hag():
         o(ws, r, 4, f'=IF(ISNUMBER(C{r}),B{r}-C{r},"")', fmt=SO1); o(ws, r, 5, gc, italic=True)
         r += 1
     r = ghi_chu(ws, r, 'Loại: DATC miễn lãi trái phiếu 1.534,5 tỷ (Q1 ghi ~750,5 vào chi phí tài chính, Q2 đảo lại và ghi đủ vào thu nhập khác → ròng Q2 ~784,0) và lãi thanh lý HNG ~46,4 tỷ Q1 (OCBS). '
-                     'Giả định cơ sở: không chịu thuế, 100% thuộc mẹ. Cận trên 9T nếu toàn bộ thuế 6T (85,9 tỷ) gắn với khoản miễn: +85,9 tỷ. Chưa xác minh bằng thuyết minh thuế. '
+                     'Giả định cơ sở: không chịu thuế, 100% thuộc mẹ (kịch bản chưa xác minh). Kịch bản khác: gán toàn bộ thuế 6T (85,9 tỷ) vào khoản miễn → +85,9 tỷ. Không phải cận trên/dưới. '
                      'Q4/25 có ~1.056 tỷ miễn lãi và −369 tỷ lỗ thanh lý vườn: chưa tách đủ nên để trống.', merge_to=11)
     ws.row_dimensions[r - 1].height = 45
     ws.freeze_panes = 'B4'
@@ -186,11 +201,11 @@ def hag():
     dong('Doanh thu tài chính', f'#{v4["tc_thu"]}', 'tc')
     dong('Lãi/lỗ khác', f'#{v4["khac"]}', 'kh')
     dong('Lợi nhuận trước thuế', f'#{q4["lg"]}+#{q4["cp"]}+#{q4["lv"]}+#{q4["tc"]}+#{q4["kh"]}', 'lntt', 'Q3/26: 487,7', bold=True)
-    dong('Lợi nhuận sau thuế', f'#{q4["lntt"]}*(1-#{v4["thue"]}/100)', 'lnst', 'Q3/26: 470,3')
+    dong('Lợi nhuận sau thuế', f'#{q4["lntt"]}-MAX(#{q4["lntt"]},0)*#{v4["thue"]}/100', 'lnst', 'Q3/26: 470,3 (lỗ không tạo lợi ích thuế)')
     dong('LỢI NHUẬN CÔNG TY MẸ QUÝ 4/2026', f'#{q4["lnst"]}*(1-#{v4["ts"]}/100)', 'me', 'Q3/26: 405,8 · Q4/25 lõi: không so được', bold=True)
-    dong('Cả năm 2026: sau loại khoản một lần (9T 850,7 + Q4)', f'{tinh.LN_9T_HAG_LOI}+#{q4["me"]}', 'nam26', 'Kế hoạch LNST 2026: 4.202 (gồm miễn lãi)', bold=True)
-    dong('Cả năm 2026: lãi báo cáo (9T 2.431,6 + Q4)', f'{tinh.LN_9T_HAG_BC}+#{q4["me"]}', 'nam26bc')
-    dong('EPS 2026 sau loại khoản một lần (đ)', f'#{q4["nam26"]}/{HAG["so_cp"]}*1000', 'eps26', 'Số cổ phiếu: 1.267,4 triệu', fmt=SO)
+    dong('Cả năm 2026: sau loại khoản một lần (9T từ sheet HAG dòng 28 + Q4)', f'SUM(HAG!$O$28:$Q$28)/1000+#{q4["me"]}', 'nam26', 'Kế hoạch LNST 2026: 4.202 (gồm miễn lãi)', bold=True)
+    dong('Cả năm 2026: lãi báo cáo (9T + Q4)', f"SUM('SL TC theo Quý'!$N$7:$P$7)/1000+#{q4['me']}", 'nam26bc')
+    dong('EPS 2026 sau loại khoản một lần (đ)', f'#{q4["nam26"]}/{CP}*1000', 'eps26', 'Số cổ phiếu: 1.267,4 triệu', fmt=SO)
 
     r += 1
     r = tieu_de(ws, r, '3. Giả định năm 2027')
@@ -219,6 +234,7 @@ def hag():
         for j, c in enumerate('CDE'):
             o(ws, r, 3 + j, f'={c}{rd}*' + cong_thuc(f_b, v7, c)[1:] + '/100', fmt=SO1)
         rlg.append(r); r += 1
+    RDT27, RLG27 = list(rdt), list(rlg)
     q4_backup = q4
     q4 = n7
     tong('Doanh thu thuần', rdt, 'dt', '2025: 7.432 · 2026 ước: 9T 4.948 + Q4')
@@ -229,9 +245,9 @@ def hag():
     dong('Doanh thu tài chính', f'#{v7["tc_thu"]}', 'tc')
     dong('Lãi/lỗ khác', f'#{v7["khac"]}', 'kh')
     dong('Lợi nhuận trước thuế', f'#{n7["lg"]}+#{n7["cp"]}+#{n7["lv"]}+#{n7["tc"]}+#{n7["kh"]}', 'lntt', bold=True)
-    dong('Lợi nhuận sau thuế', f'#{n7["lntt"]}*(1-#{v7["thue"]}/100)', 'lnst')
+    dong('Lợi nhuận sau thuế', f'#{n7["lntt"]}-MAX(#{n7["lntt"]},0)*#{v7["thue"]}/100', 'lnst', 'lỗ không tạo lợi ích thuế')
     dong('LỢI NHUẬN CÔNG TY MẸ 2027', f'#{n7["lnst"]}*(1-#{v7["ts"]}/100)', 'me', 'OCBS (Q1/2026) LN mẹ 2027F: 5.160; LNST 5.525', bold=True)
-    dong('EPS 2027 (đ)', f'#{n7["me"]}/{HAG["so_cp"]}*1000', 'eps27', fmt=SO, bold=True)
+    dong('EPS 2027 (đ)', f'#{n7["me"]}/{CP}*1000', 'eps27', fmt=SO, bold=True)
     q4 = q4_backup
     r = ghi_chu(ws, r + 1, HAG_OCBS, merge_to=6)
     ws.row_dimensions[r - 1].height = 45
@@ -307,8 +323,14 @@ def hag():
     r = dau_bang(ws, r, ['Mảng', 'Lãi hoạt động sau thuế 2027', 'Hệ số', 'Giá trị', '', '', '', 'Cách tính'])
     s0 = r
     he_so_cell = {}
+    # E04: lãi hoạt động mảng nối công thức với sheet Ước tính (lãi gộp − chi phí BH&QL phân bổ theo doanh thu) × (1 − thuế)
+    U = SH_UT
+    nhom = {'Chuối': [0], 'Sầu riêng': [1, 2], 'Dâu tằm – tơ': [4], 'Hàng hóa, dịch vụ, heo': [5, 6]}
     for t, v, h, gt, cach in d['sotp']:
-        o(ws, r, 1, t); o(ws, r, 2, round(v, 1), fmt=SO1); o(ws, r, 3, h, fmt='0.0', fill=VANG)
+        idx = nhom[t]
+        lg = '+'.join(f'{U}!D{RLG27[i]}' for i in idx); dtm = '+'.join(f'{U}!D{RDT27[i]}' for i in idx)
+        f = f'=(({lg})-{U}!D{v7["cp_bh"]}*({dtm})/{U}!D{n7["dt"]})*(1-{U}!D{v7["thue"]}/100)'
+        o(ws, r, 1, t); o(ws, r, 2, f, fmt=SO1); o(ws, r, 3, h, fmt='0.0', fill=VANG)
         o(ws, r, 4, f'=B{r}*C{r}', fmt=SO1); o(ws, r, 8, cach, italic=True)
         he_so_cell[t] = f'C{r}'; r += 1
     for t, v, h, cach in d['xdcb']:
@@ -319,7 +341,7 @@ def hag():
     P['ev'] = f'D{r}'; r += 1
     o(ws, r, 1, 'Trừ nợ ròng (vay 8.723,5 − tiền 87,3 − tiền gửi 1.572,2)'); o(ws, r, 4, -round(d['no_rong'], 1), fmt=SO1)
     P['nr'] = f'D{r}'; r += 1
-    o(ws, r, 1, 'Trừ phần cổ đông thiểu số (14% — xấp xỉ theo tỷ trọng lợi nhuận, chưa tách theo công ty con)'); o(ws, r, 4, f'=-({P["ev"]}+{P["nr"]})*0.14', fmt=SO1)
+    o(ws, r, 1, 'Tỷ lệ thiểu số áp lên giá trị (xấp xỉ theo tỷ trọng lợi nhuận — chưa tách theo công ty con)'); o(ws, r, 3, 0.14, fmt=PT, fill=VANG); o(ws, r, 4, f'=-({P["ev"]}+{P["nr"]})*C{r}', fmt=SO1)
     P['ts'] = f'D{r}'; r += 1
     o(ws, r, 1, 'Giá trị cho cổ đông HAG', bold=True); o(ws, r, 4, f'={P["ev"]}+{P["nr"]}+{P["ts"]}', fmt=SO1, bold=True)
     P['vcp'] = f'D{r}'; r += 1
@@ -349,27 +371,33 @@ def hag():
     r += 1
     r = tieu_de(ws, r, 'Đọc ngược từ giá hiện tại')
     r = dau_bang(ws, r, ['P/E thị trường trả', 'Lãi mẹ 2027 cần (tỷ)', 'Năng suất sầu riêng Lào tương ứng (tấn/ha)'])
-    for pe, can, ns in tinh.hag_nguoc():
-        o(ws, r, 1, pe); o(ws, r, 2, f'={P["gia"]}/{pe}*{P["cp"]}/1000', fmt=SO1); o(ws, r, 3, round(ns, 1), fmt='0.0'); r += 1
-    r = ghi_chu(ws, r, 'Cột năng suất tính bằng Python từ kịch bản cơ sở (giữ các giả định khác); cơ sở 1.394 tỷ ứng 6 tấn/ha.', merge_to=8)
+    U = SH_UT
+    moi_tan = f'({U}!D{v7["srl_ha"]}*{U}!D{v7["srl_gia"]}/1000*{U}!D{v7["sr_bien"]}/100*(1-{U}!D{v7["thue"]}/100)*(1-{U}!D{v7["ts"]}/100))'
+    for pe in (8, 10, 12):
+        o(ws, r, 1, pe, fill=VANG); o(ws, r, 2, f'={P["gia"]}/A{r}*{P["cp"]}/1000', fmt=SO1)
+        o(ws, r, 3, f'={U}!D{v7["srl_ns"]}+(B{r}-{U}!D{n7["me"]})/{moi_tan}', fmt='0.0'); r += 1
+    r = ghi_chu(ws, r, 'Năng suất hàm ý = năng suất cơ sở + (lãi cần − lãi cơ sở) ÷ lãi mẹ thêm mỗi tấn/ha (diện tích × giá × biên × (1−thuế) × (1−thiểu số)). '
+                     'Giữ mọi giả định khác; tuyến tính khi lãi trước thuế dương. Không có giới hạn sinh học — kết quả > 15 tấn/ha nên coi là không khả thi trong 2027.', merge_to=8)
     r += 1
     # Độ nhạy
     r = tieu_de(ws, r, 'Độ nhạy 1 — Giá theo P/E: P/E (dòng) × lãi 2027 theo kịch bản (cột)')
     r = dau_bang(ws, r, ['P/E \\ kịch bản', 'Thấp', 'Cơ sở', 'Cao'])
     for pe in (8, 9, 10, 11, 12):
-        o(ws, r, 1, pe, bold=True)
+        o(ws, r, 1, pe, bold=True, fill=VANG)
         for j, c in enumerate('CDE'):
-            o(ws, r, 2 + j, f'={pe}*{SH_UT}!{c}{n7["eps27"]}', fmt=SO)
+            o(ws, r, 2 + j, f'=$A{r}*{SH_UT}!{c}{n7["eps27"]}', fmt=SO)
         r += 1
     r += 1
     r = tieu_de(ws, r, 'Độ nhạy 2 — Giá theo từng mảng: hệ số chuối (dòng) × hệ số vườn cây ăn quả chưa cho trái (cột)')
+    hr = r
     r = dau_bang(ws, r, ['Hệ số chuối \\ vườn', 0, 0.5, 1.0])
     ch = he_so_cell['Chuối']; vu = he_so_cell['Vườn cây ăn quả dở dang (chưa phân giải trùng với sầu riêng 2027)']
     rch, rvu = ch[1:], vu[1:]
     for hs in (6, 7, 8, 9, 10):
-        o(ws, r, 1, hs, bold=True)
+        o(ws, r, 1, hs, bold=True, fill=VANG)
         for j, hv in enumerate((0, 0.5, 1.0)):
-            f = (f'=(({P["ev"]})+B{rch}*({hs}-C{rch})+B{rvu}*({hv}-C{rvu})+{P["nr"]})*0.86/{P["cp"]}*1000')
+            col = 'BCD'[j]
+            f = (f'=(({P["ev"]})+B{rch}*($A{r}-C{rch})+B{rvu}*({col}${hr}-C{rvu})+{P["nr"]})*(1-{P["ts"].replace("D", "C")})/{P["cp"]}*1000')
             o(ws, r, 2 + j, f, fmt=SO)
         r += 1
     r = ghi_chu(ws, r, 'Mỗi ô tính lại giá trị cho cổ đông khi đổi hai hệ số, giữ nguyên các mảng khác.', merge_to=8)
@@ -425,7 +453,25 @@ def hag():
 
     # ---------------- Sheet HAG cũ: nối ước tính và giá về sheet mới
     wb['PT theo nganh']['S26'] = "Q3'2026: xem sheet 'Mảng kinh doanh' (đủ doanh thu, giá vốn theo mảng từ thuyết minh 27–28 BCTC Q3/2026)."
+    # Vòng 1: dọn ô hỏng của file mẫu ở 'PT theo nganh' (không che bằng 0)
+    pt = wb['PT theo nganh']
+    for a, (tu, mau) in {'R9': ('N9', 'P9'), 'R14': ('N14', 'P14'), 'R19': ('N19', 'P19')}.items():
+        pt[a] = f'=IF({mau}=0,"không có số kỳ trước",{tu}/{mau}-1)'
+    for c in ('D', 'L', 'N', 'P'):
+        pt[f'{c}25'] = f'=IF({c}9=0,"không có doanh thu",{c}19/{c}9)'
+    hong = []
+    for row in pt['F37:I46']:
+        for cell in row:
+            if isinstance(cell.value, str) and cell.value.startswith('='):
+                hong.append(cell.coordinate)
+    for a in hong:
+        pt[a] = 'mẫu gốc mất tham chiếu'
+    pt['K37'] = 'Ghi chú 09/11/2026: các ô F37:I46 trong file mẫu gốc tham chiếu tới vùng đã bị xóa (#REF!) nên đã thay bằng nhãn; không dùng ở định giá.'
     h = wb['HAG']
+    # E01: một cầu nối — Q1/26 trừ cả miễn lãi DATC 750,5 tỷ và lãi thanh lý HNG 46,4 tỷ
+    h['O28'] = "='SL TC theo Quý'!N7-750500-46400"
+    h['B28'] = 'LNST Cty mẹ (2023–2025: báo cáo; 2026: sau loại khoản một lần — miễn lãi DATC, thanh lý HNG)'
+    h['J2'] = 'Dữ liệu: BCTC Q3/2026 · giá 06/11/2026 · bản 2.3 ngày 09/11/2026'
     h['R25'] = f"={SH_UT}!D{q4_backup['dt']}*1000"
     h['R26'] = f"={SH_UT}!D{q4_backup['lg']}*1000"
     h['R28'] = f"={SH_UT}!D{q4_backup['me']}*1000"
@@ -436,6 +482,7 @@ def hag():
     h['T37'] = ('Ghi chú (cập nhật 08/11/2026): dòng 28 Q1–Q2/2026 là lãi kinh doanh chính (đã trừ DATC miễn lãi 1.534,5 tỷ). '
                 'Q4/2026 (cột R) lấy từ sheet "Ước tính Q4-26 & 2027" (ước từng mảng: diện tích × năng suất × giá). '
                 'Giá dự kiến (ô J4) lấy từ sheet "Định giá" (trung bình P/E, P/B, cộng từng mảng). P/E chọn đổi từ 15 xuống 10.')
+    them_nguon(wb)
     out = DST.format(m='HAG')
     wb.save(out)
     return out
@@ -458,6 +505,7 @@ def kdh():
     r = tieu_de(ws, 1, 'KDH — LỢI NHUẬN THEO QUÝ: BÁO CÁO VÀ KINH DOANH CHÍNH (tỷ đồng)')
     r = dau_bang(ws, r + 1, ['Quý', 'Doanh thu', 'LN mẹ báo cáo', '(a) không chịu thuế', '(b) gánh hết thuế báo cáo', '(c) phép thử 20%', '', '', 'Ghi chú'])
     c20 = {'Q1/26': 281.4 - 285.2, 'Q2/26': 751.6 - 896.3 * 0.8, 'Q3/26': 175.6 - 129.4 * 0.8}
+    r_ln0 = r
     for q, dt, me, lo, hi, gc in KDH_LN_QUY:
         o(ws, r, 1, q, bold=True); o(ws, r, 2, dt, fmt=SO1); o(ws, r, 3, me, fmt=SO1); o(ws, r, 4, lo, fmt=SO1, bold=True)
         o(ws, r, 5, hi, fmt=SO1, bold=True); o(ws, r, 6, round(c20.get(q, lo), 1), fmt=SO1, bold=True); o(ws, r, 9, gc, italic=True, wrap=True)
@@ -469,10 +517,14 @@ def kdh():
     r += 1
     r = tieu_de(ws, r, 'Cầu nối từng khoản một lần (tỷ)')
     r = dau_bang(ws, r, ['Quý', 'LNTT', 'Thuế báo cáo (ròng)', 'Thiểu số', 'LN mẹ', 'Khoản một lần trước thuế', 'Thuế gắn khoản (a)', 'Thuế gắn khoản (b)', 'Khoản'])
-    for q, dt, lntt, th, nci, me, mot, mt, tmin, tmax in KDH_CAU_NOI:
+    for i, (q, dt, lntt, th, nci, me, mot, mt, tmin, tmax) in enumerate(KDH_CAU_NOI):
         for j, v in enumerate((q, lntt, th, nci, me, mot, tmin, tmax)):
-            o(ws, r, 1 + j, v, fmt=SO1 if j else None, bold=(j == 0))
-        o(ws, r, 9, mt, italic=True, wrap=True); r += 1
+            o(ws, r, 1 + j, v, fmt=SO1 if j else None, bold=(j == 0), fill=VANG if j in (6, 7) else None)
+        o(ws, r, 9, mt, italic=True, wrap=True)
+        rr = r_ln0 + 4 + i  # dòng Q1–Q3/26 ở bảng trên
+        ws[f'D{rr}'] = f'=E{r}-F{r}+G{r}'; ws[f'E{rr}'] = f'=E{r}-F{r}+H{r}'
+        ws[f'F{rr}'] = f'=E{r}-F{r}+IF(A{r}="Q1/26",0,F{r}*0.2)'
+        r += 1
     r = ghi_chu(ws, r, 'LN mẹ sau loại = LN mẹ − khoản một lần + thuế gắn với khoản. Ba cột (a)(b)(c) là kịch bản thuế, không phải cận đã chứng minh: thuế báo cáo là số ròng nên không suy ra được thuế từng khoản (bản 2.1 viết “thuế là trần” — đã rút). '
                      'Giả định khoản thuộc 100% công ty mẹ. Nguồn: Vietcap IQ (số quý), BCTC Q1–Q3/2026, HSC qua elibook (Q2), Báo Pháp Luật (Q3). Chưa xác minh bằng thuyết minh thuế.', merge_to=9)
     ws.row_dimensions[r - 1].height = 45
@@ -530,8 +582,8 @@ def kdh():
     dong('Thuế phần tự làm (20% nếu có lãi)', '-MAX({tl},0)*0.2', 'th', v4)
     dong('LỢI NHUẬN CÔNG TY MẸ QUÝ 4/2026', '{ld}+{tl}+{th}', 'me', v4, 'Q3/26: 175,6 (gồm ~103,5 bồi thường) · Q4/25: 488,7', bold=True)
     dong('Cả năm 2026: LN mẹ báo cáo (9T 1.208,6 + Q4)', '1208.6+{me}', 'nam', v4, 'Kế hoạch LNST 1.500', bold=True)
-    dong('Cả năm 2026: sau loại một lần — đầu thấp', f'{KDH_9T_SAU_LOAI[0]:.1f}+{{me}}', 'nam_loi', v4)
-    dong('Cả năm 2026: sau loại một lần — đầu cao', f'{KDH_9T_SAU_LOAI[1]:.1f}+{{me}}', 'nam_loi2', v4)
+    dong('Cả năm 2026: sau loại một lần — kịch bản thuế (a)', f'{KDH_9T_SAU_LOAI[0]:.1f}+{{me}}', 'nam_loi', v4)
+    dong('Cả năm 2026: sau loại một lần — kịch bản thuế (b)', f'{KDH_9T_SAU_LOAI[1]:.1f}+{{me}}', 'nam_loi2', v4)
     K4 = dict(K)
     r += 1
     r = tieu_de(ws, r, '3. Giả định năm 2027')
@@ -551,7 +603,7 @@ def kdh():
     dong('Lãi/lỗ phần tự làm trước thuế', '{klg}+{blg}+{cp}+{tcc}+{tct}', 'tl', v7, bold=True)
     dong('Thuế phần tự làm', '-MAX({tl},0)*{thue}/100', 'th', v7)
     dong('LỢI NHUẬN CÔNG TY MẸ 2027', '{ld1}+{ld2}+{tl}+{th}', 'me', v7, 'Dự báo CTCK (2025): 1.468–1.932', bold=True)
-    dong('EPS 2027 (đ)', f'{{me}}/{KDH["so_cp"]}*1000', 'eps', v7, 'Số cổ phiếu 1.245,3 triệu', fmt=SO, bold=True)
+    dong('EPS 2027 (đ)', f'{{me}}/{CP}*1000', 'eps', v7, 'Số cổ phiếu 1.245,3 triệu', fmt=SO, bold=True)
     K27 = dict(K)
     r = ghi_chu(ws, r + 1, 'Vì sao thấp hơn dự báo CTCK: phần lớn lãi Gladia Heights rơi vào 2028; chưa tính bán bớt vốn Bình Trưng Đông, Lê Minh Xuân (ACBS nêu khả năng này) — nếu có sẽ là khoản một lần.', merge_to=6)
     SH = "'Ước tính Q4-26 & 2027'"
@@ -580,15 +632,17 @@ def kdh():
     r = dau_bang(ws, r, ['Dự án', 'Giá trị gốc', 'Hệ số', 'Giá trị tính', '', '', 'Cách tính', 'Nguồn'])
     r0 = r
     goc, pv = tinh.gladia_pv()
+    r_gl = r
     o(ws, r, 1, 'Gladia: lãi còn lại phần KDH (131 căn thấp tầng + cao tầng)')
-    o(ws, r, 2, round(goc, 1), fmt=SO1); o(ws, r, 3, round(pv / goc, 4), fmt='0.000')
+    o(ws, r, 2, None, fmt=SO1); o(ws, r, 3, None, fmt='0.000')
     o(ws, r, 4, f'=B{r}*C{r}', fmt=SO1); o(ws, r, 7, 'Hệ số = giá trị hôm nay ÷ lãi gốc theo bảng lịch Gladia bên dưới (ngày định giá 30/09/2026, 12%/năm)', italic=True, wrap=True)
     ws.row_dimensions[r].height = 45
     o(ws, r, 8, 'Tự tính: BCTC Q3/26, 24hmoney, CafeF', italic=True); r += 1
     rtt = None
     for ten, v, he, cach, nguon in KDH_RNAV[1:]:
         if ten.startswith('Khoản đầu tư'):
-            he, cach = round(1 / 1.12 ** tinh.GL_VON_T, 4), 'giá sổ sách chiết khấu đến mốc hoàn vốn giả định 30/09/2028 (t=2) — chưa phân giải trùng với lãi còn lại'
+            he, cach = None, 'giá sổ sách chiết khấu đến mốc hoàn vốn giả định (ô t ở bảng lịch Gladia) — chưa phân giải trùng với lãi còn lại'
+            r_von = r
         o(ws, r, 1, ten); o(ws, r, 2, v, fmt=SO1); o(ws, r, 3, he, fmt='0.000', fill=VANG); o(ws, r, 4, f'=B{r}*C{r}', fmt=SO1)
         o(ws, r, 7, cach, italic=True, wrap=True); o(ws, r, 8, nguon, italic=True, wrap=True)
         if ten.startswith('Tân Tạo'): rtt = r
@@ -609,11 +663,20 @@ def kdh():
     g0 = r
     o(ws, r, 1, 'Chiết khấu/năm'); o(ws, r, 2, 0.12, fmt=PT, fill=VANG); rck = r; r += 1
     g0 = r
-    for ten, moc, t, v, f, p in tinh.gladia_lich():
-        o(ws, r, 1, ten); o(ws, r, 2, round(v, 2), fmt=SO1); o(ws, r, 3, t, fmt='0.000', fill=VANG)
-        o(ws, r, 4, f'=B{r}/(1+$B${rck})^C{r}', fmt=SO1); o(ws, r, 7, moc); o(ws, r, 8, 'giả định tiền về cùng lúc ghi lãi', italic=True)
+    S = SH
+    lai_f = [f'={S}!D{v4["gl_can"]}*{S}!D{v4["gl_lai"]}',
+             f'={S}!D{v7["gl_can"]}*{S}!D{v7["gl_lai"]}',
+             f'=(131-{S}!D{v4["gl_can"]}-{S}!D{v7["gl_can"]})*{S}!D{v7["gl_lai"]}',
+             f'={S}!D{v7["gh_tl"]}/100*{S}!D{v7["gh_ln"]}*{S}!D{v7["gh_sh"]}/100',
+             f'=(1-{S}!D{v7["gh_tl"]}/100)*{S}!D{v7["gh_ln"]}*{S}!D{v7["gh_sh"]}/100']
+    for (ten, moc, t, v, f, p), lf in zip(tinh.gladia_lich(), lai_f):
+        o(ws, r, 1, ten); o(ws, r, 2, lf, fmt=SO1); o(ws, r, 3, t, fmt='0.000', fill=VANG)
+        o(ws, r, 4, f'=B{r}/(1+$B${rck})^C{r}', fmt=SO1); o(ws, r, 7, moc); o(ws, r, 8, 'số căn, lãi/căn, % bàn giao lấy từ sheet Ước tính; giả định tiền về cùng lúc ghi lãi', italic=True)
         r += 1
-    o(ws, r, 1, 'Cộng', bold=True); o(ws, r, 2, f'=SUM(B{g0}:B{r-1})', fmt=SO1, bold=True); o(ws, r, 4, f'=SUM(D{g0}:D{r-1})', fmt=SO1, bold=True); r += 1
+    o(ws, r, 1, 'Cộng', bold=True); o(ws, r, 2, f'=SUM(B{g0}:B{r-1})', fmt=SO1, bold=True); o(ws, r, 4, f'=SUM(D{g0}:D{r-1})', fmt=SO1, bold=True)
+    ws[f'B{r_gl}'] = f'=B{r}'; ws[f'C{r_gl}'] = f'=D{r}/B{r}'; r += 1
+    o(ws, r, 1, 'Mốc hoàn vốn liên doanh giả định, t (năm từ 30/09/2026)'); o(ws, r, 3, tinh.GL_VON_T, fmt='0.00', fill=VANG)
+    ws[f'C{r_von}'] = f'=1/(1+$B${rck})^C{r}'; ws[f'C{r_von}'].number_format = '0.000'; r += 1
     r = ghi_chu(ws, r, 'Thấp tầng: 18,05 tỷ lãi/căn cấp dự án (132,7 ÷ 49% ÷ 15, suy từ 1 quý) × 49%. Cao tầng: 2.000 tỷ × 49%.', merge_to=8)
     r = ghi_chu(ws, r, 'Bảng gốc MBS (30/10/2025) trộn chiết khấu dòng tiền (Solina, Tân Tạo, Lê Minh Xuân) và giá sổ sách (Phong Phú 2, Bình Trưng Đông, khác). Ở đây: tính lại Gladia theo 49% và lịch bàn giao; thêm An Lập theo giá mua; '
                      'trừ thêm 30% cho Tân Tạo. KHÔNG cộng phần tồn kho tăng từ 10/2025 (chưa tách theo dự án). Mức chiết khấu 37%: Vietcap 2025 qua elibook, chưa có bảng gốc.', merge_to=8)
@@ -656,11 +719,15 @@ def kdh():
     r = ghi_chu(ws, r, 'Quy tắc quyết định: giá hoặc sự kiện chỉ kích hoạt XEM LẠI. MUA chỉ khi đủ: BCTC đầy đủ đã kiểm, luận điểm chưa bị bác, giá trị cập nhật cao hơn giá ≥ 25%, không pha loãng mới.', merge_to=8)
     o(ws, r, 1, 'Độ nhạy: nếu cộng thêm tồn kho tăng 4.273 tỷ (bản trước) → giá trị ước tính (đ)'); o(ws, r, 2, round(tinh.kdh_dinh_gia(them_htk=True)['gia_hop']), fmt=SO); r += 2
     r = tieu_de(ws, r, 'Độ nhạy — Giá theo RNAV: chiết khấu (dòng) × phần trừ rủi ro Tân Tạo (cột)')
-    r = dau_bang(ws, r, ['Chiết khấu \\ trừ Tân Tạo', '0%', '30%', '50%'])
+    hr = r
+    r = dau_bang(ws, r, ['Chiết khấu \\ trừ Tân Tạo', 0, 0.3, 0.5])
+    for c_ in 'BCD':
+        ws[f'{c_}{hr}'].number_format = '0%'
     for ck in (0.25, 0.30, 0.37, 0.45, 0.50):
-        o(ws, r, 1, ck, fmt='0%', bold=True)
+        o(ws, r, 1, ck, fmt='0%', bold=True, fill=VANG)
         for j, cut in enumerate((0, 0.3, 0.5)):
-            f = f'=({P["rnav"]}+25352*({1-cut}-C{rtt}))/{P["cp"]}*1000*(1-{ck})'
+            col = 'BCD'[j]
+            f = f'=({P["rnav"]}+B{rtt}*((1-{col}${hr})-C{rtt}))/{P["cp"]}*1000*(1-$A{r})'
             o(ws, r, 2 + j, f, fmt=SO)
         r += 1
     r = ghi_chu(ws, r, 'Giá hiện tại 15.100 đ. Ô nào thấp hơn giá hiện tại nghĩa là với giả định đó cổ phiếu đang đắt.', merge_to=8)
@@ -668,6 +735,8 @@ def kdh():
     # ---------------- Sheet KDH cũ
     h = wb['KDH'] if 'KDH' in wb.sheetnames else None
     if h is not None:
+        h['J2'] = 'Dữ liệu: BCTC Q3/2026 · giá 06/11/2026 · bản 2.3 ngày 09/11/2026'
+        h['B28'] = 'LNST Cty mẹ (2023–2025: báo cáo; 2026: sau loại khoản một lần, kịch bản thuế (b))'
         h['E4'] = 'THEO DÕI — NGHIÊN CỨU, CHƯA NGHIỆM THU. Giá ~gần giá trị ước tính (~16.000 đ); lãi thật về từ 2028'
         h['J4'] = f"='Định giá'!{P['gh']}"
         h['R25'] = f"=({SH}!D{v4['bds']}+{SH}!D{v4['dv']})*1000"
@@ -675,6 +744,7 @@ def kdh():
         h['R28'] = f"={SH}!D{K4['me']}*1000"
         h['T37'] = ('Ghi chú (cập nhật 08/11/2026): Q4/2026 (cột R) lấy từ sheet "Ước tính Q4-26 & 2027" (Gladia: số căn × lãi mỗi căn; phần tự làm). '
                     'Giá dự kiến (ô J4) lấy từ sheet "Định giá" (RNAV trừ chiết khấu 37% và P/B 1,1; mỗi cách 50%).')
+    them_nguon(wb)
     out = DST.format(m='KDH')
     wb.save(out)
     return out

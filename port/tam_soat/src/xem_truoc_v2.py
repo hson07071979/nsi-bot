@@ -393,10 +393,13 @@ def main():
     chung = ('<section id="nguon"><h1>Nguồn và tài liệu cần thêm</h1><h2>Nguồn đã dùng</h2><ol>' + nguon + '</ol>'
              '<h2>Tài liệu tôi chưa tải được — nhờ anh Sơn gửi</h2><ul>' + gui + '</ul>'
              '<h2>Nhật ký phiên bản và dự báo đã khóa</h2>' + nk +
+             '<h2>Audit Excel 09/11/2026 — trạng thái</h2>' + bang(['Mục', 'Nội dung', 'Trạng thái', 'Bằng chứng'], [[E(a), E(b), f'<b>{E(c)}</b>', E(d)] for a, b, c, d in EXCEL_AUDIT], 'nho') +
+             '<h2>Phép thử T01–T12 (chạy trên bản sao, tính lại bằng LibreOffice)</h2>' + bang(['Test', 'Thao tác', 'Trước', 'Sau', 'Kết quả', 'Ghi chú'],
+                 [[E(k['test']), E(k['mo_ta']), E(str(k['truoc'])), E(str(k['sau'])), f"<b>{E(k['ket_qua'])}</b>", E(k['ghi_chu'])] for k in __import__('json').load(open('/home/claude/gs/out/v2/kiem_thu.json'))], 'nho') +
              '<h2>Trạng thái 28 mục audit (chấm lại 09/11/2026 theo bằng chứng)</h2>' + bang(['Mục', 'Mức', 'Trạng thái', 'Ghi chú'], [[E(a), E(b), f'<b>{E(c)}</b>', E(d)] for a, b, c, d in AUDIT], 'nho') +
              '<h2>Cách đọc</h2><div class="note">Đơn vị: tỷ đồng, trừ khi ghi khác. “Sau loại khoản một lần” = lợi nhuận báo cáo trừ các khoản một lần (miễn lãi, thanh lý HNG, lãi mua rẻ, ghi nhận lại lãi cũ, bồi thường) theo kịch bản thuế ghi kèm — chưa phải lợi nhuận chuẩn hóa đầy đủ. '
              'Giả định là ô màu vàng trong Excel; mọi sheet Excel hiển thị lại ở tab “Số liệu Excel”. Trạng thái: nghiên cứu — chưa nghiệm thu.</div></section>')
-    body = (f'<header><b>Tầm soát — bản 2.2 · 09/11/2026 · nghiên cứu, chưa nghiệm thu</b>'
+    body = (f'<header><b>Tầm soát — bản 2.3 · 09/11/2026 · nghiên cứu, chưa nghiệm thu</b>'
             '<button class="on" data-t="hag">HAG</button><button data-t="kdh">KDH</button><button data-t="xl">Số liệu Excel</button><button data-t="nguon">Nguồn</button></header>'
             f'<main><section id="hag" class="on">{trang_hag()}</section><section id="kdh">{trang_kdh()}</section>{trang_excel()}{chung}</main>')
     js = ('<script>document.querySelectorAll("header button").forEach(b=>b.onclick=()=>{document.querySelectorAll("header button").forEach(x=>x.classList.toggle("on",x===b));'

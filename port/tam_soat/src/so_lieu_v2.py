@@ -52,9 +52,9 @@ HAG_TRAI_CAY_QUY = [
 HAG_LN_QUY = [  # (quý, LN mẹ báo cáo, sau khi loại khoản một lần, ghi chú)
     ('Q1/25', 340.7, 340.7, ''), ('Q2/25', 492.9, 492.9, ''), ('Q3/25', 416.0, 416.0, ''),
     ('Q4/25', 873.2, None, '~1.056 miễn lãi + −369 lỗ thanh lý vườn: chưa tách đủ'),
-    ('Q1/26', 1125.6, 1125.6 - 750.5 - 46.4, 'miễn lãi 750,5 + lãi thanh lý HNG 46,4'),
-    ('Q2/26', 900.2, 900.2 - 784.0, 'miễn lãi ròng 784,0'),
-    ('Q3/26', 405.8, 405.8, ''),
+    ('Q1/26', 1125.5635, 1125.5635 - 750.5 - 46.4, 'miễn lãi 750,5 + lãi thanh lý HNG 46,4'),
+    ('Q2/26', 900.1796, 900.1796 - 784.005, 'miễn lãi ròng 784,0'),
+    ('Q3/26', 405.796, 405.796, ''),
 ]
 HAG_LN_9T_SAU_LOAI = sum(x[2] for x in HAG_LN_QUY[4:])  # 850,7
 HAG_LN_9T_CAN_TREN = HAG_LN_9T_SAU_LOAI + 85.9
