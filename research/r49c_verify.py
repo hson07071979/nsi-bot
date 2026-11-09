@@ -19,9 +19,10 @@ def chay(san_moi, over):
     return r, E.metrics(r)
 
 
-rn, mn = chay((10, dt.date(2026, 11, 10)), {})
+rn, mn = chay(prep.SAN_MOI, {})   # PROD dung nhu dang chay
 ro, mo = chay(None, dict(nth_mul=None, nth_tu=None, rot_mode=None))
 ra, ma = chay((10, dt.date(2019, 1, 1)), dict(nth_tu=None, rot_mode=None))
+_sm0 = prep.SAN_MOI
 rb, mb = chay((10, dt.date(2019, 1, 1)), dict(nth_tu=None, rot_tu=None))
 k = lambda r: [(t['sym'], t['entry'], t['exit'], t['sh'], t['pnl_vnd']) for t in r['trades']]
 trung = k(rn) == k(ro) and [x[1] for x in rn['eq']] == [x[1] for x in ro['eq']]
