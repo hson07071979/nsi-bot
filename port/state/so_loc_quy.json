@@ -2832,5 +2832,18 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "MZG",
+  "quy": "Q3/26",
+  "ngay": "2026-11-09",
+  "gia0": 10650.0,
+  "diem": 28,
+  "rel": 0.702,
+  "np4": 70.9,
+  "roe": 12.4,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
