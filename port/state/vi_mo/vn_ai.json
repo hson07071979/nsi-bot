@@ -1,20 +1,18 @@
 {
- "ngay": "2026-11-08",
- "luc": "2026-11-08T13:23+07:00",
+ "ngay": "2026-11-09",
+ "luc": "2026-11-09T13:56+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
  "nguon_web": [],
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-va-10-thang-nam-2026/",
- "loi_model": {
-  "gemini-3.5-flash-lite (rss)": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- },
+ "loi_model": {},
  "loai": {
   "ls_huy_dong_vn": "thiếu",
-  "ls_cho_vay_vn": "thiếu",
-  "ls_lien_nh_vn": "số mới lấy (2026-11-03) cũ hơn số đang có (2026-11-04)",
-  "tin_dung_vn": "thiếu",
+  "ls_cho_vay_vn": "số mới lấy (2026-10-23) cũ hơn số đang có (2026-10-26)",
+  "tin_dung_vn": "số mới lấy (2026-10-31) cũ hơn số đang có (2026-11-06)",
   "dau_tu_cong_vn": "thiếu",
+  "pmi_vn": "số mới lấy (2026-11-02) cũ hơn số đang có (2026-11-03)",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
@@ -39,7 +37,7 @@
    "ngay": "2026-11-04",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất qua đêm phiên 4/11 neo mức 3,7%. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
+   "ly_do": "Lãi suất qua đêm neo mức 3,7% trong phiên 4/11. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
    "nguon": "nguoiquansat.vn 2026-11-04 (tin RSS)"
   },
   "tin_dung_vn": {
@@ -64,7 +62,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "TP.HCM giải ngân hơn 80% kế hoạch vốn đầu tư công sau 10 tháng năm 2026. — tin: \"TP.HCM giải ngân hơn 80% kế hoạch vốn đầu tư công sau 10 tháng năm 2026 - baodautu\"",
    "nguon": "baodautu 2026-11-05 (tin RSS)",
-   "loi": "2026-11-08: thiếu — giữ số cũ"
+   "loi": "2026-11-09: thiếu — giữ số cũ"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -74,7 +72,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "CPI tháng 10/2026 tăng 5,09% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng Mười năm 2026 tăng 5,09% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -85,7 +83,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng đầu năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -96,7 +94,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu hàng hoá 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "pmi_vn": {
@@ -118,7 +116,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng so với cùng kỳ.",
+   "ly_do": "Vốn FDI thực hiện lũy kế 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng 13,1% so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "gdp_vn": {
@@ -142,7 +140,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Khối ngoại bán ròng hơn 500 tỷ đồng trong tháng 11. — tin: \"Khối ngoại bán ròng hơn 500 tỷ đồng, tâm điểm nhóm cổ phiếu ngân hàng - Thời báo Tài chính Việt Nam\"",
    "nguon": "Thời báo Tài chính Việt Nam 2026-11-02 (tin RSS)",
-   "loi": "2026-11-08: thiếu — giữ số cũ"
+   "loi": "2026-11-09: thiếu — giữ số cũ"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-08",
- "luc": "2026-11-08T13:22+07:00",
+ "ngay": "2026-11-09",
+ "luc": "2026-11-09T13:56+07:00",
  "so_bien": 31,
  "lay_duoc": 31,
  "bien": {
@@ -232,29 +232,29 @@
    "ten": "Đồng (COMEX)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 6.2375,
+   "gia_tri": 6.218,
    "ngay_so": "2026-11-06",
    "nguon": "yahoo:HG=F",
-   "thay_doi": -6.097,
+   "thay_doi": -6.391,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.95,
+   "z": -1.0,
    "xu_huong": "giam",
-   "thay_doi_5": -3.422
+   "thay_doi_5": -3.724
   },
   "hrc_my": {
    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 1425.0,
+   "gia_tri": 1357.0,
    "ngay_so": "2026-11-06",
    "nguon": "yahoo:HRC=F",
-   "thay_doi": 11.677,
+   "thay_doi": 6.348,
    "do": "pct",
    "cua_so": 20,
-   "z": 1.08,
+   "z": 0.59,
    "xu_huong": "tang",
-   "thay_doi_5": 5.791
+   "thay_doi_5": 0.742
   },
   "quang_sat_ngay": {
    "ten": "Quặng sắt (SGX)",
@@ -330,15 +330,15 @@
    "ten": "Sữa bột gầy (CME)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 188.7,
+   "gia_tri": 207.5,
    "ngay_so": "2026-11-06",
    "nguon": "yahoo:GNF=F",
-   "thay_doi": -6.573,
+   "thay_doi": 2.735,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.1,
-   "xu_huong": "giam",
-   "thay_doi_5": -5.885
+   "z": 0.46,
+   "xu_huong": "ngang",
+   "thay_doi_5": 3.491
   },
   "quang_sat": {
    "ten": "Quặng sắt (IMF, tháng)",
