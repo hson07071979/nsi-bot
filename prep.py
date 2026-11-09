@@ -38,11 +38,12 @@ NGAY_FILE = 'data/ngay_cong_bo.json'
 KHOP_NGAY = 3
 SAN_NGAY = 45
 # ---- SAN 10 NGAY TU PHIEN 10/11/2026 (anh Son chot 08/11/2026, R49/R49b) ----
-# PROD moi = san 10 ngay + lenh thu 3 x0,5 (engine2 nth_mul). Ap tu SAN_MOI[1], GIU NGUYEN lich su:
+# PROD moi = san 10 ngay + lenh thu 3 x0,5 (engine2 nth_mul). 09/11/2026: anh Son doi sang AP TU DAU
+# (SAN_MOI[1] = 2000-01-01 -> moi quy dung luat 10 ngay, backtest chay lai toan bo). Co che ngay hieu luc giu lai:
 # quy nao theo luat cu (het quy + SAN_NGAY) da dung duoc TRUOC ngay hieu luc thi khong doi; quy nao
 # theo luat cu chi dung duoc tu ngay hieu luc tro di thi dung theo san moi (het quy + 10 ngay), nhung
 # khong som hon ngay hieu luc. Tat: SAN_MOI = None (= luat 45 ngay thuan, dung cho nghien cuu).
-SAN_MOI = (10, dt.date(2026, 11, 10))
+SAN_MOI = (10, dt.date(2000, 1, 1))   # 09/11/2026 anh Son: ap TU DAU (2019), chay lai toan bo backtest
 _ngay_cache = {}
 
 

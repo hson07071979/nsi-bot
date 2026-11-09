@@ -46,8 +46,8 @@ def test_co_ban_dung_phien_sau_cong_bo():
 def test_co_ban_da_nguon():
     ngay = {'X': {'vs': {'2026Q3': '2026-10-20T21:00'}, 'cf': {'2026Q3': '2026-10-21T08:00'}}}
     b = _parse(RAW, 'bot', ngay)['X'][-1]; c = _parse(RAW, 'co_ban', ngay)['X'][-1]
-    # san 10 ngay tu phien 10/11/2026 (anh Son chot 08/11): Q3/26 luat cu 14/11 -> nay 10/11
-    assert b['avail'] == D(2026, 11, 10), b['avail']
+    # san 10 ngay ap tu dau (anh Son 09/11/2026): Q3/26 cong bo som nhat 21/10 -> dung tu 22/10
+    assert b['avail'] == D(2026, 10, 22), b['avail']
     assert D(2026, 10, 21) <= c['avail'] <= D(2026, 10, 22), c['avail']
 
 
