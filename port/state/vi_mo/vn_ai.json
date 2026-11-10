@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-09",
- "luc": "2026-11-09T13:56+07:00",
+ "ngay": "2026-11-10",
+ "luc": "2026-11-10T14:32+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -9,10 +9,7 @@
  "loi_model": {},
  "loai": {
   "ls_huy_dong_vn": "thiếu",
-  "ls_cho_vay_vn": "số mới lấy (2026-10-23) cũ hơn số đang có (2026-10-26)",
-  "tin_dung_vn": "số mới lấy (2026-10-31) cũ hơn số đang có (2026-11-06)",
-  "dau_tu_cong_vn": "thiếu",
-  "pmi_vn": "số mới lấy (2026-11-02) cũ hơn số đang có (2026-11-03)",
+  "tin_dung_vn": "số mới lấy (2026-11-05) cũ hơn số đang có (2026-11-06)",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
@@ -25,9 +22,8 @@
    "ngay": "2026-10-26",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi vay bình quân gần 11%/năm trong tháng 10/2026. — tin: \"[Video] Lãi suất tiết kiệm giảm, lãi vay bình quân gần 11%/năm - Báo Nhân Dân điện tử\"",
-   "nguon": "Báo Nhân Dân điện tử 2026-10-26 (tin RSS)",
-   "loi": "2026-11-08: thiếu — giữ số cũ"
+   "ly_do": "Lãi suất tiết kiệm giảm, lãi vay bình quân gần 11%/năm. — tin: \"[Video] Lãi suất tiết kiệm giảm, lãi vay bình quân gần 11%/năm - Báo Nhân Dân điện tử\"",
+   "nguon": "Báo Nhân Dân điện tử 2026-10-26 (tin RSS)"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
@@ -37,7 +33,7 @@
    "ngay": "2026-11-04",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất qua đêm neo mức 3,7% trong phiên 4/11. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
+   "ly_do": "Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7%. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
    "nguon": "nguoiquansat.vn 2026-11-04 (tin RSS)"
   },
   "tin_dung_vn": {
@@ -55,14 +51,13 @@
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 80.0,
-   "ky": "10 tháng đầu năm 2026",
-   "ngay": "2026-11-05",
-   "xu_huong": "tang",
+   "gia_tri": 76.0,
+   "ky": "10 tháng 2026",
+   "ngay": "2026-11-09",
+   "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "TP.HCM giải ngân hơn 80% kế hoạch vốn đầu tư công sau 10 tháng năm 2026. — tin: \"TP.HCM giải ngân hơn 80% kế hoạch vốn đầu tư công sau 10 tháng năm 2026 - baodautu\"",
-   "nguon": "baodautu 2026-11-05 (tin RSS)",
-   "loi": "2026-11-09: thiếu — giữ số cũ"
+   "ly_do": "Thanh Hóa giải ngân hơn 76% vốn đầu tư công, tăng 14 bậc so với kỳ thống kê thấp nhất năm. — tin: \"Thanh Hóa giải ngân hơn 76% vốn đầu tư công, tăng 14 bậc so với kỳ thống kê thấp nhất năm - VnEconomy\"",
+   "nguon": "VnEconomy 2026-11-09 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -72,7 +67,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "CPI tháng Mười năm 2026 tăng 5,09% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng 10/2026 tăng 5,09% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -105,7 +100,7 @@
    "ngay": "2026-11-03",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất tiếp tục tăng trưởng. — tin: \"PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí - Thuonghieucongluan.com.vn\"",
+   "ly_do": "PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí. — tin: \"PMI tháng 10 đạt 52,3 điểm, doanh nghiệp sản xuất vẫn chịu sức ép chi phí - Thuonghieucongluan.com.vn\"",
    "nguon": "Thuonghieucongluan.com.vn 2026-11-03 (tin RSS)"
   },
   "fdi_vn": {
@@ -116,19 +111,19 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện lũy kế 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng 13,1% so với cùng kỳ.",
+   "ly_do": "Vốn FDI thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "gdp_vn": {
    "ten": "Tăng trưởng GDP VN",
    "dv": "% so cùng kỳ",
-   "gia_tri": 9.95,
-   "ky": "Q3/2026",
-   "ngay": "2026-10-07",
-   "xu_huong": "tang",
-   "xu_huong_tu": "model",
-   "ly_do": "GDP quý III tăng 9,95% so với cùng kỳ. — tin: \"GDP quý III tăng 9,95%: Thấy gì qua những con số? - Báo Công Thương\"",
-   "nguon": "Báo Công Thương 2026-10-07 (tin RSS)"
+   "gia_tri": 10.0,
+   "ky": "Quý III/2026",
+   "ngay": "2026-10-23",
+   "xu_huong": "ngang",
+   "xu_huong_tu": "code (so kỳ trước)",
+   "ly_do": "GDP quý III tăng gần 10%, kỳ vọng ba động lực tăng trưởng trong quý IV. — tin: \"GDP quý III tăng gần 10%, kỳ vọng ba động lực tăng trưởng trong quý IV - CafeF\"",
+   "nguon": "CafeF 2026-10-23 (tin RSS)"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -140,7 +135,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Khối ngoại bán ròng hơn 500 tỷ đồng trong tháng 11. — tin: \"Khối ngoại bán ròng hơn 500 tỷ đồng, tâm điểm nhóm cổ phiếu ngân hàng - Thời báo Tài chính Việt Nam\"",
    "nguon": "Thời báo Tài chính Việt Nam 2026-11-02 (tin RSS)",
-   "loi": "2026-11-09: thiếu — giữ số cũ"
+   "loi": "2026-11-10: thiếu — giữ số cũ"
   }
  }
 }
