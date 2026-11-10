@@ -2845,5 +2845,18 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "BVS",
+  "quy": "Q3/26",
+  "ngay": "2026-11-10",
+  "gia0": 27600.0,
+  "diem": 14,
+  "rel": 0.739,
+  "np4": -56.7,
+  "roe": 4.1,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
