@@ -7,7 +7,9 @@
   "chieu_may": -1,
   "ly_do_may": "11 chủ đề nhắc mã, 40 chủ đề cùng ngành trong 10 ngày; điểm chiều -2.6",
   "gia0": 29.55,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": 5.03,
+  "port_dung_20p": true
  },
  {
   "ma": "CTG",
@@ -17,7 +19,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -4.3% so với MA50, -12.4% so với MA200",
   "gia0": 29.55,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": 5.03,
+  "port_dung_20p": true
  },
  {
   "ma": "KDH",
@@ -27,7 +31,9 @@
   "chieu_may": -1,
   "ly_do_may": "cổng rủi ro cơ bản chặn: CFO < 0",
   "gia0": 13.5,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": 12.05,
+  "port_dung_20p": true
  },
  {
   "ma": "KDH",
@@ -37,7 +43,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -10.7% so với MA50, -35.1% so với MA200",
   "gia0": 13.5,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": 12.05,
+  "port_dung_20p": true
  },
  {
   "ma": "VCB",
@@ -47,7 +55,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -3.9% so với MA50, -7.2% so với MA200",
   "gia0": 56.3,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": -6.05,
+  "port_dung_20p": false
  },
  {
   "ma": "CTR",
@@ -57,7 +67,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -7.5% so với MA50, -10.5% so với MA200",
   "gia0": 68.3,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": -9.69,
+  "port_dung_20p": false
  },
  {
   "ma": "POW",
@@ -67,7 +79,9 @@
   "chieu_may": -1,
   "ly_do_may": "cổng rủi ro cơ bản chặn: CFO < 0",
   "gia0": 12.45,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
  },
  {
   "ma": "POW",
@@ -77,7 +91,9 @@
   "chieu_may": -1,
   "ly_do_may": "4 chủ đề nhắc mã, 8 chủ đề cùng ngành trong 10 ngày; điểm chiều -0.6",
   "gia0": 12.45,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
  },
  {
   "ma": "POW",
@@ -87,7 +103,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -5.9% so với MA50, -9.8% so với MA200",
   "gia0": 12.45,
-  "vni0": 1704.87
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
  },
  {
   "ma": "FPT",

@@ -60,7 +60,7 @@
   "NVL": "Q3/26",
   "OCB": "Q3/26",
   "ORS": "Q3/26",
-  "PC1": "Q2/26",
+  "PC1": "Q3/26",
   "PDR": "Q3/26",
   "PET": "Q3/26",
   "PLX": "Q3/26",
@@ -114,7 +114,8 @@
   "DPG": "Q3/26",
   "BSI": "Q3/26",
   "MZG": "Q3/26",
-  "BVS": "Q3/26"
+  "BVS": "Q3/26",
+  "HDG": "Q3/26"
  },
  "top": [
   "MSN",
@@ -124,11 +125,14 @@
   "BSR",
   "DGW",
   "DCM",
-  "VGC",
   "POW",
+  "PC1",
   "HPG"
  ],
  "mua": "Q3/26",
  "khoi_tao": "2026-10-22",
- "lan_cuoi": null
+ "lan_cuoi": {
+  "tieu_de": "Lọc quý Q3/26: 1 mã mới lọt top 10",
+  "noi_dung": "#9 PC1 — 37/40 · P/E bằng 0.401× mức thường thấy · LN 4 quý 96.3% · ROE 16.6% · đã có luận điểm\nRời top: VGC\n104/110 mã TOP110 đã có số Q3/26. Mở /port → Lọc quý. Mã lọt lọc chưa vào port — cần pitch + debate lúc review."
+ }
 }

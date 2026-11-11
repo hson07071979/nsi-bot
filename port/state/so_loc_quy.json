@@ -2858,5 +2858,31 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "HDG",
+  "quy": "Q3/26",
+  "ngay": "2026-11-11",
+  "gia0": 16500.0,
+  "diem": 28,
+  "rel": 0.632,
+  "np4": 134.4,
+  "roe": 11.7,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "PC1",
+  "quy": "Q3/26",
+  "ngay": "2026-11-11",
+  "gia0": 16600.0,
+  "diem": 37,
+  "rel": 0.401,
+  "np4": 96.3,
+  "roe": 16.6,
+  "top": true,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
