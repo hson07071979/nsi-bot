@@ -67,6 +67,16 @@
    "ngay": "2026-10-28",
    "url_hoac_so_van_ban": "port-data:port/ho_so/VCB.json",
    "trang": null
+  },
+  {
+   "id": "N3",
+   "loai": "BAO_CHI",
+   "ten": "MekongAsean: \"Lãi ngoại hối gấp đôi, Vietcombank đẩy mạnh dự phòng quý 3\"",
+   "ky": "Q3/26",
+   "ngay": null,
+   "url_hoac_so_van_ban": "https://mekongasean.vn/lai-ngoai-hoi-gap-doi-vietcombank-day-manh-du-phong-quy-3-61301.html",
+   "trang": null,
+   "ghi_chu": "Phiên 12/11 chỉ thấy qua tóm tắt công cụ tìm kiếm; trang bị chặn mạng nên CHƯA ĐỌC BÀI → mọi số dưới đây SOURCE_PENDING"
   }
  ],
  "so_lieu": [
@@ -333,6 +343,71 @@
    "cach_tinh": null,
    "ngay_kiem": null,
    "nguoi_kiem": null
+  },
+  {
+   "id": "S23",
+   "chi_tieu": "Thu nhập lãi thuần quý",
+   "gia_tri": 20386,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SOURCE_PENDING",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null,
+   "ghi_chu": "lấy từ tóm tắt tìm kiếm, cần đối chiếu BCTC hợp nhất Q3/26 của VCB"
+  },
+  {
+   "id": "S24",
+   "chi_tieu": "Chi phí dự phòng rủi ro tín dụng quý",
+   "gia_tri": 6184,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SOURCE_PENDING",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null,
+   "ghi_chu": "lấy từ tóm tắt tìm kiếm, cần đối chiếu BCTC hợp nhất Q3/26 của VCB"
+  },
+  {
+   "id": "S25",
+   "chi_tieu": "LN trước thuế quý",
+   "gia_tri": 11218,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SOURCE_PENDING",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null,
+   "ghi_chu": "lấy từ tóm tắt tìm kiếm, cần đối chiếu BCTC hợp nhất Q3/26 của VCB"
+  },
+  {
+   "id": "S26",
+   "chi_tieu": "Nợ xấu cuối kỳ",
+   "gia_tri": 12818,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SOURCE_PENDING",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null,
+   "ghi_chu": "lấy từ tóm tắt tìm kiếm, cần đối chiếu BCTC hợp nhất Q3/26 của VCB"
+  },
+  {
+   "id": "S27",
+   "chi_tieu": "Tỷ lệ nợ xấu cuối kỳ (đầu kỳ 0,58%)",
+   "gia_tri": 0.71,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SOURCE_PENDING",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null,
+   "ghi_chu": "lấy từ tóm tắt tìm kiếm, cần đối chiếu BCTC hợp nhất Q3/26 của VCB"
   }
  ],
  "trang_thai_van_ban": {
@@ -414,7 +489,9 @@
   "lan_cuoi": "2026-10-28",
   "ke_tiep": "BCTC Q4/26 (chưa có mốc chấm được — cần thêm kiem_chung)",
   "trang_thai_luan_diem": "WEAKENED",
-  "cau_hoi": []
+  "cau_hoi": [
+   "Q3/26: dự phòng tăng mạnh và tỷ lệ nợ xấu đi lên (theo tin báo, chưa xác minh) — có giải thích vì sao LNST Q3 chỉ +0,1% (mốc K2 SAI)? Cần BCTC: nợ nhóm 2, LLR, NIM, CASA."
+  ]
  },
  "qa": {
   "phien_ban": 1,

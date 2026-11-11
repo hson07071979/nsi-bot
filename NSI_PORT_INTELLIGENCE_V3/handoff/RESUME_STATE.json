@@ -1,0 +1,21 @@
+{
+  "phien": "NSI Port Intelligence V3 — 12/11/2026 (bắt đầu 06:21 giờ VN)",
+  "model": "runtime-selected (fallback cấu hình: claude-opus-5); KHÔNG tự chuyển sang Fable 5.2 — phiên sau tự chọn model nếu khả dụng",
+  "repo": "hson07071979/nsi-bot",
+  "nhanh": "claude/determined-dijkstra-eyo426",
+  "commit_goc_main": "211fbd92cbc9118e4f031a91de258821787897a9",
+  "commit_cuoi": "xem `git log -1` trên nhánh (commit handoff là commit cuối cùng)",
+  "port_data_baseline": "5e296a82f006fcd50533bdc720ade748817301b6 (không ghi gì vào port-data)",
+  "prod": {"asof": "2026-11-11", "prod_config_hash": "956f040a9426", "thay_doi": "KHÔNG", "den": "CAM"},
+  "merge_deploy": "CHƯA merge, CHƯA deploy KV, CHƯA tạo PR",
+  "live_ui": "LIVE_UI_NOT_VERIFIED (không có Claude in Chrome trong phiên cloud)",
+  "mo_hinh": {"nhan_dinh_champion": "ridge 2026-11-07 (tự đổi 06/11)", "pool": "thang 24/10 (IC OOS âm)", "intel": "intel-v0.1 EXPERIMENTAL"},
+  "pheu_offline_2026_11_11": {"universe": 110, "candidate": 62, "watchlist": ["CTG","HPG","MBB","VNM","VCB","MWG","HHV","FPT","IDC","BID"], "ready": []},
+  "ready_gate": "⊆ WL ∧ ∈ GIẢI NGÂN (danh_sach.py, duoc_mua) ∧ không P0 ∧ dữ liệu OK (funda_raw2 + port_gia.npz, asof ≤ 4 ngày) ∧ luận điểm không WEAKENED/INVALIDATED ∧ bằng chứng A/B",
+  "ho_so": {"existing": 111, "needs_rewrite": 110, "qa_pass": 1, "v2_nhap": 10, "verified_numbers": 0},
+  "tests": "92/92 pytest port + test_trang_port.mjs + Playwright desktop/mobile đạt",
+  "issue_mo": ["P0-M1","P0-M2","P0-R1","P0-H1","P0-D1(danh_sach cũ)","P1-L2","P1-L3","P1-L4","P1-L6","P1-T1","P1-T2","P1-T3","P1-S1","P2-U1","P2-O4","P2-R2"],
+  "quyet_dinh_can_anh_son": ["P0-R1 luật giải ngân nào là hiện hành", "P0-M1/M2 hạ cấp thang pool + bỏ điểm 'rẻ so với chính nó'", "P1-T3 bỏ ln_hoi khỏi xếp hạng", "P0-D1 danh_sach cũ có chặn khi thiếu cache không", "merge nhánh để /port/mission, /port/hanh-trinh lên KV"],
+  "blocker": ["proxy chặn artifact/blob → không có bundle CI và cache bctc/port-gia trong phiên", "mạng chặn mekongasean.vn (và có thể các báo khác) → chưa đọc được nguồn gốc", "không có BCTC gốc/thuyết minh"],
+  "exact_next_step": "1) Anh Sơn duyệt + merge nhánh (hoặc chạy workflow trên nhánh bằng workflow_dispatch với ref nhánh) để có bundle CI thật → mở /port/mission kiểm live. 2) Viết walk-forward cho intel.chat_luong trong research/ (dùng port_gia.npz + funda_raw2.json trên CI, năm chưa thấy, 60/120/250p, trừ phí). 3) Đọc BCTC hợp nhất Q3/26 + thuyết minh của VCB, MWG, CTG (ưu tiên WEAKENED/tiền chưa về) và nâng số trong data/ho_so_v2 lên VERIFIED kèm số trang."
+}
