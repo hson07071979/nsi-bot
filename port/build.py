@@ -425,6 +425,25 @@ def _funda_co_ban(D: dict) -> None:
     print(f'luồng cơ bản: {len(moi)} mã, {len(doi)} mã có quý mới hơn trang web (vd {doi[:8]})')
 
 
+def chay_qa_ho_so() -> dict:
+    """12/11/2026 V3: chạy rubric QA hồ sơ (NSI_PORT_INTELLIGENCE_V3/tools/audit_ho_so.py, chỉ thư viện chuẩn) trên
+    port/ho_so đã ghép vào lượt chạy → {mã: QA_PASS | NEEDS_REWRITE | NEEDS_EVIDENCE | STALE}. Lỗi → {} (không chặn)."""
+    import subprocess
+    tool = ROOT.parent / 'NSI_PORT_INTELLIGENCE_V3' / 'tools' / 'audit_ho_so.py'
+    out = OUT / 'audit_ho_so.json'
+    if not tool.exists() or not (ROOT / 'ho_so').exists():
+        return {}
+    try:
+        OUT.mkdir(parents=True, exist_ok=True)
+        subprocess.run([sys.executable, '-I', str(tool), str(ROOT.parent), str(out)], check=True, timeout=120,
+                       capture_output=True)
+        d = json.loads(out.read_text(encoding='utf-8'))
+        return {str(x.get('ma')).upper(): x.get('trang_thai_qa') for x in d.get('ho_so') or []}
+    except Exception as e:  # noqa: BLE001
+        print('QA hồ sơ lỗi (bỏ qua):', repr(e))
+        return {}
+
+
 def build(now: datetime | None = None) -> dict:
     now = now or datetime.now(VN)
     D = load_site()
@@ -530,6 +549,26 @@ def build(now: datetime | None = None) -> dict:
         nguon=dict(site_asof=asof, tin_so_ban=len(reps), daily_ngay=(daily or {}).get('ngay')),
         **moi,
     )
+    # 12/11/2026 — NSI Port Intelligence V3: lớp nghiên cứu CHỈ ĐỌC (không đổi luật giải ngân / trọng số / PROD).
+    # Lỗi ở lớp này không được làm hỏng lượt chạy cũ: bắt lỗi, ghi vào gói, lượt chạy vẫn xong như trước.
+    try:
+        import intel as IN
+        import learning_curve as LC
+        qa = chay_qa_ho_so()
+        kq = IN.chay(bundle, D, ROOT, now.isoformat(timespec='minutes'), qa_ho_so=qa)
+        kq['qa_ho_so'] = dict(tong=len(qa), dem={k: sum(1 for v in qa.values() if v == k) for k in set(qa.values())})
+        so_i = IN.ghi_so(STATE, kq, gia)
+        kq['so'] = {k: v for k, v in so_i.items() if k != 'lich_su_review'}
+        kq['lich_su_review'] = so_i['lich_su_review']
+        bundle['intel'] = kq
+        hoc_nd = (bundle.get('nhan_dinh') or {}).get('hoc')
+        champ = (bundle.get('nhan_dinh') or {}).get('trong_so')
+        bundle['learning'] = LC.chay(STATE, hoc_nd, champ, IN.cham_so(rj(STATE / 'so_intel.json', []), gia))
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        bundle['intel_loi'] = f'{e!r}'
+        print('intel V3 lỗi (lượt chạy cũ vẫn tiếp tục):', repr(e))
+        traceback.print_exc()
     wj(OUT / 'bundle.json', bundle)
     return bundle
 
@@ -538,6 +577,28 @@ TRANG = Path(__file__).resolve().parent / 'trang_port.html'
 TRANG_HO_SO = Path(__file__).resolve().parent / 'trang_ho_so.html'
 TRANG_TAM_SOAT = Path(__file__).resolve().parent / 'trang_tam_soat.html'  # 09/11/2026: tầm soát HAG, KDH (bản nghiên cứu)
 CHUNG_JS = Path(__file__).resolve().parent / 'chung_ho_so.js'
+TRANG_MISSION = Path(__file__).resolve().parent / 'trang_mission.html'        # 12/11/2026 V3
+TRANG_HANH_TRINH = Path(__file__).resolve().parent / 'trang_hanh_trinh.html'  # 12/11/2026 V3
+
+
+def du_lieu_mission(b: dict) -> dict:
+    """Gói gọn cho /port/mission và /port/hanh-trinh: intel + learning + phần cần cho hành trình doanh nghiệp."""
+    wl = {r['ma'] for r in ((b.get('intel') or {}).get('watchlist') or [])}
+    luan = {x['luan']['ma']: dict(luan=x['luan'], kiem_chung=x.get('kiem_chung'), thieu=x.get('thieu'), gia=x.get('gia'),
+                                  ho_so_may=x.get('ho_so'), san_sang=x.get('san_sang'))
+            for x in b.get('luan_diem') or [] if x['luan'].get('ma') in wl}
+    hs = (b.get('ho_so') or {}).get('ho_so') or {}
+    try:
+        qa_ct = {str(x.get('ma')).upper(): x for x in json.loads((OUT / 'audit_ho_so.json').read_text(encoding='utf-8')).get('ho_so') or []}
+    except (OSError, ValueError):
+        qa_ct = {}
+    return dict(asof=b.get('asof'), cap_nhat=b.get('cap_nhat'), den=b.get('den'), trang_thai_tt=b.get('trang_thai_tt'),
+                intel=b.get('intel'), intel_loi=b.get('intel_loi'), learning=b.get('learning'), nguon_moi=b.get('nguon_moi'),
+                luan=luan, ho_so={k: v for k, v in hs.items() if k in wl} if isinstance(hs, dict) else {},
+                bctc={k: v for k, v in (b.get('bctc') or {}).items() if k in wl},
+                gia_lap=dict(tong_ket=(b.get('gia_lap') or {}).get('tong_ket')),
+                pool=dict(tuan=(b.get('pool') or {}).get('tuan'), so=len((b.get('pool') or {}).get('bang') or [])),
+                qa_ho_so={k: v for k, v in qa_ct.items() if k in wl})
 
 
 def doc_trang(p: Path) -> bytes | None:
@@ -567,6 +628,11 @@ def kv_put(bundle: dict) -> bool:
             ('port/page/ho-so', doc_trang(TRANG_HO_SO), 'text/html'),
             # 09/11/2026: trang Tầm soát — Worker phục vụ /port/tam-soat từ port/page/tam-soat
             ('port/page/tam-soat', doc_trang(TRANG_TAM_SOAT), 'text/html'),
+            # 12/11/2026 V3: Mission Control (/port/mission) + Enterprise Journey (/port/hanh-trinh) — trang mới song song,
+            # trang /port và /port/ho-so cũ giữ nguyên tới khi anh Sơn duyệt chuyển.
+            ('port/page/mission', doc_trang(TRANG_MISSION), 'text/html'),
+            ('port/page/mission/data', json.dumps(du_lieu_mission(bundle), ensure_ascii=False).encode('utf-8'), 'application/json'),
+            ('port/page/hanh-trinh', doc_trang(TRANG_HANH_TRINH), 'text/html'),
             ('port/page/ho-so/data', json.dumps(dict(asof=bundle.get('asof'), cap_nhat=bundle.get('cap_nhat'),
                                                      ho_so=bundle.get('ho_so'),
                                                      # 29/10/2026: luận điểm đầy đủ + danh sách giải ngân để trang hồ sơ
