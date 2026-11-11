@@ -105,6 +105,9 @@ def main():
         # buoc `kiem` cua daily.yml dung lai trang khi manual.json co lenh chua nam trong seen.
         hard=D.get('hard') or dict(seen=[], fills=[], pending=[], loi_khuon=[], so_lenh=0),
         signals_recent=D.get('signals_recent') or [],
+        # CUA V (R50, 11/11/2026): bang theo doi cho phien ke tiep — ma + gia dong cua can dat.
+        # live_scan keu chuong "CỬA V" khi gia trong phien cham muc `can`; toi bo may xac nhan bang so dong cua.
+        cua_v=D.get('cua_v') or dict(bat=False, ds=[]),
         light_by_date=D.get('light_by_date') or {},
         spec_u=D.get('spec_u'),
         # Do phu du lieu dong tien mua/ban cua phien cuoi. Buoc chan trung phien

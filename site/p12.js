@@ -46,6 +46,8 @@ function oDK9(p) {
   const nguong = so(p.ordimb_min || cpV('ordimb_min', 1.4));
   const SF = cpV('sell_from', 3), giu = p.held;
   const pill = (txt, v) => `<span class="vclpill" style="color:var(${v});border-color:color-mix(in srgb,var(${v}) 45%,transparent);font-weight:700">${txt}</span>`;
+  // CUA V (R50, 11/11/2026): mua thang, khong qua lenh do -> khong co Dieu kien 9
+  if (p.door === 'V' || p.cond9 === 'CUA_V') return pill('CỬA V', '--good') + '<div class="muted" style="font-size:11.5px">mua thẳng · không qua lệnh dò</div>';
   if (p.cond9 === 'DAT') return pill('✓ ĐẠT', '--good') + `<div class="muted" style="font-size:11.5px">OrdImb${f(p.ordimb)} ≥ ${nguong} · giữ</div>`;
   if (p.cond9 === 'TRUOT') {
     const con = giu == null ? null : SF - giu;
@@ -206,6 +208,7 @@ function danhMuc() {
       navGoc: ((D.prod || {}).metrics || {}).final_nav || null,
       held: p.held ?? null, peak: p.peak ?? null, nguon: 'auto', bomay: true, book_id: 'HE_THONG', probe_fail: !!p.probe_fail,
       hard: p.hard || null,     // vị thế mở / mua thêm bằng lệnh Hard (28/10/2026)
+      door: p.door || null,     // 'V' = vào bằng cửa V (11/11/2026) — có thêm trần thời gian 40 phiên
       // luật thoát (exit_rules): gain theo quy ước bộ máy = giá ÷ giá vốn đã gồm phí mua − 1
       gainR: px ? (px * 1000) / p.entry_px - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part, light: p.light || null,
       srv: p.action || null,
@@ -229,7 +232,7 @@ function danhMuc() {
       tien: p.sh ? p.sh * px * 1000 : null,
       navGoc: (F && F.nav) || null,      // NAV của sổ ghi tiến, không phải của bộ máy
       held: p.held, peak: (p.peak || 0) * 100, light: p.light, nguon: 'ghitien', book_id: 'SO_GHI_TIEN', probe_fail: !!p.probe_fail,
-      hard: p.hard || null,
+      hard: p.hard || null, door: p.door || null,
       gainR: (px && p.cost_px) ? (px * 1000) / p.cost_px - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part,
       srv: p.action || null,
       x0: p.x0 || null, xp: p.xp || null,     // sổ ghi tiến ghi sẵn phần trăm

@@ -51,6 +51,9 @@ function erDecide(C, gain, peak, held, o) {
       return [`Về bờ (đã lãi ${Math.floor(erG(C, 'be_trigger', 0.08) * 100)}%)`, 1.0];
     if (floor !== null && gain <= floor) return [erLockReason(trig, floor), 1.0];
     if (h >= erG(C, 't_valve', 4) && gain <= erG(C, 'valve_min', 0.0)) return [`Van thời gian T+${erG(C, 't_valve', 4)}`, 1.0];
+    // CUA V (R50, 11/11/2026): tran thoi gian rieng cua vi the mo bang cua V — = exit_rules.py
+    if (o.door === 'V' && erG(C, 'v_hold_cap', null) && h >= parseInt(erG(C, 'v_hold_cap', 0)))
+      return [`Cửa V: hết ${parseInt(erG(C, 'v_hold_cap', 0))} phiên`, 1.0];
     if (peak >= erG(C, 'big_win', 0.19) && (o.b10 || 0) >= erG(C, 'conf', 2)) return [`Trailing MA${erG(C, 'trail_fast', 10)} (lãi lớn)`, 1.0];
     if ((o.b20 || 0) >= erG(C, 'conf', 2)) return [`Trailing MA${erG(C, 'trail_ma', 30)}`, 1.0];
     if (erG(C, 'use_orange_cut', false) && o.light_today === 'CAM' && !o.part

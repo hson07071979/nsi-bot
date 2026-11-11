@@ -20,7 +20,9 @@ def test_engine_never_two_hanging():
     if not os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'fa.npz')):
         print('SKIP test_engine_never_two_hanging (chua co du lieu)'); return
     import engine2 as E
-    r = E.run(PROD, log=True); tr = r['trades']
+    r = E.run(PROD, log=True)
+    # CUA V (R50, 11/11/2026) mua THANG, khong phai lenh do -> khong thuoc luat nay
+    tr = [t for t in r['trades'] if t.get('door') != 'V']
     ent = {}
     for t in tr: ent.setdefault(t['entry'], set()).add(t['sym'])
     # (a) khong bao gio mua 2 lenh do trong cung phien

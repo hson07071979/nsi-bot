@@ -71,7 +71,9 @@ class Pos:
     __slots__=('sym','j','ei','epx','sh','peak','b20','b10','part','pyr','sector','bo_low','stage','oi_ok','tgt','eraw','pyr_d','pyr_raw','pyr_adj','x0','xp',
                # LENH HARD (28/10/2026): 'mua' = vi the mo bang Hard Buy, 'them' = Hard Buy them vao vi the bot.
                # adds = [(phien, so co)] cac lan mua THEM (nhoi, Hard) — de biet bao nhieu co da ve tai khoan (T+sell_from).
-               'hard','adds')
+               'hard','adds',
+               # CUA V (R50, 11/11/2026): door='V' = vi the mo bang cua 'pha nen roi giat nguoc chu V'; v_low = day chu V (gia dieu chinh)
+               'door','v_low')
     def __init__(s,**kw):
         for k,v in kw.items(): setattr(s,k,v)
 
@@ -141,6 +143,77 @@ def rank_rows(rows, mode='score', held_sectors=()):
     return rows
 
 _CACHE={}
+
+# ---------------------------------------------------------------------------
+# CUA V (R50, 11/11/2026 — anh Son: "ma pha nen roi giat nguoc chu V len ~20% trong 2 tuan thi giu 8 tuan").
+# MOT dinh nghia cho backtest (run), bang theo doi (produce2) va chuong (thresholds.json -> live_scan):
+#   nen     : nen 30 phien DO TAI phien i - v_look (truoc khi gay) co bien do <= v_base
+#   pha nen : day (gia THAP NHAT / DONG CUA thap nhat, v_low_kind) cua v_win phien gan nhat < day nen x (1 - v_brk)
+#   chu V   : dong cua phien i >= day x (1 + v_up); tin hieu = phien DAU TIEN dat (phien truoc chua dat)
+#   vu tru  : TOP-N thanh khoan + von hoa + du lich su — nhu cua chinh
+# Mac dinh TAT (khong co khoa v_door trong CFG -> prod_config_hash khong doi khi tat).
+# ---------------------------------------------------------------------------
+V_DEFAULTS=dict(v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.03, v_low_kind='close')
+def v_tham_so(C):
+    return {k:(C.get(k) if C.get(k) is not None else v) for k,v in V_DEFAULTS.items()}
+
+def v_signals(d, I, C, base_rng, TOPN):
+    """-> dict(sig [N,K] bool: phien dau tien dat chu V; cond [N,K] bool; low [N,K]: day chu V (gia dieu chinh))."""
+    from fa_ind import rmin, shift
+    P=v_tham_so(C)
+    AC=d['AdjClose']; K=AC.shape[1]
+    src=d['AdjLow'] if P['v_low_kind']=='low' else AC
+    L=rmin(src, int(P['v_win']))
+    blo=shift(I['base_lo'], int(P['v_look'])); brg=shift(base_rng, int(P['v_look']))
+    with np.errstate(invalid='ignore'):
+        cond=(AC>=L*(1+float(P['v_up']))) & (L<blo*(1-float(P['v_brk']))) & (brg<=float(P['v_base']))
+        uni=(mc_hieu_luc(d)>C['min_mktcap']) & (I['nbars']>=C['min_history'])
+    if TOPN is not None: uni=uni & TOPN
+    cond=cond & uni
+    first=cond & ~np.vstack([np.zeros((1,K),dtype=bool), cond[:-1]])
+    return dict(sig=first, cond=cond, low=L)
+
+def v_theo_doi(d, I, C, base_rng, TOPN, tls, sect, day_next=None):
+    """BANG THEO DOI CUA V cho PHIEN KE TIEP (chuong trong phien, thresholds.json['cua_v']).
+    Ma nao phien toi DONG CUA >= gia `can` thi thanh tin hieu cua V theo dung v_signals:
+      day    = day chu V cua v_win - 1 phien gan nhat (phien toi ma tao day moi thi khong the +v_up trong 1 phien)
+      nen    = nen do tai phien (toi) - v_look, da bi pha (day < day nen x (1 - v_brk)), bien do <= v_base
+      chua o trang thai chu V o phien cuoi (tin hieu = phien DAU TIEN dat)
+      vu tru = TOP-N + von hoa + lich su o phien cuoi; khong bi cong rui ro chan (v_fa)
+    Chi giu ma `can` nam trong bien do tran cua phien toi (HOSE 7%, HNX 10%). Gia tra ve = gia THO (dong)."""
+    from fa_ind import rmin
+    P=v_tham_so(C); W=int(P['v_win']); look=int(P['v_look'])
+    AC=d['AdjClose']; PC=d['PriceClose']; N,K=AC.shape
+    if N<look+W+2: return []
+    src=d['AdjLow'] if P['v_low_kind']=='low' else AC
+    V=v_signals(d, I, C, base_rng, TOPN)
+    Lp=np.nanmin(src[N-(W-1):N], axis=0) if W>1 else np.full(K,np.nan)
+    kb=N-look                                   # phien (toi) - v_look  => chi so N - look trong mang hien co
+    blo=I['base_lo'][kb]; brg=base_rng[kb]
+    uni=(mc_gan_nhat(d)[-1]>C['min_mktcap']) & (I['nbars'][-1]>=C['min_history'])
+    if TOPN is not None: uni=uni & TOPN[-1]
+    with np.errstate(invalid='ignore'):
+        ok=uni & (Lp<blo*(1-float(P['v_brk']))) & (brg<=float(P['v_base'])) & ~V['cond'][-1] & (AC[-1]>0) & (PC[-1]>0)
+    out=[]
+    for j in np.where(ok)[0]:
+        sym=str(d['sym'][j]); fx=float(PC[-1,j]/AC[-1,j])
+        can=float(Lp[j])*(1+float(P['v_up']))*fx
+        bien={'HNX':0.10,'UPCOM':0.15}.get(str(d['exch'][j]).upper(),0.07)
+        if can>float(PC[-1,j])*(1+bien)+1e-6: continue          # ngoai bien do tran phien toi
+        rmul=1.0
+        if C.get('v_fa','gate')!='off':
+            tl=tls.get(sym); f=as_of(tl,day_next) if (tl and day_next is not None) else (as_of(tl,dt.date.fromisoformat(str(d['cal'][-1]))) if tl else None)
+            if f is None: continue
+            blk,_w,rmul=risk_gate(sym,f)
+            if blk: continue
+        vm=I['vma20'][-1,j]
+        out.append(dict(sym=sym, exch=str(d['exch'][j]), sector=sect.get(sym,'Khác'), rmul=float(rmul),
+                        can=round(can), day=round(float(Lp[j])*fx), dong_cua=round(float(PC[-1,j])),
+                        can_pct=round((can/float(PC[-1,j])-1)*100,2),
+                        vma20=(round(float(vm)) if vm==vm else None)))
+    out.sort(key=lambda x:(x['can_pct'], x['sym']))
+    return out
+
 def mc_gan_nhat(d):
     """Von hoa > 0 gan nhat tinh TOI HET phien i (MarketCap trong / 0 -> so truoc do). Cache theo mang."""
     MC=d['MarketCap']
@@ -535,6 +608,8 @@ def _run_core(cfg=None, log=True):
     # trang thai ngat mach
     cb_peak=C['nav0']; cb_streak=0; cb_until=-1; cb_log=[]
     nav=C['nav0']; cash=nav; pos={}; trades=[]; eq=[]; sigs=[]; blocked={}
+    _V = v_signals(d, I, C, base_rng, TOPN) if C.get('v_door') else None      # CUA V (R50)
+    _isV = lambda q: getattr(q,'door',None)=='V'
     for i in range(i0,N):
         day=dt.date.fromisoformat(str(cal[i]))
         mv=0.0
@@ -613,13 +688,24 @@ def _run_core(cfg=None, log=True):
             _hs = C['use_hard_stop'] and gain<=C['hard_stop'] and held>=C.get('hs_from',2)
             if held<C.get('sell_from',2) and not _hs: continue
             r=None; frac=1.0
-            if _hs: r='Hard stop −10%'
+            # CUA V giu theo luat RIENG (v_exit='hold'): hard stop, thung day chu V, khoa lai (neu bat), het v_hold phien.
+            # v_exit='main' -> di chung bo thoat cua cua chinh.
+            _vd = _isV(p) and C.get('v_exit','hold')=='hold'
+            if _vd:
+                _vl=C.get('v_lock')
+                if _hs: r='Hard stop −10%'
+                elif C.get('v_stop') is not None and gain<=float(C['v_stop']): r='Cửa V: cắt lỗ %.0f%%'%(float(C['v_stop'])*100)
+                elif C.get('v_low_stop') and px<float(p.v_low): r='Cửa V: thủng đáy chữ V'
+                elif _vl and _pl(p.peak,_vl)[1] is not None and gain<=_pl(p.peak,_vl)[1]: r='Cửa V: '+_plr(*_pl(p.peak,_vl))
+                elif C.get('v_trail') and p.peak>=float(C.get('v_trail_from',0.0)) and p.b20>=C['conf']: r='Cửa V: Trailing MA%d'%C['trail_ma']
+                elif held>=int(C.get('v_hold',40)): r='Cửa V: hết %d phiên'%int(C.get('v_hold',40))
+            elif _hs: r='Hard stop −10%'
             elif C['use_protective_candle'] and not np.isnan(p.bo_low) and px<p.bo_low: r='Cây nến bảo vệ'
             # ---- research knobs (default off = PROD): momentum after breakout ----
             elif (C.get('mo_stop') is not None and held<=C.get('mo_stop_until',99)
                   and gain<=C['mo_stop']): r='Momentum: cắt sớm %.1f%%'%(C['mo_stop']*100)
             elif (C.get('mo_by') and C['mo_by']<=held<=C.get('mo_window',99)
-                  and p.peak<C.get('mo_need',0.0)): r='Momentum: không chạy (T+%d chưa lên %.0f%%)'%(C['mo_by'],C['mo_need']*100)
+                  and p.peak<C.get('mo_need',0.0) and not (_isV(p) and C.get('v_no_mo'))): r='Momentum: không chạy (T+%d chưa lên %.0f%%)'%(C['mo_by'],C['mo_need']*100)
             elif held>=3 and gain<=C['stop']: r='Cắt lỗ −7%'
             elif C['use_giveback'] and p.peak>=C['gb_trigger'] and gain<=p.peak*C['gb_keep']: r='Chốt bảo vệ (trả lại %d%% đỉnh)'%int((1-C['gb_keep'])*100)
             elif C['use_be'] and p.peak>=C['be_trigger'] and gain<=C['be_level']: r='Về bờ (đã lãi %d%%)'%int(C['be_trigger']*100)
@@ -627,7 +713,9 @@ def _run_core(cfg=None, log=True):
             # Same function as portfolio.py / live_scan / website (exit_rules.py). Close-based, from T+3.
             elif C.get('profit_lock') and _pl(p.peak, C['profit_lock'])[1] is not None and gain<=_pl(p.peak, C['profit_lock'])[1]:
                 r=_plr(*_pl(p.peak, C['profit_lock']))
-            elif held>=C['t_valve'] and gain<=C.get('valve_min',0.0): r='Van thời gian T+%d'%C['t_valve']
+            elif held>=C['t_valve'] and gain<=C.get('valve_min',0.0) and not (_isV(p) and C.get('v_no_valve')): r='Van thời gian T+%d'%C['t_valve']
+            # CUA V di chung bo thoat cua chinh (v_exit='main') nhung co tran thoi gian rieng (v_hold_cap phien)
+            elif _isV(p) and C.get('v_hold_cap') and held>=int(C['v_hold_cap']): r='Cửa V: hết %d phiên'%int(C['v_hold_cap'])
             elif C['use_big_sell'] and I['pct'][i,j]<-0.04 and V[i,j]>1.2*I['vma20'][i,j]: r='Big sell khẩn'; frac=0.5
             elif p.peak>=C['big_win'] and p.b10>=C['conf']: r='Trailing MA%d (lãi lớn)'%C['trail_fast']
             elif p.b20>=C['conf']: r='Trailing MA%d'%C['trail_ma']
@@ -637,7 +725,7 @@ def _run_core(cfg=None, log=True):
                        or R['light'][p.ei] in ('XANH','VANG'))): r='Đèn Cam — hạ 1/3'; frac=1/3
             # R34 (nghien cuu, mac dinh TAT = PROD): chot 1/3 khi lai >= tp_part (1 lan / vi the).
             # tp_part_mode 'close' = gia dong cua; 'touch' = lenh ban dat san o muc lai, khop khi gia cao trong phien cham.
-            if r is None and C.get('tp_part') is not None and not p.part:
+            if r is None and C.get('tp_part') is not None and not p.part and not _vd:
                 _thr=float(C['tp_part']); _fr=float(C.get('tp_frac',1/3))
                 if C.get('tp_part_mode','close')=='touch':
                     _h=AH[i,j]/p.epx-1
@@ -666,7 +754,8 @@ def _run_core(cfg=None, log=True):
                   sh=int(sh),frac=round(float(frac),4),
                   light=R['light'][p.ei],peak=round(float(p.peak)*100,1),
                   # vi the mo / them bang lenh Hard: ban theo luat bot nhung van mang nhan Hard (28/10/2026)
-                  **({'hard':p.hard} if getattr(p,'hard',None) else {})))
+                  **({'hard':p.hard} if getattr(p,'hard',None) else {}),
+                  **({'door':'V'} if _isV(p) else {})))
                 if C.get('cb_enable'):
                     cb_streak = cb_streak+1 if trades[-1]['pnl_pct']<=0 else 0
                 p.sh-=sh
@@ -761,7 +850,8 @@ def _run_core(cfg=None, log=True):
                 # LENH THU 3 x0,5 (PROD tu 10/11/2026, anh Son chot 08/11, R49): dang cam >= nth_mul[0] ma
                 # thi lenh moi x nth_mul[1]. nth_tu = ngay hieu luc (phien truoc do giu luat cu).
                 _nm=C.get('nth_mul')
-                _lm=smul*(float(_nm[1]) if (_nm and len(pos)>=int(_nm[0])
+                _npos=len(pos) if (_V is None or C.get('v_count_nth')) else sum(1 for q in pos.values() if not _isV(q))
+                _lm=smul*(float(_nm[1]) if (_nm and _npos>=int(_nm[0])
                                             and (not C.get('nth_tu') or str(cal[i])>=str(C['nth_tu']))) else 1.0)
                 # DOI NGUA (PROD tu 10/11/2026, anh Son chot 08/11, R49b 'A_duoi5'): tin hieu moi bi kep vi
                 # day von (tran tong / tien mat) chi vao duoc < rot_short x co ly thuyet -> ban HET ma lai
@@ -778,7 +868,7 @@ def _run_core(cfg=None, log=True):
                     if AL.can_doi_ngua(_A0, tot, nav, _cfgR):
                         _g=lambda q: AC[i,q.j]*(1-C['fee_sell']-SS)/q.epx-1
                         _ch=AL.chon_doi_ngua([dict(sym=s_, gain=float(_g(q)), held=int(i-q.ei),
-                                                   stage=getattr(q,'stage',0), hard=getattr(q,'hard',None))
+                                                   stage=getattr(q,'stage',0), hard=(getattr(q,'hard',None) or ('V' if _isV(q) else None)))
                                               for s_,q in pos.items() if not np.isnan(AC[i,q.j])], _cfgR, bo=(sym,))
                         if _ch:
                             s_=_ch['sym']; q=pos[s_]; op=AC[i,q.j]
@@ -858,6 +948,69 @@ def _run_core(cfg=None, log=True):
                     uu_tien=_uu,n_ung_vien=len(rows),volr=round(float(rw['volr']),2),
                     chot=rw.get('chot'), dat_dk18_dong_cua=rw.get('dat_dk18_dong_cua'), ban_doi=_doi))
             if day_log is not None: cands_log.append(dict(date=str(cal[i]),i=i,light=R['light'][i],cands=day_log))
+        # ---------- CUA V (R50): pha nen roi giat nguoc chu V — cua vao THU HAI, sau cua chinh ----------
+        # Cua chinh luon duoc dung tien truoc. Cua V mua THANG (khong qua lenh do / DK9), co rieng v_size x NAV,
+        # van qua allocator (tran moi ma, tran nganh, tran tong, tien mat). Khong nhoi, khong bi doi ngua.
+        if _V is not None and len(pos)<C['max_pos_n'] and (not C.get('v_tu') or str(cal[i])>=str(C['v_tu'])) \
+                and (not C.get('v_lights') or R['light'][i] in C['v_lights']):
+            _vr=[]
+            for j in np.where(_V['sig'][i])[0]:
+                sym=str(S[j])
+                if sym in pos or np.isnan(AC[i,j]): continue
+                # vua ban ma nay trong CHINH phien nay (luat thoat) thi khong mua lai cung phien
+                if any(t['sym']==sym and t['exit']==str(cal[i]) for t in trades[-40:]): continue
+                rmul=1.0; sc=None
+                _fa=C.get('v_fa','gate')
+                if _fa!='off':
+                    tl=tls.get(sym); f=as_of(tl,day) if tl else None
+                    if f is None: continue
+                    blk,_why,rmul=risk_gate(sym,f)
+                    if blk: continue
+                    if _fa=='score':
+                        sc,_=canslim_score(f, I['rs'][i,j], I['mom3'][i,j],
+                                float(AC[i,j]/I['hi52'][i,j]-1) if I['hi52'][i,j]>0 else None,
+                                float(I['volr'][i,j]), float(I['tvma20'][i,j]))
+                        if sc<float(C.get('v_score_floor',C['score_floor'])): continue
+                if C.get('v_volr') is not None and not (I['volr'][i,j]>=float(C['v_volr'])): continue
+                if C.get('v_oi') is not None and not (I['ordimb'][i,j]>=float(C['v_oi'])): continue
+                if C.get('v_ma') and not (AC[i,j]>=I['ma%d'%int(C['v_ma'])][i,j]): continue
+                _vr.append(dict(sym=sym,j=int(j),up=float(AC[i,j]/_V['low'][i,j]-1),low=float(_V['low'][i,j]),
+                                volr=float(I['volr'][i,j]) if I['volr'][i,j]==I['volr'][i,j] else 0.0,
+                                rmul=float(rmul),sector=sect.get(sym,'Khác'),sc=sc))
+            _vk=C.get('v_rank','volr')
+            _vr.sort(key=lambda r:(-r.get(_vk,0.0), r['sym']))
+            _vn=0
+            for rw in _vr:
+                if _vn>=int(C.get('v_per_day',1)): break
+                if len(pos)>=C['max_pos_n']: break
+                if sum(1 for q in pos.values() if _isV(q))>=int(C.get('v_max_n',3)): break
+                _dg = lambda q: (AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+                tot=sum(_dg(q) for q in pos.values()); sec=sum(_dg(q) for q in pos.values() if q.sector==rw['sector'])
+                _cfgV=dict(C, max_pos_n=10**9, base_size=float(C.get('v_size',0.20)), nth_mul=None)
+                A=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rw['rmul'], base_rng=None, cfg=_cfgV,
+                                  light_mul=(smul if C.get('v_use_light') else 1.0))
+                if not A['ok']: continue
+                j=rw['j']; sym=rw['sym']; fill=AC[i,j]; _ei=i
+                # kiem dinh (mac dinh TAT): lo lenh ngau nhien / mua gia mo cua phien sau
+                if (sym,str(cal[i])) in _fm or (C.get('miss_prob',0)>0 and _rng.random()<C['miss_prob']): continue
+                if C.get('v_entry')=='next_open':
+                    if i+1>=N or not (AO[i+1,j]>0): continue
+                    fill=float(AO[i+1,j]); _ei=i+1
+                px=fill*(1+SB)*(1+C['fee_buy']); sh=AL.lots(A['actual'], px)
+                if sh<100: continue
+                cash-=sh*px; _vn+=1
+                _raw=(float(PX[i,j]) if PX[i,j]==PX[i,j] else float(fill*d['AdjRatio'][i,j])) if _ei==i else float(d['PriceOpen'][_ei,j])
+                pos[sym]=Pos(sym=sym,j=int(j),ei=_ei,epx=float(px),sh=sh,peak=0.0,b20=0,b10=0,part=False,pyr=True,
+                             sector=rw['sector'],bo_low=float(AL_[i,j]),stage=0,oi_ok=True,tgt=float(A['actual']),
+                             eraw=_raw,pyr_d=None,pyr_raw=None,pyr_adj=None,
+                             x0=_expo(pos, sym, rw['sector'], i, nav, sh*px),xp=None,hard=None,adds=[],
+                             door='V',v_low=rw['low'])
+                if log: sigs.append(dict(date=str(cal[i]),sym=sym,score=(round(float(rw['sc']),1) if rw['sc'] is not None else None),
+                    px=round(_raw/1000,2),light=R['light'][i],sector=rw['sector'],pts={},
+                    size_pct=round(sh*px/nav*100,2),theo_pct=round(A['theoretical']/nav*100,2),binding=A['binding'],
+                    ordimb=None,rmul=float(rw['rmul']),base=None,raw_px=_raw,mode='v',door='V',
+                    v_up=round(rw['up'],4),v_low=round(float(rw['low']*d['AdjRatio'][i,j])/1000,2),
+                    uu_tien=None,n_ung_vien=len(_vr),volr=round(rw['volr'],2)))
         # ---------- LOP 9: PYRAMID ----------
         for sym,p in list(pos.items()):
             if not C['use_pyramid'] or p.pyr or R['light'][i]!='XANH': continue

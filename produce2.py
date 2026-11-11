@@ -142,7 +142,25 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # von (< 50% co ly thuyet vi tran tong / tien mat) -> ban het ma lai thap nhat (< 5%, da ve tk
           # T+3, khong phai lenh do chua xac nhan / Hard), toi da 1 lan/phien. allocator.can_doi_ngua /
           # chon_doi_ngua. Backtest ca ky (san 10 + C50 + doi ngua tu 2019): +1.131% · DD 10,1% · PF 4,98.
-          rot_mode='duoi5', rot_short=0.5, rot_per_day=1, rot_tu=None)   # 09/11: ap tu dau
+          rot_mode='duoi5', rot_short=0.5, rot_per_day=1, rot_tu=None,   # 09/11: ap tu dau
+          # CUA V — CUA VAO THU HAI (anh Son dat 11/11/2026: "ma pha nen roi giat nguoc chu V len ~20% trong 2 tuan,
+          # giu 8 tuan"; research R50, evidence/r50_cua_v_*.json). Cua chinh KHONG doi mot chu, luon duoc dung tien truoc.
+          #   tin hieu : nen 30 phien (bien do <= 24%) do 20 phien truoc; day (dong cua thap nhat 10 phien) thung day nen
+          #              >= 7%; dong cua hom nay >= day x 1,20; phien DAU TIEN dat. Vu tru + cong rui ro nhu cua chinh.
+          #   mua      : thang o gia dong cua (khong qua lenh do / DK9), co 15% NAV (khong nhan den), toi da 1 ma/phien
+          #              (KL/TB20 cao nhat), toi da 3 vi the V; van qua tran moi ma / nganh / tong / tien mat. Khong nhoi.
+          #   ban      : DUNG bo thoat cua cua chinh + tran 40 phien (8 tuan). Giu CUNG 40 phien da thu: +1.767% nhung
+          #              DD 18,7% (hard stop -10% don vao 2022) -> khong dung (PRESET 'cua_v_giu_40' de doi chieu).
+          # Du lieu 11/11/2026 (2019-11/2026, R50 vong 4): PROD cu +1.132% · DD 10,07% · PF 4,98 · Sharpe 2,29
+          #   -> co cua V (co 15%): +1.537% · DD 10,08% · PF 4,61 · Sharpe 2,45; 2019-22 +376% (302), 2023-26 +244% (206).
+          #   47 lenh V / 8 nam, thang 30%, TB +6,0%/lenh (it lenh thang lon: HCM, VSC, CEO, DGW, BSR, DBC).
+          #   Moi o lan can (up 18-22%, 8-12 phien, look 15-25, nen 20-30%, thung 5-10%, co 10-25%) deu hon PROD cu.
+          #   Lo 10% lenh x 100: p10 +897% (722), p50 +1.294% (1.007), DD p90 10,96% (11,02), DD xau nhat 12,2% (15,2).
+          #   Truot 0,2%: +1.202% (900), DD 13,2% (12,4); truot 0,5%: +737% (617). Mua gia mo cua phien sau: +1.486%,
+          #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
+          #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
+          v_door=True, v_exit='main', v_hold_cap=40, v_size=0.15, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
+          v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -167,6 +185,9 @@ PRESETS={
  'thucte_cocam'   : ('Có Đèn Cam hạ 1/3, trượt giá 0,2% (đối chiếu)', dict(use_orange_cut=True, slip=0.002)),
  # R38 (22/10/2026): doi chieu moi toi thu tu uu tien cu va bien the nhieu volume hon.
  'uu_tien_diem'   : ('Ưu tiên theo điểm CANSLIM (PROD trước 22/10)', dict(rank_mode='score')),
+ # R50 (11/11/2026): doi chieu moi toi — PROD truoc khi co cua V, va giu CUNG 40 phien
+ 'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
+ 'cua_v_giu_40'   : ('Cửa V giữ cứng 40 phiên (chỉ hard stop −10%) — đã thử, sụt giảm lớn', dict(v_exit='hold', v_hold=40)),
  'uu_tien_w04'    : ('Ưu tiên 0,4×điểm + 0,6×Vol/TB20 (giữa vùng phẳng R38b)', dict(rank_mode='score_volr', rank_w=0.4)),
 }
 STRICT=dict(base_range=0.12, use_ftd=False, use_ordimb=False, t_valve=3, trail_ma=20, slip=0.002,
@@ -190,8 +211,9 @@ def pack(r,name):
         doors=[{'door':k,'n':v,'pct':round(v/len(tr)*100,1),'median':dmed[k]} for k,v in doors.most_common()],
         curve=[[e[0],round(float(e[1])/1e9,4),e[2]] for e in eq],
         trades=[dict({k:t.get(k) for k in ('sym','sector','entry','exit','entry_px','exit_px','entry_raw','exit_raw','pyr_date','pyr_raw','pyr_adj','held','pnl_pct','pnl_vnd','reason','light','peak','sh','frac')},
-                     # nhan lenh Hard (28/10/2026) — chi co khoa khi lenh/vi the do anh Son bam tay
-                     **{k:t[k] for k in ('hard','hard_id') if t.get(k)}) for t in tr])
+                     # nhan lenh Hard (28/10/2026) — chi co khoa khi lenh/vi the do anh Son bam tay;
+                     # 'door' = 'V' khi lenh vao bang cua V (R50, 11/11/2026)
+                     **{k:t[k] for k in ('hard','hard_id','door') if t.get(k)}) for t in tr])
 
 if __name__=='__main__':
     out={}
@@ -293,32 +315,40 @@ if __name__=='__main__':
         'b10':int(p.b10),'b20':int(p.b20),'part':bool(p.part),'light':R['light'][p.ei],
         # 'mua' = vi the mo bang Hard Buy, 'them' = Hard Buy them vao vi the bot (28/10/2026)
         'hard':getattr(p,'hard',None),
+        'door':getattr(p,'door',None),   # 'V' = vao bang cua V (R50)
         # ty trong (ma, nganh, tong)/NAV luc vao va luc nhoi — chi ghi nhan (26/09/2026)
         'x0':getattr(p,'x0',None),'xp':getattr(p,'xp',None),
         # trang thai cua ra theo exit_rules (S1: peak_gain, profit_floor, sellable, action...)
         **_ER.status(_CF, _lastpx(p)/float(p.epx)-1, float(getattr(p,'peak',0.0)), int(len(cal)-1-p.ei),
                      probe_fail=bool(getattr(p,'stage',0)==3), b10=int(p.b10), b20=int(p.b20),
-                     light_today=R['light'][len(cal)-1], light_entry=R['light'][p.ei], part=bool(p.part))} for p in r['pos'].values()]
+                     light_today=R['light'][len(cal)-1], light_entry=R['light'][p.ei], part=bool(p.part),
+                     door=getattr(p,'door',None))} for p in r['pos'].values()]
     # TIN HIEU CUA CHINH PHIEN VUA CHOT — so ghi tien (portfolio.py, repo public) vao
     # so DUNG cac lenh nay, sau khi ban dung toi da lap du dong tien HNX. Mot nguon su
     # that: khong con chuyen live.json bao MUA nhung bo may khong mua (hoac nguoc lai).
-    out['signals_today']=[dict(sym=x['sym'],date=x['date'],price=round(x['raw_px']),score=x['score'],
+    # CUA V (R50): lenh mua THANG, khong phai lenh do -> probe=False, cond9_ok=None; so ghi tien doc door='V'
+    def _sig_v(x):
+        if x.get('door')!='V': return {}
+        return dict(door='V', probe=False, cond9_ok=None, v_up=x.get('v_up'), v_low=x.get('v_low'),
+                    size_pct_ly_thuyet=x.get('theo_pct'))
+    _gop=lambda a,b:{**a,**b}
+    out['signals_today']=[_gop(dict(sym=x['sym'],date=x['date'],price=round(x['raw_px']),score=x['score'],
                                sector=x['sector'],light=x['light'],ordimb=x['ordimb'],rmul=x['rmul'],
                                base=x['base'],size_pct_engine=x['size_pct'],
                                cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
-                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi'))
-                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in ('close','chot')]
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi')), _sig_v(x))
+                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in ('close','chot','v')]
     # 10 phien gan nhat: de so ghi tien XU LY BU dung thu tu neu lo mot dem dung trang
     _rec=[str(x) for x in cal[-30:]]
     out['light_by_date']={d_:R['light'][len(cal)-30+k] for k,d_ in enumerate(_rec)}
-    out['signals_recent']=[dict(sym=x['sym'],date=x['date'],price=round(x['raw_px']),score=x['score'],
+    out['signals_recent']=[_gop(dict(sym=x['sym'],date=x['date'],price=round(x['raw_px']),score=x['score'],
                                 sector=x['sector'],light=x['light'],ordimb=x['ordimb'],rmul=x['rmul'],
                                 base=x['base'],size_pct_engine=x['size_pct'],
                                 cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                 uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
-                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi'))
-                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in ('close','chot')]
+                               chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi')), _sig_v(x))
+                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in ('close','chot','v')]
     out['blocked']={k:int(v) for k,v in r['blocked'].items()}
     # SO HE THONG (bo may) o phien cuoi: NAV HIEN TAI + tien mat + vi the. Chuong
     # Telegram va trang web tinh "vao bao nhieu % NAV / bao nhieu tien" tren CHINH
@@ -328,6 +358,7 @@ if __name__=='__main__':
                  # held + probe_fail: live_scan dem lenh do treo (luat max_unconf, 03/10/2026)
                  'positions':[{'sym':p.sym,'sector':p.sector,'shares':int(p.sh),
                                'held':int(len(cal)-1-p.ei),'hard':getattr(p,'hard',None),
+                               'door':getattr(p,'door',None),
                                'entry':str(cal[p.ei]),
                                # cac lan MUA THEM [phien, so co] (nhoi / Hard) — trang tinh phan chua ve tai khoan
                                'adds':[[str(cal[ia]),int(a)] for (ia,a) in (getattr(p,'adds',None) or [])],
@@ -344,12 +375,12 @@ if __name__=='__main__':
     # ---- KE HOACH BAN PHIEN TOI (03/10/2026, anh Son): moi ma dang cam, phien toi gia dong cua
     # bao nhieu thi BAN HET ATC. Dung exit_rules.decide (khong them luat). Gia thuc = gia dieu
     # chinh x fx (gia tho / gia dieu chinh cua phien cuoi). Trang web + chuong ntfy doc khoi nay.
-    def _kh(sym, j, cost, peak, held_next, b10, b20, probe_fail, part):
+    def _kh(sym, j, cost, peak, held_next, b10, b20, probe_fail, part, door=None):
         _AC = r['d']['AdjClose'][:, j]; _PX = r['d']['PriceClose'][:, j]
         _prev = [float(x) for x in _AC[-40:] if x == x]
         _fx = float(_PX[-1] / _AC[-1]) if (_AC[-1] == _AC[-1] and _PX[-1] == _PX[-1] and _AC[-1] > 0) else 1.0
         k = _ER.ke_hoach_ban(_CF, float(cost), float(peak), int(held_next), _prev, int(b10), int(b20),
-                             probe_fail=bool(probe_fail), part=bool(part), fx=_fx)
+                             probe_fail=bool(probe_fail), part=bool(part), fx=_fx, door=door)
         q = lambda v: (round(float(v) * _fx / 1000, 2) if v is not None else None)
         return dict(sym=sym, viec=k['viec'], ly_do=k['ly_do'], held=k['held'], sell_from=k['sell_from'],
                     nguong=(round(k['nguong_raw'] / 1000, 2) if k.get('nguong_raw') else q(k['nguong'])),
@@ -360,7 +391,7 @@ if __name__=='__main__':
         try:
             _kh_he[p.sym] = _kh(p.sym, p.j, p.epx, getattr(p, 'peak', 0.0), len(cal) - p.ei, p.b10, p.b20,
                                 getattr(p, 'stage', 0) == 3 or (getattr(p, 'stage', 0) == 1 and not getattr(p, 'oi_ok', True)),
-                                p.part)
+                                p.part, door=getattr(p, 'door', None))
         except Exception as e:
             print('ke hoach ban loi', p.sym, e, flush=True)
     for q_ in out['book']['positions']:
@@ -395,6 +426,22 @@ if __name__=='__main__':
     except Exception as e:
         print('ke hoach so tay loi', e, flush=True)
     print('KE HOACH BAN', len(_kh_he), 'ma he thong,', len(out['ke_hoach_so_tay']), 'ma so tay', flush=True)
+    # ---- BANG THEO DOI CUA V cho phien ke tiep (R50): ma + gia dong cua can dat -> chuong trong phien ----
+    out['cua_v'] = dict(bat=bool(PROD.get('v_door')), asof=str(cal[-1]), ds=[], dang_cam=0)
+    if PROD.get('v_door'):
+        try:
+            _CV = dict(E.CFG); _CV.update(PROD)
+            _brV, _, _TNV, _ = E.prep_masks(r['d'], r['I'], _CV)
+            _tls, _sect = E.load()[2], E.load()[3]
+            _held = {p.sym for p in r['pos'].values()}
+            out['cua_v']['ds'] = [x for x in E.v_theo_doi(r['d'], r['I'], _CV, _brV, _TNV, _tls, _sect) if x['sym'] not in _held]
+            out['cua_v']['dang_cam'] = sum(1 for p in r['pos'].values() if getattr(p, 'door', None) == 'V')
+            out['cua_v'].update({k: _CV.get(k) for k in ('v_size', 'v_max_n', 'v_per_day', 'v_up', 'v_win', 'v_hold_cap')})
+            print('CUA V: theo doi', len(out['cua_v']['ds']), 'ma cho phien toi ·', out['cua_v']['dang_cam'], 'vi the V dang cam',
+                  [x['sym'] for x in out['cua_v']['ds']][:12], flush=True)
+        except Exception as _e:
+            out['cua_v']['loi'] = f'{type(_e).__name__}: {_e}'
+            print('CUA V HONG:', _e, flush=True)
     out['universe_n']=int(len(r['d']['sym'])); out['asof']=str(cal[-1])
     # GIA CO SO CHO NUT HARD (28/10/2026): moi ma HOSE/HNX con giao dich o phien cuoi —
     # [tham chieu cua phien cuoi (PriceBasic), dong cua phien cuoi, san]. Trang tinh tran/san tu
@@ -535,7 +582,9 @@ if __name__=='__main__':
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
         'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu',
-        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu')}
+        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu',
+        'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
+        'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}
 
     import hashlib as _hl
     _full = dict(E.CFG); _full.update(PROD)

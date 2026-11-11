@@ -146,37 +146,28 @@ log của bước `screener.py` và bước `verify_build.py`.
 
 ## Cấu hình bot — đừng sửa lung tung
 
-Trong `produce2.py`, khối `PROD`:
+**Nguồn duy nhất là khối `PROD` trong `produce2.py`** (mỗi dòng có ghi chú ngày duyệt + số đo). README này
+không chép lại từng ngưỡng nữa: bản chép cũ (TOP 110 / nền 18% / T+6 / dòng tiền 1,20, số tham chiếu 19/08)
+đã lệch PROD từ tháng 9 mà không ai sửa (audit 11/11/2026).
 
-```python
-use_top_liquid=True, top_n=110   # chỉ giao dịch TOP 110 mã thanh khoản nhất
-big_win=0.19                     # ngưỡng lãi lớn bật trailing MA10
-base_range=0.18                  # nền giá tối đa 18%
-t_valve=6                        # van thời gian T+6
-trail_ma=30                      # trailing MA30
-score_floor=45                   # sàn điểm CANSLIM
-ordimb_min=1.20                  # cỡ lệnh mua / cỡ lệnh bán
-base_size=0.42                   # mỗi lệnh 42% NAV
-```
+Tóm tắt PROD ngày 11/11/2026:
 
-Đổi `top_n` thì phải đổi **cả ba chỗ**, nếu không sẽ lệch nhau:
+- **Cửa chính** — bứt phá khỏi nền (TOP 110 thanh khoản, nền ≤ 24%, HOSE +5,6% / HNX +8,8%, KL ≥ 2× TB20,
+  điểm ≥ 45), mua dò chốt 14:25, tối xác nhận Điều kiện 9 (≥ 1,40), tối đa 1 lệnh dò treo, cỡ 42% NAV × đèn,
+  lệnh thứ 3 ×0,5, đổi ngựa.
+- **Cửa V (từ 11/11/2026, R50)** — mã thủng nền ≥ 7% rồi bật lại ≥ 20% từ đáy trong 10 phiên: mua thẳng 15% NAV,
+  1 mã/phiên, tối đa 3 vị thế; bán bằng cùng bộ luật thoát + trần 40 phiên. Tắt: `v_door=False`.
+- **Cửa ra** — hard stop −10%, momentum T+3, cắt lỗ −7%, khoá lãi S1 (8→+2, 12→+6, 15→+8), van T+4,
+  MA10 sau lãi 19%, MA30. Bán sớm nhất T+3.
 
-1. `produce2.py` — khối `PROD`
-2. `screener.py` — `WL['top_n']`
-3. `alerts2.py` — `build_topn(I, N)`
+Đổi `top_n` thì phải đổi **cả ba chỗ** (`produce2.py` PROD, `screener.py` `WL['top_n']`, `alerts2.py`
+`build_topn(I, N)`) và `TOP_N` trong `verify_build.py`.
 
-và sửa `TOP_N` trong `verify_build.py` cho khớp, không thì chốt chặn sẽ báo trượt.
+**Hai cờ này phải luôn để `False`**: `re_cfo_warn`, `icr_cfo_rescue`.
 
-**Hai cờ này phải luôn để `False`** — cả hai đã được kiểm chứng bằng backtest toàn kỳ
-và đều làm hệ thống kém đi:
-
-```python
-re_cfo_warn=False       # nới CFO cho bất động sản
-icr_cfo_rescue=False    # cứu ICR bằng dòng tiền
-```
-
-Số liệu tham chiếu hiện tại (phiên 19/08/2026):
-**+533,2% · CAGR 27,4% · DD 10,5% · PF 4,55 · Sharpe 1,81 · 172 lệnh · 119 deal**
+Số liệu tham chiếu (dữ liệu tới phiên 11/11/2026, chạy lại từ 2019):
+**+1.545% · CAGR 42,9% · DD 10,1% · PF 4,62 · Sharpe 2,45 · 271 lệnh** (trước khi có cửa V: +1.132% · DD 10,1% ·
+PF 4,98 · Sharpe 2,29). Bản dựng chạy **buổi sáng 07:30–08:30** (đồng hồ ảo Cloudflare), không còn 19h30.
 
 ---
 

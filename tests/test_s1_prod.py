@@ -104,6 +104,11 @@ def test_exit_rules_replay_reproduces_every_engine_exit():
         if _er == _er and _er and d['PriceClose'][ei, j] > 0:
             epx = float(_er) * AC[ei, j] / d['PriceClose'][ei, j] * (1 + C['fee_buy'])
         probe = rows[-1]['reason'].startswith('Cond9')
+        door = rows[-1].get('door')          # 'V' = vao bang cua V (R50) -> exit_rules co them tran thoi gian
+        # DOI NGUA (R49b, ap tu dau tu 09/11/2026) la quyet dinh CHIA VON cua bo may, khong phai luat thoat cua
+        # exit_rules: kiem rang exit_rules KHONG ban truoc phien doi ngua, roi dung o do. (Truoc 11/11/2026 bai
+        # nay truot 2 deal PVD / SZC ma CI khong thay vi CI khong co du lieu.)
+        doi = next((t['exit'] for t in rows if t['reason'].startswith('Đổi ngựa')), None)
         peak = 0.0; b10 = b20 = 0; part = False; fired = []
         for i in range(ei + 1, len(cal)):
             px = AC[i, j]
@@ -113,8 +118,10 @@ def test_exit_rules_replay_reproduces_every_engine_exit():
             m30, m10 = I['ma30'][i, j], I['ma10'][i, j]
             b20 = b20 + 1 if (not np.isnan(m30) and px < m30) else 0
             b10 = b10 + 1 if (not np.isnan(m10) and px < m10) else 0
+            if doi and cal[i] >= doi:
+                fired.append((doi, next(t['reason'] for t in rows if t['exit'] == doi))); break
             x = ER.decide(C, gain, peak, held, probe_fail=probe, b10=b10, b20=b20,
-                          light_today=R['light'][i], light_entry=R['light'][ei], part=part)
+                          light_today=R['light'][i], light_entry=R['light'][ei], part=part, door=door)
             if x['rule']:
                 fired.append((cal[i], x['rule']))
                 if x['phan'] < 1:
@@ -141,6 +148,11 @@ def test_js_exit_rules_match_python():
             for h in (1, 2, 3, 4, 6):
                 for o in ({}, {'b10': 2}, {'b20': 2}, {'probe_fail': True}, {'light_today': 'CAM', 'light_entry': 'XANH'}):
                     cases.append(dict(pk=pk, g=gn, h=h, o=o))
+    # CUA V (R50): tran thoi gian chi ap cho door='V', dung tu phien thu v_hold_cap
+    for h in (38, 39, 40, 41, 60):
+        for o in ({}, {'door': 'V'}, {'door': 'V', 'b20': 2}):
+            for pk, gn in ((0.03, 0.01), (0.25, 0.2), (0.1, 0.07)):
+                cases.append(dict(pk=pk, g=gn, h=h, o=o))
     js = open('site/exit_rules.js', encoding='utf-8').read()
     tail = ("\nconst C=" + json.dumps(C, default=str) + ";\nconst K=" + json.dumps(cases) + ";\n"
             "process.stdout.write(JSON.stringify(K.map(k => { const d = erDecide(C, k.g, k.pk, k.h, k.o);"
