@@ -1,0 +1,462 @@
+{
+ "ma": "HPG",
+ "ten": "Tập đoàn Hòa Phát",
+ "nganh": "Tài nguyên Cơ bản",
+ "nganh_slug": "thep",
+ "vi_tri": "tich_hop",
+ "mo_hinh": "Sản xuất hàng hoá (chênh lệch giá thép – nguyên liệu)",
+ "lam_gi": "Nhà sản xuất thép lớn nhất Việt Nam, làm trọn chuỗi từ quặng sắt, than cốc → gang, phôi → HRC, thép xây dựng, ống, tôn. Khu liên hợp Dung Quất 2 đưa sản lượng HRC lên mức mới. Có thêm nông nghiệp (HPA), bất động sản khu công nghiệp, điện máy, container.",
+ "tien_tu_dau": "Thép chiếm phần lớn doanh thu và lợi nhuận: 9 tháng 2026 bán 10,3 triệu tấn (+39%), riêng HRC 5,47 triệu tấn (+59%). Nông nghiệp Hòa Phát lãi 948 tỷ 9 tháng. Bất động sản khu công nghiệp là nguồn lãi không đều (quý 1/2026 có khoản chuyển nhượng dự án).",
+ "chuoi_gia_tri": {
+  "dau_vao": "Quặng sắt và than cốc nhập khẩu (Úc, Brazil), than mỡ; điện, khí; vay ngân hàng lớn (khoảng 98.500 tỷ cuối quý 2/2026, 73% ngắn hạn).",
+  "dau_ra": "Nhà thầu xây dựng, đầu tư công, nhà sản xuất ống thép, tôn mạ (HSG, NKG mua HRC), cơ khí; xuất khẩu một phần.",
+  "vi_tri": "Tích hợp toàn chuỗi: tự làm nguyên liệu đầu vào cho các khâu sau nên chi phí thấp hơn các nhà cán mạ phải mua HRC.",
+  "khac_doi_thu": "Khác HSG, NKG: HPG luyện từ quặng nên lời khi chênh lệch giá thép – quặng/than rộng; HSG, NKG chỉ ăn chênh lệch HRC – tôn nên nhạy hơn với giá HRC mua vào. Thị phần HRC trong nước 40–55% tùy cách tính."
+ },
+ "vi_mo_xuong": "Đầu tư công và xây dựng là lực kéo cầu chính; thuế chống bán phá giá HRC che thị trường nội khỏi thép Trung Quốc giá rẻ. Lợi nhuận sống ở chênh lệch giá thép bán ra với quặng sắt, than cốc nhập vào: than tăng thì biên co. Lãi suất là chi phí trực tiếp trên gần 100.000 tỷ nợ vay; đô la mạnh làm nguyên liệu nhập khẩu đắt.",
+ "vi_mo_nguoc": "HRC sản xuất trong nước thay hàng nhập khẩu, giảm nhập siêu (vấn đề vĩ mô lớn của 2026); cung thép cho đầu tư công; nhu cầu điện, than, quặng lớn ảnh hưởng ngược lại cán cân thương mại.",
+ "bien": [
+  {
+   "bien": "dau_tu_cong_vn",
+   "chieu": 1,
+   "kenh": "Đầu tư công tăng → sản lượng thép xây dựng, HRC tăng",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "quang_sat",
+   "chieu": -1,
+   "kenh": "Quặng sắt tăng → giá vốn tăng (trễ theo tồn kho)",
+   "tre": "1 quý"
+  },
+  {
+   "bien": "than_uc",
+   "chieu": -1,
+   "kenh": "Than tăng → giá vốn luyện gang tăng",
+   "tre": "1 quý"
+  },
+  {
+   "bien": "hrc_my",
+   "chieu": 1,
+   "kenh": "Giá HRC thế giới tăng → nâng trần giá bán HRC trong nước",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "ls_huy_dong_vn",
+   "chieu": -1,
+   "kenh": "Lãi suất tăng → chi phí lãi vay trên gần 100.000 tỷ nợ tăng",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "usdvnd",
+   "chieu": -1,
+   "kenh": "Đồng yếu → nguyên liệu nhập khẩu đắt hơn, lỗ tỷ giá trên nợ ngoại tệ",
+   "tre": "1 quý"
+  }
+ ],
+ "nguon": [
+  "Hòa Phát công bố 12/10/2026",
+  "Dân trí 16/10",
+  "Elibook 13/10",
+  "MBS Research 10/2026",
+  "NSI"
+ ],
+ "cap_nhat": "2026-10-28",
+ "quy": "Q2/26",
+ "cham_boi": "claude",
+ "schema": 2,
+ "nguon_ct": [
+  {
+   "id": "N1",
+   "loai": "NSI",
+   "ten": "Trang Nguyễn Sơn Invest — DATA.funda (12 quý) + DATA.lookup",
+   "ky": "Q3/26",
+   "ngay": "2026-11-11",
+   "url_hoac_so_van_ban": "nguyensoninvest/index.html#DATA",
+   "trang": null
+  },
+  {
+   "id": "N2",
+   "loai": "MO_HINH",
+   "ten": "Hồ sơ cũ (văn xuôi) — chưa đối chiếu nguồn gốc",
+   "ky": "Q2/26",
+   "ngay": "2026-10-28",
+   "url_hoac_so_van_ban": "port-data:port/ho_so/HPG.json",
+   "trang": null
+  }
+ ],
+ "so_lieu": [
+  {
+   "id": "S1",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 46176.5,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S2",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 3864.1,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S3",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 37.6,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S4",
+   "chi_tieu": "ROE",
+   "gia_tri": 12.7,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S5",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 52900.8,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S6",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 8994.0,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S7",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 168.9,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S8",
+   "chi_tieu": "ROE",
+   "gia_tri": 16.4,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S9",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 55158.9,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S10",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 6371.0,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S11",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 49.7,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S12",
+   "chi_tieu": "ROE",
+   "gia_tri": 17.4,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S13",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 62214.2,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S14",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 8217.3,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S15",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 106.0,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S16",
+   "chi_tieu": "ROE",
+   "gia_tri": 19.7,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S17",
+   "chi_tieu": "LNST 4 quý",
+   "gia_tri": 27446.4,
+   "don_vi": "tỷ đồng",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4 quý LNST",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S18",
+   "chi_tieu": "LNST 4 quý so 4 quý trước",
+   "gia_tri": 90.6,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4Q / tổng 4Q trước − 1",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S19",
+   "chi_tieu": "Doanh thu 4 quý so 4 quý trước",
+   "gia_tri": 49.9,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "như trên",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S20",
+   "chi_tieu": "Tiền thuần từ HĐKD 12 tháng",
+   "gia_tri": 29500.6,
+   "don_vi": "tỷ đồng",
+   "ky": "12 tháng tới Q3/26 (bot)",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S21",
+   "chi_tieu": "Tiền HĐKD / LNST 4 quý",
+   "gia_tri": 1.07,
+   "don_vi": "lần",
+   "ky": "tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "cfo_12t / LNST 4 quý",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S22",
+   "chi_tieu": "P/E",
+   "gia_tri": 6.54,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11, LN tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S23",
+   "chi_tieu": "P/B",
+   "gia_tri": 1.21,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  }
+ ],
+ "trang_thai_van_ban": {
+  "lam_gi": "SOURCE_PENDING",
+  "tien_tu_dau": "SOURCE_PENDING",
+  "chuoi_gia_tri": "SOURCE_PENDING",
+  "vi_mo_xuong": "MODEL_ASSUMPTION",
+  "vi_mo_nguoc": "MODEL_ASSUMPTION",
+  "ghi_chu": "Văn xuôi giữ từ hồ sơ cũ; số trong câu chưa có kỳ/nguồn riêng → chưa dùng làm bằng chứng."
+ },
+ "tai_chinh": {
+  "loai_tang_truong": {
+   "nhan": "TĂNG TRƯỞNG THỰC",
+   "cau": "LN 4 quý +90.6%, doanh thu 49.9%, 4/4 quý tăng cùng kỳ, tiền KD/LN 1.07"
+  },
+  "chat_luong_ln": {
+   "lai_bat_thuong_4q": 0,
+   "ghi_chu": "cờ tim của bot; chưa tách lõi từ BCTC"
+  },
+  "dong_tien": {
+   "cfo_ttm": "S20",
+   "cfo_tren_ln": "S21"
+  },
+  "no": {
+   "no_vay_vcsh": "SOURCE_PENDING",
+   "trai_phieu_dao_han_12t": "SOURCE_PENDING"
+  },
+  "chi_tieu_nganh_thieu": [
+   "biên gộp theo mảng",
+   "capex & tiến độ công suất mới",
+   "CFO − capex (FCF)",
+   "nợ vay ròng/EBITDA",
+   "vòng quay vốn lưu động"
+  ]
+ },
+ "hanh_trinh": [
+  {
+   "ky": "2026-10-14",
+   "su_kien": "mở luận điểm port",
+   "tac_dong": "nghien_cuu",
+   "nguon": "luận điểm"
+  },
+  {
+   "ky": "Q3/26",
+   "su_kien": "Lợi nhuận sau thuế Q3/26 tăng ≥ 15% so với cùng kỳ (dự báo RongViet +34%).",
+   "tac_dong": "ĐÚNG",
+   "nguon": "luận điểm K2"
+  },
+  {
+   "ky": "Q3/26",
+   "su_kien": "Lợi nhuận sau thuế Q3/26 ≥ 5.097 tỷ, tức không giảm quá 20% so với Q2 (6.371 tỷ) — chặn kịch bản lợi nhuận quý trượt dài. Điều kiện cho đợt 2 (anh Sơn chốt 15/10).",
+   "tac_dong": "ĐÚNG",
+   "nguon": "luận điểm K3"
+  }
+ ],
+ "catalyst": [],
+ "phan_bien": [
+  {
+   "gia_thuyet_nguoc": "Biên gộp Q3 dự kiến lùi khoảng 1,2 điểm % so với Q2 (VCBS ước 17,8%) vì giá bán giảm trước, than cốc tăng sau.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Lợi nhuận quý đi xuống từ đỉnh Q1/26 (8.994 tỷ có khoản chuyển nhượng dự án) → Q2 6.371 → Q3 dự báo 5.600–6.100 tỷ.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Tiền chảy ra ngoài lõi thép: góp gần 8.000 tỷ (bằng cổ phần Bất động sản Hòa Phát) vào Tập đoàn Tương lai Sông Hồng (01/10).",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  }
+ ],
+ "vo_hieu": [
+  {
+   "tin_hieu": "Vô hiệu theo sự kiện: đầu tư công cả năm hụt xa kế hoạch; biên gộp co hai quý liên tiếp vì giá HRC Trung Quốc; kết quả Q3 ra mà giá thủng đáy với lực bán lớn. Mốc cơ bản: lợi nhuận sau thuế Q3/26 ≥ +15% (K2).",
+   "chi_tieu": null,
+   "nguong": null
+  }
+ ],
+ "review": {
+  "lan_cuoi": "2026-10-28",
+  "ke_tiep": "BCTC Q4/26 (chưa có mốc chấm được — cần thêm kiem_chung)",
+  "trang_thai_luan_diem": "NEEDS_EVIDENCE",
+  "cau_hoi": []
+ },
+ "qa": {
+  "phien_ban": 1,
+  "trang_thai": "NEEDS_EVIDENCE",
+  "ly_do": [
+   "thiếu catalyst đo được",
+   "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
+   "chỉ tiêu ngành chưa có: biên gộp theo mảng, capex & tiến độ công suất mới, CFO − capex (FCF), nợ vay ròng/EBITDA"
+  ],
+  "scanner": "ho_so_v2.py + audit_ho_so.py",
+  "ngay": "2026-11-11",
+  "nguoi_duyet": null,
+  "ghi_chu": "Cấu trúc v2 đủ; chưa QA_PASS vì chưa có số VERIFIED và văn xuôi chưa đối chiếu."
+ }
+}

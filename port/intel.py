@@ -233,6 +233,23 @@ def review_quy(x: dict, quy_moi: str | None, c: dict, gia: float | None, nhom: s
                 so_moc_dung=len(dung))
 
 
+TU_SU_KIEN = ('trái phiếu', 'phát hành', 'pha loãng', 'thoái vốn', 'khởi tố', 'thanh tra', 'điều tra', 'chậm tiến độ',
+              'đình chỉ', 'thu hồi', 'sáp nhập', 'chuyển nhượng', 'cổ đông lớn', 'kiểm toán', 'ngoại trừ', 'vi phạm')
+
+
+def su_kien_trong_yeu(hs: dict) -> list[str]:
+    """Chủ đề NSI Tin nhắc TRỰC TIẾP mã (10 ngày gần nhất) có từ khóa sự kiện trọng yếu → trigger review sớm.
+    Chỉ tạo issue để người review, không đổi kết luận."""
+    out = []
+    for b in (((hs or {}).get('may') or {}).get('tin') or {}).get('bang_chung') or []:
+        if not isinstance(b, dict) or b.get('muc') != 'mã':
+            continue
+        td = str(b.get('tieu_de') or '')
+        if any(k in td.lower() for k in TU_SU_KIEN):
+            out.append(f"{b.get('ngay')}: {td[:90]}" + (' (nội bộ)' if b.get('noi_bo') else ''))
+    return out
+
+
 def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str | None) -> list[dict]:
     """Issue P0 (chặn READY) / P1 / P2 cho từng mã. Mỗi issue có bằng chứng và phép thử đóng."""
     t, hs = x.get('luan') or {}, x.get('ho_so') or {}
@@ -258,6 +275,10 @@ def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str
         add('P1', 'NO_PROFILE', 'chưa có hồ sơ doanh nghiệp', 'có port/ho_so/<mã>.json')
     elif qa and qa != 'QA_PASS':
         add('P1', 'PROFILE_QA', f'hồ sơ chưa đạt QA ({qa})', 'hồ sơ qua rubric AUDIT_HO_SO')
+    su_kien = su_kien_trong_yeu(hs)
+    if su_kien:
+        add('P1', 'EVENT_REVIEW', 'sự kiện trọng yếu trong tin theo mã: ' + ' | '.join(su_kien[:3]),
+            'review luận điểm theo sự kiện, ghi phan_bien_may.tin hoặc cập nhật vo_hieu')
     if not str(t.get('vo_hieu') or '').strip():
         add('P1', 'NO_INVALIDATION', 'thiếu điều kiện vô hiệu bằng sự kiện', 'ghi vo_hieu')
     if not any(k.get('loai') == 'funda' for k in t.get('kiem_chung') or []):

@@ -1,0 +1,490 @@
+{
+ "ma": "MWG",
+ "ten": "Đầu tư Thế Giới Di Động",
+ "nganh": "Bán lẻ",
+ "nganh_slug": "ban-le",
+ "vi_tri": "ha_nguon",
+ "mo_hinh": "Bán lẻ hàng hoá (biên gộp + phí trả góp)",
+ "lam_gi": "Chuỗi bán lẻ điện thoại, điện máy lớn nhất Việt Nam (Thế Giới Di Động, Điện Máy Xanh, TopZone; khoảng 3.340 cửa hàng) và chuỗi bách hoá Bách Hóa Xanh (3.904 cửa hàng cuối tháng 9/2026). Có thêm nhà thuốc An Khang, AVAKids và chuỗi điện máy Erablue ở Indonesia. Mua hàng của hãng và nhà phân phối, bán lẻ cho người tiêu dùng qua cửa hàng và ứng dụng.",
+ "tien_tu_dau": "Chuỗi điện máy–điện thoại khoảng 67% doanh thu 9 tháng 2026 (ăn biên gộp, phí trả góp chia lại từ công ty tài chính — trả chậm chiếm 38% doanh thu chuỗi). Bách Hóa Xanh khoảng 31% (thực phẩm tươi, hàng tiêu dùng nhanh). Thu nhập tài chính từ hơn 53.000 tỷ tiền gửi, trái phiếu: 2.614 tỷ trong 9 tháng.",
+ "chuoi_gia_tri": {
+  "dau_vao": "Apple, Samsung, Oppo, Xiaomi và hãng điện máy (qua nhà phân phối như Digiworld); nhà sản xuất thực phẩm, nông sản cho Bách Hóa Xanh; công ty tài chính tiêu dùng (Home Credit, FE Credit…) cho trả góp.",
+  "dau_ra": "Người tiêu dùng cá nhân khắp cả nước; một phần qua ứng dụng (doanh thu SuperApp quý 3 khoảng 14% doanh thu chuỗi).",
+  "vi_tri": "Khâu cuối cùng của chuỗi, sát người mua nhất; quy mô lớn giúp mua giá tốt và được hãng ưu tiên hàng mới.",
+  "khac_doi_thu": "So với FPT Retail: MWG có thêm mảng bách hoá và lớn gấp nhiều lần ở điện máy; so với WinMart (Masan): Bách Hóa Xanh nhỏ hơn về doanh thu mỗi cửa hàng nhưng mở nhanh hơn và tập trung thực phẩm tươi."
+ },
+ "vi_mo_xuong": "GDP gần 10% và thu nhập tăng kéo tiêu dùng; lạm phát trên 4,5% thì ngược lại, ăn vào sức mua hàng không thiết yếu. Lãi suất ảnh hưởng MWG theo hai chiều: lãi vay tiêu dùng cao làm chậm mua trả góp, nhưng MWG có nhiều tiền gửi nên lãi suất cao lại tăng thu nhập tài chính. Đô la mạnh làm giá điện thoại, máy tính nhập khẩu tăng. Giá chip, RAM tăng năm 2026 kéo người mua máy sớm.",
+ "vi_mo_nguoc": "Chuỗi lớn kéo bán lẻ từ chợ và cửa hàng nhỏ sang kênh có hoá đơn, giúp tăng thu thuế; Bách Hóa Xanh tạo đầu ra ổn định cho nông dân và tạo hàng chục nghìn việc làm. Tăng trả góp góp phần tăng tín dụng tiêu dùng.",
+ "bien": [
+  {
+   "bien": "tieu_dung_vn",
+   "chieu": 1,
+   "kenh": "Bán lẻ tăng → doanh thu cửa hàng hiện hữu tăng, đòn bẩy chi phí cố định",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "cpi_vn",
+   "chieu": -1,
+   "kenh": "Lạm phát cao → người mua hoãn hàng điện máy không thiết yếu",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "ls_huy_dong_vn",
+   "chieu": -1,
+   "kenh": "Lãi suất tăng → trả góp đắt, cầu điện máy chậm (MWG có thêm lãi tiền gửi nhưng nhỏ hơn phần mất)",
+   "tre": "1–2 quý"
+  },
+  {
+   "bien": "usdvnd",
+   "chieu": -1,
+   "kenh": "Đồng yếu → giá máy nhập khẩu tăng, ép biên hoặc ép cầu",
+   "tre": "1 quý"
+  },
+  {
+   "bien": "gdp_vn",
+   "chieu": 1,
+   "kenh": "Thu nhập tăng → nâng cấp thiết bị, mua sắm nhiều hơn",
+   "tre": "1–2 quý"
+  }
+ ],
+ "nguon": [
+  "BCTC Q3/2026 (VnExpress 10/2026)",
+  "MWG báo cáo 9 tháng (Thời báo Tài chính 14/10)",
+  "Bovagau 10/2026",
+  "NSI"
+ ],
+ "cap_nhat": "2026-10-28",
+ "quy": "Q2/26",
+ "cham_boi": "claude",
+ "schema": 2,
+ "nguon_ct": [
+  {
+   "id": "N1",
+   "loai": "NSI",
+   "ten": "Trang Nguyễn Sơn Invest — DATA.funda (12 quý) + DATA.lookup",
+   "ky": "Q3/26",
+   "ngay": "2026-11-11",
+   "url_hoac_so_van_ban": "nguyensoninvest/index.html#DATA",
+   "trang": null
+  },
+  {
+   "id": "N2",
+   "loai": "MO_HINH",
+   "ten": "Hồ sơ cũ (văn xuôi) — chưa đối chiếu nguồn gốc",
+   "ky": "Q2/26",
+   "ngay": "2026-10-28",
+   "url_hoac_so_van_ban": "port-data:port/ho_so/MWG.json",
+   "trang": null
+  }
+ ],
+ "so_lieu": [
+  {
+   "id": "S1",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 42320.7,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S2",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 2068.7,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S3",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 144.2,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S4",
+   "chi_tieu": "ROE",
+   "gia_tri": 23.3,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S5",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 46462.0,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S6",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 2714.4,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S7",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 75.6,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S8",
+   "chi_tieu": "ROE",
+   "gia_tri": 25.4,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S9",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 48751.3,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S10",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 3302.5,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S11",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 100.4,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S12",
+   "chi_tieu": "ROE",
+   "gia_tri": 29.2,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S13",
+   "chi_tieu": "Doanh thu thuần quý",
+   "gia_tri": 52613.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S14",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 3094.3,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S15",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 74.7,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S16",
+   "chi_tieu": "ROE",
+   "gia_tri": 29.7,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S17",
+   "chi_tieu": "LNST 4 quý",
+   "gia_tri": 11179.9,
+   "don_vi": "tỷ đồng",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4 quý LNST",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S18",
+   "chi_tieu": "LNST 4 quý so 4 quý trước",
+   "gia_tri": 92.4,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4Q / tổng 4Q trước − 1",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S19",
+   "chi_tieu": "Doanh thu 4 quý so 4 quý trước",
+   "gia_tri": 28.3,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "như trên",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S20",
+   "chi_tieu": "Tiền thuần từ HĐKD 12 tháng",
+   "gia_tri": 2431.7,
+   "don_vi": "tỷ đồng",
+   "ky": "12 tháng tới Q3/26 (bot)",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S21",
+   "chi_tieu": "Tiền HĐKD / LNST 4 quý",
+   "gia_tri": 0.22,
+   "don_vi": "lần",
+   "ky": "tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "cfo_12t / LNST 4 quý",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S22",
+   "chi_tieu": "P/E",
+   "gia_tri": 9.79,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11, LN tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S23",
+   "chi_tieu": "P/B",
+   "gia_tri": 2.31,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  }
+ ],
+ "trang_thai_van_ban": {
+  "lam_gi": "SOURCE_PENDING",
+  "tien_tu_dau": "SOURCE_PENDING",
+  "chuoi_gia_tri": "SOURCE_PENDING",
+  "vi_mo_xuong": "MODEL_ASSUMPTION",
+  "vi_mo_nguoc": "MODEL_ASSUMPTION",
+  "ghi_chu": "Văn xuôi giữ từ hồ sơ cũ; số trong câu chưa có kỳ/nguồn riêng → chưa dùng làm bằng chứng."
+ },
+ "tai_chinh": {
+  "loai_tang_truong": {
+   "nhan": "TĂNG CHƯA CHẮC",
+   "cau": "LN 4 quý +92.4%; tiền từ kinh doanh chưa theo kịp lãi (tiền KD/LN 0.22)"
+  },
+  "chat_luong_ln": {
+   "lai_bat_thuong_4q": 0,
+   "ghi_chu": "cờ tim của bot; chưa tách lõi từ BCTC"
+  },
+  "dong_tien": {
+   "cfo_ttm": "S20",
+   "cfo_tren_ln": "S21"
+  },
+  "no": {
+   "no_vay_vcsh": "SOURCE_PENDING",
+   "trai_phieu_dao_han_12t": "SOURCE_PENDING"
+  },
+  "chi_tieu_nganh_thieu": [
+   "biên gộp theo mảng",
+   "capex & tiến độ công suất mới",
+   "CFO − capex (FCF)",
+   "nợ vay ròng/EBITDA",
+   "vòng quay vốn lưu động"
+  ]
+ },
+ "hanh_trinh": [
+  {
+   "ky": "2026-10-14",
+   "su_kien": "mở luận điểm port",
+   "tac_dong": "trong_port",
+   "nguon": "luận điểm"
+  },
+  {
+   "ky": "Q3/26",
+   "su_kien": "Lợi nhuận sau thuế Q3/26 tăng ≥ 30% so với cùng kỳ.",
+   "tac_dong": "ĐÚNG",
+   "nguon": "luận điểm K2"
+  },
+  {
+   "ky": "Q3/26",
+   "su_kien": "Doanh thu Q3/26 tăng ≥ 15% cùng kỳ — proxy cho chuỗi điện máy; cửa hàng hiện hữu điện máy tăng hai chữ số kiểm tay từ báo cáo tháng của MWG.",
+   "tac_dong": "ĐÚNG",
+   "nguon": "luận điểm K3"
+  },
+  {
+   "ky": "Q4/26",
+   "su_kien": "Lợi nhuận sau thuế Q4/26 tăng ≥ 25% so với cùng kỳ (Q4/25 2.069 tỷ, NSI) — tăng trưởng không gãy sau quý kỷ lục.",
+   "tac_dong": "đang chờ",
+   "nguon": "luận điểm K4"
+  }
+ ],
+ "catalyst": [
+  {
+   "id": "C1",
+   "noi_dung": "Bách Hóa Xanh mở rộng nhanh ra miền Bắc và miền Trung (713 cửa hàng mới trong Q3, 3.904 cửa hàng cuối tháng 9) trên nền chuỗi điện máy đang lấy thị phần bằng cửa hàng hiện hữu.",
+   "dieu_kien_do": "Lợi nhuận Bách Hóa Xanh tăng theo số cửa hàng (lãnh đạo nói cả năm khoảng 1.800 tỷ) đồng thời dòng tiền kinh doanh cả năm 2026 phục hồi khi tồn kho mùa cuối năm bán ra; chuỗi điện máy giữ cửa hàng hiện hữu tăng dương.",
+   "moc_quy": [
+    {
+     "quy": "Q4/26",
+     "moc": "Doanh thu bình quân mỗi cửa hàng Bách Hóa Xanh từ 1,5 tỷ/tháng trở lên; dòng tiền kinh doanh cả năm lớn hơn rõ mức 9 tháng (3.044 tỷ)."
+    },
+    {
+     "quy": "Q1/27",
+     "moc": "Lợi nhuận Bách Hóa Xanh tăng so với cùng kỳ tương xứng số cửa hàng; cửa hàng hiện hữu điện máy còn tăng dương trên nền cao."
+    },
+    {
+     "quy": "Q2/27",
+     "moc": "Tồn kho so với doanh thu về lại mức đầu năm 2026."
+    }
+   ],
+   "chi_truoc": "Mỗi cửa hàng mới phải trả trước tiền thuê, sửa sang, thiết bị, hàng tồn đầu kỳ và chi phí kho vận vùng mới trước khi có doanh thu ổn định. Dấu vết trên báo cáo: chi phí bán hàng Q3 6.887 tỷ (+50%), tồn kho 35.829 tỷ (+7.953 tỷ so đầu năm), dòng tiền kinh doanh 9 tháng 3.044 tỷ (giảm hơn một nửa)."
+  },
+  {
+   "id": "C-K4",
+   "noi_dung": "Lợi nhuận sau thuế Q4/26 tăng ≥ 25% so với cùng kỳ (Q4/25 2.069 tỷ, NSI) — tăng trưởng không gãy sau quý kỷ lục.",
+   "ky_vong_ky": "Q4/26",
+   "dieu_kien_do": "ny >= 25"
+  }
+ ],
+ "phan_bien": [
+  {
+   "gia_thuyet_nguoc": "Dòng tiền kinh doanh 9 tháng chỉ 3.044 tỷ (giảm hơn một nửa) và tồn kho tăng 7.953 tỷ: lợi nhuận chưa thành tiền.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Bách Hóa Xanh mở 713 cửa hàng trong một quý, doanh thu bình quân mỗi cửa hàng khoảng 1,5 tỷ/tháng, thấp hơn mức kỳ vọng 1,6 tỷ.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Cửa hàng hiện hữu điện máy +30% là nền rất cao cho 2027; một phần nhu cầu laptop, điện thoại là mua sớm vì giá chip tăng.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  }
+ ],
+ "vo_hieu": [
+  {
+   "tin_hieu": "Vô hiệu theo sự kiện: Ngân hàng Nhà nước siết tín dụng tiêu dùng hoặc lãi suất cho vay tiêu dùng tăng mạnh; doanh thu cửa hàng hiện hữu điện máy âm hai tháng liên tiếp. Mốc cơ bản: lợi nhuận sau thuế Q3/26 ≥ +30% (K2). Kỷ luật danh mục: bán hết khi đóng cửa dưới giá vốn bình quân −15%.",
+   "chi_tieu": null,
+   "nguong": null
+  }
+ ],
+ "review": {
+  "lan_cuoi": "2026-10-28",
+  "ke_tiep": "K4 · Q4/26: Lợi nhuận sau thuế Q4/26 tăng ≥ 25% so với cùng kỳ (Q4/25 2.069 tỷ, NSI) — tăng trưởng không gãy sau quý kỷ lụ",
+  "trang_thai_luan_diem": "STRENGTHENED",
+  "cau_hoi": [
+   "Lãi chưa thành tiền (tiền KD/LN < 0,3): phải thu, tồn kho hay người mua trả trước đổi thế nào?",
+   "Mốc K4 (Q4/26): Lợi nhuận sau thuế Q4/26 tăng ≥ 25% so với cùng kỳ (Q4/25 2.069 tỷ, NSI) — tăng trưởng không gãy sau quý kỷ lục."
+  ]
+ },
+ "qa": {
+  "phien_ban": 1,
+  "trang_thai": "NEEDS_EVIDENCE",
+  "ly_do": [
+   "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
+   "chỉ tiêu ngành chưa có: biên gộp theo mảng, capex & tiến độ công suất mới, CFO − capex (FCF), nợ vay ròng/EBITDA"
+  ],
+  "scanner": "ho_so_v2.py + audit_ho_so.py",
+  "ngay": "2026-11-11",
+  "nguoi_duyet": null,
+  "ghi_chu": "Cấu trúc v2 đủ; chưa QA_PASS vì chưa có số VERIFIED và văn xuôi chưa đối chiếu."
+ }
+}

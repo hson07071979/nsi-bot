@@ -1,0 +1,432 @@
+{
+ "ma": "VCB",
+ "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+ "nganh": "Ngân hàng",
+ "nganh_slug": "ngan-hang",
+ "vi_tri": "tai_chinh",
+ "mo_hinh": "Cho vay (chênh lệch lãi suất) + phí",
+ "lam_gi": "Ngân hàng thương mại nhà nước có vốn hoá lớn nhất sàn; mạnh thanh toán quốc tế, ngoại hối, khách hàng FDI và doanh nghiệp xuất nhập khẩu.",
+ "tien_tu_dau": "Thu nhập lãi thuần; phí thanh toán, ngoại hối; thu hồi nợ đã xử lý (quý 2/2026 có 4.059 tỷ thu nhập khác, không đều). ROE 17,9%.",
+ "chuoi_gia_tri": {
+  "dau_vao": "Chi phí vốn thấp nhất ngành (khoảng 2,5%) nhờ tiền gửi thanh toán của doanh nghiệp xuất nhập khẩu, FDI.",
+  "dau_ra": "Doanh nghiệp lớn, FDI, cá nhân thu nhập cao; dự án lớn.",
+  "vi_tri": "Trung gian tài chính, kênh thanh toán và ổn định tỷ giá.",
+  "khac_doi_thu": "Chất lượng tài sản tốt nhất ngành: nợ xấu khoảng 0,61%, bao phủ khoảng 279%. Đổi lại tăng trưởng chậm hơn CTG, MBB và định giá cao nhất ngành."
+ },
+ "vi_mo_xuong": "Xuất khẩu và FDI kéo nhu cầu thanh toán, ngoại hối. VCB là mã ngân hàng được nước ngoài nắm nhiều nên chịu trực tiếp dòng rút vốn khi lợi suất Mỹ cao, đô la mạnh. Lãi suất ít ảnh hưởng biên vì chi phí vốn đã thấp.",
+ "vi_mo_nguoc": "Công cụ chính để truyền dẫn tín dụng chính sách và ổn định thị trường ngoại hối.",
+ "bien": [
+  {
+   "bien": "von_ngoai_vn",
+   "chieu": 1,
+   "kenh": "Vốn ngoại vào → VCB hưởng đầu tiên (mã ngoại sở hữu nhiều)",
+   "tre": "vài tuần"
+  },
+  {
+   "bien": "us10y",
+   "chieu": -1,
+   "kenh": "Lợi suất Mỹ tăng → quỹ ngoại rút khỏi thị trường mới nổi",
+   "tre": "vài tuần"
+  },
+  {
+   "bien": "dxy",
+   "chieu": -1,
+   "kenh": "Đô la mạnh → áp lực tỷ giá, vốn ngoại rút",
+   "tre": "vài tuần"
+  },
+  {
+   "bien": "gdp_vn",
+   "chieu": 1,
+   "kenh": "Kinh tế tốt → tín dụng, thanh toán tăng",
+   "tre": "1–2 quý"
+  }
+ ],
+ "nguon": [
+  "NSI (BCTC, chỉ số ngân hàng Q2/2026)",
+  "Tạp chí KTTC 10/08"
+ ],
+ "cap_nhat": "2026-10-28",
+ "quy": "Q2/26",
+ "cham_boi": "claude",
+ "schema": 2,
+ "nguon_ct": [
+  {
+   "id": "N1",
+   "loai": "NSI",
+   "ten": "Trang Nguyễn Sơn Invest — DATA.funda (12 quý) + DATA.lookup",
+   "ky": "Q3/26",
+   "ngay": "2026-11-11",
+   "url_hoac_so_van_ban": "nguyensoninvest/index.html#DATA",
+   "trang": null
+  },
+  {
+   "id": "N2",
+   "loai": "MO_HINH",
+   "ten": "Hồ sơ cũ (văn xuôi) — chưa đối chiếu nguồn gốc",
+   "ky": "Q2/26",
+   "ngay": "2026-10-28",
+   "url_hoac_so_van_ban": "port-data:port/ho_so/VCB.json",
+   "trang": null
+  }
+ ],
+ "so_lieu": [
+  {
+   "id": "S1",
+   "chi_tieu": "Doanh thu quý theo NSI (ngân hàng/CK/BH: định nghĩa cần xác minh — TOI hay thu nhập lãi)",
+   "gia_tri": 19269.5,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S2",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 8629.0,
+   "don_vi": "tỷ đồng",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S3",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 0.7,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S4",
+   "chi_tieu": "ROE",
+   "gia_tri": 16.7,
+   "don_vi": "%",
+   "ky": "Q4/25",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S5",
+   "chi_tieu": "Doanh thu quý theo NSI (ngân hàng/CK/BH: định nghĩa cần xác minh — TOI hay thu nhập lãi)",
+   "gia_tri": 21179.8,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S6",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 9456.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S7",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 8.7,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S8",
+   "chi_tieu": "ROE",
+   "gia_tri": 16.1,
+   "don_vi": "%",
+   "ky": "Q1/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S9",
+   "chi_tieu": "Doanh thu quý theo NSI (ngân hàng/CK/BH: định nghĩa cần xác minh — TOI hay thu nhập lãi)",
+   "gia_tri": 26371.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S10",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 14542.3,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S11",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 64.7,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S12",
+   "chi_tieu": "ROE",
+   "gia_tri": 17.9,
+   "don_vi": "%",
+   "ky": "Q2/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S13",
+   "chi_tieu": "Doanh thu quý theo NSI (ngân hàng/CK/BH: định nghĩa cần xác minh — TOI hay thu nhập lãi)",
+   "gia_tri": 25431.1,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S14",
+   "chi_tieu": "LNST quý",
+   "gia_tri": 9033.3,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S15",
+   "chi_tieu": "LNST so cùng kỳ",
+   "gia_tri": 0.1,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S16",
+   "chi_tieu": "ROE",
+   "gia_tri": 17.3,
+   "don_vi": "%",
+   "ky": "Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S17",
+   "chi_tieu": "LNST 4 quý",
+   "gia_tri": 41661.2,
+   "don_vi": "tỷ đồng",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4 quý LNST",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S18",
+   "chi_tieu": "LNST 4 quý so 4 quý trước",
+   "gia_tri": 18.6,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "tổng 4Q / tổng 4Q trước − 1",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S19",
+   "chi_tieu": "Doanh thu 4 quý so 4 quý trước",
+   "gia_tri": 30.1,
+   "don_vi": "%",
+   "ky": "4 quý tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": "như trên",
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S20",
+   "chi_tieu": "Tiền thuần từ HĐKD 12 tháng",
+   "gia_tri": 91395.8,
+   "don_vi": "tỷ đồng",
+   "ky": "12 tháng tới Q3/26 (bot)",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S21",
+   "chi_tieu": "P/E",
+   "gia_tri": 10.79,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11, LN tới Q3/26",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  },
+  {
+   "id": "S22",
+   "chi_tieu": "P/B",
+   "gia_tri": 1.77,
+   "don_vi": "lần",
+   "ky": "giá 2026-11-11",
+   "nguon": "N1",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": null,
+   "nguoi_kiem": null
+  }
+ ],
+ "trang_thai_van_ban": {
+  "lam_gi": "SOURCE_PENDING",
+  "tien_tu_dau": "SOURCE_PENDING",
+  "chuoi_gia_tri": "SOURCE_PENDING",
+  "vi_mo_xuong": "MODEL_ASSUMPTION",
+  "vi_mo_nguoc": "MODEL_ASSUMPTION",
+  "ghi_chu": "Văn xuôi giữ từ hồ sơ cũ; số trong câu chưa có kỳ/nguồn riêng → chưa dùng làm bằng chứng."
+ },
+ "tai_chinh": {
+  "loai_tang_truong": {
+   "nhan": "TĂNG TRƯỞNG THỰC",
+   "cau": "LN 4 quý +18.6%, doanh thu 30.1%, 4/4 quý tăng cùng kỳ"
+  },
+  "chat_luong_ln": {
+   "lai_bat_thuong_4q": 0,
+   "ghi_chu": "cờ tim của bot; chưa tách lõi từ BCTC"
+  },
+  "dong_tien": {
+   "cfo_ttm": "S20",
+   "cfo_tren_ln": null
+  },
+  "no": {
+   "no_vay_vcsh": "SOURCE_PENDING",
+   "trai_phieu_dao_han_12t": "SOURCE_PENDING"
+  },
+  "chi_tieu_nganh_thieu": [
+   "NIM",
+   "CASA",
+   "chi phí vốn (COF)",
+   "nợ xấu nhóm 3–5 + nhóm 2",
+   "bao phủ nợ xấu (LLR)",
+   "tăng trưởng tín dụng vs hạn mức",
+   "CAR",
+   "trái phiếu DN nắm giữ"
+  ]
+ },
+ "hanh_trinh": [
+  {
+   "ky": "2026-10-15",
+   "su_kien": "mở luận điểm port",
+   "tac_dong": "trong_port",
+   "nguon": "luận điểm"
+  },
+  {
+   "ky": "Q3/26",
+   "su_kien": "Lợi nhuận sau thuế Q3/26 tăng ≥ 10% so với cùng kỳ.",
+   "tac_dong": "SAI",
+   "nguon": "luận điểm K2"
+  }
+ ],
+ "catalyst": [],
+ "phan_bien": [
+  {
+   "gia_thuyet_nguoc": "ROE 17,9% thấp hơn CTG (21,8%) và MBB (20,7%); tăng trưởng 4 quý chậm hơn.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Q2 +64,7% có thể có khoản bất thường — chưa kiểm cấu phần.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  },
+  {
+   "gia_thuyet_nguoc": "Bot chưa đủ điều kiện vì biên độ dao động quá thấp: cổ phiếu ít động lượng.",
+   "bang_chung": [],
+   "xac_suat_dinh_tinh": null
+  }
+ ],
+ "vo_hieu": [
+  {
+   "tin_hieu": "Vô hiệu theo sự kiện: nợ xấu vượt 1% hoặc bao phủ giảm mạnh; ngoại tiếp tục bán làm giá thủng đáy với lực bán lớn. Mốc cơ bản: lợi nhuận sau thuế Q3/26 (K2). Kỷ luật danh mục: bán hết khi đóng cửa dưới giá vốn bình quân −15%.",
+   "chi_tieu": null,
+   "nguong": null
+  }
+ ],
+ "review": {
+  "lan_cuoi": "2026-10-28",
+  "ke_tiep": "BCTC Q4/26 (chưa có mốc chấm được — cần thêm kiem_chung)",
+  "trang_thai_luan_diem": "WEAKENED",
+  "cau_hoi": []
+ },
+ "qa": {
+  "phien_ban": 1,
+  "trang_thai": "NEEDS_EVIDENCE",
+  "ly_do": [
+   "thiếu catalyst đo được",
+   "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
+   "chỉ tiêu ngành chưa có: NIM, CASA, chi phí vốn (COF), nợ xấu nhóm 3–5 + nhóm 2"
+  ],
+  "scanner": "ho_so_v2.py + audit_ho_so.py",
+  "ngay": "2026-11-11",
+  "nguoi_duyet": null,
+  "ghi_chu": "Cấu trúc v2 đủ; chưa QA_PASS vì chưa có số VERIFIED và văn xuôi chưa đối chiếu."
+ }
+}

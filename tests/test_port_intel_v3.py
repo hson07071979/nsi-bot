@@ -184,6 +184,14 @@ def test_v3_khong_dung_file_prod():
             assert cam not in s, (f, cam)
 
 
+def test_su_kien_trong_yeu_mo_review_som():
+    b = _bundle(3, ready=('M01',))
+    b['luan_diem'][1]['ho_so']['may'] = dict(tin=dict(bang_chung=[dict(ngay='2026-11-10', muc='mã', tieu_de='M01 phát hành 50 triệu cổ phiếu riêng lẻ')]))
+    kq = IN.chay(b, _D(3), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    r = next(x for x in kq['watchlist'] if x['ma'] == 'M01')
+    assert any(i['id'] == 'EVENT_REVIEW' for i in r['issues']) and not r['ready']
+
+
 if __name__ == '__main__':
     import pytest
     sys.exit(pytest.main([__file__, '-q']))

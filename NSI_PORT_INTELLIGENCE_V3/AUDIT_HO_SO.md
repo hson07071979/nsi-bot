@@ -277,3 +277,15 @@ Cả 9 mã đều `quy = Q2/26` → sau khi sửa nội dung vẫn STALE cho t�
 - Luật từ khoá là heuristic: có thể có dương tính giả (VD câu có từ khoá nhưng không có số). Không đạt luật thì chắc chắn thiếu; đạt luật chưa chắc đủ.
 - "Cụm khuôn mẫu che số" (`cum_khuon_mau_che_so`) chỉ là thông tin: câu khuôn điền số khác nhau theo mã (VD câu so với trung vị 22 ngân hàng) không bị coi là chép số.
 - Luận điểm không chặn cổng v1; trạng thái luận điểm và thiếu sót được ghi trong `ho_so[].luan_diem` và `thong_tin`.
+
+## 12. Bản nháp hồ sơ v2 cho 10 mã Watchlist (phiên 12/11, bổ sung sau audit)
+
+`tools/ho_so_v2.py` dựng `data/ho_so_v2/<MÃ>.json` cho CTG, HPG, MBB, VNM, VCB, MWG, HHV, FPT, IDC, BID: giữ toàn bộ khóa cũ,
+thêm `schema: 2`, `nguon_ct`, `so_lieu` (22–23 số/mã, mỗi số có kỳ, đơn vị, nguồn N1 = DATA NSI, trạng thái **SECONDARY**,
+cách tính), `trang_thai_van_ban` (văn xuôi cũ = SOURCE_PENDING / MODEL_ASSUMPTION), `tai_chinh` (loại tăng trưởng, tiền/lãi,
+nợ = SOURCE_PENDING, chỉ tiêu ngành còn thiếu), `hanh_trinh`, `catalyst`, `phan_bien`, `vo_hieu`, `review`, `qa`.
+
+- QA của cả 10 bản v2: **NEEDS_EVIDENCE** (không mã nào QA_PASS) — vì chưa có số VERIFIED từ BCTC gốc/thuyết minh, văn xuôi
+  chưa đối chiếu, và các chỉ tiêu bản chất ngành (NIM/CASA/NPL; capex/công suất; presales…) chưa có nguồn.
+- Bản v2 nằm trên nhánh tính năng, **chưa đẩy vào port-data** (đẩy vào `port/ho_so/**` sẽ kích hoạt workflow live).
+- Số đếm sau phiên: EXISTING 111 · NEEDS_REWRITE 110 · QA_PASS 1 (CTR, chỉ đạt rubric v1) · bản nháp v2 có cấu trúc 10 · VERIFIED 0.
