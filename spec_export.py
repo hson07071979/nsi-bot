@@ -141,4 +141,11 @@ def sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=None, rng=None, topn_cut=None)
         sector=sect.get(s, 'Khác'), in_topn_prev=bool(xj >= topn_cut),
         # R48 chot 14:25: RS / Momentum cua phien i (= "phien truoc" cua phien chot)
         rs_prev=_f(I['rs'][i, j]), mom_prev=_f(I['mom3'][i, j]),
+        # H1 (R53): cau truc xu huong cua phien i (= 'phien truoc' cua phien i+1) — engine2.xu_huong
+        xu_huong=_xh(d, I, C, i, j),
     )
+
+
+def _xh(d, I, C, i, j):
+    import engine2 as _E2
+    return bool(_E2.xu_huong(d, I, C)[i, j])

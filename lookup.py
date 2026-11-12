@@ -110,6 +110,7 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
     _hi30 = _rmax(d['AdjClose'], 30)
     _lo30 = _rmin(d['AdjClose'], 30)
     base_rng = (_hi30 - _lo30) / np.where(_lo30 > 0, _lo30, np.nan)
+    _XH = _E2.xu_huong(d, I, cfg)        # R53 H1
 
     def f2(x, nd=2):
         return None if (x is None or x != x) else round(float(x), nd)
@@ -188,6 +189,10 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
         _lo5, _hi5 = cfg.get('dk5_lo', 0.0), cfg.get('dk5_hi', 0.25)
         if npg_dk5 is not None and _lo5 <= npg_dk5 < _hi5:
             miss.append(f'lợi nhuận ròng chỉ tăng {npg_dk5*100:.1f}% (vùng yếu: {_lo5*100:.0f}% ≤ x < {_hi5*100:.0f}%)')
+        # H1 (R53, 12/11/2026): cau truc xu huong cua phien vua chot (= phien truoc cua phien ke tiep).
+        # CUNG mang engine2.xu_huong voi bo may / dac ta live / screener.
+        if cfg.get('h1_trend') and not _XH[i, j]:
+            miss.append('giá đang dưới đường trung bình 50 phiên và đáy đang thấp dần (chưa có xu hướng tăng)')
 
         # ---- BẢNG KIỂM CHI TIẾT (không đổi logic, chỉ phơi ra) ----
         chk = []

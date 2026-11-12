@@ -34,6 +34,7 @@ GROUP_VI = {
     'base_24-28': 'Nền 24–28%', 'base_28-32': 'Nền 28–32%',
     'cfo': 'CFO 4 quý âm', 'risk': 'Rủi ro khác (ICR, D/E, NPL, CAR)', 'score_35-45': 'CANSLIM 35–45',
     'cond9_1.2-1.4': 'Cond9 1,2–1,4 (lệnh dò bị bán)', 'cond9_<1.2': 'Cond9 < 1,2 (lệnh dò bị bán)',
+    'trend': 'Xu hướng phiên trước (H1: dưới MA50 và đáy thấp dần)',
 }
 ORDER = list(GROUP_VI)
 
@@ -64,6 +65,7 @@ def events(d, I, tls, C, start=START):
     thr = _thr(d, I, C)
     TOP = build_topn(I, int(C['top_n']))
     OI = E._oi_arr(d, I, C)
+    XH = E.xu_huong(d, I, C) if C.get('h1_trend') else None      # R53 H1 = cong cua engine2.screen
     fb, fs = float(C['fee_buy']), float(C['fee_sell'])
     i0 = next(k for k, c in enumerate(cal) if c >= start)
     N = len(cal); out = []; last = {}
@@ -99,6 +101,7 @@ def events(d, I, tls, C, start=START):
             if sc < NEAR['score_lo']: continue
             if sc < C['score_floor']: fails.append(('score', float(sc)))
             if oi < C['ordimb_min']: fails.append(('cond9', oi))
+            if XH is not None and not (i > 0 and XH[i - 1, j]): fails.append(('trend', None))
             if len(fails) > 1: continue
             g = 'SIGNAL' if not fails else _grp(*fails[0])
             fam = g.split('_')[0]

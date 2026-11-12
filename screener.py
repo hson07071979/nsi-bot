@@ -36,6 +36,7 @@ WL = dict(
     min_rs         = 0,          # bot khong chan theo RS, chi hien de tham khao
     max_from_high  = -0.99,      # bot khong chan theo khoang cach dinh
     allow_yellow   = True,       # co vang (ICR 1,5-2,5) van vao, chi danh dau
+    h1_trend       = bool(_P.get('h1_trend', False)),   # R53: cau truc xu huong (engine2.xu_huong) — nhu bo may
 )
 
 def grade(x, cuts, labels):
@@ -73,6 +74,7 @@ def screen(as_of_date=None):
     # cua CHINH phien dang xet). Dong bo voi bot: bot chi giao dich trong nhom nay.
     from vn300 import build_topn
     TOPN = build_topn(I, WL.get('top_n', 120))[i]
+    _XH = E.xu_huong(d, I, _P)          # R53 H1: hang i = phien vua chot = "phien truoc" cua phien ke tiep
     rows=[]
     for j,s in enumerate(S):
         if np.isnan(AC[i,j]) or I['nbars'][i,j]<250: continue
@@ -112,7 +114,8 @@ def screen(as_of_date=None):
         khac_ok = in_uni and (not blk) and dk5_ok and (mc or 0)>=WL['min_mktcap'] \
              and (gt or 0)>=WL['min_gtgd20'] and (br is not None and br<=WL['max_base_range']) \
              and volat>=WL['min_volat'] \
-             and (rs or 0)>=WL['min_rs'] and (from_high is None or from_high>=WL['max_from_high'])
+             and (rs or 0)>=WL['min_rs'] and (from_high is None or from_high>=WL['max_from_high']) \
+             and (not WL['h1_trend'] or bool(_XH[i,j]))
         # Quyen phu quyet cua anh Son: ma nam trong loai.txt bi gat khoi ca hai
         # nhom, du diem so co dep toi dau. Van giu trong bang de con thay minh
         # da tu bo cai gi.
@@ -134,6 +137,7 @@ def screen(as_of_date=None):
             de=round(f.get('de'),2) if f.get('de') is not None else None,
             quarter=f.get('label'),
             blocked=bool(blk), block=why if blk else '',
+            xu_huong=bool(_XH[i,j]),
             warn=(rmul<1.0), wl=bool(ok), fa_wl=bool(fa_wl), loai=bool(bi_loai),
             tim=bool(f.get('tim')), tim_vi=f.get('tim_ly_do'),
             grade_score=grade(sc,[75,60,45,0],['Cao','Khá','Vừa','Thấp']),

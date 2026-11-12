@@ -46,7 +46,7 @@ import bisect
 import math
 import struct
 
-SPEC_VERSION = 3
+SPEC_VERSION = 4          # 4 (R53, 12/11/2026): sp['xu_huong'] + dieu kien 'trend' khi cfg['h1_trend']
 
 LABEL = {
     'uni': 'Trong TOP {top_n} thanh khoản',
@@ -62,6 +62,7 @@ LABEL = {
     'risk': 'Qua cổng rủi ro',
     'dk5': 'LNST không ở vùng yếu {dk5_lo}–{dk5_hi}%',
     'score': 'Điểm CANSLIM ≥ {score_floor}',
+    'trend': 'Phiên trước: giá trên MA50 hoặc đáy sau cao hơn đáy trước',
 }
 
 # engine canslim_score() point order (the float32 sum depends on it)
@@ -78,6 +79,8 @@ def required_conditions(cfg):
         req.append('cond8')
     if cfg.get('use_ordimb'):
         req.append('ordimb')
+    if cfg.get('h1_trend'):
+        req.append('trend')
     return req
 
 
@@ -451,6 +454,9 @@ def evaluate(sp, row, U, cfg, X=None):
     v['ordimb_available'] = ordimb_of(row) is not None
     ok['ordimb'] = ge32(oi, cfg['ordimb_min'])
     ok['risk'] = not sp.get('blocked')
+    # H1 (R53): so cua phien truoc, xuat san trong dac ta; thieu truong (dac ta cu) -> chua xac dinh -> khong MUA
+    xh = sp.get('xu_huong')
+    ok['trend'] = None if xh is None else bool(xh)
     npg = sp.get('npat_yoy')
     ok['dk5'] = not (npg is not None and cfg.get('dk5_lo', 0.0) <= npg < cfg.get('dk5_hi', 0.25))
     # ---- CANSLIM score with today's values (engine.canslim_score) ----
@@ -597,6 +603,8 @@ def chot_du(sp, st, ref, cfg, ar=1.0):
         miss.append('cond8')
     if sp.get('blocked'):
         miss.append('risk')
+    if cfg.get('h1_trend') and sp.get('xu_huong') is not True:      # H1 (R53); thieu truong -> khong chot
+        miss.append('trend')
     npg = sp.get('npat_yoy')
     if npg is not None and cfg.get('dk5_lo', 0.0) <= npg < cfg.get('dk5_hi', 0.25):
         miss.append('dk5')

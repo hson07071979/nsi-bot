@@ -1,0 +1,51 @@
+{
+ "folds": [
+  {
+   "nam": "2021",
+   "chon": "MA50 hoac day 15",
+   "oos_chon": 136.67,
+   "oos_prod": 131.56,
+   "oos_h1": 136.53
+  },
+  {
+   "nam": "2022",
+   "chon": "MA30 hoac day 20",
+   "oos_chon": -3.79,
+   "oos_prod": -4.01,
+   "oos_h1": -5.27
+  },
+  {
+   "nam": "2023",
+   "chon": "MA30 hoac day 20",
+   "oos_chon": 9.56,
+   "oos_prod": 8.96,
+   "oos_h1": 9.49
+  },
+  {
+   "nam": "2024",
+   "chon": "MA30 hoac day 20",
+   "oos_chon": 36.56,
+   "oos_prod": 36.37,
+   "oos_h1": 36.6
+  },
+  {
+   "nam": "2025",
+   "chon": "MA30 hoac day 20",
+   "oos_chon": 77.16,
+   "oos_prod": 66.75,
+   "oos_h1": 76.24
+  },
+  {
+   "nam": "2026",
+   "chon": "MA30 hoac day 20",
+   "oos_chon": 37.21,
+   "oos_prod": 41.84,
+   "oos_h1": 39.22
+  }
+ ],
+ "oos_gop_chon": 728.1,
+ "oos_gop_prod": 681.2,
+ "oos_gop_h1": 722.3,
+ "h1_thang_nam": 4,
+ "h1_thua_toi_da": -2.62
+}

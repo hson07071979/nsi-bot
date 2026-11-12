@@ -160,7 +160,18 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
           #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
           v_door=True, v_exit='main', v_hold_cap=40, v_size=0.15, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
-          v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+          v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close',
+          # H1 — CAU TRUC XU HUONG O CUA CHINH (anh Son chot 12/11/2026, research R53, evidence/r53_h1_*.json).
+          #   Cua chinh chi mua ma ma PHIEN TRUOC: gia dong cua > MA50  HOAC  day 20 phien > day 20 phien lien truoc.
+          #   Chan ma vua duoi MA50 vua tao day thap dan. Cua V + lenh Hard KHONG ap. engine2.xu_huong = mot dinh nghia
+          #   cho bo may, chot 14:25, dac ta live (sp['xu_huong'], signal_spec 'trend'), tra cuu, watchlist.
+          # Du lieu 12/11/2026 (2019-11/2026): PROD +1.546,0% · DD 10,08% · PF 4,72 · thang 49,4% · 265 lenh
+          #   -> H1 +1.639,5% · DD 10,64% · PF 5,32 · thang 50,4% · 240 lenh. Chan 36 lenh (thang 36%, TB -0,59%).
+          #   WF long 2021-26: OOS gop +722% (PROD +681%), hon 4/6 nam, thua toi da 2,6 diem (2026).
+          #   Bootstrap thang: P(hon PROD) 0,84, vuot TB +0,75%/nam (CI90 -0,47..+2,03).
+          #   GIA PHAI TRA (cong G3 TRUOT): lo 10% lenh x 200 lan: trung vi +1.344% (PROD 1.298) nhung p10 +847%
+          #   (PROD 920), DD p90 11,53% (10,95). Tat: h1_trend=False (PRESET 'khong_h1').
+          h1_trend=True, h1_ma=50, h1_win=20, h1_mode='or')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -189,6 +200,8 @@ PRESETS={
  'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
  'cua_v_giu_40'   : ('Cửa V giữ cứng 40 phiên (chỉ hard stop −10%) — đã thử, sụt giảm lớn', dict(v_exit='hold', v_hold=40)),
  'uu_tien_w04'    : ('Ưu tiên 0,4×điểm + 0,6×Vol/TB20 (giữa vùng phẳng R38b)', dict(rank_mode='score_volr', rank_w=0.4)),
+ # R53 (12/11/2026): doi chieu moi toi PROD truoc khi co loc cau truc xu huong H1
+ 'khong_h1'       : ('Không lọc xu hướng H1 (PROD trước 12/11/2026)', dict(h1_trend=False)),
 }
 STRICT=dict(base_range=0.12, use_ftd=False, use_ordimb=False, t_valve=3, trail_ma=20, slip=0.002,
             use_be=False, size_map={'XANH':1.0,'VANG':0.5,'CAM':0.0,'DO':0.0},
@@ -584,7 +597,8 @@ if __name__=='__main__':
         'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu',
         'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu',
         'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
-        'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}
+        'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind',
+        'h1_trend', 'h1_ma', 'h1_win', 'h1_mode')}
 
     import hashlib as _hl
     _full = dict(E.CFG); _full.update(PROD)

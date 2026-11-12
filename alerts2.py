@@ -48,7 +48,8 @@ _CO = {k: _PROD.get(k) for k in ('base_size', 'max_pos', 'max_total', 'max_pos_n
 # 25/09/2026: doc THANG tu PROD — khong con go tay mot con so nao o day.
 _PM = dict(E.CFG); _PM.update(_PROD)
 CFG_LIVE = dict({k: _PM[k] for k in ('base_range', 'use_ordimb', 'ordimb_min', 'score_floor',
-                                       'vol_floor', 'gtgd_min', 'volat_min', 'dk5_lo', 'dk5_hi')},
+                                       'vol_floor', 'gtgd_min', 'volat_min', 'dk5_lo', 'dk5_hi',
+                                       'h1_trend', 'h1_ma', 'h1_win', 'h1_mode') if k in _PM},
                 **_CO)
 
 
@@ -116,6 +117,7 @@ def build(cfg=None):
     p = max(i - 1, 0)         # dòng hôm qua — dùng cho mọi trung bình, để dữ liệu
                               # dở dang của hôm nay không làm loãng TB20
     AC = d['AdjClose']; MC = E.mc_hieu_luc(d); TV = d['TotalValue']; V = d['Volume']   # R45
+    _XH = E.xu_huong(d, I, C)      # R53 H1
     PX = d['PriceClose']; B = d['PriceBasic']; PH = d['PriceHigh']; PLo = d['PriceLow']
     base_rng = (I['base_hi'] - I['base_lo']) / np.where(I['base_lo'] > 0, I['base_lo'], np.nan)
     R = build_regime(d, I, C)
@@ -183,6 +185,8 @@ def build(cfg=None):
             'Nền 30 phiên ≤ %d%%' % int(C['base_range'] * 100): br <= C['base_range'],
             'Biến động TB20 ≥ 1,5%': volat >= C['volat_min'],
         }
+        if C.get('h1_trend'):          # R53 H1: cau truc xu huong phien hom qua (engine2.xu_huong, hang p)
+            static['Xu hướng phiên trước (trên MA50 hoặc đáy cao dần)'] = bool(_XH[p, j])
         live_now = {
             'Biên độ tăng giá ≥ %.1f%%' % (thr * 100): pct >= thr,
             'Volume ≥ 2× TB20': volr >= C['vol_floor'],

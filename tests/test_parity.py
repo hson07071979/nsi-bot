@@ -72,6 +72,8 @@ class Ctx:
         sc, pts = (canslim_score(f, I['rs'][t, j], I['mom3'][t, j], nh, float(I['volr'][t, j]),
                                  float(I['tvma20'][t, j])) if f else (None, {}))
         ok['score'] = sc is not None and not (sc < C['score_floor'])
+        # H1 (R53): engine2.screen doc cau truc xu huong cua phien t-1
+        ok['trend'] = bool(t > 0 and E.xu_huong(d, I, C)[t - 1, j])
         x = np.where(np.isnan(I['tvma20'][t]), -1.0, I['tvma20'][t]); m = min(int(C['top_n']), int((x > 0).sum()))
         v = dict(tvma20=float(I['tvma20'][t, j]), topn_cut=float(np.partition(x, -m)[-m]), pct=float(I['pct'][t, j]),
                  volr=float(I['volr'][t, j]), tv=float(TV[t, j]), volat=float(I['volat20'][t, j]),

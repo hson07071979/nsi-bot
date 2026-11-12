@@ -1,0 +1,366 @@
+{
+ "boot": {
+  "p_h1_hon": 0.84,
+  "vuot_nam_tb_pct": 0.75,
+  "ci90_pct_nam": [
+   -0.47,
+   2.03
+  ],
+  "so_thang": 95
+ },
+ "bi_chan": {
+  "n": 36,
+  "win": 0.361,
+  "tb": -0.59,
+  "lai_tr": -119
+ },
+ "lenh_moi": {
+  "n": 11,
+  "win": 0.273,
+  "tb": 4.52,
+  "lai_tr": 106
+ },
+ "bi_chan_chi_tiet": [
+  {
+   "ma": "SHB",
+   "vao": "2019-12-16",
+   "lai": -3.51,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "DHC",
+   "vao": "2020-07-02",
+   "lai": -6.71,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "DHC",
+   "vao": "2020-07-08",
+   "lai": 4.46,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥12% → sàn +6%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "DCM",
+   "vao": "2021-05-14",
+   "lai": -6.04,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "AAA",
+   "vao": "2021-06-03",
+   "lai": -5.3,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "SHB",
+   "vao": "2022-07-13",
+   "lai": -1.76,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "SSB",
+   "vao": "2022-10-12",
+   "lai": -0.9,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "VHM",
+   "vao": "2022-11-28",
+   "lai": 6.15,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "BSR",
+   "vao": "2023-04-03",
+   "lai": -2.22,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "PLX",
+   "vao": "2023-11-29",
+   "lai": -1.23,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "CTG",
+   "vao": "2024-04-12",
+   "lai": -9.28,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "HAH",
+   "vao": "2024-05-06",
+   "lai": 0.66,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "VCG",
+   "vao": "2024-08-08",
+   "lai": 1.0,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥8% → sàn +2%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "HCM",
+   "vao": "2024-08-16",
+   "lai": 0.7,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "CSV",
+   "vao": "2024-10-29",
+   "lai": -4.23,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "MBS",
+   "vao": "2024-12-05",
+   "lai": -1.73,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "CSV",
+   "vao": "2024-12-06",
+   "lai": 2.25,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "LPB",
+   "vao": "2025-04-04",
+   "lai": 1.87,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "MBB",
+   "vao": "2025-04-11",
+   "lai": -2.53,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "GMD",
+   "vao": "2025-04-29",
+   "lai": -1.34,
+   "ly_do": "Van thời gian T+4",
+   "cua": "V"
+  },
+  {
+   "ma": "HAH",
+   "vao": "2025-10-23",
+   "lai": 5.05,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥15% → sàn +8%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "PVD",
+   "vao": "2025-10-31",
+   "lai": 18.23,
+   "ly_do": "Trailing MA10 (lãi lớn)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "DGC",
+   "vao": "2025-11-13",
+   "lai": -1.59,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "MSB",
+   "vao": "2025-11-27",
+   "lai": -3.07,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "CTG",
+   "vao": "2025-12-03",
+   "lai": -2.5,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "TCH",
+   "vao": "2025-12-16",
+   "lai": -1.45,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "HAH",
+   "vao": "2026-01-20",
+   "lai": -6.55,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "DXG",
+   "vao": "2026-02-11",
+   "lai": -4.21,
+   "ly_do": "Van thời gian T+4",
+   "cua": "chinh"
+  },
+  {
+   "ma": "MCH",
+   "vao": "2026-03-16",
+   "lai": 7.33,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "GAS",
+   "vao": "2026-05-13",
+   "lai": 5.32,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥12% → sàn +6%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "PLX",
+   "vao": "2026-05-15",
+   "lai": 3.49,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "VSC",
+   "vao": "2026-06-17",
+   "lai": -5.56,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "VCG",
+   "vao": "2026-06-29",
+   "lai": 0.55,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)",
+   "cua": "chinh"
+  },
+  {
+   "ma": "BVH",
+   "vao": "2026-08-03",
+   "lai": -2.57,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "BVH",
+   "vao": "2026-08-07",
+   "lai": -0.55,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  },
+  {
+   "ma": "ORS",
+   "vao": "2026-08-21",
+   "lai": -3.48,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò",
+   "cua": "chinh"
+  }
+ ],
+ "lenh_moi_chi_tiet": [
+  {
+   "ma": "SHB",
+   "vao": "2021-05-14",
+   "lai": 2.39,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò"
+  },
+  {
+   "ma": "PVT",
+   "vao": "2021-06-04",
+   "lai": -0.9,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò"
+  },
+  {
+   "ma": "CTS",
+   "vao": "2024-04-12",
+   "lai": -7.9,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò"
+  },
+  {
+   "ma": "NTP",
+   "vao": "2024-08-16",
+   "lai": -1.24,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)"
+  },
+  {
+   "ma": "NHA",
+   "vao": "2024-12-05",
+   "lai": -2.05,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò"
+  },
+  {
+   "ma": "GEE",
+   "vao": "2025-04-11",
+   "lai": 71.02,
+   "ly_do": "Trailing MA10 (lãi lớn)"
+  },
+  {
+   "ma": "PVD",
+   "vao": "2025-11-05",
+   "lai": 0.42,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥8% → sàn +2%)"
+  },
+  {
+   "ma": "GMD",
+   "vao": "2026-02-03",
+   "lai": -2.31,
+   "ly_do": "Cond9 không xác nhận — bán lệnh thăm dò"
+  },
+  {
+   "ma": "MCH",
+   "vao": "2026-03-17",
+   "lai": -3.63,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)"
+  },
+  {
+   "ma": "FTS",
+   "vao": "2026-06-17",
+   "lai": -2.42,
+   "ly_do": "Momentum: không chạy (T+3 chưa lên 1%)"
+  },
+  {
+   "ma": "PC1",
+   "vao": "2026-06-18",
+   "lai": -3.68,
+   "ly_do": "Khoá lãi S1 (đỉnh ≥8% → sàn +2%)"
+  }
+ ],
+ "lenh_that": [
+  {
+   "ma": "PLX",
+   "ngay": "2026-01-06",
+   "xu_huong_phien_truoc": true,
+   "gia_tren_ma50": true,
+   "trong_prod": [
+    29.62
+   ]
+  },
+  {
+   "ma": "VCG",
+   "ngay": "2026-06-29",
+   "xu_huong_phien_truoc": false,
+   "gia_tren_ma50": false,
+   "trong_prod": [
+    0.55
+   ]
+  }
+ ],
+ "ty_le_ma_qua_h1_trong_top": 0.41
+}

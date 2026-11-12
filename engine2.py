@@ -214,6 +214,36 @@ def v_theo_doi(d, I, C, base_rng, TOPN, tls, sect, day_next=None):
     out.sort(key=lambda x:(x['can_pct'], x['sym']))
     return out
 
+# ---------------------------------------------------------------------------
+# H1 — CAU TRUC XU HUONG O CUA CHINH (R53, 12/11/2026). Mac dinh TAT: khong co khoa 'h1_trend' trong CFG
+# -> prod_config_hash khong doi khi tat. Bat: cua chinh chi mua ma ma PHIEN TRUOC (t-1) thoa
+#   gia dong cua (dieu chinh) > MA50   HOAC   day 20 phien gan nhat > day 20 phien lien truoc (day cao dan).
+# MOT dinh nghia: engine2.screen (dong cua, doc hang i-1), spec_export.sp_ma (ghi sp['xu_huong'] = hang i
+# cho phien i+1) -> signal_spec.evaluate / chot_du (live + chot 14:25 cua engine). Cua V, lenh Hard: KHONG ap.
+# Nut nghien cuu (mac dinh = PROD): h1_ma (50), h1_win (20), h1_mode ('or' | 'and' | 'ma' | 'hl').
+# ---------------------------------------------------------------------------
+H1_DEFAULTS = dict(h1_ma=50, h1_win=20, h1_mode='or')
+
+def xu_huong(d, I, C):
+    """-> mang bool [N,K]: hang t = cau truc xu huong DAT, chi dung du lieu toi het phien t. NaN -> False."""
+    from fa_ind import rmin, shift, sma
+    P = {k: (C.get(k) if C.get(k) is not None else v) for k, v in H1_DEFAULTS.items()}
+    key = ('_xh', int(P['h1_ma']), int(P['h1_win']), str(P['h1_mode']))
+    c = _CACHE.get(key)
+    if c is not None and c[0] is d['AdjClose'] and c[1] is I.get('ma50'): return c[2]   # giu tham chieu -> khong lan mang
+    AC = d['AdjClose']; AL = d['AdjLow']
+    ma = I['ma%d' % int(P['h1_ma'])] if ('ma%d' % int(P['h1_ma'])) in I else sma(AC, int(P['h1_ma']))
+    w = int(P['h1_win'])
+    lo = rmin(AL, w); lo_p = shift(lo, w)
+    with np.errstate(invalid='ignore'):
+        a = AC > ma
+        b = lo > lo_p
+    m = P['h1_mode']
+    x = (a | b) if m == 'or' else (a & b) if m == 'and' else a if m == 'ma' else b
+    x = np.asarray(x, dtype=bool)
+    _CACHE[key] = (d['AdjClose'], I.get('ma50'), x)
+    return x
+
 def mc_gan_nhat(d):
     """Von hoa > 0 gan nhat tinh TOI HET phien i (MarketCap trong / 0 -> so truoc do). Cache theo mang."""
     MC=d['MarketCap']
@@ -318,9 +348,13 @@ def screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day, held=(),
                   & (I['volat20'][i]>=C['volat_min'])
                   & base_ok[i])[0]
     rows=[]
+    _XH = xu_huong(d, I, C) if C.get('h1_trend') else None
     for j in cand:
         sym=str(S[j])
         if sym in held: continue
+        if _XH is not None and not (i > 0 and _XH[i-1, j]):     # H1 (R53): cau truc xu huong phien truoc
+            if blocked is not None: blocked['xu_huong'] = blocked.get('xu_huong', 0) + 1
+            continue
         if C['use_cond8'] and AC[i,j] < (AH[i,j]+AL_[i,j])/2: continue
         if C['use_cond6'] and I['volr'][i,j]>C['vol_ceil']: continue
         _OI = _oi_arr(d, I, C)

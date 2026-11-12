@@ -25,6 +25,7 @@ function pageSystem(root){
    ['7','Biến động TB20',`≥ ${cpSo(cpV('volat_min',0.015)*100)}%/ngày — loại các mã "chết"`,'A',true],
    ['8','Đóng cửa nửa trên nến','close ≥ (high+low)/2 — tránh bẫy UTAD','C',cpBat('use_cond8',true)],
    ['9','Ngưỡng dòng tiền',`cỡ lệnh mua ÷ cỡ lệnh bán ≥ <b>${cpDTvi()}</b> — nhân tố mạnh nhất tìm được. Sở chỉ công bố số lệnh SAU giờ đóng cửa, nên ĐK9 là bước XÁC NHẬN buổi tối cho lệnh đã mua dò lúc ATC (không đạt → bán ATC T+${cpV('sell_from',2)})`,'A',cpBat('use_ordimb',true)],
+   ['10','Xu hướng phiên trước','Phiên trước: giá đóng cửa trên đường trung bình 50 phiên <b>hoặc</b> đáy 20 phiên gần nhất cao hơn đáy 20 phiên trước đó — không mua mã vừa dưới MA50 vừa đang tạo đáy thấp dần (thêm 12/11/2026). Không áp cho cửa V','A',cpBat('h1_trend',false)],
   ];
   // THỨ TỰ DƯỚI ĐÂY LÀ THỨ TỰ ƯU TIÊN THẬT trong bộ máy — luật nào đứng trước
   // thì nổ trước, không phải xếp cho đẹp. Chép sai thứ tự là hiểu sai vì sao
