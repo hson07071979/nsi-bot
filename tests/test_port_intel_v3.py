@@ -253,9 +253,98 @@ def test_r52_phuong_an_chi_de_so_sanh():
     b = _bundle(14, ready=('M00', 'M01'))
     kq = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
     pa = kq['phuong_an_xep_hang']
-    assert pa['A']['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa['A']['dang_dung']
-    assert not pa['B']['dang_dung'] and not pa['C']['dang_dung']
+    k0 = IN.CONG_THUC_UU_TIEN
+    assert pa[k0]['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa[k0]['dang_dung']
+    assert sum(1 for k in 'ABC' if pa[k]['dang_dung']) == 1
     for k in ('A', 'B', 'C'):
         assert len(pa[k]['watchlist']) <= IN.TOI_DA_WATCHLIST
-        assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa['A']['watchlist'])
+        assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa[IN.CONG_THUC_UU_TIEN]['watchlist'])
     assert kq['r52']['ket_luan'] == 'TRƯỢT' and 'R52 TRƯỢT' in kq['watchlist'][0]['chat_luong']['trang_thai']
+
+
+def test_cong_thuc_b_tam_dung_va_quay_ve_a():
+    """12/11: tạm dùng B — điểm chất lượng KHÔNG ảnh hưởng xếp hạng; đổi công tắc về 'A' phải ra đúng công thức cũ."""
+    b = _bundle(14, ready=('M00', 'M01'))
+    kq = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    assert IN.CONG_THUC_UU_TIEN == 'B' and kq['luat']['cong_thuc_uu_tien'] == 'B'
+    for r in kq['watchlist']:
+        p0 = sum(1 for i in r['issues'] if i['muc'] == 'P0')
+        assert r['uu_tien'] == round((r['diem_pitch'] or 0) - 10 * p0, 1)
+        assert r['uu_tien_a'] == round(0.6 * r['chat_luong']['tong'] + 0.4 * (r['diem_pitch'] or 0) - 10 * p0, 1)
+        assert any('chỉ mô tả' in w for w in r['WHY_IN'] if w.startswith('chất lượng'))
+    cu = IN.CONG_THUC_UU_TIEN
+    try:
+        IN.CONG_THUC_UU_TIEN = 'A'
+        ka = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+        assert all(r['uu_tien'] == r['uu_tien_a'] for r in ka['watchlist'])
+        assert [r['ma'] for r in ka['watchlist']] == kq['phuong_an_xep_hang']['A']['watchlist']
+    finally:
+        IN.CONG_THUC_UU_TIEN = cu
+
+
+# ---------------------------------------------------------------- 12/11 17h30: audit trước merge công thức B
+def test_so_intel_tach_cong_thuc_A_B_cung_ngay_cung_ma_khong_ghi_de():
+    """Cùng asof, cùng mã: A ghi trước, B ghi sau → hai dòng riêng; dòng A cũ (không có trường công thức) giữ nguyên."""
+    st = Path(tempfile.mkdtemp())
+    cu = [dict(id='2026-11-11|M00|' + IN.MO_HINH, ngay='2026-11-11', ma='M00', mo_hinh=IN.MO_HINH, uu_tien=70.0)]   # dòng cũ, không có công thức
+    (st / 'so_intel.json').write_text(json.dumps(cu))
+    b = _bundle(5, ready=('M01',))
+    goc = IN.CONG_THUC_UU_TIEN
+    try:
+        IN.CONG_THUC_UU_TIEN = 'A'
+        IN.ghi_so(st, IN.chay(b, _D(5), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS), {})
+        IN.CONG_THUC_UU_TIEN = 'B'
+        IN.ghi_so(st, IN.chay(b, _D(5), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS), {})
+        IN.ghi_so(st, IN.chay(b, _D(5), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS), {})        # chạy lại: không thêm
+    finally:
+        IN.CONG_THUC_UU_TIEN = goc
+    so = json.loads((st / 'so_intel.json').read_text())
+    m00 = [r for r in so if r['ma'] == 'M00']
+    assert m00[0] == cu[0]                                                   # dòng cũ không bị sửa, không bị ghi đè
+    assert sorted(IN.cong_thuc_cua_dong(r) for r in m00) == ['A', 'B']        # A (dòng cũ) + B — không trùng A
+    assert len({r['id'] for r in so}) == len(so) and sum(1 for r in so if IN.cong_thuc_cua_dong(r) == 'B') == 5
+    lc = LC.chay(st, None, None, [dict(r, vuot_20=1.0) for r in so])['live']['intel']
+    assert {x['cong_thuc_uu_tien'] for x in lc} == {'A', 'B'}                 # learning curve không gộp A và B
+    assert [x['mau'] for x in lc if x['cong_thuc_uu_tien'] == 'B' and x['ky'] == 20] == [5]
+
+
+def _bundle_bien(ready_ma):
+    """12 mã theo_doi (không giữ chỗ); điểm pitch giảm dần theo thứ tự → vị trí 10/11 xác định."""
+    the = [_luan(f'M{i:02d}', tt='theo_doi', tong=90 - i) for i in range(12)]
+    b = _bundle(12, ready=ready_ma)
+    b['luan_diem'] = the
+    return b
+
+
+def test_ready_ma_du_dieu_kien_bi_day_ra_vi_tri_11_duoc_bao():
+    """Mã đủ mọi điều kiện READY nằm ở vị trí 11 → không READY (READY ⊆ WATCHLIST) nhưng PHẢI được báo, không biến mất lặng lẽ."""
+    kq = IN.chay(_bundle_bien(('M09', 'M10')), _D(12), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    wl = [r['ma'] for r in kq['watchlist']]
+    assert wl[-1] == 'M09' and 'M10' not in wl
+    assert kq['ready'] == ['M09']
+    assert [x['ma'] for x in kq['du_dieu_kien_ready_ngoai_watchlist']] == ['M10']
+    assert kq['phuong_an_xep_hang'][IN.CONG_THUC_UU_TIEN]['du_dk_ready_trong_wl'] == ['M09']
+
+
+def test_dong_hang_tai_vi_tri_10_khong_duoc_ready_nho_A_Z():
+    """M09 và M10 cùng điểm ở ranh giới top 10: M09 vào chỉ nhờ A–Z → không READY, cả hai được ghi đồng hạng."""
+    b = _bundle_bien(('M09', 'M10'))
+    b['luan_diem'][10] = _luan('M10', tt='theo_doi', tong=81)                 # = điểm M09 (90 − 9)
+    kq = IN.chay(b, _D(12), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    r = {x['ma']: x for x in kq['watchlist']}
+    assert r['M09']['dong_hang_voi'] == ['M10'] and r['M09']['vao_nho_hoa_diem']
+    assert 'M09' not in kq['ready'] and any('A–Z' in w for w in r['M09']['WHY_NOT_READY'])
+    ng = {x['ma']: x for x in kq['ngoai_watchlist']}
+    assert ng['M10']['ra_do_hoa_diem'] and 'A–Z' in ng['M10']['ly_do']
+    assert [x['ma'] for x in kq['du_dieu_kien_ready_ngoai_watchlist']] == ['M10']
+    for x in kq['watchlist']:                                                  # mã không hòa ở ranh giới thì không bị ảnh hưởng
+        if x['ma'] != 'M09':
+            assert not x['vao_nho_hoa_diem']
+
+
+def test_dong_hang_ben_trong_top10_chi_ghi_nhan_khong_chan():
+    b = _bundle_bien(('M01',))
+    b['luan_diem'][2] = _luan('M02', tt='theo_doi', tong=89)                  # = M01
+    kq = IN.chay(b, _D(12), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    r = {x['ma']: x for x in kq['watchlist']}
+    assert r['M01']['dong_hang_voi'] == ['M02'] and not r['M01']['vao_nho_hoa_diem'] and kq['ready'] == ['M01']

@@ -57,7 +57,7 @@ table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px
 <select id="fNhom" aria-label="Lọc nhóm ngành"><option value="">Mọi nhóm ngành</option></select>
 <select id="fSt" aria-label="Lọc trạng thái luận điểm"><option value="">Mọi trạng thái luận điểm</option></select>
 <select id="fRisk" aria-label="Lọc rủi ro"><option value="">Mọi mức issue</option><option value="P0">Có P0</option><option value="P1">Có P1, không P0</option><option value="none">Không issue P0/P1</option></select>
-<select id="sort" aria-label="Sắp xếp"><option value="thu_tu">Thứ tự ưu tiên</option><option value="chat_luong">Chất lượng DN</option><option value="np4">LN 4 quý</option><option value="roe">ROE</option></select>
+<select id="sort" aria-label="Sắp xếp"><option value="thu_tu">Thứ tự ưu tiên</option><option value="chat_luong">Điểm mô tả DN (không dùng xếp hạng)</option><option value="np4">LN 4 quý</option><option value="roe">ROE</option></select>
 <button class="btn" id="cmpBtn" title="Chọn 2 thẻ rồi bấm">So sánh 2 mã</button><span class="mut" id="cmpN"></span></div>
 <div id="wl" class="grid"></div>
 <div id="cmp"></div>
@@ -92,7 +92,7 @@ async function boot(){
   W=D.intel.watchlist||[];render()}
 function render(){
   const I=D.intel,L=D.learning||{};
-  $('#meta').innerHTML='Dữ liệu PROD asof <b>'+esc(I.asof)+'</b> · chạy '+esc(String(I.chay_luc||'').replace('T',' '))+' · đèn thị trường <b>'+esc(D.den||'—')+'</b> · BCTC mới nhất '+esc(I.quy_moi||'—')+' · mô hình '+esc(I.mo_hinh);
+  $('#meta').innerHTML='Dữ liệu PROD asof <b>'+esc(I.asof)+'</b> · chạy '+esc(String(I.chay_luc||'').replace('T',' '))+' · đèn thị trường <b>'+esc(D.den||'—')+'</b> · BCTC mới nhất '+esc(I.quy_moi||'—')+' · mô hình '+esc(I.mo_hinh)+(I.phien_ban_xep_hang?' · xếp hạng <b>'+esc(I.phien_ban_xep_hang)+'</b>':'');
   $('#banner').innerHTML=I.du_lieu.ok?'<div class="banner ok">Dữ liệu đủ tin cậy (asof cách '+n(I.du_lieu.tre_ngay,0)+' ngày)</div>':'<div class="banner bad">Dữ liệu chưa đủ tin cậy → READY bị khóa: '+I.du_lieu.ly_do.map(esc).join(' · ')+'</div>';
   const f=I.pheu;
   $('#funnel').innerHTML=[['Universe',f.universe,'mã trong vũ trụ bot (inuni)'],['Candidate',f.candidate,'mã có luận điểm đang chạy'],['Qua lọc pool',f.qua_loc_pool,'nền thấp/nền chặt tuần này'],['Watchlist',f.watchlist,'tối đa 10'],['Ready',f.ready,'tập con, có thể 0']].map((x,i)=>'<div class="'+(i>=3?'hl':'')+'"><span>'+x[0]+'</span><b>'+n(x[1],0)+'</b><span>'+x[2]+'</span></div>').join('');
@@ -119,10 +119,10 @@ function loc(){const t=$('#q').value.trim().toUpperCase(),a=$('#fNhom').value,b=
 function the(r){const p0=r.issues.filter(i=>i.muc==='P0').length,p1=r.issues.filter(i=>i.muc==='P1').length,rv=RV[r.review.trang_thai]||[r.review.trang_thai,''];
   const c=r.co_ban;
   return '<div class="wcard'+(sel.includes(r.ma)?' sel':'')+'" tabindex="0" role="button" data-m="'+r.ma+'" aria-label="Mở bằng chứng '+r.ma+'">'
-  +'<div class="wh"><div><span class="rank">'+r.thu_tu+'</span><b>'+r.ma+'</b> <span class="mut">'+esc(r.nganh||'')+'</span></div><div>'+(r.ready?'<span class="pill ok">READY</span>':'<span class="pill">Chưa ready</span>')+'</div></div>'
-  +'<div><span class="pill '+rv[1]+'">'+rv[0]+'</span> <span class="pill">'+esc(TT[r.trang_thai_luan]||r.trang_thai_luan)+'</span> <span class="pill">Bằng chứng '+r.evidence_level+'</span> '+(p0?'<span class="pill p0">'+p0+' P0</span> ':'')+(p1?'<span class="pill p1">'+p1+' P1</span>':'')+'</div>'
+  +'<div class="wh"><div><span class="rank" title="'+((r.dong_hang_voi||[]).length?'Đồng hạng (cùng điểm ưu tiên '+r.uu_tien+') với '+esc(r.dong_hang_voi.join(', '))+' — thứ tự A–Z không phải lợi thế':'Điểm ưu tiên '+r.uu_tien)+'">'+r.thu_tu+((r.dong_hang_voi||[]).length?'=':'')+'</span><b>'+r.ma+'</b> <span class="mut">'+esc(r.nganh||'')+'</span></div><div>'+(r.ready?'<span class="pill ok">READY</span>':'<span class="pill">Chưa ready</span>')+'</div></div>'
+  +'<div><span class="pill '+rv[1]+'">'+rv[0]+'</span> <span class="pill">'+esc(TT[r.trang_thai_luan]||r.trang_thai_luan)+'</span> <span class="pill">Bằng chứng '+r.evidence_level+'</span> '+(p0?'<span class="pill p0">'+p0+' P0</span> ':'')+(p1?'<span class="pill p1">'+p1+' P1</span>':'')+((r.dong_hang_voi||[]).length?' <span class="pill'+(r.vao_nho_hoa_diem?' p1':'')+'">Đồng hạng với '+esc(r.dong_hang_voi.slice(0,3).join(', '))+(r.vao_nho_hoa_diem?' — vào top 10 chỉ nhờ A–Z':'')+'</span>':'')+'</div>'
   +'<div class="ink2" style="font-size:13.5px">'+esc((r.thesis_1_cau||'(chưa có pitch)').slice(0,200))+'</div>'
-  +'<div><div class="mut">Chất lượng DN '+r.chat_luong.tong+'/100 · '+esc(c.loai_tang_truong.nhan)+' <span title="Chưa kiểm ngoài mẫu">(thử nghiệm)</span></div><div class="meter"><i style="width:'+r.chat_luong.tong+'%"></i></div></div>'
+  +'<div class="mut" style="font-size:12.5px">'+esc(c.loai_tang_truong.nhan)+' · điểm mô tả DN '+r.chat_luong.tong+'/100 — <span title="R52: kiểm định ngoài mẫu trượt cổng (t 0,84)">R52 chưa đạt kiểm định, không dùng để xếp hạng</span></div>'
   +'<div class="mut">LN 4 quý '+pc(c.np4_yoy)+' · DT '+pc(c.rev4_yoy)+' · ROE '+n(c.roe)+'%'+(c.cfo_tren_ln!=null?' · tiền KD/LN '+n(c.cfo_tren_ln,2):'')+' · P/E '+n(c.pe)+' ('+n(c.pe_rel,2)+'× TV)</div>'
   +'<div style="font-size:13px"><b>Vì sao chưa ready:</b> '+(r.WHY_NOT_READY.length?esc(r.WHY_NOT_READY[0]).slice(0,170)+(r.WHY_NOT_READY.length>1?' <span class="mut">(+'+(r.WHY_NOT_READY.length-1)+')</span>':''):'—')+'</div>'
   +'<div class="mut">Mốc tới: '+esc(r.NEXT_CHECKPOINT)+'</div>'
@@ -138,12 +138,13 @@ function pick(m){sel=sel.includes(m)?sel.filter(x=>x!==m):[...sel,m].slice(-2);v
 $('#cmpBtn').onclick=()=>{if(sel.length<2){$('#cmp').innerHTML='<div class="card mut" style="margin-top:10px">Chọn 2 thẻ bằng nút "Chọn so sánh" trước.</div>';return}
   const [a,b]=sel.map(m=>W.find(r=>r.ma===m));const row=(t,f)=>'<tr><th>'+t+'</th><td>'+f(a)+'</td><td>'+f(b)+'</td></tr>';
   $('#cmp').innerHTML='<div class="card scroll" style="margin-top:12px"><h3>So sánh '+a.ma+' · '+b.ma+'</h3><table><tr><th></th><th>'+a.ma+'</th><th>'+b.ma+'</th></tr>'
-  +row('Nhóm ngành',r=>NH[r.nhom])+row('Thứ tự / ưu tiên',r=>r.thu_tu+' · '+r.uu_tien)+row('Chất lượng DN (thử nghiệm)',r=>r.chat_luong.tong)+row('Loại tăng trưởng',r=>esc(r.co_ban.loai_tang_truong.nhan))
+  +row('Nhóm ngành',r=>NH[r.nhom])+row('Thứ tự / ưu tiên',r=>r.thu_tu+' · '+r.uu_tien)+row('Chất lượng DN (chỉ mô tả — trượt R52)',r=>r.chat_luong.tong)+row('Loại tăng trưởng',r=>esc(r.co_ban.loai_tang_truong.nhan))
   +row('LN 4 quý',r=>pc(r.co_ban.np4_yoy))+row('Doanh thu 4 quý',r=>pc(r.co_ban.rev4_yoy))+row('ROE',r=>n(r.co_ban.roe)+'%')+row('Tiền KD / LN',r=>n(r.co_ban.cfo_tren_ln,2))
   +row('P/E · so trung vị',r=>n(r.co_ban.pe)+' · '+n(r.co_ban.pe_rel,2)+'×')+row('P/B · so trung vị',r=>n(r.co_ban.pb)+' · '+n(r.co_ban.pb_rel,2)+'×')+row('Trạng thái luận điểm',r=>(RV[r.review.trang_thai]||[r.review.trang_thai])[0])
   +row('Bằng chứng',r=>r.evidence_level)+row('Issue',r=>r.issues.map(i=>i.muc+' '+i.id).join(', ')||'—')+row('Chỉ tiêu ngành còn thiếu nguồn',r=>esc(r.chi_tieu_nganh.thieu.join(', ')))+'</table></div>'}
-function veReady(){const I=D.intel;const R=W.filter(r=>r.ready);
-  $('#ready').innerHTML=R.length?'<ul>'+R.map(r=>'<li><b>'+r.ma+'</b> — đạt mọi cổng. Gợi ý theo luật hiện hành: '+esc(((r.danh_sach_cu||{}).vi_sao)||'đợt 1 theo danh_sach')+'</li>').join('')+'</ul>'
+function veReady(){const I=D.intel;const R=W.filter(r=>r.ready),N=I.du_dieu_kien_ready_ngoai_watchlist||[];
+  const ngoai=N.length?'<div class="pill p1" style="margin-top:8px">Cảnh báo: '+N.length+' mã đủ mọi điều kiện READY nhưng nằm ngoài top 10 theo công thức hiện tại</div><ul>'+N.map(x=>'<li><b>'+x.ma+'</b> — ưu tiên '+x.uu_tien+' (công thức cũ '+x.uu_tien_a+')'+(x.dong_hang_voi.length?' · đồng hạng với '+esc(x.dong_hang_voi.join(', ')):'')+'</li>').join('')+'</ul>':'';
+  $('#ready').innerHTML=ngoai+R.length?'<ul>'+R.map(r=>'<li><b>'+r.ma+'</b> — đạt mọi cổng. Gợi ý theo luật hiện hành: '+esc(((r.danh_sach_cu||{}).vi_sao)||'đợt 1 theo danh_sach')+'</li>').join('')+'</ul>'
   :'<div><b style="font-size:20px">0 mã READY</b> — hợp lệ. Không ép đủ số.</div><div class="mut">Cổng READY: '+esc(I.luat.ready)+'</div><ul>'+W.slice(0,10).map(r=>'<li><b>'+r.ma+'</b>: '+esc(r.WHY_NOT_READY.join(' · ')).slice(0,260)+'</li>').join('')+'</ul>'}
 function veLuat(){const l=D.intel.luat;$('#luat').innerHTML='Xếp hạng: '+esc(l.uu_tien)+'. Định giá "rẻ so với chính nó" chỉ là bối cảnh (chạy lùi của hệ cho IC âm). Phí khứ hồi trừ khi chấm: '+l.phi_khu_hoi_pct+'%.'}
 // ------------- biểu đồ

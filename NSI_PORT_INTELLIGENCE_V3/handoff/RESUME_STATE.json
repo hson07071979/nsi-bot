@@ -49,7 +49,7 @@
       "MWG": 14
     }
   },
-  "tests": "105/105 pytest + test_trang_port.mjs",
+  "tests": "110/110 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -73,20 +73,20 @@
     "P2-R2"
   ],
   "quyet_dinh_can_anh_son": [
-    "Công thức uu_tien sau R52: A giữ / B bỏ chất lượng (BID→VRE) / C rút gọn (chờ R52b)",
     "P0-R1 luật giải ngân nào là hiện hành",
     "P0-M1/M2 hạ cấp thang pool + bỏ điểm 'rẻ so với chính nó'",
     "P1-T3 bỏ ln_hoi khỏi xếp hạng",
     "P0-D1 danh_sach cũ có chặn khi thiếu cache không",
     "P1-L7 có chấm lại 3 sổ cũ bằng giá điều chỉnh không",
-    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)"
+    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)",
+    "Sau R52b: giữ B, về A, hay chuyển C"
   ],
   "blocker": [
     "proxy chặn API GitHub Actions → không có cache bctc/port-gia, không đọc được kết quả run",
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) ANH SƠN: Actions → 'Nghiên cứu (không đăng web)' → Run workflow → Branch claude/port-v3-r52 → script r52_intel_wf.py (R52b); gửi lại r52_intel_wf.json. Đồng thời quyết A/B/C cho uu_tien (có thể chờ R52b). 2) CLAUDE: đọc R52b → ghi LEARNING_EVALUATION §7.2; nếu anh duyệt B/C thì đổi uu_tien + test + chạy lại build so WL. 3) CLAUDE: BCTC hợp nhất Q3/26 gốc VCB, MWG, CTG → nâng B* lên VERIFIED (cần PDF hoặc trang IR). 4) Đối chiếu số Q3/26 cho 7 mã WL còn lại. 5) Tầm soát chuyên sâu chỉ mở khi ≥ 1 hồ sơ WL QA_PASS.",
+  "exact_next_step": "1) ANH SƠN: merge nhánh claude/port-v3-uu-tien-b; gửi r52_intel_wf.json của research #19 (R52b, chạy trên main). 2) CLAUDE: đọc R52b (phi_tai_chinh, tai_chinh_vs_phi, theo_nhom) → ghi LEARNING_EVALUATION §7.2 → đề xuất giữ B / về A / chuyển C. 3) Kiểm lượt 'Lọc port' đầu tiên trên main mới (cron 18h17 hoặc sau daily): thành công, bundle có intel, intel_loi null, KV có port/page/mission và port/page/hanh-trinh; mở /port/mission thật (cần anh đăng nhập trang quản trị). 4) BCTC Q3/26 gốc VCB/MWG/CTG → VERIFIED. 5) Đối chiếu 7 mã WL còn lại.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
   "handoff": "handoff/HANDOFF_2026-11-12_phien3.md",
   "da_sua_phien_2": [
@@ -96,7 +96,7 @@
     "P1-T4"
   ],
   "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
-  "repo_trang_thai": "PR #46 đã merge vào main @04b6216 (= 00eb282). Phiên 3 ở nhánh claude/port-v3-r52, chưa PR/merge.",
+  "repo_trang_thai": "PR #46, #47 đã merge (main @4040a9e). Công thức B + 4 sửa audit ở nhánh claude/port-v3-uu-tien-b, chưa merge.",
   "r52": {
     "ket_luan": "TRƯỢT",
     "ic_120p": 0.0511,
@@ -104,5 +104,6 @@
     "t": 0.84,
     "file": "evidence/r52_intel_wf.json",
     "git_sha": "00eb282"
-  }
+  },
+  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN"
 }

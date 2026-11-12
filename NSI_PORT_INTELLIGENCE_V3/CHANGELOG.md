@@ -59,3 +59,23 @@ Công thức `uu_tien` đang dùng, WATCHLIST/READY (đã kiểm trên dữ li�
 
 ### Kiểm thử
 105/105 pytest; `test_trang_port.mjs` đạt; build offline: intel_loi None, phễu 110 → 62 → 10 → 0.
+
+
+## 2026-11-12 17h — tạm dùng công thức B (nhánh `claude/port-v3-uu-tien-b` từ main @4040a9e = PR #47)
+Anh Sơn chọn. `port/intel.py`: `CONG_THUC_UU_TIEN = 'B'` (pitch − 10 × P0), giữ `uu_tien_a`; WHY_IN và trang Mission ghi chất lượng
+"chỉ mô tả — trượt R52". +1 test (106/106). Build offline: WL đổi 1 mã (BID → VRE), READY 0, idempotent; Playwright 0 lỗi.
+
+
+## 2026-11-12 17h30 — audit trước merge công thức B (cùng nhánh `claude/port-v3-uu-tien-b`)
+Anh Sơn yêu cầu 4 điểm; cả 4 đều đúng với mã @5a7b174 và đã sửa:
+1. **Sổ intel trộn A/B (P1):** khóa `ngày|mã|mô hình` không có công thức → nếu A đã ghi một ngày thì dòng B cùng ngày bị bỏ qua lặng lẽ.
+   Nay mỗi dòng ghi `cong_thuc_uu_tien` + `phien_ban_xep_hang`; khóa của A giữ nguyên (lịch sử cũ không đổi), công thức khác thêm hậu tố
+   `|uu_tien-B`. Dòng cũ không có trường = A. `learning_curve.live.intel` tách theo công thức. Test cùng ngày/cùng mã/khác công thức.
+2. **Mission gây hiểu nhầm (P1):** bỏ thanh điểm chất lượng; thẻ ghi "điểm mô tả DN x/100 — R52 chưa đạt kiểm định, không dùng để xếp
+   hạng"; ô sắp xếp đổi tên; đầu trang ghi phiên bản xếp hạng.
+3. **READY gián tiếp (P1):** điều kiện READY nay tính cho mọi ứng viên; mã đủ mọi điều kiện nhưng nằm ngoài top 10 được liệt kê
+   (`du_dieu_kien_ready_ngoai_watchlist`) và hiện cảnh báo trên trang. Test mã đủ điều kiện ở vị trí 11.
+4. **Hòa điểm A–Z (P2):** ghi `dong_hang_voi`, trang hiện "4=" và pill "Đồng hạng với …". Không thêm tiêu chí phụ. Mã vào top 10 CHỈ nhờ
+   A–Z (có mã đồng hạng bị đẩy ra) không được READY và mã bị đẩy ra được ghi rõ. 2 test (hòa ở ranh giới / hòa bên trong).
+110/110 pytest; build offline: dòng sổ A cài sẵn giữ nguyên, B ghi riêng, idempotent; WL như trước (IDC … VRE), READY 0, không hòa ở
+ranh giới; Playwright desktop/mobile 0 lỗi. Không đổi luật giải ngân, sim, PROD; rollback vẫn là đổi `CONG_THUC_UU_TIEN`.
