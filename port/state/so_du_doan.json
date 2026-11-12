@@ -3341,5 +3341,57 @@
    "br50": 0.428,
    "vni": 1743.07
   }
+ },
+ {
+  "id": "FPT-daily-2026-11-12",
+  "ngay": "2026-11-12",
+  "ma": "FPT",
+  "nguon": "daily",
+  "chieu": 1,
+  "gia0": 49.55,
+  "vni0": 1734.75,
+  "dac_trung": {
+   "gia": 49.55,
+   "pe": 9.29,
+   "pb": 2.24,
+   "pe_rel": 0.43,
+   "pb_rel": 0.39,
+   "roe": 26.0,
+   "ny": 11.8,
+   "ry": -20.1,
+   "rs": 9.6,
+   "diem": 30.5,
+   "diem_cb": 15,
+   "nganh": "Công nghệ Thông tin",
+   "den": "CAM",
+   "br50": 0.417,
+   "vni": 1734.75
+  }
+ },
+ {
+  "id": "MWG-daily-2026-11-12",
+  "ngay": "2026-11-12",
+  "ma": "MWG",
+  "nguon": "daily",
+  "chieu": -1,
+  "gia0": 73.0,
+  "vni0": 1734.75,
+  "dac_trung": {
+   "gia": 73.0,
+   "pe": 9.75,
+   "pb": 2.3,
+   "pe_rel": 0.43,
+   "pb_rel": 0.66,
+   "roe": 29.7,
+   "ny": 74.7,
+   "ry": 32.0,
+   "rs": 61.4,
+   "diem": 63.5,
+   "diem_cb": 50,
+   "nganh": "Bán lẻ",
+   "den": "CAM",
+   "br50": 0.417,
+   "vni": 1734.75
+  }
  }
 ]
