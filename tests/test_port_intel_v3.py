@@ -253,9 +253,30 @@ def test_r52_phuong_an_chi_de_so_sanh():
     b = _bundle(14, ready=('M00', 'M01'))
     kq = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
     pa = kq['phuong_an_xep_hang']
-    assert pa['A']['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa['A']['dang_dung']
-    assert not pa['B']['dang_dung'] and not pa['C']['dang_dung']
+    k0 = IN.CONG_THUC_UU_TIEN
+    assert pa[k0]['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa[k0]['dang_dung']
+    assert sum(1 for k in 'ABC' if pa[k]['dang_dung']) == 1
     for k in ('A', 'B', 'C'):
         assert len(pa[k]['watchlist']) <= IN.TOI_DA_WATCHLIST
-        assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa['A']['watchlist'])
+        assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa[IN.CONG_THUC_UU_TIEN]['watchlist'])
     assert kq['r52']['ket_luan'] == 'TRƯỢT' and 'R52 TRƯỢT' in kq['watchlist'][0]['chat_luong']['trang_thai']
+
+
+def test_cong_thuc_b_tam_dung_va_quay_ve_a():
+    """12/11: tạm dùng B — điểm chất lượng KHÔNG ảnh hưởng xếp hạng; đổi công tắc về 'A' phải ra đúng công thức cũ."""
+    b = _bundle(14, ready=('M00', 'M01'))
+    kq = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    assert IN.CONG_THUC_UU_TIEN == 'B' and kq['luat']['cong_thuc_uu_tien'] == 'B'
+    for r in kq['watchlist']:
+        p0 = sum(1 for i in r['issues'] if i['muc'] == 'P0')
+        assert r['uu_tien'] == round((r['diem_pitch'] or 0) - 10 * p0, 1)
+        assert r['uu_tien_a'] == round(0.6 * r['chat_luong']['tong'] + 0.4 * (r['diem_pitch'] or 0) - 10 * p0, 1)
+        assert any('chỉ mô tả' in w for w in r['WHY_IN'] if w.startswith('chất lượng'))
+    cu = IN.CONG_THUC_UU_TIEN
+    try:
+        IN.CONG_THUC_UU_TIEN = 'A'
+        ka = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+        assert all(r['uu_tien'] == r['uu_tien_a'] for r in ka['watchlist'])
+        assert [r['ma'] for r in ka['watchlist']] == kq['phuong_an_xep_hang']['A']['watchlist']
+    finally:
+        IN.CONG_THUC_UU_TIEN = cu

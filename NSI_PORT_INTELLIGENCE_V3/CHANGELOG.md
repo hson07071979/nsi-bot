@@ -59,3 +59,8 @@ Công thức `uu_tien` đang dùng, WATCHLIST/READY (đã kiểm trên dữ li�
 
 ### Kiểm thử
 105/105 pytest; `test_trang_port.mjs` đạt; build offline: intel_loi None, phễu 110 → 62 → 10 → 0.
+
+
+## 2026-11-12 17h — tạm dùng công thức B (nhánh `claude/port-v3-uu-tien-b` từ main @4040a9e = PR #47)
+Anh Sơn chọn. `port/intel.py`: `CONG_THUC_UU_TIEN = 'B'` (pitch − 10 × P0), giữ `uu_tien_a`; WHY_IN và trang Mission ghi chất lượng
+"chỉ mô tả — trượt R52". +1 test (106/106). Build offline: WL đổi 1 mã (BID → VRE), READY 0, idempotent; Playwright 0 lỗi.

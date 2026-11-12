@@ -138,7 +138,7 @@ function pick(m){sel=sel.includes(m)?sel.filter(x=>x!==m):[...sel,m].slice(-2);v
 $('#cmpBtn').onclick=()=>{if(sel.length<2){$('#cmp').innerHTML='<div class="card mut" style="margin-top:10px">Chọn 2 thẻ bằng nút "Chọn so sánh" trước.</div>';return}
   const [a,b]=sel.map(m=>W.find(r=>r.ma===m));const row=(t,f)=>'<tr><th>'+t+'</th><td>'+f(a)+'</td><td>'+f(b)+'</td></tr>';
   $('#cmp').innerHTML='<div class="card scroll" style="margin-top:12px"><h3>So sánh '+a.ma+' · '+b.ma+'</h3><table><tr><th></th><th>'+a.ma+'</th><th>'+b.ma+'</th></tr>'
-  +row('Nhóm ngành',r=>NH[r.nhom])+row('Thứ tự / ưu tiên',r=>r.thu_tu+' · '+r.uu_tien)+row('Chất lượng DN (thử nghiệm)',r=>r.chat_luong.tong)+row('Loại tăng trưởng',r=>esc(r.co_ban.loai_tang_truong.nhan))
+  +row('Nhóm ngành',r=>NH[r.nhom])+row('Thứ tự / ưu tiên',r=>r.thu_tu+' · '+r.uu_tien)+row('Chất lượng DN (chỉ mô tả — trượt R52)',r=>r.chat_luong.tong)+row('Loại tăng trưởng',r=>esc(r.co_ban.loai_tang_truong.nhan))
   +row('LN 4 quý',r=>pc(r.co_ban.np4_yoy))+row('Doanh thu 4 quý',r=>pc(r.co_ban.rev4_yoy))+row('ROE',r=>n(r.co_ban.roe)+'%')+row('Tiền KD / LN',r=>n(r.co_ban.cfo_tren_ln,2))
   +row('P/E · so trung vị',r=>n(r.co_ban.pe)+' · '+n(r.co_ban.pe_rel,2)+'×')+row('P/B · so trung vị',r=>n(r.co_ban.pb)+' · '+n(r.co_ban.pb_rel,2)+'×')+row('Trạng thái luận điểm',r=>(RV[r.review.trang_thai]||[r.review.trang_thai])[0])
   +row('Bằng chứng',r=>r.evidence_level)+row('Issue',r=>r.issues.map(i=>i.muc+' '+i.id).join(', ')||'—')+row('Chỉ tiêu ngành còn thiếu nguồn',r=>esc(r.chi_tieu_nganh.thieu.join(', ')))+'</table></div>'}

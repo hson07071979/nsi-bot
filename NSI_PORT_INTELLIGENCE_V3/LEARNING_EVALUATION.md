@@ -150,6 +150,13 @@ bỏ phương án C, chỉ còn A (giữ, ghi rõ chỉ mô tả) hoặc B (bỏ
 - C (rút gọn): cùng 10 mã như A, chỉ đổi thứ tự.
 Lý do khác biệt nhỏ: 9/10 ô là luận điểm `trong_port/nghien_cuu` giữ chỗ trước — điểm ưu tiên chỉ quyết định ô thứ 10 và thứ tự.
 
+### 7.4 Quyết định 12/11/2026 17h — TẠM DÙNG B
+Anh Sơn chọn tạm không dùng điểm chất lượng (đã trượt R52) để xếp hạng, trong lúc chờ R52b. `intel.CONG_THUC_UU_TIEN = 'B'`:
+ưu tiên = pitch 70/30 − 10 × số P0; điểm chất lượng vẫn hiện nhưng ghi "chỉ mô tả". Quay về: đổi `'B'` → `'A'`.
+Mỗi mã giữ cả `uu_tien_a` để so. Dữ liệu 11/11: WATCHLIST = IDC, MWG, FPT, CTG, VCB, VNM, HPG, HHV, MBB, VRE (BID ra, VRE vào);
+READY vẫn 0. Lưu ý: điểm pitch hay trùng (CTG = VCB 59, HHV = MBB 53) → hòa điểm xếp theo mã A–Z.
+Không ảnh hưởng luật giải ngân, READY (vẫn đòi nằm trong GIẢI NGÂN của luật hiện hành), PROD.
+
 ## 8. Sổ intel: chấm bằng giá điều chỉnh (P1-L7)
 Trước: chấm bằng ảnh chụp giá thô `state/gia.json` → sai qua ngày chia quyền và khi thiếu ảnh. Nay: có `port_gia.npz` thì chấm
 bằng tỷ số giá điều chỉnh trên lịch giao dịch thật; không có thì giữ cách cũ và gắn `nguon_cham = ảnh chụp giá thô … độ tin
