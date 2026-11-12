@@ -142,6 +142,29 @@ IC cả rổ của `tien_hoac_sach` ≈ 0,14 nhưng phi tài chính ≈ 0 (bắt
 Đọc R52b: nếu `tien_hoac_sach` phi tài chính vẫn IC > 0 và t ≥ 2 ở ≥ 2 kỳ → giữ làm giả thuyết cho phương án C; nếu ≈ 0 →
 bỏ phương án C, chỉ còn A (giữ, ghi rõ chỉ mô tả) hoặc B (bỏ chất lượng).
 
+### 7.2b Kết quả R52b (CI research #19, mã @4040a9e, 12/11/2026 — đọc từ log job; file đầy đủ ở artifact `nghien-cuu`)
+Cả rổ: trùng hoàn toàn R52 (IC 0,0511, 6/7 năm, t 0,84) → kết quả tái lập được.
+
+| Riêng phi tài chính (120 phiên, cổng) | Giá trị |
+|---|---|
+| IC dương / số năm | **4/7** (cả rổ 6/7) |
+| IC TB | **0,026** (cả rổ 0,051) |
+| t không chồng | **0,33** |
+| Cổng | TRƯỢT (năm ✗, IC ✓, t ✗) |
+
+Phần tiền/lãi (`tien_hoac_sach`) riêng phi tài chính:
+
+| Kỳ | IC TB | t không chồng | Năm dương | (cả rổ, R52) |
+|---|---|---|---|---|
+| 60 phiên | 0,052 | 1,47 | 6/7 | t 2,71 |
+| 120 phiên | 0,053 | 0,91 | 4/7 | t 2,19 |
+| 250 phiên | 0,040 | −0,09 | — | t 1,13 |
+
+**Kết luận:** tín hiệu "tiền/lãi" đẹp ở R52 phần lớn đến từ việc nhóm tài chính (tự có 35 điểm) chạy hơn giai đoạn 2020–2026, không
+phải từ chất lượng dòng tiền. Ở phi tài chính còn một tín hiệu yếu ngắn hạn (60 phiên, t 1,47) — chưa đủ để dùng.
+→ Phương án C mất cơ sở. B (đang dùng tạm) được củng cố. Chuyển B từ "tạm" sang chính thức, hay bỏ hẳn A/C, là quyết định của anh Sơn.
+Chưa đọc được (cần file artifact): `tai_chinh_vs_phi`, `theo_nhom` với ngưỡng 8 mã, từng phần còn lại ở phi tài chính.
+
 ### 7.3 Đã làm trong lớp V3 (không đổi xếp hạng)
 `intel.R52` ghi kết luận; `chat_luong.trang_thai` = "R52 TRƯỢT … chỉ để mô tả"; `intel.phuong_an_xep_hang` tính 3 phương án
 **chỉ để so** (test khẳng định A = WATCHLIST thật). Trên dữ liệu 11/11:

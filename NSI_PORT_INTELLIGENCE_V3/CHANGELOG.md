@@ -79,3 +79,8 @@ Anh Sơn yêu cầu 4 điểm; cả 4 đều đúng với mã @5a7b174 và đã 
    A–Z (có mã đồng hạng bị đẩy ra) không được READY và mã bị đẩy ra được ghi rõ. 2 test (hòa ở ranh giới / hòa bên trong).
 110/110 pytest; build offline: dòng sổ A cài sẵn giữ nguyên, B ghi riêng, idempotent; WL như trước (IDC … VRE), READY 0, không hòa ở
 ranh giới; Playwright desktop/mobile 0 lỗi. Không đổi luật giải ngân, sim, PROD; rollback vẫn là đổi `CONG_THUC_UU_TIEN`.
+
+
+## 2026-11-12 17h50 — kết quả R52b (chỉ mô tả, không đổi công thức)
+R52b (#19 @4040a9e): phi tài chính cổng TRƯỢT (4/7 năm, IC 0,026, t 0,33); tiền/lãi phi tài chính t 1,47/0,91/−0,09 → tín hiệu R52 chủ yếu
+là hiệu ứng nhóm tài chính. `intel.R52.ghi_chu`, nhãn phương án C và LEARNING_EVALUATION §7.2b cập nhật. Công thức đang dùng vẫn B.

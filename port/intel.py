@@ -26,8 +26,9 @@ NGAY_DU_LIEU_CU = 4            # asof cũ hơn số ngày lịch này so với n
 # kỳ 120 phiên, IC dương ≥ 2/3 năm ∧ IC TB > 0 ∧ t không chồng ≥ 2. Kết quả: 6/7 năm, IC 0,051, t 0,84 → TRƯỢT.
 R52 = dict(ket_luan='TRƯỢT', ky='120 phiên', ic_tb=0.0511, nam_ic_duong='6/7', t_khong_chong=0.84,
            ghi_chu='phần tăng trưởng (LN 4 quý, doanh thu) IC ≤ 0; top 10 thua cả rổ 2025 (−5,2) và 2026 (−6,3 điểm %); '
-                   'IC phần tiền/lãi và an toàn lẫn hiệu ứng tài chính vs phi tài chính — chờ R52b',
-           hanh_dong='chỉ mô tả; 12/11 anh Sơn chọn tạm dùng công thức B (không dùng điểm chất lượng để xếp hạng) chờ R52b')
+                   'R52b (CI #19 @4040a9e, 12/11): riêng phi tài chính cổng trượt rõ hơn (IC dương 4/7 năm, IC 0,026, t 0,33); '
+                   'phần tiền/lãi phi tài chính chỉ còn t 1,47 (60p) / 0,91 (120p) / −0,09 (250p) → tín hiệu cũ chủ yếu là hiệu ứng nhóm tài chính',
+           hanh_dong='chỉ mô tả; 12/11 anh Sơn chọn tạm dùng công thức B (không dùng điểm chất lượng để xếp hạng); R52b củng cố B — đổi chính thức cần anh Sơn quyết')
 # Công thức ưu tiên WATCHLIST đang dùng. 12/11/2026 17h: anh Sơn chọn TẠM DÙNG B (bỏ điểm chất lượng đã trượt R52) trong lúc
 # chờ R52b. Quay về công thức cũ: đổi 'B' → 'A' (một dòng). Không ảnh hưởng luật giải ngân / READY / PROD.
 CONG_THUC_UU_TIEN = 'B'
@@ -508,7 +509,7 @@ def _chon_wl(ds: list[dict], khoa) -> list[str]:
 
 def phuong_an_xep_hang(ung: list[dict]) -> dict:
     """CHỈ ĐỂ ANH SƠN SO SÁNH — không dùng chọn WATCHLIST/READY. Sau R52 TRƯỢT:
-    A = công thức cũ; B = bỏ hẳn điểm chất lượng (đang dùng tạm từ 12/11); C = chỉ giữ ROE + tiền/lãi + an toàn (55 điểm quy về 100) — C còn chờ R52b
+    A = công thức cũ; B = bỏ hẳn điểm chất lượng (đang dùng tạm từ 12/11); C = chỉ giữ ROE + tiền/lãi + an toàn (55 điểm quy về 100) — R52b cho thấy không có cơ sở ở phi tài chính
     vì IC hai phần sau có thể chỉ là hiệu ứng tài chính vs phi tài chính."""
     def p0(r):
         return 10 * sum(1 for i in r['issues'] if i['muc'] == 'P0')
@@ -519,7 +520,7 @@ def phuong_an_xep_hang(ung: list[dict]) -> dict:
     cong_thuc = dict(
         A=('công thức cũ: 0,6 × chất lượng + 0,4 × pitch − 10 × P0', lambda r: r['uu_tien_a']),
         B=('bỏ chất lượng: pitch − 10 × P0', lambda r: (r.get('diem_pitch') or 0) - p0(r)),
-        C=('chất lượng rút gọn (ROE + tiền/lãi + an toàn) — chờ R52b', lambda r: 0.6 * gon(r) + 0.4 * (r.get('diem_pitch') or 0) - p0(r)))
+        C=('chất lượng rút gọn (ROE + tiền/lãi + an toàn) — R52b: không có cơ sở ở nhóm phi tài chính', lambda r: 0.6 * gon(r) + 0.4 * (r.get('diem_pitch') or 0) - p0(r)))
     goc = _chon_wl(ung, cong_thuc[CONG_THUC_UU_TIEN][1])
     out = {}
     for k, (ct, f) in cong_thuc.items():
