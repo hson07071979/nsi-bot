@@ -22,6 +22,12 @@ from pathlib import Path
 MO_HINH = 'intel-v0.1 (12/11/2026, EXPERIMENTAL)'
 TOI_DA_WATCHLIST = 10
 NGAY_DU_LIEU_CU = 4            # asof cũ hơn số ngày lịch này so với ngày chạy → dữ liệu STALE (chặn READY)
+# Kết quả R52 (CI, nhánh @00eb282, 12/11/2026 — NSI_PORT_INTELLIGENCE_V3/evidence/r52_intel_wf.json). Cổng ghi trước khi chạy:
+# kỳ 120 phiên, IC dương ≥ 2/3 năm ∧ IC TB > 0 ∧ t không chồng ≥ 2. Kết quả: 6/7 năm, IC 0,051, t 0,84 → TRƯỢT.
+R52 = dict(ket_luan='TRƯỢT', ky='120 phiên', ic_tb=0.0511, nam_ic_duong='6/7', t_khong_chong=0.84,
+           ghi_chu='phần tăng trưởng (LN 4 quý, doanh thu) IC ≤ 0; top 10 thua cả rổ 2025 (−5,2) và 2026 (−6,3 điểm %); '
+                   'IC phần tiền/lãi và an toàn lẫn hiệu ứng tài chính vs phi tài chính — chờ R52b',
+           hanh_dong='chỉ mô tả; vẫn nằm trong công thức ưu tiên tới khi anh Sơn duyệt đổi (xem phuong_an_xep_hang)')
 PHI_KHU_HOI = 0.40             # % phí mua 0,15 + bán 0,25 (đúng sim.py) — trừ khi chấm hiệu quả
 
 NHOM = (('ngan_hang', ('Ngân hàng',)), ('chung_khoan', ('Dịch vụ tài chính',)), ('bao_hiem', ('Bảo hiểm',)),
@@ -179,7 +185,8 @@ def chat_luong(c: dict, nhom: str) -> dict:
     p['an_toan'] = 0 if chan.startswith(('CFO', 'ICR')) else (20 if tc or (c.get('cfo_12t') or 0) > 0 else 8)
     tong = int(sum(p.values()))
     du = sum(1 for k in ('np4_yoy', 'rev4_yoy', 'roe') if c.get(k) is not None) + (1 if (tc or c.get('cfo_12t') is not None) else 0)
-    return dict(tong=tong, phan=p, do_phu=f'{du}/4 chỉ tiêu có số', trang_thai='EXPERIMENTAL — chưa kiểm ngoài mẫu')
+    return dict(tong=tong, phan=p, do_phu=f'{du}/4 chỉ tiêu có số',
+                trang_thai=f"EXPERIMENTAL — R52 {R52['ket_luan']} cổng ngoài mẫu (t {R52['t_khong_chong']}): chỉ để mô tả")
 
 
 # ---------------------------------------------------------------- 2. luận điểm: phiên bản, review, issue
@@ -400,7 +407,7 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
                                 gia_ngam=str(((pd.get('gia_sai') or {}).get('ky_vong_ngam')) or '') or None,
                                 ghi_chu='bối cảnh, không cộng điểm (IC âm trong chạy lùi loc_quy_lui)'),
             chi_tieu_nganh=CHI_TIEU_NGANH[nh], review=rv, issues=iss, evidence_level=ev,
-            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, qa_ho_so=qa,
+            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, qa_ho_so=qa, diem_pitch=diem_pitch,
             WHY_IN=ly_vao, INVALIDATION=str(t.get('vo_hieu') or '') or None,
             NEXT_CHECKPOINT=moc_tiep(x, quy_moi_s),
             thesis_1_cau=str(t.get('pitch') or '')[:260] or None,
@@ -411,6 +418,7 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
                 luan_diem=f'port-data:port/luan_diem/{sym}.json', ho_so=f'port-data:port/ho_so/{sym}.json' if sym in ho_so_co else None,
                 so_lieu=f"nguyensoninvest index.html DATA.funda[{sym}] (12 quý, asof {bundle.get('asof')})",
                 tra_cuu=f'DATA.lookup[{sym}] (cfo_ty, block, tim)')))
+    pa = phuong_an_xep_hang(ung)
     ung.sort(key=lambda r: (-r['uu_tien'], r['ma']))
     # WATCHLIST: luận điểm đang chạy (trong_port/nghien_cuu) được ưu tiên giữ chỗ, rồi theo điểm ưu tiên. ≤ 10.
     giu = [r for r in ung if r['trang_thai_luan'] in ('trong_port', 'nghien_cuu')]
@@ -442,12 +450,45 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
               pheu=dict(universe=len(uni), tra_cuu=len(lk), candidate=len(ung), qua_loc_pool=sum(1 for r in pool_by.values() if r.get('dat')),
                         watchlist=len(wl), ready=len(ready)),
               watchlist=wl, ready=ready, ngoai_watchlist=ngoai[:40], can_viet_luan_diem=ung_vien_khong_luan,
+              r52=R52, phuong_an_xep_hang=pa,
               luat=dict(toi_da_watchlist=TOI_DA_WATCHLIST, ready='⊆ watchlist ∧ ∈ GIẢI NGÂN (luật cũ) ∧ không P0 ∧ dữ liệu OK '
                         '∧ luận điểm không WEAKENED/INVALIDATED ∧ bằng chứng A/B',
-                        uu_tien='0,6 × chất lượng (EXPERIMENTAL) + 0,4 × pitch 70/30 − 10 × số P0; luận điểm trong_port/'
+                        uu_tien='0,6 × chất lượng (EXPERIMENTAL, R52 TRƯỢT — chờ duyệt đổi) + 0,4 × pitch 70/30 − 10 × số P0; luận điểm trong_port/'
                                 'nghien_cuu giữ chỗ trước', phi_khu_hoi_pct=PHI_KHU_HOI))
     kiem_bat_bien(kq)
     return kq
+
+
+def _chon_wl(ds: list[dict], khoa) -> list[str]:
+    """Cùng luật chọn với WATCHLIST thật: luận điểm trong_port/nghien_cuu giữ chỗ trước, rồi theo điểm. ≤ 10."""
+    o = sorted(ds, key=lambda r: (-khoa(r), r['ma']))
+    giu = [r for r in o if r['trang_thai_luan'] in ('trong_port', 'nghien_cuu')]
+    return [r['ma'] for r in (giu + [r for r in o if r not in giu])][:TOI_DA_WATCHLIST]
+
+
+def phuong_an_xep_hang(ung: list[dict]) -> dict:
+    """CHỈ ĐỂ ANH SƠN SO SÁNH — không dùng chọn WATCHLIST/READY. Sau R52 TRƯỢT:
+    A = đang dùng; B = bỏ hẳn điểm chất lượng; C = chỉ giữ ROE + tiền/lãi + an toàn (55 điểm quy về 100) — C còn chờ R52b
+    vì IC hai phần sau có thể chỉ là hiệu ứng tài chính vs phi tài chính."""
+    def p0(r):
+        return 10 * sum(1 for i in r['issues'] if i['muc'] == 'P0')
+
+    def gon(r):
+        ph = r['chat_luong']['phan']
+        return (ph.get('roe', 0) + ph.get('tien_hoac_sach', 0) + ph.get('an_toan', 0)) / 55 * 100
+    cong_thuc = dict(
+        A=('đang dùng: 0,6 × chất lượng + 0,4 × pitch − 10 × P0', lambda r: r['uu_tien']),
+        B=('bỏ chất lượng: pitch − 10 × P0', lambda r: (r.get('diem_pitch') or 0) - p0(r)),
+        C=('chất lượng rút gọn (ROE + tiền/lãi + an toàn) — chờ R52b', lambda r: 0.6 * gon(r) + 0.4 * (r.get('diem_pitch') or 0) - p0(r)))
+    goc = _chon_wl(ung, cong_thuc['A'][1])
+    out = {}
+    for k, (ct, f) in cong_thuc.items():
+        wl = _chon_wl(ung, f)
+        out[k] = dict(cong_thuc=ct, watchlist=wl, vao=[m for m in wl if m not in goc], ra=[m for m in goc if m not in wl],
+                      dang_dung=k == 'A')
+    out['ghi_chu'] = ('Luận điểm trong_port/nghien_cuu luôn giữ chỗ trước nên phương án chỉ đổi thứ tự trong nhóm đó và các ô '
+                      'còn trống. Không phương án nào được áp khi chưa có duyệt.')
+    return out
 
 
 def kiem_bat_bien(kq: dict) -> None:

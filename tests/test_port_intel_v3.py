@@ -246,3 +246,16 @@ def test_tu_gia_han_khong_thay_nguoi_review():
     assert 'AUTO_EXTENDED' in [i['id'] for i in r['M00']['issues']]
     assert r['M00']['evidence_level'] == 'C' and 'M00' not in kq['ready']
     assert 'M01' in kq['ready']                                         # mã đã đọc quý mới không bị ảnh hưởng
+
+
+def test_r52_phuong_an_chi_de_so_sanh():
+    """Sau R52 TRƯỢT: phương án xếp hạng chỉ hiển thị — WATCHLIST/READY thật giữ nguyên; A trùng WATCHLIST thật."""
+    b = _bundle(14, ready=('M00', 'M01'))
+    kq = IN.chay(b, _D(14), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    pa = kq['phuong_an_xep_hang']
+    assert pa['A']['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa['A']['dang_dung']
+    assert not pa['B']['dang_dung'] and not pa['C']['dang_dung']
+    for k in ('A', 'B', 'C'):
+        assert len(pa[k]['watchlist']) <= IN.TOI_DA_WATCHLIST
+        assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa['A']['watchlist'])
+    assert kq['r52']['ket_luan'] == 'TRƯỢT' and 'R52 TRƯỢT' in kq['watchlist'][0]['chat_luong']['trang_thai']

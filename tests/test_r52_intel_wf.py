@@ -107,3 +107,25 @@ def test_cong_khong_cho_qua_nhieu():
 def test_thieu_mau_thi_khong_qua():
     assert R.cong(dict(so_nam=2, nam_ic_duong=2, ic_tb=0.3, ic_khong_chong=dict(t=9)))['ket_luan'] == 'CHƯA ĐỦ MẪU'
     assert not R.cong(dict(so_nam=0))['qua']
+
+
+def test_r52b_tach_phi_tai_chinh_bat_nhieu_cau_truc():
+    """Nhóm tài chính tự có điểm tiền/lãi cao VÀ (cài sẵn) chạy hơn → IC cả rổ của phần đó dương giả.
+    Đo riêng phi tài chính (chất lượng không liên quan giá) phải không còn tín hiệu."""
+    rnd = random.Random(11)
+    cal = _lich(1500)
+    sym = [f'M{k:02d}' for k in range(50)]
+    tc = {s: k < 15 for k, s in enumerate(sym)}
+    rows = {s: _rows(0.01, 0.08 + 0.15 * rnd.random(), 0.2 + rnd.random()) for s in sym}
+    C, vni = [[100.0] * 50], [1000.0]
+    for _ in range(1, 1500):
+        C.append([C[-1][k] * (1 + (0.0006 if tc[s] else 0) + rnd.gauss(0, 0.012)) for k, s in enumerate(sym)])
+        vni.append(vni[-1] * (1 + rnd.gauss(0, 0.006)))
+    TV = [[1e10] * 50 for _ in range(1500)]
+    nganh = {s: ('Ngân hàng' if tc[s] else 'Hóa chất') for s in sym}
+    kq = R.danh_gia(R.lay_mau(cal, sym, C, vni, TV, rows, nganh))
+    ca_ro = kq['tung_phan']['tien_hoac_sach']['120p']['ic_tb']
+    phi = kq['phi_tai_chinh']['tung_phan']['tien_hoac_sach']['120p']['ic_tb']
+    assert ca_ro > 0.10 and abs(phi) < 0.05, (ca_ro, phi)
+    assert kq['theo_nhom']['ngan_hang']['so_ngay'] > 0                  # 15 mã/ngày vẫn được chấm nhờ ngưỡng nhóm 8
+    assert kq['tai_chinh_vs_phi']['tai_chinh']['vuot_tb_sau_phi'] > kq['tai_chinh_vs_phi']['phi_tai_chinh']['vuot_tb_sau_phi']

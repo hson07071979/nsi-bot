@@ -84,8 +84,7 @@ nghiên cứu, không luật giao dịch. Rollback: xóa file state tương ứn
 
 ## 7. R52 — kiểm định ngoài mẫu điểm chất lượng `intel.chat_luong` (phiên 2, 12/11/2026)
 
-**Trạng thái: mã + test xong; KẾT QUẢ THẬT CHƯA CÓ** (phiên cloud không có giá dài/BCTC từng dòng). Cho tới khi có kết quả,
-`chat_luong` vẫn là EXPERIMENTAL và việc nó chiếm 60% điểm ưu tiên Watchlist là giả định chưa kiểm.
+**Trạng thái: ĐÃ CHẠY trên CI (12/11/2026, mã @00eb282) — CỔNG TRƯỢT.** Kết quả gốc: `evidence/r52_intel_wf.json`. Xem §7.1.
 
 Thiết kế (`research/r52_intel_wf.py`):
 
@@ -107,6 +106,49 @@ thức cố định theo năm, không thay được sổ live `so_intel.json`.
 Test (`tests/test_r52_intel_wf.py`, 7): đổi số các quý chưa công bố → điểm không đổi; vũ trụ chỉ thấy GTGD trước ngày mẫu;
 nhãn trừ đúng phí và không đoán khi thiếu phiên; cổng QUA với tín hiệu cài sẵn; cổng không cho qua nhiễu thuần (≤ 1/5 hạt
 giống); thiếu mẫu → không qua.
+
+### 7.1 Kết quả R52 (33.573 mẫu, 223 mã, 2020-01 → 2026-11, vũ trụ top 110 theo ngày)
+
+| Kỳ | IC TB | IC dương / số năm | t (không chồng nhãn) | Top 10 − cả rổ (không chồng) |
+|---|---|---|---|---|
+| 60 phiên | 0,040 | 4/7 | 1,21 (n 28) | +0,70 điểm %, t 0,62 |
+| **120 phiên (cổng)** | **0,051** | **6/7** | **0,84 (n 14)** | +1,99, t 0,73 |
+| 250 phiên | 0,074 | 5/6 | 1,51 (n 6) | +7,54, t 1,13 |
+
+**Cổng: TRƯỢT** (năm ✓, IC TB ✓, t ✗). Theo quy tắc ghi trước: `chat_luong` chỉ còn là mô tả; đổi công thức ưu tiên cần anh Sơn duyệt.
+
+Theo năm (120 phiên): top 10 hơn cả rổ +16,5 (2020), +8,8 (2021), +2,1 (2022), +0,9 (2023), +0,3 (2024), **−5,2 (2025), −6,3 (2026)** — lợi thế
+giảm dần và đảo dấu hai năm gần nhất.
+
+Từng phần (IC TB 120 phiên, t không chồng): `ln_4q` −0,018 (t −0,55) · `doanh_thu` −0,006 (−0,62) · `deu_dan` 0,012 (0,11) ·
+`roe_xu_huong` −0,007 (−0,11) · `roe` 0,053 (1,14) · `an_toan` 0,081 (1,60) · `tien_hoac_sach` 0,095 (2,19; 60 phiên t 2,71).
+→ **Phần tăng trưởng (40/100 điểm) không có tín hiệu, hơi âm.** Phần chất lượng/an toàn dương.
+
+Nhãn tăng trưởng (vượt VNI TB sau phí, 120 phiên, chưa có t): SUY GIẢM +4,09 (11.715 mẫu) · TĂNG TRƯỞNG THỰC +3,08 (10.224) ·
+TĂNG CHƯA CHẮC −0,52 · PHỤC HỒI CHU KỲ −0,62. Mã đang suy giảm LN không kém mã tăng trưởng — khớp phát hiện cũ của hệ về hồi
+phục từ đáy; một lần nữa cho thấy "tăng trưởng LN 4 quý" không phải lý do mua.
+
+**Cảnh báo đọc kết quả (không được bỏ qua):**
+1. Đa kiểm định: 7 phần × 3 kỳ = 21 phép thử; t 2,19 không vượt ngưỡng Bonferroni (~3,0). `tien_hoac_sach` là GIẢ THUYẾT, chưa phải kết luận.
+2. **Nhiễu cấu trúc:** trong chạy lùi cờ lãi bất thường để trung tính → mọi ngân hàng/CK/BH tự có 15 (tiền/lãi) + 20 (an toàn).
+   IC của hai phần này có thể chỉ là "tài chính chạy hơn phi tài chính 2020–2026". R52b (§7.2) tách ra.
+3. Bảng theo nhóm lượt 1 đòi ≥ 20 mã/ngày → ngân hàng (≈17 mã/ngày trong top 110), CK, BH gần như không được chấm. Đã hạ về 8 ở R52b.
+
+### 7.2 R52b — cần chạy lại (mã + test xong 12/11/2026 chiều)
+Thêm `phi_tai_chinh` (cổng + từng phần chỉ trên mã phi tài chính), `tai_chinh_vs_phi` (vượt TB sau phí hai nhóm), ngưỡng bảng nhóm 8 mã.
+Test `test_r52b_tach_phi_tai_chinh_bat_nhieu_cau_truc`: dữ liệu cài sẵn "tài chính chạy hơn, dòng tiền không liên quan giá" →
+IC cả rổ của `tien_hoac_sach` ≈ 0,14 nhưng phi tài chính ≈ 0 (bắt được nhiễu). Chạy như R52, script `r52_intel_wf.py`.
+
+Đọc R52b: nếu `tien_hoac_sach` phi tài chính vẫn IC > 0 và t ≥ 2 ở ≥ 2 kỳ → giữ làm giả thuyết cho phương án C; nếu ≈ 0 →
+bỏ phương án C, chỉ còn A (giữ, ghi rõ chỉ mô tả) hoặc B (bỏ chất lượng).
+
+### 7.3 Đã làm trong lớp V3 (không đổi xếp hạng)
+`intel.R52` ghi kết luận; `chat_luong.trang_thai` = "R52 TRƯỢT … chỉ để mô tả"; `intel.phuong_an_xep_hang` tính 3 phương án
+**chỉ để so** (test khẳng định A = WATCHLIST thật). Trên dữ liệu 11/11:
+- A (đang dùng): CTG, HPG, MBB, VNM, VCB, MWG, HHV, FPT, IDC, BID.
+- B (bỏ chất lượng): BID ra, **VRE** vào; thứ tự đổi (IDC, MWG, FPT lên đầu).
+- C (rút gọn): cùng 10 mã như A, chỉ đổi thứ tự.
+Lý do khác biệt nhỏ: 9/10 ô là luận điểm `trong_port/nghien_cuu` giữ chỗ trước — điểm ưu tiên chỉ quyết định ô thứ 10 và thứ tự.
 
 ## 8. Sổ intel: chấm bằng giá điều chỉnh (P1-L7)
 Trước: chấm bằng ảnh chụp giá thô `state/gia.json` → sai qua ngày chia quyền và khi thiếu ảnh. Nay: có `port_gia.npz` thì chấm

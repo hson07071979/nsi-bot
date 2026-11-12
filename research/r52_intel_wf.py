@@ -45,6 +45,8 @@ BUOC = 5                  # 5 phiên một ngày mẫu
 TU = '2020-01-01'
 TOP_VU_TRU = 110          # vũ trụ theo ngày: top GTGD 60 phiên trước đó (bằng cỡ TOP110 của hệ)
 MIN_MA_NGAY = 20
+MIN_MA_NHOM = 8            # bảng theo nhóm: top110 chỉ có ~17 ngân hàng/ngày → ngưỡng 20 làm mất cả nhóm (R52 lượt 1)
+TAI_CHINH = ('ngan_hang', 'chung_khoan', 'bao_hiem')
 PHI = IN.PHI_KHU_HOI
 PHAN = ('ln_4q', 'deu_dan', 'doanh_thu', 'roe', 'roe_xu_huong', 'tien_hoac_sach', 'an_toan')
 
@@ -206,14 +208,14 @@ def _tk(xs):
     return dict(n=n, tb=round(m, 4), t=round(m / (sd / math.sqrt(n)), 2) if sd > 0 else None)
 
 
-def cham(mau: list[dict], n: int, khoa=lambda m: m['diem'], loc=None) -> dict:
+def cham(mau: list[dict], n: int, khoa=lambda m: m['diem'], loc=None, min_ma: int = None) -> dict:
     by = {}
     for m in mau:
         if m['y'].get(n) is not None and (loc is None or loc(m)):
             by.setdefault((m['i'], m['ngay']), []).append(m)
     ngay = []
     for (i, d), xs in sorted(by.items()):
-        if len(xs) < MIN_MA_NGAY:
+        if len(xs) < (min_ma or MIN_MA_NGAY):
             continue
         sc, y = [khoa(m) for m in xs], [m['y'][n] for m in xs]
         ic = spearman(sc, y)
@@ -259,8 +261,23 @@ def danh_gia(mau: list[dict]) -> dict:
     for p in PHAN:
         out['tung_phan'][p] = {f'{n}p': {k: v for k, v in cham(mau, n, khoa=lambda m, p=p: m['phan'].get(p, 0)).items()
                                        if k in ('ic_tb', 'ic_khong_chong', 'nam_ic_duong', 'so_nam')} for n in KY}
+    # R52b: trong chạy lùi cờ lãi bất thường để trung tính → MỌI mã tài chính tự có 15 (tiền/lãi) + 20 (an toàn).
+    # IC của hai phần này trên cả rổ vì vậy lẫn hiệu ứng "tài chính vs phi tài chính". Đo lại riêng phi tài chính.
+    phi = lambda m: m['nhom'] not in TAI_CHINH  # noqa: E731
+    out['phi_tai_chinh'] = dict(tong={f'{n}p': {k: v for k, v in cham(mau, n, loc=phi).items()
+                                                if k in ('so_ngay', 'so_mau', 'ic_tb', 'ic_khong_chong', 'nam_ic_duong', 'so_nam')}
+                                      for n in KY})
+    out['phi_tai_chinh']['cong'] = cong(cham(mau, KY_CHINH, loc=phi))
+    out['phi_tai_chinh']['tung_phan'] = {
+        p: {f'{n}p': {k: v for k, v in cham(mau, n, khoa=lambda m, p=p: m['phan'].get(p, 0), loc=phi).items()
+                      if k in ('ic_tb', 'ic_khong_chong', 'nam_ic_duong', 'so_nam')} for n in KY} for p in PHAN}
+    g = {}
+    for m in mau:
+        if m['y'].get(KY_CHINH) is not None:
+            g.setdefault('tai_chinh' if m['nhom'] in TAI_CHINH else 'phi_tai_chinh', []).append(m['y'][KY_CHINH])
+    out['tai_chinh_vs_phi'] = {k: dict(mau=len(v), vuot_tb_sau_phi=round(sum(v) / len(v), 2)) for k, v in sorted(g.items())}
     for nh in IN.TEN_NHOM:
-        r = cham(mau, KY_CHINH, loc=lambda m, nh=nh: m['nhom'] == nh)
+        r = cham(mau, KY_CHINH, loc=lambda m, nh=nh: m['nhom'] == nh, min_ma=MIN_MA_NHOM)
         out['theo_nhom'][nh] = {k: r[k] for k in ('so_ngay', 'so_mau', 'ic_tb', 'ic_khong_chong', 'nam_ic_duong', 'so_nam')}
     g = {}
     for m in mau:
@@ -286,14 +303,15 @@ def main() -> int:
     C, TV, vni = np.asarray(d['C'], dtype=float), np.asarray(d['TV'], dtype=float), np.asarray(d['vni'], dtype=float)
     mau = lay_mau(cal, sym, C, vni, TV, rows_f, nganh)
     kq = danh_gia(mau)
-    kq['meta'] = dict(mo_hinh=IN.MO_HINH, tu=TU, den=cal[-1], buoc=BUOC, top_vu_tru=TOP_VU_TRU, phi_khu_hoi=PHI,
+    kq['meta'] = dict(phien_ban='r52b (tách phi tài chính, ngưỡng nhóm 8 mã)', mo_hinh=IN.MO_HINH, tu=TU, den=cal[-1], buoc=BUOC, top_vu_tru=TOP_VU_TRU, phi_khu_hoi=PHI,
                       so_mau=len(mau), so_ma=len({m['ma'] for m in mau}), git_sha=os.environ.get('GITHUB_SHA'),
                       gioi_han=['cờ lãi bất thường (tim) và cổng CFO/ICR (block) của bot để trung tính',
                                 'mã hủy niêm yết chỉ có nếu nguồn giá còn giữ (sống sót giảm, chưa hết)',
                                 'công thức viết sau khi đã biết lịch sử → không thay được sổ live so_intel'])
     os.makedirs('evidence', exist_ok=True)
     json.dump(kq, open('evidence/r52_intel_wf.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(json.dumps(dict(cong=kq['cong'], ky={k: {a: v[a] for a in ('so_ngay', 'so_mau', 'ic_tb', 'ic_khong_chong',
+    print(json.dumps(dict(cong=kq['cong'], cong_phi_tai_chinh=kq['phi_tai_chinh']['cong'],
+                          tien_hoac_sach_phi_tc=kq['phi_tai_chinh']['tung_phan']['tien_hoac_sach'], ky={k: {a: v[a] for a in ('so_ngay', 'so_mau', 'ic_tb', 'ic_khong_chong',
                                                                       'top10_hon_ca_ro_khong_chong', 'nam_ic_duong', 'so_nam')}
                                                for k, v in kq['ky'].items()}), ensure_ascii=False, indent=1))
     return 0
