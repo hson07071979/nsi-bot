@@ -230,11 +230,19 @@ def chay(state: Path, hoc_nd: dict | None, champion: dict | None, intel_so: list
                            top30_sau_phi=_tk([d['top30_vuot_sau_phi'] for d in daily]), theo_mo_hinh=theo_mo_hinh(daily),
                            ket_luan=('ĐỦ MẪU' if len(daily) >= MIN_NGAY_IC else f'CHƯA ĐỦ MẪU ({len(daily)}/{MIN_NGAY_IC} ngày đã chấm)'))
     intel = []
-    for n in (20, 60, 120, 250):
-        xs = [r[f'vuot_{n}'] for r in intel_so or [] if r.get(f'vuot_{n}') is not None]
-        tho = sum(1 for r in intel_so or [] if r.get(f'vuot_{n}') is not None and 'thô' in str(r.get('nguon_cham') or ''))
-        intel.append(dict(ky=n, mau=len(xs), vuot_sau_phi=_tk(xs), cham_bang_gia_tho=tho,
-                          ket_luan='ĐỦ MẪU' if len(xs) >= 30 else f'CHƯA ĐỦ MẪU ({len(xs)}/30)'))
+    # 12/11: tách theo công thức xếp hạng (A cũ / B từ 12/11) — không gộp hai mô hình vào một đường học.
+    # Dòng cũ không có trường công thức = A (lúc đó chỉ có A).
+    theo_ct = {}
+    for r in intel_so or []:
+        theo_ct.setdefault(r.get('cong_thuc_uu_tien') or 'A', []).append(r)
+    for ct in sorted(theo_ct):
+        rs = theo_ct[ct]
+        for n in (20, 60, 120, 250):
+            xs = [r[f'vuot_{n}'] for r in rs if r.get(f'vuot_{n}') is not None]
+            tho = sum(1 for r in rs if r.get(f'vuot_{n}') is not None and 'thô' in str(r.get('nguon_cham') or ''))
+            intel.append(dict(cong_thuc_uu_tien=ct, tu=min(r['ngay'] for r in rs), den=max(r['ngay'] for r in rs),
+                              ky=n, mau=len(xs), vuot_sau_phi=_tk(xs), cham_bang_gia_tho=tho,
+                              ket_luan='ĐỦ MẪU' if len(xs) >= 30 else f'CHƯA ĐỦ MẪU ({len(xs)}/30)'))
     return dict(
         nguyen_tac='Chỉ số thật từ sổ; chưa đủ mẫu thì ghi CHƯA ĐỦ MẪU, không vẽ đường giả lập.',
         live=dict(nhan_dinh=ky, du_doan_4_nguon=du_doan(state), intel=intel,

@@ -49,7 +49,7 @@
       "MWG": 14
     }
   },
-  "tests": "106/106 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
+  "tests": "110/110 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -96,7 +96,7 @@
     "P1-T4"
   ],
   "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
-  "repo_trang_thai": "PR #46, #47 đã merge (main @4040a9e). Công thức B tạm dùng ở nhánh claude/port-v3-uu-tien-b, chưa PR/merge.",
+  "repo_trang_thai": "PR #46, #47 đã merge (main @4040a9e). Công thức B + 4 sửa audit ở nhánh claude/port-v3-uu-tien-b, chưa merge.",
   "r52": {
     "ket_luan": "TRƯỢT",
     "ic_120p": 0.0511,
