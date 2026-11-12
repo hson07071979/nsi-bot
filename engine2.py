@@ -1012,15 +1012,22 @@ def _run_core(cfg=None, log=True):
                     v_up=round(rw['up'],4),v_low=round(float(rw['low']*d['AdjRatio'][i,j])/1000,2),
                     uu_tien=None,n_ung_vien=len(_vr),volr=round(rw['volr'],2)))
         # ---------- LOP 9: PYRAMID ----------
+        # Nut nghien cuu R54 (mac dinh = PROD, KHONG khai bao trong CFG -> prod_config_hash khong doi):
+        #   pyr_lights ('XANH',) · pyr_gain 0.10 · pyr_win (4,7) · pyr_frac 0.5 · pyr_max 1 lan
+        #   pyr_step: lan nhoi thu 2+ can gia >= gia nhoi truoc x (1+pyr_step)
+        _PL=tuple(C.get('pyr_lights') or ('XANH',)); _PG=C.get('pyr_gain',0.10); _PW=C.get('pyr_win') or (4,7)
+        _PF=C.get('pyr_frac',0.5); _PM=int(C.get('pyr_max',1)); _PS=C.get('pyr_step',0.05)
         for sym,p in list(pos.items()):
-            if not C['use_pyramid'] or p.pyr or R['light'][i]!='XANH': continue
+            if not C['use_pyramid'] or R['light'][i] not in _PL: continue
+            if p.pyr and (not p.adds or len(p.adds)>=_PM): continue      # cua V (pyr=True, khong adds) khong nhoi
             if C.get('tp_part') is not None and p.part and C.get('tp_block_pyr',True): continue
             if getattr(p,'stage',0) in (1,3): continue
             held=i-p.ei
-            if not (4<=held<=7): continue
+            if not (_PW[0]<=held<=_PW[1]): continue
             px=AC[i,p.j]
-            if np.isnan(px) or px/p.epx-1<0.10 or px<0.999*I['hi10'][i,p.j]: continue
-            add=int(p.sh*0.5//100*100)
+            if np.isnan(px) or px/p.epx-1<_PG or px<0.999*I['hi10'][i,p.j]: continue
+            if p.adds and p.pyr_adj and px < float(p.pyr_adj)*(1+_PS): continue
+            add=int(p.sh*_PF//100*100)
             c2=px*(1+SB)*(1+C['fee_buy'])
             if C.get('pyr_caps'):
                 # Shared allocator: an add-on must respect max_pos, max_total,

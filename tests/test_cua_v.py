@@ -16,7 +16,7 @@ import allocator as AL
 def test_prod_bat_cua_v_dung_cau_hinh():
     assert PROD.get('v_door') is True and PROD.get('v_exit') == 'main'
     assert PROD['v_size'] <= 0.20 and PROD['v_max_n'] == 3 and PROD['v_per_day'] == 1
-    assert PROD['v_hold_cap'] == 40 and PROD['v_up'] == 0.20 and PROD['v_win'] == 10
+    assert PROD['v_hold_cap'] == 40 and PROD['v_up'] == 0.18 and PROD['v_win'] == 10   # R54 12/11/2026: v_up 20% -> 18%
 
 
 def test_exit_rules_tran_thoi_gian_chi_cho_cua_v():

@@ -73,7 +73,7 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # 105 -> 110 ngay 26/09/2026 (anh Son duyet, R21 B0/B1): 100-120 la vung phang
           # (TOP110 +920,1% / DD 12,28% so TOP105 +935,5% / 12,01% voi luat thoat cu); TOP110
           # la nen cua vong nghien cuu cua ra S1 va duoc duyet cung S1.
-          use_top_liquid=True, top_n=110,
+          use_top_liquid=True, top_n=120,   # R54 12/11/2026: 110 -> 120 (xem ghi chu R54 duoi khoi PROD)
           # Nguong "lai lon" bat trailing MA10 de chot nhanh. 19% nam giua vung phang
           # 18-22% va cho DD thap nhat toan luoi (9,9%). Tu 24% tro len DD nhay len 13%.
           big_win=0.19,
@@ -160,7 +160,17 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
           #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
           v_door=True, v_exit='main', v_hold_cap=40, v_size=0.15, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
-          v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+          v_win=10, v_up=0.18, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+# R54b (12/11/2026) LENH NHOI mo rong (Xanh+Vang, 2 lan, phien 4-15): +98 diem khi truot 0%, nhung truot 0,2%
+#   lai KEM he thong khong nhoi mo rong 352 diem (nam 2021 mat ~65 diem) -> mong manh, KHONG dua vao PROD.
+#   Nut engine2 pyr_* giu mac dinh = luat cu. evidence/r54b_nhoi_*.json, r54_truot.json
+# R54 (12/11/2026) — TANG SO LENH (anh Son: moi gioi, chap nhan lai it hon chut; evidence/r54_*.json):
+#   top_n 110 -> 120 (trong vung TOP90-120 anh cho phep)  +  cua V nguong hoi 20% -> 18% (cung 2 tuan)
+#   Du lieu 12/11/2026, 2019-11/2026: PROD cu 265 lenh · +1.546,0% · PF 4,72 · DD 10,08% · thang 49,4%
+#                                   -> R54   298 lenh · +1.933,8% · PF 4,39 · DD 10,06% · thang 49,7%
+#   Moi nam 2021-26 khong kem PROD cu qua 2,6 diem; WF long OOS 2021-26 +865% (PROD cu +681%), hon 4/6 nam;
+#   Monte Carlo lo 10% lenh x100: p10 +1.146% (cu 938) · trung vi +1.662% (cu 1.291) · DD p90 10,89% (cu 10,96%).
+#   Lan can deu tot (TOP115/120 x V 17-19%) -> vung phang, khong phai dinh nhon. Doi chieu: PRESET 'truoc_r54'.
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -187,6 +197,7 @@ PRESETS={
  'uu_tien_diem'   : ('Ưu tiên theo điểm CANSLIM (PROD trước 22/10)', dict(rank_mode='score')),
  # R50 (11/11/2026): doi chieu moi toi — PROD truoc khi co cua V, va giu CUNG 40 phien
  'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
+ 'truoc_r54'      : ('TOP110 · cửa V hồi 20% (PROD trước 12/11/2026)', dict(top_n=110, v_up=0.20)),
  'cua_v_giu_40'   : ('Cửa V giữ cứng 40 phiên (chỉ hard stop −10%) — đã thử, sụt giảm lớn', dict(v_exit='hold', v_hold=40)),
  'uu_tien_w04'    : ('Ưu tiên 0,4×điểm + 0,6×Vol/TB20 (giữa vùng phẳng R38b)', dict(rank_mode='score_volr', rank_w=0.4)),
 }

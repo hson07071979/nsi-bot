@@ -308,7 +308,9 @@ warn(not _arch, f'{len(_arch)} bang chung cu (cau hinh khac) — trang phai hien
 try:
     from produce2 import PROD as _PR
     import exit_rules as _ER
-    check(CFP.get('top_n') == _PR['top_n'] == 110, f"top_n trang {CFP.get('top_n')} / PROD {_PR['top_n']} — phai 110")
+    # R54 (12/11/2026): TOP110 -> TOP120 (anh Son duyet). Trang va PROD phai cung mot so, nam trong vung 90-120.
+    check(CFP.get('top_n') == _PR['top_n'] and 90 <= int(_PR['top_n']) <= 120,
+          f"top_n trang {CFP.get('top_n')} / PROD {_PR['top_n']} — phai bang nhau, trong 90-120")
     check(CFP.get('profit_lock') == _PR.get('profit_lock') and _ER.tiers(CFP) == [(0.08, 0.02), (0.12, 0.06), (0.15, 0.08)],
           f"profit_lock trang {CFP.get('profit_lock')} lech PROD {_PR.get('profit_lock')}")
     check(not CFP.get('use_be'), 'use_be (ve bo +1%) van bat trong cau hinh dang chay')
