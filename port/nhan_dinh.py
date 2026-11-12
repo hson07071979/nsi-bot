@@ -197,9 +197,13 @@ def chieu_theo_hang(diems: list[float]) -> list[str]:
 def ly_do(z: dict, ts: dict, f: dict, k: int = 3) -> list[str]:
     w = ts.get('w') or {}
     dong = sorted(((w.get(x, 0) * z.get(x, 0), x) for x in DAC_TRUNG), key=lambda t: -abs(t[0]))
+    # 12/11/2026 (audit V3 P1-L1): ngưỡng cũ 0,03 là số tuyệt đối theo thang bộ v1 (trọng số ~0,1–0,35). Bộ ridge tự đổi
+    # 06/11 có trọng số ~0,001–0,03 → gần như mọi lý do bị bỏ, sổ ghi ly_do rỗng. Đổi sang ngưỡng tương đối: bỏ phần
+    # đóng góp < 10% phần lớn nhất (với bộ v1 kết quả gần như cũ).
+    lon = max((abs(v) for v, _ in dong), default=0.0)
     out = []
     for v, x in dong[:k]:
-        if abs(v) < 0.03:
+        if lon <= 0 or abs(v) < 0.10 * lon:
             continue
         raw = f.get(x)
         so = '' if raw is None else (f' {raw * 100:+.1f}%' if x != 'bien_dong' else f' {raw * 100:.1f}%/phiên')

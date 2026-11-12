@@ -1,0 +1,43 @@
+# CHANGELOG — NSI Port Intelligence V3
+
+## 2026-11-12 (nhánh `claude/determined-dijkstra-eyo426`, chưa merge)
+
+### Thay đổi mã
+- `.github/workflows/port.yml`: job chỉ chạy theo `workflow_run` khi daily `success` (P0-O1). Lịch/push/tay không đổi.
+- `.github/workflows/tests.yml`: thêm `tests/test_port_intel_v3.py` vào bước test port.
+- `port/nhan_dinh.py` `ly_do`: ngưỡng tương đối 10% đóng góp lớn nhất thay vì 0,03 tuyệt đối (P1-L1). Chỉ đổi phần giải thích,
+  không đổi điểm/chiều/trọng số.
+- `port/build.py`: gọi V3 trong try/except; `chay_qa_ho_so`; `du_lieu_mission`; đẩy thêm 3 khóa KV mới.
+- MỚI `port/intel.py`, `port/learning_curve.py`, `port/trang_mission.html`, `port/trang_hanh_trinh.html`, `tests/test_port_intel_v3.py` (17 test).
+- MỚI `NSI_PORT_INTELLIGENCE_V3/` (tài liệu, tools/audit_ho_so.py, tools/ho_so_v2.py, data, ui, tests, handoff).
+
+### Quyết định GIỮ NGUYÊN (cần anh Sơn duyệt mới đổi)
+- Luật giải ngân `danh_sach.py`, `giai_ngan.py`, `sim.py` (kể cả mâu thuẫn P0-R1).
+- Thang pool (dù IC ngoài mẫu âm — P0-M1/M2), thành phần `ln_hoi` (P1-T3).
+- Trọng số nhận định ridge (champion từ 06/11) — chưa đủ ngày live để đánh giá.
+- Trang `/port`, `/port/ho-so`, `/port/tam-soat` cũ; Worker; dữ liệu port-data (không ghi gì).
+
+### Kiểm thử
+92/92 test port (pytest) + `test_trang_port.mjs` đạt; Playwright desktop 1366 & mobile 390: 0 lỗi console, không tràn ngang,
+tìm/lọc/sắp xếp/so sánh/drawer/đổi kỳ/đổi tầng/persist đạt. Xem `tests/RESULTS.md`.
+
+## 2026-11-12 phiên 2 (cùng nhánh, model Fable 5.2, chưa merge)
+
+### Kiểm chứng
+Chạy lại toàn bộ từ bản clone sạch: 92/92 test, phễu WL/READY, idempotency, Playwright 2 trang, phạm vi diff — khớp bàn giao.
+Hai điểm bàn giao sai/đã cũ ghi ở AUDIT_PORT §7.1 (workflow_dispatch không chạy mã nhánh; mekongasean.vn đọc được).
+
+### Thay đổi mã
+- `port/intel.py` `cham_so(..., bang=None)`: chấm sổ intel bằng giá điều chỉnh trên lịch thật khi có; gắn `nguon_cham` (P1-L7).
+- `port/build.py`: dựng bảng giá điều chỉnh từ `port_gia.npz` (nếu có) cho `cham_so`; lỗi thì lùi về ảnh chụp, không chặn lượt chạy.
+- `port/learning_curve.py`: sửa `ic_cu` (P2-L8); bỏ qua dòng lịch sử thiếu `ngay_ap` (P2-L9); sổ intel có `ket_luan` + `cham_bang_gia_tho`.
+- MỚI `research/r52_intel_wf.py` (kiểm định ngoài mẫu `chat_luong`), `tests/test_r52_intel_wf.py` (7 test).
+- MỚI `NSI_PORT_INTELLIGENCE_V3/tools/doi_chieu_bao_chi.py`; cập nhật `data/ho_so_v2/{VCB,CTG,MWG}.json` (44 số Q3/26 có kiểm chéo, 0 VERIFIED).
+- `port/intel.py`: issue P1 `AUTO_EXTENDED` — máy tự gia hạn không thay người review (P1-T4).
+- `tests/test_port_intel_v3.py`: +4 test (21 test). `tests.yml`: thêm test R52. `research.yml`: thêm `evidence/r52_*.json` vào artifact.
+
+### GIỮ NGUYÊN
+Mọi luật giải ngân, thang pool, trọng số nhận định, 3 sổ cũ, trang cũ, Worker, port-data, PROD. Không merge, không deploy.
+
+### Kiểm thử
+103/103 pytest (bộ port + V3 + R52); `test_trang_port.mjs` đạt; Playwright desktop/mobile 2 trang: 0 lỗi.

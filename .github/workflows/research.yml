@@ -54,5 +54,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: nghien-cuu
-          path: evidence/r3*_*.json
+          path: |
+            evidence/r3*_*.json
+            evidence/r52_*.json
           retention-days: 30

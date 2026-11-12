@@ -23,6 +23,10 @@ concurrency:
 
 jobs:
   port:
+    # 12/11/2026 (audit V3 P0-O1): trước đây chạy cả khi "Cập nhật Nguyễn Sơn Invest" THẤT BẠI (types: completed không
+    # lọc kết quả) → có thể chấm điểm trên trang PROD chưa cập nhật mà không cảnh báo. Nay chỉ chạy theo workflow_run khi
+    # daily THÀNH CÔNG; lịch 18h17, push port-data và chạy tay giữ nguyên. Port chỉ ĐỌC trang đã công bố, không ghi ngược PROD.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
