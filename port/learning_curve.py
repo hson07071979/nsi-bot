@@ -167,7 +167,7 @@ def chay_lui(state: Path, hoc_nd: dict | None) -> dict:
                            theo_nam=[dict(nam=b['nam'], dang_dung_ic=b['dang_dung'].get('ic'), mo_hinh_ic=b['mo_hinh'].get('ic'),
                                           dang_dung_top_hon=b['dang_dung'].get('top_hon'), mau=b['dang_dung'].get('mau'))
                                      for b in ph.get('theo_nam') or []],
-                           ic_cu=ph.get('ic_moi') and ph.get('ic_cu'), ic_moi=ph.get('ic_moi'), t=ph.get('t'),
+                           ic_cu=ph.get('ic_cu'), ic_moi=ph.get('ic_moi'), t=ph.get('t'),
                            ket_luan=ph.get('ket_luan'), so_mau=ph.get('so_mau'),
                            canh_bao=('THANG POOL ĐANG DÙNG CÓ IC ÂM NGOÀI MẪU' if (ph.get('ic_cu') or 0) < 0 else None))
     lq = _rj(state / 'loc_quy_lui.json', {})
@@ -186,6 +186,8 @@ def so_mo_hinh(state: Path, champion: dict | None, daily_ic: list[dict]) -> dict
     doi = []
     for x in ls:
         ngay = x.get('ngay_ap')
+        if not ngay:                      # dòng lịch sử thiếu ngày áp: không so trước/sau được, bỏ qua thay vì làm hỏng cả trang
+            continue
         truoc = [d['ic'] for d in daily_ic if d['ngay'] < ngay]
         sau = [d['ic'] for d in daily_ic if d['ngay'] >= ngay]
         doi.append(dict(ngay=ngay, cu=(x.get('cu') or {}).get('ten'), moi=(x.get('moi') or {}).get('ten'),
@@ -230,7 +232,9 @@ def chay(state: Path, hoc_nd: dict | None, champion: dict | None, intel_so: list
     intel = []
     for n in (20, 60, 120, 250):
         xs = [r[f'vuot_{n}'] for r in intel_so or [] if r.get(f'vuot_{n}') is not None]
-        intel.append(dict(ky=n, mau=len(xs), vuot_sau_phi=_tk(xs)))
+        tho = sum(1 for r in intel_so or [] if r.get(f'vuot_{n}') is not None and 'thô' in str(r.get('nguon_cham') or ''))
+        intel.append(dict(ky=n, mau=len(xs), vuot_sau_phi=_tk(xs), cham_bang_gia_tho=tho,
+                          ket_luan='ĐỦ MẪU' if len(xs) >= 30 else f'CHƯA ĐỦ MẪU ({len(xs)}/30)'))
     return dict(
         nguyen_tac='Chỉ số thật từ sổ; chưa đủ mẫu thì ghi CHƯA ĐỦ MẪU, không vẽ đường giả lập.',
         live=dict(nhan_dinh=ky, du_doan_4_nguon=du_doan(state), intel=intel,

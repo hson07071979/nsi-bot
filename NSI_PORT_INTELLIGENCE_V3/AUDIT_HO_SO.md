@@ -289,3 +289,31 @@ nợ = SOURCE_PENDING, chỉ tiêu ngành còn thiếu), `hanh_trinh`, `catalyst
   chưa đối chiếu, và các chỉ tiêu bản chất ngành (NIM/CASA/NPL; capex/công suất; presales…) chưa có nguồn.
 - Bản v2 nằm trên nhánh tính năng, **chưa đẩy vào port-data** (đẩy vào `port/ho_so/**` sẽ kích hoạt workflow live).
 - Số đếm sau phiên: EXISTING 111 · NEEDS_REWRITE 110 · QA_PASS 1 (CTR, chỉ đạt rubric v1) · bản nháp v2 có cấu trúc 10 · VERIFIED 0.
+
+
+---
+
+## 10. Phiên 2 (12/11/2026) — đối chiếu số Q3/26 cho VCB, CTG, MWG (EXACT NEXT STEP 3)
+
+**Kết quả thẳng: 0 số VERIFIED.** Không tìm được file BCTC hợp nhất Q3/26 gốc (trang quan hệ cổ đông của ba công ty không
+ra trong kết quả tìm kiếm; cổng CBTT chưa thử được). Việc làm được là đọc TOÀN VĂN bài báo dẫn BCTC và kiểm chéo từng số —
+đủ để nâng từ "tóm tắt tìm kiếm" lên SECONDARY có kiểm chéo, chưa đủ để QA_PASS.
+
+Công cụ: `tools/doi_chieu_bao_chi.py` (idempotent) → `data/ho_so_v2/{VCB,CTG,MWG}.json`: thêm `so_lieu` B1…, `mau_thuan`,
+`nguon_goc_con_thieu`; `qa.phien_ban = 2`, vẫn NEEDS_EVIDENCE.
+
+| Mã | Số thêm | Kiểm chéo đạt | Điều rút ra (chỉ là SECONDARY) |
+|---|---|---|---|
+| VCB | 15 | LNTT, dự phòng, LNTT 9T khớp nguồn thứ hai; LN trước dự phòng − dự phòng = LNTT; nhóm 3+4+5 = nợ xấu; nợ xấu / cho vay = 0,706% | Q3/26: LN trước dự phòng +45% nhưng dự phòng 6.184 tỷ (cùng kỳ 776) → LNTT −0,2%. Nợ nhóm 3 tăng 761 → 2.571, nhóm 4 302 → 1.657 trong 9 tháng; tỷ lệ nợ xấu 0,58% → 0,71%. Khớp trạng thái WEAKENED (mốc K2 SAI) và cho biết lý do: dự phòng, không phải thu nhập |
+| CTG | 15 | TOI khớp số NSI đến 0,1 tỷ và khớp tổng 7 cấu phần; dự phòng, LNTT khớp nguồn thứ hai; nợ xấu / cho vay = 1,204%; dự phòng / nợ xấu = 160,4% | Q3/26: TOI +27,4%, dự phòng 7.780 tỷ (+32,7%), LNTT +29%. Nợ xấu +17,6% từ đầu năm, tỷ lệ 1,1% → 1,2%, bao phủ 160%. "Thu nhập khác" 3.112 tỷ/quý là khoản cần tách (không đều) |
+| MWG | 14 | doanh thu và LNST cổ đông mẹ khớp NSI; doanh thu − giá vốn = LN gộp; LNST 9T khớp tổng 3 quý NSI | Biên gộp Q3/26 21,7%. LNST toàn bộ 3.521 vs cổ đông mẹ 3.094 → 427 tỷ lợi ích thiểu số. Tồn kho 35.054, vay ngắn hạn 27.774, đầu tư tài chính ngắn hạn 53.315. **Chưa có dòng tiền HĐKD** → câu hỏi "lãi chưa thành tiền (0,22)" vẫn mở |
+
+Việc đối chiếu còn đóng được một câu hỏi cũ của hồ sơ v2: cột "doanh thu quý theo NSI" của ngân hàng là **tổng thu nhập hoạt
+động** (CTG khớp trực tiếp; VCB khớp qua LN trước dự phòng + chi phí hoạt động = 25.431).
+
+Mâu thuẫn nguồn (không đưa vào số liệu): tỷ lệ nợ xấu CTG 1,2% (khớp phép chia) vs 2,89% (một bài khác); LNTT Q3 của VCB
+14.567 tỷ là số ƯỚC TÍNH của một báo cáo ngành trước công bố, không phải số báo cáo. Văn xuôi hồ sơ VCB cũ ("nợ xấu khoảng
+0,61%, bao phủ khoảng 279%") đã lỗi thời.
+
+Còn thiếu để QA_PASS: xem `nguon_goc_con_thieu` trong từng file. 7 mã Watchlist còn lại (HPG, MBB, VNM, HHV, FPT, IDC, BID)
+chưa làm bước này.

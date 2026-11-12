@@ -195,3 +195,54 @@ def test_su_kien_trong_yeu_mo_review_som():
 if __name__ == '__main__':
     import pytest
     sys.exit(pytest.main([__file__, '-q']))
+
+
+# ---------------------------------------------------------------- 12/11/2026 phiên 2 (audit lại + sửa)
+def test_cham_so_qua_ngay_chia_quyen_dung_gia_dieu_chinh():
+    """P1-L7: mã chia thưởng 1:1 ở phiên 3 — giá thô tụt 50% nhưng cổ đông không lỗ. Ảnh chụp giá thô báo −50%;
+    bảng giá điều chỉnh phải báo ~0% (trừ phí) và đếm phiên theo lịch thật kể cả ngày workflow không chụp."""
+    lich = [f'2026-11-{d:02d}' for d in range(2, 30)]
+    tho = {d: (100.0 if k < 3 else 50.0) for k, d in enumerate(lich)}
+    dc = {d: 50.0 for d in lich}                                      # điều chỉnh lùi: phẳng
+    B = ND.Bang(lich, [1000.0] * len(lich), {'AAA': dc})
+    gia = dict(VNINDEX={d: 1000.0 for d in lich[::2]}, AAA={d: tho[d] for d in lich[::2]})     # ảnh chụp thiếu nửa số phiên
+    so = [dict(id='x', ngay=lich[0], ma='AAA', gia0=100.0, vni0=1000.0)]
+    a = IN.cham_so(so, gia, moc=(10, 20), bang=B)[0]
+    assert a['vuot_10'] == -IN.PHI_KHU_HOI and a['vuot_20'] == -IN.PHI_KHU_HOI and 'điều chỉnh' in a['nguon_cham']
+    b = IN.cham_so(so, gia, moc=(10, 20))[0]
+    assert b['vuot_10'] < -40 and 'thô' in b['nguon_cham']           # đường cũ sai và phải tự gắn nhãn độ tin cậy thấp
+    assert 'vuot_20' not in b                                         # 13 ảnh chụp < 20 → không đoán
+    assert 'vuot_10' not in so[0]                                     # không sửa dòng sổ gốc
+
+
+def test_cham_so_gia_dieu_chinh_khong_nhin_truoc():
+    lich = [f'2026-11-{d:02d}' for d in range(2, 14)]
+    B = ND.Bang(lich, [1000.0] * len(lich), {'AAA': {d: 10.0 + k for k, d in enumerate(lich)}})
+    so = [dict(id='x', ngay=lich[5], ma='AAA', gia0=15.0, vni0=1000.0)]
+    a = IN.cham_so(so, {}, moc=(5, 20), bang=B)[0]
+    assert a['vuot_5'] == round((20.0 / 15.0 - 1) * 100 - IN.PHI_KHU_HOI, 2) and 'vuot_20' not in a
+
+
+def test_learning_curve_ic_cu_va_lich_su_thieu_ngay():
+    st = Path(tempfile.mkdtemp())
+    (st / 'pool_hoc.json').write_text(json.dumps(dict(ic_cu=-0.04, ic_moi=None, theo_nam=[])))
+    (st / 'lich_su_trong_so_tu_hoc.json').write_text(json.dumps([dict(cu=dict(ten='a'), moi=dict(ten='b')),
+                                                                 dict(ngay_ap='2026-11-06', cu=dict(ten='a'), moi=dict(ten='b'))]))
+    kq = LC.chay(st, None, None, [])
+    assert kq['chay_lui']['pool']['ic_cu'] == -0.04                   # trước: ic_moi rỗng làm mất ic_cu
+    assert kq['chay_lui']['pool']['canh_bao']
+    assert [x['ngay'] for x in kq['so_mo_hinh']['lich_su_doi']] == ['2026-11-06']     # dòng thiếu ngày áp không làm vỡ
+    assert all(x['ket_luan'].startswith('CHƯA ĐỦ MẪU') for x in kq['live']['intel'])
+
+
+def test_tu_gia_han_khong_thay_nguoi_review():
+    """P1-T4: máy tự gia hạn (quy_tu_dong = tu_gia_han) khi luận điểm còn ghi quý cũ → không được READY, bằng chứng ≤ C."""
+    b = _bundle(3, ready=('M00', 'M01'))
+    b['luan_diem'][0] = _luan('M00', quy='Q2/26')                       # chưa đọc Q3/26
+    b['danh_sach']['giai_ngan'] = [dict(ma='M00', duoc_mua=True, quy_tu_dong=dict(trang_thai='tu_gia_han')),
+                                   dict(ma='M01', duoc_mua=True)]
+    kq = IN.chay(b, _D(3), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
+    r = {x['ma']: x for x in kq['watchlist']}
+    assert 'AUTO_EXTENDED' in [i['id'] for i in r['M00']['issues']]
+    assert r['M00']['evidence_level'] == 'C' and 'M00' not in kq['ready']
+    assert 'M01' in kq['ready']                                         # mã đã đọc quý mới không bị ảnh hưởng

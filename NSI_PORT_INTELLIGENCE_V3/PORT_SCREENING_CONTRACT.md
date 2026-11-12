@@ -43,7 +43,7 @@ TĂNG TRƯỞNG THỰC (≥ 10%, doanh thu tăng, tiền KD/LN ≥ 0,5 với phi
 
 ## Issue theo mã (`issues_ma`)
 P0: DATA, THESIS_INVALIDATED (giá ≤ `vo_hieu_gia` hoặc ≥ 2 mốc SAI), QUARTER_REVIEW (`quy_tu_dong = can_review`).
-P1: THESIS_WEAKENED, STALE_THESIS, MACHINE_DISSENT, NO_PROFILE, PROFILE_QA (≠ QA_PASS), NO_INVALIDATION, NO_FUNDA_CHECKPOINT.
+P1: THESIS_WEAKENED, STALE_THESIS, AUTO_EXTENDED (máy tự gia hạn, luận điểm còn ghi quý cũ — phiên 2), MACHINE_DISSENT, NO_PROFILE, PROFILE_QA (≠ QA_PASS), NO_INVALIDATION, NO_FUNDA_CHECKPOINT.
 P2: FUNDA_GAP.
 
 ## Mức bằng chứng

@@ -79,3 +79,38 @@ nghiên cứu, không luật giao dịch. Rollback: xóa file state tương ứn
 3. Walk-forward cho `intel.chat_luong` dùng đúng thủ tục `pool_hoc` (năm chưa thấy, 60/120/250 phiên) — cần `port_gia.npz` +
    `funda_raw2.json` trên CI; nếu IC ≤ 0 thì bỏ thành phần đó, ghi kết quả vào đây. Trước đó chất lượng chỉ là mô tả.
 4. Đề xuất luật hạ cấp: champion có IC OOS < 0 hai kỳ đánh giá liền → chỉ dùng làm lọc, không xếp hạng (cần anh Sơn duyệt).
+
+---
+
+## 7. R52 — kiểm định ngoài mẫu điểm chất lượng `intel.chat_luong` (phiên 2, 12/11/2026)
+
+**Trạng thái: mã + test xong; KẾT QUẢ THẬT CHƯA CÓ** (phiên cloud không có giá dài/BCTC từng dòng). Cho tới khi có kết quả,
+`chat_luong` vẫn là EXPERIMENTAL và việc nó chiếm 60% điểm ưu tiên Watchlist là giả định chưa kiểm.
+
+Thiết kế (`research/r52_intel_wf.py`):
+
+| Hạng mục | Cách làm |
+|---|---|
+| BCTC | chỉ quý có `avail` ≤ ngày mẫu (luồng cơ bản); chuỗi cắt tại chỗ hổng, không nội suy; cần ≥ 8 quý liền nhau |
+| Vũ trụ | top 110 theo GTGD trung bình 60 phiên TRƯỚC ngày mẫu (không dùng danh sách thanh khoản hôm nay) |
+| Mẫu | 5 phiên một ngày mẫu, từ 2020 |
+| Nhãn | giá điều chỉnh, (mã/VNI) sau 60/120/250 phiên, trừ phí khứ hồi 0,40%; chưa đủ phiên → bỏ |
+| Thước đo | IC hạng theo ngày (≥ 20 mã); top 10 − cả rổ; theo năm; theo nhóm ngành; theo từng thành phần điểm; theo nhãn tăng trưởng |
+| t-thống kê | chỉ trên các ngày cách nhau ≥ n phiên (nhãn không chồng) |
+| Cổng (không nới) | kỳ chính 120p: IC dương ≥ 2/3 số năm · IC TB > 0 · t ≥ 2. < 3 năm hoặc không tính được t → CHƯA ĐỦ MẪU |
+| Trượt thì | `chat_luong` chỉ còn là mô tả; đề xuất đổi `uu_tien` sang chỉ dùng pitch 70/30 + issue (cần anh Sơn duyệt) |
+
+Giới hạn đã ghi trong kết quả: cờ lãi bất thường (`tim`) và cổng CFO/ICR (`block`) của bot không dựng lại theo ngày được →
+để trung tính; mã hủy niêm yết chỉ có nếu nguồn giá còn giữ; công thức viết sau khi đã biết lịch sử nên đây là kiểm định công
+thức cố định theo năm, không thay được sổ live `so_intel.json`.
+
+Test (`tests/test_r52_intel_wf.py`, 7): đổi số các quý chưa công bố → điểm không đổi; vũ trụ chỉ thấy GTGD trước ngày mẫu;
+nhãn trừ đúng phí và không đoán khi thiếu phiên; cổng QUA với tín hiệu cài sẵn; cổng không cho qua nhiễu thuần (≤ 1/5 hạt
+giống); thiếu mẫu → không qua.
+
+## 8. Sổ intel: chấm bằng giá điều chỉnh (P1-L7)
+Trước: chấm bằng ảnh chụp giá thô `state/gia.json` → sai qua ngày chia quyền và khi thiếu ảnh. Nay: có `port_gia.npz` thì chấm
+bằng tỷ số giá điều chỉnh trên lịch giao dịch thật; không có thì giữ cách cũ và gắn `nguon_cham = ảnh chụp giá thô … độ tin
+cậy thấp`; learning curve đếm riêng số mẫu chấm bằng giá thô (`cham_bang_gia_tho`) và ghi ĐỦ MẪU chỉ khi ≥ 30. Ba sổ cũ
+(`so_du_doan`, `so_bat_dong`, mốc giá luận điểm) vẫn dùng ảnh chụp giá thô — các tỷ lệ đúng/sai 20 phiên ở §2 vì vậy có thể
+lệch nếu trong kỳ có mã chia quyền; chưa sửa vì sửa là đổi lịch sử chấm (cần anh Sơn quyết).

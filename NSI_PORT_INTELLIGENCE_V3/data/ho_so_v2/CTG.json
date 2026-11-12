@@ -68,6 +68,26 @@
    "ngay": "2026-10-28",
    "url_hoac_so_van_ban": "port-data:port/ho_so/CTG.json",
    "trang": null
+  },
+  {
+   "id": "N3",
+   "loai": "BAO_CHI",
+   "ten": "MekongAsean: \"VietinBank soán 'ngôi vương' về lợi nhuận quý 3 của Vietcombank\"",
+   "ky": "Q3/26",
+   "ngay": "2026-11-02",
+   "url_hoac_so_van_ban": "https://mekongasean.vn/vietinbank-soan-ngoi-vuong-ve-loi-nhuan-quy-3-cua-vietcombank-61386.html",
+   "trang": null,
+   "ghi_chu": "bài ghi rõ BCTC hợp nhất"
+  },
+  {
+   "id": "N4",
+   "loai": "BAO_CHI",
+   "ten": "BBW: \"VietinBank trích lập gần 7.800 tỉ đồng dự phòng quý III, lợi nhuận vẫn tăng 29%\"",
+   "ky": "Q3/26",
+   "ngay": "2026-11-03",
+   "url_hoac_so_van_ban": "https://bbw.vn/vietinbank-trich-lap-gan-7800-ti-dong-du-phong-quy-iii-loi-nhuan-van-tang-29-61285.html",
+   "trang": null,
+   "ghi_chu": "chỉ đọc trích đoạn kết quả tìm kiếm"
   }
  ],
  "so_lieu": [
@@ -334,6 +354,201 @@
    "cach_tinh": null,
    "ngay_kiem": null,
    "nguoi_kiem": null
+  },
+  {
+   "id": "B1",
+   "chi_tieu": "Thu nhập lãi thuần quý",
+   "gia_tri": 21816,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "khớp N4 (21.816; +27%)"
+  },
+  {
+   "id": "B2",
+   "chi_tieu": "Lãi thuần dịch vụ quý",
+   "gia_tri": 2487,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B3",
+   "chi_tieu": "Thu nhập hoạt động khác (thuần) quý",
+   "gia_tri": 3112,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B4",
+   "chi_tieu": "Tổng thu nhập hoạt động quý",
+   "gia_tri": 28654,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "khớp NSI S13 (28.654,1) → số NSI là TỔNG THU NHẬP HOẠT ĐỘNG; tổng 7 cấu phần trong bài = 28.654"
+  },
+  {
+   "id": "B5",
+   "chi_tieu": "Chi phí hoạt động quý",
+   "gia_tri": 7185,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "28.654 − 7.185 = 21.469 (khớp LN trước dự phòng)"
+  },
+  {
+   "id": "B6",
+   "chi_tieu": "Chi phí dự phòng rủi ro quý",
+   "gia_tri": 7780,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "khớp N4 (7.780; quý I 7.701, quý II 5.300)"
+  },
+  {
+   "id": "B7",
+   "chi_tieu": "LN trước thuế quý",
+   "gia_tri": 13689,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "khớp N4 và 21.469 − 7.780 = 13.689"
+  },
+  {
+   "id": "B8",
+   "chi_tieu": "LN trước thuế 9 tháng",
+   "gia_tri": 39557,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B9",
+   "chi_tieu": "LN sau thuế 9 tháng (toàn bộ)",
+   "gia_tri": 31615,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "NSI 3 quý (cổ đông mẹ) = 8.917,0 + 11.740,1 + 10.834,8 = 31.491,9 — lệch 0,4%"
+  },
+  {
+   "id": "B10",
+   "chi_tieu": "Chi phí dự phòng 9 tháng",
+   "gia_tri": 20781,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/26",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "7.701 + 5.300 + 7.780 = 20.781 (khớp N4)"
+  },
+  {
+   "id": "B11",
+   "chi_tieu": "Nợ xấu (nhóm 3–5) cuối kỳ (+17,6% từ đầu năm)",
+   "gia_tri": 25781,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B12",
+   "chi_tieu": "Cho vay khách hàng cuối kỳ",
+   "gia_tri": 2141458,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B13",
+   "chi_tieu": "Tỷ lệ nợ xấu cuối kỳ (đầu năm 1,1%)",
+   "gia_tri": 1.2,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "25.781 / 2.141.458 = 1,204% (khớp phép chia)"
+  },
+  {
+   "id": "B14",
+   "chi_tieu": "Dự phòng rủi ro cho vay khách hàng cuối kỳ (đầu năm 34.810)",
+   "gia_tri": 41353,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "B15",
+   "chi_tieu": "Tỷ lệ bao phủ nợ xấu cuối kỳ (đầu năm 159%)",
+   "gia_tri": 160,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": "N3",
+   "trang_thai": "SECONDARY",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-12",
+   "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
+   "doi_chieu": "41.353 / 25.781 = 160,4% (khớp phép chia)"
   }
  ],
  "trang_thai_van_ban": {
@@ -418,7 +633,7 @@
   "cau_hoi": []
  },
  "qa": {
-  "phien_ban": 1,
+  "phien_ban": 2,
   "trang_thai": "NEEDS_EVIDENCE",
   "ly_do": [
    "thiếu catalyst đo được",
@@ -426,8 +641,26 @@
    "chỉ tiêu ngành chưa có: NIM, CASA, chi phí vốn (COF), nợ xấu nhóm 3–5 + nhóm 2"
   ],
   "scanner": "ho_so_v2.py + audit_ho_so.py",
-  "ngay": "2026-11-11",
+  "ngay": "2026-11-12",
   "nguoi_duyet": null,
-  "ghi_chu": "Cấu trúc v2 đủ; chưa QA_PASS vì chưa có số VERIFIED và văn xuôi chưa đối chiếu."
- }
+  "ghi_chu": "Phiên 2: thêm 15 số Q3/26 từ bài báo đã đọc toàn văn, có kiểm chéo (SECONDARY). 0 số VERIFIED — chưa có BCTC gốc/số trang nên CHƯA QA_PASS."
+ },
+ "mau_thuan": [
+  {
+   "chi_tieu": "Tỷ lệ nợ xấu 30/09/2026",
+   "gia_tri_a": "1,2% (MekongAsean; khớp 25.781 / 2.141.458)",
+   "gia_tri_b": "2,89% (VnBusiness \"Lợi nhuận Big 3 tăng mạnh…\")",
+   "xu_ly": "dùng 1,2% vì khớp phép chia từ số tuyệt đối; 2,89% không khớp số nào đã đọc — cần BCTC gốc để đóng"
+  }
+ ],
+ "nguon_goc_con_thieu": [
+  "BCTC hợp nhất Q3/26 gốc + số trang",
+  "NIM",
+  "CASA",
+  "chi phí vốn",
+  "nợ nhóm 2 và từng nhóm 3/4/5",
+  "CAR",
+  "cấu phần \"thu nhập hoạt động khác\" 3.112 tỷ (thu hồi nợ đã xử lý? — không đều)",
+  "LN sau thuế quý toàn bộ"
+ ]
 }

@@ -229,8 +229,9 @@ def review_quy(x: dict, quy_moi: str | None, c: dict, gia: float | None, nhom: s
     for k in kc:
         if k.get('trang_thai') == 'mo' and k.get('loai') == 'funda':
             cau_hoi.append(f"Mốc {k.get('id')} ({k.get('quy')}): {k.get('noi_dung', '')[:120]}")
+    # 12/11/2026 phiên 2 (P1-T4): máy tự gia hạn mà luận điểm vẫn ghi quý cũ = CHƯA ai đọc BCTC quý mới
     return dict(trang_thai=st, ly_do=ly, cau_hoi=cau_hoi[:6], so_moc_dong=len(dong), so_moc_sai=len(sai),
-                so_moc_dung=len(dung))
+                so_moc_dung=len(dung), tu_gia_han_chua_doc=bool(tu_gia_han and b and (not a or a < b)))
 
 
 TU_SU_KIEN = ('trái phiếu', 'phát hành', 'pha loãng', 'thoái vốn', 'khởi tố', 'thanh tra', 'điều tra', 'chậm tiến độ',
@@ -268,6 +269,10 @@ def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str
         add('P1', 'THESIS_WEAKENED', '; '.join(rv['ly_do']) or 'số 4 quý ngược chiều luận điểm', 'trả lời câu hỏi phản biện')
     if rv['trang_thai'] == 'NEEDS_EVIDENCE':
         add('P1', 'STALE_THESIS', '; '.join(rv['ly_do']), 'cập nhật quy_bctc sau khi đọc BCTC quý mới')
+    if rv.get('tu_gia_han_chua_doc'):
+        # Tự gia hạn không được thay cho người review: giữ trạng thái luận điểm nhưng trần bằng chứng ở mức C (không READY).
+        add('P1', 'AUTO_EXTENDED', 'máy tự gia hạn sang quý mới, luận điểm vẫn ghi quý cũ — chưa ai đối chiếu BCTC quý mới',
+            'người review đọc BCTC quý mới rồi cập nhật quy_bctc')
     if hs.get('chua_tra_loi'):
         add('P1', 'MACHINE_DISSENT', 'máy nói ngược chưa được trả lời: ' + ', '.join(hs['chua_tra_loi']),
             'ghi phan_bien_may.<máy> trong luận điểm')
@@ -502,17 +507,32 @@ def ghi_so(state: Path, kq: dict, gia: dict) -> dict:
     return dict(so_dong=len(so), dong_moi=moi, review_moi=them, lich_su_review=ls[-200:])
 
 
-def cham_so(so: list[dict], gia: dict, moc=(20, 60, 120, 250)) -> list[dict]:
-    """Kết quả sau n phiên ĐÃ CHỤP: hơn VN-Index (%), trừ phí khứ hồi. Không có đủ phiên → None (không đoán)."""
+def cham_so(so: list[dict], gia: dict, moc=(20, 60, 120, 250), bang=None) -> list[dict]:
+    """Kết quả sau n phiên: hơn VN-Index (%), trừ phí khứ hồi. Không có đủ phiên → không ghi (không đoán).
+
+    12/11/2026 (audit phiên 2, P1-L7): sổ giá `state/gia.json` là ảnh chụp giá đóng cửa THÔ mỗi lượt chạy — qua ngày
+    chia cổ tức/tách/thưởng giá thô tụt mà không phải lỗ, và ngày nào workflow không chạy thì thiếu ảnh nên "n phiên"
+    bị đếm thiếu. Với kỳ 60–250 phiên sai số này đủ làm lệch kết luận. Vì vậy khi lượt chạy có bảng giá ĐIỀU CHỈNH
+    (`bang` = nhan_dinh.Bang dựng từ port_gia.npz, lịch giao dịch thật) thì chấm bằng tỷ số giá điều chỉnh trên lịch
+    thật; chỉ khi không có mới lùi về ảnh chụp và ghi rõ nguồn để người đọc biết mức tin cậy."""
     v = gia.get('VNINDEX') or {}
     out = []
     for r in so:
-        s = gia.get(r['ma']) or {}
-        ps = [(d, p) for d, p in sorted(s.items()) if d > r['ngay'] and d in v]
         o = dict(r)
-        for n in moc:
-            if r.get('gia0') and r.get('vni0') and len(ps) >= n:
-                d, p = ps[n - 1]
-                o[f'vuot_{n}'] = round(((p / r['gia0']) / (v[d] / r['vni0']) - 1) * 100 - PHI_KHU_HOI, 2)
+        a = None if bang is None else bang.c.get(r['ma'])
+        i = None if bang is None else bang.pos.get(r['ngay'])
+        if a is not None and i is not None and a[i] > 0 and bang.vni[i] > 0:
+            o['nguon_cham'] = 'giá điều chỉnh, lịch giao dịch thật (port_gia.npz)'
+            for n in moc:
+                if i + n < len(bang.lich) and a[i + n] > 0 and bang.vni[i + n] > 0:
+                    o[f'vuot_{n}'] = round(float((a[i + n] / a[i]) / (bang.vni[i + n] / bang.vni[i]) - 1) * 100 - PHI_KHU_HOI, 2)
+        else:
+            o['nguon_cham'] = 'ảnh chụp giá thô (chưa điều chỉnh quyền, có thể thiếu phiên) — độ tin cậy thấp'
+            s = gia.get(r['ma']) or {}
+            ps = [(d, p) for d, p in sorted(s.items()) if d > r['ngay'] and d in v]
+            for n in moc:
+                if r.get('gia0') and r.get('vni0') and len(ps) >= n:
+                    d, p = ps[n - 1]
+                    o[f'vuot_{n}'] = round(((p / r['gia0']) / (v[d] / r['vni0']) - 1) * 100 - PHI_KHU_HOI, 2)
         out.append(o)
     return out

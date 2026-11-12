@@ -563,7 +563,15 @@ def build(now: datetime | None = None) -> dict:
         bundle['intel'] = kq
         hoc_nd = (bundle.get('nhan_dinh') or {}).get('hoc')
         champ = (bundle.get('nhan_dinh') or {}).get('trong_so')
-        bundle['learning'] = LC.chay(STATE, hoc_nd, champ, IN.cham_so(rj(STATE / 'so_intel.json', []), gia))
+        # 12/11/2026 (P1-L7): có port_gia.npz thì chấm sổ intel bằng giá điều chỉnh trên lịch thật, không dùng ảnh chụp giá thô
+        bang_dc = None
+        try:
+            _pg = VM._port_gia()
+            if _pg:
+                bang_dc = VM._bang_nhan_dinh(D, _pg)[0]
+        except Exception as e2:  # noqa: BLE001
+            print('intel: không dựng được bảng giá điều chỉnh, chấm bằng ảnh chụp:', repr(e2))
+        bundle['learning'] = LC.chay(STATE, hoc_nd, champ, IN.cham_so(rj(STATE / 'so_intel.json', []), gia, bang=bang_dc))
     except Exception as e:  # noqa: BLE001
         import traceback
         bundle['intel_loi'] = f'{e!r}'

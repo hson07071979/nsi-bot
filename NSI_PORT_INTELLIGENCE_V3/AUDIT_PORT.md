@@ -126,3 +126,48 @@ luật cũ giữ nguyên) · OPEN · DECISION_NEEDED (đụng luật/trọng s�
 Chưa merge: không cần. Sau merge: `git revert <sha>` trên main. Dữ liệu mới V3 chỉ là file state thêm
 (`state/so_intel.json`, `state/lich_su_review.json`) — xóa được không ảnh hưởng phần cũ. Trang mới nằm ở khóa KV riêng
 (`port/page/mission*`, `port/page/hanh-trinh`), trang `/port` và `/port/ho-so` cũ không đổi.
+
+---
+
+## 7. Audit lại phiên 2 (12/11/2026, model Fable 5.2) — kiểm chứng bàn giao và phát hiện mới
+
+Cách làm: không tin tóm tắt; clone lại `nsi-bot` (nhánh này @ `9874b49`), `port-data@5e296a8`, `nguyensoninvest`, `nsi-tin`,
+chạy lại toàn bộ rồi mới đọc tài liệu.
+
+### 7.1 Những gì bàn giao nói và kết quả kiểm chứng
+
+| Điều bàn giao nói | Kiểm chứng | Kết quả |
+|---|---|---|
+| 92/92 test port | chạy lại đúng lệnh trong `tests.yml` | ĐÚNG — 92 passed |
+| Phễu 110 → 62 → WL 10 (CTG, HPG, MBB, VNM, VCB, MWG, HHV, FPT, IDC, BID) → READY 0 | chạy `port/build.py` offline trên port-data thật | ĐÚNG — trùng từng mã, từng trạng thái review |
+| Idempotent | chạy 2 lần liên tiếp, `diff -r port/state` | ĐÚNG — không khác file nào |
+| Không file PROD nào đổi | `git diff 211fbd9..HEAD --stat` ngoài `port/`, `tests/test_port_intel_v3.py`, `NSI_PORT_INTELLIGENCE_V3/` | ĐÚNG — chỉ còn `port.yml` (+4 dòng) và `tests.yml` (1 dòng) |
+| Playwright desktop/mobile 0 lỗi, 2 trang mới | chạy lại `t_mission.js`, `t_ht.js` với gói dữ liệu vừa dựng | ĐÚNG — `errs: []`, không tràn ngang, tìm/lọc/so sánh/drawer đạt |
+| `node tests/test_trang_port.mjs` đạt | chạy lại | ĐÚNG |
+| "Mạng chặn mekongasean.vn" | WebFetch | KHÔNG CÒN ĐÚNG ở phiên này — đọc được toàn văn (xem AUDIT_HO_SO §10) |
+| Next step 1: "chạy workflow trên nhánh bằng workflow_dispatch với ref nhánh để có bundle CI thật" | đọc `port.yml` | **SAI** — bước checkout ghi cứng `ref: main`; chọn nhánh khi bấm Run chỉ đổi file workflow, mã chạy vẫn là `main`. Muốn có bundle V3 thật phải merge (hoặc tạm sửa `ref`) — xem P1-O5 |
+| "Proxy chặn artifact/blob" | `gh api …/actions/caches` | ĐÚNG — API Actions bị chặn; không lấy được cache `bctc-`/`port-gia-` |
+
+### 7.2 Phát hiện mới (bàn giao chưa có)
+
+| ID | Mức | Vị trí | Bằng chứng | Hậu quả | Xử lý | Trạng thái |
+|---|---|---|---|---|---|---|
+| P1-L7 | P1 | `intel.cham_so` (và mọi sổ dùng `state/gia.json`: `so_du_doan`, `so_bat_dong`, mốc giá luận điểm) | `build.snapshot` chụp `lookup.price` (giá đóng cửa thô) mỗi lượt chạy; `gia0` đóng băng lúc ghi | (a) qua ngày chia cổ tức/thưởng/tách, giá thô tụt → sổ ghi lỗ giả; (b) ngày workflow không chạy thì thiếu ảnh → "n phiên" đếm thiếu. Với kỳ 60–250 phiên của sổ intel, sai số đủ đảo kết luận | Sổ intel: chấm bằng giá ĐIỀU CHỈNH trên lịch thật khi có `port_gia.npz`; không có thì lùi về ảnh chụp và gắn nhãn "độ tin cậy thấp" (`nguon_cham`). 2 test mới | FIXED cho sổ intel · OPEN cho 3 sổ cũ (không tự sửa để không đổi lịch sử chấm — cần anh Sơn quyết) |
+| P2-L8 | P2 | `learning_curve.chay_lui` | `ic_cu=ph.get('ic_moi') and ph.get('ic_cu')` — khi `ic_moi` rỗng thì mất luôn `ic_cu` | Trang không hiện IC thang đang dùng đúng lúc cần cảnh báo | Lấy thẳng `ic_cu` + test | FIXED |
+| P2-L9 | P2 | `learning_curve.so_mo_hinh` | dòng lịch sử thiếu `ngay_ap` → so sánh chuỗi với `None` → TypeError, cả khối learning mất (bị try/except nuốt) | Mission Control trống phần học | Bỏ qua dòng thiếu ngày + test | FIXED |
+| P1-O5 | P1 | `port.yml` bước "Mã nguồn (main)" | `ref: main` ghi cứng | Không có cách chạy thử nhánh trên CI với cache thật trước khi merge → mọi thay đổi port chỉ được thử offline (thiếu BCTC từng dòng + giá dài) | Đề xuất: `ref: ${{ github.event_name == 'workflow_dispatch' && github.ref_name || 'main' }}` **và** bỏ đẩy KV + ghi port-data khi ref ≠ main | DECISION_NEEDED (đụng đường ghi KV/port-data → không tự sửa) |
+| P1-T4 | P1 | `intel.review_quy` | `quy_tu_dong = tu_gia_han` làm tắt NEEDS_EVIDENCE: máy tự gia hạn (không ai đọc BCTC) vẫn có thể lên mức bằng chứng B | Trên CI (có `funda_raw2`) một mã có thể READY mà chưa ai đối chiếu quý mới. Hiện bị chặn gián tiếp vì 110/111 hồ sơ chưa QA_PASS — nhưng đó là may, không phải thiết kế | Thêm issue P1 `AUTO_EXTENDED` khi máy tự gia hạn mà `quy_bctc` còn cũ → bằng chứng ≤ C, không READY. Chỉ siết trong lớp V3, không đụng luật giải ngân. Test `test_tu_gia_han_khong_thay_nguoi_review` | FIXED |
+| P2-D2 | P2 | `intel.kiem_du_lieu` | ngưỡng 4 ngày lịch | Kỳ nghỉ Tết (≥ 5 ngày) khóa mọi READY dù dữ liệu là phiên mới nhất | Đếm theo phiên giao dịch thay vì ngày lịch | OPEN (an toàn theo hướng chặt — không gấp) |
+| P2-S2 | P2 | `chat_luong` cho ngân hàng | CTG 100/100 dù không có NIM/CASA/nợ nhóm 2 | Điểm tuyệt đối trên dữ liệu thiếu chỉ tiêu ngành dễ bị đọc là "hoàn hảo" | `do_phu` đã ghi "x/4 chỉ tiêu"; nên hiện thêm số chỉ tiêu ngành còn thiếu ngay cạnh điểm | OPEN (UI) |
+
+### 7.3 Kiểm định điểm chất lượng (EXACT NEXT STEP 2) — đã viết, CHƯA có kết quả thật
+
+`research/r52_intel_wf.py` + `tests/test_r52_intel_wf.py` (7 test, dữ liệu tổng hợp). Chi tiết ở LEARNING_EVALUATION §7.
+Chưa chạy được trên dữ liệu thật: phiên cloud không có `fa.npz`/`funda_raw2.json` và không gọi được API Actions.
+Cách chạy: Actions → "Nghiên cứu" → Run workflow → Branch `claude/determined-dijkstra-eyo426` → script `r52_intel_wf.py`
+(workflow này checkout đúng nhánh được chọn; không ghi gì ra ngoài artifact `nghien-cuu`).
+
+### 7.4 Bằng chứng không ảnh hưởng PROD (phiên 2)
+Thêm so với §5: `research/r52_intel_wf.py`, `tests/test_r52_intel_wf.py`, `research.yml` (chỉ thêm 1 đường artifact),
+`tests.yml` (thêm 1 file test). Không đổi `danh_sach.py`, `giai_ngan.py`, `sim.py`, thang pool, trọng số nhận định, bất kỳ
+file PROD nào. Không ghi port-data / nguyensoninvest / nsi-tin / KV. Chưa merge, chưa deploy.
