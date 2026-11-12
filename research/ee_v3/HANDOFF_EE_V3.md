@@ -1,6 +1,6 @@
 # NSI V3 — Trading Entry/Exit Expansion (EE-V3) · Báo cáo bàn giao cho auditor
 
-**Ngày:** 12/11/2026 · **Nhánh:** `claude/ee-v3-preview` (tách từ `main` @ `4040a9e`, merge PR #47 R52) · **Chế độ:** NGHIÊN CỨU / PREVIEW
+**Ngày:** 12/11/2026 · **Nhánh:** `claude/ee-v3-preview` (rebase lên `main` @ `889ccf6`, merge PR #48 R52b; số liệu chạy trên `4040a9e` — hai commit chênh lệch chỉ sửa `port/` + tài liệu port V3, không đụng engine/PROD; test port 35/35 và EE-V3 19/19 chạy lại sau rebase) · **Chế độ:** NGHIÊN CỨU / PREVIEW
 **Dữ liệu:** FireAnt + Vietcap tải mới trong phiên làm việc (2017-01-03 → 2026-11-12, 2.462 phiên, 1.221 mã gồm cả mã đã ngừng giao dịch). Giao dịch backtest từ **2019-01-02** (cùng mốc PROD); 2017–2018 chỉ để khởi động chỉ báo.
 
 ---
