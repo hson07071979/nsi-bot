@@ -105,5 +105,22 @@
     "file": "evidence/r52_intel_wf.json",
     "git_sha": "00eb282"
   },
-  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN"
+  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN",
+  "dang_lam_do": {
+    "luc": "2026-11-12 18:21 — anh Sơn tạm dừng (đóng máy)",
+    "viec": "Nâng số Q3/26 lên VERIFIED từ BCTC gốc",
+    "ctg_da_co_ban_goc": {
+      "nguon": "investor.vietinbank.vn → Tải về → 'Báo cáo tài chính hợp nhất Quý III/2026' (61 trang, bản scan, công bố 30/10/2026)",
+      "url": "https://investor.vietinbank.vn/documents/20126/1872056/BCTC%20hop%20nhat%20Quy%203.2026.pdf.pdf/705b46cf-4b1f-7981-7487-131330123101",
+      "da_doc": "KQHĐ hợp nhất Q3/2026 trang PDF 6 (in số 4) và 7 (in số 5), đơn vị triệu đồng: thu nhập lãi thuần 21.815.808 (Q3/25 17.175.718); lãi dịch vụ 2.486.532; ngoại hối 1.169.528; CK kinh doanh (33.759); CK đầu tư 49.333; lãi thuần HĐ khác 3.112.371 (thu 8.169.917 − chi 5.057.546); góp vốn 54.310; chi phí HĐ 7.185.474; LN trước dự phòng 21.468.649; dự phòng 7.780.121 (Q3/25 5.863.409); LNTT 13.688.528 (Q3/25 10.614.390); LNST 10.871.287; LNST cổ đông NH 10.834.809 (Q3/25 8.448.784); 9T: LNTT 39.556.633, LNST cổ đông NH 31.491.848. Khớp NSI: TOI 28.654,1 và LNST mẹ 10.834,8.",
+      "chua_doc": "phân loại nợ nhóm 1–5 + dư nợ cho vay + giải trình (thuyết minh 24): OCR tiếng Việt cho thấy ứng viên ở trang PDF 23–24, 31, 39–40, 49 — cần đọc ảnh để xác nhận."
+    },
+    "con_lai": [
+      "ghi các số CTG trên vào data/ho_so_v2/CTG.json với trang_thai VERIFIED + trang (dùng tools/doi_chieu_bao_chi.py làm mẫu)",
+      "VCB, MWG: tìm BCTC gốc tương tự (trang IR) — curl từ môi trường làm việc tải được PDF, OCR có tiếng Việt (tesseract -l vie)",
+      "7 mã WL còn lại (IDC, FPT, VNM, HPG, HHV, MBB, VRE)",
+      "kiểm lượt Lọc port live 12/11 18h17 (port-data chưa có commit lúc 18h18)",
+      "nhánh claude/port-v3-r52b-ketqua chờ merge"
+    ]
+  }
 }
