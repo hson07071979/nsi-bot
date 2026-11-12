@@ -1,6 +1,6 @@
 {
-  "phien": "NSI Port Intelligence V3 — phiên 2, 12/11/2026 (tiếp nối phiên 1 bắt đầu 06:21)",
-  "model": "claude-fable-5-2 (Fable 5.2) ở phiên 2; phiên 1 do runtime chọn",
+  "phien": "NSI Port Intelligence V3 — phiên 3, 12/11/2026 chiều",
+  "model": "claude-opus-5-5 (Opus 5.5) ở phiên 3; phiên 2 Fable 5.2",
   "repo": "hson07071979/nsi-bot",
   "nhanh": "claude/determined-dijkstra-eyo426",
   "commit_goc_main": "211fbd92cbc9118e4f031a91de258821787897a9",
@@ -17,7 +17,7 @@
   "mo_hinh": {
     "nhan_dinh_champion": "ridge 2026-11-07 (tự đổi 06/11)",
     "pool": "thang 24/10 (IC OOS âm)",
-    "intel": "intel-v0.1 EXPERIMENTAL — R52 đã viết, CHƯA có kết quả ngoài mẫu"
+    "intel": "intel-v0.1 — R52 TRƯỢT cổng (t 0,84); chat_luong chỉ mô tả; R52b chờ chạy"
   },
   "pheu_offline_2026_11_11": {
     "universe": 110,
@@ -49,7 +49,7 @@
       "MWG": 14
     }
   },
-  "tests": "103/103 pytest (port + V3 21 + R52 7) + test_trang_port.mjs + Playwright desktop/mobile đạt (chạy lại ở phiên 2)",
+  "tests": "105/105 pytest + test_trang_port.mjs",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -73,27 +73,36 @@
     "P2-R2"
   ],
   "quyet_dinh_can_anh_son": [
+    "Công thức uu_tien sau R52: A giữ / B bỏ chất lượng (BID→VRE) / C rút gọn (chờ R52b)",
     "P0-R1 luật giải ngân nào là hiện hành",
     "P0-M1/M2 hạ cấp thang pool + bỏ điểm 'rẻ so với chính nó'",
     "P1-T3 bỏ ln_hoi khỏi xếp hạng",
     "P0-D1 danh_sach cũ có chặn khi thiếu cache không",
     "P1-L7 có chấm lại 3 sổ cũ bằng giá điều chỉnh không",
-    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)",
-    "merge nhánh để /port/mission, /port/hanh-trinh lên KV"
+    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)"
   ],
   "blocker": [
     "proxy chặn API GitHub Actions → không có cache bctc/port-gia, không đọc được kết quả run",
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) ANH SƠN: Actions → 'Nghiên cứu (không đăng web)' → Run workflow → Branch claude/determined-dijkstra-eyo426 → script r52_intel_wf.py; tải artifact 'nghien-cuu' (evidence/r52_intel_wf.json) và dán/đính kèm vào chat. 2) CLAUDE: đọc kết quả R52 → ghi vào LEARNING_EVALUATION §7; nếu cổng TRƯỢT thì soạn đề xuất đổi uu_tien (bỏ 0,6 × chất lượng) kèm test, KHÔNG tự áp; nếu QUA thì giữ và bỏ nhãn EXPERIMENTAL cho phần đã kiểm. 3) CLAUDE: lấy BCTC hợp nhất Q3/26 gốc của VCB, MWG, CTG (anh Sơn đính kèm PDF, hoặc tìm trên trang quan hệ cổ đông / cổng CBTT HOSE) → nâng các dòng B* trong data/ho_so_v2 lên VERIFIED kèm số trang, điền nguon_goc_con_thieu (NIM, CASA, nợ nhóm 2, bao phủ; dòng tiền HĐKD của MWG). 4) CLAUDE: chạy tools/doi_chieu_bao_chi.py kiểu tương tự cho 7 mã WL còn lại (HPG, MBB, VNM, HHV, FPT, IDC, BID). 5) Chỉ khi ≥ 1 hồ sơ WL đạt QA_PASS và R52 có kết quả mới mở bước 3 (tầm soát chuyên sâu) cho đúng các mã đó.",
+  "exact_next_step": "1) ANH SƠN: Actions → 'Nghiên cứu (không đăng web)' → Run workflow → Branch claude/port-v3-r52 → script r52_intel_wf.py (R52b); gửi lại r52_intel_wf.json. Đồng thời quyết A/B/C cho uu_tien (có thể chờ R52b). 2) CLAUDE: đọc R52b → ghi LEARNING_EVALUATION §7.2; nếu anh duyệt B/C thì đổi uu_tien + test + chạy lại build so WL. 3) CLAUDE: BCTC hợp nhất Q3/26 gốc VCB, MWG, CTG → nâng B* lên VERIFIED (cần PDF hoặc trang IR). 4) Đối chiếu số Q3/26 cho 7 mã WL còn lại. 5) Tầm soát chuyên sâu chỉ mở khi ≥ 1 hồ sơ WL QA_PASS.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
-  "handoff": "handoff/HANDOFF_2026-11-12_phien2.md (thay HANDOFF_2026-11-12_1120.md)",
+  "handoff": "handoff/HANDOFF_2026-11-12_phien3.md",
   "da_sua_phien_2": [
     "P1-L7 (sổ intel)",
     "P2-L8",
     "P2-L9",
     "P1-T4"
   ],
-  "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có."
+  "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
+  "repo_trang_thai": "PR #46 đã merge vào main @04b6216 (= 00eb282). Phiên 3 ở nhánh claude/port-v3-r52, chưa PR/merge.",
+  "r52": {
+    "ket_luan": "TRƯỢT",
+    "ic_120p": 0.0511,
+    "nam_duong": "6/7",
+    "t": 0.84,
+    "file": "evidence/r52_intel_wf.json",
+    "git_sha": "00eb282"
+  }
 }

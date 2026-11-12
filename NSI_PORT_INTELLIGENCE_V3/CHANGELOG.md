@@ -41,3 +41,21 @@ Mọi luật giải ngân, thang pool, trọng số nhận định, 3 sổ cũ, 
 
 ### Kiểm thử
 103/103 pytest (bộ port + V3 + R52); `test_trang_port.mjs` đạt; Playwright desktop/mobile 2 trang: 0 lỗi.
+
+
+## 2026-11-12 phiên 3 (nhánh `claude/port-v3-r52` từ main @04b6216 = PR #46; model Opus 5.5)
+
+### Kết quả R52 (anh Sơn chạy trên CI, mã @00eb282)
+Cổng 120 phiên TRƯỢT: IC 0,051, 6/7 năm dương, t 0,84. Phần tăng trưởng IC ≤ 0; top 10 thua cả rổ 2025–2026.
+Lưu nguyên kết quả: `evidence/r52_intel_wf.json`. Phân tích: LEARNING_EVALUATION §7.1.
+
+### Thay đổi
+- `research/r52_intel_wf.py` → R52b: đo riêng phi tài chính, so tài chính vs phi tài chính, bảng nhóm ngưỡng 8 mã. +1 test.
+- `port/intel.py`: hằng `R52`; `chat_luong.trang_thai` ghi TRƯỢT; `phuong_an_xep_hang` (A/B/C, chỉ hiển thị); lưu `diem_pitch` trên từng mã;
+  câu mô tả `luat.uu_tien` ghi "R52 TRƯỢT — chờ duyệt đổi". +1 test.
+
+### GIỮ NGUYÊN
+Công thức `uu_tien` đang dùng, WATCHLIST/READY (đã kiểm trên dữ liệu 11/11: trùng từng mã), mọi luật giải ngân, PROD.
+
+### Kiểm thử
+105/105 pytest; `test_trang_port.mjs` đạt; build offline: intel_loi None, phễu 110 → 62 → 10 → 0.
