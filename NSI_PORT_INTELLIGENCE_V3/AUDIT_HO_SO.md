@@ -317,3 +317,28 @@ Mâu thuẫn nguồn (không đưa vào số liệu): tỷ lệ nợ xấu CTG 1
 
 Còn thiếu để QA_PASS: xem `nguon_goc_con_thieu` trong từng file. 7 mã Watchlist còn lại (HPG, MBB, VNM, HHV, FPT, IDC, BID)
 chưa làm bước này.
+
+
+---
+
+## 11. Phiên 4 (14/11/2026) — BCTC hợp nhất GỐC: CTG, MWG VERIFIED
+
+`tools/doi_chieu_bctc_goc.py` (idempotent) → `data/ho_so_v2/{CTG,MWG}.json`: nguồn `G0` (BCTC gốc, trang IR của doanh nghiệp),
+dòng `G1…` mức VERIFIED kèm trang in + trang PDF; dòng báo chí `B*` trùng chỉ tiêu được ghi `doi_chieu_goc`.
+
+| Mã | VERIFIED | Báo chí lệch gốc | Nguồn |
+|---|---|---|---|
+| CTG | 25 | không (mọi B* khớp ≤ 0,5%) | investor.vietinbank.vn — BCTC hợp nhất Q3/2026, 61 tr., KQHĐ tr.4–5, cho vay + nhóm nợ + dự phòng tr.37, giải trình tr.47 |
+| MWG | 18 | không | mwg.vn/bao-cao — BCTC hợp nhất Q3/2026, 51 tr., KQKD tr.6–7, LCTT tr.8 |
+| VCB | 0 | — | trang nhà đầu tư Vietcombank (14/11) mới đăng tới Q2/2026 → giữ SECONDARY |
+
+Phát hiện chỉ BCTC gốc mới cho thấy:
+- **CTG:** nợ nhóm 3 tăng 5 lần trong 9 tháng (1.491 → 7.523 tỷ), nhóm 2 +33%; tỷ lệ nợ xấu chỉ 1,10% → 1,20% vì đã dùng 14.195 tỷ dự phòng xử lý
+  nhóm 5. "Thu nhập khác" 3.112 tỷ là chênh của thu 8.170 tỷ − chi 5.058 tỷ (cùng kỳ chi 458 tỷ).
+- **MWG:** dòng tiền HĐKD 9T 3.044 tỷ = 0,33 × LNST, chỉ bằng 45% cùng kỳ, do tồn kho tăng 7.953 tỷ → xác nhận câu hỏi "lãi chưa thành tiền".
+  Lợi ích cổ đông không kiểm soát quý 427 tỷ (cùng kỳ 12,8 tỷ).
+
+**Vẫn NEEDS_EVIDENCE, chưa QA_PASS:** còn thiếu catalyst đo được và văn xuôi đối chiếu nguồn — việc của người review, không tự đặt.
+**Chưa nối vào pipeline:** `port/intel.py` đọc QA từ hồ sơ port-data (`port/ho_so/*.json`), không đọc `ho_so_v2` → số VERIFIED chưa ảnh hưởng
+WATCHLIST/READY (build 14/11: CTG/MWG vẫn mức D, NEEDS_REWRITE). Xem mục "Cần Fable 5.2 audit" trong handoff phiên 4.
+Còn lại: VCB (chờ IR đăng Q3), 7 mã WL chưa đối chiếu: IDC, FPT, VNM, HPG, HHV, MBB, VRE.

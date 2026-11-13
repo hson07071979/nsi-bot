@@ -79,3 +79,14 @@ Anh Sơn yêu cầu 4 điểm; cả 4 đều đúng với mã @5a7b174 và đã 
    A–Z (có mã đồng hạng bị đẩy ra) không được READY và mã bị đẩy ra được ghi rõ. 2 test (hòa ở ranh giới / hòa bên trong).
 110/110 pytest; build offline: dòng sổ A cài sẵn giữ nguyên, B ghi riêng, idempotent; WL như trước (IDC … VRE), READY 0, không hòa ở
 ranh giới; Playwright desktop/mobile 0 lỗi. Không đổi luật giải ngân, sim, PROD; rollback vẫn là đổi `CONG_THUC_UU_TIEN`.
+
+
+## 2026-11-12 17h50 — kết quả R52b (chỉ mô tả, không đổi công thức)
+R52b (#19 @4040a9e): phi tài chính cổng TRƯỢT (4/7 năm, IC 0,026, t 0,33); tiền/lãi phi tài chính t 1,47/0,91/−0,09 → tín hiệu R52 chủ yếu
+là hiệu ứng nhóm tài chính. `intel.R52.ghi_chu`, nhãn phương án C và LEARNING_EVALUATION §7.2b cập nhật. Công thức đang dùng vẫn B.
+
+
+## 2026-11-14 phiên 4 (nhánh `claude/port-v3-r52b-ketqua`, đã gộp main @752c928; model Fable 5.2 rồi Opus 5.5)
+- Kiểm live: `so_intel` port-data có 20 dòng công thức B (12/11, 13/11), READY 0 → lượt Lọc port chạy V3 + B thành công 2 phiên.
+- MỚI `tools/doi_chieu_bctc_goc.py`; `ho_so_v2/CTG.json` 25 số VERIFIED, `MWG.json` 18 số VERIFIED (BCTC gốc, có trang). Báo chí khớp gốc 100%.
+- Không đổi mã port/, luật giải ngân, PROD. 110/110 test; build offline intel_loi None, READY 0.

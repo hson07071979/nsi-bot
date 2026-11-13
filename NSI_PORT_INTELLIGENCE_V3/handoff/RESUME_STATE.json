@@ -1,6 +1,6 @@
 {
-  "phien": "NSI Port Intelligence V3 — phiên 3, 12/11/2026 chiều",
-  "model": "claude-opus-5-5 (Opus 5.5) ở phiên 3; phiên 2 Fable 5.2",
+  "phien": "phiên 4, 14/11/2026",
+  "model": "Fable 5.2 → Opus 5.5 (anh Sơn đổi)",
   "repo": "hson07071979/nsi-bot",
   "nhanh": "claude/determined-dijkstra-eyo426",
   "commit_goc_main": "211fbd92cbc9118e4f031a91de258821787897a9",
@@ -38,16 +38,21 @@
   },
   "ready_gate": "⊆ WL ∧ ∈ GIẢI NGÂN (danh_sach.py, duoc_mua) ∧ không P0 ∧ dữ liệu OK (funda_raw2 + port_gia.npz, asof ≤ 4 ngày) ∧ luận điểm không WEAKENED/INVALIDATED ∧ bằng chứng A/B",
   "ho_so": {
-    "existing": 111,
-    "needs_rewrite": 110,
-    "qa_pass": 1,
-    "v2_nhap": 10,
-    "verified_numbers": 0,
-    "secondary_kiem_cheo_q3_26": {
-      "VCB": 15,
-      "CTG": 15,
-      "MWG": 14
-    }
+    "qa_pass_wl": 0,
+    "verified": {
+      "CTG": 25,
+      "MWG": 18,
+      "VCB": 0
+    },
+    "chua_doi_chieu": [
+      "IDC",
+      "FPT",
+      "VNM",
+      "HPG",
+      "HHV",
+      "MBB",
+      "VRE"
+    ]
   },
   "tests": "110/110 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
   "issue_mo": [
@@ -86,9 +91,9 @@
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) ANH SƠN: merge nhánh claude/port-v3-uu-tien-b; gửi r52_intel_wf.json của research #19 (R52b, chạy trên main). 2) CLAUDE: đọc R52b (phi_tai_chinh, tai_chinh_vs_phi, theo_nhom) → ghi LEARNING_EVALUATION §7.2 → đề xuất giữ B / về A / chuyển C. 3) Kiểm lượt 'Lọc port' đầu tiên trên main mới (cron 18h17 hoặc sau daily): thành công, bundle có intel, intel_loi null, KV có port/page/mission và port/page/hanh-trinh; mở /port/mission thật (cần anh đăng nhập trang quản trị). 4) BCTC Q3/26 gốc VCB/MWG/CTG → VERIFIED. 5) Đối chiếu 7 mã WL còn lại.",
+  "exact_next_step": "1) Anh Sơn merge claude/port-v3-r52b-ketqua. 2) Fable 5.2: audit + làm 'can_fable_audit' theo thứ tự (bắt đầu nối ho_so_v2). 3) Đối chiếu BCTC gốc 7 mã WL còn lại + VCB khi IR đăng. 4) Người review viết catalyst CTG/MWG → xét QA_PASS → mới mở tầm soát chuyên sâu.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
-  "handoff": "handoff/HANDOFF_2026-11-12_phien3.md",
+  "handoff": "handoff/HANDOFF_2026-11-14_phien4.md",
   "da_sua_phien_2": [
     "P1-L7 (sổ intel)",
     "P2-L8",
@@ -96,7 +101,7 @@
     "P1-T4"
   ],
   "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
-  "repo_trang_thai": "PR #46, #47 đã merge (main @4040a9e). Công thức B + 4 sửa audit ở nhánh claude/port-v3-uu-tien-b, chưa merge.",
+  "repo_trang_thai": "main @752c928 có V3 + công thức B (PR #46–#48). Nhánh claude/port-v3-r52b-ketqua (R52b + BCTC gốc CTG/MWG) chưa merge.",
   "r52": {
     "ket_luan": "TRƯỢT",
     "ic_120p": 0.0511,
@@ -105,5 +110,14 @@
     "file": "evidence/r52_intel_wf.json",
     "git_sha": "00eb282"
   },
-  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN"
+  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN",
+  "live": "Lọc port chạy V3 + B 12/11 và 13/11, READY 0",
+  "can_fable_audit": [
+    "nối ho_so_v2 vào intel/port-data",
+    "P1-L7 3 sổ cũ",
+    "P1-O5 port.yml chạy mã nhánh",
+    "P0-R1, P0-M1/M2, P0-D1",
+    "đọc R52b chi tiết trong artifact",
+    "chốt B chính thức"
+  ]
 }

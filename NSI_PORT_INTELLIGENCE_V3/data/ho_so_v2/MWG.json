@@ -85,6 +85,16 @@
    "url_hoac_so_van_ban": "https://vietbao.vn/buc-tranh-tai-san-hon-107000-ty-dong-cua-the-gioi-di-dong-co-gi-dang-chu-y-613623.html",
    "trang": null,
    "ghi_chu": "bài ghi rõ BCTC hợp nhất quý III/2026"
+  },
+  {
+   "id": "G0",
+   "loai": "BCTC_GOC",
+   "ten": "Thế Giới Di Động — Báo cáo tài chính hợp nhất Quý 3 năm 2026 (51 trang, bản scan, phê duyệt 28/10/2026)",
+   "ky": "Q3/26",
+   "ngay": "2026-10-28",
+   "url_hoac_so_van_ban": "https://bhxcdn.vn/mwgvn/investorrelations/files/posts/2026/10/5006274/19/58/19583127f70b55bfe273554764cd1c73.pdf",
+   "trang": "xem từng dòng",
+   "ghi_chu": "tải từ mwg.vn/bao-cao; đơn vị gốc đồng (VND)"
   }
  ],
  "so_lieu": [
@@ -375,7 +385,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "khớp NSI S13 (52.613,6)"
+   "doi_chieu": "khớp NSI S13 (52.613,6)",
+   "doi_chieu_goc": "khớp G1 (lệch 0.00%)"
   },
   {
    "id": "B2",
@@ -388,7 +399,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "52.613 − 41.192 = 11.421 (khớp lợi nhuận gộp)"
+   "doi_chieu": "52.613 − 41.192 = 11.421 (khớp lợi nhuận gộp)",
+   "doi_chieu_goc": "khớp G2 (lệch 0.00%)"
   },
   {
    "id": "B3",
@@ -401,7 +413,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "biên gộp 21,7%"
+   "doi_chieu": "biên gộp 21,7%",
+   "doi_chieu_goc": "khớp G3 (lệch 0.00%)"
   },
   {
    "id": "B4",
@@ -414,7 +427,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "một nguồn"
+   "doi_chieu": "một nguồn",
+   "doi_chieu_goc": "khớp G6 (lệch 0.01%)"
   },
   {
    "id": "B5",
@@ -427,7 +441,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "một nguồn"
+   "doi_chieu": "một nguồn",
+   "doi_chieu_goc": "khớp G7 (lệch 0.00%)"
   },
   {
    "id": "B6",
@@ -440,7 +455,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "một nguồn"
+   "doi_chieu": "một nguồn",
+   "doi_chieu_goc": "khớp G10 (lệch 0.00%)"
   },
   {
    "id": "B7",
@@ -453,7 +469,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "khớp NSI S14 (3.094,3) → lợi ích cổ đông thiểu số 427 tỷ (12% LNST) cần đọc thuyết minh"
+   "doi_chieu": "khớp NSI S14 (3.094,3) → lợi ích cổ đông thiểu số 427 tỷ (12% LNST) cần đọc thuyết minh",
+   "doi_chieu_goc": "khớp G11 (lệch 0.01%)"
   },
   {
    "id": "B8",
@@ -466,7 +483,8 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
-   "doi_chieu": "NSI 3 quý = 2.714,4 + 3.302,5 + 3.094,3 = 9.111,2 (khớp)"
+   "doi_chieu": "NSI 3 quý = 2.714,4 + 3.302,5 + 3.094,3 = 9.111,2 (khớp)",
+   "doi_chieu_goc": "khớp G13 (lệch 0.00%)"
   },
   {
    "id": "B9",
@@ -545,6 +563,240 @@
    "ngay_kiem": "2026-11-12",
    "nguoi_kiem": "Claude (đọc toàn văn bài báo qua WebFetch; chưa có BCTC gốc)",
    "doi_chieu": "một nguồn"
+  },
+  {
+   "id": "G1",
+   "chi_tieu": "Doanh thu thuần quý (Q3/25: 39.852.507.152.646)",
+   "gia_tri": 52613578800211,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 10",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G2",
+   "chi_tieu": "Giá vốn hàng bán quý",
+   "gia_tri": 41192312833767,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 11",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G3",
+   "chi_tieu": "Lợi nhuận gộp quý (Q3/25: 7.478.186.877.900)",
+   "gia_tri": 11421265966444,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 20",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "52.613.578.800.211 − 41.192.312.833.767",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G4",
+   "chi_tieu": "Doanh thu hoạt động tài chính quý",
+   "gia_tri": 1162449732069,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 22",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G5",
+   "chi_tieu": "Chi phí tài chính quý (lãi vay 456.207.814.542)",
+   "gia_tri": 465643658262,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 23–24",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G6",
+   "chi_tieu": "Chi phí bán hàng quý",
+   "gia_tri": 6887411833837,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 25",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G7",
+   "chi_tieu": "Chi phí quản lý doanh nghiệp quý",
+   "gia_tri": 991992522914,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 26",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G8",
+   "chi_tieu": "LN thuần hoạt động kinh doanh quý",
+   "gia_tri": 4247992927626,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 30",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G9",
+   "chi_tieu": "Tổng LN trước thuế quý (Q3/25: 2.172.351.166.079)",
+   "gia_tri": 4239093227324,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 50",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G10",
+   "chi_tieu": "LN sau thuế quý (toàn bộ; Q3/25: 1.783.665.633.985)",
+   "gia_tri": 3521134267906,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.7 (PDF 9), mã 60",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G11",
+   "chi_tieu": "LN sau thuế công ty mẹ quý (Q3/25: 1.770.898.917.304)",
+   "gia_tri": 3094266112572,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.7 (PDF 9), mã 61",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "khớp số NSI 3.094,3 tỷ",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G12",
+   "chi_tieu": "LN sau thuế cổ đông không kiểm soát quý (Q3/25: 12.766.716.681)",
+   "gia_tri": 426868155334,
+   "don_vi": "đồng",
+   "ky": "Q3/26",
+   "nguon": "G0",
+   "trang": "tr.7 (PDF 9), mã 62",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "3.521.134.267.906 − 3.094.266.112.572",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G13",
+   "chi_tieu": "LN sau thuế công ty mẹ 9 tháng",
+   "gia_tri": 9111243938690,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.7 (PDF 9), mã 61",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G14",
+   "chi_tieu": "Doanh thu thuần 9 tháng",
+   "gia_tri": 147826814378941,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.6 (PDF 8), mã 10",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G15",
+   "chi_tieu": "Lưu chuyển tiền thuần từ HĐKD 9 tháng (9T/25: 6.708.012.370.123)",
+   "gia_tri": 3043566595633,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.8 (PDF 10), mã 20",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G16",
+   "chi_tieu": "Tăng hàng tồn kho 9 tháng (dòng tiền)",
+   "gia_tri": -7953171244671,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.8 (PDF 10), mã 10",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G17",
+   "chi_tieu": "Tiền chi cho vay, mua công cụ nợ 9 tháng",
+   "gia_tri": -47923710174547,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.8 (PDF 10), mã 23",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G18",
+   "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động đầu tư 9 tháng",
+   "gia_tri": -10477624001312,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.8 (PDF 10), mã 30",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
   }
  ],
  "trang_thai_van_ban": {
@@ -668,25 +920,27 @@
   ]
  },
  "qa": {
-  "phien_ban": 2,
+  "phien_ban": 3,
   "trang_thai": "NEEDS_EVIDENCE",
   "ly_do": [
    "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
    "chỉ tiêu ngành chưa có: biên gộp theo mảng, capex & tiến độ công suất mới, CFO − capex (FCF), nợ vay ròng/EBITDA"
   ],
   "scanner": "ho_so_v2.py + audit_ho_so.py",
-  "ngay": "2026-11-12",
+  "ngay": "2026-11-14",
   "nguoi_duyet": null,
-  "ghi_chu": "Phiên 2: thêm 14 số Q3/26 từ bài báo đã đọc toàn văn, có kiểm chéo (SECONDARY). 0 số VERIFIED — chưa có BCTC gốc/số trang nên CHƯA QA_PASS."
+  "ghi_chu": "Phiên 4: 18 số Q3/26 VERIFIED từ BCTC gốc (có số trang). Chưa QA_PASS: còn thiếu catalyst đo được và văn xuôi chưa đối chiếu — cần người review."
  },
  "mau_thuan": [],
  "nguon_goc_con_thieu": [
-  "BCTC hợp nhất Q3/26 gốc + số trang",
-  "lưu chuyển tiền từ HĐKD 9 tháng (để kiểm tỷ lệ tiền KD/LN 0,22 của bot)",
-  "doanh thu và chi phí tài chính quý",
   "phải trả người bán",
   "thuyết minh lợi ích cổ đông thiểu số 427 tỷ",
   "biên gộp theo chuỗi",
   "cơ cấu 53.315 tỷ đầu tư tài chính ngắn hạn (tiền gửi/trái phiếu/cho vay)"
+ ],
+ "nhan_xet_bctc_goc": [
+  "Dòng tiền HĐKD 9 tháng 3.044 tỷ, bằng 0,33 lần LNST 9T (9.634 tỷ) và chỉ còn 45% cùng kỳ (6.708 tỷ) — chủ yếu do tồn kho tăng 7.953 tỷ. Câu hỏi \"lãi chưa thành tiền\" của bot (0,22, theo 4 quý) được BCTC gốc xác nhận về hướng.",
+  "Lợi ích cổ đông không kiểm soát quý 427 tỷ (Q3/25: 12,8 tỷ) = 12% LNST — cần thuyết minh (khả năng do thay đổi sở hữu ở công ty con).",
+  "Doanh thu tài chính 1.162 tỷ/quý = 27% LN trước thuế; lãi trước thuế không tính tài chính ≈ 3.542 tỷ."
  ]
 }
