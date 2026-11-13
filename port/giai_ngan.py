@@ -1,6 +1,11 @@
 # -*- coding: utf-8 -*-
 """Giải ngân, quản trị rủi ro, xác suất chạm mục tiêu và điểm 70/30 cho Lọc port.
 
+14/11/2026 (anh Sơn chốt, audit P0-R1): LỚP DANH MỤC của file này (8 mã × 12,5%, cổng VN-Index −10%, 2 mã / 20 phiên,
+3 đợt 1/3, cổng giá −25%) KHÔNG CÒN HIỆU LỰC. Luật hiện hành là bộ 24–28/10 thi hành ở danh_sach.py + sim.py — xem
+port/luat.py. Kết quả `ke_hoach` / `xep_luot` / `nhiet_danh_muc` vẫn được tính để đối chiếu và gắn `hieu_luc=False`
+trong gói. Vẫn dùng: điểm 70/30, xác suất chạm, chuỗi giá, trạng thái thị trường, ngưỡng rủi ro từng mã (−7% / −15%).
+
 Mọi ngưỡng ở đây đến từ nghiên cứu R38/R39 (research/r38_giai_ngan.py, research/r39_dinh_gia.py,
 evidence/r38_giai_ngan.json, evidence/r39_dinh_gia.json) và quyết định của anh Sơn ngày 15/10/2026:
 

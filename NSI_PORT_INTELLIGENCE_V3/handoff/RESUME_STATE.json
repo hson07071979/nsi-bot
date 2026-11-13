@@ -1,6 +1,6 @@
 {
-  "phien": "phiên 4, 14/11/2026",
-  "model": "Fable 5.2 → Opus 5.5 (anh Sơn đổi)",
+  "phien": "phiên 5, 14/11/2026",
+  "model": "Fable 5.2",
   "repo": "hson07071979/nsi-bot",
   "nhanh": "claude/determined-dijkstra-eyo426",
   "commit_goc_main": "211fbd92cbc9118e4f031a91de258821787897a9",
@@ -54,7 +54,7 @@
       "VRE"
     ]
   },
-  "tests": "110/110 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
+  "tests": "121/121 pytest + test_trang_port.mjs + Playwright Mission",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -78,20 +78,15 @@
     "P2-R2"
   ],
   "quyet_dinh_can_anh_son": [
-    "P0-R1 luật giải ngân nào là hiện hành",
-    "P0-M1/M2 hạ cấp thang pool + bỏ điểm 'rẻ so với chính nó'",
-    "P1-T3 bỏ ln_hoi khỏi xếp hạng",
-    "P0-D1 danh_sach cũ có chặn khi thiếu cache không",
-    "P1-L7 có chấm lại 3 sổ cũ bằng giá điều chỉnh không",
-    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)",
-    "Sau R52b: giữ B, về A, hay chuyển C"
+    "chấm lại 3 sổ cũ bằng giá điều chỉnh — sau khi có số đo từ port_thu.yml",
+    "người duyệt QA hồ sơ CTG/MWG"
   ],
   "blocker": [
     "proxy chặn API GitHub Actions → không có cache bctc/port-gia, không đọc được kết quả run",
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) Anh Sơn merge claude/port-v3-r52b-ketqua. 2) Fable 5.2: audit + làm 'can_fable_audit' theo thứ tự (bắt đầu nối ho_so_v2). 3) Đối chiếu BCTC gốc 7 mã WL còn lại + VCB khi IR đăng. 4) Người review viết catalyst CTG/MWG → xét QA_PASS → mới mở tầm soát chuyên sâu.",
+  "exact_next_step": "1) Anh Sơn: Actions → 'Lọc port — chạy THỬ nhánh' → Branch claude/port-v3-ho-so-v2 → xem Summary (phễu, WL, số đo lệch giá thô, có bị chặn thiếu dữ liệu không) → merge. 2) Sau lượt live đầu: kiểm port-data có state/danh_sach_du.json, so_intel dòng mới, pool.xep_hang; tuần kế xem chuông vào/ra pool. 3) BCTC gốc 7 mã WL + VCB. 4) Người review duyệt QA CTG/MWG → mở tầm soát chuyên sâu.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
   "handoff": "handoff/HANDOFF_2026-11-14_phien4.md",
   "da_sua_phien_2": [
@@ -101,7 +96,7 @@
     "P1-T4"
   ],
   "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
-  "repo_trang_thai": "main @752c928 có V3 + công thức B (PR #46–#48). Nhánh claude/port-v3-r52b-ketqua (R52b + BCTC gốc CTG/MWG) chưa merge.",
+  "repo_trang_thai": "main @dd1a0d5 (PR #46–#52). Phiên 5 ở nhánh claude/port-v3-ho-so-v2, chưa merge.",
   "r52": {
     "ket_luan": "TRƯỢT",
     "ic_120p": 0.0511,
@@ -110,14 +105,16 @@
     "file": "evidence/r52_intel_wf.json",
     "git_sha": "00eb282"
   },
-  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN",
+  "cong_thuc_uu_tien": "B chính thức từ 14/11/2026",
   "live": "Lọc port chạy V3 + B 12/11 và 13/11, READY 0",
   "can_fable_audit": [
-    "nối ho_so_v2 vào intel/port-data",
-    "P1-L7 3 sổ cũ",
-    "P1-O5 port.yml chạy mã nhánh",
-    "P0-R1, P0-M1/M2, P0-D1",
-    "đọc R52b chi tiết trong artifact",
-    "chốt B chính thức"
+    "đọc R52b chi tiết trong artifact research #19 (hết hạn ~12/12/2026)",
+    "P1-L2/L3/L4/L6, P1-T1/T2, P1-S1 còn mở trong AUDIT_PORT"
+  ],
+  "quyet_dinh_da_thi_hanh_14_11": [
+    "P0-R1 luật hiện hành = bộ 24–28/10 (port/luat.py)",
+    "pool chỉ lọc, không xếp hạng bằng điểm",
+    "chặn danh sách giải ngân khi thiếu dữ liệu",
+    "công thức B chính thức"
   ]
 }

@@ -28,12 +28,14 @@ R52 = dict(ket_luan='TRƯỢT', ky='120 phiên', ic_tb=0.0511, nam_ic_duong='6/7
            ghi_chu='phần tăng trưởng (LN 4 quý, doanh thu) IC ≤ 0; top 10 thua cả rổ 2025 (−5,2) và 2026 (−6,3 điểm %); '
                    'R52b (CI #19 @4040a9e, 12/11): riêng phi tài chính cổng trượt rõ hơn (IC dương 4/7 năm, IC 0,026, t 0,33); '
                    'phần tiền/lãi phi tài chính chỉ còn t 1,47 (60p) / 0,91 (120p) / −0,09 (250p) → tín hiệu cũ chủ yếu là hiệu ứng nhóm tài chính',
-           hanh_dong='chỉ mô tả; 12/11 anh Sơn chọn tạm dùng công thức B (không dùng điểm chất lượng để xếp hạng); R52b củng cố B — đổi chính thức cần anh Sơn quyết')
-# Công thức ưu tiên WATCHLIST đang dùng. 12/11/2026 17h: anh Sơn chọn TẠM DÙNG B (bỏ điểm chất lượng đã trượt R52) trong lúc
-# chờ R52b. Quay về công thức cũ: đổi 'B' → 'A' (một dòng). Không ảnh hưởng luật giải ngân / READY / PROD.
+           hanh_dong='chỉ mô tả; công thức B (không dùng điểm chất lượng để xếp hạng) chốt chính thức 14/11/2026')
+# Công thức ưu tiên WATCHLIST. 12/11/2026: tạm dùng B (bỏ điểm chất lượng đã trượt R52). 14/11/2026: anh Sơn CHỐT B CHÍNH THỨC
+# sau R52b (phi tài chính trượt rõ hơn; phương án C mất cơ sở → gỡ). Quay về công thức cũ: đổi 'B' → 'A' (một dòng); điểm A
+# vẫn được tính trên từng mã (`uu_tien_a`) để so. Không ảnh hưởng luật giải ngân / READY / PROD.
 CONG_THUC_UU_TIEN = 'B'
-PHIEN_BAN_XEP_HANG = dict(A='uu_tien-A (0,6 chất lượng + 0,4 pitch − 10 P0)', B='uu_tien-B (pitch − 10 P0, từ 12/11/2026)',
-                          C='uu_tien-C (chất lượng rút gọn)')
+# 14/11/2026: mã có sổ bằng chứng v2 thì QA hồ sơ lấy từ đó (port/ho_so_v2.py — máy chỉ hạ, không nâng). False = quay về rubric cũ.
+DUNG_HO_SO_V2 = True
+PHIEN_BAN_XEP_HANG = dict(A='uu_tien-A (0,6 chất lượng + 0,4 pitch − 10 P0)', B='uu_tien-B (pitch − 10 P0, từ 12/11/2026)')
 
 
 def phien_ban_xep_hang(k: str | None = None) -> str:
@@ -273,7 +275,7 @@ def su_kien_trong_yeu(hs: dict) -> list[str]:
     return out
 
 
-def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str | None) -> list[dict]:
+def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str | None, bc: dict | None = None) -> list[dict]:
     """Issue P0 (chặn READY) / P1 / P2 cho từng mã. Mỗi issue có bằng chứng và phép thử đóng."""
     t, hs = x.get('luan') or {}, x.get('ho_so') or {}
     out = []
@@ -301,7 +303,9 @@ def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str
     if not ho_so_co:
         add('P1', 'NO_PROFILE', 'chưa có hồ sơ doanh nghiệp', 'có port/ho_so/<mã>.json')
     elif qa and qa != 'QA_PASS':
-        add('P1', 'PROFILE_QA', f'hồ sơ chưa đạt QA ({qa})', 'hồ sơ qua rubric AUDIT_HO_SO')
+        ly = '; '.join((bc or {}).get('ly_do') or [])
+        add('P1', 'PROFILE_QA', f'hồ sơ chưa đạt QA ({qa})' + (f' — {ly}' if ly else ''),
+            'đủ số VERIFIED từ BCTC gốc + người duyệt đặt QA_PASS' if bc else 'hồ sơ qua rubric AUDIT_HO_SO')
     su_kien = su_kien_trong_yeu(hs)
     if su_kien:
         add('P1', 'EVENT_REVIEW', 'sự kiện trọng yếu trong tin theo mã: ' + ' | '.join(su_kien[:3]),
@@ -363,7 +367,7 @@ def kiem_du_lieu(bundle: dict, hom_nay: str) -> dict:
     return dict(ok=not ly, ly_do=ly, asof=asof, tre_ngay=tre)
 
 
-def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None = None) -> dict:
+def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None = None, ho_so_v2: dict | None = None) -> dict:
     lk, fu = D.get('lookup') or {}, D.get('funda') or {}
     qa_ho_so = qa_ho_so or {}
     du_lieu = kiem_du_lieu(bundle, hom_nay)
@@ -400,7 +404,16 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
         x2 = dict(x, quy_tu_dong=(qx.get(sym) or {}).get('quy_tu_dong'))
         rv = review_quy(x2, quy_moi_s, c, x.get('gia'), nh)
         qa = qa_ho_so.get(sym)
-        iss = issues_ma(x2, c, rv, du_lieu, sym in ho_so_co, qa)
+        bc = None
+        if DUNG_HO_SO_V2 and ho_so_v2 and sym in ho_so_v2:
+            try:
+                import ho_so_v2 as HV
+                bc = HV.danh_gia(ho_so_v2[sym], quy_moi_s)
+                bc['qa_rubric_cu'] = qa
+                qa = bc['qa']
+            except Exception as e:  # noqa: BLE001 — sổ v2 hỏng thì giữ rubric cũ, không chặn
+                bc = dict(loi=repr(e)[:200])
+        iss = issues_ma(x2, c, rv, du_lieu, sym in ho_so_co, qa, bc)
         ev = muc_bang_chung(x, iss, du_lieu['ok'], qa)
         pd = t.get('pitch_diem') or {}
         diem_pitch = _num(pd.get('tong'))
@@ -424,7 +437,7 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
                                 gia_ngam=str(((pd.get('gia_sai') or {}).get('ky_vong_ngam')) or '') or None,
                                 ghi_chu='bối cảnh, không cộng điểm (IC âm trong chạy lùi loc_quy_lui)'),
             chi_tieu_nganh=CHI_TIEU_NGANH[nh], review=rv, issues=iss, evidence_level=ev,
-            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, uu_tien_a=uu_tien_a, qa_ho_so=qa, diem_pitch=diem_pitch,
+            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, uu_tien_a=uu_tien_a, qa_ho_so=qa, bang_chung_ho_so=bc, diem_pitch=diem_pitch,
             WHY_IN=ly_vao, INVALIDATION=str(t.get('vo_hieu') or '') or None,
             NEXT_CHECKPOINT=moc_tiep(x, quy_moi_s),
             thesis_1_cau=str(t.get('pitch') or '')[:260] or None,
@@ -492,7 +505,7 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
               r52=R52, phuong_an_xep_hang=pa, phien_ban_xep_hang=phien_ban_xep_hang(), du_dieu_kien_ready_ngoai_watchlist=du_dk_ngoai_wl,
               luat=dict(toi_da_watchlist=TOI_DA_WATCHLIST, ready='⊆ watchlist ∧ ∈ GIẢI NGÂN (luật cũ) ∧ không P0 ∧ dữ liệu OK '
                         '∧ luận điểm không WEAKENED/INVALIDATED ∧ bằng chứng A/B',
-                        uu_tien=(('TẠM DÙNG B (12/11, chờ R52b): pitch 70/30 − 10 × số P0 — điểm chất lượng chỉ mô tả vì trượt R52'
+                        uu_tien=(('B (chính thức từ 14/11/2026): pitch 70/30 − 10 × số P0 — điểm chất lượng chỉ mô tả vì trượt R52 và R52b'
                                   if CONG_THUC_UU_TIEN == 'B' else '0,6 × chất lượng (R52 TRƯỢT) + 0,4 × pitch 70/30 − 10 × số P0')
                                  + '; luận điểm trong_port/nghien_cuu giữ chỗ trước'),
                         cong_thuc_uu_tien=CONG_THUC_UU_TIEN, phi_khu_hoi_pct=PHI_KHU_HOI))
@@ -508,19 +521,14 @@ def _chon_wl(ds: list[dict], khoa) -> list[str]:
 
 
 def phuong_an_xep_hang(ung: list[dict]) -> dict:
-    """CHỈ ĐỂ ANH SƠN SO SÁNH — không dùng chọn WATCHLIST/READY. Sau R52 TRƯỢT:
-    A = công thức cũ; B = bỏ hẳn điểm chất lượng (đang dùng tạm từ 12/11); C = chỉ giữ ROE + tiền/lãi + an toàn (55 điểm quy về 100) — R52b cho thấy không có cơ sở ở phi tài chính
-    vì IC hai phần sau có thể chỉ là hiệu ứng tài chính vs phi tài chính."""
+    """CHỈ ĐỂ SO SÁNH — không dùng chọn WATCHLIST/READY. A = công thức cũ (có điểm chất lượng, đã trượt R52/R52b);
+    B = pitch − 10 × P0 (chính thức từ 14/11/2026). Phương án C (chất lượng rút gọn) đã gỡ: R52b cho thấy không có cơ sở."""
     def p0(r):
         return 10 * sum(1 for i in r['issues'] if i['muc'] == 'P0')
 
-    def gon(r):
-        ph = r['chat_luong']['phan']
-        return (ph.get('roe', 0) + ph.get('tien_hoac_sach', 0) + ph.get('an_toan', 0)) / 55 * 100
     cong_thuc = dict(
         A=('công thức cũ: 0,6 × chất lượng + 0,4 × pitch − 10 × P0', lambda r: r['uu_tien_a']),
-        B=('bỏ chất lượng: pitch − 10 × P0', lambda r: (r.get('diem_pitch') or 0) - p0(r)),
-        C=('chất lượng rút gọn (ROE + tiền/lãi + an toàn) — R52b: không có cơ sở ở nhóm phi tài chính', lambda r: 0.6 * gon(r) + 0.4 * (r.get('diem_pitch') or 0) - p0(r)))
+        B=('bỏ chất lượng: pitch − 10 × P0', lambda r: (r.get('diem_pitch') or 0) - p0(r)))
     goc = _chon_wl(ung, cong_thuc[CONG_THUC_UU_TIEN][1])
     out = {}
     for k, (ct, f) in cong_thuc.items():
@@ -530,7 +538,7 @@ def phuong_an_xep_hang(ung: list[dict]) -> dict:
                       ra=[m for m in goc if m not in wl], du_dk_ready_trong_wl=du,
                       dang_dung=k == CONG_THUC_UU_TIEN)
     out['ghi_chu'] = ('Luận điểm trong_port/nghien_cuu luôn giữ chỗ trước nên phương án chỉ đổi thứ tự trong nhóm đó và các ô '
-                      'còn trống. Không phương án nào được áp khi chưa có duyệt.')
+                      'còn trống. Đổi công thức đang dùng cần anh Sơn duyệt.')
     return out
 
 

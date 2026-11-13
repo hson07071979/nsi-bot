@@ -43,6 +43,19 @@ import loc_quy as LQ
 import nhac as NH
 
 N_RIENG = 25                 # 20–30 mã riêng của port
+# 14/11/2026 (anh Sơn chốt, audit P0-M1/M2, P1-T3): thang điểm pool có IC ngoài mẫu ÂM (−0,04; "rẻ so với chính nó" −0,27;
+# cộng điểm khi LN quý giảm) → POOL CHỈ LỌC, KHÔNG XẾP HẠNG BẰNG ĐIỂM. Luật loại cứng giữ nguyên. Khi cần thứ tự (chọn 25 mã
+# riêng, sắp bảng) dùng ĐỘ CHẶT CỦA NỀN 30 phiên — đúng tiêu chí danh_sach.py đã dùng từ 28/10, không phải công thức mới.
+# Điểm vẫn được tính và hiển thị để đo (sổ pool bóng, vòng học) nhưng không quyết định gì; vòng học không tự đổi thang nữa.
+# Quay lại cách cũ: đổi thành True.
+XEP_HANG_BANG_DIEM = False
+
+
+def _khoa_xep(r: dict):
+    if XEP_HANG_BANG_DIEM:
+        return (-r['diem'], r['ma'])
+    n = (r.get('f') or {}).get('nen30')
+    return (n if n is not None else 9, r['ma'])
 TU_DINH_TOI_DA = -0.15       # giá phải cách đỉnh 250 phiên ít nhất 15%
 NEN_TOI_DA = 0.20            # biên độ đóng cửa 30 phiên tối đa 20%
 NGANH_TAI_CHINH = ('Ngân hàng', 'Dịch vụ tài chính', 'Bảo hiểm')
@@ -252,8 +265,8 @@ def dung_bang(D: dict, rows_f: dict, B, asof: str, them: set[str] | None = None,
 def chon_pool(bang: list[dict], n_rieng: int = N_RIENG) -> tuple[list[str], list[str]]:
     """(mã từ watchlist NSI qua lọc, mã riêng của port). Watchlist qua lọc vào hết; mã riêng lấy top n_rieng."""
     dat = [r for r in bang if r['dat']]
-    tu_wl = sorted((r for r in dat if r['trong_wl']), key=lambda r: (-r['diem'], r['ma']))
-    rieng = sorted((r for r in dat if not r['trong_wl'] and r['top110']), key=lambda r: (-r['diem'], r['ma']))
+    tu_wl = sorted((r for r in dat if r['trong_wl']), key=_khoa_xep)
+    rieng = sorted((r for r in dat if not r['trong_wl'] and r['top110']), key=_khoa_xep)
     return [r['ma'] for r in tu_wl], [r['ma'] for r in rieng[:n_rieng]]
 
 
@@ -286,7 +299,9 @@ def chay(D: dict, rows_f: dict, B, asof: str, state: Path, luan: dict | None = N
         except Exception as e:  # noqa: BLE001 — vòng học hỏng không được làm hỏng pool
             print('pool_hoc lỗi:', type(e).__name__, e)
             hoc = dict(loi=f'{type(e).__name__}: {e}', ngay=asof)
-        if hoc.get('dat_chuan') and hoc.get('de_xuat'):
+        if not XEP_HANG_BANG_DIEM and isinstance(hoc, dict):
+            hoc['khong_ap'] = 'pool chỉ lọc, không xếp hạng bằng điểm (14/11/2026) → vòng học chỉ đo, không tự đổi thang'
+        if XEP_HANG_BANG_DIEM and hoc.get('dat_chuan') and hoc.get('de_xuat'):
             d = TH.ap_dung(state, 'thang_pool', dict(ten=hoc['de_xuat']['ten'], thang=hoc['de_xuat']['thang']),
                            dict(ten=(tu or {}).get('ten') or 'thang gốc 24/10/2026', thang=thang), asof,
                            'Pool port: máy tự đổi thang điểm', hoc['ket_luan'] + '\n' + PH.mo_ta_doi(thang, hoc['de_xuat']['thang']),
@@ -347,12 +362,13 @@ def chay(D: dict, rows_f: dict, B, asof: str, state: Path, luan: dict | None = N
         soat.append(dict(ma=s, trang_thai=t.get('trang_thai'), ket_luan=(t.get('pitch_diem') or {}).get('ket_luan'),
                          co_du_lieu=True, trong_pool=r['ma'] in pool, dat=r['dat'], diem=r['diem'], loai=r['loai'],
                          vi_sao=r['vi_sao'], ly_do_tru=r['ly_do_tru'], f=r['f'], trong_wl=r['trong_wl']))
-    bang.sort(key=lambda r: (not r.get('trong_pool'), not r['dat'], -r['diem'], r['ma']))
+    bang.sort(key=lambda r: (not r.get('trong_pool'), not r['dat']) + _khoa_xep(r))
     return dict(tuan=st.get('tuan'), ngay_chot=st.get('ngay'), tu_wl=st.get('tu_wl') or [], rieng=st.get('rieng') or [],
                 bang=bang, soat_luan_diem=soat, so_gan=so[-300:], so_tong=len(so), do_chinh_xac=LQ.tong_ket_so(so),
                 lan_cuoi=st.get('lan_cuoi'), khoi_tao=st.get('khoi_tao'), n_rieng=N_RIENG,
                 luat=dict(tu_dinh_toi_da=TU_DINH_TOI_DA, nen_toi_da=NEN_TOI_DA, thang=thang, thang_goc=THANG, tru=TRU),
-                hoc=hoc, lich_su_thang=TH.lich_su(state, 'thang_pool'))
+                hoc=hoc, lich_su_thang=TH.lich_su(state, 'thang_pool'),
+                xep_hang='điểm pool' if XEP_HANG_BANG_DIEM else 'độ chặt nền 30 phiên (điểm pool chỉ để đo — IC ngoài mẫu âm)')
 
 
 def _rj(p: Path, default):

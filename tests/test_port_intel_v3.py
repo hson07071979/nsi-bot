@@ -255,8 +255,8 @@ def test_r52_phuong_an_chi_de_so_sanh():
     pa = kq['phuong_an_xep_hang']
     k0 = IN.CONG_THUC_UU_TIEN
     assert pa[k0]['watchlist'] == [r['ma'] for r in kq['watchlist']] and pa[k0]['dang_dung']
-    assert sum(1 for k in 'ABC' if pa[k]['dang_dung']) == 1
-    for k in ('A', 'B', 'C'):
+    assert sum(1 for k in 'AB' if pa[k]['dang_dung']) == 1 and 'C' not in pa
+    for k in ('A', 'B'):
         assert len(pa[k]['watchlist']) <= IN.TOI_DA_WATCHLIST
         assert set(pa[k]['vao']) == set(pa[k]['watchlist']) - set(pa[IN.CONG_THUC_UU_TIEN]['watchlist'])
     assert kq['r52']['ket_luan'] == 'TRƯỢT' and 'R52 TRƯỢT' in kq['watchlist'][0]['chat_luong']['trang_thai']
@@ -348,3 +348,182 @@ def test_dong_hang_ben_trong_top10_chi_ghi_nhan_khong_chan():
     kq = IN.chay(b, _D(12), _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS)
     r = {x['ma']: x for x in kq['watchlist']}
     assert r['M01']['dong_hang_voi'] == ['M02'] and not r['M01']['vao_nho_hoa_diem'] and kq['ready'] == ['M01']
+
+
+# ---------------------------------------------------------------- 14/11: nối sổ bằng chứng hồ sơ v2 (máy chỉ hạ, không nâng)
+import ho_so_v2 as HV  # noqa: E402
+
+
+def _v2(n_ver=10, khai='QA_PASS', nguoi='Nguyễn Hoàng Sơn', ky='Q3/26', **kw):
+    hs = dict(schema=2, nguon_ct=[dict(id='G0', loai='BCTC_GOC', url_hoac_so_van_ban='https://x/y.pdf', ten='BCTC', ngay='2026-10-30')],
+              so_lieu=[dict(id=f'G{k}', chi_tieu='x', gia_tri=1, ky=ky, nguon='G0', trang='tr.4', trang_thai='VERIFIED', ngay_kiem='2026-11-14')
+                       for k in range(n_ver)],
+              trang_thai_van_ban=dict(lam_gi='VERIFIED'), mau_thuan=[], qa=dict(trang_thai=khai, nguoi_duyet=nguoi))
+    hs.update(kw)
+    return hs
+
+
+def test_v2_qa_pass_chi_khi_du_bang_chung_va_co_nguoi_duyet():
+    assert HV.danh_gia(_v2(), 'Q3/26')['qa'] == 'QA_PASS'
+    ha = [
+        _v2(nguoi=None), _v2(nguoi='Claude Fable 5.2'), _v2(n_ver=7), _v2(ky='Q2/26'),
+        _v2(mau_thuan=[dict(chi_tieu='nợ xấu')]), _v2(trang_thai_van_ban=dict(lam_gi='SOURCE_PENDING')),
+    ]
+    for hs in ha:
+        e = HV.danh_gia(hs, 'Q3/26')
+        assert e['qa'] == 'NEEDS_EVIDENCE' and e['ly_do'], hs['qa']
+    # VERIFIED giả (thiếu trang / nguồn không phải BCTC gốc) không được đếm và bị nêu tên
+    hs = _v2()
+    hs['so_lieu'][0]['trang'] = ''
+    hs['nguon_ct'].append(dict(id='N3', loai='BAO_CHI', url_hoac_so_van_ban='https://bao'))
+    hs['so_lieu'][1]['nguon'] = 'N3'
+    e = HV.danh_gia(hs, 'Q3/26')
+    assert e['so_verified'] == 8 and e['qa'] == 'NEEDS_EVIDENCE' and 'thiếu nguồn gốc' in e['ly_do'][0]
+    # mâu thuẫn đã đóng thì không chặn
+    assert HV.danh_gia(_v2(mau_thuan=[dict(chi_tieu='x', da_dong=True)]), 'Q3/26')['qa'] == 'QA_PASS'
+
+
+def test_v2_may_khong_tu_nang_qa():
+    """Đủ mọi điều kiện cơ học nhưng file chưa ghi QA_PASS → vẫn chưa đạt; hàm không sửa hồ sơ."""
+    hs = _v2(khai='NEEDS_EVIDENCE')
+    truoc = json.dumps(hs, sort_keys=True)
+    e = HV.danh_gia(hs, 'Q3/26')
+    assert e['qa'] == 'NEEDS_EVIDENCE' and 'chờ người duyệt' in e['ly_do'][0] and json.dumps(hs, sort_keys=True) == truoc
+    assert HV.danh_gia(_v2(khai='BỊA'), 'Q3/26')['qa'] == 'NEEDS_EVIDENCE'
+
+
+def test_v2_ky_khop():
+    assert all(HV._ky_khop(k, 'Q3/26') for k in ('Q3/26', '9T/26', '30/09/2026'))
+    assert not any(HV._ky_khop(k, 'Q3/26') for k in ('Q2/26', '6T/26', '30/09/2025', ''))
+
+
+def test_intel_dung_v2_thay_rubric_cu_va_tat_duoc():
+    """v2 chưa đạt → chặn READY dù rubric cũ ghi QA_PASS (hạ được); v2 đạt → READY; tắt công tắc → quay về rubric cũ."""
+    b = _bundle(3, ready=('M00', 'M01'))
+    D = _D(3)
+    v2 = dict(M00=_v2(nguoi=None), M01=_v2())
+    kq = IN.chay(b, D, _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS, ho_so_v2=v2)
+    r = {x['ma']: x for x in kq['watchlist']}
+    assert r['M00']['qa_ho_so'] == 'NEEDS_EVIDENCE' and 'M00' not in kq['ready']
+    assert 'chưa có người duyệt' in [i for i in r['M00']['issues'] if i['id'] == 'PROFILE_QA'][0]['cau']
+    assert r['M00']['bang_chung_ho_so']['qa_rubric_cu'] == 'QA_PASS'
+    assert r['M01']['qa_ho_so'] == 'QA_PASS' and 'M01' in kq['ready'] and r['M01']['bang_chung_ho_so']['so_verified'] == 10
+    assert r['M02']['bang_chung_ho_so'] is None                                 # mã không có v2: giữ rubric cũ
+    # v2 KHÔNG nâng được mã mà rubric cũ chưa đạt nếu v2 cũng chưa đạt; và v2 hỏng không làm vỡ lượt chạy
+    kq2 = IN.chay(b, D, _root(), '2026-11-12T06:30', qa_ho_so={}, ho_so_v2=dict(M00='hỏng'))
+    assert {x['ma'] for x in kq2['watchlist']} == {x['ma'] for x in kq['watchlist']}
+    cu = IN.DUNG_HO_SO_V2
+    try:
+        IN.DUNG_HO_SO_V2 = False
+        kq3 = IN.chay(b, D, _root(), '2026-11-12T06:30', qa_ho_so=QA_PASS, ho_so_v2=v2)
+        assert 'M00' in kq3['ready'] and all(x['bang_chung_ho_so'] is None for x in kq3['watchlist'])
+    finally:
+        IN.DUNG_HO_SO_V2 = cu
+
+
+def test_v2_that_trong_repo_chua_ma_nao_qa_pass():
+    """Khoá hiện trạng 14/11: CTG, MWG có số VERIFIED nhưng chưa có người duyệt → không mã nào QA_PASS."""
+    v2 = HV.doc(ROOT / 'NSI_PORT_INTELLIGENCE_V3' / 'data' / 'ho_so_v2')
+    e = {m: HV.danh_gia(h, 'Q3/26') for m, h in v2.items()}
+    assert e['CTG']['so_verified'] == 25 and e['MWG']['so_verified'] == 18 and e['VCB']['so_verified'] == 0
+    assert e['CTG']['verified_quy_moi'] > 0 and not any(x['qa'] == 'QA_PASS' for x in e.values())
+
+
+def test_port_thu_chi_doc():
+    """P1-O5: workflow chạy thử nhánh không được có quyền ghi, secret, lệnh đẩy git/KV hay chuông."""
+    t = (ROOT / '.github' / 'workflows' / 'port_thu.yml').read_text(encoding='utf-8')
+    ma = '\n'.join(d for d in t.splitlines() if not d.strip().startswith('#'))
+    assert 'contents: read' in ma and 'contents: write' not in ma
+    for cam in ('secrets.', 'git push', 'git commit', 'CF_API_TOKEN', 'NTFY', 'TELEGRAM', 'PORT_CHUONG:', 'schedule:', 'workflow_run:', 'push:'):
+        assert cam not in ma, cam
+    assert "PORT_KHONG_CHUONG: '1'" in ma and 'persist-credentials: false' in ma
+    live = (ROOT / '.github' / 'workflows' / 'port.yml').read_text(encoding='utf-8')
+    assert 'ref: main' in live                                    # đường live vẫn chỉ chạy mã main
+
+
+def test_doi_chieu_gia_tho_do_dung_va_khong_sua_so():
+    """P1-L7 (chỉ đo): mã chia thưởng 1:1 giữa kỳ → giá thô báo −46%, điều chỉnh +8% → 1 dòng lệch + đổi đúng/sai; mã thường không lệch."""
+    lich = [f'2026-10-{d:02d}' for d in range(1, 31)]
+    B = ND.Bang(lich, [1000.0] * 30, dict(AAA={d: 50.0 + k * 0.2 for k, d in enumerate(lich)}, BBB={d: 20.0 + k * 0.1 for k, d in enumerate(lich)}))
+    gia = dict(VNINDEX={d: 1000.0 for d in lich}, AAA={d: (50.0 + k * 0.2) * (2 if k < 5 else 1) for k, d in enumerate(lich)},
+               BBB={d: 20.0 + k * 0.1 for k, d in enumerate(lich)})
+    so = [dict(ma='AAA', ngay=lich[0], chieu=1), dict(ma='BBB', ngay=lich[0], chieu=1), dict(ma='ZZZ', ngay=lich[0], chieu=1)]
+    truoc = json.dumps(so)
+    kq = LC.doi_chieu_gia_tho(so, gia, B, moc=(20, 60))
+    k20 = kq['ky'][0]
+    assert (k20['so_sanh_duoc'], k20['lech_qua_nguong'], k20['doi_ket_luan_dung_sai'], k20['sai_phien_thu_n']) == (2, 1, 1, 0)
+    assert k20['vi_du'][0]['ma'] == 'AAA' and k20['vi_du'][0]['gia_tho'] < -40 and k20['vi_du'][0]['dieu_chinh'] == 8.0
+    assert kq['ky'][1]['so_sanh_duoc'] == 0 and json.dumps(so) == truoc          # chưa đủ 60 phiên → không đoán; sổ không bị sửa
+    # ảnh chụp thiếu ngày → "phiên thứ n" theo ảnh chụp không phải phiên thứ n thật
+    gia2 = dict(gia, BBB={d: p for k, (d, p) in enumerate(gia['BBB'].items()) if k % 2 == 0}, VNINDEX=gia['VNINDEX'])
+    assert LC.doi_chieu_gia_tho([so[1]], gia2, B, moc=(10,))['ky'][0]['sai_phien_thu_n'] == 1
+    assert LC.doi_chieu_gia_tho(so, gia, None)['co'] is False
+
+
+# ---------------------------------------------------------------- 14/11: bốn quyết định của anh Sơn
+import danh_sach as DSM  # noqa: E402
+import luat as LU  # noqa: E402
+import pool as PO  # noqa: E402
+import sim as SMM  # noqa: E402
+
+
+def test_luat_hien_hanh_mot_nguon():
+    """P0-R1: luật hiện hành = bộ 24–28/10, đọc thẳng từ sim/danh_sach; bộ R40 ghi rõ không hiệu lực; các nơi thi hành khớp nhau."""
+    L = LU.hien_hanh()
+    assert LU.kiem_khop() == []
+    assert (L['toi_da_ma'], L['tran_ma_pct'], L['tran_nganh_pct'], L['tran_tong_pct']) == (10, 15.0, 30.0, 90.0)
+    assert L['ty_trong_pct'] == dict(du_70=12.0, du_60=8.0, cho_phep_thu=4.0) and L['vao_mot_lan'] is True
+    assert L['cong_vn_index'] is None and L['nhip_mo_ma_moi'] is None
+    assert L['toi_da_ma'] == SMM.TOI_DA_MA == DSM.TOI_DA_MA
+    assert L['khong_hieu_luc']['noi_dung']['toi_da_ma'] == 8 and L['khong_hieu_luc']['noi_dung']['tran_ma_pct'] == 12.5
+    b = dict(luan_diem=[dict(giai_ngan=dict(muc='cho_luot', hanh_dong='x'))], luot=dict(slot=1), nhiet=dict(tran=10))
+    LU.gan_nhan_khong_hieu_luc(b)
+    assert b['luan_diem'][0]['giai_ngan']['hieu_luc'] is False and b['luan_diem'][0]['giai_ngan']['muc'] == 'cho_luot'
+    assert b['luot'] == dict(slot=1, hieu_luc=False) and b['nhiet']['hieu_luc'] is False
+    trang = (ROOT / 'port' / 'trang_port.html').read_text(encoding='utf-8')
+    assert '12% NAV' in trang and '8%' in trang                       # trang nói đúng tỷ trọng của luật hiện hành
+
+
+def test_pool_chi_loc_khong_xep_hang_bang_diem():
+    """P0-M1/M2: điểm pool cao KHÔNG còn giúp vào pool; thứ tự theo độ chặt nền; luật loại cứng giữ nguyên; bật lại được."""
+    def r(ma, diem, nen, dat=True, wl=False):
+        return dict(ma=ma, diem=diem, dat=dat, trong_wl=wl, top110=True, f=dict(nen30=nen))
+    bang = [r('CAO', 95, 0.19), r('CHAT', 40, 0.05), r('VUA', 70, 0.10), r('TRUOT', 99, 0.03, dat=False), r('WL', 10, 0.2, wl=True)]
+    assert PO.XEP_HANG_BANG_DIEM is False
+    tu_wl, rieng = PO.chon_pool(bang, n_rieng=2)
+    assert tu_wl == ['WL'] and rieng == ['CHAT', 'VUA']               # mã điểm 95 nhưng nền lỏng bị xếp sau; mã trượt lọc không vào
+    cu = PO.XEP_HANG_BANG_DIEM
+    try:
+        PO.XEP_HANG_BANG_DIEM = True
+        assert PO.chon_pool(bang, n_rieng=2)[1] == ['CAO', 'VUA']
+    finally:
+        PO.XEP_HANG_BANG_DIEM = cu
+    # thiếu số nền → xếp cuối, không đoán
+    assert PO.chon_pool([r('A', 1, None), r('B', 1, 0.3)], 2)[1] == ['B', 'A']
+
+
+def test_chan_danh_sach_khi_thieu_du_lieu():
+    """P0-D1: thiếu dữ liệu → không mã nào được mua, lý do ghi rõ, bản đủ gần nhất chỉ để xem; đủ dữ liệu → không đổi + lưu bản."""
+    def ds():
+        return dict(giai_ngan=[dict(ma='AAA', duoc_mua=True, vi_sao=''), dict(ma='BBB', duoc_mua=False, vi_sao='đã đủ 10 mã')],
+                    can_them=[dict(ma='CCC', duoc_mua=True)], giu_khong_mua=[dict(ma='DDD')])
+    d, luu = DSM.chan_thieu_du_lieu(ds(), [], None, '2026-11-13')
+    assert DSM.ma_duoc_mua(d) == dict(AAA='du', CCC='cho') and luu == dict(ngay='2026-11-13', giai_ngan=['AAA'], can_them=['CCC'])
+    cu = dict(ngay='2026-11-12', giai_ngan=['ZZZ'], can_them=[])
+    d, luu = DSM.chan_thieu_du_lieu(ds(), ['bảng giá dài (port_gia.npz)'], cu, '2026-11-13')
+    assert DSM.ma_duoc_mua(d) == {} and luu is None                   # không ghi đè bản đủ bằng bản thiếu
+    c = d['chan_thieu_du_lieu']
+    assert c['chan'] and c['ma_bi_chan'] == ['AAA', 'CCC'] and c['ban_du_gan_nhat'] == cu
+    assert 'tạm chặn' in d['giai_ngan'][0]['vi_sao'] and d['giai_ngan'][1]['vi_sao'] == 'đã đủ 10 mã'
+    assert d['giu_khong_mua'] == [dict(ma='DDD')]                      # mã đang cầm vẫn giữ
+    assert 'ZZZ' not in DSM.ma_duoc_mua(d)                             # bản cũ KHÔNG dùng để mua
+    g = DSM.CHAN_KHI_THIEU_DU_LIEU
+    try:
+        DSM.CHAN_KHI_THIEU_DU_LIEU = False
+        assert DSM.ma_duoc_mua(DSM.chan_thieu_du_lieu(ds(), ['x'], None, 'd')[0]) == dict(AAA='du', CCC='cho')
+    finally:
+        DSM.CHAN_KHI_THIEU_DU_LIEU = g
+
+
+def test_cong_thuc_B_chinh_thuc():
+    assert IN.CONG_THUC_UU_TIEN == 'B' and set(IN.PHIEN_BAN_XEP_HANG) == {'A', 'B'}

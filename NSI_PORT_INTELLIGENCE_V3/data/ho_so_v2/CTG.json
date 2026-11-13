@@ -997,7 +997,10 @@
    "chi_tieu": "Tỷ lệ nợ xấu 30/09/2026",
    "gia_tri_a": "1,2% (MekongAsean; khớp 25.781 / 2.141.458)",
    "gia_tri_b": "2,89% (VnBusiness \"Lợi nhuận Big 3 tăng mạnh…\")",
-   "xu_ly": "dùng 1,2% vì khớp phép chia từ số tuyệt đối; 2,89% không khớp số nào đã đọc — cần BCTC gốc để đóng"
+   "xu_ly": "dùng 1,2% vì khớp phép chia từ số tuyệt đối; 2,89% không khớp số nào đã đọc — cần BCTC gốc để đóng",
+   "da_dong": true,
+   "dong_boi": "BCTC gốc tr.37: nợ nhóm 3–5 = 25.781.262 / cho vay 2.141.457.799 triệu đồng = 1,204% → 1,2% đúng; 2,89% không có trong báo cáo",
+   "ngay_dong": "2026-11-14"
   }
  ],
  "nguon_goc_con_thieu": [

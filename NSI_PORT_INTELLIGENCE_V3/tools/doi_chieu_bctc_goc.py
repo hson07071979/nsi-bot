@@ -98,6 +98,11 @@ NHAN_XET = dict(
          'Doanh thu tài chính 1.162 tỷ/quý = 27% LN trước thuế; lãi trước thuế không tính tài chính ≈ 3.542 tỷ.'],
 )
 
+DONG_MAU_THUAN = dict(
+    CTG=('Tỷ lệ nợ xấu 30/09/2026', 'BCTC gốc tr.37: nợ nhóm 3–5 = 25.781.262 / cho vay 2.141.457.799 triệu đồng = 1,204% → 1,2% đúng; '
+                                    '2,89% không có trong báo cáo'),
+)
+
 
 def ap(hs: dict, ma: str) -> dict:
     hs['nguon_ct'] = [n for n in hs.get('nguon_ct') or [] if n['id'] != 'G0'] + [NGUON[ma]]
@@ -117,6 +122,9 @@ def ap(hs: dict, ma: str) -> dict:
             s['doi_chieu_goc'] = (f'khớp {gid} (lệch {lech:.2%})' if lech is not None and lech <= 0.005
                                   else f'LỆCH {gid}: gốc {ty:,.1f} tỷ' if lech is not None else f'xem {gid}')
     hs['so_lieu'] = giu + them
+    for m in hs.get('mau_thuan') or []:                     # đóng mâu thuẫn mà số gốc trả lời được
+        if ma in DONG_MAU_THUAN and DONG_MAU_THUAN[ma][0] in str(m.get('chi_tieu')):
+            m.update(da_dong=True, dong_boi=DONG_MAU_THUAN[ma][1], ngay_dong=NGAY)
     hs['nhan_xet_bctc_goc'] = NHAN_XET[ma]
     hs['nguon_goc_con_thieu'] = [x for x in hs.get('nguon_goc_con_thieu') or []
                                  if not x.startswith('BCTC hợp nhất Q3/26 gốc') and not x.startswith('lưu chuyển tiền')

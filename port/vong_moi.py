@@ -219,6 +219,10 @@ def chay(D: dict, luan: dict[str, dict], danh_muc: dict, gia: dict, daily: dict 
     bc_ds = dict(bc, **(BC.phan_tich_nhieu(raw, _dat) if raw else {}))      # lợi nhuận cốt lõi cho điều kiện a
     ds = DS.lap(pool.get('bang') or [], luan, rows_f if raw else {}, B if pg else None,
                 dang_cam=set((so_cu.get('vi_the') or {}).keys()), bc=bc_ds)
+    thieu_dl = ([] if raw else ['BCTC từng dòng (funda_raw2)']) + ([] if pg else ['bảng giá dài (port_gia.npz)'])
+    ds, ban_du = DS.chan_thieu_du_lieu(ds, thieu_dl, rj(state / 'danh_sach_du.json', None), asof)
+    if ban_du is not None:
+        wj(state / 'danh_sach_du.json', ban_du)
     # ------------------------------------------------ 1. sổ giả lập (theo danh sách giải ngân)
     so = rj(state / 'so_gia_lap.json', None) or SM.so_moi()
     ngay = [d for d in sorted(P.get('VNINDEX') or {}) if d >= (danh_muc or {}).get('ngay', asof) and d <= asof]
