@@ -555,7 +555,10 @@ def build(now: datetime | None = None) -> dict:
         import intel as IN
         import learning_curve as LC
         qa = chay_qa_ho_so()
-        kq = IN.chay(bundle, D, ROOT, now.isoformat(timespec='minutes'), qa_ho_so=qa)
+        import ho_so_v2 as HV
+        v2 = HV.doc(ROOT.parent / 'NSI_PORT_INTELLIGENCE_V3' / 'data' / 'ho_so_v2')
+        kq = IN.chay(bundle, D, ROOT, now.isoformat(timespec='minutes'), qa_ho_so=qa, ho_so_v2=v2)
+        kq['ho_so_v2'] = dict(so_ma=len(v2), bat=IN.DUNG_HO_SO_V2)
         kq['qa_ho_so'] = dict(tong=len(qa), dem={k: sum(1 for v in qa.values() if v == k) for k in set(qa.values())})
         so_i = IN.ghi_so(STATE, kq, gia)
         kq['so'] = {k: v for k, v in so_i.items() if k != 'lich_su_review'}
@@ -571,7 +574,8 @@ def build(now: datetime | None = None) -> dict:
                 bang_dc = VM._bang_nhan_dinh(D, _pg)[0]
         except Exception as e2:  # noqa: BLE001
             print('intel: không dựng được bảng giá điều chỉnh, chấm bằng ảnh chụp:', repr(e2))
-        bundle['learning'] = LC.chay(STATE, hoc_nd, champ, IN.cham_so(rj(STATE / 'so_intel.json', []), gia, bang=bang_dc))
+        bundle['learning'] = LC.chay(STATE, hoc_nd, champ, IN.cham_so(rj(STATE / 'so_intel.json', []), gia, bang=bang_dc),
+                                      gia=gia, bang=bang_dc)
     except Exception as e:  # noqa: BLE001
         import traceback
         bundle['intel_loi'] = f'{e!r}'

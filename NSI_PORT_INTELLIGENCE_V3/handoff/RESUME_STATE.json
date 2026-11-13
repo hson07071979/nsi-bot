@@ -1,6 +1,6 @@
 {
-  "phien": "phiên 4, 14/11/2026",
-  "model": "Fable 5.2 → Opus 5.5 (anh Sơn đổi)",
+  "phien": "phiên 5, 14/11/2026",
+  "model": "Fable 5.2",
   "repo": "hson07071979/nsi-bot",
   "nhanh": "claude/determined-dijkstra-eyo426",
   "commit_goc_main": "211fbd92cbc9118e4f031a91de258821787897a9",
@@ -54,7 +54,7 @@
       "VRE"
     ]
   },
-  "tests": "110/110 pytest + test_trang_port.mjs + Playwright Mission desktop/mobile",
+  "tests": "117/117 pytest + test_trang_port.mjs + Playwright Mission",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -91,7 +91,7 @@
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) Anh Sơn merge claude/port-v3-r52b-ketqua. 2) Fable 5.2: audit + làm 'can_fable_audit' theo thứ tự (bắt đầu nối ho_so_v2). 3) Đối chiếu BCTC gốc 7 mã WL còn lại + VCB khi IR đăng. 4) Người review viết catalyst CTG/MWG → xét QA_PASS → mới mở tầm soát chuyên sâu.",
+  "exact_next_step": "1) Anh Sơn merge claude/port-v3-ho-so-v2 (hoặc trước đó bấm Actions → 'Lọc port — chạy THỬ nhánh' → Branch claude/port-v3-ho-so-v2 để xem kết quả trên dữ liệu thật, gồm số đo lệch giá thô). 2) Anh quyết P0-R1 / P0-M1-M2-T3 / P0-D1 → Claude làm kèm test. 3) BCTC gốc 7 mã WL + VCB. 4) Người review: viết catalyst, đối chiếu văn xuôi, đặt qa.nguoi_duyet + QA_PASS cho CTG/MWG → READY mới có thể khác 0 → mở tầm soát chuyên sâu.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
   "handoff": "handoff/HANDOFF_2026-11-14_phien4.md",
   "da_sua_phien_2": [
@@ -101,7 +101,7 @@
     "P1-T4"
   ],
   "luu_y_sua_ban_giao_cu": "workflow_dispatch trên nhánh KHÔNG chạy mã nhánh cho port.yml (checkout ref: main ghi cứng). research.yml thì có.",
-  "repo_trang_thai": "main @752c928 có V3 + công thức B (PR #46–#48). Nhánh claude/port-v3-r52b-ketqua (R52b + BCTC gốc CTG/MWG) chưa merge.",
+  "repo_trang_thai": "main @dd1a0d5 (PR #46–#52). Phiên 5 ở nhánh claude/port-v3-ho-so-v2, chưa merge.",
   "r52": {
     "ket_luan": "TRƯỢT",
     "ic_120p": 0.0511,
@@ -113,11 +113,9 @@
   "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN",
   "live": "Lọc port chạy V3 + B 12/11 và 13/11, READY 0",
   "can_fable_audit": [
-    "nối ho_so_v2 vào intel/port-data",
-    "P1-L7 3 sổ cũ",
-    "P1-O5 port.yml chạy mã nhánh",
-    "P0-R1, P0-M1/M2, P0-D1",
-    "đọc R52b chi tiết trong artifact",
+    "P0-R1, P0-M1/M2, P1-T3, P0-D1 — chờ anh Sơn quyết",
+    "đọc R52b chi tiết trong artifact research #19",
+    "chấm lại 3 sổ cũ — sau khi có số đo từ port_thu.yml",
     "chốt B chính thức"
   ]
 }

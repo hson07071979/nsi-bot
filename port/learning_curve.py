@@ -221,7 +221,43 @@ def drift(state: Path, so_nd: list[dict]) -> list[dict]:
     return sorted(out, key=lambda x: -abs(x['z']))
 
 
-def chay(state: Path, hoc_nd: dict | None, champion: dict | None, intel_so: list[dict] | None = None) -> dict:
+def doi_chieu_gia_tho(so: list[dict], gia: dict, bang, moc=(20, 60, 120), nguong: float = 2.0) -> dict:
+    """14/11/2026 (P1-L7, CHỈ ĐO — không sửa sổ): các sổ cũ (dự đoán, bất đồng) chấm bằng ảnh chụp giá thô `state/gia.json`.
+    Hàm này chấm lại CÙNG các dòng bằng giá điều chỉnh trên lịch giao dịch thật và báo mức lệch, để quyết có chấm lại lịch sử không.
+    Mỗi dòng cần `ma`, `ngay`, và `chieu` (hoặc `chieu_port`) nếu muốn đếm số dòng đổi đúng/sai. Không có `bang` → trả lý do."""
+    if bang is None:
+        return dict(co=False, ly_do='lượt chạy không có bảng giá điều chỉnh (port_gia.npz)')
+    v = gia.get('VNINDEX') or {}
+    out = dict(co=True, nguong_lech=nguong, ky=[])
+    for n in moc:
+        ss, lech_lon, doi_dau, thieu_phien, vd = 0, 0, 0, 0, []
+        for r in so or []:
+            a, i = bang.c.get(r.get('ma')), bang.pos.get(r.get('ngay'))
+            s0 = gia.get(r.get('ma')) or {}
+            ps = [(d, p) for d, p in sorted(s0.items()) if d > str(r.get('ngay')) and d in v]
+            p0, v0 = s0.get(r.get('ngay')), v.get(r.get('ngay'))
+            if a is None or i is None or i + n >= len(bang.lich) or not (a[i] > 0 and a[i + n] > 0) or not (p0 and v0) or len(ps) < n:
+                continue
+            d, p = ps[n - 1]
+            tho = ((p / p0) / (v[d] / v0) - 1) * 100
+            dc = float((a[i + n] / a[i]) / (bang.vni[i + n] / bang.vni[i]) - 1) * 100
+            ss += 1
+            if d != bang.lich[i + n]:
+                thieu_phien += 1                      # "phiên thứ n" theo ảnh chụp không phải phiên thứ n thật
+            if abs(tho - dc) > nguong:
+                lech_lon += 1
+                if len(vd) < 5:
+                    vd.append(dict(ma=r.get('ma'), ngay=r.get('ngay'), gia_tho=round(tho, 2), dieu_chinh=round(dc, 2),
+                                   ngay_tho=d, ngay_that=bang.lich[i + n]))
+            ch = r.get('chieu') if r.get('chieu') is not None else r.get('chieu_port')
+            if ch and (tho * ch > 0) != (dc * ch > 0):
+                doi_dau += 1
+        out['ky'].append(dict(ky=n, so_sanh_duoc=ss, lech_qua_nguong=lech_lon, doi_ket_luan_dung_sai=doi_dau,
+                              sai_phien_thu_n=thieu_phien, vi_du=vd))
+    return out
+
+
+def chay(state: Path, hoc_nd: dict | None, champion: dict | None, intel_so: list[dict] | None = None, gia: dict | None = None, bang=None) -> dict:
     so = doc_so_nd(state)
     ky = {}
     for n in (5, 20, 60):
@@ -243,7 +279,15 @@ def chay(state: Path, hoc_nd: dict | None, champion: dict | None, intel_so: list
             intel.append(dict(cong_thuc_uu_tien=ct, tu=min(r['ngay'] for r in rs), den=max(r['ngay'] for r in rs),
                               ky=n, mau=len(xs), vuot_sau_phi=_tk(xs), cham_bang_gia_tho=tho,
                               ket_luan='ĐỦ MẪU' if len(xs) >= 30 else f'CHƯA ĐỦ MẪU ({len(xs)}/30)'))
+    lech = {}
+    if gia is not None:
+        for ten in ('so_du_doan', 'so_bat_dong'):
+            try:
+                lech[ten] = doi_chieu_gia_tho(_rj(state / f'{ten}.json', []), gia, bang)
+            except Exception as e:  # noqa: BLE001 — phép đo phụ, không được làm hỏng khối learning
+                lech[ten] = dict(co=False, ly_do=repr(e)[:160])
     return dict(
+        doi_chieu_gia_tho=lech,
         nguyen_tac='Chỉ số thật từ sổ; chưa đủ mẫu thì ghi CHƯA ĐỦ MẪU, không vẽ đường giả lập.',
         live=dict(nhan_dinh=ky, du_doan_4_nguon=du_doan(state), intel=intel,
                   so_dong_nhan_dinh=len(so), tu=min((r['ngay'] for r in so), default=None),

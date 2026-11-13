@@ -90,3 +90,12 @@ là hiệu ứng nhóm tài chính. `intel.R52.ghi_chu`, nhãn phương án C v�
 - Kiểm live: `so_intel` port-data có 20 dòng công thức B (12/11, 13/11), READY 0 → lượt Lọc port chạy V3 + B thành công 2 phiên.
 - MỚI `tools/doi_chieu_bctc_goc.py`; `ho_so_v2/CTG.json` 25 số VERIFIED, `MWG.json` 18 số VERIFIED (BCTC gốc, có trang). Báo chí khớp gốc 100%.
 - Không đổi mã port/, luật giải ngân, PROD. 110/110 test; build offline intel_loi None, READY 0.
+
+
+## 2026-11-14 phiên 5 (nhánh `claude/port-v3-ho-so-v2` từ main @dd1a0d5 = PR #52; model Fable 5.2)
+- MỚI `port/ho_so_v2.py`; `intel.chay(..., ho_so_v2=)`, `DUNG_HO_SO_V2`; mỗi mã có `bang_chung_ho_so`; trang Mission hiện số VERIFIED/thứ cấp/mâu thuẫn.
+- MỚI `.github/workflows/port_thu.yml` (chạy thử nhánh, chỉ đọc).
+- `learning_curve.doi_chieu_gia_tho` + nối vào build (chỉ đo).
+- `tools/doi_chieu_bctc_goc.py`: đóng mâu thuẫn nợ xấu CTG.
+- +7 test → 117/117; build offline: intel_loi None, WL không đổi, READY 0, sổ live cũ nguyên vẹn, idempotent; Playwright 0 lỗi.
+- Không đổi luật giải ngân, thang pool, port.yml live, port-data, PROD.

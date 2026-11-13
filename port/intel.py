@@ -32,6 +32,8 @@ R52 = dict(ket_luan='TRƯỢT', ky='120 phiên', ic_tb=0.0511, nam_ic_duong='6/7
 # Công thức ưu tiên WATCHLIST đang dùng. 12/11/2026 17h: anh Sơn chọn TẠM DÙNG B (bỏ điểm chất lượng đã trượt R52) trong lúc
 # chờ R52b. Quay về công thức cũ: đổi 'B' → 'A' (một dòng). Không ảnh hưởng luật giải ngân / READY / PROD.
 CONG_THUC_UU_TIEN = 'B'
+# 14/11/2026: mã có sổ bằng chứng v2 thì QA hồ sơ lấy từ đó (port/ho_so_v2.py — máy chỉ hạ, không nâng). False = quay về rubric cũ.
+DUNG_HO_SO_V2 = True
 PHIEN_BAN_XEP_HANG = dict(A='uu_tien-A (0,6 chất lượng + 0,4 pitch − 10 P0)', B='uu_tien-B (pitch − 10 P0, từ 12/11/2026)',
                           C='uu_tien-C (chất lượng rút gọn)')
 
@@ -273,7 +275,7 @@ def su_kien_trong_yeu(hs: dict) -> list[str]:
     return out
 
 
-def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str | None) -> list[dict]:
+def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str | None, bc: dict | None = None) -> list[dict]:
     """Issue P0 (chặn READY) / P1 / P2 cho từng mã. Mỗi issue có bằng chứng và phép thử đóng."""
     t, hs = x.get('luan') or {}, x.get('ho_so') or {}
     out = []
@@ -301,7 +303,9 @@ def issues_ma(x: dict, c: dict, rv: dict, du_lieu: dict, ho_so_co: bool, qa: str
     if not ho_so_co:
         add('P1', 'NO_PROFILE', 'chưa có hồ sơ doanh nghiệp', 'có port/ho_so/<mã>.json')
     elif qa and qa != 'QA_PASS':
-        add('P1', 'PROFILE_QA', f'hồ sơ chưa đạt QA ({qa})', 'hồ sơ qua rubric AUDIT_HO_SO')
+        ly = '; '.join((bc or {}).get('ly_do') or [])
+        add('P1', 'PROFILE_QA', f'hồ sơ chưa đạt QA ({qa})' + (f' — {ly}' if ly else ''),
+            'đủ số VERIFIED từ BCTC gốc + người duyệt đặt QA_PASS' if bc else 'hồ sơ qua rubric AUDIT_HO_SO')
     su_kien = su_kien_trong_yeu(hs)
     if su_kien:
         add('P1', 'EVENT_REVIEW', 'sự kiện trọng yếu trong tin theo mã: ' + ' | '.join(su_kien[:3]),
@@ -363,7 +367,7 @@ def kiem_du_lieu(bundle: dict, hom_nay: str) -> dict:
     return dict(ok=not ly, ly_do=ly, asof=asof, tre_ngay=tre)
 
 
-def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None = None) -> dict:
+def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None = None, ho_so_v2: dict | None = None) -> dict:
     lk, fu = D.get('lookup') or {}, D.get('funda') or {}
     qa_ho_so = qa_ho_so or {}
     du_lieu = kiem_du_lieu(bundle, hom_nay)
@@ -400,7 +404,16 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
         x2 = dict(x, quy_tu_dong=(qx.get(sym) or {}).get('quy_tu_dong'))
         rv = review_quy(x2, quy_moi_s, c, x.get('gia'), nh)
         qa = qa_ho_so.get(sym)
-        iss = issues_ma(x2, c, rv, du_lieu, sym in ho_so_co, qa)
+        bc = None
+        if DUNG_HO_SO_V2 and ho_so_v2 and sym in ho_so_v2:
+            try:
+                import ho_so_v2 as HV
+                bc = HV.danh_gia(ho_so_v2[sym], quy_moi_s)
+                bc['qa_rubric_cu'] = qa
+                qa = bc['qa']
+            except Exception as e:  # noqa: BLE001 — sổ v2 hỏng thì giữ rubric cũ, không chặn
+                bc = dict(loi=repr(e)[:200])
+        iss = issues_ma(x2, c, rv, du_lieu, sym in ho_so_co, qa, bc)
         ev = muc_bang_chung(x, iss, du_lieu['ok'], qa)
         pd = t.get('pitch_diem') or {}
         diem_pitch = _num(pd.get('tong'))
@@ -424,7 +437,7 @@ def chay(bundle: dict, D: dict, root: Path, hom_nay: str, qa_ho_so: dict | None 
                                 gia_ngam=str(((pd.get('gia_sai') or {}).get('ky_vong_ngam')) or '') or None,
                                 ghi_chu='bối cảnh, không cộng điểm (IC âm trong chạy lùi loc_quy_lui)'),
             chi_tieu_nganh=CHI_TIEU_NGANH[nh], review=rv, issues=iss, evidence_level=ev,
-            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, uu_tien_a=uu_tien_a, qa_ho_so=qa, diem_pitch=diem_pitch,
+            thesis_version=phien_ban_luan(t), asof=bundle.get('asof'), uu_tien=uu_tien, uu_tien_a=uu_tien_a, qa_ho_so=qa, bang_chung_ho_so=bc, diem_pitch=diem_pitch,
             WHY_IN=ly_vao, INVALIDATION=str(t.get('vo_hieu') or '') or None,
             NEXT_CHECKPOINT=moc_tiep(x, quy_moi_s),
             thesis_1_cau=str(t.get('pitch') or '')[:260] or None,

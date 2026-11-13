@@ -171,3 +171,17 @@ Cách chạy: Actions → "Nghiên cứu" → Run workflow → Branch `claude/de
 Thêm so với §5: `research/r52_intel_wf.py`, `tests/test_r52_intel_wf.py`, `research.yml` (chỉ thêm 1 đường artifact),
 `tests.yml` (thêm 1 file test). Không đổi `danh_sach.py`, `giai_ngan.py`, `sim.py`, thang pool, trọng số nhận định, bất kỳ
 file PROD nào. Không ghi port-data / nguyensoninvest / nsi-tin / KV. Chưa merge, chưa deploy.
+
+
+---
+
+## 8. Phiên 5 (14/11/2026, Fable 5.2) — các việc logic đã làm
+
+| ID | Việc | Cách làm | Test | Trạng thái |
+|---|---|---|---|---|
+| P0-H1 (một phần) | Nối sổ bằng chứng hồ sơ v2 vào lớp V3 | `port/ho_so_v2.py`: mã có file v2 → QA lấy từ v2. Máy chỉ HẠ: QA_PASS cần file ghi QA_PASS + người duyệt là người + ≥ 8 số VERIFIED từ BCTC gốc có trang + có số kỳ mới nhất + không SOURCE_PENDING + mâu thuẫn nguồn đã đóng + văn xuôi đã đối chiếu. Tắt: `intel.DUNG_HO_SO_V2 = False`. port-data không bị đụng | 5 test (`test_v2_*`, `test_intel_dung_v2_*`) | FIXED — hiện 0 mã QA_PASS (đúng) |
+| P1-O5 | Thử nhánh trên dữ liệu thật trước khi merge | Workflow MỚI `port_thu.yml` (chỉ bấm tay, quyền chỉ đọc, không secret, không ghi KV/port-data, không chuông). `port.yml` live KHÔNG sửa | `test_port_thu_chi_doc` | FIXED |
+| P1-L7 (3 sổ cũ) | Đo lệch giá thô vs điều chỉnh | `learning_curve.doi_chieu_gia_tho` — CHỈ ĐO, không sửa sổ: số dòng lệch > 2 điểm %, số dòng đổi đúng/sai, số dòng "phiên thứ n" sai. Cần `port_gia.npz` → chạy bằng `port_thu.yml` | `test_doi_chieu_gia_tho_do_dung_va_khong_sua_so` | ĐO ĐƯỢC · chấm lại lịch sử vẫn DECISION_NEEDED (sau khi có số đo) |
+| CTG mâu thuẫn nợ xấu | 1,2% vs 2,89% | Đóng bằng BCTC gốc tr.37: 25.781.262 / 2.141.457.799 = 1,204% | idempotent | CLOSED |
+
+Vẫn DECISION_NEEDED (đổi luật giải ngân / chấm pool → không tự làm): P0-R1, P0-M1, P0-M2, P1-T3, P0-D1.
