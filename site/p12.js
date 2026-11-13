@@ -207,7 +207,7 @@ function danhMuc() {
       // 1 tỷ từ 02/01/2019 và đã lãi lên vài tỷ; sổ ghi tiến mới mở, vẫn 1 tỷ.
       // Chia chung một mẫu số thì cột "% tài khoản" vô nghĩa: BSR vào đúng 25%
       // NAV của sổ ghi tiền nhưng hiện ra 4% vì bị chia cho NAV của bộ máy.
-      navGoc: (((D.prod || {}).metrics || {}).final_nav || 0) * kKH || null,
+      navGoc: ((D.prod || {}).metrics || {}).final_nav * kKH || null,   // trang khách: quy về tài khoản mẫu
       held: p.held ?? null, peak: p.peak ?? null, nguon: 'auto', bomay: true, book_id: 'HE_THONG', probe_fail: !!p.probe_fail,
       hard: p.hard || null,     // vị thế mở / mua thêm bằng lệnh Hard (28/10/2026)
       door: p.door || null,     // 'V' = vào bằng cửa V (11/11/2026) — có thêm trần thời gian 40 phiên
