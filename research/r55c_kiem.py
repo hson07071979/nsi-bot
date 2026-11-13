@@ -11,7 +11,8 @@ SM = dict(PROD['size_map'])
 VALL = {'PROD': {}, 'big_win 0,20': dict(big_win=0.20),
      'V 18%': dict(v_size=0.18), 'V 20%': dict(v_size=0.20), 'V 22%': dict(v_size=0.22), 'V 25%': dict(v_size=0.25), 'V 30%': dict(v_size=0.30),
      'Cam 0,45 Do 0,4 (R37)': dict(size_map=dict(SM, CAM=0.45, DO=0.4)),
-     'bw20 + V 20%': dict(big_win=0.20, v_size=0.20), 'bw20 + V 25%': dict(big_win=0.20, v_size=0.25)}
+     'bw20 + V 20%': dict(big_win=0.20, v_size=0.20), 'bw20 + V 25%': dict(big_win=0.20, v_size=0.25),
+     'bw20 + V 30%': dict(big_win=0.20, v_size=0.30), 'bw20 + V 35%': dict(big_win=0.20, v_size=0.35)}
 CHON = os.environ.get('CHON')
 V = {k: v for k, v in VALL.items() if not CHON or k in CHON.split('|')}
 
