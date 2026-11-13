@@ -290,10 +290,11 @@ function reoChuong(list, loai) {
   // được ghi lại, lớp real-time so với lần nạp trước thấy "mã mới" và kêu.
   // Cùng một luật phải có ở CẢ HAI nơi, không thì sửa một chỗ tưởng là xong.
   if (typeof phienMo === 'function' && !phienMo()) return;
-  const mua = loai === 'mua' || loai === 'ban';
+  const mua = loai === 'mua' || loai === 'ban' || loai === 'nhoi';
   // Hai loại chuông, hai câu chữ. Trước đây mọi thông báo đều ghi "mã đủ điểm
   // mua" kể cả khi chỉ là nhắc để mắt — đọc trên điện thoại là hiểu nhầm ngay.
   const tieude = loai === 'ban' ? `🔻 ${list.length} mã phải BÁN ATC`
+               : loai === 'nhoi' ? `➕ ${list.length} mã MUA THÊM (nhồi) ATC`
                : mua ? `🔴 ${list.length} mã đủ điểm mua`
                      : `🟡 ${list.length} mã watchlist đang tăng mạnh`;
   CHUONG.lanCuoi = Date.now();
@@ -304,12 +305,12 @@ function reoChuong(list, loai) {
   if (RTV.thongbao && 'Notification' in window && Notification.permission === 'granted') {
     try {
       const n = new Notification(tieude, {
-        body: loai === 'ban' ? list.map(x => `${x.sym} ${x.price} · ${x.viec}`).join('\n') :
+        body: (loai === 'ban' || loai === 'nhoi') ? list.map(x => `${x.sym} ${x.price} · ${x.viec}`).join('\n') :
               list.map(h => `${esc(h.sym)} ${h.price} ${h.pct >= 0 ? '+' : ''}${h.pct}% · vol ${h.volr}× · điểm ${h.score}`).join('\n')
               + (mua ? '' : '\nChỉ để ngó chừng — chưa đủ điều kiện vào lệnh.'),
-        tag: loai === 'ban' ? 'nsi-ban' : mua ? 'nsi-mua' : 'nsi-demat', renotify: true, requireInteraction: mua,
+        tag: loai === 'ban' ? 'nsi-ban' : loai === 'nhoi' ? 'nsi-nhoi' : mua ? 'nsi-mua' : 'nsi-demat', renotify: true, requireInteraction: mua,
       });
-      n.onclick = () => { window.focus(); if (typeof go === 'function') go(loai === 'ban' ? 'danhmuc' : 'chuong'); n.close(); };
+      n.onclick = () => { window.focus(); if (typeof go === 'function') go((loai === 'ban' || loai === 'nhoi') ? 'danhmuc' : 'chuong'); n.close(); };
     } catch (e) { /* vài trình duyệt chặn, bỏ qua */ }
   }
 

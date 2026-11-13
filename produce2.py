@@ -459,6 +459,34 @@ if __name__=='__main__':
         except Exception as _e:
             out['cua_v']['loi'] = f'{type(_e).__name__}: {_e}'
             print('CUA V HONG:', _e, flush=True)
+    # ---- CHUONG LENH NHOI TRONG PHIEN (13/11/2026, anh Son): dinh 9 phien + vi the so bo may ----
+    # live_scan (repo public, nhoi_live.py) xet vi the SO GIAO DICH THUC TE tu portfolio.json luc chay;
+    # trang web xet them vi the so bo may (he_thong). Bo may toi van ghi lenh nhoi bang gia dong cua.
+    out['nhoi'] = dict(bat=bool(dict(E.CFG, **PROD).get('use_pyramid')), asof=str(cal[-1]), gia={}, he_thong=[])
+    try:
+        import nhoi_live as _NL
+        _syms = {p.sym for p in r['pos'].values()}
+        try:
+            _syms |= {q.get('sym') for q in (json.load(open('data/portfolio.json', encoding='utf-8')).get('open') or [])}
+        except Exception:
+            pass
+        _rc = {str(x) for x in cal[-10:]}
+        _syms |= {x['sym'] for x in r['signals'] if x['date'] in _rc}
+        out['nhoi']['gia'] = _NL.bang_gia(r['d'], r['I'], _syms)
+        out['nhoi']['luat'] = dict(_NL.LUAT, pyr_win=list(_NL.LUAT['pyr_win']), pyr_lights=list(_NL.LUAT['pyr_lights']))
+        _PCl = r['d']['PriceClose'][-1]
+        for p in r['pos'].values():
+            _cr = next((q['cost_raw'] for q in out['book']['positions'] if q['sym'] == p.sym), None)
+            _lr = float(_PCl[p.j]) if _PCl[p.j] == _PCl[p.j] else None
+            out['nhoi']['he_thong'].append(dict(
+                sym=p.sym, held_next=int(len(cal) - p.ei), sh=int(p.sh), last_raw=_lr,
+                gain_last=(round(_lr / _cr - 1, 5) if (_lr and _cr) else None),
+                pyr=bool(p.pyr), door=getattr(p, 'door', None), part=bool(p.part),
+                probe_fail=bool(getattr(p, 'stage', 0) == 3 or (getattr(p, 'stage', 0) == 1 and not getattr(p, 'oi_ok', True)))))
+        print('NHOI: gia', len(out['nhoi']['gia']), 'ma ·', len(out['nhoi']['he_thong']), 'vi the he thong', flush=True)
+    except Exception as _e:
+        out['nhoi']['loi'] = f'{type(_e).__name__}: {_e}'
+        print('NHOI HONG:', _e, flush=True)
     out['universe_n']=int(len(r['d']['sym'])); out['asof']=str(cal[-1])
     # GIA CO SO CHO NUT HARD (28/10/2026): moi ma HOSE/HNX con giao dich o phien cuoi —
     # [tham chieu cua phien cuoi (PriceBasic), dong cua phien cuoi, san]. Trang tinh tran/san tu

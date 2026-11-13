@@ -371,6 +371,20 @@ function bangBao(list, loai) {
   if (typeof phienMo === 'function' && !phienMo()) return;
   const box = document.getElementById('liveToast');
   if (!box) return;
+  if (loai === 'nhoi') {
+    box.innerHTML = `
+    <div class="toastin">
+      <div class="tttl">➕ ${list.length} mã MUA THÊM (nhồi) lúc ATC hôm nay</div>
+      ${list.map(x => `<div class="trow"><b>${esc(x.sym)}</b> ${x.price}<div class="tco">${esc(x.viec)}</div></div>`).join('')}
+      <div class="tsub">Bộ máy xác nhận lại tối nay bằng giá đóng cửa.</div>
+      <div class="tact">
+        <button class="btn" onclick="go('danhmuc');dongToast()">Xem Danh mục</button>
+        <button class="btn ghost" onclick="dongToast()">Đóng</button>
+      </div>
+    </div>`;
+    box.classList.add('on'); clearTimeout(_toastTimer); keng('mua');
+    return;
+  }
   if (loai === 'ban') {
     box.innerHTML = `
     <div class="toastin">

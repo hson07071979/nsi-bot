@@ -256,6 +256,10 @@ for _src in ('fireant_price', 'vietcap'):
         warn(False, f'data_health thieu nguon {_src} (ban dung cu chua ghi)')
     else:
         check(_b.get('status') == 'OK', f"nguon {_src} trang thai {_b.get('status')} — khong dang ban thieu du lieu")
+# 13/11/2026: nen phut 14:25 thieu -> bo may xep bang so dong cua, co the lech chuong (ca VND 06/11). Canh bao, khong chan.
+_np = _dh.get('nen_phut_1425')
+if _np is not None:
+    warn(_np.get('status') == 'OK', f"nen phut 14:25: {_np.get('last_error') or _np.get('status')}")
 # (d) order flow on the LAST session, measured per exchange on liquid names:
 #     HNX publishes BuyCount/SellCount later than HOSE; a build that runs too early
 #     silently kills every HNX signal of the day.
