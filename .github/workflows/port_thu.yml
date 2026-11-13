@@ -75,7 +75,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: port-thu-${{ github.ref_name }}
+          name: port-thu-${{ github.run_id }}
           path: |
             port/out/bundle.json
             port/out/audit_ho_so.json

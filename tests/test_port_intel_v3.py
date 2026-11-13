@@ -422,11 +422,18 @@ def test_intel_dung_v2_thay_rubric_cu_va_tat_duoc():
 
 
 def test_v2_that_trong_repo_chua_ma_nao_qa_pass():
-    """Khoá hiện trạng 14/11: CTG, MWG có số VERIFIED nhưng chưa có người duyệt → không mã nào QA_PASS."""
+    """Hiện trạng 14/11 phiên 5: CTG 32, MWG 29 số VERIFIED; thiếu đúng một điều kiện là người duyệt.
+    Mã nào chưa có qa.nguoi_duyet thì không bao giờ QA_PASS (khi Sơn duyệt, test vẫn đúng)."""
     v2 = HV.doc(ROOT / 'NSI_PORT_INTELLIGENCE_V3' / 'data' / 'ho_so_v2')
     e = {m: HV.danh_gia(h, 'Q3/26') for m, h in v2.items()}
-    assert e['CTG']['so_verified'] == 25 and e['MWG']['so_verified'] == 18 and e['VCB']['so_verified'] == 0
-    assert e['CTG']['verified_quy_moi'] > 0 and not any(x['qa'] == 'QA_PASS' for x in e.values())
+    assert e['CTG']['so_verified'] >= 32 and e['MWG']['so_verified'] >= 29 and e['VCB']['so_verified'] == 0
+    assert e['CTG']['verified_quy_moi'] > 0
+    for m, h in v2.items():
+        if not str((h.get('qa') or {}).get('nguoi_duyet') or '').strip():
+            assert e[m]['qa'] != 'QA_PASS', m
+    for m in ('CTG', 'MWG'):
+        if not (v2[m].get('qa') or {}).get('nguoi_duyet'):
+            assert e[m]['ly_do'] == ['chưa có người duyệt (qa.nguoi_duyet)'], (m, e[m]['ly_do'])
 
 
 def test_port_thu_chi_doc():
