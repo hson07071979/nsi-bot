@@ -549,6 +549,13 @@ def build(now: datetime | None = None) -> dict:
         nguon=dict(site_asof=asof, tin_so_ban=len(reps), daily_ngay=(daily or {}).get('ngay')),
         **moi,
     )
+    # 14/11/2026 (P0-R1): một nguồn luật giải ngân duy nhất; các trường tính theo bộ R38/R40 gắn hieu_luc=False
+    try:
+        import luat as LU
+        bundle['luat_hien_hanh'] = dict(LU.hien_hanh(), lech=LU.kiem_khop())
+        LU.gan_nhan_khong_hieu_luc(bundle)
+    except Exception as e:  # noqa: BLE001
+        bundle['luat_hien_hanh'] = dict(loi=repr(e)[:200])
     # 12/11/2026 — NSI Port Intelligence V3: lớp nghiên cứu CHỈ ĐỌC (không đổi luật giải ngân / trọng số / PROD).
     # Lỗi ở lớp này không được làm hỏng lượt chạy cũ: bắt lỗi, ghi vào gói, lượt chạy vẫn xong như trước.
     try:

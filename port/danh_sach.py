@@ -346,6 +346,34 @@ def lap(bang: list[dict], luan: dict[str, dict], rows_f: dict | None, B, dang_ca
                           lech_nganh_toi_da=LECH_NGANH_TOI_DA, diem_toi_thieu=DIEM_TOI_THIEU))
 
 
+# 14/11/2026 (anh Sơn chốt, audit P0-D1): thiếu BCTC từng dòng hoặc bảng giá dài thì điều kiện b/d không đo được →
+# KHÔNG cho mở/mua thêm trên danh sách lập từ dữ liệu thiếu. Mã đang cầm vẫn GIỮ (sim tự áp cắt lỗ). Danh sách của lượt
+# gần nhất ĐỦ dữ liệu được lưu ở state/danh_sach_du.json để hiển thị. Tắt: CHAN_KHI_THIEU_DU_LIEU = False.
+CHAN_KHI_THIEU_DU_LIEU = True
+
+
+def chan_thieu_du_lieu(ds: dict, thieu: list[str], ban_du: dict | None, asof: str | None) -> tuple[dict, dict | None]:
+    """→ (ds đã xử lý, bản đủ dữ liệu cần lưu hoặc None). Không thiếu: ds giữ nguyên, trả bản để lưu.
+    Thiếu: mọi `duoc_mua` → False kèm lý do; gắn `chan_thieu_du_lieu` + bản đủ gần nhất (chỉ để xem, KHÔNG dùng để mua)."""
+    if not thieu:
+        ds['du_lieu_du'] = True
+        return ds, dict(ngay=asof, giai_ngan=[x['ma'] for x in ds.get('giai_ngan') or [] if x.get('duoc_mua')],
+                        can_them=[x['ma'] for x in ds.get('can_them') or [] if x.get('duoc_mua')])
+    ds['du_lieu_du'] = False
+    if not CHAN_KHI_THIEU_DU_LIEU:
+        ds['chan_thieu_du_lieu'] = dict(chan=False, ly_do=thieu)
+        return ds, None
+    bi_chan = []
+    for k in ('giai_ngan', 'can_them'):
+        for x in ds.get(k) or []:
+            if x.get('duoc_mua'):
+                x['duoc_mua'] = False
+                x['vi_sao'] = ((x.get('vi_sao') + '; ') if x.get('vi_sao') else '') + 'tạm chặn: lượt chạy thiếu ' + ', '.join(thieu)
+                bi_chan.append(x['ma'])
+    ds['chan_thieu_du_lieu'] = dict(chan=True, ly_do=thieu, ma_bi_chan=bi_chan, ban_du_gan_nhat=ban_du)
+    return ds, None
+
+
 def ma_duoc_mua(ds: dict) -> dict[str, str]:
     """{mã: 'du' | 'cho'} — mã sổ giả lập được mua đợt mới. 'cho' = luật CHỜ PHÉP THỬ (đợt 1, tối đa 4% NAV)."""
     out = {}

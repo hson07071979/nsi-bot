@@ -185,3 +185,17 @@ file PROD nào. Không ghi port-data / nguyensoninvest / nsi-tin / KV. Chưa mer
 | CTG mâu thuẫn nợ xấu | 1,2% vs 2,89% | Đóng bằng BCTC gốc tr.37: 25.781.262 / 2.141.457.799 = 1,204% | idempotent | CLOSED |
 
 Vẫn DECISION_NEEDED (đổi luật giải ngân / chấm pool → không tự làm): P0-R1, P0-M1, P0-M2, P1-T3, P0-D1.
+
+### 8.1 Bốn quyết định của anh Sơn (14/11/2026) — đã thi hành
+
+| ID | Quyết định | Thi hành | Test | Quay lại |
+|---|---|---|---|---|
+| P0-R1 | Luật hiện hành = bộ 24–28/10 | MỚI `port/luat.py` (đọc số thẳng từ sim/danh_sach, không có ngưỡng riêng) → `bundle.luat_hien_hanh` + `lech`; trường tính theo R38/R40 (`giai_ngan`, `luot`, `nhiet`) gắn `hieu_luc=False` (không trang nào hiển thị chúng); docstring `giai_ngan.py` ghi rõ; trang /port hiện tên luật | `test_luat_hien_hanh_mot_nguon` | — |
+| P0-M1, P0-M2, P1-T3 | Pool chỉ lọc, không xếp hạng bằng điểm | `pool.XEP_HANG_BANG_DIEM = False`: chọn 25 mã riêng và sắp bảng theo độ chặt nền 30 phiên (tiêu chí danh_sach.py dùng từ 28/10); luật loại cứng giữ nguyên; điểm vẫn tính để đo; vòng học pool không tự đổi thang | `test_pool_chi_loc_khong_xep_hang_bang_diem` | đổi thành `True` |
+| P0-D1 | Thiếu dữ liệu → chặn, giữ bản cũ | `danh_sach.chan_thieu_du_lieu`: thiếu `funda_raw2` hoặc `port_gia.npz` → mọi `duoc_mua = False` kèm lý do; mã đang cầm giữ; bản đủ gần nhất lưu `state/danh_sach_du.json` chỉ để xem; trang /port hiện khung đỏ | `test_chan_danh_sach_khi_thieu_du_lieu` | `CHAN_KHI_THIEU_DU_LIEU = False` |
+| Công thức B | Chốt chính thức | Bỏ chữ "tạm", gỡ phương án C; giữ `uu_tien_a` và công tắc về A | `test_cong_thuc_B_chinh_thuc` | `CONG_THUC_UU_TIEN = 'A'` |
+
+Tác động đã đo (build offline, state live 13/11): WATCHLIST không đổi, READY 0; sổ giả lập không phát sinh lệnh; pool tuần W46 không đổi
+(pool chốt theo tuần → thành phần 25 mã riêng sẽ đổi theo độ chặt nền từ lần chốt tuần kế, có chuông vào/ra). Trên CI đủ cache thì việc
+chặn không kích hoạt. **Lưu ý:** nhánh port-data có bản `port.yml` riêng cho trigger push — không sửa ở phiên này.
+Còn mở: P0-H1 (hồ sơ: 0/10 QA_PASS — cần người duyệt), P1-L7 chấm lại 3 sổ cũ (chờ số đo), P1-L2/L3/L4/L6, P1-T1/T2, P1-S1, P2-*.

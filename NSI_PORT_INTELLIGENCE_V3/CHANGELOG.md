@@ -99,3 +99,10 @@ là hiệu ứng nhóm tài chính. `intel.R52.ghi_chu`, nhãn phương án C v�
 - `tools/doi_chieu_bctc_goc.py`: đóng mâu thuẫn nợ xấu CTG.
 - +7 test → 117/117; build offline: intel_loi None, WL không đổi, READY 0, sổ live cũ nguyên vẹn, idempotent; Playwright 0 lỗi.
 - Không đổi luật giải ngân, thang pool, port.yml live, port-data, PROD.
+
+### Cùng nhánh, sau khi anh Sơn quyết 4 việc (14/11/2026)
+- MỚI `port/luat.py`; `build.py` ghi `luat_hien_hanh`, gắn `hieu_luc=False` cho trường R38/R40.
+- `pool.py`: `XEP_HANG_BANG_DIEM = False` (chọn/sắp theo độ chặt nền; vòng học không tự đổi thang).
+- `danh_sach.py` + `vong_moi.py`: chặn mua khi thiếu dữ liệu, lưu `state/danh_sach_du.json`.
+- `intel.py`: công thức B chính thức, gỡ phương án C. `trang_port.html`: khung cảnh báo chặn, tên luật hiện hành, ghi chú pool.
+- +4 test → 121/121; build offline intel_loi None, idempotent; test_trang_port.mjs đạt.

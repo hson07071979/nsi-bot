@@ -54,7 +54,7 @@
       "VRE"
     ]
   },
-  "tests": "117/117 pytest + test_trang_port.mjs + Playwright Mission",
+  "tests": "121/121 pytest + test_trang_port.mjs + Playwright Mission",
   "issue_mo": [
     "P0-M1",
     "P0-M2",
@@ -78,20 +78,15 @@
     "P2-R2"
   ],
   "quyet_dinh_can_anh_son": [
-    "P0-R1 luật giải ngân nào là hiện hành",
-    "P0-M1/M2 hạ cấp thang pool + bỏ điểm 'rẻ so với chính nó'",
-    "P1-T3 bỏ ln_hoi khỏi xếp hạng",
-    "P0-D1 danh_sach cũ có chặn khi thiếu cache không",
-    "P1-L7 có chấm lại 3 sổ cũ bằng giá điều chỉnh không",
-    "P1-O5 cho port.yml chạy mã nhánh khi bấm tay (tắt KV/ghi port-data)",
-    "Sau R52b: giữ B, về A, hay chuyển C"
+    "chấm lại 3 sổ cũ bằng giá điều chỉnh — sau khi có số đo từ port_thu.yml",
+    "người duyệt QA hồ sơ CTG/MWG"
   ],
   "blocker": [
     "proxy chặn API GitHub Actions → không có cache bctc/port-gia, không đọc được kết quả run",
     "chưa có BCTC hợp nhất Q3/26 gốc (PDF + số trang) → 0 số VERIFIED",
     "không có trình duyệt đăng nhập trang quản trị → LIVE_UI_NOT_VERIFIED"
   ],
-  "exact_next_step": "1) Anh Sơn merge claude/port-v3-ho-so-v2 (hoặc trước đó bấm Actions → 'Lọc port — chạy THỬ nhánh' → Branch claude/port-v3-ho-so-v2 để xem kết quả trên dữ liệu thật, gồm số đo lệch giá thô). 2) Anh quyết P0-R1 / P0-M1-M2-T3 / P0-D1 → Claude làm kèm test. 3) BCTC gốc 7 mã WL + VCB. 4) Người review: viết catalyst, đối chiếu văn xuôi, đặt qa.nguoi_duyet + QA_PASS cho CTG/MWG → READY mới có thể khác 0 → mở tầm soát chuyên sâu.",
+  "exact_next_step": "1) Anh Sơn: Actions → 'Lọc port — chạy THỬ nhánh' → Branch claude/port-v3-ho-so-v2 → xem Summary (phễu, WL, số đo lệch giá thô, có bị chặn thiếu dữ liệu không) → merge. 2) Sau lượt live đầu: kiểm port-data có state/danh_sach_du.json, so_intel dòng mới, pool.xep_hang; tuần kế xem chuông vào/ra pool. 3) BCTC gốc 7 mã WL + VCB. 4) Người review duyệt QA CTG/MWG → mở tầm soát chuyên sâu.",
   "commit_phien_1": "9874b4916f5bd9c2dafb1136ae00a4d25b529543",
   "handoff": "handoff/HANDOFF_2026-11-14_phien4.md",
   "da_sua_phien_2": [
@@ -110,12 +105,16 @@
     "file": "evidence/r52_intel_wf.json",
     "git_sha": "00eb282"
   },
-  "cong_thuc_uu_tien": "B tạm dùng từ 12/11 17h (anh Sơn chọn), chờ R52b; quay về A bằng intel.CONG_THUC_UU_TIEN",
+  "cong_thuc_uu_tien": "B chính thức từ 14/11/2026",
   "live": "Lọc port chạy V3 + B 12/11 và 13/11, READY 0",
   "can_fable_audit": [
-    "P0-R1, P0-M1/M2, P1-T3, P0-D1 — chờ anh Sơn quyết",
-    "đọc R52b chi tiết trong artifact research #19",
-    "chấm lại 3 sổ cũ — sau khi có số đo từ port_thu.yml",
-    "chốt B chính thức"
+    "đọc R52b chi tiết trong artifact research #19 (hết hạn ~12/12/2026)",
+    "P1-L2/L3/L4/L6, P1-T1/T2, P1-S1 còn mở trong AUDIT_PORT"
+  ],
+  "quyet_dinh_da_thi_hanh_14_11": [
+    "P0-R1 luật hiện hành = bộ 24–28/10 (port/luat.py)",
+    "pool chỉ lọc, không xếp hạng bằng điểm",
+    "chặn danh sách giải ngân khi thiếu dữ liệu",
+    "công thức B chính thức"
   ]
 }
