@@ -187,6 +187,9 @@ function go(id){
   // 03/10/2026: tab Lich su lenh da gop vao trang Hieu suat -> #lenh mo Hieu suat, cuon toi bang
   if(id==='lenh'){ setTimeout(()=>{const e=document.getElementById('lichsulenh'); if(e) e.scrollIntoView({behavior:'instant'});},80); id=HOME; }
   if(!secs[id]) id=HOME;
+  // 13/11/2026 (anh Sơn): trang ẨN (kiểm định, backtest, tổng quan… có số từ 2019) chỉ mở được ở trang quản trị.
+  // Khách gõ thẳng #backtest vào thanh địa chỉ -> về trang chủ.
+  if(secs[id].hidden && !(typeof laQuanTri==='function' && laQuanTri())) id=HOME;
   tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
   document.body.classList.toggle('inpriv', !!secs[id].hidden);
   Object.entries(secs).forEach(([k,v])=>v.node.classList.toggle('on',k===id));

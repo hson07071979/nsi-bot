@@ -111,3 +111,78 @@ function kiemTraNguongBan() {
   if (moi.length) reoChuong(moi, 'ban');
 }
 setInterval(kiemTraNguongBan, 15000);
+
+/* ============================================================================
+   CHUÔNG LỆNH NHỒI (13/11/2026, anh Sơn: "lệnh nhồi cũng báo đi")
+   Chép đúng nhoi_live.xet (Python, live_scan dùng chung) — tests/test_nhoi_live.py phát lại lịch sử.
+   Luật = engine2 lớp 9: phiên 4–7 sau ngày mua · lãi ≥ 10% (giá vốn gồm phí mua) · giá ≥ 99,9% đỉnh
+   10 phiên (gồm đỉnh trong phiên) · đèn Xanh · 1 lần · không nhồi cửa V / lệnh dò trượt / đã bán một phần
+   · thêm 50% số cổ đang cầm (lô 100) · sau nhồi ≤ 50% NAV một mã, đủ tiền mặt.
+   Kêu 14h25–14h45 để kịp đặt ATC. Bộ máy tối xét lại bằng giá đóng cửa và đèn của chính phiên đó.
+   ========================================================================== */
+const NHOI = { keu: new Set() };
+function nhoiXet(vt, g, cao, h9, den, nav, cash) {
+  const L = Object.assign({ pyr_gain: 0.10, pyr_win: [4, 7], pyr_frac: 0.5, pyr_near: 0.999, pyr_lights: ['XANH'] },
+                          (D.nhoi || {}).luat || {});
+  const ly = [];
+  if (vt.pyr) ly.push('đã nhồi');
+  if (vt.door === 'V') ly.push('cửa V');
+  if (vt.probe_fail) ly.push('lệnh dò trượt');
+  if (vt.part) ly.push('đã bán một phần');
+  const h = vt.held_next;
+  if (h == null || h < L.pyr_win[0] || h > L.pyr_win[1]) ly.push('ngoài phiên 4–7');
+  if (!L.pyr_lights.includes(den)) ly.push('đèn chưa Xanh');
+  const canLai = (vt.last_raw > 0 && vt.gain_last != null) ? vt.last_raw * (1 + L.pyr_gain) / (1 + vt.gain_last) : null;
+  const dinh = Math.max(+h9 || 0, +cao || 0, +g || 0);
+  const canDinh = dinh > 0 ? L.pyr_near * dinh : null;
+  if (canLai == null || !g) ly.push('thiếu giá');
+  else { if (g < canLai - 1e-6) ly.push('lãi chưa đủ 10%'); if (canDinh != null && g < canDinh - 1e-6) ly.push('chưa sát đỉnh 10 phiên'); }
+  const them = Math.floor(((vt.sh || 0) * L.pyr_frac) / 100) * 100;
+  let pct = null, tien = null;
+  if (g && them >= 100 && nav) {
+    const mp = cpV('max_pos', 0.5);
+    if (((vt.sh || 0) + them) * g > nav * mp) ly.push('vượt trần một mã');
+    if (cash != null && them * g * (1 + PHI_MUA) > cash) ly.push('không đủ tiền mặt');
+    tien = them * g; pct = tien / nav * 100;
+  } else if (them < 100) ly.push('dưới 100 cổ');
+  return { ok: !ly.length, ly, canLai, canDinh, them, pct, tien };
+}
+function dongNhoi() {
+  const N = D.nhoi || {}, out = [];
+  if (!N.bat) return out;
+  const F = pfData();
+  ((F && F.open) || []).forEach(p => {
+    if (p.last_done !== N.asof || !p.sh) return;
+    out.push({ nguon: 'so', nav: F.nav, cash: F.cash, vt: { sym: p.sym, held_next: (+p.held || 0) + 1,
+      gain_last: p.gain != null ? p.gain / 100 : null, last_raw: (+p.last || 0) * 1000, sh: +p.sh,
+      pyr: !!p.pyr, door: p.door || null, probe_fail: !!p.probe_fail, part: !!p.part } });
+  });
+  const co = new Set(out.map(x => x.vt.sym)), B = D.book || {};
+  (N.he_thong || []).forEach(v => { if (!co.has(v.sym)) out.push({ nguon: 'he', nav: B.nav && B.nav * heSoKH(), cash: B.cash != null ? B.cash * heSoKH() : null,
+    vt: Object.assign({}, v, { sh: heSoKH() === 1 ? v.sh : Math.max(100, Math.round((v.sh || 0) * heSoKH() / 100) * 100) }) }); });
+  return out;
+}
+function denNhoi() {
+  const sv = (typeof LIVE !== 'undefined' && LIVE.server && !LIVE.stale) ? LIVE.server : null;
+  const tt = (sv && sv.session > (D.asof || '') && sv.den_tam_tinh) ? sv.den_tam_tinh.light : null;
+  return tt || ((D.regime && D.regime.length) ? D.regime[D.regime.length - 1].light : null);
+}
+function kiemTraNhoi() {
+  if (typeof phienMo !== 'function' || !phienMo() || typeof reoChuong !== 'function') return;
+  const t = gioVN(), ph = t.getHours() * 60 + t.getMinutes();
+  if (ph < 14 * 60 + 25 || ph > 14 * 60 + 45) return;
+  const hom = t.toISOString().slice(0, 10), den = denNhoi(), moi = [];
+  dongNhoi().forEach(x => {
+    const r = (NSI.rt || {})[x.vt.sym]; if (!r || !r.price) return;
+    const h9 = (((D.nhoi || {}).gia || {})[x.vt.sym] || {}).h9;
+    const k = nhoiXet(x.vt, r.price, r.hi, h9, den, x.nav, x.cash);
+    const key = 'NH:' + x.vt.sym + ':' + hom;
+    if (k.ok && !NHOI.keu.has(key)) {
+      NHOI.keu.add(key);
+      moi.push({ sym: x.vt.sym, price: (r.price / 1000).toFixed(2),
+        viec: `MUA THÊM ATC ${k.them.toLocaleString('vi-VN')} cổ ≈ ${dec(k.pct, 1)}% NAV${k.tien ? ' ≈ ' + vnd(k.tien) : ''} — phiên thứ ${x.vt.held_next}, lãi ≥ 10%, sát đỉnh 10 phiên, đèn Xanh` });
+    }
+  });
+  if (moi.length) reoChuong(moi, 'nhoi');
+}
+setInterval(kiemTraNhoi, 15000);

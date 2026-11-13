@@ -108,6 +108,8 @@ def main():
         # CUA V (R50, 11/11/2026): bang theo doi cho phien ke tiep — ma + gia dong cua can dat.
         # live_scan keu chuong "CỬA V" khi gia trong phien cham muc `can`; toi bo may xac nhan bang so dong cua.
         cua_v=D.get('cua_v') or dict(bat=False, ds=[]),
+        # LENH NHOI (13/11/2026): dinh 9 phien + vi the so bo may -> nhoi_live.xet trong phien
+        nhoi=D.get('nhoi') or dict(bat=False, gia={}, he_thong=[]),
         light_by_date=D.get('light_by_date') or {},
         spec_u=D.get('spec_u'),
         # Do phu du lieu dong tien mua/ban cua phien cuoi. Buoc chan trung phien
@@ -137,7 +139,7 @@ def main():
             shutil.copy(f, f'{OUT}/{f}')
     # Shared definitions travel to the runtime repo byte-for-byte: the live scanner
     # and the paper book import THESE files, so they cannot drift from the engine.
-    for f in ('signal_spec.py', 'allocator.py', 'exit_rules.py', 'regime_live.py'):
+    for f in ('signal_spec.py', 'allocator.py', 'exit_rules.py', 'regime_live.py', 'nhoi_live.py'):
         shutil.copy(f, f'{OUT}/{f}')
     # Nguon dong tien (Dieu kien 9) dung chung: bo quet trong phien dung chung de lap
     # so lenh ngay khi so gd cong bo sau phien (HOSE: Vietstock, HNX/UPCoM: hnx.vn).
