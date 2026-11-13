@@ -15,8 +15,8 @@ import allocator as AL
 
 def test_prod_bat_cua_v_dung_cau_hinh():
     assert PROD.get('v_door') is True and PROD.get('v_exit') == 'main'
-    assert PROD['v_size'] <= 0.20 and PROD['v_max_n'] == 3 and PROD['v_per_day'] == 1
-    assert PROD['v_hold_cap'] == 40 and PROD['v_up'] == 0.20 and PROD['v_win'] == 10
+    assert PROD['v_size'] <= 0.30 and PROD['v_max_n'] == 3 and PROD['v_per_day'] == 1   # R55 13/11/2026: v_size 15% -> 30%
+    assert PROD['v_hold_cap'] == 40 and PROD['v_up'] == 0.18 and PROD['v_win'] == 10   # R54 12/11/2026: v_up 20% -> 18%
 
 
 def test_exit_rules_tran_thoi_gian_chi_cho_cua_v():
@@ -36,9 +36,9 @@ def test_cua_v_khong_bi_doi_ngua_va_khong_dem_lenh_thu_3():
     C = dict(PROD)
     ds = [dict(sym='AAA', gain=0.01, held=5, stage=0, hard='V'), dict(sym='BBB', gain=0.03, held=5, stage=0, hard=None)]
     assert AL.chon_doi_ngua(ds, C)['sym'] == 'BBB'
-    # co lenh cua V: 15% NAV, khong nhan den, khong x0,5
+    # co lenh cua V: v_size NAV (30% tu R55), khong nhan den, khong x0,5
     A = AL.entry_target(1e9, 1e9, 0.0, 0.0, 0, None, cfg=dict(C, base_size=C['v_size'], nth_mul=None), light_mul=1.0)
-    assert abs(A['actual'] - 0.15e9) < 1, A
+    assert abs(A['actual'] - C['v_size'] * 1e9) < 1, A
 
 
 def _chay():

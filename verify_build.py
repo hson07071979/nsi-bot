@@ -101,7 +101,9 @@ if FAIL:
 # ---------- 4. so lieu backtest co hop ly khong ----------
 M = D['prod']['metrics']
 check(M['trades'] > 80, f"chi co {M['trades']} lenh, nghi du lieu bi cut")
-check(1.0 < M['total_return'] < 20.0, f"loi nhuan {M['total_return']*100:.0f}% nam ngoai khoang hop ly")
+# R55 (13/11/2026): tran 2.000% -> 4.000% — PROD moi (cua V 30% NAV, lai lon 20%) da +3.094% tu 2019 (backtest
+# kiem lai: truot gia, Monte Carlo). Day la chot chong LOI TINH TOAN, khong phai chot chien luoc.
+check(1.0 < M['total_return'] < 40.0, f"loi nhuan {M['total_return']*100:.0f}% nam ngoai khoang hop ly")
 check(0.02 < M['maxdd'] < 0.30, f"sut giam toi da {M['maxdd']*100:.1f}% bat thuong")
 check(M['pf'] and M['pf'] > 1.5, f"Profit Factor {M['pf']} qua thap, nghi cau hinh sai")
 
@@ -308,7 +310,9 @@ warn(not _arch, f'{len(_arch)} bang chung cu (cau hinh khac) — trang phai hien
 try:
     from produce2 import PROD as _PR
     import exit_rules as _ER
-    check(CFP.get('top_n') == _PR['top_n'] == 110, f"top_n trang {CFP.get('top_n')} / PROD {_PR['top_n']} — phai 110")
+    # R54 (12/11/2026): TOP110 -> TOP120 (anh Son duyet). Trang va PROD phai cung mot so, nam trong vung 90-120.
+    check(CFP.get('top_n') == _PR['top_n'] and 90 <= int(_PR['top_n']) <= 120,
+          f"top_n trang {CFP.get('top_n')} / PROD {_PR['top_n']} — phai bang nhau, trong 90-120")
     check(CFP.get('profit_lock') == _PR.get('profit_lock') and _ER.tiers(CFP) == [(0.08, 0.02), (0.12, 0.06), (0.15, 0.08)],
           f"profit_lock trang {CFP.get('profit_lock')} lech PROD {_PR.get('profit_lock')}")
     check(not CFP.get('use_be'), 'use_be (ve bo +1%) van bat trong cau hinh dang chay')
