@@ -1,0 +1,277 @@
+{
+ "so_mau": 17987,
+ "so_nam": 5,
+ "nam_hon": 1,
+ "ic_moi": -0.0726,
+ "ic_cu": -0.0398,
+ "t": -3.73,
+ "dat_chuan": false,
+ "ket_luan": "Thang học được chưa hơn thang đang dùng trên những năm chưa thấy (IC -0.073 so với -0.040, hơn 1/5 năm) — giữ thang đang dùng.",
+ "theo_nam": [
+  {
+   "nam": "2022",
+   "mau_luyen": 3080,
+   "dang_dung": {
+    "ic": -0.1186,
+    "top_hon": -2.7,
+    "so_ngay": 50,
+    "mau": 2037
+   },
+   "mo_hinh": {
+    "ic": -0.0911,
+    "top_hon": -0.83,
+    "so_ngay": 50,
+    "mau": 2037
+   },
+   "thang_nam": {
+    "thap": 0,
+    "nen": 0,
+    "vol": 0,
+    "bien": 4,
+    "nganh": 42,
+    "dinh_gia": 0,
+    "ln_hoi": 53,
+    "roe": 0
+   }
+  },
+  {
+   "nam": "2023",
+   "mau_luyen": 5092,
+   "dang_dung": {
+    "ic": 0.0798,
+    "top_hon": 1.68,
+    "so_ngay": 49,
+    "mau": 3418
+   },
+   "mo_hinh": {
+    "ic": -0.01,
+    "top_hon": 0.21,
+    "so_ngay": 49,
+    "mau": 3418
+   },
+   "thang_nam": {
+    "thap": 0,
+    "nen": 24,
+    "vol": 0,
+    "bien": 0,
+    "nganh": 23,
+    "dinh_gia": 0,
+    "ln_hoi": 53,
+    "roe": 0
+   }
+  },
+  {
+   "nam": "2024",
+   "mau_luyen": 8355,
+   "dang_dung": {
+    "ic": -0.0683,
+    "top_hon": -1.14,
+    "so_ngay": 50,
+    "mau": 2631
+   },
+   "mo_hinh": {
+    "ic": -0.0988,
+    "top_hon": -1.71,
+    "so_ngay": 50,
+    "mau": 2631
+   },
+   "thang_nam": {
+    "thap": 47,
+    "nen": 0,
+    "vol": 0,
+    "bien": 15,
+    "nganh": 8,
+    "dinh_gia": 0,
+    "ln_hoi": 29,
+    "roe": 0
+   }
+  },
+  {
+   "nam": "2025",
+   "mau_luyen": 10598,
+   "dang_dung": {
+    "ic": 0.0231,
+    "top_hon": -0.57,
+    "so_ngay": 46,
+    "mau": 2815
+   },
+   "mo_hinh": {
+    "ic": -0.0348,
+    "top_hon": -0.87,
+    "so_ngay": 46,
+    "mau": 2815
+   },
+   "thang_nam": {
+    "thap": 38,
+    "nen": 0,
+    "vol": 0,
+    "bien": 18,
+    "nganh": 7,
+    "dinh_gia": 0,
+    "ln_hoi": 20,
+    "roe": 17
+   }
+  },
+  {
+   "nam": "2026",
+   "mau_luyen": 13378,
+   "dang_dung": {
+    "ic": -0.1151,
+    "top_hon": -1.92,
+    "so_ngay": 30,
+    "mau": 2474
+   },
+   "mo_hinh": {
+    "ic": -0.1281,
+    "top_hon": -1.98,
+    "so_ngay": 30,
+    "mau": 2474
+   },
+   "thang_nam": {
+    "thap": 36,
+    "nen": 0,
+    "vol": 6,
+    "bien": 17,
+    "nganh": 8,
+    "dinh_gia": 0,
+    "ln_hoi": 32,
+    "roe": 0
+   }
+  }
+ ],
+ "de_xuat": {
+  "ten": "thang học 2026-11-09 (17987 mẫu, 60 phiên)",
+  "thang": {
+   "thap": 0,
+   "nen": 11,
+   "vol": 13,
+   "bien": 24,
+   "nganh": 0,
+   "dinh_gia": 0,
+   "ln_hoi": 8,
+   "roe": 43
+  },
+  "giu_nguyen": [],
+  "phu": {
+   "thap": 1.0,
+   "nen": 1.0,
+   "vol": 1.0,
+   "bien": 1.0,
+   "nganh": 0.82,
+   "dinh_gia": 0.76,
+   "ln_hoi": 0.92,
+   "roe": 0.85
+  },
+  "he_so": {
+   "thap": 0.0,
+   "nen": 0.0062,
+   "vol": 0.0073,
+   "bien": 0.0131,
+   "nganh": 0.0,
+   "dinh_gia": 0.0,
+   "ln_hoi": 0.0046,
+   "roe": 0.0236
+  }
+ },
+ "thang_dang_dung": {
+  "thap": 25,
+  "nen": 15,
+  "vol": 15,
+  "bien": 5,
+  "nganh": 10,
+  "dinh_gia": 15,
+  "ln_hoi": 10,
+  "roe": 5
+ },
+ "ky": {
+  "20p": {
+   "dang_dung": {
+    "ic": -0.0132,
+    "top_hon": -0.29,
+    "so_ngay": 324,
+    "mau": 17579
+   },
+   "de_xuat": {
+    "ic": 0.0191,
+    "top_hon": -0.11,
+    "so_ngay": 324,
+    "mau": 17579
+   }
+  },
+  "60p": {
+   "dang_dung": {
+    "ic": -0.0397,
+    "top_hon": -1.0,
+    "so_ngay": 316,
+    "mau": 16783
+   },
+   "de_xuat": {
+    "ic": 0.018,
+    "top_hon": -0.09,
+    "so_ngay": 316,
+    "mau": 16783
+   }
+  },
+  "120p": {
+   "dang_dung": {
+    "ic": 0.0039,
+    "top_hon": -0.17,
+    "so_ngay": 304,
+    "mau": 15523
+   },
+   "de_xuat": {
+    "ic": 0.0257,
+    "top_hon": -0.07,
+    "so_ngay": 304,
+    "mau": 15523
+   }
+  }
+ },
+ "ic_tung_phan": {
+  "thap": {
+   "ic": -0.0511,
+   "so_ngay": 316
+  },
+  "nen": {
+   "ic": 0.0088,
+   "so_ngay": 316
+  },
+  "vol": {
+   "ic": 0.0234,
+   "so_ngay": 316
+  },
+  "bien": {
+   "ic": 0.0118,
+   "so_ngay": 316
+  },
+  "nganh": {
+   "ic": -0.014,
+   "so_ngay": 296
+  },
+  "dinh_gia": {
+   "ic": -0.0957,
+   "so_ngay": 279
+  },
+  "ln_hoi": {
+   "ic": -0.0123,
+   "so_ngay": 316
+  },
+  "roe": {
+   "ic": 0.0115,
+   "so_ngay": 283
+  }
+ },
+ "ten": {
+  "thap": "giá ở vùng thấp",
+  "nen": "nền hẹp",
+  "vol": "siết vol",
+  "bien": "biên độ co lại",
+  "nganh": "ngành ở đáy",
+  "dinh_gia": "rẻ so với chính nó",
+  "ln_hoi": "LN sắp hồi",
+  "roe": "ROE"
+ },
+ "ngay": "2026-11-09",
+ "co_khoi_luong": true,
+ "tu": "2020-01-01"
+}

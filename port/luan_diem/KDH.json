@@ -1,0 +1,138 @@
+{
+ "ky_han": "6-24 tháng",
+ "ngay_mo": "2026-10-29",
+ "cap_nhat": "2026-10-29",
+ "bai_hoc": "Nợ vay tăng mạnh trước chu kỳ bán chậm là rủi ro kép.",
+ "ma": "KDH",
+ "trang_thai": "loai",
+ "chieu": "tang",
+ "ngay_vao": null,
+ "chuoi": {
+  "vi_mo": "Bản đồ vĩ mô cập nhật 29/10/2026: kinh tế thực vẫn nóng nhưng chu kỳ lãi suất trong nước vừa đổi chiều. Quốc tế: Fed giữ lãi suất 3,75–4,00% ngày 28/10 với 2 phiếu chống (USA Today, CNBC 28/10); thị trường vẫn định giá khả năng tăng tiếp tháng 12 — đô la đắt, chỉ số DXY khoảng 102, lợi suất Mỹ 10 năm khoảng 5%, vốn ngoại chưa có lý do quay lại. Dầu Brent khoảng 110 USD/thùng (Yahoo 28/10). Trung Quốc GDP Q3 +4,5%, xuất khẩu tháng 9 +36,3% (hàng dư thừa tràn sang ASEAN). Việt Nam: GDP Q3 +9,9%, 9 tháng +9,01%; CPI bình quân 9 tháng +4,52%, tháng 9 +5,08% (NHNN 07/10); tín dụng tăng nhanh hơn huy động, nhiều ngân hàng gần hết hạn mức năm (VDSC). Sau cuộc họp của NHNN khoảng 19/10, ít nhất 24 ngân hàng hạ lãi huy động 12 tháng, sâu nhất 0,9 điểm % (Thời báo Tài chính 21/10). Đầu tư công Q4 còn khoảng 380.000 tỷ phải giải ngân. Rủi ro ngoài: thuế 301 của Mỹ với hàng Việt Nam, hàng Trung Quốc giá rẻ. Truyền dẫn: lãi suất cho vay mua nhà, sức hấp thụ nhà thấp tầng TP.HCM → tiến độ bán, bàn giao; lãi suất → chi phí nợ vay tăng mạnh sau sáp nhập dự án.",
+  "nganh": "Bất động sản nhà ở đang hồi theo hai đường lệch nhau: nhóm có pháp lý sạch và quỹ đất lớn (Vinhomes) bán được nhiều nhờ bán buôn và chính sách hỗ trợ lãi vay; nhóm tầm trung vẫn kẹt pháp lý và vốn. Tín dụng bất động sản bị NHNN giới hạn khoảng 15–16% năm 2026 (MBS 10/03), lãi vay mua nhà tăng theo lãi huy động đến giữa tháng 10 rồi bắt đầu hạ. Bảng giá đất mới làm chi phí giải phóng mặt bằng tăng. Hạ tầng lớn (metro Hà Nội khởi công 22/06/2026, cao tốc, sân bay Long Thành) là động lực giá đất vùng ven. Cả ngành (29 mã trong NSI) cách đỉnh 1 năm khoảng −41%.",
+  "doanh_nghiep": "Chưa tìm thấy BCTC quý 3/2026 trong nguồn đã đọc; MBS dự báo lợi nhuận quý 3 đi lùi vì sức hấp thụ yếu ở Gladia (Dân Việt 07/10). Quý 2 (NSI): LNST 752 tỷ (gấp 3,8 lần) nhưng lõi âm 51,5 tỷ — lãi đến từ khoản ngoài kinh doanh. Dư nợ vay 16.659 tỷ, +64% so cuối 2025 sau sáp nhập Cát Lái (BSC 02/10); bảo lãnh khoản vay gần 13.500 tỷ cho dự án.",
+  "mo_hinh_kd": "Phát triển nhà thấp tầng, căn hộ tại TP.HCM (Gladia, Cát Lái…); quỹ đất sạch lớn, ghi nhận theo đợt bàn giao.",
+  "lanh_dao": "Ban điều hành lâu năm, nổi tiếng thận trọng; cổ đông ngoại lớn.",
+  "chuoi_gia_tri": "Hạ nguồn bất động sản nhà ở TP.HCM; phụ thuộc tín dụng người mua và tiến độ pháp lý.",
+  "dan_nguoc_vi_mo": "Bất động sản là nơi neo tín dụng và tài sản thế chấp lớn nhất; giá nhà, tiến độ dự án ảnh hưởng ngược lên nợ xấu ngân hàng, thu ngân sách từ đất và tiêu dùng của hộ gia đình."
+ },
+ "luan_diem": [
+  {
+   "id": "L1",
+   "nhan": "OBSERVATION",
+   "noi_dung": "Qua lọc nền thấp; trượt a (tiền từ kinh doanh âm 922 tỷ), c (−56% vs ngành −41%), d.",
+   "bang_chung": [
+    "FACT: CFO 12 tháng −922 tỷ, lõi Q2/26 −51,5 tỷ (NSI)",
+    "FACT: Nợ vay 16.659 tỷ, +64% (BSC 02/10)"
+   ]
+  },
+  {
+   "id": "L2",
+   "nhan": "INTERPRETATION",
+   "noi_dung": "Lợi nhuận 2026 phần lớn không đến từ bán nhà; nợ vay tăng mạnh trước một chu kỳ bán chậm.",
+   "bang_chung": [
+    "FACT: MBS dự báo quý 3 đi lùi (Dân Việt 07/10)"
+   ]
+  }
+ ],
+ "bull": [
+  "Quỹ đất sạch TP.HCM lớn.",
+  "P/B 1,1, giá −56% từ đỉnh.",
+  "Ban lãnh đạo thận trọng."
+ ],
+ "bear": [
+  "Lõi âm quý 2; lãi từ khoản ngoài kinh doanh.",
+  "Nợ vay +64%, bảo lãnh 13.500 tỷ.",
+  "Sức hấp thụ Gladia yếu.",
+  "Trượt a, c, d."
+ ],
+ "debate": [
+  {
+   "ngay": "2026-10-29",
+   "vong": 1,
+   "ben": "bull",
+   "noi_dung": "Quỹ đất tốt nhất TP.HCM ở giá thấp."
+  },
+  {
+   "ngay": "2026-10-29",
+   "vong": 2,
+   "ben": "bear",
+   "noi_dung": "Nợ tăng trong lúc bán chậm."
+  },
+  {
+   "ngay": "2026-10-29",
+   "vong": 3,
+   "ben": "trong_tai",
+   "noi_dung": "Không đạt a."
+  },
+  {
+   "ngay": "2026-10-29",
+   "vong": 4,
+   "ben": "claude",
+   "noi_dung": "Kết luận: giữ LOẠI kỳ này."
+  }
+ ],
+ "phan_bien_may": {},
+ "kiem_chung": [
+  {
+   "id": "K1",
+   "loai": "funda",
+   "chi_tieu": "ny",
+   "quy": "Q3/26",
+   "so_sanh": ">=",
+   "nguong": 0,
+   "noi_dung": "LNST quý 3/26 không thấp hơn cùng kỳ (Q3/25 235,8 tỷ, NSI)."
+  }
+ ],
+ "vo_hieu": "Vô hiệu (cho kịch bản mở lại): lõi dương và dòng tiền kinh doanh dương hai quý.",
+ "dinh_gia": "P/E 11,63 so với trung vị 3 năm 34,37; P/B 1,10 so với 1,81 (NSI 28/10, BCTC Q2/26). Ngành Bất động sản (29 mã trong NSI): P/E trung vị 17,3, P/B 1,05, ROE 8,0%; mã này ROE 9,5%. Giá 14,25 cách đỉnh 1 năm -56%, cả ngành -41%. BSC (02/10/2026) lưu ý nợ vay tăng sau sáp nhập; MBS dự báo quý 3 giảm. Kỳ vọng ngầm trong giá 14.250 (P/B 1,1): thị trường chiết khấu cho rủi ro bán chậm và nợ.",
+ "pitch": "Khang Điền có quỹ đất tốt ở TP.HCM nhưng năm nay lãi chủ yếu đến từ khoản ngoài bán nhà, nợ vay tăng mạnh trong lúc bán chậm. Chúng tôi chưa chọn.",
+ "dieu_kien_vao": [],
+ "pitch_diem": {
+  "khung": "70/30 sửa 15/10/2026; khâu 5 theo khung tư duy IES; viết 29/10/2026 cho toàn bộ TOP110 (nền thấp + nền chặt, 4 điều kiện, luận điểm đủ khung)",
+  "khau": {
+   "quoc_te": 2,
+   "vi_mo_vn": 5,
+   "nganh": 4,
+   "doanh_nghiep": 4,
+   "gia_sai": 5
+  },
+  "so": {
+   "dinh_gia": 9,
+   "kqkd": 6,
+   "suc_khoe_tc": 4
+  },
+  "luan_diem_70": 20,
+  "so_30": 19,
+  "tong": 39,
+  "dinh_gia_sai": 5,
+  "gia_sai": {
+   "tin_xau": "Bán chậm, nợ tăng, lõi âm.",
+   "co_that_su_xau": "Có — nhưng quỹ đất vẫn giữ giá trị.",
+   "trang_thai": "Giá −56% từ đỉnh — phản ánh nhiều.",
+   "ky_vong_ngam": "P/B 1,1: chờ chu kỳ bán hàng mới.",
+   "nguoi_ban_can_bien": "Quỹ ngoại giảm tỷ trọng bất động sản.",
+   "counter": "Phản biện: hạ lãi huy động từ cuối tháng 10 có thể kéo sức mua về nhanh.",
+   "phep_thu": "BCTC quý 3/2026: lõi và dòng tiền.",
+   "ket_luan": "PHẢN ÁNH NHIỀU"
+  },
+  "ket_luan": "LOẠI (kỳ này) — trượt a, c, d (review Q3/26: giữ LOẠI)",
+  "cham_boi": "claude",
+  "ngay": "2026-10-29"
+ },
+ "muc_tieu": [],
+ "quy_bctc": "Q2/26",
+ "catalyst_can_chi_truoc": false,
+ "dk_luc_viet": {
+  "a": false,
+  "b": true,
+  "c": false,
+  "d": false
+ },
+ "co_dinh": [
+  "mo_hinh_kd",
+  "lanh_dao",
+  "chuoi_gia_tri",
+  "dan_nguoc_vi_mo"
+ ]
+}

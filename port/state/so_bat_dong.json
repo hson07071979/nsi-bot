@@ -1,0 +1,202 @@
+[
+ {
+  "ma": "CTG",
+  "may": "tin",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "11 chủ đề nhắc mã, 40 chủ đề cùng ngành trong 10 ngày; điểm chiều -2.6",
+  "gia0": 29.55,
+  "vni0": 1704.87,
+  "vuot_20p": 5.03,
+  "port_dung_20p": true
+ },
+ {
+  "ma": "CTG",
+  "may": "daily",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -4.3% so với MA50, -12.4% so với MA200",
+  "gia0": 29.55,
+  "vni0": 1704.87,
+  "vuot_20p": 5.03,
+  "port_dung_20p": true
+ },
+ {
+  "ma": "KDH",
+  "may": "bot",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cổng rủi ro cơ bản chặn: CFO < 0",
+  "gia0": 13.5,
+  "vni0": 1704.87,
+  "vuot_20p": 12.05,
+  "port_dung_20p": true
+ },
+ {
+  "ma": "KDH",
+  "may": "daily",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -10.7% so với MA50, -35.1% so với MA200",
+  "gia0": 13.5,
+  "vni0": 1704.87,
+  "vuot_20p": 12.05,
+  "port_dung_20p": true
+ },
+ {
+  "ma": "VCB",
+  "may": "daily",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -3.9% so với MA50, -7.2% so với MA200",
+  "gia0": 56.3,
+  "vni0": 1704.87,
+  "vuot_20p": -6.05,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "CTR",
+  "may": "daily",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -7.5% so với MA50, -10.5% so với MA200",
+  "gia0": 68.3,
+  "vni0": 1704.87,
+  "vuot_20p": -9.69,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "POW",
+  "may": "bot",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cổng rủi ro cơ bản chặn: CFO < 0",
+  "gia0": 12.45,
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "POW",
+  "may": "tin",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "4 chủ đề nhắc mã, 8 chủ đề cùng ngành trong 10 ngày; điểm chiều -0.6",
+  "gia0": 12.45,
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "POW",
+  "may": "daily",
+  "ngay": "2026-10-14",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -5.9% so với MA50, -9.8% so với MA200",
+  "gia0": 12.45,
+  "vni0": 1704.87,
+  "vuot_20p": -0.45,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "FPT",
+  "may": "daily",
+  "ngay": "2026-10-16",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -8.5% so với MA50, -17.1% so với MA200",
+  "gia0": 58.2,
+  "vni0": 1705.91,
+  "vuot_20p": -15.36,
+  "port_dung_20p": false
+ },
+ {
+  "ma": "FPT",
+  "may": "tin",
+  "ngay": "2026-10-19",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "7 chủ đề nhắc mã, 0 chủ đề cùng ngành trong 10 ngày; điểm chiều -1.0",
+  "gia0": 57.1,
+  "vni0": 1689.84
+ },
+ {
+  "ma": "HPG",
+  "may": "daily",
+  "ngay": "2026-10-19",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -2.9% so với MA50, -11.2% so với MA200",
+  "gia0": 20.55,
+  "vni0": 1689.84
+ },
+ {
+  "ma": "VCB",
+  "may": "tin",
+  "ngay": "2026-10-19",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "10 chủ đề nhắc mã, 40 chủ đề cùng ngành trong 10 ngày; điểm chiều -0.6",
+  "gia0": 56.2,
+  "vni0": 1689.84
+ },
+ {
+  "ma": "MBB",
+  "may": "daily",
+  "ngay": "2026-10-27",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -1.1% so với MA50, -4.0% so với MA200",
+  "gia0": 19.65,
+  "vni0": 1761.87
+ },
+ {
+  "ma": "VNM",
+  "may": "daily",
+  "ngay": "2026-10-27",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -2.9% so với MA50, -3.3% so với MA200",
+  "gia0": 57.6,
+  "vni0": 1761.87
+ },
+ {
+  "ma": "HHV",
+  "may": "daily",
+  "ngay": "2026-10-29",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -0.2% so với MA50, -12.5% so với MA200",
+  "gia0": 9.46,
+  "vni0": 1755.61
+ },
+ {
+  "ma": "IDC",
+  "may": "daily",
+  "ngay": "2026-11-02",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -2.4% so với MA50, -11.3% so với MA200",
+  "gia0": 32.6,
+  "vni0": 1710.72
+ },
+ {
+  "ma": "MWG",
+  "may": "daily",
+  "ngay": "2026-11-02",
+  "chieu_port": 1,
+  "chieu_may": -1,
+  "ly_do_may": "cấu trúc MA: giá -1.0% so với MA50, -6.3% so với MA200",
+  "gia0": 72.4,
+  "vni0": 1710.72
+ }
+]
