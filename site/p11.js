@@ -394,7 +394,9 @@ function bangBao(list, loai) {
       ${list.map(h => `<div class="trow"><b>${esc(h.sym)}</b> ${h.price}
         <span class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</span>
         <span class="lmuted">vol ${h.volr}×${mua ? ` · GTGD ${h.gtgd} tỷ` : ''} · điểm ${h.score}${
-          h.fa ? ' · chưa đạt cơ bản' : ''}</span></div>`).join('')}
+          h.fa ? ' · chưa đạt cơ bản' : ''}</span>${
+          /* 13/11/2026 (anh Sơn): băng đỏ ghi luôn cỡ lệnh — % NAV + số tiền theo sổ hệ thống */
+          mua ? `<div class="tco">${coMuaDo(h.sym) ? `Vào lệnh: <b>${coMuaDoTxt(h.sym)}</b>` : 'Vào lệnh: chưa tính được cỡ — xem trang Chuông báo'}</div>` : ''}</div>`).join('')}
       <div class="tact">
         <button class="btn" onclick="go('chuong');dongToast()">Xem chuông báo</button>
         <button class="btn ghost" onclick="dongToast()">Đóng</button>
