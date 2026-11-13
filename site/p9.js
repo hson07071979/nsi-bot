@@ -3,14 +3,54 @@
    ========================================================================== */
 
 /* ============================ TRANG HIỆU SUẤT ============================ */
+/* 13/11/2026 (anh Sơn): trang KHÁCH chỉ công bố hiệu suất TỪ 2023 (số thật, cắt khung thời gian),
+   để đối thủ không thấy con số cộng dồn từ 2019. Trang QUẢN TRỊ (laQuanTri) vẫn thấy đủ từ 2019.
+   KHÔNG đổi bộ máy, không đổi dữ liệu — chỉ đổi khung hiển thị. Đổi mốc: sửa CONG_KHAI_TU. */
+const CONG_KHAI_TU = '2023-01-01';
+function khungHieuSuat(){
+  const n = dates.length;
+  if (typeof laQuanTri === 'function' && laQuanTri()) {
+    return { tu: dates[0], i0: 0, base: 0, full: true };
+  }
+  let i0 = dates.findIndex(d => d >= CONG_KHAI_TU); if (i0 < 0) i0 = 0;
+  return { tu: dates[i0], i0, base: Math.max(0, i0 - 1), full: i0 === 0 };
+}
+function chiSoKhung(K){
+  const b = botCurve, v = benchCurve, n = dates.length, nam = (n - K.i0) / 250;
+  const tong = b[n-1] / b[K.base] - 1, vni = v[n-1] / v[K.base] - 1;
+  const cagr = Math.pow(1 + tong, 1 / nam) - 1, vcagr = Math.pow(1 + vni, 1 / nam) - 1;
+  const dd = arr => { let pk = arr[0], m = 0; arr.forEach(x => { pk = Math.max(pk, x); m = Math.max(m, 1 - x / pk); }); return m; };
+  const bs = b.slice(K.base), vs = v.slice(K.base);
+  const r = []; for (let i = 1; i < bs.length; i++) r.push(bs[i] / bs[i-1] - 1);
+  const mu = r.reduce((s, x) => s + x, 0) / (r.length || 1);
+  const sd = Math.sqrt(r.reduce((s, x) => s + (x - mu) * (x - mu), 0) / Math.max(1, r.length - 1));
+  // deal = gop cac lan ban tung phan cung ma + ngay mua (giong bang Lich su lenh)
+  const g = {}; let lai = 0, lo = 0;
+  (P.trades || []).filter(t => t.entry >= K.tu).forEach(t => {
+    const k = t.sym + '|' + t.entry, w = t.pnl_pct ? Math.abs(t.pnl_vnd / (t.pnl_pct / 100)) : 0;
+    (g[k] = g[k] || { w: 0, p: 0 }); g[k].w += w; g[k].p += t.pnl_pct * w; g[k].p1 = t.pnl_pct;
+    if (t.pnl_vnd > 0) lai += t.pnl_vnd; else lo -= (t.pnl_vnd || 0);
+  });
+  const ds = Object.values(g).map(d => d.w ? d.p / d.w : d.p1);
+  const th = ds.filter(x => x > 0), tu = ds.filter(x => x <= 0);
+  const tb = a => a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0;
+  return { nam, tong, vni, cagr, vcagr, mdd: dd(bs), vmdd: dd(vs),
+    sharpe: sd ? mu / sd * Math.sqrt(250) : 0, pf: lo ? lai / lo : 0,
+    deals: ds.length, winrate: ds.length ? th.length / ds.length : 0,
+    avg_win: tb(th), avg_loss: tb(tu), rr: tb(tu) ? tb(th) / Math.abs(tb(tu)) : 0,
+    bot: bs.map(x => x / bs[0]), bench: vs.map(x => x / vs[0]), dates: dates.slice(K.base) };
+}
+
 /* 03/10/2026 (anh Sơn): bỏ bảng "Lợi suất theo tháng"; "Top tín hiệu 6 tháng" thay bằng
    LỊCH SỬ LỆNH đầy đủ (lọc + sắp xếp + KPI chạy theo bộ lọc); tab Lịch sử lệnh bỏ khỏi menu. */
 function pageHome(root){
+  const K = khungHieuSuat(), C = chiSoKhung(K);
+  const xt = (() => { const o = []; let l = ''; C.dates.forEach((d, i) => { if (d.slice(0,4) !== l) { o.push([i, d.slice(0,4)]); l = d.slice(0,4); } }); return o; })();
   root.innerHTML = `
   ${typeof bangSoLieuCu === 'function' ? bangSoLieuCu() : ''}
   <div class="hero">
     <div class="badge">Dữ liệu real-time · nguồn FireAnt · chỉ giao dịch TOP ${cpTop()} mã thanh khoản nhất</div>
-    <h1>Hiệu suất thật,<br>đo trên ${dec(dates.length/250,1)} năm dữ liệu.</h1>
+    <h1>Hiệu suất thật,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
   </div>
   <div class="grid kpis" id="hkpi"></div>
 
@@ -42,7 +82,7 @@ function pageHome(root){
   <div class="card" id="hopen"></div>
   `;
 
-  document.getElementById('hkpi').innerHTML =
+  document.getElementById('hkpi').innerHTML = K.full ? (
       kpi('Tổng lợi nhuận', sg(M.total_return), `${dec(dates.length/250,1)} năm · VN-Index ${sg(BM.total)}`, cls(M.total_return))
     + kpi('Lợi nhuận mỗi năm', sg(M.cagr), `VN-Index ${sg(BM.cagr)}`, cls(M.cagr))
     + kpi('Sụt giảm tối đa', '−'+(M.maxdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(BM.mdd)}`, 'neg')
@@ -52,16 +92,26 @@ function pageHome(root){
         : `${M.per_year} lệnh mỗi năm`)
     + kpi('Tỷ lệ thắng', pct((P.deal_metrics||{}).winrate ?? M.winrate), `lãi TB +${dec((P.deal_metrics||{}).avg_win ?? M.avg_win)}% · lỗ TB ${dec((P.deal_metrics||{}).avg_loss ?? M.avg_loss)}%`)
     + kpi('Lãi / Lỗ', dec((P.deal_metrics||{}).rr ?? M.rr), 'mỗi đồng rủi ro đổi lấy')
-    + kpi('Sharpe', dec(M.sharpe), 'trên chuỗi NAV ngày');
+    + kpi('Sharpe', dec(M.sharpe), 'trên chuỗi NAV ngày')
+  ) : (
+      kpi('Tổng lợi nhuận', sg(C.tong), `từ ${K.tu.slice(0,4)} · VN-Index ${sg(C.vni)}`, cls(C.tong))
+    + kpi('Lợi nhuận mỗi năm', sg(C.cagr), `VN-Index ${sg(C.vcagr)}`, cls(C.cagr))
+    + kpi('Sụt giảm tối đa', '−'+(C.mdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(C.vmdd)}`, 'neg')
+    + kpi('Profit Factor', dec(C.pf), 'lãi gộp / lỗ gộp')
+    + kpi('Số deal', C.deals, `${dec(C.deals / C.nam, 1)} deal mỗi năm`)
+    + kpi('Tỷ lệ thắng', pct(C.winrate), `lãi TB +${dec(C.avg_win)}% · lỗ TB ${dec(C.avg_loss)}%`)
+    + kpi('Lãi / Lỗ', dec(C.rr), 'mỗi đồng rủi ro đổi lấy')
+    + kpi('Sharpe', dec(C.sharpe), 'trên chuỗi NAV ngày')
+  );
 
   document.getElementById('hopen').innerHTML = bangDanhMucNgan();
 
   lineChart(document.getElementById('heq'), {h:330, series:[
-    {name:'Hệ thống Nguyễn Sơn', color:'--s1', v:botCurve, fill:true},
-    {name:'VN-Index',       color:'--s2', v:benchCurve}],
-    labels:dates, xticks, fmtY:v=>v.toFixed(2), fmtV:v=>v.toFixed(3)+'×'});
+    {name:'Hệ thống Nguyễn Sơn', color:'--s1', v:K.full ? botCurve : C.bot, fill:true},
+    {name:'VN-Index',       color:'--s2', v:K.full ? benchCurve : C.bench}],
+    labels:K.full ? dates : C.dates, xticks:K.full ? xticks : xt, fmtY:v=>v.toFixed(2), fmtV:v=>v.toFixed(3)+'×'});
 
-  lichSuLenh();
+  lichSuLenh(K.tu);
 }
 
 /* ---------- LỊCH SỬ LỆNH (trên trang Hiệu suất) ---------- */
@@ -81,9 +131,9 @@ function lsDuLieu(){
     tk: t.pnl_vnd != null ? t.pnl_vnd / navTruoc(t.entry) * 100 : null,
   }));
 }
-function lsKy(v){ // khoang thoi gian theo NGAY MUA -> [tu, den]
+function lsKy(v, tu0){ // khoang thoi gian theo NGAY MUA -> [tu, den]
   const asof = D.asof || dates[dates.length-1];
-  if (!v) return [dates[0], asof];
+  if (!v) return [tu0 || dates[0], asof];
   if (v[0] === 'm'){ const n = +v.slice(1); const [y,m] = asof.split('-').map(Number);
     let yy = y, mm = m - n; while (mm <= 0){ mm += 12; yy--; }
     return [`${yy}-${String(mm).padStart(2,'0')}-01`, asof]; }
@@ -98,11 +148,12 @@ function lsDoiTK(tu, den){ // % thay doi tai khoan va VN-Index trong [tu, den]
   };
   return [doi(P.curve || []), doi(D.bench || [])];
 }
-function lichSuLenh(){
-  const R = lsDuLieu();
+function lichSuLenh(tu0){
+  tu0 = tu0 || dates[0];
+  const R = lsDuLieu().filter(t => t.entry >= tu0);
   const $ = id => document.getElementById(id);
   const years = [...new Set(R.map(t => t.entry.slice(0,4)))].sort().reverse();
-  $('lky').innerHTML = `<option value="">Tất cả từ ${dates[0].slice(0,4)}</option>
+  $('lky').innerHTML = `<option value="">Tất cả từ ${tu0.slice(0,4)}</option>
     <option value="m6">6 tháng gần nhất</option><option value="m12">12 tháng gần nhất</option>` +
     years.map(y => `<option value="${y}">Năm ${y}</option>`).join('');
   const reasons = [...new Set(R.map(t => t.reason))].sort();
@@ -114,7 +165,7 @@ function lichSuLenh(){
 
   function render(){
     const Q = $('lq').value.trim().toLowerCase(), ky = $('lky').value;
-    const [tu, den] = lsKy(ky);
+    const [tu, den] = lsKy(ky, tu0);
     const rows = R.filter(t => {
       if (t.entry < tu || t.entry > den) return false;
       if ($('lr').value && t.reason !== $('lr').value) return false;
@@ -154,7 +205,7 @@ function lichSuLenh(){
     const [tk, vni] = lsDoiTK(tu, den);
     const locThem = Q || $('lr').value || $('ll').value || $('lw').value;
     const dongGop = rows.reduce((s, t) => s + (t.tk || 0), 0);
-    const tenKy = ky === '' ? 'từ ' + dates[0].slice(0,4) : ky[0] === 'm' ? ky.slice(1) + ' tháng gần nhất' : 'năm ' + ky;
+    const tenKy = ky === '' ? 'từ ' + tu0.slice(0,4) : ky[0] === 'm' ? ky.slice(1) + ' tháng gần nhất' : 'năm ' + ky;
     const tb = a => a.length ? a.reduce((s, d) => s + d.pnl, 0) / a.length : null;
     $('lkpi').innerHTML =
         kpi('Số giao dịch', deals.length, `${thang.length} thắng · ${thua.length} thua`)
