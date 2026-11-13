@@ -390,12 +390,12 @@ function bangBao(list, loai) {
     box.classList.add('on'); clearTimeout(_toastTimer); _toastTimer = setTimeout(dongToast, 180000); keng('mua');
     return;
   }
-  if (loai === 'nhoi') {
+  if (loai === 'nhoi' || loai === 'cuav') {
     box.innerHTML = `
     <div class="toastin">
-      <div class="tttl">➕ ${list.length} mã MUA THÊM (nhồi) lúc ATC hôm nay</div>
+      <div class="tttl">${loai === 'cuav' ? `🟣 CỬA V — MUA ${list.length} mã` : `➕ ${list.length} mã MUA THÊM (nhồi) lúc ATC hôm nay`}</div>
       ${list.map(x => `<div class="trow"><b>${esc(x.sym)}</b> ${x.price}<div class="tco">${esc(x.viec)}</div></div>`).join('')}
-      <div class="tsub">Bộ máy xác nhận lại tối nay bằng giá đóng cửa.</div>
+      <div class="tsub">${loai === 'cuav' ? 'Mua thẳng (LO), không phải lệnh dò, không chờ Điều kiện 9. Tối chấm lại bằng giá đóng cửa: không còn đủ thì bán 100% ATC T+' + cpV('sell_from', 3) + '.' : 'Bộ máy xác nhận lại tối nay bằng giá đóng cửa.'}</div>
       <div class="tact">
         <button class="btn" onclick="go('danhmuc');dongToast()">Xem Danh mục</button>
         <button class="btn ghost" onclick="dongToast()">Đóng</button>
@@ -467,7 +467,7 @@ function coMuaDo(sym) {
   const lk = (D.lookup || {})[sym] || {};
   const p = sv.size_pct ?? lk.size_thuc ?? lk.size_pct;
   if (p == null || p !== p) return null;
-  const nav = (D.book || {}).nav;
+  const nav = navHienTai();     // trang khách: NAV quy về tài khoản mẫu (heSoKH)
   return { pct: +p, tien: nav ? nav * p / 100 : null };
 }
 function coMuaDoTxt(sym) {
@@ -576,6 +576,24 @@ function apSoChotPhien(rows) {
   return rows;
 }
 
+/* CHUÔNG CỬA V TRÊN WEB (13/11/2026). Máy chủ (live_scan) chấm cửa V 14h25–14h45 theo giá trong phiên và ghi
+   live.json['cua_v'].dat (mã đạt giá, duoc_mua = còn lượt). Trước đây chỉ có tin điện thoại; nay trang cũng kêu.
+   Cỡ = v_size × NAV (cửa V không nhân hệ số đèn); trần ngành / tiền mặt có thể cắt bớt — tin điện thoại ghi số chính xác. */
+function baoCuaV(L) {
+  const cv = (L && L.cua_v) || {};
+  if (!cv.bat || !(cv.dat || []).length || L.session !== cv.session) return;
+  if (typeof phienMo !== 'function' || !phienMo() || typeof reoChuong !== 'function' || (typeof cauHinhCu === 'function' && cauHinhCu(L))) return;
+  const t = gioVN(), ph = t.getHours() * 60 + t.getMinutes();
+  if (ph < 14 * 60 + 25 || ph > 14 * 60 + 46) return;
+  LIVE.vKeu = LIVE.vKeu || new Set();
+  const vs = cpV('v_size', 0.3), nav = navHienTai();
+  const moi = cv.dat.filter(x => x.duoc_mua && !LIVE.vKeu.has(cv.session + ':' + x.sym));
+  moi.forEach(x => LIVE.vKeu.add(cv.session + ':' + x.sym));
+  if (!moi.length || LIVE.firstLoad) return;
+  reoChuong(moi.map(x => ({ sym: x.sym, price: (+x.gia).toFixed(2),
+    viec: `vừa thủng nền rồi bật lại ≥ ${Math.round(cpV('v_up', 0.18) * 100)}% từ đáy (cần đóng cửa ≥ ${(+x.can).toFixed(2)}) · vol ${x.volr}× · cỡ ${dec(vs * 100, 0)}% NAV${nav ? ' ≈ ' + vnd(nav * vs) : ''}` })), 'cuav');
+}
+
 /* ---------- nạp live.json ---------- */
 /* BÁO ĐÚNG GIỜ (13/11/2026, audit vào lệnh thực tế). Trước đây trang đọc live.json 120 giây/lần, qua GitHub
    Pages (dựng lại ~1 phút sau khi máy chủ ghi) -> chuông MUA DÒ trên web có thể tới sau 14h30, hết phiên
@@ -605,6 +623,7 @@ async function napLive() {
     return;
   }
   LIVE.server = L;
+  baoCuaV(L);
   // lệnh MUA DÒ mới trong phiên -> trang Danh mục hiện ngay dòng "chờ vào sổ" (29/09/2026)
   const _dsig = (L.hits || []).filter(h => h.mua_do || h.truot9).map(h => h.sym + (h.truot9 ? '!' : '')).join(',');
   if (_dsig !== LIVE._doSig) { LIVE._doSig = _dsig; veLaiTrang('danhmuc'); }

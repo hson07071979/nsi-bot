@@ -196,16 +196,18 @@ function danhMuc() {
     // entry_px = gia von DA GOM phi mua, theo thang gia hien tai. laiSauPhi() cong phi
     // mua lan nua -> bo phi ra truoc (truoc day lai/lo bi tru phi mua hai lan).
     const von = p.entry_px / 1000 / (1 + PHI_MUA);
+    const kKH = heSoKH();     // trang khách: quy về tài khoản mẫu 1 tỷ đầu 2023 (=1 ở trang quản trị)
+    const shK = p.shares ? (kKH === 1 ? p.shares : Math.max(100, Math.round(p.shares * kKH / 100) * 100)) : null;
     them({
       sym: p.sym, name: tenCua(p.sym), sector: p.sector || nganhCua(p.sym),
-      entry: p.entry, entry_px: p.entry_raw ? p.entry_raw / 1000 : von, last: px, sh: p.shares || null,
+      entry: p.entry, entry_px: p.entry_raw ? p.entry_raw / 1000 : von, last: px, sh: shK,
       pnl: laiSauPhi(von, px) * 100,
-      tien: p.shares ? p.shares * px * 1000 : null,
+      tien: p.shares ? p.shares * px * 1000 * kKH : null,
       // NAV của CHÍNH quyển sổ sinh ra dòng này. Sổ chạy của bộ máy xuất phát
       // 1 tỷ từ 02/01/2019 và đã lãi lên vài tỷ; sổ ghi tiến mới mở, vẫn 1 tỷ.
       // Chia chung một mẫu số thì cột "% tài khoản" vô nghĩa: BSR vào đúng 25%
       // NAV của sổ ghi tiền nhưng hiện ra 4% vì bị chia cho NAV của bộ máy.
-      navGoc: ((D.prod || {}).metrics || {}).final_nav || null,
+      navGoc: (((D.prod || {}).metrics || {}).final_nav || 0) * kKH || null,
       held: p.held ?? null, peak: p.peak ?? null, nguon: 'auto', bomay: true, book_id: 'HE_THONG', probe_fail: !!p.probe_fail,
       hard: p.hard || null,     // vị thế mở / mua thêm bằng lệnh Hard (28/10/2026)
       door: p.door || null,     // 'V' = vào bằng cửa V (11/11/2026) — có thêm trần thời gian 40 phiên
@@ -265,9 +267,9 @@ function danhMuc() {
    sổ ghi tiến bắt thêm không cộng vào, không thì phép tính tiền mặt sai. */
 function taiKhoan() {
   const M = (D.prod || {}).metrics || {};
-  const nav = M.final_nav || null;
+  const nav = M.final_nav ? M.final_nav * heSoKH() : null;
   const cp = danhMuc().filter(x => x.bomay && x.tien).reduce((a, x) => a + x.tien, 0);
-  return { nav, nav0: 1e9, cp, tien: nav ? Math.max(0, nav - cp) : null };
+  return { nav, nav0: 1e9, cp, tien: nav ? Math.max(0, nav - cp) : null, tu: heSoKH() === 1 ? '02/01/2019' : '01/2023' };
 }
 
 function lichSuThat() {
@@ -504,9 +506,9 @@ function pageSoLenh(root) {
         dm.some(x => x.book_id === 'SO_GHI_TIEN') ? `${dm.filter(x => x.book_id === 'SO_GHI_TIEN').length} sổ ghi tiến` : '',
         nTay ? `${nTay} anh nhập` : ''].filter(Boolean).join(' · '))}
     ${kpi('Giá trị cổ phiếu', TK.cp ? vnd(TK.cp) : '—', nav ? `${Math.round(100 * TK.cp / nav)}% tài khoản` : '')}
-    ${nav != null ? kpi('Giá trị tài khoản', tyd(nav), `xuất phát ${tyd(nav0)} ngày 02/01/2019`) : ''}
+    ${nav != null ? kpi('Giá trị tài khoản', tyd(nav), TK.tu === '01/2023' ? `tài khoản mẫu ${tyd(nav0)} đầu năm 2023` : `xuất phát ${tyd(nav0)} ngày 02/01/2019`) : ''}
     ${nav != null ? kpi('Tiền mặt', tyd(TK.tien), `${Math.round(100 * TK.tien / nav)}% tài khoản`) : ''}
-    ${lai != null ? kpi('Lãi/lỗ tổng', (lai >= 0 ? '+' : '') + dec(lai * 100, 1) + '%', 'từ 02/01/2019', cls(lai)) : ''}
+    ${lai != null ? kpi('Lãi/lỗ tổng', (lai >= 0 ? '+' : '') + dec(lai * 100, 1) + '%', 'từ ' + TK.tu, cls(lai)) : ''}
     ${kpi('Đèn thị trường', LIGHTNAME[(D.regime[D.regime.length - 1] || {}).light] || '—', 'phiên gần nhất')}
   </div>
 

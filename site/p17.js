@@ -142,7 +142,7 @@
     ['bieudo',    'Chi tiết mã',         'nến, 4 biểu đồ cơ bản, bảng 12 quý'],
     ['nganh',     'So sánh trong ngành', 'phân tán ROE × P/B và thanh khoảng 12 quý'],
     ['boloc',     'Bộ lọc',              'chấm điểm toàn bộ HOSE + HNX'],
-    ['lenh',      'Lịch sử lệnh',        'toàn bộ lệnh đã vào và ra từ 2019'],
+    ['lenh',      'Lịch sử lệnh',        'toàn bộ lệnh đã vào và ra'],
   ];
 
   // Trang nào không tồn tại (file chưa nạp) thì bỏ khỏi thanh, đừng để nút chết.

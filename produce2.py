@@ -211,6 +211,32 @@ STRICT=dict(base_range=0.12, use_ftd=False, use_ordimb=False, t_valve=3, trail_m
             use_be=False, size_map={'XANH':1.0,'VANG':0.5,'CAM':0.0,'DO':0.0},
             base_size=0.10,max_pos=0.20,max_total=0.60,max_pos_n=8)
 
+def cong_khai(out, tu):
+    """Chi so hieu suat tinh tu `tu` (gia tri tai khoan phien lien truoc lam goc) — = chiSoKhung() trong site/p9.js."""
+    cur = out['prod']['curve']; bn = out['bench']
+    i0 = next(k for k, c in enumerate(cur) if c[0] >= tu); b0 = max(0, i0 - 1)
+    v = [float(c[1]) for c in cur[b0:]]; w = [float(x[1]) for x in bn[b0:]]
+    nam = (len(cur) - i0) / 250
+    tong = v[-1] / v[0] - 1; vni = w[-1] / w[0] - 1
+    def dd(a):
+        pk, m = a[0], 0.0
+        for x in a:
+            pk = max(pk, x); m = max(m, 1 - x / pk)
+        return m
+    tr = [t for t in out['prod']['trades'] if t['entry'] >= tu]
+    g = {}
+    for t in tr:
+        k = (t['sym'], t['entry']); wt = abs(t['pnl_vnd'] / (t['pnl_pct'] / 100)) if t['pnl_pct'] else 0
+        x = g.setdefault(k, [0.0, 0.0, t['pnl_pct']]); x[0] += wt; x[1] += t['pnl_pct'] * wt
+    ds = [x[1] / x[0] if x[0] else x[2] for x in g.values()]
+    lai = sum(t['pnl_vnd'] for t in tr if t['pnl_vnd'] > 0); lo = -sum(t['pnl_vnd'] for t in tr if t['pnl_vnd'] <= 0)
+    th = [x for x in ds if x > 0]
+    return dict(tu=tu, nam=round(nam, 2), total_return=round(tong, 4), cagr=round((1 + tong) ** (1 / nam) - 1, 4),
+                maxdd=round(dd(v), 4), bench_total=round(vni, 4), bench_cagr=round((1 + vni) ** (1 / nam) - 1, 4),
+                bench_mdd=round(dd(w), 4), pf=round(lai / lo, 2) if lo else None, deals=len(ds),
+                winrate=round(len(th) / len(ds), 4) if ds else 0)
+
+
 def yearly(eq):
     d=defaultdict(list)
     for dd,nv,l,_ in eq: d[dd[:4]].append(float(nv))
@@ -686,5 +712,11 @@ if __name__=='__main__':
         if isinstance(o,(np.floating,np.integer)): return float(o)
         if isinstance(o,np.bool_): return bool(o)
         return o
+    # ---- SO CONG KHAI CHO KHACH (13/11/2026, anh Son): hieu suat tu 2023 — anh chia se (og.png) va moi noi
+    # ngoai trang dung khoi nay; trang quan tri van doc prod.metrics (tu 2019). Cung phep tinh voi site/p9.js.
+    try:
+        out['cong_khai'] = cong_khai(out, '2023-01-01')
+    except Exception as _e:
+        print('CONG KHAI HONG:', _e, flush=True)
     json.dump(cv(out),open('data/site_data2.json','w'),ensure_ascii=False)
     print('SAVED trades',len(out['prod']['trades']),'signals',len(out['signals']))

@@ -158,7 +158,8 @@ function dongNhoi() {
       pyr: !!p.pyr, door: p.door || null, probe_fail: !!p.probe_fail, part: !!p.part } });
   });
   const co = new Set(out.map(x => x.vt.sym)), B = D.book || {};
-  (N.he_thong || []).forEach(v => { if (!co.has(v.sym)) out.push({ nguon: 'he', nav: B.nav, cash: B.cash, vt: v }); });
+  (N.he_thong || []).forEach(v => { if (!co.has(v.sym)) out.push({ nguon: 'he', nav: B.nav && B.nav * heSoKH(), cash: B.cash != null ? B.cash * heSoKH() : null,
+    vt: Object.assign({}, v, { sh: heSoKH() === 1 ? v.sh : Math.max(100, Math.round((v.sh || 0) * heSoKH() / 100) * 100) }) }); });
   return out;
 }
 function denNhoi() {
