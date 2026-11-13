@@ -1059,7 +1059,7 @@
     }
    ],
    "chi_truoc": "Dự phòng 9 tháng 20.781 tỷ và xử lý nợ bằng dự phòng 14.195 tỷ [G17, G25]: lợi nhuận hiện tại đã trừ chi phí làm sạch nợ.",
-   "nguoi_de_xuat": "Claude 14/11 — chờ Sơn sửa hoặc duyệt"
+   "nguoi_de_xuat": "Claude 14/11 — chờ Sơn sửa hoặc duyệt → Sơn duyệt 14/11"
   }
  ],
  "phan_bien": [
@@ -1094,15 +1094,14 @@
  },
  "qa": {
   "phien_ban": 4,
-  "trang_thai": "NEEDS_EVIDENCE",
+  "trang_thai": "QA_PASS",
   "ly_do": [
-   "chờ người duyệt đọc lại catalyst C1 và văn xuôi đã đối chiếu, rồi ghi qa.nguoi_duyet + QA_PASS",
    "chỉ tiêu ngành còn thiếu ở BCTC gốc: NIM, chi phí vốn, CAR (đã có CASA, nợ nhóm 2–5, bao phủ, ROE)"
   ],
   "scanner": "ho_so_v2.py + audit_ho_so.py",
   "ngay": "2026-11-14",
-  "nguoi_duyet": null,
-  "ghi_chu": "Phiên 5 (14/11): thêm 7 dòng VERIFIED (CASA, VCSH, ROE, bao phủ); viết lại văn xuôi gắn mã dòng; thêm catalyst C1 đo được. Máy không tự đặt QA_PASS."
+  "nguoi_duyet": "Nguyễn Hoàng Sơn",
+  "ghi_chu": "Phiên 5 (14/11): thêm 7 dòng VERIFIED (CASA, VCSH, ROE, bao phủ); viết lại văn xuôi gắn mã dòng; thêm catalyst C1 đo được. Máy không tự đặt QA_PASS. | Duyệt: Sơn xác nhận QA_PASS qua chat lúc 03:53 14/11/2026 sau khi xem tóm tắt phiên 5b."
  },
  "mau_thuan": [
   {
