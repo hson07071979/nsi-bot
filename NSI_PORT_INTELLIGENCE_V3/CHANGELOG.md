@@ -106,3 +106,14 @@ là hiệu ứng nhóm tài chính. `intel.R52.ghi_chu`, nhãn phương án C v�
 - `danh_sach.py` + `vong_moi.py`: chặn mua khi thiếu dữ liệu, lưu `state/danh_sach_du.json`.
 - `intel.py`: công thức B chính thức, gỡ phương án C. `trang_port.html`: khung cảnh báo chặn, tên luật hiện hành, ghi chú pool.
 - +4 test → 121/121; build offline intel_loi None, idempotent; test_trang_port.mjs đạt.
+
+## 2026-11-14 phiên 5b
+- Hồ sơ v2 CTG: +7 dòng VERIFIED từ BCTC gốc (CASA KH 22,67%, VCSH, ROE 9T năm hoá 21,83%, bao phủ nợ xấu 160,4%); văn xuôi viết lại gắn mã dòng; catalyst C1 đo được (mốc Q4/26–Q2/27).
+- Hồ sơ v2 MWG: +11 dòng VERIFIED (thuyết minh bộ phận tr.46: tỷ trọng 67,5% / 31,1%, biên gộp 19,9% / 24,7%; doanh thu tài chính 9T 2.978 tỷ — hồ sơ cũ ghi sai 2.614; đầu tư đáo hạn 53.315 tỷ; tồn kho gộp).
+- Cả hai: `danh_gia` chỉ còn một lý do — chưa có người duyệt. Máy không đặt QA_PASS.
+- port_thu.yml: tên artifact dùng run_id (tên nhánh có "/" làm hỏng upload ở run #1).
+- LEARNING_EVALUATION §9: số đo giá thô thật (0 dòng đổi kết luận) → không chấm lại hai sổ; điều kiện mở lại.
+
+### Cách duyệt (Sơn làm)
+Trong `data/ho_so_v2/CTG.json` và `MWG.json`, mục `qa`: đọc `catalyst`, `tien_tu_dau`, `chuoi_gia_tri`; sửa nếu cần; rồi đặt
+`"trang_thai": "QA_PASS"` và `"nguoi_duyet": "Nguyễn Hoàng Sơn"`. Tên chứa claude/ai/bot/gpt/gemini/máy bị từ chối.

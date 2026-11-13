@@ -186,3 +186,19 @@ bằng tỷ số giá điều chỉnh trên lịch giao dịch thật; không c�
 cậy thấp`; learning curve đếm riêng số mẫu chấm bằng giá thô (`cham_bang_gia_tho`) và ghi ĐỦ MẪU chỉ khi ≥ 30. Ba sổ cũ
 (`so_du_doan`, `so_bat_dong`, mốc giá luận điểm) vẫn dùng ảnh chụp giá thô — các tỷ lệ đúng/sai 20 phiên ở §2 vì vậy có thể
 lệch nếu trong kỳ có mã chia quyền; chưa sửa vì sửa là đổi lịch sử chấm (cần anh Sơn quyết).
+
+## 9. Ba sổ cũ chấm bằng giá thô — số đo thật và quyết định (14/11/2026)
+
+Nguồn: run "Lọc port — chạy THỬ nhánh" #1 (id 43504153573), mã @58c07e8, dữ liệu live asof 2026-11-13, dữ liệu đủ (không bị chặn).
+
+| Sổ | Kỳ | So sánh được | Lệch > 2 điểm % | Đổi kết luận đúng/sai |
+|---|---|---|---|---|
+| so_du_doan | 20 phiên | 52 | 4 | 0 |
+| so_du_doan | 60 / 120 phiên | 0 | 0 | 0 |
+| so_bat_dong | 20 phiên | 10 | 0 | 0 |
+| so_bat_dong | 60 / 120 phiên | 0 | 0 | 0 |
+
+**Quyết định: KHÔNG chấm lại** hai sổ này lúc này — không dòng nào đổi kết luận; 4/52 dòng lệch biên độ nhưng cùng chiều.
+Giữ phép đo `doi_chieu_gia_tho` chạy mỗi lượt. Điều kiện mở lại: bất kỳ kỳ nào có `doi_ket_luan_dung_sai > 0`
+(khả năng cao khi mốc 60/120 phiên bắt đầu có mẫu, vì cửa sổ dài dễ trùm ngày chia cổ tức/thưởng).
+Mốc giá luận điểm (sổ thứ ba) vẫn chưa đo — việc mở.

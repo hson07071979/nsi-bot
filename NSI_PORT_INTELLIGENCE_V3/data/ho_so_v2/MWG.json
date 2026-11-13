@@ -5,11 +5,11 @@
  "nganh_slug": "ban-le",
  "vi_tri": "ha_nguon",
  "mo_hinh": "Bán lẻ hàng hoá (biên gộp + phí trả góp)",
- "lam_gi": "Chuỗi bán lẻ điện thoại, điện máy lớn nhất Việt Nam (Thế Giới Di Động, Điện Máy Xanh, TopZone; khoảng 3.340 cửa hàng) và chuỗi bách hoá Bách Hóa Xanh (3.904 cửa hàng cuối tháng 9/2026). Có thêm nhà thuốc An Khang, AVAKids và chuỗi điện máy Erablue ở Indonesia. Mua hàng của hãng và nhà phân phối, bán lẻ cho người tiêu dùng qua cửa hàng và ứng dụng.",
- "tien_tu_dau": "Chuỗi điện máy–điện thoại khoảng 67% doanh thu 9 tháng 2026 (ăn biên gộp, phí trả góp chia lại từ công ty tài chính — trả chậm chiếm 38% doanh thu chuỗi). Bách Hóa Xanh khoảng 31% (thực phẩm tươi, hàng tiêu dùng nhanh). Thu nhập tài chính từ hơn 53.000 tỷ tiền gửi, trái phiếu: 2.614 tỷ trong 9 tháng.",
+ "lam_gi": "Chuỗi bán lẻ điện thoại, điện máy lớn nhất Việt Nam (Thế Giới Di Động, Điện Máy Xanh, TopZone) và chuỗi bách hoá Bách Hóa Xanh; thêm nhà thuốc An Khang, AVAKids và Erablue ở Indonesia. Mua hàng của hãng và nhà phân phối, bán lẻ qua cửa hàng và ứng dụng. Số cửa hàng (khoảng 3.340 điện máy; 3.904 Bách Hóa Xanh cuối tháng 9/2026) lấy từ báo cáo kinh doanh tháng/báo chí [N3], BCTC không có.",
+ "tien_tu_dau": "Bộ phận điện thoại, điện máy chiếm 67.5% doanh thu 9 tháng 2026, biên gộp bộ phận 19.9% [G26, G28]; bộ phận thực phẩm, hàng tiêu dùng (Bách Hóa Xanh) 31.1%, biên gộp 24.7% [G27, G29]. Doanh thu tài chính 9 tháng 2.978 tỷ từ 53.315 tỷ đầu tư nắm giữ đến ngày đáo hạn ngắn hạn [G23, G24] — hồ sơ cũ ghi 2.614 tỷ là sai. Trả chậm khoảng 38% doanh thu chuỗi điện máy: số báo chí [N3], chưa có trong BCTC.",
  "chuoi_gia_tri": {
   "dau_vao": "Apple, Samsung, Oppo, Xiaomi và hãng điện máy (qua nhà phân phối như Digiworld); nhà sản xuất thực phẩm, nông sản cho Bách Hóa Xanh; công ty tài chính tiêu dùng (Home Credit, FE Credit…) cho trả góp.",
-  "dau_ra": "Người tiêu dùng cá nhân khắp cả nước; một phần qua ứng dụng (doanh thu SuperApp quý 3 khoảng 14% doanh thu chuỗi).",
+  "dau_ra": "Người tiêu dùng cá nhân khắp cả nước; một phần qua ứng dụng (SuperApp khoảng 14% doanh thu chuỗi quý 3 — số báo chí [N3], chưa đối chiếu BCTC).",
   "vi_tri": "Khâu cuối cùng của chuỗi, sát người mua nhất; quy mô lớn giúp mua giá tốt và được hãng ưu tiên hàng mới.",
   "khac_doi_thu": "So với FPT Retail: MWG có thêm mảng bách hoá và lớn gấp nhiều lần ở điện máy; so với WinMart (Masan): Bách Hóa Xanh nhỏ hơn về doanh thu mỗi cửa hàng nhưng mở nhanh hơn và tập trung thực phẩm tươi."
  },
@@ -797,15 +797,158 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-14",
    "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G19",
+   "chi_tieu": "Doanh thu bán ra ngoài 9 tháng — bộ phận điện thoại, máy tính, điện tử",
+   "gia_tri": 99806114265595,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.46 (PDF 48, trang xoay), TM 34",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G20",
+   "chi_tieu": "Doanh thu bán ra ngoài 9 tháng — bộ phận thực phẩm và hàng tiêu dùng",
+   "gia_tri": 45934140129333,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.46 (PDF 48), TM 34",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G21",
+   "chi_tieu": "Lợi nhuận gộp bộ phận 9 tháng — điện thoại, máy tính, điện tử (tổng doanh thu bộ phận 100.397.635.323.927)",
+   "gia_tri": 20000963269290,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.46 (PDF 48), TM 34",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G22",
+   "chi_tieu": "Lợi nhuận gộp bộ phận 9 tháng — thực phẩm và hàng tiêu dùng (tổng doanh thu bộ phận 45.937.842.057.947)",
+   "gia_tri": 11347567133634,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.46 (PDF 48), TM 34",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G23",
+   "chi_tieu": "Doanh thu hoạt động tài chính 9 tháng",
+   "gia_tri": 2977709750747,
+   "don_vi": "đồng",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tr.46 (PDF 48), TM 34",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G24",
+   "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn 30/09/2026 (31/12/2025: 41.883.889.962.478)",
+   "gia_tri": 53314856677219,
+   "don_vi": "đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.3 (PDF 5), mã 123",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G25",
+   "chi_tieu": "Hàng tồn kho gộp 30/09/2026 (31/12/2025: 27.876.446.129.267)",
+   "gia_tri": 35829617373938,
+   "don_vi": "đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.3 (PDF 5), mã 141",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G26",
+   "chi_tieu": "Tỷ trọng doanh thu 9 tháng — điện thoại/điện máy",
+   "gia_tri": 67.5,
+   "don_vi": "%",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tính từ tr.46",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G19/G14",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G27",
+   "chi_tieu": "Tỷ trọng doanh thu 9 tháng — thực phẩm/tiêu dùng (Bách Hóa Xanh)",
+   "gia_tri": 31.1,
+   "don_vi": "%",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tính từ tr.46",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G20/G14",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G28",
+   "chi_tieu": "Biên gộp bộ phận 9 tháng — điện thoại/điện máy",
+   "gia_tri": 19.9,
+   "don_vi": "%",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tính từ tr.46",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G21 / tổng doanh thu bộ phận",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G29",
+   "chi_tieu": "Biên gộp bộ phận 9 tháng — thực phẩm/tiêu dùng",
+   "gia_tri": 24.7,
+   "don_vi": "%",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tính từ tr.46",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G22 / tổng doanh thu bộ phận",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
   }
  ],
  "trang_thai_van_ban": {
-  "lam_gi": "SOURCE_PENDING",
-  "tien_tu_dau": "SOURCE_PENDING",
-  "chuoi_gia_tri": "SOURCE_PENDING",
+  "lam_gi": "DA_DOI_CHIEU",
+  "tien_tu_dau": "DA_DOI_CHIEU",
+  "chuoi_gia_tri": "DA_DOI_CHIEU",
   "vi_mo_xuong": "MODEL_ASSUMPTION",
   "vi_mo_nguoc": "MODEL_ASSUMPTION",
-  "ghi_chu": "Văn xuôi giữ từ hồ sơ cũ; số trong câu chưa có kỳ/nguồn riêng → chưa dùng làm bằng chứng."
+  "ghi_chu": "14/11: số trong văn xuôi gắn mã dòng BCTC gốc; số chỉ có ở báo chí/báo cáo tháng ghi rõ [N3]. Sửa 1 số sai (doanh thu tài chính 9T: 2.614 → 2.978 tỷ). Người duyệt đọc lại trước khi đặt QA_PASS."
  },
  "tai_chinh": {
   "loai_tang_truong": {
@@ -920,27 +1063,27 @@
   ]
  },
  "qa": {
-  "phien_ban": 3,
+  "phien_ban": 4,
   "trang_thai": "NEEDS_EVIDENCE",
   "ly_do": [
-   "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
-   "chỉ tiêu ngành chưa có: biên gộp theo mảng, capex & tiến độ công suất mới, CFO − capex (FCF), nợ vay ròng/EBITDA"
+   "chờ người duyệt đọc lại catalyst C1/C-K4 và văn xuôi đã đối chiếu, rồi ghi qa.nguoi_duyet + QA_PASS",
+   "chỉ tiêu ngành còn thiếu ở BCTC gốc: capex & tiến độ cửa hàng, FCF, nợ vay ròng/EBITDA (đã có biên gộp theo mảng)"
   ],
   "scanner": "ho_so_v2.py + audit_ho_so.py",
   "ngay": "2026-11-14",
   "nguoi_duyet": null,
-  "ghi_chu": "Phiên 4: 18 số Q3/26 VERIFIED từ BCTC gốc (có số trang). Chưa QA_PASS: còn thiếu catalyst đo được và văn xuôi chưa đối chiếu — cần người review."
+  "ghi_chu": "Phiên 5 (14/11): thêm 11 dòng VERIFIED (thuyết minh bộ phận, đầu tư đáo hạn, tồn kho); viết lại văn xuôi gắn mã dòng, sửa 1 số sai. Máy không tự đặt QA_PASS."
  },
  "mau_thuan": [],
  "nguon_goc_con_thieu": [
   "phải trả người bán",
   "thuyết minh lợi ích cổ đông thiểu số 427 tỷ",
-  "biên gộp theo chuỗi",
   "cơ cấu 53.315 tỷ đầu tư tài chính ngắn hạn (tiền gửi/trái phiếu/cho vay)"
  ],
  "nhan_xet_bctc_goc": [
   "Dòng tiền HĐKD 9 tháng 3.044 tỷ, bằng 0,33 lần LNST 9T (9.634 tỷ) và chỉ còn 45% cùng kỳ (6.708 tỷ) — chủ yếu do tồn kho tăng 7.953 tỷ. Câu hỏi \"lãi chưa thành tiền\" của bot (0,22, theo 4 quý) được BCTC gốc xác nhận về hướng.",
   "Lợi ích cổ đông không kiểm soát quý 427 tỷ (Q3/25: 12,8 tỷ) = 12% LNST — cần thuyết minh (khả năng do thay đổi sở hữu ở công ty con).",
-  "Doanh thu tài chính 1.162 tỷ/quý = 27% LN trước thuế; lãi trước thuế không tính tài chính ≈ 3.542 tỷ."
+  "Doanh thu tài chính 1.162 tỷ/quý = 27% LN trước thuế; lãi trước thuế không tính tài chính ≈ 3.542 tỷ.",
+  "Thuyết minh bộ phận (tr.46): biên gộp Bách Hóa Xanh 24,7% cao hơn điện máy 19,9% trong 9 tháng; doanh thu tài chính 9T 2.978 tỷ (hồ sơ cũ ghi 2.614 tỷ)."
  ]
 }

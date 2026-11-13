@@ -6,12 +6,12 @@
  "vi_tri": "tai_chinh",
  "mo_hinh": "Cho vay (chênh lệch lãi suất) + phí",
  "lam_gi": "Ngân hàng thương mại nhà nước lớn, mạnh ở cho vay doanh nghiệp, sản xuất, xuất nhập khẩu; được giao vai trò dẫn vốn cho các dự án lớn.",
- "tien_tu_dau": "Thu nhập lãi thuần là chủ yếu (cho vay doanh nghiệp và bán lẻ trừ trả lãi tiền gửi); phí dịch vụ, ngoại hối, bảo hiểm; thu hồi nợ đã xử lý (không đều). ROE 21,8%, cao nhất nhóm quốc doanh.",
+ "tien_tu_dau": "Thu nhập lãi thuần là nguồn chính: 21.816 tỷ trong Q3/26, khoảng 3/4 thu nhập hoạt động [G1–G7, BCTC gốc tr.4]. Phí dịch vụ 2.487 tỷ, ngoại hối 1.170 tỷ [G2, G3]. Lãi thuần hoạt động khác 3.112 tỷ là chênh lệch thu 8.170 tỷ trừ chi 5.058 tỷ, không phải nguồn thu đều [G5–G7]. ROE 9 tháng năm hoá 21.8% [G31]. (Bỏ câu 'cao nhất nhóm quốc doanh' — chưa có BCTC gốc của VCB/BID để so.)",
  "chuoi_gia_tri": {
-  "dau_vao": "Tiền gửi tổ chức, dân cư, Kho bạc; tỷ lệ tiền gửi không kỳ hạn khoảng 23,5% (thấp hơn VCB, MBB) nên chi phí vốn cao hơn.",
+  "dau_vao": "Tiền gửi tổ chức, dân cư, Kho bạc. Tiền gửi không kỳ hạn của khách hàng chiếm 22.7% tổng tiền gửi khách hàng ngày 30/09/2026, giảm từ 24.8% đầu năm [G30]; tiền gửi có kỳ hạn tăng nhanh hơn nên chi phí vốn khó giảm. So với VCB, MBB: chưa có BCTC gốc, không so số.",
   "dau_ra": "Doanh nghiệp sản xuất, xuất nhập khẩu, dự án hạ tầng và cá nhân vay mua nhà, tiêu dùng.",
   "vi_tri": "Trung gian tài chính, kênh thực thi chính sách tín dụng của Nhà nước.",
-  "khac_doi_thu": "So với VCB: CTG có ROE cao hơn nhưng bộ đệm dự phòng mỏng hơn (bao phủ nợ xấu khoảng 134% so với khoảng 279%); so với MBB: biên lãi thấp hơn (khoảng 2,7% so với 3,9%) vì ít tiền gửi không kỳ hạn."
+  "khac_doi_thu": "Bộ đệm dự phòng: bao phủ nợ xấu 160% ngày 30/09/2026 (đầu năm 159%) [G32]; con số 134% của Q2 trong hồ sơ cũ đã cũ. So với VCB (bao phủ khoảng 279%) và MBB (biên lãi khoảng 3,9% so với khoảng 2,7% của CTG): số NSI thứ cấp, chưa đối chiếu BCTC gốc của đối thủ."
  },
  "vi_mo_xuong": "Tăng trưởng GDP và đầu tư công kéo cầu tín dụng; NHNN giao hạn mức tín dụng quyết định quy mô. Lãi huy động tăng ép biên lãi ròng, giảm thì biên giãn ra; nợ xấu đến sau chu kỳ tăng trưởng tín dụng nhanh 2–3 quý. Vốn ngoại rút làm giá cổ phiếu ngân hàng vốn hoá lớn giảm theo nhóm.",
  "vi_mo_nguoc": "Dẫn vốn cho sản xuất và hạ tầng — một phần lớn của tăng trưởng tín dụng 2026; khi tín dụng tăng nhanh hơn huy động, ngân hàng góp phần đẩy lãi suất huy động toàn thị trường lên.",
@@ -896,15 +896,106 @@
    "cach_tinh": null,
    "ngay_kiem": "2026-11-14",
    "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G26",
+   "chi_tieu": "Tiền, vàng gửi không kỳ hạn của khách hàng 30/09/2026 (31/12/2025: 445.508.702)",
+   "gia_tri": 440840324,
+   "don_vi": "triệu đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.40 (PDF 42), TM 9",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G27",
+   "chi_tieu": "Tổng tiền gửi của khách hàng 30/09/2026 (31/12/2025: 1.793.732.057)",
+   "gia_tri": 1944301019,
+   "don_vi": "triệu đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.40 (PDF 42), TM 9",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G28",
+   "chi_tieu": "Vốn chủ sở hữu (gồm CĐ không kiểm soát) 30/09/2026 (31/12/2025: 179.655.005)",
+   "gia_tri": 207465557,
+   "don_vi": "triệu đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.2 (PDF 4), mục VIII",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G29",
+   "chi_tieu": "Lợi ích cổ đông không kiểm soát 30/09/2026 (31/12/2025: 1.206.433)",
+   "gia_tri": 1294233,
+   "don_vi": "triệu đồng",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tr.2 (PDF 4), mục VIII.5",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": null,
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G30",
+   "chi_tieu": "Tỷ lệ tiền gửi không kỳ hạn/tổng tiền gửi khách hàng (CASA khách hàng)",
+   "gia_tri": 22.67,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tính từ tr.40 (PDF 42)",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G26/G27; đầu năm 24.84%",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G31",
+   "chi_tieu": "ROE 9 tháng năm hoá (LNST cổ đông NH / VCSH bình quân trừ CĐKKS)",
+   "gia_tri": 21.83,
+   "don_vi": "%",
+   "ky": "9T/26",
+   "nguon": "G0",
+   "trang": "tính từ tr.2, tr.5",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G16 ×12/9 ÷ bình quân(G28−G29, đầu năm) = 192,309,948 trđ",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
+  },
+  {
+   "id": "G32",
+   "chi_tieu": "Tỷ lệ bao phủ nợ xấu (dự phòng cho vay KH / nợ nhóm 3–5)",
+   "gia_tri": 160.4,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": "G0",
+   "trang": "tính từ tr.37 (PDF 39)",
+   "trang_thai": "VERIFIED",
+   "cach_tinh": "G24/G23; đầu năm 158.8%",
+   "ngay_kiem": "2026-11-14",
+   "nguoi_kiem": "Claude (đọc ảnh trang BCTC gốc)"
   }
  ],
  "trang_thai_van_ban": {
-  "lam_gi": "SOURCE_PENDING",
-  "tien_tu_dau": "SOURCE_PENDING",
-  "chuoi_gia_tri": "SOURCE_PENDING",
+  "lam_gi": "DINH_TINH_KHONG_SO",
+  "tien_tu_dau": "DA_DOI_CHIEU",
+  "chuoi_gia_tri": "DA_DOI_CHIEU",
   "vi_mo_xuong": "MODEL_ASSUMPTION",
   "vi_mo_nguoc": "MODEL_ASSUMPTION",
-  "ghi_chu": "Văn xuôi giữ từ hồ sơ cũ; số trong câu chưa có kỳ/nguồn riêng → chưa dùng làm bằng chứng."
+  "ghi_chu": "14/11: mọi con số trong tien_tu_dau, chuoi_gia_tri gắn mã dòng BCTC gốc; số đối thủ ghi rõ là NSI thứ cấp. lam_gi chỉ là mô tả định tính, không có số. Người duyệt đọc lại trước khi đặt QA_PASS."
  },
  "tai_chinh": {
   "loai_tang_truong": {
@@ -948,7 +1039,29 @@
    "nguon": "luận điểm K2"
   }
  ],
- "catalyst": [],
+ "catalyst": [
+  {
+   "id": "C1",
+   "noi_dung": "Lợi nhuận tiếp tục tăng nhờ tín dụng tăng (cho vay khách hàng +7,5% trong 9 tháng) trong khi bộ đệm dự phòng không mỏng đi.",
+   "dieu_kien_do": "Ba điều cùng đúng ở BCTC Q4/26: (1) LNST cổ đông ngân hàng quý tăng so với cùng kỳ; (2) tỷ lệ nợ nhóm 3–5 ≤ 1,5% dư nợ; (3) bao phủ nợ xấu ≥ 140%.",
+   "moc_quy": [
+    {
+     "quy": "Q4/26",
+     "moc": "LNST cổ đông ngân hàng Q4/26 > Q4/25; nợ xấu ≤ 1,5%; bao phủ ≥ 140% (30/09/2026: 1,20% và 160%)."
+    },
+    {
+     "quy": "Q1/27",
+     "moc": "Nợ nhóm 2 không vượt 23.063 tỷ (mức 30/09/2026) — kiểm tra nợ xấu mới hình thành sau khi nhóm 3 tăng 5 lần."
+    },
+    {
+     "quy": "Q2/27",
+     "moc": "Tiền gửi không kỳ hạn khách hàng giữ ≥ 22% tổng tiền gửi khách hàng."
+    }
+   ],
+   "chi_truoc": "Dự phòng 9 tháng 20.781 tỷ và xử lý nợ bằng dự phòng 14.195 tỷ [G17, G25]: lợi nhuận hiện tại đã trừ chi phí làm sạch nợ.",
+   "nguoi_de_xuat": "Claude 14/11 — chờ Sơn sửa hoặc duyệt"
+  }
+ ],
  "phan_bien": [
   {
    "gia_thuyet_nguoc": "Dự phòng Q2 5.300 tỷ, gần gấp đôi cùng kỳ; tỷ lệ bao phủ nợ xấu giảm từ 159% (Q4/25) còn 134% (Q2/26) theo dữ liệu NSI.",
@@ -980,17 +1093,16 @@
   "cau_hoi": []
  },
  "qa": {
-  "phien_ban": 3,
+  "phien_ban": 4,
   "trang_thai": "NEEDS_EVIDENCE",
   "ly_do": [
-   "thiếu catalyst đo được",
-   "văn xuôi chưa đối chiếu nguồn gốc (SOURCE_PENDING)",
-   "chỉ tiêu ngành chưa có: NIM, CASA, chi phí vốn (COF), nợ xấu nhóm 3–5 + nhóm 2"
+   "chờ người duyệt đọc lại catalyst C1 và văn xuôi đã đối chiếu, rồi ghi qa.nguoi_duyet + QA_PASS",
+   "chỉ tiêu ngành còn thiếu ở BCTC gốc: NIM, chi phí vốn, CAR (đã có CASA, nợ nhóm 2–5, bao phủ, ROE)"
   ],
   "scanner": "ho_so_v2.py + audit_ho_so.py",
   "ngay": "2026-11-14",
   "nguoi_duyet": null,
-  "ghi_chu": "Phiên 4: 25 số Q3/26 VERIFIED từ BCTC gốc (có số trang). Chưa QA_PASS: còn thiếu catalyst đo được và văn xuôi chưa đối chiếu — cần người review."
+  "ghi_chu": "Phiên 5 (14/11): thêm 7 dòng VERIFIED (CASA, VCSH, ROE, bao phủ); viết lại văn xuôi gắn mã dòng; thêm catalyst C1 đo được. Máy không tự đặt QA_PASS."
  },
  "mau_thuan": [
   {
@@ -1004,12 +1116,10 @@
   }
  ],
  "nguon_goc_con_thieu": [
-  "NIM",
-  "CASA",
+  "NIM (cần tài sản sinh lãi bình quân)",
   "chi phí vốn",
   "CAR",
-  "cấu phần \"thu nhập hoạt động khác\" 3.112 tỷ (thu hồi nợ đã xử lý? — không đều)",
-  "LN sau thuế quý toàn bộ"
+  "cấu phần \"thu nhập hoạt động khác\" 3.112 tỷ"
  ],
  "nhan_xet_bctc_goc": [
   "Nợ nhóm 2 tăng 33% và nhóm 3 tăng 5 lần trong 9 tháng (1.491 → 7.523 tỷ) dù tỷ lệ nợ xấu chỉ 1,10% → 1,20%: nhóm 5 giảm nhờ xử lý 14.195 tỷ bằng dự phòng. Nợ xấu \"mới hình thành\" lớn hơn con số tỷ lệ cho thấy.",
