@@ -42,8 +42,8 @@
   "Bán tòa nhà VietinBank Tower dự kiến thu lãi khoảng 1.500 tỷ (Elibook 16/08) — khoản một lần nhưng tăng vốn đệm."
  ],
  "bear": [
-  "Dự phòng Q2 5.300 tỷ, gần gấp đôi cùng kỳ; tỷ lệ bao phủ nợ xấu giảm từ 159% (Q4/25) còn 134% (Q2/26) theo dữ liệu NSI.",
-  "Nợ xấu 1,20% Q2, tăng từ 1,02% Q1.",
+  "Nợ nhóm 2 tăng 33% và nợ nhóm 3 tăng gấp 5 lần trong 9 tháng 2026 (BCTC gốc Q3): nợ xấu 1,20% thấp một phần nhờ đã dùng dự phòng xử lý 14.195 tỷ.",
+  "Nợ xấu 1,20% ngày 30/09/2026 (đầu năm 1,10%); bao phủ nợ xấu 160% (BCTC gốc Q3).",
   "Hạn mức tín dụng năm gần hết — Q4 tăng quy mô chậm lại; ưu đãi lãi vay theo chỉ đạo ép thu nhập lãi.",
   "Lợi nhuận Q2 có 2.328 tỷ thu nhập khác (thu hồi nợ đã xử lý) — không đều.",
   "Khối ngoại bán nhóm ngân hàng khi đô la mạnh."
@@ -163,6 +163,15 @@
    "so_sanh": ">=",
    "nguong": 10,
    "noi_dung": "Lợi nhuận sau thuế Q3/26 tăng ≥ 10% so với cùng kỳ."
+  },
+  {
+   "id": "K3",
+   "loai": "funda",
+   "chi_tieu": "ny",
+   "quy": "Q4/26",
+   "so_sanh": ">",
+   "nguong": 0,
+   "noi_dung": "Lợi nhuận sau thuế Q4/26 tăng so với cùng kỳ (Q4/25 11.067 tỷ, NSI); kiểm tay kèm: nợ nhóm 3–5 ≤ 1,5% dư nợ và bao phủ nợ xấu ≥ 140% (30/09/2026: 1,20% và 160%, BCTC gốc)."
   }
  ],
  "vo_hieu": "Vô hiệu theo sự kiện: Ngân hàng Nhà nước tăng lãi suất điều hành hoặc siết room tín dụng; nợ xấu tăng hai quý liên tiếp và giá thủng đáy với lực bán lớn. Mốc cơ bản: lợi nhuận sau thuế Q3/26 ≥ +10% (K2).",
@@ -225,5 +234,25 @@
    "mo_ta": "chạm thì sổ giả lập bán thêm 1/3"
   }
  ],
- "quy_bctc": "Q3/26"
+ "quy_bctc": "Q3/26",
+ "the_catalyst": {
+  "catalyst": "Lợi nhuận tiếp tục tăng nhờ tín dụng tăng (cho vay khách hàng +7,5% trong 9 tháng) trong khi bộ đệm dự phòng không mỏng đi.",
+  "chi_truoc": "Dự phòng 9 tháng 20.781 tỷ và xử lý nợ bằng dự phòng 14.195 tỷ: lợi nhuận hiện tại đã trừ chi phí làm sạch nợ.",
+  "dieu_kien_du": "BCTC Q4/26: LNST quý tăng so với cùng kỳ; nợ nhóm 3–5 ≤ 1,5%; bao phủ ≥ 140%.",
+  "moc_quy": [
+   {
+    "quy": "Q4/26",
+    "moc": "LNST Q4/26 > Q4/25; nợ xấu ≤ 1,5%; bao phủ ≥ 140%."
+   },
+   {
+    "quy": "Q1/27",
+    "moc": "Nợ nhóm 2 không vượt 23.063 tỷ (mức 30/09/2026)."
+   },
+   {
+    "quy": "Q2/27",
+    "moc": "Tiền gửi không kỳ hạn khách hàng ≥ 22% tổng tiền gửi khách hàng."
+   }
+  ],
+  "nguon": "NSI_PORT_INTELLIGENCE_V3/data/ho_so_v2/CTG.json (catalyst C1, số G17–G32 từ BCTC gốc Q3/2026)"
+ }
 }
