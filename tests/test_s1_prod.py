@@ -28,7 +28,8 @@ def _cfg():
 @test
 def test_prod_is_top110_s1_without_breakeven():
     from produce2 import PROD
-    assert PROD['top_n'] == 110 and PROD['profit_lock'] == S1 and PROD['use_be'] is False, PROD
+    assert PROD['top_n'] == 120 and PROD['profit_lock']   # R54 12/11/2026: 110 -> 120
+    assert PROD['profit_lock'] == S1 and PROD['use_be'] is False, PROD
     assert ER.tiers(PROD) == [(0.08, 0.02), (0.12, 0.06), (0.15, 0.08)]   # no 19% tier
 
 
@@ -74,7 +75,7 @@ def test_engine_backtest_uses_top110_and_s1():
     import engine2 as E
     C = _cfg(); d, I, _, _ = E.load()
     TOPN = E.prep_masks(d, I, C)[2]
-    assert int(TOPN.sum(axis=1).max()) <= 111
+    assert int(TOPN.sum(axis=1).max()) <= int(C['top_n']) + 1     # R54: top_n theo PROD (120)
     r = E.run(C, log=False); rs = [t['reason'] for t in r['trades']]
     assert not any(x.startswith('Về bờ') for x in rs), 'breakeven +1% still active'
     assert T1 in rs and T2 in rs

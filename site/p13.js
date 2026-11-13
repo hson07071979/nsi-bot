@@ -260,6 +260,28 @@ function tinhLaiTinHieuVPS() {
   moi.forEach(h => RTV.keu.add('M:' + h.sym + ':' + ses));
   if (moi.length && !LIVE.firstLoad) reoChuong(moi, 'mua');
 
+  // ---- CHỐT 14:25 TẠM TÍNH (13/11/2026, audit báo đúng giờ) ----
+  // Máy chủ chốt bằng nến phút tới 14:25 nhưng tin tới sau ~1,5–3 phút (GitHub khởi động + quét). Bảng giá
+  // trên trang đã có đủ ba điều kiện trong phiên (biên độ, KL ≥ 2× TB20, GTGD) tại đúng 14:25 -> báo NGAY
+  // thứ tự tạm tính (cùng công thức điểm + Vol/TB20) để khách kịp chuẩn bị lệnh LO. KHÔNG phải lệnh mua:
+  // máy chủ vẫn là định nghĩa duy nhất (còn lượt mua dò, trần ngành, mã đang cầm) — chuông đỏ tới sau.
+  const _t = gioVN(), _p = _t.getHours() * 60 + _t.getMinutes();
+  const _hm = +cpV('chot_phut', 1425) || 0, _ch = Math.floor(_hm / 100) * 60 + _hm % 100;
+  if (_hm && mo && _p >= _ch && _p < _ch + 4 && !LIVE.firstLoad && !RTV.keu.has('TT:' + ses)) {
+    const daCo = hits.some(h => (h.level === 'MUA' || h.level === 'MUA_DO') && !h.khong_mua);
+    const du = hits.filter(h => h.level === 'SAP_DU' && !h.fa && !h.dang_cam && !h.khong_mua && !h.da_bao_do && h.cond
+      && h.cond['Biên độ tăng giá'] && h.cond['Khối lượng ≥ 2× TB20'] && h.cond['GTGD ≥ 15 tỷ']);
+    if (!daCo && du.length) {
+      const hang = key => { const n = du.length, m = new Map();
+        du.slice().sort((a, b) => ((+a[key] || 0) - (+b[key] || 0)) || (a.sym < b.sym ? -1 : 1))
+          .forEach((h, r) => m.set(h.sym, n <= 1 ? 1 : r / (n - 1))); return m; };
+      const a = hang('score'), b = hang('volr');
+      const xep = du.slice().sort((x, y) => ((a.get(y.sym) + b.get(y.sym)) - (a.get(x.sym) + b.get(x.sym))) || (x.sym < y.sym ? -1 : 1));
+      RTV.keu.add('TT:' + ses);
+      reoChuong(xep.slice(0, 3), 'tamtinh');
+    } else if (daCo) RTV.keu.add('TT:' + ses);
+  }
+
   // Mã SẮP ĐỦ đã đi được 80% quãng đường tới ngưỡng bùng nổ.
   //
   // LỖI ĐÃ SỬA: dòng này từng viết `h.pct >= h.tran * 0.8`, mà `tran` khi đó là
@@ -290,10 +312,13 @@ function reoChuong(list, loai) {
   // được ghi lại, lớp real-time so với lần nạp trước thấy "mã mới" và kêu.
   // Cùng một luật phải có ở CẢ HAI nơi, không thì sửa một chỗ tưởng là xong.
   if (typeof phienMo === 'function' && !phienMo()) return;
-  const mua = loai === 'mua' || loai === 'ban';
+  const mua = loai === 'mua' || loai === 'ban' || loai === 'nhoi' || loai === 'tamtinh' || loai === 'cuav';
   // Hai loại chuông, hai câu chữ. Trước đây mọi thông báo đều ghi "mã đủ điểm
   // mua" kể cả khi chỉ là nhắc để mắt — đọc trên điện thoại là hiểu nhầm ngay.
   const tieude = loai === 'ban' ? `🔻 ${list.length} mã phải BÁN ATC`
+               : loai === 'nhoi' ? `➕ ${list.length} mã MUA THÊM (nhồi) ATC`
+               : loai === 'cuav' ? `🟣 CỬA V — MUA ${list.map(x => x.sym).join(', ')}`
+               : loai === 'tamtinh' ? `⏱ Chốt 14:25 tạm tính: #1 ${list[0].sym} — chờ máy chủ xác nhận`
                : mua ? `🔴 ${list.length} mã đủ điểm mua`
                      : `🟡 ${list.length} mã watchlist đang tăng mạnh`;
   CHUONG.lanCuoi = Date.now();
@@ -304,12 +329,12 @@ function reoChuong(list, loai) {
   if (RTV.thongbao && 'Notification' in window && Notification.permission === 'granted') {
     try {
       const n = new Notification(tieude, {
-        body: loai === 'ban' ? list.map(x => `${x.sym} ${x.price} · ${x.viec}`).join('\n') :
+        body: (loai === 'ban' || loai === 'nhoi' || loai === 'cuav') ? list.map(x => `${x.sym} ${x.price} · ${x.viec}`).join('\n') :
               list.map(h => `${esc(h.sym)} ${h.price} ${h.pct >= 0 ? '+' : ''}${h.pct}% · vol ${h.volr}× · điểm ${h.score}`).join('\n')
               + (mua ? '' : '\nChỉ để ngó chừng — chưa đủ điều kiện vào lệnh.'),
-        tag: loai === 'ban' ? 'nsi-ban' : mua ? 'nsi-mua' : 'nsi-demat', renotify: true, requireInteraction: mua,
+        tag: loai === 'ban' ? 'nsi-ban' : loai === 'nhoi' ? 'nsi-nhoi' : loai === 'cuav' ? 'nsi-cuav' : mua ? 'nsi-mua' : 'nsi-demat', renotify: true, requireInteraction: mua,
       });
-      n.onclick = () => { window.focus(); if (typeof go === 'function') go(loai === 'ban' ? 'danhmuc' : 'chuong'); n.close(); };
+      n.onclick = () => { window.focus(); if (typeof go === 'function') go((loai === 'ban' || loai === 'nhoi') ? 'danhmuc' : 'chuong'); n.close(); };
     } catch (e) { /* vài trình duyệt chặn, bỏ qua */ }
   }
 

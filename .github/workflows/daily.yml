@@ -266,6 +266,21 @@ jobs:
           key: phut-${{ github.run_id }}
           restore-keys: phut-
 
+      # 13/11/2026 (audit vào lệnh thực tế): bản sao lưu nến phút trên trang public — cache GitHub
+      # hết hạn / bị xoá thì lịch sử chốt 14:25 vẫn còn (phut_chot.py gộp cả ba nguồn).
+      - name: Lấy bản sao lưu nến phút từ trang web
+        continue-on-error: true
+        env:
+          CHU:  ${{ vars.PAGES_OWNER }}
+          REPO: ${{ vars.PAGES_REPO }}
+        run: |
+          mkdir -p data
+          if curl -fsSL -o data/.tmp.phut "https://raw.githubusercontent.com/${CHU}/${REPO}/main/phut_chot.json"; then
+            mv data/.tmp.phut data/phut_chot_pub.json && echo "đã lấy phut_chot.json (sao lưu)"
+          else
+            rm -f data/.tmp.phut; echo "chưa có phut_chot.json sao lưu trên trang"
+          fi
+
       - name: Cào nến phút lúc 14:25 (Vietcap)
         continue-on-error: true
         timeout-minutes: 15
@@ -382,6 +397,10 @@ jobs:
           # luat thoat dung chung (S1 khoa lai, 26/09/2026): portfolio.py + live_scan.py import file nay
           cp out/exit_rules.py   public/exit_rules.py
           cp out/regime_live.py  public/regime_live.py
+          # chuong LENH NHOI trong phien (13/11/2026): live_scan import file nay — cung luat voi engine2 lop 9
+          cp out/nhoi_live.py    public/nhoi_live.py
+          # sao luu nen phut 14:25 (13/11/2026) — buoc 'Lay so lenh...' keo ve lan chay sau
+          cp data/phut_chot.json public/phut_chot.json 2>/dev/null || echo "::warning::không có data/phut_chot.json để sao lưu"
           mkdir -p public/sources && cp out/sources/*.py public/sources/
           # Trí nhớ watchlist đi cùng bản đăng: lần chạy sau kéo lại file này ở
           # bước "Lấy sổ lệnh…" nên nhật ký thêm/loại mới cộng dồn được qua ngày.
@@ -404,7 +423,8 @@ jobs:
           git add portfolio.json 2>/dev/null || true
           git config user.name  "Bot Nguyễn Sơn Invest"
           git config user.email "bot@users.noreply.github.com"
-          git add index.html thresholds.json loai.txt ghim.txt watchlist_state.json .nojekyll signal_spec.py allocator.py exit_rules.py regime_live.py sources/
+          git add index.html thresholds.json loai.txt ghim.txt watchlist_state.json .nojekyll signal_spec.py allocator.py exit_rules.py regime_live.py nhoi_live.py sources/
+          git add phut_chot.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Không có gì thay đổi, bỏ qua."
           else

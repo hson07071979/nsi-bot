@@ -1,0 +1,50 @@
+{
+ "folds": [
+  {
+   "nam": "2021",
+   "chon": "cua V hoi 16%",
+   "oos_chon": 144.17,
+   "prod": 131.56,
+   "ung_vien": 150.04
+  },
+  {
+   "nam": "2022",
+   "chon": "TOP120 + V 17%",
+   "oos_chon": 11.47,
+   "prod": -4.01,
+   "ung_vien": 10.46
+  },
+  {
+   "nam": "2023",
+   "chon": "TOP120 + V 17%",
+   "oos_chon": 10.28,
+   "prod": 8.96,
+   "ung_vien": 10.42
+  },
+  {
+   "nam": "2024",
+   "chon": "TOP120 + V 17%",
+   "oos_chon": 32.49,
+   "prod": 36.37,
+   "ung_vien": 33.77
+  },
+  {
+   "nam": "2025",
+   "chon": "TOP120 + V 19%",
+   "oos_chon": 66.73,
+   "prod": 66.75,
+   "ung_vien": 65.38
+  },
+  {
+   "nam": "2026",
+   "chon": "TOP120 + V 19%",
+   "oos_chon": 45.07,
+   "prod": 41.84,
+   "ung_vien": 43.0
+  }
+ ],
+ "oos_chon": 861.9,
+ "oos_prod": 681.2,
+ "oos_ung_vien": 864.8,
+ "ung_vien_thang": 4
+}

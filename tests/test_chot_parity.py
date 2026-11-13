@@ -50,8 +50,10 @@ def main():
             print('LECH', ng, 'engine', e, 'live', live)
     print(f'CHOT PARITY {ngays[0]}..{ngays[-1]}: {n_ngay} phien, {n_ma} ma chot, lech {lech}')
     assert lech == 0
-    # phat lai 04/11/2026
-    r = E.run(C, log=True)
+    # phat lai 04/11/2026 — kiem CO CHE chot 14:25 bang cau hinh luc do (truoc R55). Tu R55 (cua V 30% NAV) bo
+    # may dang cam VPI (cua V, cung nganh BDS) 30% NAV -> tran nganh 30% day, TCH khong con cho -> mua BSI dong cua.
+    from produce2 import PRESETS
+    r = E.run(dict(C, **PRESETS['truoc_r55'][1]), log=True)
     s0411 = [x for x in r['signals'] if x['date'] == '2026-11-04']
     if s0411:
         assert [(x['sym'], x['raw_px'], x['mode']) for x in s0411] == [('TCH', 12750.0, 'chot')], s0411

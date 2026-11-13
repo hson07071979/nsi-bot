@@ -73,10 +73,10 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # 105 -> 110 ngay 26/09/2026 (anh Son duyet, R21 B0/B1): 100-120 la vung phang
           # (TOP110 +920,1% / DD 12,28% so TOP105 +935,5% / 12,01% voi luat thoat cu); TOP110
           # la nen cua vong nghien cuu cua ra S1 va duoc duyet cung S1.
-          use_top_liquid=True, top_n=110,
+          use_top_liquid=True, top_n=120,   # R54 12/11/2026: 110 -> 120 (xem ghi chu R54 duoi khoi PROD)
           # Nguong "lai lon" bat trailing MA10 de chot nhanh. 19% nam giua vung phang
           # 18-22% va cho DD thap nhat toan luoi (9,9%). Tu 24% tro len DD nhay len 13%.
-          big_win=0.19,
+          big_win=0.20,   # R55 (13/11/2026): 0,19 -> 0,20 — 19% o mep vach, 20-22% la vung phang (evidence/r55*_*.json)
           # ---- AUDIT 23/09/2026 (evidence/audit_r1_fixes.json) ----
           # Pyramid: GIU NGUYEN hanh vi goc theo quyet dinh cua anh Son (24/09).
           # Tran nganh 30% chi ap cho LENH MOI; lenh nhoi them chi xet tran moi ma
@@ -159,8 +159,23 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           #   Truot 0,2%: +1.202% (900), DD 13,2% (12,4); truot 0,5%: +737% (617). Mua gia mo cua phien sau: +1.486%,
           #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
           #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
-          v_door=True, v_exit='main', v_hold_cap=40, v_size=0.15, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
-          v_win=10, v_up=0.20, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+          v_door=True, v_exit='main', v_hold_cap=40, v_size=0.30, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
+          v_win=10, v_up=0.18, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+# R55 (13/11/2026, anh Son chot) — big_win 0,19 -> 0,20 va cua V v_size 0,15 -> 0,30 NAV:
+#   PROD R54 +1.933,8% · DD 10,06 · truot 0,2% +1.473% DD 10,57 · MC lo 10% p10 1.146 / p50 1.661 / DD p90 10,89
+#   -> R55   +3.094%   · DD 10,81 · truot 0,2% +2.329% DD 13,33 · MC p10 1.657 / p50 2.404 / DD p90 12,51 (hon 96% hat)
+#   Tu 2023: +249% -> +297%. v_size bao hoa tu 30% (35%: +3.191%, tu 2023 thap hon) -> dung o 30%.
+#   Gia: lo 1 lenh toi da 4,2% NAV (cu 2,1%); DD khi truot 0,2% 13,3%. Doi chieu: PRESET 'truoc_r55'.
+# R54b (12/11/2026) LENH NHOI mo rong (Xanh+Vang, 2 lan, phien 4-15): +98 diem khi truot 0%, nhung truot 0,2%
+#   lai KEM he thong khong nhoi mo rong 352 diem (nam 2021 mat ~65 diem) -> mong manh, KHONG dua vao PROD.
+#   Nut engine2 pyr_* giu mac dinh = luat cu. evidence/r54b_nhoi_*.json, r54_truot.json
+# R54 (12/11/2026) — TANG SO LENH (anh Son: moi gioi, chap nhan lai it hon chut; evidence/r54_*.json):
+#   top_n 110 -> 120 (trong vung TOP90-120 anh cho phep)  +  cua V nguong hoi 20% -> 18% (cung 2 tuan)
+#   Du lieu 12/11/2026, 2019-11/2026: PROD cu 265 lenh · +1.546,0% · PF 4,72 · DD 10,08% · thang 49,4%
+#                                   -> R54   298 lenh · +1.933,8% · PF 4,39 · DD 10,06% · thang 49,7%
+#   Moi nam 2021-26 khong kem PROD cu qua 2,6 diem; WF long OOS 2021-26 +865% (PROD cu +681%), hon 4/6 nam;
+#   Monte Carlo lo 10% lenh x100: p10 +1.146% (cu 938) · trung vi +1.662% (cu 1.291) · DD p90 10,89% (cu 10,96%).
+#   Lan can deu tot (TOP115/120 x V 17-19%) -> vung phang, khong phai dinh nhon. Doi chieu: PRESET 'truoc_r54'.
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -187,12 +202,40 @@ PRESETS={
  'uu_tien_diem'   : ('Ưu tiên theo điểm CANSLIM (PROD trước 22/10)', dict(rank_mode='score')),
  # R50 (11/11/2026): doi chieu moi toi — PROD truoc khi co cua V, va giu CUNG 40 phien
  'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
+ 'truoc_r55'      : ('Lãi lớn 19% · cửa V 15% NAV (PROD trước 13/11/2026)', dict(big_win=0.19, v_size=0.15)),
+ 'truoc_r54'      : ('TOP110 · cửa V hồi 20% (PROD trước 12/11/2026)', dict(top_n=110, v_up=0.20)),
  'cua_v_giu_40'   : ('Cửa V giữ cứng 40 phiên (chỉ hard stop −10%) — đã thử, sụt giảm lớn', dict(v_exit='hold', v_hold=40)),
  'uu_tien_w04'    : ('Ưu tiên 0,4×điểm + 0,6×Vol/TB20 (giữa vùng phẳng R38b)', dict(rank_mode='score_volr', rank_w=0.4)),
 }
 STRICT=dict(base_range=0.12, use_ftd=False, use_ordimb=False, t_valve=3, trail_ma=20, slip=0.002,
             use_be=False, size_map={'XANH':1.0,'VANG':0.5,'CAM':0.0,'DO':0.0},
             base_size=0.10,max_pos=0.20,max_total=0.60,max_pos_n=8)
+
+def cong_khai(out, tu):
+    """Chi so hieu suat tinh tu `tu` (gia tri tai khoan phien lien truoc lam goc) — = chiSoKhung() trong site/p9.js."""
+    cur = out['prod']['curve']; bn = out['bench']
+    i0 = next(k for k, c in enumerate(cur) if c[0] >= tu); b0 = max(0, i0 - 1)
+    v = [float(c[1]) for c in cur[b0:]]; w = [float(x[1]) for x in bn[b0:]]
+    nam = (len(cur) - i0) / 250
+    tong = v[-1] / v[0] - 1; vni = w[-1] / w[0] - 1
+    def dd(a):
+        pk, m = a[0], 0.0
+        for x in a:
+            pk = max(pk, x); m = max(m, 1 - x / pk)
+        return m
+    tr = [t for t in out['prod']['trades'] if t['entry'] >= tu]
+    g = {}
+    for t in tr:
+        k = (t['sym'], t['entry']); wt = abs(t['pnl_vnd'] / (t['pnl_pct'] / 100)) if t['pnl_pct'] else 0
+        x = g.setdefault(k, [0.0, 0.0, t['pnl_pct']]); x[0] += wt; x[1] += t['pnl_pct'] * wt
+    ds = [x[1] / x[0] if x[0] else x[2] for x in g.values()]
+    lai = sum(t['pnl_vnd'] for t in tr if t['pnl_vnd'] > 0); lo = -sum(t['pnl_vnd'] for t in tr if t['pnl_vnd'] <= 0)
+    th = [x for x in ds if x > 0]
+    return dict(tu=tu, nam=round(nam, 2), total_return=round(tong, 4), cagr=round((1 + tong) ** (1 / nam) - 1, 4),
+                maxdd=round(dd(v), 4), bench_total=round(vni, 4), bench_cagr=round((1 + vni) ** (1 / nam) - 1, 4),
+                bench_mdd=round(dd(w), 4), pf=round(lai / lo, 2) if lo else None, deals=len(ds),
+                winrate=round(len(th) / len(ds), 4) if ds else 0)
+
 
 def yearly(eq):
     d=defaultdict(list)
@@ -442,6 +485,34 @@ if __name__=='__main__':
         except Exception as _e:
             out['cua_v']['loi'] = f'{type(_e).__name__}: {_e}'
             print('CUA V HONG:', _e, flush=True)
+    # ---- CHUONG LENH NHOI TRONG PHIEN (13/11/2026, anh Son): dinh 9 phien + vi the so bo may ----
+    # live_scan (repo public, nhoi_live.py) xet vi the SO GIAO DICH THUC TE tu portfolio.json luc chay;
+    # trang web xet them vi the so bo may (he_thong). Bo may toi van ghi lenh nhoi bang gia dong cua.
+    out['nhoi'] = dict(bat=bool(dict(E.CFG, **PROD).get('use_pyramid')), asof=str(cal[-1]), gia={}, he_thong=[])
+    try:
+        import nhoi_live as _NL
+        _syms = {p.sym for p in r['pos'].values()}
+        try:
+            _syms |= {q.get('sym') for q in (json.load(open('data/portfolio.json', encoding='utf-8')).get('open') or [])}
+        except Exception:
+            pass
+        _rc = {str(x) for x in cal[-10:]}
+        _syms |= {x['sym'] for x in r['signals'] if x['date'] in _rc}
+        out['nhoi']['gia'] = _NL.bang_gia(r['d'], r['I'], _syms)
+        out['nhoi']['luat'] = dict(_NL.LUAT, pyr_win=list(_NL.LUAT['pyr_win']), pyr_lights=list(_NL.LUAT['pyr_lights']))
+        _PCl = r['d']['PriceClose'][-1]
+        for p in r['pos'].values():
+            _cr = next((q['cost_raw'] for q in out['book']['positions'] if q['sym'] == p.sym), None)
+            _lr = float(_PCl[p.j]) if _PCl[p.j] == _PCl[p.j] else None
+            out['nhoi']['he_thong'].append(dict(
+                sym=p.sym, held_next=int(len(cal) - p.ei), sh=int(p.sh), last_raw=_lr,
+                gain_last=(round(_lr / _cr - 1, 5) if (_lr and _cr) else None),
+                pyr=bool(p.pyr), door=getattr(p, 'door', None), part=bool(p.part),
+                probe_fail=bool(getattr(p, 'stage', 0) == 3 or (getattr(p, 'stage', 0) == 1 and not getattr(p, 'oi_ok', True)))))
+        print('NHOI: gia', len(out['nhoi']['gia']), 'ma ·', len(out['nhoi']['he_thong']), 'vi the he thong', flush=True)
+    except Exception as _e:
+        out['nhoi']['loi'] = f'{type(_e).__name__}: {_e}'
+        print('NHOI HONG:', _e, flush=True)
     out['universe_n']=int(len(r['d']['sym'])); out['asof']=str(cal[-1])
     # GIA CO SO CHO NUT HARD (28/10/2026): moi ma HOSE/HNX con giao dich o phien cuoi —
     # [tham chieu cua phien cuoi (PriceBasic), dong cua phien cuoi, san]. Trang tinh tran/san tu
@@ -641,5 +712,11 @@ if __name__=='__main__':
         if isinstance(o,(np.floating,np.integer)): return float(o)
         if isinstance(o,np.bool_): return bool(o)
         return o
+    # ---- SO CONG KHAI CHO KHACH (13/11/2026, anh Son): hieu suat tu 2023 — anh chia se (og.png) va moi noi
+    # ngoai trang dung khoi nay; trang quan tri van doc prod.metrics (tu 2019). Cung phep tinh voi site/p9.js.
+    try:
+        out['cong_khai'] = cong_khai(out, '2023-01-01')
+    except Exception as _e:
+        print('CONG KHAI HONG:', _e, flush=True)
     json.dump(cv(out),open('data/site_data2.json','w'),ensure_ascii=False)
     print('SAVED trades',len(out['prod']['trades']),'signals',len(out['signals']))

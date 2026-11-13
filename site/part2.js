@@ -91,7 +91,7 @@ const CV = n => getComputedStyle(document.documentElement).getPropertyValue(n).t
    bẫy: trang nói một đằng, bộ máy chạy một nẻo. Giá trị dự phòng chỉ dùng khi
    mở bằng file:// hoặc bản dựng cũ chưa có khối cfg_prod. */
 const CP     = D.cfg_prod || {};
-const cpTop  = () => CP.top_n ?? 110;
+const cpTop  = () => CP.top_n ?? 120;
 const cpNen  = () => Math.round((CP.base_range ?? 0.22) * 100);
 const cpDT   = () => CP.ordimb_min ?? 1.40;
 const cpDTvi = () => cpDT().toFixed(2).replace('.', ',');
@@ -218,7 +218,20 @@ function archBanner(keys){
 }
 
 /* Tiền giải ngân = % NAV × NAV HIỆN TẠI của sổ hệ thống (không phải vốn gốc 1 tỷ). */
-function navHienTai() { return (D.book && D.book.nav) || ((D.prod || {}).metrics || {}).final_nav || null; }
+/* TRANG KHÁCH CÔNG BỐ TỪ 2023 (13/11/2026, anh Sơn). Sổ hệ thống chạy từ 1 tỷ ngày 02/01/2019; trên trang
+   KHÁCH mọi con số TIỀN của sổ này (giá trị tài khoản, số cổ, giá trị vị thế, tiền ứng với % NAV) được quy về
+   "tài khoản mẫu 1 tỷ đầu năm 2023" — nhân với heSoKH() = 1 tỷ ÷ NAV cuối 2022. Tỷ lệ % không đổi.
+   Trang QUẢN TRỊ (laQuanTri) giữ nguyên số thật (hệ số 1). Mốc: CONG_KHAI_TU (site/p9.js). */
+function heSoKH() {
+  if (typeof laQuanTri === 'function' && laQuanTri()) return 1;
+  if (heSoKH._k != null) return heSoKH._k;
+  const tu = (typeof CONG_KHAI_TU !== 'undefined') ? CONG_KHAI_TU : '2023-01-01';
+  const cur = ((D.prod || {}).curve) || [];
+  let v = null;
+  for (const c of cur) { if (c[0] < tu) v = c[1]; else break; }
+  return (heSoKH._k = (v && v > 0) ? 1 / v : 1);
+}
+function navHienTai() { const n = (D.book && D.book.nav) || ((D.prod || {}).metrics || {}).final_nav || null; return n ? n * heSoKH() : null; }
 function tienTheoNav(pct) {
   const n = navHienTai();
   if (pct == null || !n) return '';

@@ -96,11 +96,14 @@ def trang_thai(sym, ngays, d, idx, chot):
 
 
 OUT_DEM = 'data/phut_chot_dem.json'     # ban cua dem truoc (cache GitHub) — gop voi ban trong repo
+# 13/11/2026 (audit vao lenh thuc te): ban SAO LUU tren repo public (buoc dang trang day len, buoc
+# 'Lay ban sao luu nen phut' keo ve). Cache GitHub mat (het han / bi xoa) thi khong mat lich su.
+OUT_PUB = 'data/phut_chot_pub.json'
 
 
 def doc():
     P = {}
-    for f in (OUT, OUT_DEM):
+    for f in (OUT, OUT_PUB, OUT_DEM):
         try:
             for s, by in json.load(open(f)).items():
                 P.setdefault(s, {}).update(by)
@@ -146,6 +149,36 @@ def hang_dem():
     if n_cuoi and co_cuoi < n_cuoi:
         print(f'!! CANH BAO: phien {cuoi} thieu nen phut {n_cuoi - co_cuoi} ma — bo may se xep cac ma nay bang so '
               f'dong cua (co the lech chuong 14:25)', flush=True)
+    do_phu(P, can, cuoi, loi)
+
+
+def do_phu(P, can, cuoi, loi=0):
+    """Ghi do phu nen phut cac phien gan nhat vao data_health ('nen_phut_1425') — trang Chan doan hien,
+    verify_build canh bao. Phien thieu nen phut thi bo may xep bang so dong cua -> co the LECH chuong 14:25
+    (ca VND 06/11/2026). Khong lam hong day chuyen."""
+    try:
+        theo = {}
+        for s, ng, *_ in can:
+            t = theo.setdefault(ng, [0, 0, []]); t[0] += 1
+            if ng in (P.get(s) or {}):
+                t[1] += 1
+            else:
+                t[2].append(s)
+        thieu = {ng: v[2] for ng, v in sorted(theo.items()) if v[2]}
+        n = sum(v[0] for v in theo.values()); co = sum(v[1] for v in theo.values())
+        ok = not thieu
+        import data_health as DH
+        DH.put('nen_phut_1425', dict(
+            source='Vietcap nến 1 phút (chốt lệnh dò 14:25)',
+            status='OK' if ok else 'WARN', coverage=round(co / n, 4) if n else 1.0,
+            latest_session=cuoi, missing_listed=[f'{ng}: {",".join(v[:8])}' for ng, v in thieu.items()],
+            last_error=('' if ok else f'{n - co}/{n} (mã, phiên) thiếu nến phút trong {len(theo)} phiên gần nhất'
+                        + (f' · {loi} mã gọi API hỏng' if loi else ''))))
+        if not ok:
+            print('::warning::Nến phút 14:25 thiếu ' + '; '.join(f'{ng} ({len(v)} mã)' for ng, v in thieu.items())
+                  + ' — bộ máy xếp các mã này bằng số đóng cửa, có thể lệch chuông 14:25', flush=True)
+    except Exception as e:
+        print('do_phu loi:', type(e).__name__, e, flush=True)
 
 
 def tu_file(f):
