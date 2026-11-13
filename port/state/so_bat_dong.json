@@ -115,7 +115,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -8.5% so với MA50, -17.1% so với MA200",
   "gia0": 58.2,
-  "vni0": 1705.91
+  "vni0": 1705.91,
+  "vuot_20p": -15.36,
+  "port_dung_20p": false
  },
  {
   "ma": "FPT",

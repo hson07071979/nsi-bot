@@ -1420,7 +1420,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": 1.22,
+  "dung_20p": true
  },
  {
   "id": "FPT-daily-2026-10-16",
@@ -1446,7 +1448,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": -15.36,
+  "dung_20p": true
  },
  {
   "id": "POW-tin-2026-10-16",
@@ -1472,7 +1476,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": 5.18,
+  "dung_20p": null
  },
  {
   "id": "FPT-tin-2026-10-16",
@@ -1498,7 +1504,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": -15.36,
+  "dung_20p": false
  },
  {
   "id": "IDC-tin-2026-10-16",
@@ -1524,7 +1532,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": 1.52,
+  "dung_20p": true
  },
  {
   "id": "KDH-tin-2026-10-16",
@@ -1550,7 +1560,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": 9.1,
+  "dung_20p": true
  },
  {
   "id": "FPT-tin-2026-10-16",
@@ -1576,7 +1588,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": -15.36,
+  "dung_20p": null
  },
  {
   "id": "VCB-tin-2026-10-16",
@@ -1602,7 +1616,9 @@
    "den": "DO",
    "br50": 0.354,
    "vni": 1705.91
-  }
+  },
+  "vuot_20p": -7.03,
+  "dung_20p": null
  },
  {
   "id": "FPT-tin-2026-10-19",
@@ -3392,6 +3408,344 @@
    "den": "CAM",
    "br50": 0.417,
    "vni": 1734.75
+  }
+ },
+ {
+  "id": "CTG-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "CTG",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 31.5,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 31.5,
+   "pe": 5.76,
+   "pb": 1.19,
+   "pe_rel": 0.63,
+   "pb_rel": 0.83,
+   "roe": 21.9,
+   "ny": 28.2,
+   "ry": 27.4,
+   "rs": 58.5,
+   "diem": 62.8,
+   "diem_cb": 50,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "FPT-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "FPT",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 50.1,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 50.1,
+   "pe": 9.04,
+   "pb": 2.18,
+   "pe_rel": 0.42,
+   "pb_rel": 0.38,
+   "roe": 26.0,
+   "ny": 11.8,
+   "ry": -20.1,
+   "rs": 10.4,
+   "diem": 30.5,
+   "diem_cb": 15,
+   "nganh": "Công nghệ Thông tin",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "FPT-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "FPT",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 50.1,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 50.1,
+   "pe": 9.04,
+   "pb": 2.18,
+   "pe_rel": 0.42,
+   "pb_rel": 0.38,
+   "roe": 26.0,
+   "ny": 11.8,
+   "ry": -20.1,
+   "rs": 10.4,
+   "diem": 30.5,
+   "diem_cb": 15,
+   "nganh": "Công nghệ Thông tin",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "HHV-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "HHV",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 9.59,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 9.59,
+   "pe": 7.85,
+   "pb": 0.48,
+   "pe_rel": 0.65,
+   "pb_rel": 0.48,
+   "roe": 6.1,
+   "ny": 44.6,
+   "ry": 22.0,
+   "rs": 29.5,
+   "diem": 57.1,
+   "diem_cb": 45,
+   "nganh": "Xây dựng và Vật liệu",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "HPG-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "HPG",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 21.05,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 21.05,
+   "pe": 6.48,
+   "pb": 1.19,
+   "pe_rel": 0.45,
+   "pb_rel": 0.71,
+   "roe": 19.7,
+   "ny": 106.0,
+   "ry": 70.9,
+   "rs": 46.2,
+   "diem": 68.5,
+   "diem_cb": 55,
+   "nganh": "Tài nguyên Cơ bản",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "HPG-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "HPG",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 21.05,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 21.05,
+   "pe": 6.48,
+   "pb": 1.19,
+   "pe_rel": 0.45,
+   "pb_rel": 0.71,
+   "roe": 19.7,
+   "ny": 106.0,
+   "ry": 70.9,
+   "rs": 46.2,
+   "diem": 68.5,
+   "diem_cb": 55,
+   "nganh": "Tài nguyên Cơ bản",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "MBB-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "MBB",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 19.15,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 19.15,
+   "pe": 5.47,
+   "pb": 1.23,
+   "pe_rel": 0.86,
+   "pb_rel": 0.89,
+   "roe": 21.2,
+   "ny": 44.3,
+   "ry": 35.2,
+   "rs": 74.9,
+   "diem": 67.1,
+   "diem_cb": 40,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "MBB-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "MBB",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 19.15,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 19.15,
+   "pe": 5.47,
+   "pb": 1.23,
+   "pe_rel": 0.86,
+   "pb_rel": 0.89,
+   "roe": 21.2,
+   "ny": 44.3,
+   "ry": 35.2,
+   "rs": 74.9,
+   "diem": 67.1,
+   "diem_cb": 40,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "MWG-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "MWG",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 73.0,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 73.0,
+   "pe": 9.66,
+   "pb": 2.28,
+   "pe_rel": 0.43,
+   "pb_rel": 0.66,
+   "roe": 29.7,
+   "ny": 74.7,
+   "ry": 32.0,
+   "rs": 59.6,
+   "diem": 63.6,
+   "diem_cb": 50,
+   "nganh": "Bán lẻ",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "MWG-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "MWG",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 73.0,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 73.0,
+   "pe": 9.66,
+   "pb": 2.28,
+   "pe_rel": 0.43,
+   "pb_rel": 0.66,
+   "roe": 29.7,
+   "ny": 74.7,
+   "ry": 32.0,
+   "rs": 59.6,
+   "diem": 63.6,
+   "diem_cb": 50,
+   "nganh": "Bán lẻ",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "VCB-tin-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "VCB",
+  "nguon": "tin",
+  "chieu": 0,
+  "gia0": 53.8,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 53.8,
+   "pe": 10.81,
+   "pb": 1.78,
+   "pe_rel": 0.72,
+   "pb_rel": 0.7,
+   "roe": 17.3,
+   "ny": 0.1,
+   "ry": 40.9,
+   "rs": 53.0,
+   "diem": 36.6,
+   "diem_cb": 25,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "VCB-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "VCB",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 53.8,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 53.8,
+   "pe": 10.81,
+   "pb": 1.78,
+   "pe_rel": 0.72,
+   "pb_rel": 0.7,
+   "roe": 17.3,
+   "ny": 0.1,
+   "ry": 40.9,
+   "rs": 53.0,
+   "diem": 36.6,
+   "diem_cb": 25,
+   "nganh": "Ngân hàng",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
+  }
+ },
+ {
+  "id": "VNM-daily-2026-11-13",
+  "ngay": "2026-11-13",
+  "ma": "VNM",
+  "nguon": "daily",
+  "chieu": 0,
+  "gia0": 53.6,
+  "vni0": 1734.93,
+  "dac_trung": {
+   "gia": 53.6,
+   "pe": 9.94,
+   "pb": 3.29,
+   "pe_rel": 0.69,
+   "pb_rel": 0.8,
+   "roe": 35.1,
+   "ny": 17.3,
+   "ry": 8.9,
+   "rs": 62.4,
+   "diem": 21.3,
+   "diem_cb": 10,
+   "nganh": "Thực phẩm và đồ uống",
+   "den": "CAM",
+   "br50": 0.397,
+   "vni": 1734.93
   }
  }
 ]

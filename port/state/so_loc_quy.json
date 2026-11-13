@@ -2910,5 +2910,57 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "FTS",
+  "quy": "Q3/26",
+  "ngay": "2026-11-13",
+  "gia0": 19300.0,
+  "diem": 20,
+  "rel": 0.542,
+  "np4": -6.2,
+  "roe": 9.0,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "HVN",
+  "quy": "Q3/26",
+  "ngay": "2026-11-13",
+  "gia0": 22250.0,
+  "diem": 10,
+  "rel": 1.353,
+  "np4": -52.0,
+  "roe": 46.5,
+  "top": false,
+  "chan": "D/E 7.14 > 4.0",
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "SJS",
+  "quy": "Q3/26",
+  "ngay": "2026-11-13",
+  "gia0": 53000.0,
+  "diem": 27,
+  "rel": 0.856,
+  "np4": 441.2,
+  "roe": 41.1,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "SZC",
+  "quy": "Q3/26",
+  "ngay": "2026-11-13",
+  "gia0": 20850.0,
+  "diem": 14,
+  "rel": 0.633,
+  "np4": -48.9,
+  "roe": 5.1,
+  "top": false,
+  "chan": null,
+  "su_kien": "BCTC mới"
  }
 ]
