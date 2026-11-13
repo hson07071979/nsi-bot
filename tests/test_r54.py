@@ -14,6 +14,9 @@ def test_prod_r54():
     assert 90 <= PROD['top_n'] <= 120                       # vung anh Son cho phep
     assert not [k for k in PROD if k.startswith('pyr_') and k != 'pyr_caps']   # nhoi mo rong KHONG len PROD
     assert PRESETS['truoc_r54'][1] == dict(top_n=110, v_up=0.20)
+    # R55 (13/11/2026): lai lon 20%, cua V 30% NAV
+    assert PROD['big_win'] == 0.20 and PROD['v_size'] == 0.30
+    assert PRESETS['truoc_r55'][1] == dict(big_win=0.19, v_size=0.15)
 
 
 def test_nut_nhoi_mac_dinh_bang_luat_cu():
@@ -27,6 +30,7 @@ def test_nut_nhoi_mac_dinh_bang_luat_cu():
 def test_trang_doc_so_tu_cau_hinh():
     p15 = open(os.path.join(ROOT, 'site', 'p15.js'), encoding='utf-8').read()
     assert '(CP.v_up ?? 0.18)' in p15 and 'từ 20% trở lên' not in p15
+    assert '(CP.v_size ?? 0.30)' in p15 and 'mua thẳng 15% NAV' not in p15
     assert 'CP.top_n ?? 120' in open(os.path.join(ROOT, 'site', 'part2.js'), encoding='utf-8').read()
 
 

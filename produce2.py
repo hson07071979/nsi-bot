@@ -76,7 +76,7 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           use_top_liquid=True, top_n=120,   # R54 12/11/2026: 110 -> 120 (xem ghi chu R54 duoi khoi PROD)
           # Nguong "lai lon" bat trailing MA10 de chot nhanh. 19% nam giua vung phang
           # 18-22% va cho DD thap nhat toan luoi (9,9%). Tu 24% tro len DD nhay len 13%.
-          big_win=0.19,
+          big_win=0.20,   # R55 (13/11/2026): 0,19 -> 0,20 — 19% o mep vach, 20-22% la vung phang (evidence/r55*_*.json)
           # ---- AUDIT 23/09/2026 (evidence/audit_r1_fixes.json) ----
           # Pyramid: GIU NGUYEN hanh vi goc theo quyet dinh cua anh Son (24/09).
           # Tran nganh 30% chi ap cho LENH MOI; lenh nhoi them chi xet tran moi ma
@@ -159,8 +159,13 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           #   Truot 0,2%: +1.202% (900), DD 13,2% (12,4); truot 0,5%: +737% (617). Mua gia mo cua phien sau: +1.486%,
           #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
           #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
-          v_door=True, v_exit='main', v_hold_cap=40, v_size=0.15, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
+          v_door=True, v_exit='main', v_hold_cap=40, v_size=0.30, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
           v_win=10, v_up=0.18, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
+# R55 (13/11/2026, anh Son chot) — big_win 0,19 -> 0,20 va cua V v_size 0,15 -> 0,30 NAV:
+#   PROD R54 +1.933,8% · DD 10,06 · truot 0,2% +1.473% DD 10,57 · MC lo 10% p10 1.146 / p50 1.661 / DD p90 10,89
+#   -> R55   +3.094%   · DD 10,81 · truot 0,2% +2.329% DD 13,33 · MC p10 1.657 / p50 2.404 / DD p90 12,51 (hon 96% hat)
+#   Tu 2023: +249% -> +297%. v_size bao hoa tu 30% (35%: +3.191%, tu 2023 thap hon) -> dung o 30%.
+#   Gia: lo 1 lenh toi da 4,2% NAV (cu 2,1%); DD khi truot 0,2% 13,3%. Doi chieu: PRESET 'truoc_r55'.
 # R54b (12/11/2026) LENH NHOI mo rong (Xanh+Vang, 2 lan, phien 4-15): +98 diem khi truot 0%, nhung truot 0,2%
 #   lai KEM he thong khong nhoi mo rong 352 diem (nam 2021 mat ~65 diem) -> mong manh, KHONG dua vao PROD.
 #   Nut engine2 pyr_* giu mac dinh = luat cu. evidence/r54b_nhoi_*.json, r54_truot.json
@@ -197,6 +202,7 @@ PRESETS={
  'uu_tien_diem'   : ('Ưu tiên theo điểm CANSLIM (PROD trước 22/10)', dict(rank_mode='score')),
  # R50 (11/11/2026): doi chieu moi toi — PROD truoc khi co cua V, va giu CUNG 40 phien
  'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
+ 'truoc_r55'      : ('Lãi lớn 19% · cửa V 15% NAV (PROD trước 13/11/2026)', dict(big_win=0.19, v_size=0.15)),
  'truoc_r54'      : ('TOP110 · cửa V hồi 20% (PROD trước 12/11/2026)', dict(top_n=110, v_up=0.20)),
  'cua_v_giu_40'   : ('Cửa V giữ cứng 40 phiên (chỉ hard stop −10%) — đã thử, sụt giảm lớn', dict(v_exit='hold', v_hold=40)),
  'uu_tien_w04'    : ('Ưu tiên 0,4×điểm + 0,6×Vol/TB20 (giữa vùng phẳng R38b)', dict(rank_mode='score_volr', rank_w=0.4)),

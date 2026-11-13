@@ -101,7 +101,9 @@ if FAIL:
 # ---------- 4. so lieu backtest co hop ly khong ----------
 M = D['prod']['metrics']
 check(M['trades'] > 80, f"chi co {M['trades']} lenh, nghi du lieu bi cut")
-check(1.0 < M['total_return'] < 20.0, f"loi nhuan {M['total_return']*100:.0f}% nam ngoai khoang hop ly")
+# R55 (13/11/2026): tran 2.000% -> 4.000% — PROD moi (cua V 30% NAV, lai lon 20%) da +3.094% tu 2019 (backtest
+# kiem lai: truot gia, Monte Carlo). Day la chot chong LOI TINH TOAN, khong phai chot chien luoc.
+check(1.0 < M['total_return'] < 40.0, f"loi nhuan {M['total_return']*100:.0f}% nam ngoai khoang hop ly")
 check(0.02 < M['maxdd'] < 0.30, f"sut giam toi da {M['maxdd']*100:.1f}% bat thuong")
 check(M['pf'] and M['pf'] > 1.5, f"Profit Factor {M['pf']} qua thap, nghi cau hinh sai")
 
