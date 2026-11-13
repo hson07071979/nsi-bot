@@ -99,11 +99,17 @@ def wj(p: Path, obj) -> None:
     p.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
+LUAN_HONG: list[str] = []      # 14/11/2026: file luận điểm đọc không được (JSON hỏng) — không được bỏ qua im lặng
+
+
 def load_luan() -> dict[str, dict]:
     out = {}
+    LUAN_HONG.clear()
     for f in sorted(LUAN.glob('*.json')):
         t = rj(f, None)
         if not isinstance(t, dict):
+            LUAN_HONG.append(f.stem.upper())
+            print(f'CẢNH BÁO: luận điểm {f.name} đọc không được (JSON hỏng) — lượt này chặn mua mới', flush=True)
             continue
         ma = str(t.get('ma') or f.stem).upper()
         t['ma'] = ma
@@ -533,13 +539,14 @@ def build(now: datetime | None = None) -> dict:
             dung=sum(1 for x in the for k in x['kiem_chung'] if k.get('ket_qua') == 'ĐÚNG')),
     )
     moi = VM.chay(D, luan, rj(ROOT / 'danh_muc.json', {}), gia, daily, the, asof,
-                  gui_chuong=not os.environ.get('PORT_KHONG_CHUONG'), state=STATE, root=ROOT)
+                  gui_chuong=not os.environ.get('PORT_KHONG_CHUONG'), state=STATE, root=ROOT,
+                  luan_hong=list(LUAN_HONG))
     wj(STATE / 'gia.json', gia)
     wj(STATE / 'so_bat_dong.json', so)
     wj(STATE / 'ngay_vao.json', vao)
     wj(STATE / 'so_du_doan.json', so_dd)
     bundle = dict(
-        cap_nhat=now.isoformat(timespec='minutes'), asof=asof,
+        cap_nhat=now.isoformat(timespec="minutes"), asof=asof, luan_diem_hong=list(LUAN_HONG),
         den=(D.get('regime_live') or {}).get('light') or (D.get('regime') or [{}])[-1].get('light'),
         luan_diem=the, danh_muc=rj(ROOT / 'danh_muc.json', {}), so_bat_dong=so[-300:], tin_cay=tin_cay,
         loc=bang_loc(D), ten_may=TEN_MAY,

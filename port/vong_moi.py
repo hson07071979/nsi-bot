@@ -135,7 +135,8 @@ def _khoi_luong(B, pg) -> dict | None:
 
 
 def chay(D: dict, luan: dict[str, dict], danh_muc: dict, gia: dict, daily: dict | None, the: list[dict],
-         asof: str, gui_chuong: bool = True, state: Path = STATE, root: Path = ROOT) -> dict:
+         asof: str, gui_chuong: bool = True, state: Path = STATE, root: Path = ROOT,
+         luan_hong: list[str] | None = None) -> dict:
     nguon = {}
     pg = _port_gia()
     # ------------------------------------------------ 1. sổ giả lập
@@ -220,6 +221,8 @@ def chay(D: dict, luan: dict[str, dict], danh_muc: dict, gia: dict, daily: dict 
     ds = DS.lap(pool.get('bang') or [], luan, rows_f if raw else {}, B if pg else None,
                 dang_cam=set((so_cu.get('vi_the') or {}).keys()), bc=bc_ds)
     thieu_dl = ([] if raw else ['BCTC từng dòng (funda_raw2)']) + ([] if pg else ['bảng giá dài (port_gia.npz)'])
+    if luan_hong:   # 14/11/2026: luận điểm hỏng JSON từng bị bỏ qua im lặng (CTG, lượt 04:11) — giờ chặn mua như thiếu dữ liệu
+        thieu_dl.append('luận điểm đọc không được: ' + ', '.join(sorted(luan_hong)))
     ds, ban_du = DS.chan_thieu_du_lieu(ds, thieu_dl, rj(state / 'danh_sach_du.json', None), asof)
     if ban_du is not None:
         wj(state / 'danh_sach_du.json', ban_du)

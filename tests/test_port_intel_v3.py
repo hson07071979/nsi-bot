@@ -534,3 +534,21 @@ def test_chan_danh_sach_khi_thieu_du_lieu():
 
 def test_cong_thuc_B_chinh_thuc():
     assert IN.CONG_THUC_UU_TIEN == 'B' and set(IN.PHIEN_BAN_XEP_HANG) == {'A', 'B'}
+
+
+def test_luan_diem_hong_khong_bi_bo_qua_im_lang(tmp_path, monkeypatch):
+    """14/11: CTG.json hỏng JSON làm lượt 04:11 chỉ còn 110 luận điểm mà không báo gì. Giờ phải ghi tên + chặn mua."""
+    import importlib, sys as _s
+    _s.path.insert(0, str(ROOT / 'port'))
+    BU = importlib.import_module('build')
+    (tmp_path / 'AAA.json').write_text('{"ma":"AAA"}', encoding='utf-8')
+    (tmp_path / 'CTG.json').write_text('{"ma":"CTG"}\n"quy_bctc": "Q3/26"\n', encoding='utf-8')
+    monkeypatch.setattr(BU, 'LUAN', tmp_path)
+    out = BU.load_luan()
+    assert set(out) == {'AAA'} and BU.LUAN_HONG == ['CTG']
+    import danh_sach as DS
+    ds = dict(giai_ngan=[dict(ma='MWG', duoc_mua=True)], can_them=[])
+    ds2, ban = DS.chan_thieu_du_lieu(ds, ['luận điểm đọc không được: CTG'], None, '2026-11-13')
+    assert ban is None and ds2['giai_ngan'][0]['duoc_mua'] is False
+    src = (ROOT / 'port' / 'vong_moi.py').read_text(encoding='utf-8')
+    assert "luận điểm đọc không được" in src and 'luan_hong' in src
