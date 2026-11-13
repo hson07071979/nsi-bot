@@ -8,10 +8,12 @@ import numpy as np, engine2 as E
 from produce2 import PROD
 from dealstats import stats as dstats
 SM = dict(PROD['size_map'])
-V = {'PROD': {}, 'big_win 0,20': dict(big_win=0.20),
+VALL = {'PROD': {}, 'big_win 0,20': dict(big_win=0.20),
      'V 18%': dict(v_size=0.18), 'V 20%': dict(v_size=0.20), 'V 22%': dict(v_size=0.22), 'V 25%': dict(v_size=0.25), 'V 30%': dict(v_size=0.30),
      'Cam 0,45 Do 0,4 (R37)': dict(size_map=dict(SM, CAM=0.45, DO=0.4)),
-     'bw20 + V 20%': dict(big_win=0.20, v_size=0.20)}
+     'bw20 + V 20%': dict(big_win=0.20, v_size=0.20), 'bw20 + V 25%': dict(big_win=0.20, v_size=0.25)}
+CHON = os.environ.get('CHON')
+V = {k: v for k, v in VALL.items() if not CHON or k in CHON.split('|')}
 
 
 def years(eq):
@@ -51,4 +53,4 @@ if __name__ == '__main__':
         o = out[k]
         print(f"{k:24s} {o['ret']:6d}% DD {o['dd']:5.2f} PF {o['pf']} | truot0,2: {o['ret_s2']:6d}% DD {o['dd_s2']:5.2f} | MC p10 {o['mc_p10']} p50 {o['mc_p50']} DDp90 {o['mc_dd_p90']} hon {o['hon']} | "
               + ' '.join(f"{y[2:]}:{v:.0f}" for y, v in o['nam'].items()), flush=True)
-    json.dump(out, open('evidence/r55c_kiem.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(out, open('evidence/r55c_kiem%s.json' % ('_' + os.environ['TAG'] if os.environ.get('TAG') else ''), 'w'), ensure_ascii=False, indent=1)
