@@ -371,6 +371,25 @@ function bangBao(list, loai) {
   if (typeof phienMo === 'function' && !phienMo()) return;
   const box = document.getElementById('liveToast');
   if (!box) return;
+  if (loai === 'tamtinh') {
+    box.innerHTML = `
+    <div class="toastin heads">
+      <div class="tttl">⏱ Chốt 14:25 — tạm tính từ bảng giá</div>
+      <div class="tsub">Đủ biên độ + khối lượng + giá trị lúc 14:25. <b>Máy chủ xác nhận trong 1–2 phút</b> (còn lượt mua dò, trần ngành).
+        Muốn kịp phiên khớp liên tục (tới 14:30) thì chuẩn bị lệnh LO cho mã #1 ngay.</div>
+      ${list.map((h, i) => `<div class="trow"><b>#${i + 1} ${esc(h.sym)}</b> ${h.price}
+        <span class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</span>
+        <span class="lmuted">vol ${h.volr}× · điểm ${h.score}${h.da_tran ? ' · <b>đang ở giá trần</b>' : ''}</span>
+        ${(() => { const c = coMuaDo(h.sym); return !c ? '' : c.pct > 0 ? `<div class="tco">Cỡ dự kiến: <b>${coMuaDoTxt(h.sym)}</b></div>`
+          : '<div class="tco" style="color:var(--warn)">Cỡ dự kiến 0% — hết chỗ (trần ngành / tiền mặt), nhiều khả năng máy chủ báo KHÔNG MUA</div>'; })()}</div>`).join('')}
+      <div class="tact">
+        <button class="btn" onclick="go('chuong');dongToast()">Xem chuông báo</button>
+        <button class="btn ghost" onclick="dongToast()">Đóng</button>
+      </div>
+    </div>`;
+    box.classList.add('on'); clearTimeout(_toastTimer); _toastTimer = setTimeout(dongToast, 180000); keng('mua');
+    return;
+  }
   if (loai === 'nhoi') {
     box.innerHTML = `
     <div class="toastin">
@@ -558,8 +577,29 @@ function apSoChotPhien(rows) {
 }
 
 /* ---------- nạp live.json ---------- */
+/* BÁO ĐÚNG GIỜ (13/11/2026, audit vào lệnh thực tế). Trước đây trang đọc live.json 120 giây/lần, qua GitHub
+   Pages (dựng lại ~1 phút sau khi máy chủ ghi) -> chuông MUA DÒ trên web có thể tới sau 14h30, hết phiên
+   khớp lệnh liên tục. Trong cửa sổ chốt (14h24–14h46): đọc 15 giây/lần và đọc thêm bản raw trên GitHub
+   (có ngay khi máy chủ ghi), lấy bản mới hơn. */
+function cuaSoChot() {
+  const t = (typeof gioVN === 'function') ? gioVN() : new Date(), d = t.getDay(), p = t.getHours() * 60 + t.getMinutes();
+  return d >= 1 && d <= 5 && p >= 14 * 60 + 24 && p <= 14 * 60 + 46;
+}
+async function docLiveRaw() {
+  const repo = (NSI.cfg || {}).repo;
+  if (!repo || !/^[\w.-]+\/[\w.-]+$/.test(repo)) return null;
+  try {
+    const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/live.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (e) { return null; }
+}
 async function napLive() {
-  const L = await docJSON('live.json');
+  let L = await docJSON('live.json');
+  if (cuaSoChot()) {
+    const R = await docLiveRaw();
+    if (R && (!L || String(R.asof || '') > String(L.asof || ''))) L = R;
+  }
   if (!L) {
     if (!LIVE.rtOn) { LIVE.data = null; LIVE.firstLoad = false; renderLiveBar(); }
     return;
@@ -801,6 +841,8 @@ function batDauLive() {
   })();
   if (LIVE.timer) clearInterval(LIVE.timer);
   LIVE.timer = setInterval(() => { napLive(); napSo(); }, 120000);
+  if (LIVE.timerNhanh) clearInterval(LIVE.timerNhanh);
+  LIVE.timerNhanh = setInterval(() => { if (cuaSoChot()) napLive(); }, 15000);   // cửa sổ chốt: 15 giây/lần
   // quay lại tab thì nạp ngay, khỏi chờ hết chu kỳ
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) { napLive(); napSo(); if (typeof napVPS === 'function') napVPS(); }
