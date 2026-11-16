@@ -127,7 +127,9 @@
   "chieu_may": -1,
   "ly_do_may": "7 chủ đề nhắc mã, 0 chủ đề cùng ngành trong 10 ngày; điểm chiều -1.0",
   "gia0": 57.1,
-  "vni0": 1689.84
+  "vni0": 1689.84,
+  "vuot_20p": -15.83,
+  "port_dung_20p": false
  },
  {
   "ma": "HPG",
@@ -137,7 +139,9 @@
   "chieu_may": -1,
   "ly_do_may": "cấu trúc MA: giá -2.9% so với MA50, -11.2% so với MA200",
   "gia0": 20.55,
-  "vni0": 1689.84
+  "vni0": 1689.84,
+  "vuot_20p": -0.34,
+  "port_dung_20p": false
  },
  {
   "ma": "VCB",
@@ -147,7 +151,9 @@
   "chieu_may": -1,
   "ly_do_may": "10 chủ đề nhắc mã, 40 chủ đề cùng ngành trong 10 ngày; điểm chiều -0.6",
   "gia0": 56.2,
-  "vni0": 1689.84
+  "vni0": 1689.84,
+  "vuot_20p": -7.9,
+  "port_dung_20p": false
  },
  {
   "ma": "MBB",
