@@ -1,19 +1,33 @@
 {
- "ngay": "2026-11-10",
- "luc": "2026-11-10T14:32+07:00",
- "model": "gemini-3.5-flash-lite",
+ "ngay": "2026-11-16",
+ "luc": "2026-11-16T13:54+07:00",
+ "model": "gemini-3.1-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
  "nguon_web": [],
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-va-10-thang-nam-2026/",
- "loi_model": {},
+ "loi_model": {
+  "gemini-3.5-flash-lite (nso)": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ },
  "loai": {
-  "ls_huy_dong_vn": "thiếu",
   "tin_dung_vn": "số mới lấy (2026-11-05) cũ hơn số đang có (2026-11-06)",
+  "dau_tu_cong_vn": "thiếu",
+  "gdp_vn": "số mới lấy (2026-10-03) cũ hơn số đang có (2026-10-23)",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
  "bien": {
+  "ls_huy_dong_vn": {
+   "ten": "Lãi suất huy động VN (12 tháng)",
+   "dv": "%/năm",
+   "gia_tri": 10.0,
+   "ky": "11/2026",
+   "ngay": "2026-11-15",
+   "xu_huong": "tang",
+   "xu_huong_tu": "model",
+   "ly_do": "Lãi suất ngân hàng ngày 15.11 ghi nhận kỳ hạn 12 tháng cao nhất 10%. — tin: \"Lãi suất ngân hàng hôm nay 15.11: Kỳ hạn 12 tháng cao nhất 10% - Laodong.vn\"",
+   "nguon": "Laodong.vn 2026-11-15 (tin RSS)"
+  },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
    "dv": "%/năm",
@@ -28,13 +42,13 @@
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 3.7,
-   "ky": "04/11/2026",
-   "ngay": "2026-11-04",
-   "xu_huong": "giam",
+   "gia_tri": 4.8,
+   "ky": "13/11/2026",
+   "ngay": "2026-11-13",
+   "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7%. — tin: \"Phiên 4/11: Ngân hàng Nhà nước hút ròng 7.143 tỷ đồng, lãi suất qua đêm neo mức 3,7% - nguoiquansat.vn\"",
-   "nguon": "nguoiquansat.vn 2026-11-04 (tin RSS)"
+   "ly_do": "Phiên 13/11, Ngân hàng Nhà nước hút ròng 18.153 tỷ đồng từ thị trường, lãi suất qua đêm neo mức 4,8%. — tin: \"Phiên 13/11: NHNN hút ròng 18.153 tỷ đồng từ thị trường, lãi suất qua đêm neo mức 4,8% - nguoiquansat.vn\"",
+   "nguon": "nguoiquansat.vn 2026-11-13 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -57,7 +71,8 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Thanh Hóa giải ngân hơn 76% vốn đầu tư công, tăng 14 bậc so với kỳ thống kê thấp nhất năm. — tin: \"Thanh Hóa giải ngân hơn 76% vốn đầu tư công, tăng 14 bậc so với kỳ thống kê thấp nhất năm - VnEconomy\"",
-   "nguon": "VnEconomy 2026-11-09 (tin RSS)"
+   "nguon": "VnEconomy 2026-11-09 (tin RSS)",
+   "loi": "2026-11-16: thiếu — giữ số cũ"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -78,7 +93,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -111,7 +126,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng so với cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng 13,1% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "gdp_vn": {
@@ -135,7 +150,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Khối ngoại bán ròng hơn 500 tỷ đồng trong tháng 11. — tin: \"Khối ngoại bán ròng hơn 500 tỷ đồng, tâm điểm nhóm cổ phiếu ngân hàng - Thời báo Tài chính Việt Nam\"",
    "nguon": "Thời báo Tài chính Việt Nam 2026-11-02 (tin RSS)",
-   "loi": "2026-11-10: thiếu — giữ số cũ"
+   "loi": "2026-11-16: thiếu — giữ số cũ"
   }
  }
 }
