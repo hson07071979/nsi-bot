@@ -2962,5 +2962,18 @@
   "top": false,
   "chan": null,
   "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "NAF",
+  "quy": "Q3/26",
+  "ngay": "2026-11-18",
+  "gia0": 48050.0,
+  "diem": 27,
+  "rel": 0.934,
+  "np4": 41.3,
+  "roe": 25.1,
+  "top": false,
+  "chan": "CFO < 0",
+  "su_kien": "BCTC mới"
  }
 ]

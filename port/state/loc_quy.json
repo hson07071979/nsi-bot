@@ -119,7 +119,8 @@
   "KHG": "Q3/26",
   "FTS": "Q3/26",
   "HVN": "Q3/26",
-  "SZC": "Q3/26"
+  "SZC": "Q3/26",
+  "NAF": "Q3/26"
  },
  "top": [
   "MSN",
@@ -129,11 +130,14 @@
   "BSR",
   "DCM",
   "DGW",
+  "VGC",
   "POW",
-  "PC1",
-  "HPG"
+  "PC1"
  ],
  "mua": "Q3/26",
  "khoi_tao": "2026-10-22",
- "lan_cuoi": null
+ "lan_cuoi": {
+  "tieu_de": "Lọc quý Q3/26: 1 mã mới lọt top 10",
+  "noi_dung": "#8 VGC — 40/40 · P/E bằng 0.589× mức thường thấy · LN 4 quý 29.5% · ROE 20.6% · đã có luận điểm\nRời top: HPG\n114/120 mã TOP110 đã có số Q3/26. Mở /port → Lọc quý. Mã lọt lọc chưa vào port — cần pitch + debate lúc review."
+ }
 }
