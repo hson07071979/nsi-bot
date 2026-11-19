@@ -10,7 +10,8 @@
   "roe": 16.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 1.92
  },
  {
   "ma": "ANV",
@@ -23,7 +24,8 @@
   "roe": 23.6,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.58
  },
  {
   "ma": "BAF",
@@ -36,7 +38,8 @@
   "roe": 2.2,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 8.01
  },
  {
   "ma": "BCM",
@@ -49,7 +52,8 @@
   "roe": 8.9,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -7.42
  },
  {
   "ma": "BID",
@@ -62,7 +66,8 @@
   "roe": 17.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.82
  },
  {
   "ma": "BSR",
@@ -75,7 +80,8 @@
   "roe": 30.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -16.14
  },
  {
   "ma": "BVH",
@@ -88,7 +94,8 @@
   "roe": 13.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -12.56
  },
  {
   "ma": "CDC",
@@ -101,7 +108,8 @@
   "roe": 3.7,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.28
  },
  {
   "ma": "CEO",
@@ -114,7 +122,8 @@
   "roe": 3.1,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 6.92
  },
  {
   "ma": "CII",
@@ -127,7 +136,8 @@
   "roe": 1.2,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.49
  },
  {
   "ma": "CTD",
@@ -140,7 +150,8 @@
   "roe": 8.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 15.5
  },
  {
   "ma": "CTG",
@@ -153,7 +164,8 @@
   "roe": 21.8,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 2.33
  },
  {
   "ma": "CTS",
@@ -166,7 +178,8 @@
   "roe": 13.2,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 10.46
  },
  {
   "ma": "DBC",
@@ -179,7 +192,8 @@
   "roe": 14.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 8.75
  },
  {
   "ma": "DCL",
@@ -192,7 +206,8 @@
   "roe": -0.2,
   "top": false,
   "chan": "ICR 0.64 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -19.8
  },
  {
   "ma": "DCM",
@@ -205,7 +220,8 @@
   "roe": 23.6,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -10.87
  },
  {
   "ma": "DGW",
@@ -218,7 +234,8 @@
   "roe": 23.8,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -8.79
  },
  {
   "ma": "DIG",
@@ -231,7 +248,8 @@
   "roe": 8.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.69
  },
  {
   "ma": "DPM",
@@ -244,7 +262,8 @@
   "roe": 15.6,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -11.53
  },
  {
   "ma": "DPR",
@@ -257,7 +276,8 @@
   "roe": 13.6,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -6.86
  },
  {
   "ma": "DXG",
@@ -270,7 +290,8 @@
   "roe": 1.4,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 9.12
  },
  {
   "ma": "DXS",
@@ -283,7 +304,8 @@
   "roe": 3.6,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -7.29
  },
  {
   "ma": "EIB",
@@ -296,7 +318,8 @@
   "roe": 1.9,
   "top": false,
   "chan": "NPL 3.08% > 3%",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -2.87
  },
  {
   "ma": "EVF",
@@ -309,7 +332,8 @@
   "roe": 9.6,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.14
  },
  {
   "ma": "FPT",
@@ -322,7 +346,8 @@
   "roe": 26.5,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -17.04
  },
  {
   "ma": "FRT",
@@ -335,7 +360,8 @@
   "roe": 27.5,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 2.76
  },
  {
   "ma": "GAS",
@@ -348,7 +374,8 @@
   "roe": 18.9,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -7.54
  },
  {
   "ma": "GEE",
@@ -361,7 +388,8 @@
   "roe": 45.7,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -12.21
  },
  {
   "ma": "GEX",
@@ -374,7 +402,8 @@
   "roe": 7.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -10.78
  },
  {
   "ma": "GMD",
@@ -387,7 +416,8 @@
   "roe": 19.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -7.21
  },
  {
   "ma": "GVR",
@@ -400,7 +430,8 @@
   "roe": 12.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -9.25
  },
  {
   "ma": "HAG",
@@ -413,7 +444,8 @@
   "roe": 23.5,
   "top": false,
   "chan": "ICR 1.01 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -4.3
  },
  {
   "ma": "HAH",
@@ -426,7 +458,8 @@
   "roe": 27.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.21
  },
  {
   "ma": "HCM",
@@ -439,7 +472,8 @@
   "roe": 9.8,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.55
  },
  {
   "ma": "HDB",
@@ -452,7 +486,8 @@
   "roe": 23.9,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.27
  },
  {
   "ma": "HDC",
@@ -465,7 +500,8 @@
   "roe": 23.0,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 11.81
  },
  {
   "ma": "HHP",
@@ -478,7 +514,8 @@
   "roe": 5.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -27.12
  },
  {
   "ma": "HHV",
@@ -491,7 +528,8 @@
   "roe": 5.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.61
  },
  {
   "ma": "HPG",
@@ -504,7 +542,8 @@
   "roe": 17.4,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.28
  },
  {
   "ma": "HSG",
@@ -517,7 +556,8 @@
   "roe": 5.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -1.51
  },
  {
   "ma": "HUT",
@@ -530,7 +570,8 @@
   "roe": 5.1,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.37
  },
  {
   "ma": "IDC",
@@ -543,7 +584,8 @@
   "roe": 32.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.45
  },
  {
   "ma": "KBC",
@@ -556,7 +598,8 @@
   "roe": 4.6,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 1.7
  },
  {
   "ma": "KDC",
@@ -569,7 +612,8 @@
   "roe": 8.5,
   "top": false,
   "chan": "ICR 0.31 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 2.16
  },
  {
   "ma": "KDH",
@@ -582,7 +626,8 @@
   "roe": 9.5,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 10.5
  },
  {
   "ma": "LPB",
@@ -595,7 +640,8 @@
   "roe": 24.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -8.62
  },
  {
   "ma": "MBB",
@@ -608,7 +654,8 @@
   "roe": 20.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -2.08
  },
  {
   "ma": "MBS",
@@ -621,7 +668,8 @@
   "roe": 14.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.53
  },
  {
   "ma": "MCH",
@@ -634,7 +682,8 @@
   "roe": 40.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -2.23
  },
  {
   "ma": "MSB",
@@ -647,7 +696,8 @@
   "roe": 13.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 11.98
  },
  {
   "ma": "MSN",
@@ -660,7 +710,8 @@
   "roe": 19.4,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -1.16
  },
  {
   "ma": "MWG",
@@ -673,7 +724,8 @@
   "roe": 29.2,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.23
  },
  {
   "ma": "NAB",
@@ -686,7 +738,8 @@
   "roe": 19.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 9.73
  },
  {
   "ma": "NKG",
@@ -699,7 +752,8 @@
   "roe": 2.2,
   "top": false,
   "chan": "ICR 1.19 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 6.81
  },
  {
   "ma": "NLG",
@@ -712,7 +766,8 @@
   "roe": 5.2,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 4.43
  },
  {
   "ma": "NT2",
@@ -725,7 +780,8 @@
   "roe": 25.9,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 6.49
  },
  {
   "ma": "NVB",
@@ -738,7 +794,8 @@
   "roe": 2.2,
   "top": false,
   "chan": "NPL 6.43% > 3%",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 13.33
  },
  {
   "ma": "NVL",
@@ -751,7 +808,8 @@
   "roe": 9.5,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.31
  },
  {
   "ma": "OCB",
@@ -764,7 +822,8 @@
   "roe": 13.0,
   "top": false,
   "chan": "NPL 3.49% > 3%",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 6.22
  },
  {
   "ma": "ORS",
@@ -777,7 +836,8 @@
   "roe": 5.8,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -8.49
  },
  {
   "ma": "PC1",
@@ -790,7 +850,8 @@
   "roe": 17.9,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 1.4
  },
  {
   "ma": "PDR",
@@ -803,7 +864,8 @@
   "roe": 5.0,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -2.28
  },
  {
   "ma": "PET",
@@ -816,7 +878,8 @@
   "roe": 13.1,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.36
  },
  {
   "ma": "PLX",
@@ -829,7 +892,8 @@
   "roe": 12.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -10.04
  },
  {
   "ma": "PNJ",
@@ -842,7 +906,8 @@
   "roe": 18.4,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -22.69
  },
  {
   "ma": "POW",
@@ -855,7 +920,8 @@
   "roe": 16.2,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 12.51
  },
  {
   "ma": "PVD",
@@ -868,7 +934,8 @@
   "roe": 6.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -13.72
  },
  {
   "ma": "PVP",
@@ -881,7 +948,8 @@
   "roe": 16.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -20.05
  },
  {
   "ma": "PVS",
@@ -894,7 +962,8 @@
   "roe": 14.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -14.71
  },
  {
   "ma": "PVT",
@@ -907,7 +976,8 @@
   "roe": 16.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -18.32
  },
  {
   "ma": "REE",
@@ -920,7 +990,8 @@
   "roe": 12.6,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 7.15
  },
  {
   "ma": "SAB",
@@ -933,7 +1004,8 @@
   "roe": 22.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 2.64
  },
  {
   "ma": "SBT",
@@ -946,7 +1018,8 @@
   "roe": 7.4,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.71
  },
  {
   "ma": "SHB",
@@ -959,7 +1032,8 @@
   "roe": 17.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.83
  },
  {
   "ma": "SHS",
@@ -972,7 +1046,8 @@
   "roe": 8.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 6.63
  },
  {
   "ma": "SJS",
@@ -985,7 +1060,8 @@
   "roe": 17.3,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 2.48
  },
  {
   "ma": "SSB",
@@ -998,7 +1074,8 @@
   "roe": 7.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -3.59
  },
  {
   "ma": "SSI",
@@ -1011,7 +1088,8 @@
   "roe": 13.4,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 1.1
  },
  {
   "ma": "STB",
@@ -1024,7 +1102,8 @@
   "roe": 5.0,
   "top": false,
   "chan": "NPL 7.54% > 3%",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 12.17
  },
  {
   "ma": "TCB",
@@ -1037,7 +1116,8 @@
   "roe": 14.8,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.71
  },
  {
   "ma": "TCH",
@@ -1050,7 +1130,8 @@
   "roe": 2.6,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 15.06
  },
  {
   "ma": "TCX",
@@ -1063,7 +1144,8 @@
   "roe": 13.7,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -3.65
  },
  {
   "ma": "TPB",
@@ -1076,7 +1158,8 @@
   "roe": 16.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.93
  },
  {
   "ma": "VBB",
@@ -1089,7 +1172,8 @@
   "roe": 13.1,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -2.91
  },
  {
   "ma": "VC3",
@@ -1102,7 +1186,8 @@
   "roe": 4.7,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 5.11
  },
  {
   "ma": "VCB",
@@ -1115,7 +1200,8 @@
   "roe": 17.9,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.98
  },
  {
   "ma": "VCG",
@@ -1128,7 +1214,8 @@
   "roe": 35.6,
   "top": true,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -0.5
  },
  {
   "ma": "VCI",
@@ -1141,7 +1228,8 @@
   "roe": 8.9,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 1.0
  },
  {
   "ma": "VGC",
@@ -1154,7 +1242,8 @@
   "roe": 16.2,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -10.18
  },
  {
   "ma": "VHC",
@@ -1167,7 +1256,8 @@
   "roe": 15.0,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 3.6
  },
  {
   "ma": "VHM",
@@ -1180,7 +1270,8 @@
   "roe": 32.6,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -1.66
  },
  {
   "ma": "VIB",
@@ -1193,7 +1284,8 @@
   "roe": 15.7,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 0.12
  },
  {
   "ma": "VIC",
@@ -1206,7 +1298,8 @@
   "roe": 13.9,
   "top": false,
   "chan": "ICR 0.72 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 7.38
  },
  {
   "ma": "VIX",
@@ -1219,7 +1312,8 @@
   "roe": 16.5,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 5.45
  },
  {
   "ma": "VJC",
@@ -1232,7 +1326,8 @@
   "roe": 8.6,
   "top": false,
   "chan": "ICR 0.98 < 1.5",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 11.17
  },
  {
   "ma": "VND",
@@ -1245,7 +1340,8 @@
   "roe": 12.8,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 7.23
  },
  {
   "ma": "VNM",
@@ -1258,7 +1354,8 @@
   "roe": 33.9,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -4.22
  },
  {
   "ma": "VPB",
@@ -1271,7 +1368,8 @@
   "roe": 16.6,
   "top": false,
   "chan": "NPL 3.28% > 3%",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -9.07
  },
  {
   "ma": "VPI",
@@ -1284,7 +1382,8 @@
   "roe": 7.6,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 22.63
  },
  {
   "ma": "VPL",
@@ -1297,7 +1396,8 @@
   "roe": 7.8,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 15.17
  },
  {
   "ma": "VRE",
@@ -1310,7 +1410,8 @@
   "roe": 15.0,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -3.21
  },
  {
   "ma": "VSC",
@@ -1323,7 +1424,8 @@
   "roe": 6.4,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -5.82
  },
  {
   "ma": "VTP",
@@ -1336,7 +1438,8 @@
   "roe": 18.3,
   "top": false,
   "chan": null,
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": -9.2
  },
  {
   "ma": "VTZ",
@@ -1349,7 +1452,8 @@
   "roe": 7.7,
   "top": false,
   "chan": "CFO < 0",
-  "su_kien": "khởi tạo"
+  "su_kien": "khởi tạo",
+  "kq20": 4.2
  },
  {
   "ma": "TNG",
