@@ -1466,7 +1466,8 @@
   "roe": 22.1,
   "top": false,
   "chan": null,
-  "su_kien": "BCTC mới"
+  "su_kien": "BCTC mới",
+  "kq20": -5.56
  },
  {
   "ma": "VAB",
@@ -1479,7 +1480,8 @@
   "roe": 13.7,
   "top": false,
   "chan": null,
-  "su_kien": "BCTC mới"
+  "su_kien": "BCTC mới",
+  "kq20": 4.01
  },
  {
   "ma": "PAN",
@@ -3078,6 +3080,19 @@
   "roe": 25.1,
   "top": false,
   "chan": "CFO < 0",
+  "su_kien": "BCTC mới"
+ },
+ {
+  "ma": "OPC",
+  "quy": "Q3/26",
+  "ngay": "2026-11-20",
+  "gia0": 19000.0,
+  "diem": 17,
+  "rel": 0.902,
+  "np4": 6.2,
+  "roe": 12.6,
+  "top": false,
+  "chan": null,
   "su_kien": "BCTC mới"
  }
 ]
