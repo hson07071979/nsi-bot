@@ -202,6 +202,17 @@ class TestPheu(_Kho):
         self.assertEqual([x['ky'] for x in so], ['2026Q4', '2027Q1'])
         self.assertEqual(so[0]['top20'], a['top20'], 'kỳ cũ không bị viết lại')
         self.assertEqual(c['ky_chot'], '2027Q1')
+        # đổi phiên bản logic giữa quý → chốt lại, nối thêm, lần cũ còn nguyên
+        cu = dict(self.P.TRONG_SO)
+        self.P.TRONG_SO['phien_ban'] = 'thu-nghiem'
+        try:
+            self.P.chay(ro, CT, DG, TT, {}, {}, date(2027, 1, 6), {}, {})
+        finally:
+            self.P.TRONG_SO.clear(); self.P.TRONG_SO.update(cu)
+        so = json.loads((Path(self.tmp.name) / 'pheu_so.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(so), 3)
+        self.assertIn('chốt lại giữa quý', so[-1]['ly_do_chot'])
+        self.assertEqual(so[1]['ky'], '2027Q1')
 
 
 class TestTamSoatTrangThai(_Kho):

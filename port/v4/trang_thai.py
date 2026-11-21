@@ -55,7 +55,7 @@ def doi_chieu_trang(ma: str, fu: dict | None) -> dict:
     if q and _ky_so(q[-1]) > _ky_so(ky_kho):
         return dict(trang_thai='STALE', chi_tiet=[f'trang đã có {q[-1]}, kho mới tới {ky_kho}'])
     if not q:
-        return dict(trang_thai='PARTIAL', chi_tiet=['trang không có bảng 12 quý để đối chiếu chéo'])
+        return dict(trang_thai='PARTIAL', doi_chieu=0, chi_tiet=['trang không có bảng 12 quý để đối chiếu chéo'])
     # mã dòng chuẩn Vietcap trước (isa22 = LNST cổ đông công ty mẹ — đúng dòng bảng 12 quý của trang dùng), tên dòng sau
     co22 = any('isa22' in (h or {}) for h in w['q']['kq'].values())
     f_np = 'isa22' if co22 else _truong_kq(td, ('cổ đông của công ty mẹ', 'chủ sở hữu', 'lợi nhuận sau thuế'))
@@ -76,8 +76,8 @@ def doi_chieu_trang(ma: str, fu: dict | None) -> dict:
     if lech:
         return dict(trang_thai='CONFLICT', chi_tiet=lech)
     if not so:
-        return dict(trang_thai='PARTIAL', chi_tiet=['không ghép được dòng LNST để đối chiếu chéo'])
-    return dict(trang_thai='PARTIAL', chi_tiet=[f'khớp bảng của trang {so}/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)'])
+        return dict(trang_thai='PARTIAL', doi_chieu=0, chi_tiet=['không ghép được dòng LNST để đối chiếu chéo'])
+    return dict(trang_thai='PARTIAL', doi_chieu=so, chi_tiet=[f'khớp bảng của trang {so}/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)'])
 
 
 def tinh(ro: dict, luan: dict[str, dict], so_gl: dict, intel_rows: list[dict], danh_sach: dict, danh_muc: dict | None,
@@ -142,7 +142,7 @@ def tinh(ro: dict, luan: dict[str, dict], so_gl: dict, intel_rows: list[dict], d
             vi = dict(trang_thai='CLOSED', ngay_dong=dong[ma].get('dong'), ly_do=dong[ma].get('ly_do'))
         else:
             vi = dict(trang_thai='NO_POSITION')
-        out[ma] = dict(nghien_cuu=nc, bang_chung=bc['trang_thai'], bang_chung_chi_tiet=bc['chi_tiet'], dau_tu=dt, vi_the=vi,
+        out[ma] = dict(nghien_cuu=nc, bang_chung=bc['trang_thai'], bang_chung_chi_tiet=bc['chi_tiet'], doi_chieu=bc.get('doi_chieu'), dau_tu=dt, vi_the=vi,
                        trong_ro=ma in ro_set, luan_diem_cu=t.get('trang_thai'), tam_soat=kl,
                        v3=dict(watchlist=bool(r), ready=bool(r and r.get('ready')), giai_ngan=ma in gn))
         # --- mâu thuẫn giữa các sổ

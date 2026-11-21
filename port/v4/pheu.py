@@ -26,11 +26,13 @@ from datetime import date
 
 from . import luu as IO
 
-TRONG_SO = dict(phien_ban='v0-gia-thuyet-2026-11-22', catalyst=30, bang_chung=25, dinh_gia=20, chat_luong=15, thoi_diem=10)
+TRONG_SO = dict(phien_ban='v0.1-gia-thuyet-2026-11-22', catalyst=30, bang_chung=25, dinh_gia=20, chat_luong=15, thoi_diem=10)
 SO_TOI_DA = dict(top20=20, pitch8=8, tam_soat5=5)
 DIEM_SAN_TOP20 = 50.0          # dưới mức này không vào Top 20 dù còn chỗ (không ép đủ)
 TOI_DA_MOT_NHOM = dict(pitch8=3, tam_soat5=2)    # đa dạng hoá nguồn lực nghiên cứu
 BC_DIEM = dict(VERIFIED=1.0, PARTIAL=0.6, STALE=0.25, CONFLICT=0.0, MISSING=0.0)
+BC_DIEM_CHUA_DOI_CHIEU = 0.35
+PCT_DINH_GIA_TIN_CAY_THAP = 0.7     # định giá máy tin cậy thấp (BĐS/lỗ): vào Pitch nếu thuộc 30% hấp dẫn nhất nhóm
 
 
 def _pct(vals: dict[str, float | None], cao_tot: bool = True) -> dict[str, float]:
@@ -96,6 +98,7 @@ def cham(ro: list[str], CT: dict[str, dict], DG: dict[str, dict], TT: dict[str, 
     for m in ro:
         nhom.setdefault((CT.get(m) or {}).get('nhom') or '?', []).append(m)
     p: dict[str, dict[str, float]] = {m: {} for m in ro}
+    pct_dg: dict[str, float] = {}
     for ng, ds in nhom.items():
         tai_chinh = ng in ('ngan_hang', 'chung_khoan', 'bao_hiem')
         # A. catalyst / thay đổi kinh tế đã xảy ra
@@ -130,7 +133,10 @@ def cham(ro: list[str], CT: dict[str, dict], DG: dict[str, dict], TT: dict[str, 
             kc = _kiem_chung((KC or {}).get(m))
             co_the = 1.0 if isinstance(t.get('the_catalyst'), dict) and t['the_catalyst'].get('catalyst') else 0.0
             bc = BC_DIEM.get((TT.get(m) or {}).get('bang_chung'), 0.0)
+            if (TT.get(m) or {}).get('bang_chung') == 'PARTIAL' and (TT.get(m) or {}).get('doi_chieu') == 0:
+                bc = BC_DIEM_CHUA_DOI_CHIEU         # số API chưa đối chiếu chéo được với nguồn thứ hai
             tc = 0.7 if (DG[m].get('tin_cay') == 'thap') else 1.0
+            pct_dg[m] = c1[m]
             p[m] = dict(
                 catalyst=(a1[m] + a2[m] + a3[m] + a4[m]) / 4,
                 bang_chung=0.6 * bc + 0.25 * co_the + 0.15 * (kc if kc is not None else 0.5),
@@ -143,7 +149,7 @@ def cham(ro: list[str], CT: dict[str, dict], DG: dict[str, dict], TT: dict[str, 
         diem = sum(TRONG_SO[k] * tp[k] for k in ('catalyst', 'bang_chung', 'dinh_gia', 'chat_luong', 'thoi_diem'))
         cg = cong_cung(m, CT.get(m) or {}, DG.get(m) or {}, TT.get(m) or {})
         out[m] = dict(diem=round(diem, 2), thanh_phan={k: round(TRONG_SO[k] * v, 2) for k, v in tp.items()}, cong=cg,
-                      nhom=(CT.get(m) or {}).get('nhom'))
+                      nhom=(CT.get(m) or {}).get('nhom'), pct_dinh_gia_nhom=round(pct_dg.get(m, 0.5), 3))
     return out
 
 
@@ -172,7 +178,13 @@ def chon(D: dict[str, dict], DG: dict[str, dict], ghi_de: dict | None = None) ->
     def rr(m):
         return DG[m].get('ty_le_len_xuong')
 
-    pitch8 = _loc(top20, SO_TOI_DA['pitch8'], TOI_DA_MOT_NHOM['pitch8'], lambda m: base_up(m) > 0)
+    def qua_dinh_gia(m):
+        if base_up(m) > 0:
+            return True
+        # định giá máy tin cậy thấp (BĐS cần RNAV, DN lỗ…) lệch âm cả nhóm → so trong nhóm thay vì so với 0
+        return DG[m].get('tin_cay') == 'thap' and D[m].get('pct_dinh_gia_nhom', 0) >= PCT_DINH_GIA_TIN_CAY_THAP
+
+    pitch8 = _loc(top20, SO_TOI_DA['pitch8'], TOI_DA_MOT_NHOM['pitch8'], qua_dinh_gia)
     ts = sorted(pitch8, key=lambda m: (-(rr(m) or 0), -D[m]['diem']))
     tam_soat5 = _loc(ts, SO_TOI_DA['tam_soat5'], TOI_DA_MOT_NHOM['tam_soat5'], lambda m: base_up(m) > 0.10 and (rr(m) or 0) >= 1.0)
     for tang, ds in ((ghi_de.get('them') or {}).items()):
@@ -184,7 +196,7 @@ def chon(D: dict[str, dict], DG: dict[str, dict], ghi_de: dict | None = None) ->
     ly_do_loai = {}
     for m in top20:
         if m not in pitch8:
-            ly_do_loai[m] = ('định giá base ≤ 0' if base_up(m) <= 0 else 'đã đủ chỗ / giới hạn nhóm ngành') + ' — dừng ở Top 20'
+            ly_do_loai[m] = ('định giá base ≤ 0' if not qua_dinh_gia(m) else 'đã đủ chỗ / giới hạn nhóm ngành') + ' — dừng ở Top 20'
     for m in pitch8:
         if m not in tam_soat5:
             ly_do_loai[m] = ('base ≤ +10%' if base_up(m) <= 0.10 else ('tỷ lệ lên/xuống < 1' if (rr(m) or 0) < 1 else 'đã đủ chỗ / giới hạn nhóm')) + ' — dừng ở Pitch 8'
@@ -216,12 +228,16 @@ def chay(ro: list[str], CT, DG, TT, LUAN, lk, hom_nay: date, gia: dict[str, floa
     sel_nay = chon(D, DG, ghi_de)
     so = IO.rj(IO.STATE / 'pheu_so.json', []) or []
     ky = _ky(hom_nay)
-    chot = next((x for x in reversed(so) if x.get('ky') == ky), None)
+    # chốt một lần mỗi quý CHO MỖI phiên bản logic phễu: đổi logic (sửa lỗi) giữa quý → chốt lại, ghi lý do, không xoá lần cũ
+    chot = next((x for x in reversed(so) if x.get('ky') == ky and (x.get('trong_so') or {}).get('phien_ban') == TRONG_SO['phien_ban']), None)
+    truoc = next((x for x in reversed(so) if x.get('ky') == ky), None)
     if chot is None:
         chot = dict(ky=ky, ngay=hom_nay.isoformat(), trong_so=TRONG_SO, top20=sel_nay['top20'], pitch8=sel_nay['pitch8'],
                     tam_soat5=sel_nay['tam_soat5'], ly_do_dung=sel_nay['ly_do_dung'], ghi_de=ghi_de,
                     diem={m: D[m] for m in set(sel_nay['top20'])}, gia_luc_chot={m: gia.get(m) for m in sel_nay['top20']},
-                    phien_ban_du_lieu=phien_ban_du_lieu)
+                    phien_ban_du_lieu=phien_ban_du_lieu,
+                    ly_do_chot=('chốt lại giữa quý: đổi phiên bản logic phễu ' + str((truoc.get('trong_so') or {}).get('phien_ban'))
+                                + ' → ' + TRONG_SO['phien_ban'] + ' (lần chốt cũ giữ nguyên trong sổ)') if truoc else 'chốt đầu quý')
         chot['id'] = hashlib.sha1(json.dumps({k: chot[k] for k in ('ky', 'top20', 'pitch8', 'tam_soat5')}, sort_keys=True).encode()).hexdigest()[:10]
         so.append(chot)
         IO.wj(IO.STATE / 'pheu_so.json', so)
