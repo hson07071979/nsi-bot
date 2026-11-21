@@ -365,6 +365,15 @@ jobs:
       - name: Đóng gói bản đăng
         run: python publish.py
 
+      # NSI V4 (22/11/2026): DATA đầy đủ cho trang quản trị lên KV `site/data` (Worker nsi-quantri chèn lại).
+      # Khi bật tách (file CONG_KHAI_TACH) mà không đẩy được KV → dừng, KHÔNG đăng bản khách (trang quản trị sẽ thiếu số).
+      - name: Đẩy DATA quản trị lên KV
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python kv_site.py
+
       - name: Lưu bản dựng để tải về
         uses: actions/upload-artifact@v4
         with:

@@ -197,7 +197,7 @@ function danhMuc() {
     // mua lan nua -> bo phi ra truoc (truoc day lai/lo bi tru phi mua hai lan).
     const von = p.entry_px / 1000 / (1 + PHI_MUA);
     const kKH = heSoKH();     // trang khách: quy về tài khoản mẫu 1 tỷ đầu 2023 (=1 ở trang quản trị)
-    const shK = p.shares ? (kKH === 1 ? p.shares : Math.max(100, Math.round(p.shares * kKH / 100) * 100)) : null;
+    const shK = p.shares ? (!laKhach() ? p.shares : Math.max(100, Math.round(p.shares * kKH / 100) * 100)) : null;
     them({
       sym: p.sym, name: tenCua(p.sym), sector: p.sector || nganhCua(p.sym),
       entry: p.entry, entry_px: p.entry_raw ? p.entry_raw / 1000 : von, last: px, sh: shK,
@@ -269,7 +269,7 @@ function taiKhoan() {
   const M = (D.prod || {}).metrics || {};
   const nav = M.final_nav ? M.final_nav * heSoKH() : null;
   const cp = danhMuc().filter(x => x.bomay && x.tien).reduce((a, x) => a + x.tien, 0);
-  return { nav, nav0: 1e9, cp, tien: nav ? Math.max(0, nav - cp) : null, tu: heSoKH() === 1 ? '02/01/2019' : '01/2023' };
+  return { nav, nav0: 1e9, cp, tien: nav ? Math.max(0, nav - cp) : null, tu: !laKhach() ? '02/01/2019' : '01/2023' };
 }
 
 function lichSuThat() {

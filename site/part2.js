@@ -224,6 +224,9 @@ function archBanner(keys){
    Trang QUẢN TRỊ (laQuanTri) giữ nguyên số thật (hệ số 1). Mốc: CONG_KHAI_TU (site/p9.js). */
 function heSoKH() {
   if (typeof laQuanTri === 'function' && laQuanTri()) return 1;
+  // 22/11/2026 (NSI V4): bản DATA công khai (cờ kh_goc) đã quy về tài khoản mẫu NGAY TRÊN MÁY CHỦ (cong_khai_data.py)
+  // → không nhân thêm lần nữa. Còn câu hỏi "đang ở trang khách không" thì dùng laKhach(), đừng so heSoKH() === 1.
+  if (D.kh_goc) return 1;
   if (heSoKH._k != null) return heSoKH._k;
   const tu = (typeof CONG_KHAI_TU !== 'undefined') ? CONG_KHAI_TU : '2023-01-01';
   const cur = ((D.prod || {}).curve) || [];
@@ -231,6 +234,8 @@ function heSoKH() {
   for (const c of cur) { if (c[0] < tu) v = c[1]; else break; }
   return (heSoKH._k = (v && v > 0) ? 1 / v : 1);
 }
+/* trang KHÁCH (không phải quản trị) — số tiền/số cổ hiển thị theo tài khoản mẫu 1 tỷ đầu 2023 */
+function laKhach() { return !(typeof laQuanTri === 'function' && laQuanTri()); }
 function navHienTai() { const n = (D.book && D.book.nav) || ((D.prod || {}).metrics || {}).final_nav || null; return n ? n * heSoKH() : null; }
 function tienTheoNav(pct) {
   const n = navHienTai();

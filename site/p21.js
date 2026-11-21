@@ -159,7 +159,7 @@ function dongNhoi() {
   });
   const co = new Set(out.map(x => x.vt.sym)), B = D.book || {};
   (N.he_thong || []).forEach(v => { if (!co.has(v.sym)) out.push({ nguon: 'he', nav: B.nav && B.nav * heSoKH(), cash: B.cash != null ? B.cash * heSoKH() : null,
-    vt: Object.assign({}, v, { sh: heSoKH() === 1 ? v.sh : Math.max(100, Math.round((v.sh || 0) * heSoKH() / 100) * 100) }) }); });
+    vt: Object.assign({}, v, { sh: !laKhach() ? v.sh : Math.max(100, Math.round((v.sh || 0) * heSoKH() / 100) * 100) }) }); });
   return out;
 }
 function denNhoi() {

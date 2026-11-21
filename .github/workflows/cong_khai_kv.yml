@@ -1,0 +1,48 @@
+name: NSI V4 — nạp DATA quản trị lên KV
+# Chạy MỘT LẦN trước khi tách repo public (22/11/2026): copy khối DATA đầy đủ đang nằm trong index.html của repo
+# public sang KV `site/data`, để Worker nsi-quantri chèn vào trang quản trị. Từ khi daily.yml có bước "Đẩy DATA quản
+# trị lên KV" thì mỗi bản dựng tự làm việc này — workflow này chỉ để mồi lần đầu / chữa cháy.
+# Không ghi gì vào repo public. Từ chối chạy nếu index.html public đã là bản tách (cờ kh_goc).
+on:
+  push:
+    branches: [main]
+    paths: ['NSI_RESEARCH_V4/kv_seed/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Lấy index.html đang chạy ở repo public
+        env:
+          TOKEN: ${{ secrets.PAGES_TOKEN }}
+          CHU:   ${{ vars.PAGES_OWNER }}
+          REPO:  ${{ vars.PAGES_REPO }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${CHU}/${REPO}.git" public
+      - name: Tách khối DATA đầy đủ
+        run: |
+          mkdir -p out
+          python - <<'PY'
+          import json, re, sys
+          import cong_khai_data as CK
+          s = open('public/index.html', encoding='utf-8').read()
+          D = json.loads(re.search(r'<script id="DATA"[^>]*>(.*?)</script>', s, re.S).group(1))
+          if D.get('kh_goc'):
+              sys.exit('index.html public ĐÃ là bản tách — không có DATA đầy đủ để nạp; chạy daily.yml thay vì workflow này')
+          open('out/data_full.json', 'w', encoding='utf-8').write(CK.dumps(D))
+          print('DATA đầy đủ asof', D.get('asof'), len(s) // 1024, 'KB')
+          PY
+      - name: Ghi KV site/data
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          KV_BAT_BUOC: '1'
+        run: python kv_site.py out/data_full.json

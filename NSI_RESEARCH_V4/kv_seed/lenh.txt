@@ -1,0 +1,3 @@
+# Đổi dòng dưới (bất kỳ nội dung) rồi push lên main → workflow "NSI V4 — nạp DATA quản trị lên KV" chạy:
+# lấy DATA ĐẦY ĐỦ từ index.html đang ở repo public (khi repo public CHƯA tách) và ghi KV site/data.
+lan=1 2026-11-22

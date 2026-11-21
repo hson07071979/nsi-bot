@@ -147,6 +147,8 @@ def main():
     for f in ('__init__.py', 'vietstock.py', 'hnx.py'):
         shutil.copy(f'sources/{f}', f'{OUT}/sources/{f}')
 
+    tach_cong_khai()
+
     cho = sum(1 for v in syms.values() if v['state'] == 'cho')
     fa  = sum(1 for v in syms.values() if v['state'] == 'fa')
     lo  = sum(1 for v in syms.values() if v['state'] == 'loai')
@@ -154,6 +156,37 @@ def main():
     print(f'out/index.html      {os.path.getsize(f"{OUT}/index.html")/1e6:.2f} MB')
     print(f'out/thresholds.json {sz/1024:.0f} KB · {len(syms)} mã · {cho} mã chờ điểm mua · {fa} mã chưa đạt cơ bản'
           + (f' · {lo} mã anh loại thủ công' if lo else ''))
+
+
+# ---- NSI V4 (22/11/2026, anh Sơn chọn phương án (a)): TÁCH DATA trang khách / trang quản trị -----------------------
+# out/data_full.json = DATA ĐẦY ĐỦ (sạch NaN) → kv_site.py đẩy lên KV `site/data` cho Worker nsi-quantri chèn vào trang
+# quản trị. Khi có file cờ CONG_KHAI_TACH ở gốc repo: out/index.html (lên repo PUBLIC) chỉ còn DATA công khai
+# (cong_khai_data.tach: cắt trước 2023, quy về tài khoản mẫu, bỏ khối quản trị). Gỡ file cờ = quay về như cũ.
+CO_TACH = 'CONG_KHAI_TACH'
+
+
+def tach_cong_khai():
+    import re
+    import cong_khai_data as CK
+    rx = re.compile(r'(<script id="DATA"[^>]*>)(.*?)(</script>)', re.S)
+    s = open(f'{OUT}/index.html', encoding='utf-8').read()
+    m = rx.search(s)
+    if not m:
+        sys.exit('HONG: khong thay khoi DATA trong out/index.html')
+    D = json.loads(m.group(2))
+    with open(f'{OUT}/data_full.json', 'w', encoding='utf-8') as fh:
+        fh.write(CK.dumps(D))
+    if not os.path.exists(CO_TACH):
+        print('Tách DATA công khai: TẮT (chưa có file cờ CONG_KHAI_TACH) — out/index.html giữ DATA đầy đủ')
+        return
+    P, info = CK.tach(D)
+    loi = CK.kiem(P)
+    if loi:
+        sys.exit('HONG: DATA cong khai con du lieu quan tri: ' + '; '.join(loi))
+    s2 = rx.sub(lambda mm: mm.group(1) + CK.dumps(P) + mm.group(3), s, count=1)
+    open(f'{OUT}/index.html', 'w', encoding='utf-8').write(s2)
+    print(f"Tách DATA công khai: BẬT — mốc {info['moc']}, hệ số {info['k']:.5f}, {info['lenh_cong_khai']}/{info['lenh_tong']} lệnh, "
+          f"bỏ {len(info['bo_khoi'])} khối quản trị · {len(s)/1e6:.2f} MB → {len(s2)/1e6:.2f} MB")
 
 
 if __name__ == '__main__':
