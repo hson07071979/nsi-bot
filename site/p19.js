@@ -77,8 +77,8 @@ function obsGateText(g) {
   else if (g.gate === 'gtgd') v = `${so(g.actual / 1e9, 1)} tỷ / cần ≥ ${so(g.threshold / 1e9, 0)} tỷ`;
   else if (g.gate === 'volat') v = `${pc(g.actual)} / cần ≥ ${pc(g.threshold)}`;
   else if (g.gate === 'base') v = `${pc(g.actual)} / cần ≤ ${pc(g.threshold)}` + (!g.ok ? ` · rộng hơn ${so(-g.gap * 100, 1)} điểm %` : '');
-  else if (g.gate === 'risk') v = g.ok ? (g.actual == null ? 'qua' : (g.actual >= 0 ? `qua · CFO 4 quý +${so(g.actual / 1e9, 0)} tỷ` : `qua · CFO âm ${so(-g.actual / 1e9, 0)} tỷ nhưng ngành được miễn`))
-    : `CFO 4 quý: ${so(g.actual / 1e9, 0)} tỷ / cần > 0 · âm ${so(-g.actual / 1e9, 0)} tỷ`;
+  else if (g.gate === 'risk') v = g.ok ? (g.actual == null ? 'qua' : (g.actual >= 0 ? `qua · CFO 5 quý +${so(g.actual / 1e9, 0)} tỷ` : `qua · CFO âm ${so(-g.actual / 1e9, 0)} tỷ nhưng ngành được miễn`))
+    : `CFO 5 quý: ${so(g.actual / 1e9, 0)} tỷ / cần > 0 · âm ${so(-g.actual / 1e9, 0)} tỷ`;
   else if (g.gate === 'score') v = `${so(g.actual, 1)} / cần ≥ ${g.threshold}`;
   return { lab, v };
 }
