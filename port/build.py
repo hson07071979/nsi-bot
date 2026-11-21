@@ -595,6 +595,16 @@ def build(now: datetime | None = None) -> dict:
         bundle['intel_loi'] = f'{e!r}'
         print('intel V3 lỗi (lượt chạy cũ vẫn tiếp tục):', repr(e))
         traceback.print_exc()
+    # 22/11/2026 — NSI Research System V4 (port/v4): rổ 120 có phiên bản, kho BCTC, chỉ tiêu ngành, định giá 3 kịch bản,
+    # trạng thái 4 chiều, phễu 120→20→8→5. CHỈ ĐỌC sổ cũ; lỗi ở đây không làm hỏng lượt chạy cũ.
+    try:
+        from v4 import chay as V4
+        bundle['v4'] = V4.chay(bundle, D, STATE, ROOT, now.date())
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        bundle['v4_loi'] = f'{e!r}'
+        print('V4 lỗi (lượt chạy cũ vẫn tiếp tục):', repr(e))
+        traceback.print_exc()
     wj(OUT / 'bundle.json', bundle)
     return bundle
 
@@ -605,6 +615,7 @@ TRANG_TAM_SOAT = Path(__file__).resolve().parent / 'trang_tam_soat.html'  # 09/1
 CHUNG_JS = Path(__file__).resolve().parent / 'chung_ho_so.js'
 TRANG_MISSION = Path(__file__).resolve().parent / 'trang_mission.html'        # 12/11/2026 V3
 TRANG_HANH_TRINH = Path(__file__).resolve().parent / 'trang_hanh_trinh.html'  # 12/11/2026 V3
+TRANG_V4 = Path(__file__).resolve().parent / 'trang_v4.html'                    # 22/11/2026 V4: /port (4 tab) — trang cũ sang /port/cu
 
 
 def du_lieu_mission(b: dict) -> dict:
@@ -637,6 +648,14 @@ def doc_trang(p: Path) -> bytes | None:
     return s.encode('utf-8')
 
 
+def _goi_v4() -> dict:
+    try:
+        from v4 import chay as V4
+        return V4.goi_trang()
+    except Exception as e:  # noqa: BLE001
+        return dict(loi=repr(e)[:300])
+
+
 def kv_put(bundle: dict) -> bool:
     """Đẩy gói dữ liệu (port/bundle) VÀ chính trang /port (port/html) lên KV.
     28/10/2026: trang nằm ở KV nên sửa trang chỉ cần sửa port/trang_port.html trong repo —
@@ -649,7 +668,10 @@ def kv_put(bundle: dict) -> bool:
     goc = f'https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/{ns}/values/'
     for khoa, du_lieu, loai in (
             ('port/bundle', json.dumps(bundle, ensure_ascii=False).encode('utf-8'), 'application/json'),
-            ('port/html', doc_trang(TRANG), 'text/html'),
+            # 22/11/2026 V4 (anh Sơn chọn "thay trang /port"): /port = trang V4 4 tab; trang cũ vẫn ở /port/cu (không mất)
+            ('port/html', doc_trang(TRANG_V4) if (TRANG_V4.exists() and bundle.get('v4')) else doc_trang(TRANG), 'text/html'),
+            ('port/page/cu', doc_trang(TRANG), 'text/html'),
+            ('port/page/v4/data', json.dumps(_goi_v4(), ensure_ascii=False).encode('utf-8'), 'application/json'),
             # 28/10/2026: trang Hồ sơ doanh nghiệp — Worker phục vụ /port/ho-so từ port/page/ho-so
             ('port/page/ho-so', doc_trang(TRANG_HO_SO), 'text/html'),
             # 09/11/2026: trang Tầm soát — Worker phục vụ /port/tam-soat từ port/page/tam-soat
