@@ -1,0 +1,2615 @@
+{
+ "ngay": "2026-11-22",
+ "nguon": {
+  "vi_the": "state/so_gia_lap.json",
+  "dau_tu": "so_intel 2026-11-20 + danh_sach_du",
+  "bang_chung": "state/v4/facts + DATA.funda trang + ho_so_v2 QA",
+  "ro": "ro_120 phiên bản 1"
+ },
+ "thong_ke": {
+  "nghien_cuu": {
+   "PITCH8": 3,
+   "THEO_DOI": 57,
+   "LOAI": 43,
+   "TAM_SOAT5": 5,
+   "NGOAI_RO": 9,
+   "TOP20": 12
+  },
+  "bang_chung": {
+   "PARTIAL": 127,
+   "VERIFIED": 2
+  },
+  "dau_tu": {
+   "NOT_READY": 106,
+   "CONDITIONAL": 23
+  },
+  "vi_the": {
+   "NO_POSITION": 118,
+   "HOLDING": 10,
+   "CLOSED": 1
+  }
+ },
+ "mau_thuan": [
+  {
+   "ma": "ACV",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "CTG",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "HHV",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "HPG",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "IDC",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "MBB",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "MWG",
+   "muc": "P2",
+   "loai": "v3_ready_chua_tam_soat",
+   "mo_ta": "V3 xếp READY + danh sách giải ngân, nhưng V4 chưa có Tầm soát CONFIRMED → đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "VBB",
+   "muc": "P1",
+   "loai": "cam_ngoai_ro",
+   "mo_ta": "sổ giả lập cầm từ 2026-11-17 nhưng mã KHÔNG thuộc rổ 120"
+  },
+  {
+   "ma": "VBB",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "VNM",
+   "muc": "P2",
+   "loai": "cam_khi_chua_ready",
+   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
+  },
+  {
+   "ma": "FPT",
+   "muc": "P2",
+   "loai": "danh_muc_pitch_cu",
+   "mo_ta": "danh_muc.json (pitch 2026-10-15) còn FPT 12.5% — sổ giả lập không cầm; danh_muc.json là văn bản lịch sử, không phải vị thế"
+  }
+ ],
+ "ma": {
+  "ABB": {
+   "nghien_cuu": "PITCH8",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "ACB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "ACV": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-29",
+    "cp": 900,
+    "von": 36955350.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "ANV": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BAF": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BCM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BID": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BSI": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BSR": {
+   "nghien_cuu": "TAM_SOAT5",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BVH": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "BVS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CDC": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CEO": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CII": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CSV": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CTD": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CTG": {
+   "nghien_cuu": "TAM_SOAT5",
+   "bang_chung": "VERIFIED",
+   "bang_chung_chi_tiet": [
+    "hồ sơ v2 QA_PASS — 32 số đối chiếu BCTC gốc có trang",
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-16",
+    "cp": 1300,
+    "von": 39839670.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CTR": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "CTS": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DBC": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DCL": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DCM": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DGW": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DHC": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DIG": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DPG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DPM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DRI": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DXG": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "DXS": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "EIB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "EVF": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "FPT": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "CLOSED",
+    "ngay_dong": "2026-11-16",
+    "ly_do": "đóng cửa 49.4 thấp hơn giá vốn 58.29 quá 15%"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "FRT": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "FTS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "GAS": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "GEE": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "GEX": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "GMD": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "GVR": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HAG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HAH": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HCM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HDB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HDC": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HDG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HHP": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HHV": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-29",
+    "cp": 4200,
+    "von": 39791598.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HPG": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-16",
+    "cp": 1900,
+    "von": 39769565.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HSG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HUT": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "HVN": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "IDC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-16",
+    "cp": 1100,
+    "von": 37345935.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "KBC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "KDC": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "KDH": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "KHG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "KOS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "LPB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MBB": {
+   "nghien_cuu": "TAM_SOAT5",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-29",
+    "cp": 2000,
+    "von": 39459100.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MBS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MCH": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MSB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MSN": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MSR": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "MWG": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "VERIFIED",
+   "bang_chung_chi_tiet": [
+    "hồ sơ v2 QA_PASS — 29 số đối chiếu BCTC gốc có trang",
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-16",
+    "cp": 1500,
+    "von": 112728840.0,
+    "ty_trong_muc_tieu": 12.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "trong_port",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": true,
+    "giai_ngan": true
+   }
+  },
+  "MZG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NAB": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NAF": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NKG": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NLG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NT2": {
+   "nghien_cuu": "TAM_SOAT5",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NVB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "NVL": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "OCB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "OIL": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "OPC": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "ORS": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PAN": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PC1": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PDR": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PET": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PHP": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PLX": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PNJ": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "POW": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PVD": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PVP": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PVS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "PVT": {
+   "nghien_cuu": "PITCH8",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "REE": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SAB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SBT": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SHB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SHS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SJS": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SSB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SSI": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "STB": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "SZC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
+    "chưa có luận điểm"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": null,
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "TCB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "TCH": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "TCX": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "TNG": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "TPB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VAB": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VBB": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-11-17",
+    "cp": 3300,
+    "von": 38833162.5,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VC3": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VCB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-16",
+    "cp": 500,
+    "von": 28492675.0,
+    "ty_trong_muc_tieu": 8.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "trong_port",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VCG": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VCI": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VCR": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VEA": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VGC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VHC": {
+   "nghien_cuu": "NGOAI_RO",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": false,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VHM": {
+   "nghien_cuu": "TAM_SOAT5",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VIB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VIC": {
+   "nghien_cuu": "TOP20",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VIX": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VJC": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VND": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VNM": {
+   "nghien_cuu": "PITCH8",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-10-29",
+    "cp": 600,
+    "von": 34671930.0,
+    "ty_trong_muc_tieu": 4.0
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "nghien_cuu",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VPB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VPI": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VPL": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VRE": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "CONDITIONAL",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "theo_doi",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": true,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VSC": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VTP": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  },
+  "VTZ": {
+   "nghien_cuu": "LOAI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "v3": {
+    "watchlist": false,
+    "ready": false,
+    "giai_ngan": false
+   }
+  }
+ }
+}

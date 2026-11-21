@@ -1,0 +1,48 @@
+{
+ "ma": "BSR",
+ "tao_luc": "2026-11-22",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "nguoi_lap": null,
+ "ngay": null,
+ "review_tiep": null,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "mo_ta": "Audit dữ liệu: đối chiếu BCTC gốc + thuyết minh, kỳ/phạm vi hợp nhất, số trọng yếu",
+   "noi_dung": null,
+   "nguon": []
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "mo_ta": "Business & financial deep dive: động cơ lợi nhuận, dòng tiền, nợ, đầu tư, thực thi",
+   "noi_dung": null,
+   "nguon": []
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "mo_ta": "Catalyst stress test: điều kiện, thời gian, tác động tài chính, nếu trễ 6–12 tháng",
+   "noi_dung": null,
+   "nguon": []
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "mo_ta": "Định giá Bull/Base/Bear riêng (DCF/SOTP/RNAV theo ngành) + độ nhạy",
+   "noi_dung": null,
+   "nguon": []
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "mo_ta": "Bear case độc lập: giả định – bằng chứng – tác động – điều kiện xác nhận/bác bỏ",
+   "noi_dung": null,
+   "nguon": []
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "mo_ta": "Kết luận + lịch review tiếp theo",
+   "noi_dung": null,
+   "nguon": []
+  }
+ },
+ "phan_hoi_ho_so": [],
+ "ghi_chu": "khung máy dựng khi mã vào Tầm soát 5 — chưa có nội dung"
+}
