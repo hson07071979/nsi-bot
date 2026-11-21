@@ -30,11 +30,6 @@ CFG = dict(
     base_size=0.10, max_pos=0.20, max_total=0.60, max_sector=0.30,
     min_history=250, min_mktcap=1000e9,
     icr_block=1.5, icr_warn=2.5, de_block=4.0, icr_cfo_rescue=False, cfo_icr_min=3.0,
-    # R56 (anh Son chot 21/11/2026): cong CFO xet TONG 5 QUY gan nhat (cfo_5q), khong con TTM 4 quy.
-    # 5 quy luon chua ca quy cung ky nam truoc -> mot quy dot bien (VD VPI Q3/2025 +1.453 ty) khong
-    # roi khoi cua so dot ngot lam dau TTM lat (VPI qua cong 04/08-02/11/2026 du 3/4 quy am).
-    # cfo_quy=4 -> cach cu (TTM). Thieu so 5 quy (chua du 4/5 quy co CFO) -> lui ve TTM 4 quy.
-    cfo_quy=5,
     npl_block=0.03, car_block=0.08, car_warn=0.09,
     trig_hose=0.058, trig_hnx=0.088,
     vol_floor=2.0, vol_ceil=4.5, gtgd_min=15e9,
@@ -124,7 +119,7 @@ def risk_gate(sym, f):
     # (Loi cu: kiem tra CFO dat TRUOC nhanh nay nen CTS, HCM... bi chan oan.)
     if sym in BROKERS or sym in INSUR:
         return False,'',mult
-    cfo=cfo_cong(f)
+    cfo=f.get('cfo_ttm')
     if cfo is not None and cfo<0:
         # CFO_MODE (audit 23/09/2026) — research variants of the generic CFO veto:
         #   hard   : CFO TTM < 0 blocks (historical PROD behaviour)
@@ -168,17 +163,6 @@ def risk_gate(sym, f):
     if icr is not None and icr<CFG['icr_warn']: mult*=0.5
     return False,'',mult
 
-def cfo_cong(f):
-    """So CFO ma cong rui ro xet (R56): tong 5 quy (cfo_5q) khi cfo_quy=5, thieu thi lui ve TTM 4 quy."""
-    if f is None: return None
-    if int(CFG.get('cfo_quy',5))==5 and f.get('cfo_5q') is not None: return f['cfo_5q']
-    return f.get('cfo_ttm')
-
-def cfo_nhan(f=None):
-    """Nhan hien thi cua so CFO dang xet: '5 quý' hay '4 quý'."""
-    if int(CFG.get('cfo_quy',5))==5 and (f is None or f.get('cfo_5q') is not None): return '5 quý'
-    return '4 quý'
-
 # ---------------- CHUAN BI FUNDAMENTAL THEO NGAY ----------------
 def funda_timeline(rows):
     """Tra ve list (avail_date, dict metrics) tich luy, khong nhin truoc."""
@@ -192,10 +176,6 @@ def funda_timeline(rows):
         ie=[abs(x.get('intexp') or 0) for x in win]
         cf=[x.get('cfo') for x in win if x.get('cfo') is not None]
         m['cfo_ttm']=sum(cf) if len(cf)>=3 else None
-        # R56: tong 5 quy gan nhat (can >= 4/5 quy co so CFO) + so quy am trong 5 quy
-        _w5=[x.get('cfo') for x in rows[max(0,i-4):i+1] if x.get('cfo') is not None]
-        m['cfo_5q']=sum(_w5) if len(_w5)>=4 else None
-        m['cfo_neg_5q']=sum(1 for x in _w5 if x<0)
         # same TTM one year earlier (for the 'repeat' CFO variant) + negative-quarter count
         _w2=rows[max(0,i-7):max(0,i-3)]
         _c2=[x.get('cfo') for x in _w2 if x.get('cfo') is not None]

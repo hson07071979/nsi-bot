@@ -210,7 +210,7 @@ function soiCFO() {
     <span class="muted" style="font-weight:400;font-size:14px">${L.length} mã</span></h2>
   <div class="card tblwrap"><table>
     <thead><tr><th>Mã</th><th style="text-align:right">Điểm</th>
-      <th style="text-align:right">CFO 5 quý</th><th style="text-align:right">Nền</th>
+      <th style="text-align:right">CFO 12T</th><th style="text-align:right">Nền</th>
       <th style="text-align:right">GTGD</th><th style="text-align:right">Vốn hoá</th>
       <th>Ngành</th></tr></thead>
     <tbody>${L.map(x => `<tr>

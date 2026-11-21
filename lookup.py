@@ -11,7 +11,7 @@ import csv
 import json
 import datetime as dt
 import numpy as np
-from engine import risk_gate, canslim_score, as_of, cfo_cong
+from engine import risk_gate, canslim_score, as_of
 from manual import loai as _loai
 from vithe import phan_bo, tom_tat_danh_muc
 from fa_ind import rmax as _rmax, rmin as _rmin
@@ -300,10 +300,9 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
         dang_cam = s in _cam
         cfo_only = bool(blk and why == 'CFO < 0' and not miss and s not in LOAI)
         cfo_ty = None
-        _cfo = cfo_cong(fa) if fa is not None else None      # R56: so CFO cong dang xet (tong 5 quy)
-        if _cfo is not None:
+        if fa is not None and fa.get('cfo_ttm') is not None:
             try:
-                cfo_ty = round(float(_cfo) / 1e9, 1)
+                cfo_ty = round(float(fa['cfo_ttm']) / 1e9, 1)
             except (TypeError, ValueError):
                 cfo_ty = None
 
