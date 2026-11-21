@@ -1,0 +1,132 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>NSI · Nghiên cứu V4</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--ink:#14161a;--ink2:#52514e;--mut:#7a7873;--line:#e6e3dc;--acc:#2a78d6;--ok:#0f7a3d;--warn:#a15c07;--bad:#b42318;--chip:#eef1f5;--soft:#f1f6fd;--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--card:#1b1d20;--ink:#f0efec;--ink2:#c3c2b7;--mut:#9a988f;--line:#30333a;--acc:#3987e5;--ok:#4cc27a;--warn:#e0a54a;--bad:#f0766b;--chip:#262a30;--soft:#1d2633}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:16px}a{color:var(--acc)}h1{font-size:24px;margin:0}h2{font-size:18px;margin:22px 0 10px}h3{font-size:15px;margin:12px 0 6px}
+.mut{color:var(--mut);font-size:13px}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-end}.nav a{margin-left:12px;font-size:14px}
+.tag{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--mut);text-transform:uppercase}
+.funnel{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+.funnel button{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.funnel button.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.funnel b{display:block;font-size:26px;line-height:1.1}.funnel span{font-size:12.5px;color:var(--ink2)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+input,select{font:inherit;color:var(--ink);padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+.banner{border-radius:var(--r);padding:10px 14px;margin:10px 0;background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn);font-weight:600}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;background:var(--chip);white-space:nowrap}
+.good{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}.mid{background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--warn)}.bad{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px}
+.c .h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.c .h b{font-size:20px;cursor:pointer;color:var(--acc)}
+.rank{display:inline-block;min-width:26px;text-align:center;font-weight:700;border-radius:6px;background:var(--chip);margin-right:6px}
+.stack{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--chip)}.stack i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--ink2)}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}th{color:var(--ink2);font-weight:600;cursor:pointer}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}tr.cl{cursor:pointer}tr.cl:hover td{background:var(--soft)}.scroll{overflow-x:auto}
+.kb{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.kb div{background:var(--soft);border-radius:8px;padding:6px 8px;font-size:13px}.kb b{display:block;font-size:16px}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(640px,100%);background:var(--card);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.12);transform:translateX(105%);transition:transform .2s;overflow:auto;padding:18px;z-index:9}
+.drawer.open{transform:none}.x{float:right;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 10px;color:var(--ink)}
+.q{margin:6px 0}.q b{display:block;font-size:13px;color:var(--ink2)}.miss{color:var(--warn);font-style:italic}
+ul{margin:4px 0;padding-left:18px}li{margin:2px 0}.empty{padding:18px;text-align:center;color:var(--ink2)}
+@media (max-width:760px){.funnel{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.kb{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="top"><div><div class="tag">NSI · Nghiên cứu đầu tư V4 · ưu tiên nghiên cứu, không phải lệnh mua</div><h1>Hồ sơ → Lọc Port → Pitching → Tầm soát</h1>
+<div class="mut" id="meta">Đang tải…</div></div>
+<div class="nav"><a href="/port/cu">Lọc port (bản cũ)</a><a href="/port/mission">Mission V3</a><a href="/port/ho-so">Hồ sơ cũ</a><a href="/port/tam-soat">Tầm soát HAG/KDH</a></div></div>
+<div class="bar"><input type="search" id="tim" placeholder="Tìm mã (Enter mở hồ sơ)…" aria-label="Tìm mã" list="dsma" style="min-width:240px"><datalist id="dsma"></datalist>
+<span class="mut" id="tim_kq"></span></div>
+<div id="banner"></div>
+<div class="funnel" id="funnel" role="tablist"></div>
+<div id="tab"></div>
+<p class="mut" style="margin-top:28px">Quy ước: giá nghìn đồng · tiền BCTC tỷ đồng · <b>dữ kiện</b> có nguồn (mã dòng Vietcap) · <b>giả định</b> ghi rõ trong định giá · <b>dự báo</b> = kịch bản.
+Trọng số điểm là giả thuyết v0 chưa kiểm định — mỗi lần chốt quý được ghi sổ để kiểm định ngoài mẫu.</p>
+</div>
+<aside class="drawer" id="dr" aria-label="Hồ sơ mã"><button class="x" onclick="dong()">Đóng</button><div id="drb"></div></aside>
+<script>
+let D=null, TAB='top20', SORT=['hang',1], LOC='';
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=(v,d=0)=>v==null?'—':(v>0?'+':'')+(v*100).toFixed(d)+'%', ty=v=>v==null?'—':(v/1e9).toLocaleString('vi-VN',{maximumFractionDigits:0}), n2=v=>v==null?'—':Number(v).toLocaleString('vi-VN',{maximumFractionDigits:2});
+const MAU={catalyst:'#2a78d6',bang_chung:'#0f7a3d',dinh_gia:'#a15c07',chat_luong:'#7a52c7',thoi_diem:'#9a988f'};
+const TEN={catalyst:'Catalyst (thay đổi đã đo)',bang_chung:'Bằng chứng',dinh_gia:'Định giá',chat_luong:'Chất lượng/rủi ro',thoi_diem:'Thời điểm'};
+const NC={TAM_SOAT5:'Tầm soát 5',PITCH8:'Pitch 8',TOP20:'Top 20',THEO_DOI:'Theo dõi',LOAI:'Loại',NGOAI_RO:'Ngoài rổ'};
+const BCcls={VERIFIED:'good',PARTIAL:'mid',STALE:'bad',CONFLICT:'bad',MISSING:'bad'}, DTcls={READY:'good',CONDITIONAL:'mid',NOT_READY:'',REJECTED:'bad'};
+const pill=(t,c='')=>`<span class="pill ${c}">${esc(t)}</span>`;
+function M(m){return (D.ma||{})[m]||{}}
+function kb(m){const g=M(m).dg;if(!g||!g.co)return '<span class="miss">chưa định giá: '+esc(g&&g.ly_do)+'</span>';
+ return `<div class="kb">${['bear','base','bull'].map(k=>`<div>${k}<b>${n2(g.kich_ban[k].gia_tri)}</b>${pct(g.kich_ban[k].so_voi_gia)}</div>`).join('')}</div>
+ <div class="mut">giá ${n2(g.gia)} · ${esc(g.phuong_phap)} · tin cậy ${pill(g.tin_cay,g.tin_cay==='thap'?'mid':'')}${g.ty_le_len_xuong!=null?' · lên/xuống '+n2(g.ty_le_len_xuong):''}</div>`}
+function stack(m){const d=M(m).diem;if(!d)return '';const t=d.thanh_phan;return `<div class="stack" title="${esc(Object.entries(t).map(([k,v])=>TEN[k]+' '+v).join(' · '))}">${Object.keys(MAU).map(k=>`<i style="width:${t[k]}%;background:${MAU[k]}"></i>`).join('')}</div>`}
+function ctv(m,k){const c=((M(m).ct||{}).chi_tieu||{})[k];return c?c.v:null}
+function thayDoi(m){const r=[];const a=ctv(m,'tang_lnst_quy_yoy'),b=ctv(m,'tang_doanh_thu_quy_yoy'),c=ctv(m,'bien_gop_quy_thay_doi_yoy'),d=ctv(m,'tang_cho_vay_yoy'),e=ctv(m,'no_xau_thay_doi_yoy');
+ if(a!=null)r.push('LNST quý '+pct(a)+' YoY');if(b!=null)r.push('doanh thu quý '+pct(b));if(c!=null)r.push('biên gộp '+(c>0?'+':'')+(c*100).toFixed(1)+' điểm %');
+ if(d!=null)r.push('cho vay '+pct(d));if(e!=null)r.push('nợ xấu '+(e>0?'+':'')+(e*100).toFixed(2)+' điểm %');return r.join(' · ')||'<span class="miss">chưa đo được</span>'}
+function stt(m){const t=M(m).tt||{};return `${pill(NC[t.nghien_cuu]||t.nghien_cuu||'—')} ${pill('bằng chứng '+(t.bang_chung||'—'),BCcls[t.bang_chung])} ${pill('đầu tư '+(t.dau_tu||'—'),DTcls[t.dau_tu])} ${pill('vị thế '+((t.vi_the||{}).trang_thai||'—'),(t.vi_the||{}).trang_thai==='HOLDING'?'good':'')}`}
+function the(m,i,tang){const t=M(m),ld=(D.pheu.ly_do_dung||{})[m],h=t.hang,ct=t.ct||{};
+ return `<div class="c"><div class="h"><div><span class="rank">${i+1}</span><b onclick="mo('${m}')">${m}</b> <span class="mut">${esc(ct.nhom||'')}</span></div><div><b style="color:var(--ink);cursor:auto">${t.diem?t.diem.diem:'—'}</b><span class="mut"> điểm${h?' · hôm nay #'+h:''}</span></div></div>
+ ${stack(m)}<div>${stt(m)}</div><div class="q"><b>Thay đổi đã đo (BCTC ${esc(ct.ky||'')})</b>${thayDoi(m)}</div>${kb(m)}
+ ${((t.dg||{}).canh_bao||[]).length?'<ul>'+t.dg.canh_bao.map(x=>'<li class="mut">'+esc(x)+'</li>').join('')+'</ul>':''}
+ ${ld?'<div class="mut">Dừng ở tầng này: '+esc(ld)+'</div>':''}</div>`}
+function vePheu(){const p=D.pheu,tt=(D.tom_tat||{}).trang_thai||{},ready=((tt.dau_tu||{}).READY)||0;
+ const o=[['ho_so','Hồ sơ DN',(D.ro.ma||[]).length+' mã'],['top20','Lọc Port',(p.top20||[]).length+' / 20'],['pitch8','Pitching',(p.pitch8||[]).length+' / 8'],['tam_soat5','Tầm soát',(p.tam_soat5||[]).length+' / 5'],['mau_thuan','Đối chiếu sổ',(D.mau_thuan||[]).length+' mục']];
+ $('#funnel').innerHTML=o.map(([k,a,b])=>`<button role="tab" class="${TAB===k?'on':''}" onclick="TAB='${k}';ve()"><span>${a}</span><b>${b}</b><span>${k==='tam_soat5'?'READY: '+ready:''}</span></button>`).join('')}
+function veTop20(){const p=D.pheu,ds=p.top20||[];
+ let s=`<div class="leg">${Object.keys(MAU).map(k=>`<span><i style="background:${MAU[k]}"></i>${TEN[k]} ${D.pheu.trong_so[k]}</span>`).join('')}</div>`;
+ s+=ds.length?`<div class="grid" style="margin-top:10px">${ds.map((m,i)=>the(m,i)).join('')}</div>`:'<div class="empty">Không mã nào qua cổng và đạt điểm sàn — không ép đủ 20.</div>';
+ const bd=p.bien_dong_hom_nay||{};if((bd.vao_top20_hom_nay||[]).length||(bd.roi_top20_hom_nay||[]).length)s+=`<h3>Thứ hạng hôm nay khác danh sách đã chốt</h3><div class="card">Hôm nay sẽ vào: ${esc((bd.vao_top20_hom_nay||[]).join(', ')||'—')} · sẽ rời: ${esc((bd.roi_top20_hom_nay||[]).join(', ')||'—')} <span class="mut">(chỉ báo — danh sách giữ tới kỳ chốt quý sau)</span></div>`;
+ const vc=p.vuong_cong||{};s+=`<h3>Vướng cổng rủi ro cứng (${Object.keys(vc).length}) — điểm cao không bù</h3><div class="card scroll"><table><tbody>${Object.entries(vc).map(([m,l])=>`<tr class="cl" onclick="mo('${m}')"><td><b>${m}</b></td><td>${l.map(esc).join('<br>')}</td></tr>`).join('')||'<tr><td>Không có</td></tr>'}</tbody></table></div>`;
+ return s}
+const CAU=[['why','Vì sao doanh nghiệp này?'],['now','Vì sao bây giờ (6–24 tháng)?'],['mis','Thị trường có thể đang đánh giá sai điều gì?'],['chg','Catalyst thay đổi dòng tiền/giá trị thế nào?'],['bad','Điều gì phá hỏng luận điểm?'],['miss','Còn thiếu bằng chứng gì?'],['alt','Vì sao hơn các lựa chọn khác?']];
+function pitchMay(m){const t=M(m),g=t.dg||{},ct=t.ct||{},tt=t.tt||{},kbb=(g.kich_ban||{});
+ return {why:`${m} — nhóm ${ct.nhom}, ROE TTM ${pct(ctv(m,'roe_ttm'),1)}, điểm ưu tiên ${t.diem?t.diem.diem:'—'}.`,
+  now:thayDoi(m), mis:null,
+  chg:null, bad:((g.canh_bao||[]).concat(((D.pheu.vuong_cong||{})[m])||[])).join('; ')||null,
+  miss:(tt.bang_chung_chi_tiet||[]).join('; ')+'; thẻ catalyst có cấu trúc + đối chiếu BCTC gốc',
+  alt:kbb.base?`base ${pct(kbb.base.so_voi_gia)} · bear ${pct(kbb.bear.so_voi_gia)} · lên/xuống ${n2(g.ty_le_len_xuong)}`:null}}
+function vePitch(){const ds=D.pheu.pitch8||[];if(!ds.length)return '<div class="empty">Chưa có ứng viên Pitch (cần Top 20 có định giá base &gt; 0).</div>';
+ let s=`<div class="card scroll"><table><thead><tr><th>Mã</th><th>Nhóm</th><th class="r">Điểm</th><th class="r">Bear</th><th class="r">Base</th><th class="r">Bull</th><th class="r">Lên/xuống</th><th>Bằng chứng</th><th>Tầm soát?</th></tr></thead><tbody>
+ ${ds.map(m=>{const g=M(m).dg||{},k=g.kich_ban||{};return `<tr class="cl" onclick="mo('${m}')"><td><b>${m}</b></td><td>${esc((M(m).ct||{}).nhom)}</td><td class="r">${M(m).diem?M(m).diem.diem:'—'}</td><td class="r">${pct((k.bear||{}).so_voi_gia)}</td><td class="r">${pct((k.base||{}).so_voi_gia)}</td><td class="r">${pct((k.bull||{}).so_voi_gia)}</td><td class="r">${n2(g.ty_le_len_xuong)}</td><td>${esc((M(m).tt||{}).bang_chung)}</td><td>${(D.pheu.tam_soat5||[]).includes(m)?pill('vào Top 5','good'):esc((D.pheu.ly_do_dung||{})[m]||'')}</td></tr>`}).join('')}</tbody></table></div>`;
+ s+=`<div class="grid" style="margin-top:12px">${ds.map(m=>{const p=pitchMay(m);return `<div class="c"><div class="h"><b onclick="mo('${m}')">${m}</b><span class="mut">pitch ngắn</span></div>${CAU.map(([k,q])=>`<div class="q"><b>${q}</b>${p[k]?p[k]:'<span class="miss">chưa viết — cần người/Claude viết từ hồ sơ</span>'}</div>`).join('')}</div>`}).join('')}</div>`;return s}
+function veTamSoat(){const ds=D.pheu.tam_soat5||[];if(!ds.length)return '<div class="empty">Không ứng viên nào đủ điều kiện Tầm soát (base &gt; +10% và lên/xuống ≥ 1). Top 5 có thể bằng 0.</div>';
+ return `<div class="grid">${ds.map(m=>{const ts=(D.tam_soat||{})[m]||{},hs=ts.ho_so||{},mu=hs.muc||{};
+ return `<div class="c"><div class="h"><b onclick="mo('${m}')">${m}</b>${pill(ts.ket_luan||'INSUFFICIENT_EVIDENCE',ts.ket_luan==='CONFIRMED'?'good':(ts.ket_luan==='REJECTED'?'bad':'mid'))}</div>
+ <div class="mut">${ts.du_muc||0}/6 mục có nội dung${ts.review_tiep?' · review tiếp '+esc(ts.review_tiep):''}</div>
+ <ul>${Object.values(mu).map(x=>`<li>${x.noi_dung?'✓':'○'} <b>${esc(x.ma_muc)}</b> ${esc(x.mo_ta)}</li>`).join('')||'<li class="miss">chưa có khung</li>'}</ul>
+ ${(ts.ly_do||[]).length?'<div class="mut">'+ts.ly_do.map(esc).join(' · ')+'</div>':''}${kb(m)}</div>`}).join('')}</div>`}
+function veHoSo(){let ds=(D.ro.ma||[]).slice();const q=LOC;if(q)ds=ds.filter(m=>(M(m).tt||{}).nghien_cuu===q||(M(m).tt||{}).bang_chung===q||(M(m).tt||{}).dau_tu===q);
+ const key={hang:m=>M(m).hang||999,ma:m=>m,diem:m=>-(M(m).diem||{}).diem||0,base:m=>-(((M(m).dg||{}).kich_ban||{}).base||{}).so_voi_gia||0,quy:m=>-(M(m).bctc||{}).so_quy||0};
+ const f=key[SORT[0]]||key.hang;ds.sort((a,b)=>{const x=f(a),y=f(b);return (x>y?1:x<y?-1:0)*SORT[1]});
+ const tk=(D.tom_tat||{}).kho_bctc||{};
+ return `<div class="card">Rổ phiên bản <b>${D.ro.phien_ban}</b> (hiệu lực ${esc(D.ro.hieu_luc_tu)}) · kho BCTC ${tk.co}/${tk.tong} mã · đủ 12 quý ${tk.du_12_quy} · có CĐKT ${tk.co_cdkt} · có thuyết minh số ${tk.co_thuyet_minh}
+ <div class="mut">Hồ sơ văn bản cũ (v1) 110/111 cần viết lại theo QA 21/11 — đang thay bằng hồ sơ có cấu trúc; số liệu API là nguồn thứ cấp (PARTIAL) tới khi đối chiếu BCTC gốc.</div></div>
+ <div class="bar"><select onchange="LOC=this.value;ve()" aria-label="Lọc"><option value="">Tất cả ${(D.ro.ma||[]).length} mã</option>${['TAM_SOAT5','PITCH8','TOP20','THEO_DOI','LOAI','VERIFIED','PARTIAL','CONFLICT','STALE','MISSING','READY','CONDITIONAL','REJECTED'].map(v=>`<option ${LOC===v?'selected':''} value="${v}">${v}</option>`).join('')}</select><span class="mut">${ds.length} mã</span></div>
+ <div class="card scroll"><table><thead><tr><th onclick="srt('ma')">Mã</th><th>Nhóm</th><th>Nghiên cứu</th><th>Bằng chứng</th><th>Đầu tư</th><th>Vị thế</th><th onclick="srt('quy')" class="r">BCTC</th><th onclick="srt('diem')" class="r">Điểm</th><th onclick="srt('base')" class="r">Base</th></tr></thead><tbody>
+ ${ds.map(m=>{const t=M(m),tt=t.tt||{},b=t.bctc||{},k=b.ky_cuoi||{};return `<tr class="cl" onclick="mo('${m}')"><td><b>${m}</b></td><td>${esc((t.ct||{}).nhom)}</td><td>${esc(NC[tt.nghien_cuu]||tt.nghien_cuu)}</td><td>${pill(tt.bang_chung||'—',BCcls[tt.bang_chung])}</td><td>${pill(tt.dau_tu||'—',DTcls[tt.dau_tu])}</td><td>${esc((tt.vi_the||{}).trang_thai)}</td><td class="r">${esc(k.ky||'—')} <span class="mut">${b.so_quy||0}q · cb ${esc(k.published_at||'?')}</span></td><td class="r">${t.diem?t.diem.diem:'—'}</td><td class="r">${pct((((t.dg||{}).kich_ban||{}).base||{}).so_voi_gia)}</td></tr>`}).join('')}</tbody></table></div>`}
+function srt(k){SORT=[k,SORT[0]===k?-SORT[1]:1];ve()}
+function veMauThuan(){const ds=D.mau_thuan||[];
+ return `<div class="card">Mỗi chiều trạng thái có MỘT nguồn: vị thế = sổ giả lập · đầu tư = Tầm soát · bằng chứng = kho BCTC đối chiếu chéo · nghiên cứu = phễu. Các dòng dưới là chỗ các sổ cũ nói khác nhau.</div>
+ <div class="card scroll" style="margin-top:10px"><table><thead><tr><th>Mức</th><th>Mã</th><th>Loại</th><th>Mô tả</th></tr></thead><tbody>${ds.map(x=>`<tr class="cl" onclick="mo('${x.ma}')"><td>${pill(x.muc,x.muc==='P0'?'bad':(x.muc==='P1'?'mid':''))}</td><td><b>${esc(x.ma)}</b></td><td class="mut">${esc(x.loai)}</td><td>${esc(x.mo_ta)}</td></tr>`).join('')||'<tr><td colspan=4>Không có mâu thuẫn</td></tr>'}</tbody></table></div>
+ <h3>Sổ chốt phễu (kiểm định ngoài mẫu)</h3><div class="card scroll"><table><thead><tr><th>Kỳ</th><th>Ngày chốt</th><th>Top 20</th><th>Pitch 8</th><th>Tầm soát 5</th></tr></thead><tbody>${(D.pheu_so||[]).map(x=>`<tr><td>${esc(x.ky)}</td><td>${esc(x.ngay)}</td><td>${esc((x.top20||[]).join(', '))}</td><td>${esc((x.pitch8||[]).join(', '))}</td><td>${esc((x.tam_soat5||[]).join(', '))}</td></tr>`).join('')}</tbody></table></div>`}
+function ve(){vePheu();const f={ho_so:veHoSo,top20:veTop20,pitch8:vePitch,tam_soat5:veTamSoat,mau_thuan:veMauThuan}[TAB];$('#tab').innerHTML=f();}
+function mo(m){m=String(m||'').toUpperCase().trim();const t=M(m);if(!D.ma[m]){$('#tim_kq').textContent='Không có '+m+' trong rổ/kho';return}
+ const ct=(t.ct||{}).chi_tieu||{},g=t.dg||{},b=t.bctc||{},tt=t.tt||{},d=g.do_nhay;
+ $('#drb').innerHTML=`<div class="tag">${esc((t.ct||{}).nhom)} · ${esc((t.ct||{}).loai_bctc)}</div><h2 style="margin-top:4px">${m}</h2><div>${stt(m)}</div>
+ <h3>Bằng chứng</h3><ul>${(tt.bang_chung_chi_tiet||[]).map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
+ <h3>Định giá 3 kịch bản</h3>${kb(m)}
+ ${g.co?`<div class="mut" style="margin-top:6px">Giả định base: ${esc(JSON.stringify(g.kich_ban.base.gia_dinh))}</div>`:''}
+ ${d?`<h3>Độ nhạy (${esc(d.bien[0])} × ${esc(d.bien[1])})</h3><table><tr><th></th>${d.cot.map(c=>`<th class="r">${n2(c)}</th>`).join('')}</tr>${d.gia_tri.map((r,i)=>`<tr><th>${n2(d.hang[i])}</th>${r.map(v=>`<td class="r">${n2(v)}</td>`).join('')}</tr>`).join('')}</table>`:''}
+ <h3>Chỉ tiêu ngành (kỳ ${esc((t.ct||{}).ky)})</h3><table>${Object.entries(ct).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="r">${v.don_vi==='dong'?ty(v.v)+' tỷ':(v.don_vi==='ngay'?n2(v.v)+' ngày':pct(v.v,1))}</td><td class="mut">${esc(v.nguon)}</td></tr>`).join('')}</table>
+ ${((t.ct||{}).can_nguon_ngoai||[]).length?'<div class="mut">Cần nguồn ngoài BCTC (chưa có, không tự điền): '+t.ct.can_nguon_ngoai.map(esc).join(', ')+'</div>':''}
+ <h3>Kho BCTC</h3><div class="mut">${b.so_quy||0} quý · kỳ cuối ${esc((b.ky_cuoi||{}).ky)} (hết kỳ ${esc((b.ky_cuoi||{}).period_end)}, công bố ${esc((b.ky_cuoi||{}).published_at)}, ghi kho ${esc((b.ky_cuoi||{}).ingested_at)}) · ${b.so_sua||0} lần Vietcap sửa số</div>
+ ${(b.sua_gan||[]).length?'<ul>'+b.sua_gan.map(x=>`<li>${esc(x.ky)} ${esc(x.bang)}.${esc(x.dong)}: ${ty(x.cu)} → ${ty(x.moi)} tỷ (${esc(x.phat_hien)})</li>`).join('')+'</ul>':''}
+ <h3>V3 (tham khảo)</h3><div class="mut">luận điểm cũ: ${esc(tt.luan_diem_cu||'—')} · Watchlist V3: ${(tt.v3||{}).watchlist?'có':'không'} · READY V3: ${(tt.v3||{}).ready?'có':'không'}</div>`;
+ $('#dr').classList.add('open');$('#tim_kq').textContent=''}
+function dong(){$('#dr').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')dong()});
+$('#tim').addEventListener('keydown',e=>{if(e.key==='Enter')mo(e.target.value)});
+fetch('/port/v4/data',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(j.loi)throw new Error(j.loi);D=j;
+ const p=D.pheu||{};$('#meta').textContent=`Chốt ${p.ky_chot||'—'} ngày ${p.ngay_chot||'—'} · tính lại ${p.ngay||'—'} · rổ phiên bản ${D.ro.phien_ban} · trọng số ${((p.trong_so||{}).phien_ban)||''}`;
+ $('#dsma').innerHTML=Object.keys(D.ma||{}).map(m=>`<option value="${m}">`).join('');
+ const p1=(D.mau_thuan||[]).filter(x=>x.muc!=='P2').length;if(p1)$('#banner').innerHTML=`<div class="banner">${p1} mâu thuẫn P0/P1 giữa các sổ — xem tab "Đối chiếu sổ"</div>`;
+ ve()}).catch(e=>{$('#meta').textContent='Không tải được dữ liệu V4: '+e.message})
+</script></body></html>

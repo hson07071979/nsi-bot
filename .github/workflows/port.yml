@@ -76,6 +76,8 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          # 22/11/2026 V4: lượt port được phép gọi Vietcap để cập nhật kho BCTC tăng dần (tối đa 30 mã/lượt, ≤ 4 phút)
+          PORT_V4_MANG: '1'
           # 29/10/2026: port không gửi chuông nào (anh Sơn yêu cầu) — không truyền NTFY/Telegram vào lượt này.
         run: python port/build.py
       - name: Ghi trạng thái về port-data

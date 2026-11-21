@@ -20,3 +20,6 @@ data/orderflow_fill.json
 data/funda_age.json
 data/ngay_cong_bo.json
 data/port_research.npz
+
+# NSI V4 (22/11/2026): trạng thái V4 chỉ sống ở nhánh port-data (một nguồn sự thật) — bản chạy thử/test không vào main
+port/state/v4/
