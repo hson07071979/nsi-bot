@@ -159,6 +159,14 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           #   Truot 0,2%: +1.202% (900), DD 13,2% (12,4); truot 0,5%: +737% (617). Mua gia mo cua phien sau: +1.486%,
           #   DD 12,7%. Bo 5 lenh V lai nhat: +1.216% van hon. Gia phai tra: PF 4,98 -> 4,61 (them lenh thua nho).
           #   Tat: v_door=False (prod_config_hash doi -> so ghi tien tu nang cap trang thai).
+          # CONG CFO TONG 5 QUY (R56, anh Son chot 21/11/2026): chan khi tong CFO 5 quy gan nhat < 0
+          # (cu: TTM 4 quy; thieu so 5 quy thi lui ve TTM). Du lieu 20/11: +3.238,3% -> +3.668,2%,
+          # DD 10,81% -> 12,50%, PF 4,77 -> 4,81, Sharpe 2,61 -> 2,64; truot 0,2%: +2.421% -> +2.785%,
+          # DD 13,33% -> 14,42%; MC 40 lan lo 10%: trung vi +2.330% -> +2.904%, p10 +1.655% -> +1.883%,
+          # DD p90 11,72% -> 12,51%, hon PROD cu 80% so lan. Bang chung: evidence/r56_cfo_5q.json.
+          # Rui ro da biet: 6 quy / 8 quy deu thua PROD cu -> khong co vung phang quanh 5.
+          # Doi chieu moi toi: PRESET 'cfo_4quy'. Tat: cfo_quy=4.
+          cfo_quy=5,
           v_door=True, v_exit='main', v_hold_cap=40, v_size=0.30, v_max_n=3, v_per_day=1, v_fa='gate', v_rank='volr',
           v_win=10, v_up=0.18, v_look=20, v_base=0.24, v_brk=0.07, v_low_kind='close')
 # R55 (13/11/2026, anh Son chot) — big_win 0,19 -> 0,20 va cua V v_size 0,15 -> 0,30 NAV:
@@ -201,6 +209,7 @@ PRESETS={
  # R38 (22/10/2026): doi chieu moi toi thu tu uu tien cu va bien the nhieu volume hon.
  'uu_tien_diem'   : ('Ưu tiên theo điểm CANSLIM (PROD trước 22/10)', dict(rank_mode='score')),
  # R50 (11/11/2026): doi chieu moi toi — PROD truoc khi co cua V, va giu CUNG 40 phien
+ 'cfo_4quy'       : ('Cổng CFO tổng 4 quý (PROD trước 21/11/2026)', dict(cfo_quy=4)),
  'khong_cua_v'    : ('Không có cửa V (PROD trước 11/11/2026)', dict(v_door=False)),
  'truoc_r55'      : ('Lãi lớn 19% · cửa V 15% NAV (PROD trước 13/11/2026)', dict(big_win=0.19, v_size=0.15)),
  'truoc_r54'      : ('TOP110 · cửa V hồi 20% (PROD trước 12/11/2026)', dict(top_n=110, v_up=0.20)),
@@ -639,7 +648,7 @@ if __name__=='__main__':
     # ba lan cung mot bay. Nay trang doc thang khoi nay (part2.js: cpTop/cpNen/
     # cpDT) va verify_build.py cung doc no de so voi screener, nen khong the lech.
     out['cfg_prod'] = {k: PROD.get(k, E.CFG.get(k)) for k in (
-        'sector_cap', 'pyr_caps', 'max_n_in_loop', 'min_history', 'cfo_mode', 'rank_mode',
+        'sector_cap', 'pyr_caps', 'max_n_in_loop', 'min_history', 'cfo_mode', 'cfo_quy', 'rank_mode',
         'base_size', 'max_pos', 'max_total', 'max_pos_n', 'min_size', 'size_map',
         'base_len', 'base_range', 'score_floor', 'top_n', 'use_top_liquid',
         'gtgd_min', 'volat_min', 'vol_floor', 'vol_ceil', 'ordimb_min',

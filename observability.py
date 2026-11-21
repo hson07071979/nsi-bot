@@ -109,7 +109,7 @@ def watch78(d, I, tls, sect, C, i, held=(), today_signals=()):
     """Danh sach GAN DAT tai phien i. Tra ve (near, stats). Moi phan tu co du 8 cong
     (pass, actual, threshold, gap) + Cond9 rieng. Khong co ma nao da la tin hieu / dang cam."""
     import engine2 as E
-    from engine import as_of, risk_gate, canslim_score
+    from engine import as_of, risk_gate, canslim_score, cfo_cong
     from vn300 import build_topn
     assert not C.get('use_cond8') and not (C.get('dk5_hi', 0) > C.get('dk5_lo', 0)), 'cond8/DK5 bat: cap nhat GATES'
     S = d['sym']; AC = d['AdjClose']; TV = d['TotalValue']; MC = __import__('engine2').mc_hieu_luc(d)   # R45: = cong mua
@@ -144,7 +144,7 @@ def watch78(d, I, tls, sect, C, i, held=(), today_signals=()):
         blk, why, rmul = risk_gate(sym, f)
         cfo_only = bool(blk and str(why).startswith('CFO'))
         if blk and not cfo_only: stats['invalid'] += 1; continue       # rui ro cung -> RISK INVALID
-        g['risk'] = (not blk, _f(f.get('cfo_ttm')), 0.0 if cfo_only else None)   # CFO luon hien (ke ca khi qua)
+        g['risk'] = (not blk, _f(cfo_cong(f)), 0.0 if cfo_only else None)   # CFO luon hien (ke ca khi qua)
         sc, pts = canslim_score(f, I['rs'][i, j], I['mom3'][i, j],
                                 float(AC[i, j] / I['hi52'][i, j] - 1) if I['hi52'][i, j] > 0 else None,
                                 float(I['volr'][i, j]), float(I['tvma20'][i, j]))
