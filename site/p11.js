@@ -576,6 +576,13 @@ function apSoChotPhien(rows) {
   return rows;
 }
 
+/* BÁO NHƯNG KHÔNG VÀO (anh Sơn 22/11/2026): mã đủ điểm mua nhưng bộ máy không mở lệnh. live_scan ghi
+   khong_mua = lý do; bộ máy bỏ qua mã đó, mã kế tiếp giữ lượt. Hết lượt dò ('max_unconf') giữ cách hiện cũ. */
+const LY_DO_KV = { max_unconf: 'hết lượt mua dò', sector_cap: 'trần ngành', max_total: 'trần tổng vốn', cash: 'hết tiền mặt',
+  max_pos_n: 'đủ số mã tối đa', min_size: 'chỗ còn lại dưới cỡ tối thiểu', v_max_n: 'đủ số mã cửa V',
+  het_luot_v: 'hết lượt cửa V trong phiên', cho: 'không còn chỗ' };
+function lyDoKV(h) { return LY_DO_KV[h.khong_mua] || h.khong_mua || ''; }
+
 /* CHUÔNG CỬA V TRÊN WEB (13/11/2026). Máy chủ (live_scan) chấm cửa V 14h25–14h45 theo giá trong phiên và ghi
    live.json['cua_v'].dat (mã đạt giá, duoc_mua = còn lượt). Trước đây chỉ có tin điện thoại; nay trang cũng kêu.
    Cỡ = v_size × NAV (cửa V không nhân hệ số đèn); trần ngành / tiền mặt có thể cắt bớt — tin điện thoại ghi số chính xác. */
@@ -589,6 +596,12 @@ function baoCuaV(L) {
   const vs = cpV('v_size', 0.3), nav = navHienTai();
   const moi = cv.dat.filter(x => x.duoc_mua && !LIVE.vKeu.has(cv.session + ':' + x.sym));
   moi.forEach(x => LIVE.vKeu.add(cv.session + ':' + x.sym));
+  // BÁO NHƯNG KHÔNG VÀO (22/11/2026): mã cửa V đủ giá mà bộ máy không vào (trừ hết lượt phiên) — chuông riêng
+  const kv = cv.dat.filter(x => !x.duoc_mua && x.khong_vao && x.khong_vao !== 'het_luot_v'
+    && !LIVE.vKeu.has(cv.session + ':KV:' + x.sym + ':' + x.khong_vao));
+  kv.forEach(x => LIVE.vKeu.add(cv.session + ':KV:' + x.sym + ':' + x.khong_vao));
+  if (kv.length && !LIVE.firstLoad) reoChuong(kv.map(x => ({ sym: x.sym, price: (+x.gia).toFixed(2),
+    viec: `ĐỦ ĐIỂM CỬA V — BỘ MÁY KHÔNG VÀO (${x.khong_vao_vi || LY_DO_KV[x.khong_vao] || x.khong_vao}) · cỡ PROD tham khảo ${dec(vs * 100, 0)}% NAV nếu tài khoản bạn còn chỗ` })), 'cuav');
   if (!moi.length || LIVE.firstLoad) return;
   reoChuong(moi.map(x => ({ sym: x.sym, price: (+x.gia).toFixed(2),
     viec: `vừa thủng nền rồi bật lại ≥ ${Math.round(cpV('v_up', 0.18) * 100)}% từ đáy (cần đóng cửa ≥ ${(+x.can).toFixed(2)}) · vol ${x.volr}× · cỡ ${dec(vs * 100, 0)}% NAV${nav ? ' ≈ ' + vnd(nav * vs) : ''}` })), 'cuav');
@@ -965,7 +978,7 @@ function pageLiveTrucTiep(root, L) {
       <th style="text-align:center" title="Nhiều mã cùng đủ điểm mua: mua theo thứ tự này (điểm CANSLIM + Vol/TB20, giống bộ máy)">Thứ tự mua</th>
       <th>Còn thiếu</th></tr></thead><tbody>
       ${list.map(h => `<tr>
-        <td class="sym">${esc(h.sym)}${h.khong_mua ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : h.level === 'MUA_DO' ? (h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
+        <td class="sym">${esc(h.sym)}${h.khong_mua ? (h.khong_mua === 'max_unconf' ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : '<div style="font-size:11px;font-weight:700" class="muted">ĐỦ ĐIỂM · KHÔNG VÀO</div>') : h.level === 'MUA_DO' ? (h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
         <td class="muted" style="font-size:13px">${(h.name || '').slice(0, 34)}</td>
         <td style="text-align:right">${h.price}</td>
         <td style="text-align:right;font-weight:660" class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</td>
@@ -975,12 +988,13 @@ function pageLiveTrucTiep(root, L) {
         <td style="text-align:right;color:var(--text-primary);font-weight:640">${h.score}</td>
         <td style="text-align:center;white-space:nowrap">${
           h.uu_tien ? (h.khong_mua
-            ? `<span class="muted" style="font-weight:700">#${h.uu_tien}/${h.n_ung_vien}</span><div class="muted" style="font-size:11px">hết lượt</div>`
+            ? `<span class="muted" style="font-weight:700">#${h.uu_tien}/${h.n_ung_vien}</span><div class="muted" style="font-size:11px">${h.khong_mua === 'max_unconf' ? 'hết lượt' : esc(lyDoKV(h))}</div>`
             : `<span style="font-size:17px;font-weight:780;color:var(--critical)">#${h.uu_tien}</span><span class="muted">/${h.n_ung_vien}</span>${h.uu_tien === 1 ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA TRƯỚC</div>' : ''}`)
           : h.uu_tien_du_kien ? `<span style="font-weight:700">#${h.uu_tien_du_kien}</span><span class="muted">/${h.n_du_kien}</span><div class="muted" style="font-size:11px">dự kiến</div>${h.so_voi_giu ? `<div style="font-size:11px;font-weight:650${h.so_voi_giu.truoc ? ';color:var(--critical)' : ''}" class="${h.so_voi_giu.truoc ? '' : 'muted'}">nếu đủ: ${h.so_voi_giu.truoc ? 'vượt ' + esc(h.so_voi_giu.sym) : 'sau ' + esc(h.so_voi_giu.sym)}</div>` : ''}`
           : '<span class="muted">—</span>'}</td>
         <td class="muted" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${h.ordimb.toFixed(2)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
-          h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
+          h.khong_mua && h.khong_mua !== 'max_unconf' ? `<b>Đủ điểm mua — bộ máy không vào (${esc(lyDoKV(h))}).</b> Bộ máy bỏ qua mã này, mã kế tiếp giữ lượt; sổ hệ thống không ghi, không có nhắc bán. Cỡ PROD tham khảo ${coMuaDoTxt(h.sym)} nếu tài khoản bạn còn chỗ.`
+          : h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
           : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1425)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`
           : h.cho_chot ? `Đang dẫn theo khối lượng dự phóng — <b>chưa mua</b>. ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')} chốt bằng khối lượng khớp thật${h.miss.length ? ' · lúc này thiếu: ' + h.miss.join(' · ') : ''}`
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`
@@ -1024,7 +1038,7 @@ function pageLiveTrucTiep(root, L) {
   ${mua.length ? bang(mua, '🔴 Đủ điểm mua', '')
     : '<h2>🔴 Đủ điểm mua</h2><p class="muted" style="margin-top:0">Chưa có mã nào.</p>'}
 
-  ${bang(khongMua, '⛔ Đủ điều kiện — hệ thống không mua', '')}
+  ${bang(khongMua, '⛔ Đủ điểm mua — bộ máy không vào', '')}
 
   ${bang(sap, '🟠 Sắp đủ', L.open
       ? 'Còn thiếu một bước, hoặc dự phóng cho thấy sẽ đạt lúc đóng cửa. Cột Vol/TB20 hiện <b>giá trị hiện tại → dự phóng cuối phiên</b>. Cột <b>Thứ tự mua</b>: nếu nhiều mã cùng nổ, vào mã #1 trước (điểm CANSLIM + Vol/TB20, giống bộ máy).'
