@@ -44,7 +44,8 @@ def chay(bundle: dict, D: dict, state: Path, root: Path, hom_nay: date, lay_bctc
     ds_bctc = sorted(set(ro['ma']) | set(luan) | set(so_gl.get('vi_the') or {}))
     # 1. kho BCTC tăng dần
     bc_f = None
-    if lay_bctc and os.environ.get('PORT_V4_KHONG_MANG') != '1':
+    # chỉ gọi Vietcap khi port.yml bật PORT_V4_MANG=1 — test/chạy tay mặc định offline (không làm CI phụ thuộc mạng)
+    if lay_bctc and os.environ.get('PORT_V4_MANG') == '1':
         ky_trang = {m: (((D.get('funda') or {}).get(m) or {}).get('q') or [None])[-1] for m in ds_bctc}
         bc_f = F.chay(ds_bctc, hom_nay, ky_trang, toi_da=int(os.environ.get('PORT_V4_TOI_DA', '30')), het_gio=240)
         print(f"v4 kho BCTC: cần {bc_f['can_lay']}, đã lấy {bc_f['da_lay']}, sửa {bc_f['so_sua']}, lỗi {len(bc_f['loi'])}, còn {bc_f['con_lai']}")
