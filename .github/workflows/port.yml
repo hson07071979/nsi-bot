@@ -9,7 +9,9 @@ on:
     types: [completed]
   push:
     branches: [port-data]
-    paths: ['port/luan_diem/**', 'port/ho_so/**', 'port/danh_muc.json', 'port/so_lenh.json', 'port/trong_so.json']
+    # 22/11/2026 V4: phiếu chấm của Claude, hồ sơ Tầm soát, ghi đè tay phễu cũng kích một lượt (trang /port cập nhật ngay)
+    paths: ['port/luan_diem/**', 'port/ho_so/**', 'port/danh_muc.json', 'port/so_lenh.json', 'port/trong_so.json',
+            'port/state/v4/cham/**', 'port/state/v4/tam_soat/**', 'port/state/v4/pheu_ghi_de.json']
   schedule:
     - cron: '17 11 * * 1-5'      # 18h17 giờ VN, lưới dự phòng nếu daily không gọi
   workflow_dispatch:
@@ -23,6 +25,10 @@ concurrency:
 
 jobs:
   port:
+    # 12/11/2026 (audit V3 P0-O1): trước đây chạy cả khi "Cập nhật Nguyễn Sơn Invest" THẤT BẠI (types: completed không
+    # lọc kết quả) → có thể chấm điểm trên trang PROD chưa cập nhật mà không cảnh báo. Nay chỉ chạy theo workflow_run khi
+    # daily THÀNH CÔNG; lịch 18h17, push port-data và chạy tay giữ nguyên. Port chỉ ĐỌC trang đã công bố, không ghi ngược PROD.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -72,6 +78,8 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          # 22/11/2026 V4: lượt port được phép gọi Vietcap để cập nhật kho BCTC tăng dần (tối đa 30 mã/lượt, ≤ 4 phút)
+          PORT_V4_MANG: '1'
           # 29/10/2026: port không gửi chuông nào (anh Sơn yêu cầu) — không truyền NTFY/Telegram vào lượt này.
         run: python port/build.py
       - name: Ghi trạng thái về port-data
