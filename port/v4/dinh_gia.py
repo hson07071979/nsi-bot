@@ -128,6 +128,8 @@ def dinh_gia(ma: str, lk: dict, ct: dict, pe_ng: dict[str, float]) -> dict:
         for i, k in enumerate(KB):
             e0 = (min(eps, eps_cn) if k == 'bear' else (max(eps, eps_cn) if k == 'bull' else e_base)) if eps_dot_bien else eps
             gi = g0 + GIA_DINH['g_eps_lech'][i]
+            if eps_dot_bien and k == 'bull':
+                gi = 0.0            # lợi nhuận đột biến: kịch bản tốt = giữ được mức đỉnh, KHÔNG cộng tăng trưởng lên đỉnh (lỗi BSR 22/11)
             pe = min(GIA_DINH['pe_chan'][1], max(GIA_DINH['pe_chan'][0], pe0 * GIA_DINH['pe_he_so'][i]))
             kb[k] = dict(gia_tri=round(e0 * (1 + gi) * pe, 2), gia_dinh=dict(eps_goc=round(e0, 3), eps_ttm=round(eps, 3), g_eps=round(gi, 4),
                                                                        pe=round(pe, 2), pe_trung_vi_nhom=round(pe0, 2)))
