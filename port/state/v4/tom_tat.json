@@ -1,5 +1,6 @@
 {
  "ngay": "2026-11-22",
+ "site_asof": "2026-11-20",
  "ro": {
   "phien_ban": 1,
   "so_ma": 120,
@@ -16,7 +17,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-11-22T13:51:40+07:00",
+   "luc": "2026-11-22T14:07:37+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -30,98 +31,52 @@
   "co_thuyet_minh": 120,
   "tong": 120
  },
+ "tin_hieu_gia": {
+  "nguon": {
+   "giá điều chỉnh (port_gia.npz)": 120
+  }
+ },
  "dinh_gia": {
   "dinh_gia_duoc": 120,
   "tin_cay_thap": 46
  },
  "trang_thai": {
   "nghien_cuu": {
-   "THEO_DOI": 75,
-   "LOAI": 45,
-   "NGOAI_RO": 9
+   "THEO_DOI": 120
   },
   "bang_chung": {
-   "PARTIAL": 127,
-   "VERIFIED": 2
+   "PARTIAL": 120
   },
   "dau_tu": {
-   "NOT_READY": 106,
-   "CONDITIONAL": 23
+   "NOT_READY": 120
   },
   "vi_the": {
-   "NO_POSITION": 118,
-   "HOLDING": 10,
-   "CLOSED": 1
+   "NO_POSITION": 120
   }
  },
- "mau_thuan": [
-  {
-   "ma": "ACV",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
+ "mau_thuan": [],
+ "so_v4": {
+  "co_du_lieu": false,
+  "mo_ngay": "2026-11-22",
+  "vi_the": [],
+  "so_lenh": 0,
+  "ready_khong_mua": [],
+  "luat": {
+   "cong": "READY (Tầm soát CONFIRMED)",
+   "ty_trong": {
+    "d70": 12.0,
+    "d60": 8.0
+   },
+   "cat": -0.15,
+   "co_lo": -0.1,
+   "tran_ma": 0.15,
+   "tran_nganh": 0.3,
+   "tran_tong": 0.9,
+   "toi_da_ma": 10,
+   "vao_mot_lan": true
   },
-  {
-   "ma": "CTG",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "HHV",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "HPG",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "IDC",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "MBB",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "MWG",
-   "muc": "P2",
-   "loai": "v3_ready_chua_tam_soat",
-   "mo_ta": "V3 xếp READY + danh sách giải ngân, nhưng V4 chưa có Tầm soát CONFIRMED → đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "VBB",
-   "muc": "P1",
-   "loai": "cam_ngoai_ro",
-   "mo_ta": "sổ giả lập cầm từ 2026-11-17 nhưng mã KHÔNG thuộc rổ 120"
-  },
-  {
-   "ma": "VBB",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "VNM",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "FPT",
-   "muc": "P2",
-   "loai": "danh_muc_pitch_cu",
-   "mo_ta": "danh_muc.json (pitch 2026-10-15) còn FPT 12.5% — sổ giả lập không cầm; danh_muc.json là văn bản lịch sử, không phải vị thế"
-  }
- ],
+  "lenh_gan": []
+ },
  "pheu": {
   "ky_chot": "2026Q4",
   "ngay_chot": "2026-11-22",

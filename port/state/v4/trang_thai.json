@@ -1,106 +1,32 @@
 {
  "ngay": "2026-11-22",
  "nguon": {
-  "vi_the": "state/so_gia_lap.json",
-  "dau_tu": "so_intel 2026-11-20 + danh_sach_du",
-  "bang_chung": "state/v4/facts + DATA.funda trang + ho_so_v2 QA",
+  "vi_the": "state/v4/so_gia_lap_v4.json",
+  "dau_tu": "state/v4/tam_soat (Tầm soát V4)",
+  "bang_chung": "state/v4/facts + DATA.funda trang",
   "ro": "ro_120 phiên bản 1"
  },
  "thong_ke": {
   "nghien_cuu": {
-   "THEO_DOI": 75,
-   "LOAI": 45,
-   "NGOAI_RO": 9
+   "THEO_DOI": 120
   },
   "bang_chung": {
-   "PARTIAL": 127,
-   "VERIFIED": 2
+   "PARTIAL": 120
   },
   "dau_tu": {
-   "NOT_READY": 106,
-   "CONDITIONAL": 23
+   "NOT_READY": 120
   },
   "vi_the": {
-   "NO_POSITION": 118,
-   "HOLDING": 10,
-   "CLOSED": 1
+   "NO_POSITION": 120
   }
  },
- "mau_thuan": [
-  {
-   "ma": "ACV",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "CTG",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "HHV",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "HPG",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "IDC",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "MBB",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "MWG",
-   "muc": "P2",
-   "loai": "v3_ready_chua_tam_soat",
-   "mo_ta": "V3 xếp READY + danh sách giải ngân, nhưng V4 chưa có Tầm soát CONFIRMED → đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "VBB",
-   "muc": "P1",
-   "loai": "cam_ngoai_ro",
-   "mo_ta": "sổ giả lập cầm từ 2026-11-17 nhưng mã KHÔNG thuộc rổ 120"
-  },
-  {
-   "ma": "VBB",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'theo_doi', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "VNM",
-   "muc": "P2",
-   "loai": "cam_khi_chua_ready",
-   "mo_ta": "sổ giả lập cầm (luật 24–28/10: 'chờ phép thử: chỉ đợt 1, tối đa 4% NAV') trong khi luận điểm 'nghien_cuu', đầu tư CONDITIONAL"
-  },
-  {
-   "ma": "FPT",
-   "muc": "P2",
-   "loai": "danh_muc_pitch_cu",
-   "mo_ta": "danh_muc.json (pitch 2026-10-15) còn FPT 12.5% — sổ giả lập không cầm; danh_muc.json là văn bản lịch sử, không phải vị thế"
-  }
- ],
+ "mau_thuan": [],
  "ma": {
   "ABB": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "trang không có bảng 12 quý để đối chiếu chéo",
-    "chưa có luận điểm"
+    "trang không có bảng 12 quý để đối chiếu chéo"
    ],
    "doi_chieu": 0,
    "dau_tu": "NOT_READY",
@@ -108,13 +34,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "ACB": {
    "nghien_cuu": "THEO_DOI",
@@ -123,18 +44,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "ACV": {
    "nghien_cuu": "THEO_DOI",
@@ -143,25 +59,16 @@
     "trang không có bảng 12 quý để đối chiếu chéo"
    ],
    "doi_chieu": 0,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-29",
-    "cp": 900,
-    "von": 36955350.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "ANV": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -172,16 +79,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "BAF": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -192,13 +94,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "BCM": {
    "nghien_cuu": "THEO_DOI",
@@ -207,18 +104,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "BID": {
    "nghien_cuu": "THEO_DOI",
@@ -227,42 +119,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "BSI": {
-   "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
-  "BSR": {
-   "nghien_cuu": "LOAI",
+  "BSI": {
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -273,13 +139,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "BSR": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
    "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "BVH": {
    "nghien_cuu": "THEO_DOI",
@@ -293,20 +169,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "BVS": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -314,16 +184,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "CDC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -334,16 +199,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "CEO": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -354,16 +214,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "CII": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -374,33 +229,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "CSV": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": false,
-   "luan_diem_cu": "loai",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "CTD": {
    "nghien_cuu": "THEO_DOI",
@@ -414,41 +244,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "CTG": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "VERIFIED",
-   "bang_chung_chi_tiet": [
-    "hồ sơ v2 QA_PASS — 32 số đối chiếu BCTC gốc có trang",
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": null,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-16",
-    "cp": 1300,
-    "von": 39839670.0,
-    "ty_trong_muc_tieu": 4.0
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
-   "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "CTR": {
-   "nghien_cuu": "NGOAI_RO",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -458,17 +258,12 @@
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
-   "trong_ro": false,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "trong_ro": true,
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
+   "tam_soat_ngay": ""
   },
   "CTS": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -479,16 +274,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DBC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -499,16 +289,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DCL": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -519,13 +304,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DCM": {
    "nghien_cuu": "THEO_DOI",
@@ -539,13 +319,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DGW": {
    "nghien_cuu": "THEO_DOI",
@@ -559,37 +334,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DHC": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": null,
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "DIG": {
-   "nghien_cuu": "LOAI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -600,20 +349,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
-  "DPG": {
+  "DIG": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -621,13 +364,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "DPG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "DPM": {
    "nghien_cuu": "THEO_DOI",
@@ -636,41 +389,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "DRI": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "trang không có bảng 12 quý để đối chiếu chéo"
-   ],
-   "doi_chieu": 0,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
-   "trong_ro": false,
-   "luan_diem_cu": "theo_doi",
+   "trong_ro": true,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DXG": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -681,16 +409,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "DXS": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -701,16 +424,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "EIB": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -721,13 +439,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "EVF": {
    "nghien_cuu": "THEO_DOI",
@@ -741,13 +454,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "FPT": {
    "nghien_cuu": "THEO_DOI",
@@ -756,20 +464,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "CLOSED",
-    "ngay_dong": "2026-11-16",
-    "ly_do": "đóng cửa 49.4 thấp hơn giá vốn 58.29 quá 15%"
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "FRT": {
    "nghien_cuu": "THEO_DOI",
@@ -783,20 +484,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "FTS": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -804,13 +499,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "GAS": {
    "nghien_cuu": "THEO_DOI",
@@ -824,16 +514,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "GEE": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -844,13 +529,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "GEX": {
    "nghien_cuu": "THEO_DOI",
@@ -864,13 +544,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "GMD": {
    "nghien_cuu": "THEO_DOI",
@@ -884,16 +559,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "GVR": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -904,13 +574,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HAG": {
    "nghien_cuu": "THEO_DOI",
@@ -924,13 +589,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HAH": {
    "nghien_cuu": "THEO_DOI",
@@ -944,13 +604,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HCM": {
    "nghien_cuu": "THEO_DOI",
@@ -964,13 +619,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HDB": {
    "nghien_cuu": "THEO_DOI",
@@ -984,16 +634,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HDC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1004,20 +649,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HDG": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1025,13 +664,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HHP": {
    "nghien_cuu": "THEO_DOI",
@@ -1045,13 +679,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HHV": {
    "nghien_cuu": "THEO_DOI",
@@ -1060,22 +689,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-29",
-    "cp": 4200,
-    "von": 39791598.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HPG": {
    "nghien_cuu": "THEO_DOI",
@@ -1084,22 +704,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-16",
-    "cp": 1900,
-    "von": 39769565.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
    "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HSG": {
    "nghien_cuu": "THEO_DOI",
@@ -1113,13 +724,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HUT": {
    "nghien_cuu": "THEO_DOI",
@@ -1133,20 +739,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "HVN": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1154,13 +754,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "IDC": {
    "nghien_cuu": "THEO_DOI",
@@ -1169,22 +764,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-16",
-    "cp": 1100,
-    "von": 37345935.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "KBC": {
    "nghien_cuu": "THEO_DOI",
@@ -1193,41 +779,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "KDC": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
-   "trong_ro": false,
-   "luan_diem_cu": "loai",
+   "trong_ro": true,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "KDH": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1238,20 +799,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "KHG": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1259,37 +814,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "KOS": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": null,
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "LPB": {
-   "nghien_cuu": "LOAI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1300,13 +829,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "LPB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "MBB": {
    "nghien_cuu": "THEO_DOI",
@@ -1315,22 +854,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-29",
-    "cp": 2000,
-    "von": 39459100.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
    "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MBS": {
    "nghien_cuu": "THEO_DOI",
@@ -1344,13 +874,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MCH": {
    "nghien_cuu": "THEO_DOI",
@@ -1364,16 +889,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MSB": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1384,13 +904,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MSN": {
    "nghien_cuu": "THEO_DOI",
@@ -1404,16 +919,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MSR": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "trang không có bảng 12 quý để đối chiếu chéo"
@@ -1424,45 +934,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "MWG": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "VERIFIED",
-   "bang_chung_chi_tiet": [
-    "hồ sơ v2 QA_PASS — 29 số đối chiếu BCTC gốc có trang",
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": null,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-16",
-    "cp": 1500,
-    "von": 112728840.0,
-    "ty_trong_muc_tieu": 12.0
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "trong_port",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": true,
-    "giai_ngan": true
-   }
-  },
-  "MZG": {
-   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1470,13 +949,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "MZG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "NAB": {
    "nghien_cuu": "THEO_DOI",
@@ -1490,37 +979,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "NAF": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": null,
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "NKG": {
-   "nghien_cuu": "LOAI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1531,13 +994,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "NKG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "NLG": {
    "nghien_cuu": "THEO_DOI",
@@ -1546,18 +1019,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "NT2": {
    "nghien_cuu": "THEO_DOI",
@@ -1571,16 +1039,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "NVB": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1591,16 +1054,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "NVL": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1611,13 +1069,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "OCB": {
    "nghien_cuu": "THEO_DOI",
@@ -1631,16 +1084,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "OIL": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "trang không có bảng 12 quý để đối chiếu chéo"
@@ -1651,37 +1099,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "OPC": {
    "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": null,
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "ORS": {
-   "nghien_cuu": "LOAI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1692,13 +1114,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "ORS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "PAN": {
    "nghien_cuu": "THEO_DOI",
@@ -1712,13 +1144,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PC1": {
    "nghien_cuu": "THEO_DOI",
@@ -1732,16 +1159,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PDR": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1752,16 +1174,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PET": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1772,20 +1189,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PHP": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "trang không có bảng 12 quý để đối chiếu chéo",
-    "chưa có luận điểm"
+    "trang không có bảng 12 quý để đối chiếu chéo"
    ],
    "doi_chieu": 0,
    "dau_tu": "NOT_READY",
@@ -1793,13 +1204,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PLX": {
    "nghien_cuu": "THEO_DOI",
@@ -1813,16 +1219,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PNJ": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1833,13 +1234,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "POW": {
    "nghien_cuu": "THEO_DOI",
@@ -1853,13 +1249,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PVD": {
    "nghien_cuu": "THEO_DOI",
@@ -1873,16 +1264,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PVP": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1893,13 +1279,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PVS": {
    "nghien_cuu": "THEO_DOI",
@@ -1913,13 +1294,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "PVT": {
    "nghien_cuu": "THEO_DOI",
@@ -1933,20 +1309,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "REE": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1954,20 +1324,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "SAB": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -1975,16 +1339,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "SBT": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1995,16 +1354,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "SHB": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2015,13 +1369,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "SHS": {
    "nghien_cuu": "THEO_DOI",
@@ -2030,42 +1379,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "SJS": {
-   "nghien_cuu": "THEO_DOI",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
-   ],
-   "doi_chieu": 4,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
-  "SSB": {
-   "nghien_cuu": "LOAI",
+  "SJS": {
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2076,13 +1399,23 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
+  },
+  "SSB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "SSI": {
    "nghien_cuu": "THEO_DOI",
@@ -2096,16 +1429,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "STB": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2116,20 +1444,14 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "SZC": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)",
-    "chưa có luận điểm"
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
    "dau_tu": "NOT_READY",
@@ -2137,13 +1459,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": null,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "TCB": {
    "nghien_cuu": "THEO_DOI",
@@ -2157,13 +1474,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "TCH": {
    "nghien_cuu": "THEO_DOI",
@@ -2177,13 +1489,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "TCX": {
    "nghien_cuu": "THEO_DOI",
@@ -2197,33 +1504,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "TNG": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": false,
-   "luan_diem_cu": "loai",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "TPB": {
    "nghien_cuu": "THEO_DOI",
@@ -2232,65 +1514,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "VAB": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
-   "trong_ro": false,
-   "luan_diem_cu": "theo_doi",
+   "trong_ro": true,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "VBB": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-11-17",
-    "cp": 3300,
-    "von": 38833162.5,
-    "ty_trong_muc_tieu": 4.0
-   },
-   "trong_ro": false,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VC3": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2301,13 +1534,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VCB": {
    "nghien_cuu": "THEO_DOI",
@@ -2316,25 +1544,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-16",
-    "cp": 500,
-    "von": 28492675.0,
-    "ty_trong_muc_tieu": 8.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "trong_port",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VCG": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2345,13 +1564,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VCI": {
    "nghien_cuu": "THEO_DOI",
@@ -2360,41 +1574,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "VCR": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "trang không có bảng 12 quý để đối chiếu chéo"
-   ],
-   "doi_chieu": 0,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
-   "trong_ro": false,
-   "luan_diem_cu": "loai",
+   "trong_ro": true,
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VEA": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "trang không có bảng 12 quý để đối chiếu chéo"
@@ -2405,13 +1594,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VGC": {
    "nghien_cuu": "THEO_DOI",
@@ -2425,33 +1609,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
-  },
-  "VHC": {
-   "nghien_cuu": "NGOAI_RO",
-   "bang_chung": "PARTIAL",
-   "bang_chung_chi_tiet": [
-    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
-   ],
-   "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
-   "vi_the": {
-    "trang_thai": "NO_POSITION"
-   },
-   "trong_ro": false,
-   "luan_diem_cu": "theo_doi",
-   "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VHM": {
    "nghien_cuu": "THEO_DOI",
@@ -2460,18 +1619,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VIB": {
    "nghien_cuu": "THEO_DOI",
@@ -2480,21 +1634,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VIC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2505,16 +1654,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VIX": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2525,16 +1669,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VJC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2545,16 +1684,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VND": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2565,13 +1699,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VNM": {
    "nghien_cuu": "THEO_DOI",
@@ -2580,22 +1709,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
-    "trang_thai": "HOLDING",
-    "ngay_mo": "2026-10-29",
-    "cp": 600,
-    "von": 34671930.0,
-    "ty_trong_muc_tieu": 4.0
+    "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "nghien_cuu",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VPB": {
    "nghien_cuu": "THEO_DOI",
@@ -2609,16 +1729,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VPI": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2629,16 +1744,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VPL": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2649,13 +1759,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VRE": {
    "nghien_cuu": "THEO_DOI",
@@ -2664,21 +1769,16 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "CONDITIONAL",
+   "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "theo_doi",
    "tam_soat": null,
-   "v3": {
-    "watchlist": true,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VSC": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2689,16 +1789,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VTP": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2709,16 +1804,11 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   },
   "VTZ": {
-   "nghien_cuu": "LOAI",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2729,13 +1819,8 @@
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "luan_diem_cu": "loai",
    "tam_soat": null,
-   "v3": {
-    "watchlist": false,
-    "ready": false,
-    "giai_ngan": false
-   }
+   "tam_soat_ngay": ""
   }
  }
 }

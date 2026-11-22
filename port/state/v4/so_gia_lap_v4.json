@@ -1,0 +1,28 @@
+{
+ "phien_ban": "V4",
+ "luat": {
+  "cong": "READY (Tầm soát CONFIRMED)",
+  "ty_trong": {
+   "d70": 12.0,
+   "d60": 8.0
+  },
+  "cat": -0.15,
+  "co_lo": -0.1,
+  "tran_ma": 0.15,
+  "tran_nganh": 0.3,
+  "tran_tong": 0.9,
+  "toi_da_ma": 10,
+  "vao_mot_lan": true
+ },
+ "luat_hash": "c899bf8d0b",
+ "von": 1000000000,
+ "tien": 1000000000.0,
+ "mo_ngay": "2026-11-22",
+ "da_xu_ly": null,
+ "vi_the": {},
+ "lenh": [],
+ "nav": [],
+ "co": [],
+ "da_dong": [],
+ "ghi_chu": "Sổ giả lập V4: không phải lệnh thật. Chỉ mua mã READY (Tầm soát CONFIRMED)."
+}
