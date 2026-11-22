@@ -1,0 +1,106 @@
+{
+ "ngay_dong": "2026-11-22",
+ "ly_do": "anh Sơn 22/11/2026: bộ máy V4 thay V3 — đóng sổ cũ, mở sổ V4 (chỉ mua READY)",
+ "da_xu_ly": "2026-11-20",
+ "nav": 970226534,
+ "lai_pct": -2.98,
+ "vni_pct": -0.56,
+ "sut_giam_lon_nhat": -3.22,
+ "da_giai_ngan_pct": 43.8,
+ "so_lenh": 13,
+ "tu": "2026-10-15",
+ "den": "2026-11-20",
+ "vi_the": [
+  {
+   "ma": "MWG",
+   "cp": 1500,
+   "gia_von": 75.15,
+   "gia": 71.7,
+   "ty_trong": 11.1,
+   "lai_pct": -4.59,
+   "ngay_mo": "2026-10-16"
+  },
+  {
+   "ma": "CTG",
+   "cp": 1300,
+   "gia_von": 30.65,
+   "gia": 30.1,
+   "ty_trong": 4.0,
+   "lai_pct": -1.78,
+   "ngay_mo": "2026-10-16"
+  },
+  {
+   "ma": "HPG",
+   "cp": 1900,
+   "gia_von": 20.93,
+   "gia": 20.45,
+   "ty_trong": 4.0,
+   "lai_pct": -2.3,
+   "ngay_mo": "2026-10-16"
+  },
+  {
+   "ma": "HHV",
+   "cp": 4200,
+   "gia_von": 9.47,
+   "gia": 9.19,
+   "ty_trong": 4.0,
+   "lai_pct": -3.0,
+   "ngay_mo": "2026-10-29"
+  },
+  {
+   "ma": "VBB",
+   "cp": 3300,
+   "gia_von": 11.77,
+   "gia": 11.6,
+   "ty_trong": 3.9,
+   "lai_pct": -1.42,
+   "ngay_mo": "2026-11-17"
+  },
+  {
+   "ma": "IDC",
+   "cp": 1100,
+   "gia_von": 33.95,
+   "gia": 34.2,
+   "ty_trong": 3.9,
+   "lai_pct": 0.73,
+   "ngay_mo": "2026-10-16"
+  },
+  {
+   "ma": "MBB",
+   "cp": 2000,
+   "gia_von": 19.73,
+   "gia": 18.25,
+   "ty_trong": 3.8,
+   "lai_pct": -7.5,
+   "ngay_mo": "2026-10-29"
+  },
+  {
+   "ma": "ACV",
+   "cp": 900,
+   "gia_von": 41.06,
+   "gia": 36.5,
+   "ty_trong": 3.4,
+   "lai_pct": -11.11,
+   "ngay_mo": "2026-10-29"
+  },
+  {
+   "ma": "VNM",
+   "cp": 600,
+   "gia_von": 57.79,
+   "gia": 51.4,
+   "ty_trong": 3.2,
+   "lai_pct": -11.05,
+   "ngay_mo": "2026-10-29"
+  },
+  {
+   "ma": "VCB",
+   "cp": 500,
+   "gia_von": 56.99,
+   "gia": 50.2,
+   "ty_trong": 2.6,
+   "lai_pct": -11.91,
+   "ngay_mo": "2026-10-16"
+  }
+ ],
+ "ghi_chu": "Ảnh chốt tính bằng port/sim.py (V3) trên giá đóng cửa phiên 2026-11-20. Sổ chỉ đọc — không xử lý phiên mới."
+}
