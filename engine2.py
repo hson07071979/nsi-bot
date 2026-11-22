@@ -53,7 +53,6 @@ CFG = dict(
   max_n_in_loop=False,      # True = max_pos_n re-checked for every same-day entry
   rank_mode='score',        # same-session priority when capital is scarce (see RANKERS)
   cfo_mode='hard',          # hard | off | warn | sector | repeat   (see engine.risk_gate)
-  cfo_quy=5,                # R56 (21/11/2026): cong CFO xet tong 5 quy (4 = TTM cu)
   cfo_warn_mul=0.5,
   hs_from=2,                # first holding session where exits (incl. hard stop) are evaluated
   fill_ratio=1.0,           # fraction of the intended shares actually filled
@@ -431,7 +430,7 @@ def prep_masks(d, I, C):
     return base_rng, base_ok, TOPN, trig
 
 _RESEARCH_DEFAULTS = dict(re_cfo_warn=False, icr_cfo_rescue=False, cfo_icr_min=3.0,
-                          cfo_mode='hard', cfo_warn_mul=0.5, cfo_growth_min=0.30, cfo_quy=5)
+                          cfo_mode='hard', cfo_warn_mul=0.5, cfo_growth_min=0.30)
 
 def reset_research_state():
     """engine.CFG la bien toan cuc: run() ghi cac nut nghien cuu CFO/ICR vao do. Sau moi lan
@@ -455,7 +454,6 @@ def _run_core(cfg=None, log=True):
     _eng.CFG['cfo_mode']=C.get('cfo_mode','hard')
     _eng.CFG['cfo_warn_mul']=C.get('cfo_warn_mul',0.5)
     _eng.CFG['cfo_growth_min']=C.get('cfo_growth_min',0.30)
-    _eng.CFG['cfo_quy']=int(C.get('cfo_quy',5))          # R56: tong 5 quy (PROD) / 4 = TTM cu
     import allocator as AL
     _rng=np.random.default_rng(int(C.get('miss_seed',1)))
     _fm=set(tuple(x) for x in (C.get('force_miss') or []))

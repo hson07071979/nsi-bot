@@ -32,7 +32,7 @@ GROUP_VI = {
     'vol_1.4-1.6': 'Khối lượng 1,4–1,6×', 'vol_1.2-1.4': 'Khối lượng 1,2–1,4×',
     'pct_0-1': 'Biên độ thiếu 0–1 điểm %', 'pct_1-2': 'Biên độ thiếu 1–2 điểm %',
     'base_24-28': 'Nền 24–28%', 'base_28-32': 'Nền 28–32%',
-    'cfo': 'CFO 5 quý âm', 'risk': 'Rủi ro khác (ICR, D/E, NPL, CAR)', 'score_35-45': 'CANSLIM 35–45',
+    'cfo': 'CFO 4 quý âm', 'risk': 'Rủi ro khác (ICR, D/E, NPL, CAR)', 'score_35-45': 'CANSLIM 35–45',
     'cond9_1.2-1.4': 'Cond9 1,2–1,4 (lệnh dò bị bán)', 'cond9_<1.2': 'Cond9 < 1,2 (lệnh dò bị bán)',
 }
 ORDER = list(GROUP_VI)

@@ -214,7 +214,6 @@ if _pf.get('open') and _mn.get('trades'):
 # (a) the running config must be stamped and identical everywhere
 _h = D.get('prod_config_hash')
 check((D.get('cfg_prod') or {}).get('cfo_mode', 'hard') == 'hard', 'cfg_prod: cfo_mode khac hard (nut nghien cuu R28 lot vao PROD)')
-check(int((D.get('cfg_prod') or {}).get('cfo_quy', 4)) == 5, 'cfg_prod: cong CFO khong phai tong 5 quy (R56)')
 check(bool(_h) and (D.get('cfg_prod') or {}).get('prod_config_hash') == _h,
       'thieu / lech prod_config_hash giua site_data va cfg_prod')
 check(bool(D.get('spec')) and bool(D.get('spec_u')),

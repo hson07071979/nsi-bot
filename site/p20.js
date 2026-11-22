@@ -75,7 +75,7 @@ const DICH = [
   [/cổng nào/g, 'điều kiện nào'], [/cổng dòng tiền/g, 'điều kiện dòng tiền'], [/cổng/gi, 'điều kiện'],
   [/bộ máy chín lớp/g, 'hệ thống'], [/qua đủ chín lớp/g, 'qua đủ mọi điều kiện'], [/chín lớp/g, 'hệ thống'], [/bộ máy/g, 'hệ thống'],
   // ---- tai chinh ----
-  [/CFO < 0/g, 'Dòng tiền kinh doanh âm'], [/CFO 12T/g, 'DÒNG TIỀN KD 12 THÁNG'], [/CFO 5 quý/g, 'DÒNG TIỀN KD 5 QUÝ'], [/\bCFO\b/g, 'dòng tiền kinh doanh'],
+  [/CFO < 0/g, 'Dòng tiền kinh doanh âm'], [/CFO 12T/g, 'DÒNG TIỀN KD 12 THÁNG'], [/\bCFO\b/g, 'dòng tiền kinh doanh'],
   [/ICR ([\d.,]+) < ([\d.,]+)/g, 'Khả năng trả lãi vay $1 < $2'], [/\bICR\b/g, 'TRẢ LÃI VAY'],
   [/NPL ([\d.,]+%) > ([\d.,]+%)/g, 'Nợ xấu $1 > $2'], [/\bNPL\b/g, 'Nợ xấu'], [/\bCAR\b/g, 'An toàn vốn'],
   [/D\/E/g, 'NỢ/VỐN'],
