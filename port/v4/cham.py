@@ -18,6 +18,7 @@ Claude chấm Top 20 trong đợt review quý (anh Sơn chốt 22/11). Mỗi mã
              "chat_luong": {...0-15}, "thoi_diem": {...0-10}},
     "pitch": {"why","now","mis","chg","bad","miss","alt"}                           # 7 câu — bắt buộc để vào Pitch 8
   }
+Anh Sơn 22/11 (đợt 1 "hơi lỏng"): điểm thời điểm ≤ thế nền máy đo (sang.the_nen.tran); mã ĐÔNG NGƯỜI catalyst ≤ 12.
 Máy KHÔNG tự cho điểm. Máy chỉ HẠ điểm khi điểm không khớp bằng chứng (ghi rõ vì sao) — `kiem()`.
 """
 from __future__ import annotations
@@ -25,10 +26,11 @@ from __future__ import annotations
 from . import luu as IO
 
 THANG = dict(catalyst=30, bang_chung=25, dinh_gia=20, chat_luong=15, thoi_diem=10)
-PHIEN_BAN = 'thang-30-25-20-15-10/claude-cham/2026-11-22'
+PHIEN_BAN = 'thang-30-25-20-15-10/claude-cham/the-nen/2026-11-22'
+CATALYST_DONG = 12
 LOAI = ('phuc_hoi_chu_ky', 'bi_ha_dinh_gia', 'tai_cau_truc', 'tang_truong_gia_hop_ly', 'mo_khoa_tai_san', 'tich_luy_dai_han',
         'tinh_huong_dac_biet', 'khong_co_co_hoi')
-TRAN_BANG_CHUNG = dict(VERIFIED=25, PARTIAL=18, STALE=8, CONFLICT=0, MISSING=0)
+TRAN_BANG_CHUNG = dict(VERIFIED=25, PARTIAL=14, STALE=6, CONFLICT=0, MISSING=0)   # anh Sơn 22/11: siết — chưa đọc thuyết minh thì chưa quá nửa
 CAU_PITCH = ('why', 'now', 'mis', 'chg', 'bad', 'miss', 'alt')
 
 
@@ -72,10 +74,18 @@ def kiem(ph: dict, sang: dict, tt: dict, dg: dict, ky_nay: str) -> dict:
     if (sang.get('chu_ky') or {}).get('vi_tri') == 'dinh' and tp['catalyst'] > 15 and not (ph.get('giai_thich_chu_ky') or '').strip():
         ha.append('máy cờ ĐỈNH CHU KỲ lợi nhuận, catalyst > 15 mà không giải thích vì sao không phải bẫy đỉnh → 15')
         tp['catalyst'] = 15.0
+    # anh Sơn 22/11: đông người → khó có chuyện thị trường định giá sai, khó chạy
+    if ((sang.get('the_nen') or {}).get('do_dong') or {}).get('muc') == 'dong' and tp['catalyst'] > CATALYST_DONG:
+        ha.append(f"mã ĐÔNG NGƯỜI (nhiều người để ý) → catalyst {tp['catalyst']:.0f} chặn {CATALYST_DONG}")
+        tp['catalyst'] = float(CATALYST_DONG)
+    tn = (sang.get('the_nen') or {}).get('tran')
+    if isinstance(tn, (int, float)) and tp['thoi_diem'] > tn:
+        ha.append(f"thời điểm {tp['thoi_diem']:.0f} vượt thế nền máy đo {tn} ({'; '.join((sang.get('the_nen') or {}).get('ly_do') or [])}) → {tn}")
+        tp['thoi_diem'] = float(tn)
     # bằng chứng không vượt trạng thái dữ liệu
     tran = TRAN_BANG_CHUNG.get((tt or {}).get('bang_chung'), 0)
     if (tt or {}).get('bang_chung') == 'PARTIAL' and (tt or {}).get('doi_chieu') == 0:
-        tran = 12
+        tran = 10
     if tp['bang_chung'] > tran:
         ha.append(f"bằng chứng {tp['bang_chung']:.0f} vượt trần {tran} của trạng thái dữ liệu {(tt or {}).get('bang_chung')} → {tran}")
         tp['bang_chung'] = float(tran)

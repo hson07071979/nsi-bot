@@ -15,11 +15,62 @@ Máy làm đúng 3 việc, KHÔNG xếp hạng đầu tư:
       (1) lợi nhuận lõi thật — CFO xác nhận   (2) tăng trưởng không chậm lại
       (3) lý do giảm nằm ngoài doanh nghiệp  (4) giá đã ổn định (nền chặt, khối lượng co)
 Thứ tự hàng chờ chỉ để Claude đọc trước mã nào — KHÔNG phải thứ hạng đầu tư.
+
+Anh Sơn 22/11/2026 (sau đợt chấm 1 "hơi lỏng"): mã vol to, quá nhiều người để ý (kiểu HPG) khó chạy, khó tăng —
+ƯU TIÊN mã NỀN DƯỚI, nền chặt, ÍT VOL, khối lượng XIẾT nền. Máy đo "THẾ NỀN" (the_nen) bằng 4 thứ có sẵn:
+  vị trí trong biên 52 tuần (thấp = nền dưới) · nền 30 phiên · khối lượng 20 phiên / 120 phiên (cạn = xiết) ·
+  ĐỘ ĐÔNG = hạng giá trị giao dịch TB20 trong rổ (top 10% hoặc ≥ 300 tỷ/phiên = đông người).
+  → the_nen.tran (0–10) là TRẦN điểm thời điểm của phiếu chấm; mã "đông" bị chặn catalyst ≤ 12 (cham.kiem);
+  → hàng chờ đọc theo thế nền trước.
 """
 from __future__ import annotations
 
 NGUONG = dict(tu_dinh_thap=-0.15, nen_chat=0.20, nen_rat_chat=0.12, nganh_day=-0.20, vol_co=0.90,
-              chu_ky_dinh=1.5, chu_ky_day=0.67, cfo_lnst=0.8, cham_lai=0.10, lech_nganh=0.10)
+              chu_ky_dinh=1.5, chu_ky_day=0.67, cfo_lnst=0.8, cham_lai=0.10, lech_nganh=0.10,
+              nen_duoi=0.35, nen_giua=0.60, vol_can=0.70, gtgd_dong=300.0, hang_dong=0.10, hang_vua=0.30)
+
+
+def do_dong(ro: list[str], lk: dict) -> dict[str, dict]:
+    """Hạng giá trị giao dịch TB20 (tỷ đồng) trong rổ → dong | vua | it | thieu."""
+    g = {m: (lk.get(m) or {}).get('gtgd') for m in ro}
+    co = sorted((m for m in ro if isinstance(g[m], (int, float))), key=lambda m: -g[m])
+    n = max(len(co), 1)
+    out = {m: dict(muc='thieu', gtgd=None, hang=None) for m in ro}
+    for i, m in enumerate(co, 1):
+        pct = i / n
+        muc = 'dong' if (pct <= NGUONG['hang_dong'] or g[m] >= NGUONG['gtgd_dong']) else ('vua' if pct <= NGUONG['hang_vua'] else 'it')
+        out[m] = dict(muc=muc, gtgd=round(float(g[m]), 1), hang=i, tren=len(co))
+    return out
+
+
+def the_nen(f: dict, dd: dict) -> dict:
+    """Thế nền 0–10 (trần điểm thời điểm). Đủ cả 4 (nền dưới, nền ≤ 8%, vol ≤ 70%, ít người) = 10."""
+    tran, ly = 10, []
+    vt, nen, vol = f.get('vi_tri_52w'), f.get('nen30'), f.get('vol_ratio')
+    if vt is None:
+        tran -= 2; ly.append('thiếu vị trí 52 tuần −2')
+    elif vt > NGUONG['nen_giua']:
+        tran -= 4; ly.append(f'giá ở nửa trên biên 52 tuần ({vt:.0%}) −4')
+    elif vt > NGUONG['nen_duoi']:
+        tran -= 2; ly.append(f'nền giữa biên 52 tuần ({vt:.0%}) −2')
+    if nen is None or nen > NGUONG['nen_chat']:
+        tran -= 4; ly.append('nền lỏng/thiếu −4')
+    elif nen > NGUONG['nen_rat_chat']:
+        tran -= 2; ly.append(f'nền {nen:.0%} chưa rất chặt −2')
+    elif nen > 0.08:
+        tran -= 1; ly.append(f'nền {nen:.0%} −1')
+    if vol is None:
+        tran -= 2; ly.append('thiếu khối lượng −2')
+    elif vol > 1.0:
+        tran -= 4; ly.append(f'khối lượng {vol:.0%} mức thường — không xiết −4')
+    elif vol > NGUONG['vol_can']:
+        tran -= 2; ly.append(f'khối lượng {vol:.0%} — chưa cạn −2')
+    muc = (dd or {}).get('muc')
+    if muc == 'dong':
+        tran -= 4; ly.append(f"ĐÔNG NGƯỜI: GTGD TB20 {dd['gtgd']:.0f} tỷ, hạng {dd['hang']}/{dd['tren']} −4")
+    elif muc == 'vua':
+        tran -= 2; ly.append(f"thanh khoản lớn: hạng {dd['hang']}/{dd['tren']} −2")
+    return dict(tran=max(tran, 0), ly_do=ly, vi_tri_52w=vt, do_dong=dd)
 
 
 def _v(ct: dict, k: str):
@@ -104,8 +155,9 @@ def bon_dieu_kien(ct: dict, f: dict, nganh_tu_dinh) -> list[dict]:
     return out
 
 
-def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict]) -> dict:
+def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict], lk: dict | None = None) -> dict:
     pb = {r.get('ma'): r for r in pool_bang or [] if r.get('ma')}
+    DD = do_dong(ro, lk or {})
     out = {}
     for m in ro:
         ct, tt, p = CT.get(m) or {}, TT.get(m) or {}, pb.get(m) or {}
@@ -119,7 +171,13 @@ def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict]) -> dict:
         if ng is not None and ng <= NGUONG['nganh_day']:
             co.append(f'ngành ở vùng đáy: trung vị ngành cách đỉnh {ng:.0%}')
         if f.get('vol_ratio') is not None and f['vol_ratio'] <= NGUONG['vol_co']:
-            co.append(f"khối lượng co: {f['vol_ratio']:.0%} mức thường")
+            co.append(f"khối lượng {'cạn — xiết nền' if f['vol_ratio'] <= NGUONG['vol_can'] else 'co'}: {f['vol_ratio']:.0%} mức thường")
+        if f.get('vi_tri_52w') is not None and f['vi_tri_52w'] <= NGUONG['nen_duoi']:
+            co.append(f"nền dưới: giá ở {f['vi_tri_52w']:.0%} biên 52 tuần")
+        tn = the_nen(f, DD.get(m))
+        if (DD.get(m) or {}).get('muc') == 'dong':
+            canh_bao.append(f"ĐÔNG NGƯỜI: GTGD TB20 {DD[m]['gtgd']:.0f} tỷ/phiên (hạng {DD[m]['hang']}/{DD[m]['tren']}) — "
+                            'nhiều người để ý, khó chạy; catalyst bị chặn 12')
         ck = chu_ky(ct)
         if ck['vi_tri'] == 'day':
             co.append(f"lợi nhuận ở vùng đáy chu kỳ: 4 quý = {ck['ty_le']:.0%} trung vị 3 năm")
@@ -143,10 +201,10 @@ def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict]) -> dict:
                       so_dk_ap_dung=len(ap), ty_le_dk=round(sum(1 for x in ap if x['ket_qua'] == 'dat') / len(ap), 3) if ap else 0.0,
                       tin_hieu=dict(tu_dinh=f.get('tu_dinh'), nen30=f.get('nen30'), vol_ratio=f.get('vol_ratio'), nganh_tu_dinh=ng,
                                     vi_sao_pool=p.get('vi_sao') or []),
-                      hang_cho=bool(not cg and phuc_hoi), nhom=ct.get('nhom'))
+                      the_nen=tn, hang_cho=bool(not cg and phuc_hoi), nhom=ct.get('nhom'))
     cho = [m for m in ro if out[m]['hang_cho']]
-    # thứ tự đọc: tỷ lệ đạt 4 điều kiện cao trước; cùng số điều kiện thì NỀN CHẶT HƠN trước (anh Sơn 28/10: nền chặt xếp cao hơn)
-    # (ngân hàng/CK không áp dụng được điều kiện CFO → so theo TỶ LỆ đạt trên số điều kiện áp dụng được)
-    cho.sort(key=lambda m: (-out[m]['ty_le_dk'], out[m]['tin_hieu']['nen30'], m))
+    # thứ tự đọc (anh Sơn 22/11): THẾ NỀN trước (nền dưới, chặt, vol cạn, ít người); rồi tỷ lệ đạt 4 điều kiện
+    # (ngân hàng/CK không áp dụng được điều kiện CFO → so theo TỶ LỆ); rồi nền chặt hơn
+    cho.sort(key=lambda m: (-out[m]['the_nen']['tran'], -out[m]['ty_le_dk'], out[m]['tin_hieu']['nen30'], m))
     return dict(ma=out, hang_cho=cho, nguong=NGUONG,
                 luu_y='Máy chỉ sàng — thứ tự hàng chờ là thứ tự Claude đọc, KHÔNG phải xếp hạng đầu tư.')

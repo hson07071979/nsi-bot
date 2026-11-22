@@ -15,7 +15,9 @@ Vì sao có file này: bản v0 qua hết test code nhưng SAI Ý — máy tự 
       khi nào tiền về).
   Y6  Không ép đủ số; Top 20/8/5 không tự thành READY; cổng rủi ro cứng không bị điểm bù.
   Y7  Không đưa nhận định chưa kiểm chứng thành dữ kiện: điểm không có lý do + bằng chứng = 0; bằng chứng không vượt
-      trạng thái dữ liệu.
+      trạng thái dữ liệu (PARTIAL ≤ 14, chưa đối chiếu ≤ 10 — siết 22/11 vì đợt chấm 1 "hơi lỏng").
+  Y8  (22/11) Mã vol to, nhiều người để ý (kiểu HPG) khó chạy — ưu tiên NỀN DƯỚI, nền chặt, ÍT VOL, khối lượng XIẾT nền;
+      mã đông người catalyst ≤ 12; điểm thời điểm ≤ thế nền máy đo; catalyst < 12 không vào Pitch nhờ định giá.
 """
 import json
 import os
@@ -33,8 +35,8 @@ def ct(nhom='san_xuat', loai='thuong', **v):
     return dict(co=True, nhom=nhom, loai_bctc=loai, ky='Q3/26', chi_tieu={k: dict(v=x) for k, x in v.items()})
 
 
-def pool(ma, tu_dinh, nen30, vol=0.8, nganh=-0.25):
-    return dict(ma=ma, f=dict(tu_dinh=tu_dinh, nen30=nen30, vol_ratio=vol), nganh_tu_dinh=nganh, vi_sao=[])
+def pool(ma, tu_dinh, nen30, vol=0.8, nganh=-0.25, vt=None):
+    return dict(ma=ma, f=dict(tu_dinh=tu_dinh, nen30=nen30, vol_ratio=vol, vi_tri_52w=vt), nganh_tu_dinh=nganh, vi_sao=[])
 
 
 TT_OK = dict(bang_chung='PARTIAL', doi_chieu=4, bang_chung_chi_tiet=['khớp'])
@@ -74,11 +76,11 @@ class _Moi(unittest.TestCase):
         for p in ps:
             (d / f"{p['ma']}.json").write_text(json.dumps(p, ensure_ascii=False), encoding='utf-8')
 
-    def chay(self, CT, POOL, TT=None, DG=None, ngay=date(2026, 11, 22)):
+    def chay(self, CT, POOL, TT=None, DG=None, ngay=date(2026, 11, 22), LK=None):
         ro = sorted(CT)
         TT = TT or {m: TT_OK for m in ro}
         DG = DG or {m: dict(co=True, kich_ban={'base': {'so_voi_gia': 0.2}}) for m in ro}
-        S = self.SG.sang(ro, CT, TT, POOL)
+        S = self.SG.sang(ro, CT, TT, POOL, LK)
         return S, self.P.chay(ro, S, TT, DG, ngay, {}, {})
 
 
@@ -139,7 +141,7 @@ class Y3_PhucHoi4DieuKien(_Moi):
 
     def test_ngan_hang_khong_bi_thiet_vi_dieu_kien_cfo(self):
         CT = {'NH': ct(nhom='ngan_hang', loai='ngan_hang', **CT_BT), 'SX': ct(**dict(CT_BT, tang_lnst_quy_yoy=-0.2))}
-        _, out = self.chay(CT, [pool('NH', -0.3, 0.12), pool('SX', -0.3, 0.05)])
+        _, out = self.chay(CT, [pool('NH', -0.3, 0.06), pool('SX', -0.3, 0.05)])   # cùng thế nền → so 4 điều kiện
         self.assertEqual(out['hang_cho'][0], 'NH', 'ngân hàng đạt 3/3 điều kiện áp dụng được phải đứng trên mã đạt 3/4')
 
     def test_tang_truong_cham_lai_bi_bat(self):
@@ -219,7 +221,9 @@ class Y7_KhongBiaDuKien(_Moi):
 
     def test_bang_chung_khong_vuot_trang_thai_du_lieu(self):
         k = self.CH.kiem(phieu('A', d=(20, 25, 15, 12, 8)), {}, dict(bang_chung='PARTIAL', doi_chieu=0), {}, '2026Q4')
-        self.assertEqual(k['thanh_phan']['bang_chung'], 12, 'số API chưa đối chiếu chéo → trần 12/25')
+        self.assertEqual(k['thanh_phan']['bang_chung'], 10, 'số API chưa đối chiếu chéo → trần 10/25')
+        k = self.CH.kiem(phieu('A', d=(20, 25, 15, 12, 8)), {}, TT_OK, {}, '2026Q4')
+        self.assertEqual(k['thanh_phan']['bang_chung'], 14, 'PARTIAL (chưa đọc thuyết minh) → trần 14/25')
 
     def test_dinh_gia_cao_khi_may_bao_am_phai_co_dinh_gia_rieng(self):
         dg = dict(co=True, kich_ban={'base': {'so_voi_gia': -0.3}})
@@ -234,3 +238,36 @@ class Y7_KhongBiaDuKien(_Moi):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Y8_NenDuoiItVol(_Moi):
+    LK = dict(DONG=dict(gtgd=420.0), VUA=dict(gtgd=15.0), IT=dict(gtgd=30.0), **{f'X{i}': dict(gtgd=50.0 + i) for i in range(40)})
+
+    def _ct(self):
+        return {m: ct(**CT_BT) for m in self.LK}
+
+    def test_ma_dong_nguoi_vol_to_xep_sau_ma_nen_duoi_vol_can(self):
+        POOL = [pool('DONG', -0.22, 0.06, vol=0.94, vt=0.30), pool('IT', -0.30, 0.10, vol=0.55, vt=0.10),
+                pool('VUA', -0.25, 0.08, vol=0.80, vt=0.20)] + [pool(f'X{i}', -0.05, 0.40) for i in range(40)]
+        S, out = self.chay(self._ct(), POOL, LK=self.LK)
+        self.assertEqual(out['hang_cho'][:3], ['IT', 'VUA', 'DONG'], 'nền dưới + vol cạn + ít người đọc trước mã đông người dù nền chặt hơn')
+        self.assertEqual(S['ma']['DONG']['the_nen']['do_dong']['muc'], 'dong')
+        self.assertTrue(any('ĐÔNG NGƯỜI' in c for c in S['ma']['DONG']['canh_bao']))
+        self.assertEqual(S['ma']['IT']['the_nen']['tran'], 9)
+
+    def test_dong_nguoi_chan_catalyst_va_thoi_diem_theo_the_nen(self):
+        POOL = [pool('DONG', -0.22, 0.06, vol=0.94, vt=0.30)] + [pool(m, -0.05, 0.40) for m in self.LK if m != 'DONG']
+        S, _ = self.chay(self._ct(), POOL, LK=self.LK)
+        k = self.CH.kiem(phieu('DONG', d=(25, 14, 15, 12, 9)), S['ma']['DONG'], TT_OK, {}, '2026Q4')
+        self.assertEqual(k['thanh_phan']['catalyst'], 12, 'nhiều người để ý → khó có sai lệch giá lớn → catalyst ≤ 12')
+        self.assertEqual(k['thanh_phan']['thoi_diem'], S['ma']['DONG']['the_nen']['tran'])
+        self.assertLess(S['ma']['DONG']['the_nen']['tran'], 6, 'vol 94% + đông người không thể là thời điểm tốt')
+
+    def test_catalyst_yeu_khong_vao_pitch_nho_dinh_gia(self):
+        self.nop(phieu('A', d=(11, 14, 20, 12, 8)), phieu('B', d=(14, 14, 12, 12, 8)))
+        CT = {'A': ct(**CT_BT), 'B': ct(**CT_BT)}
+        _, out = self.chay(CT, [pool('A', -0.3, 0.06, vol=0.5, vt=0.1), pool('B', -0.3, 0.06, vol=0.5, vt=0.1)])
+        self.assertIn('A', out['top20'])
+        self.assertNotIn('A', out['pitch8'], 'catalyst 11/30 mà định giá 20/20 vẫn không được vào Pitch')
+        self.assertIn('B', out['pitch8'])
+        self.assertIn('catalyst < 12', out['ly_do_dung']['A'])
