@@ -158,61 +158,34 @@ def _dg(base, bear=-0.1, bull=0.5, tin='trung_binh'):
 
 
 class TestPheu(_Kho):
-    def _du_lieu(self, n=30):
-        ro = [f'M{i:02d}' for i in range(n)]
-        CT = {m: _ct(tang_lnst_quy_yoy=i / n, tang_lnst_ttm=i / n, tang_doanh_thu_quy_yoy=i / n, bien_gop_quy_thay_doi_yoy=0.0,
-                     roe_ttm=0.1 + i / 300, cfo_tren_lnst=1.0, no_vay_rong_tren_ebitda=1.0, bao_phu_lai_vay=10)
-              for i, m in enumerate(ro)}
-        DG = {m: _dg(0.3 if i % 2 else -0.05) for i, m in enumerate(ro)}
-        TT = {m: _tt(m) for m in ro}
-        return ro, CT, DG, TT
+    """Phễu v1: máy sàng + Claude chấm (logic ý anh Sơn ở tests/test_port_v4_logic.py). Ở đây chỉ kiểm sổ chốt."""
+    def _chay(self, ngay, phieu_ma=()):
+        import v4.sang, v4.cham, importlib
+        importlib.reload(v4.cham); importlib.reload(v4.sang); importlib.reload(self.P)
+        ro = [f'M{i:02d}' for i in range(10)]
+        CT = {m: _ct(lnst_me_ttm=100, lnst_me_ttm_lui4=95, lnst_me_ttm_lui8=90, cfo_tren_lnst=1.0, tang_lnst_quy_yoy=0.1,
+                     tang_lnst_ttm=0.1) for m in ro}
+        TT = {m: _tt(m, doi_chieu=4) for m in ro}
+        d = Path(self.tmp.name) / 'cham'; d.mkdir(exist_ok=True)
+        for m in phieu_ma:
+            (d / f'{m}.json').write_text(json.dumps(dict(ma=m, ky=self.P._ky(ngay), loai_co_hoi='phuc_hoi_chu_ky', sai_khi=['x'],
+                chuoi_nhan_qua=[dict(noi_dung='n', bang_chung=['b'])] * 3,
+                diem={k: dict(d=v, ly_do='l', bang_chung=['b']) for k, v in (('catalyst', 25), ('bang_chung', 18), ('dinh_gia', 15),
+                                                                             ('chat_luong', 12), ('thoi_diem', 8))})), encoding='utf-8')
+        S = v4.sang.sang(ro, CT, TT, [dict(ma=m, f=dict(tu_dinh=-0.3, nen30=0.1, vol_ratio=0.8), nganh_tu_dinh=-0.25) for m in ro])
+        return self.P.chay(ro, S, TT, {m: _dg(0.3) for m in ro}, ngay, {}, {})
 
-    def test_khong_tu_ready_va_cong_cung(self):
-        ro, CT, DG, TT = self._du_lieu()
-        CT['M29']['chi_tieu']['no_vay_rong_tren_ebitda'] = dict(v=9.0)     # điểm cao nhất nhưng vướng cổng
-        TT['M28'] = _tt('M28', bang_chung='CONFLICT', bang_chung_chi_tiet=['lệch'])
-        out = self.P.chay(ro, CT, DG, TT, {}, {}, date(2026, 11, 22), {m: 10.0 for m in ro}, {})
-        self.assertNotIn('M29', out['top20'])
-        self.assertNotIn('M28', out['top20'])
-        self.assertIn('M29', out['vuong_cong'])
-        for m in out['pitch8']:
-            self.assertGreater(DG[m]['kich_ban']['base']['so_voi_gia'], 0)
-        self.assertTrue(set(out['tam_soat5']) <= set(out['pitch8']) <= set(out['top20']))
-        self.assertNotIn('READY', json.dumps(out['tang']), 'phễu không bao giờ sinh READY')
-
-    def test_khong_ep_du_so(self):
-        ro, CT, DG, TT = self._du_lieu(12)
-        for m in ro:
-            DG[m] = _dg(-0.2)
-        out = self.P.chay(ro, CT, DG, TT, {}, {}, date(2026, 11, 22), {}, {})
-        self.assertLessEqual(len(out['top20']), 12)
-        self.assertEqual(out['pitch8'], [], 'base âm hết → Pitch 8 rỗng, không ép đủ')
-        self.assertEqual(out['tam_soat5'], [])
-
-    def test_chot_quy_va_so_chi_noi_them(self):
-        ro, CT, DG, TT = self._du_lieu()
-        a = self.P.chay(ro, CT, DG, TT, {}, {}, date(2026, 11, 22), {}, {})
-        CT['M00']['chi_tieu']['tang_lnst_quy_yoy'] = dict(v=99)      # hôm sau điểm đổi
-        b = self.P.chay(ro, CT, DG, TT, {}, {}, date(2026, 11, 23), {}, {})
-        self.assertEqual(a['top20'], b['top20'], 'trong quý danh sách đã chốt không đổi')
+    def test_chot_quy_so_chi_noi_them_va_chot_lai_khi_nop_phieu(self):
+        a = self._chay(date(2026, 11, 22))
+        self.assertEqual(a['top20'], [])
+        b = self._chay(date(2026, 11, 23), phieu_ma=('M01', 'M02'))
+        self.assertEqual(sorted(b['top20']), ['M01', 'M02'], 'Claude nộp phiếu trong quý → chốt lại')
+        c = self._chay(date(2026, 11, 24), phieu_ma=('M01', 'M02'))
         so = json.loads((Path(self.tmp.name) / 'pheu_so.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(so), 1)
-        c = self.P.chay(ro, CT, DG, TT, {}, {}, date(2027, 1, 5), {}, {})
-        so = json.loads((Path(self.tmp.name) / 'pheu_so.json').read_text(encoding='utf-8'))
-        self.assertEqual([x['ky'] for x in so], ['2026Q4', '2027Q1'])
-        self.assertEqual(so[0]['top20'], a['top20'], 'kỳ cũ không bị viết lại')
-        self.assertEqual(c['ky_chot'], '2027Q1')
-        # đổi phiên bản logic giữa quý → chốt lại, nối thêm, lần cũ còn nguyên
-        cu = dict(self.P.TRONG_SO)
-        self.P.TRONG_SO['phien_ban'] = 'thu-nghiem'
-        try:
-            self.P.chay(ro, CT, DG, TT, {}, {}, date(2027, 1, 6), {}, {})
-        finally:
-            self.P.TRONG_SO.clear(); self.P.TRONG_SO.update(cu)
-        so = json.loads((Path(self.tmp.name) / 'pheu_so.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(so), 3)
-        self.assertIn('chốt lại giữa quý', so[-1]['ly_do_chot'])
-        self.assertEqual(so[1]['ky'], '2027Q1')
+        self.assertEqual(len(so), 2, 'không nộp gì mới → không chốt thêm')
+        self.assertEqual(so[0]['top20'], [], 'lần chốt cũ giữ nguyên')
+        self.assertIn('số phiếu chấm 0 → 2', so[1]['ly_do_chot'])
+        self.assertEqual(c['id_chot'], b['id_chot'])
 
 
 class TestTamSoatTrangThai(_Kho):

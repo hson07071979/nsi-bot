@@ -14,9 +14,11 @@ from pathlib import Path
 
 from . import dinh_gia as V
 from . import facts as F
+from . import cham as CH
 from . import luu as IO
 from . import nganh as N
 from . import pheu as P
+from . import sang as SG
 from . import ro as R
 from . import tam_soat as TS
 from . import trang_thai as T
@@ -39,7 +41,6 @@ def chay(bundle: dict, D: dict, state: Path, root: Path, hom_nay: date, lay_bctc
     goc = (IO.rj(GOC_V1) or {}).get('ro_120')
     ro, bc_ro = R.chay(D, hom_nay, goc)
     luan = {x['luan']['ma']: x['luan'] for x in bundle.get('luan_diem') or [] if (x.get('luan') or {}).get('ma')}
-    kc = {x['luan']['ma']: x.get('kiem_chung') or [] for x in bundle.get('luan_diem') or [] if (x.get('luan') or {}).get('ma')}
     so_gl = IO.rj(state / 'so_gia_lap.json', {}) or {}
     ds_bctc = sorted(set(ro['ma']) | set(luan) | set(so_gl.get('vi_the') or {}))
     # 1. kho BCTC tăng dần
@@ -66,7 +67,13 @@ def chay(bundle: dict, D: dict, state: Path, root: Path, hom_nay: date, lay_bctc
     gia = {m: (lk.get(m) or {}).get('price') for m in ro['ma']}
     pb = dict(ro=ro['phien_ban'], gia_dinh_dinh_gia=V.GIA_DINH['phien_ban'], trong_so=P.TRONG_SO['phien_ban'], site_asof=D.get('asof'),
               facts={m: (F.doc_kho(m) or {}).get('phien_ban') for m in ro['ma']})
-    ph = P.chay(ro['ma'], CT, DG, TT['ma'], luan, lk, hom_nay, gia, pb, kc)
+    S = SG.sang(ro['ma'], CT, TT['ma'], ((bundle.get('pool') or {}).get('bang')) or [])
+    for m, t in luan.items():           # lý do V3 đã loại: hiện thành cờ cần đọc lại, không chặn, không bị bỏ qua lặng lẽ
+        if m in S['ma'] and t.get('trang_thai') == 'loai':
+            ld = [x.get('noi_dung') for x in (t.get('luan_diem') or []) if isinstance(x, dict) and x.get('nhan') == 'INTERPRETATION']
+            S['ma'][m]['canh_bao'].append('V3 đã LOẠI mã này: ' + ((ld[0] or '')[:220] if ld else 'xem luận điểm cũ'))
+    IO.wj(IO.STATE / 'sang.json', S, gon=True)
+    ph = P.chay(ro['ma'], S, TT['ma'], DG, hom_nay, gia, pb)
     # 5. Tầm soát: mã mới vào Top 5 có khung checklist (không ghi đè hồ sơ đã lập) → trạng thái lần 2 (có tầng phễu) → ghi
     TS.dam_bao_khung(ph['tam_soat5'], hom_nay)
     tt_kw['tam_soat'] = TS.tat_ca(hom_nay)
@@ -82,7 +89,7 @@ def chay(bundle: dict, D: dict, state: Path, root: Path, hom_nay: date, lay_bctc
         dinh_gia=dict(dinh_gia_duoc=sum(1 for m in ro['ma'] if DG[m].get('co')), tin_cay_thap=sum(1 for m in ro['ma'] if DG[m].get('tin_cay') == 'thap')),
         trang_thai=TT['thong_ke'], mau_thuan=TT['mau_thuan'],
         pheu=dict(ky_chot=ph['ky_chot'], ngay_chot=ph['ngay_chot'], top20=ph['top20'], pitch8=ph['pitch8'], tam_soat5=ph['tam_soat5'],
-                  so_vuong_cong=len(ph['vuong_cong']), bien_dong_hom_nay=ph['bien_dong_hom_nay']))
+                  so_vuong_cong=len(ph['vuong_cong']), hang_cho=len(ph['hang_cho']), da_cham=len(ph['da_cham'])))
     IO.wj(IO.STATE / 'tom_tat.json', tom)
     return tom
 
@@ -95,17 +102,18 @@ def goi_trang(ro_ma: list[str] | None = None) -> dict:
     dg = (IO.rj(S / 'dinh_gia.json', {}) or {}).get('ma') or {}
     ct = IO.rj(S / 'chi_tieu.json', {}) or {}
     ro = IO.rj(S / 'ro_120.json', {}) or {}
+    sg = IO.rj(S / 'sang.json', {}) or {}
     ma = sorted(set(ro_ma or ro.get('ma') or []) | set((tt.get('ma') or {}).keys()))
     ho = {}
     for m in ma:
         f = F.doc_kho(m) or {}
         ky = f.get('ky') or []
-        ho[m] = dict(tt=(tt.get('ma') or {}).get(m), dg=dg.get(m), ct=ct.get(m), diem=(ph.get('diem') or {}).get(m),
-                     hang=(ph.get('hang_hom_nay') or {}).get(m),
+        ho[m] = dict(tt=(tt.get('ma') or {}).get(m), dg=dg.get(m), ct=ct.get(m), cham=(ph.get('cham') or {}).get(m),
+                     phieu=CH.doc(m), sang=(sg.get('ma') or {}).get(m),
                      bctc=dict(so_quy=len(ky), ky_cuoi=(ky[-1] if ky else {}), so_sua=len(f.get('sua') or []), lay_luc=f.get('lay_luc'),
                                sua_gan=(f.get('sua') or [])[-5:]))
     ts = {m: {k: v for k, v in x.items()} for m, x in TS.tat_ca(date.fromisoformat(IO.hom_nay())).items()}
-    return dict(tam_soat=ts, tom_tat=IO.rj(S / 'tom_tat.json', {}), pheu={k: v for k, v in ph.items() if k not in ('diem', 'hang_hom_nay')},
+    return dict(tam_soat=ts, tom_tat=IO.rj(S / 'tom_tat.json', {}), pheu={k: v for k, v in ph.items() if k not in ('cham',)}, hang_cho=sg.get('hang_cho') or [],
                 ro=dict({k: v for k, v in ro.items() if k != 'ma'}, ma=ro.get('ma')), ma=ho, mau_thuan=tt.get('mau_thuan') or [],
                 pheu_so=[{k: v for k, v in x.items() if k not in ('diem',)} for x in (IO.rj(S / 'pheu_so.json', []) or [])[-8:]])
 
