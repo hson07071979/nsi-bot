@@ -33,7 +33,7 @@ ul{margin:4px 0;padding-left:18px}li{margin:2px 0}.empty{padding:18px;text-align
 </style></head><body><div class="wrap">
 <div class="top"><div><div class="tag">NSI · Nghiên cứu đầu tư V4 · ưu tiên nghiên cứu, không phải lệnh mua</div><h1>Hồ sơ → Lọc Port → Pitching → Tầm soát</h1>
 <div class="mut" id="meta">Đang tải…</div></div>
-<div class="nav"><a href="/port/cu">Lọc port (bản cũ)</a><a href="/port/mission">Mission V3</a><a href="/port/ho-so">Hồ sơ cũ</a><a href="/port/tam-soat">Tầm soát HAG/KDH</a></div></div>
+</div>
 <div class="bar"><input type="search" id="tim" placeholder="Tìm mã (Enter mở hồ sơ)…" aria-label="Tìm mã" list="dsma" style="min-width:240px"><datalist id="dsma"></datalist>
 <span class="mut" id="tim_kq"></span></div>
 <div id="banner"></div>
@@ -71,12 +71,12 @@ function the(m,i){const t=M(m),k=t.cham||{},ph=t.phieu||{},ld=(D.pheu.ly_do_dung
  ${(k.ha||[]).length?'<div class="q"><b>Máy hạ điểm vì</b><ul>'+k.ha.map(x=>'<li class="mut">'+esc(x)+'</li>').join('')+'</ul></div>':''}
  <div>${stt(m)}</div><div>${coMay(m)}</div>${kb(m)}${ld?'<div class="mut">Dừng ở tầng này: '+esc(ld)+'</div>':''}</div>`}
 function vePheu(){const p=D.pheu,tt=(D.tom_tat||{}).trang_thai||{},ready=((tt.dau_tu||{}).READY)||0;
- const o=[['ho_so','Hồ sơ DN',(D.ro.ma||[]).length+' mã'],['top20','Lọc Port',(p.top20||[]).length+' / 20'],['pitch8','Pitching',(p.pitch8||[]).length+' / 8'],['tam_soat5','Tầm soát',(p.tam_soat5||[]).length+' / 5'],['mau_thuan','Đối chiếu sổ',(D.mau_thuan||[]).length+' mục']];
+ const o=[['ho_so','Hồ sơ DN',(D.ro.ma||[]).length+' mã'],['top20','Lọc Port',(p.top20||[]).length+' / 20'],['pitch8','Pitching',(p.pitch8||[]).length+' / 8'],['tam_soat5','Tầm soát',(p.tam_soat5||[]).length+' / 5'],['mau_thuan','Sổ V4 + đối chiếu',(D.mau_thuan||[]).length+' mục']];
  $('#funnel').innerHTML=o.map(([k,a,b])=>`<button role="tab" class="${TAB===k?'on':''}" onclick="TAB='${k}';ve()"><span>${a}</span><b>${b}</b><span>${k==='tam_soat5'?'READY: '+ready:''}</span></button>`).join('')}
 function hangCho(){const ds=D.hang_cho_v4||[];if(!ds.length)return '<div class="empty">Hàng chờ trống.</div>';
  return `<div class="card scroll"><table><thead><tr><th>#</th><th>Mã</th><th>Nhóm</th><th class="r" title="0–10: nền dưới, nền chặt, khối lượng cạn, ít người để ý (anh Sơn 22/11). Là trần điểm thời điểm.">Thế nền</th><th>Cờ phục hồi (máy)</th><th>Cảnh báo (máy)</th><th>4 điều kiện mã bị hạ định giá</th></tr></thead><tbody>${ds.map((m,i)=>`<tr class="cl" onclick="mo('${m}')"><td>${i+1}</td><td><b>${m}</b></td><td>${esc((M(m).sang||{}).nhom)}</td><td class="r" title="${esc((((M(m).sang||{}).the_nen||{}).ly_do||[]).join(' · '))}"><b>${(((M(m).sang||{}).the_nen||{}).tran??'—')}</b>/10</td><td>${((M(m).sang||{}).co_hoi||[]).map(esc).join('<br>')}</td><td>${((M(m).sang||{}).canh_bao||[]).map(esc).join('<br>')}</td><td>${bonDk(m)}</td></tr>`).join('')}</tbody></table></div>`}
 function veTop20(){const p=D.pheu,ds=p.top20||[];
- let s=`<div class="card">Máy chỉ sàng và kiểm tra. Điểm là của Claude theo thang ${Object.keys(MAU).map(k=>TEN[k]+' '+p.trong_so[k]).join(' · ')} — mỗi điểm có lý do và bằng chứng; máy hạ điểm nào không khớp bằng chứng. Đã chấm kỳ này: ${(p.da_cham||[]).length} mã.</div>`;
+ let s=`<div class="card">Máy chỉ sàng và kiểm tra. Điểm là của Claude theo thang ${Object.keys(MAU).map(k=>TEN[k]+' '+((p.trong_so||{})[k]??{catalyst:30,bang_chung:25,dinh_gia:20,chat_luong:15,thoi_diem:10}[k])).join(' · ')} — mỗi điểm có lý do và bằng chứng; máy hạ điểm nào không khớp bằng chứng. Đã chấm kỳ này: ${(p.da_cham||[]).length} mã.</div>`;
  s+=ds.length?`<div class="grid" style="margin-top:10px">${ds.map((m,i)=>the(m,i)).join('')}</div>`:'<div class="empty">Chưa có mã nào được Claude chấm ≥ 50 điểm kỳ này — Top 20 rỗng là đúng thiết kế (không để máy tự chấm).</div>';
  s+=`<h3>Hàng chờ Claude đọc (${(D.hang_cho_v4||[]).length}) — thứ tự đọc, không phải xếp hạng đầu tư</h3>`+hangCho();
  const vc=p.vuong_cong||{};s+=`<h3>Vướng cổng rủi ro cứng (${Object.keys(vc).length})</h3><div class="card scroll"><table><tbody>${Object.entries(vc).map(([m,l])=>`<tr class="cl" onclick="mo('${m}')"><td><b>${m}</b></td><td>${l.map(esc).join('<br>')}</td></tr>`).join('')||'<tr><td>Không có</td></tr>'}</tbody></table></div>`;
@@ -98,13 +98,20 @@ function veHoSo(){let ds=(D.ro.ma||[]).slice();const q=LOC;if(q)ds=ds.filter(m=>
  const f=key[SORT[0]]||key.hang;ds.sort((a,b)=>{const x=f(a),y=f(b);return (x>y?1:x<y?-1:0)*SORT[1]});
  const tk=(D.tom_tat||{}).kho_bctc||{};
  return `<div class="card">Rổ phiên bản <b>${D.ro.phien_ban}</b> (hiệu lực ${esc(D.ro.hieu_luc_tu)}) · kho BCTC ${tk.co}/${tk.tong} mã · đủ 12 quý ${tk.du_12_quy} · có CĐKT ${tk.co_cdkt} · có thuyết minh số ${tk.co_thuyet_minh}
- <div class="mut">Hồ sơ văn bản cũ (v1) 110/111 cần viết lại theo QA 21/11 — đang thay bằng hồ sơ có cấu trúc; số liệu API là nguồn thứ cấp (PARTIAL) tới khi đối chiếu BCTC gốc.</div></div>
- <div class="bar"><select onchange="LOC=this.value;ve()" aria-label="Lọc"><option value="">Tất cả ${(D.ro.ma||[]).length} mã</option>${['TAM_SOAT5','PITCH8','TOP20','THEO_DOI','LOAI','VERIFIED','PARTIAL','CONFLICT','STALE','MISSING','READY','CONDITIONAL','REJECTED'].map(v=>`<option ${LOC===v?'selected':''} value="${v}">${v}</option>`).join('')}</select><span class="mut">${ds.length} mã</span></div>
+ <div class="mut">Hồ sơ văn bản V3 đã gỡ (22/11) — hồ sơ V4 viết lại theo phễu; số liệu API là nguồn thứ cấp (PARTIAL) tới khi đối chiếu BCTC gốc.</div></div>
+ <div class="bar"><select onchange="LOC=this.value;ve()" aria-label="Lọc"><option value="">Tất cả ${(D.ro.ma||[]).length} mã</option>${['TAM_SOAT5','PITCH8','TOP20','THEO_DOI','VERIFIED','PARTIAL','CONFLICT','STALE','MISSING','READY','CONDITIONAL','REJECTED'].map(v=>`<option ${LOC===v?'selected':''} value="${v}">${v}</option>`).join('')}</select><span class="mut">${ds.length} mã</span></div>
  <div class="card scroll"><table><thead><tr><th onclick="srt('ma')">Mã</th><th>Nhóm</th><th>Nghiên cứu</th><th>Bằng chứng</th><th>Đầu tư</th><th>Vị thế</th><th onclick="srt('quy')" class="r">BCTC</th><th onclick="srt('diem')" class="r">Điểm</th><th onclick="srt('base')" class="r">Base</th></tr></thead><tbody>
  ${ds.map(m=>{const t=M(m),tt=t.tt||{},b=t.bctc||{},k=b.ky_cuoi||{};return `<tr class="cl" onclick="mo('${m}')"><td><b>${m}</b></td><td>${esc((t.ct||{}).nhom)}</td><td>${esc(NC[tt.nghien_cuu]||tt.nghien_cuu)}</td><td>${pill(tt.bang_chung||'—',BCcls[tt.bang_chung])}</td><td>${pill(tt.dau_tu||'—',DTcls[tt.dau_tu])}</td><td>${esc((tt.vi_the||{}).trang_thai)}</td><td class="r">${esc(k.ky||'—')} <span class="mut">${b.so_quy||0}q · cb ${esc(k.published_at||'?')}</span></td><td class="r">${(t.cham||{}).diem??'—'}</td><td class="r">${pct((((t.dg||{}).kich_ban||{}).base||{}).so_voi_gia)}</td></tr>`}).join('')}</tbody></table></div>`}
 function srt(k){SORT=[k,SORT[0]===k?-SORT[1]:1];ve()}
+function veSo(){const t=(D.tom_tat||{}).so_v4||{},s=D.so_v4||{},l=s.luat||{},v=D.luu_tru_v3;
+ return `<h3>Sổ giả lập V4 (mở ${esc(s.mo_ngay||t.mo_ngay||'—')})</h3><div class="card">Chỉ mua mã <b>READY</b> (Tầm soát CONFIRMED) · điểm ≥ 70 → 12% NAV, 60–69 → 8% · vào một lần · trần mã 15% / ngành 30% / tổng 90% · tối đa 10 mã · cắt khi giá đóng cửa &lt; giá vốn −15% · vốn 1 tỷ, phí 0,15%/0,25%.
+ ${t.co_du_lieu?`<div>NAV <b>${Number(t.nav).toLocaleString('vi-VN')}</b> · lãi ${t.lai_pct}% · đã giải ngân ${t.da_giai_ngan_pct}% · tiền mặt ${t.tien_mat_pct}% · sụt giảm lớn nhất ${t.sut_giam_lon_nhat}%</div>`:'<div class="mut">Chưa có phiên nào sau ngày mở sổ.</div>'}
+ ${(t.ready_khong_mua||[]).length?'<div class="mut">READY nhưng điểm &lt; 60 (không mua): '+t.ready_khong_mua.map(x=>esc(x.ma)).join(', ')+'</div>':''}</div>
+ <div class="card scroll"><table><thead><tr><th>Mã</th><th class="r">CP</th><th class="r">Giá vốn</th><th class="r">Giá</th><th class="r">Tỷ trọng</th><th class="r">Lãi</th><th>Mở</th></tr></thead><tbody>${(t.vi_the||[]).map(x=>`<tr class="cl" onclick="mo('${x.ma}')"><td><b>${esc(x.ma)}</b></td><td class="r">${x.cp}</td><td class="r">${x.gia_von}</td><td class="r">${x.gia}</td><td class="r">${x.ty_trong}%</td><td class="r">${x.lai_pct}%</td><td>${esc(x.ngay_mo)}</td></tr>`).join('')||'<tr><td colspan=7>Chưa cầm mã nào — chưa có mã READY</td></tr>'}</tbody></table></div>
+ <div class="card scroll"><table><thead><tr><th>Ngày</th><th>Mã</th><th>Lệnh</th><th class="r">CP</th><th class="r">Giá</th><th>Lý do</th></tr></thead><tbody>${(s.lenh||[]).slice().reverse().map(x=>`<tr><td>${esc(x.ngay)}</td><td><b>${esc(x.ma)}</b></td><td>${esc(x.loai)}</td><td class="r">${x.cp}</td><td class="r">${x.gia}</td><td class="mut">${esc(x.ly_do)}</td></tr>`).join('')||'<tr><td colspan=6>Chưa có lệnh</td></tr>'}</tbody></table></div>
+ ${v?`<div class="mut">Sổ V3 đã đóng ${esc(v.ngay_dong)} (lưu trữ chỉ đọc): NAV ${Number(v.nav||0).toLocaleString('vi-VN')} · lãi ${v.lai_pct}% · ${v.so_lenh} lệnh · đang cầm lúc đóng: ${esc((v.vi_the||[]).map(x=>x.ma).join(', ')||'—')}</div>`:''}`}
 function veMauThuan(){const ds=D.mau_thuan||[];
- return `<div class="card">Mỗi chiều trạng thái có MỘT nguồn: vị thế = sổ giả lập · đầu tư = Tầm soát · bằng chứng = kho BCTC đối chiếu chéo · nghiên cứu = phễu. Các dòng dưới là chỗ các sổ cũ nói khác nhau.</div>
+ return veSo()+`<h3>Đối chiếu</h3><div class="card">Mỗi chiều trạng thái có MỘT nguồn: vị thế = sổ V4 · đầu tư = Tầm soát · bằng chứng = kho BCTC đối chiếu chéo · nghiên cứu = phễu. Các dòng dưới là chỗ chúng nói khác nhau.</div>
  <div class="card scroll" style="margin-top:10px"><table><thead><tr><th>Mức</th><th>Mã</th><th>Loại</th><th>Mô tả</th></tr></thead><tbody>${ds.map(x=>`<tr class="cl" onclick="mo('${x.ma}')"><td>${pill(x.muc,x.muc==='P0'?'bad':(x.muc==='P1'?'mid':''))}</td><td><b>${esc(x.ma)}</b></td><td class="mut">${esc(x.loai)}</td><td>${esc(x.mo_ta)}</td></tr>`).join('')||'<tr><td colspan=4>Không có mâu thuẫn</td></tr>'}</tbody></table></div>
  <h3>Sổ chốt phễu (kiểm định ngoài mẫu)</h3><div class="card scroll"><table><thead><tr><th>Kỳ</th><th>Ngày chốt</th><th>Top 20</th><th>Pitch 8</th><th>Tầm soát 5</th></tr></thead><tbody>${(D.pheu_so||[]).map(x=>`<tr><td>${esc(x.ky)}</td><td>${esc(x.ngay)}</td><td>${esc((x.top20||[]).join(', '))}</td><td>${esc((x.pitch8||[]).join(', '))}</td><td>${esc((x.tam_soat5||[]).join(', '))}</td></tr>`).join('')}</tbody></table></div>`}
 function ve(){vePheu();const f={ho_so:veHoSo,top20:veTop20,pitch8:vePitch,tam_soat5:veTamSoat,mau_thuan:veMauThuan}[TAB];$('#tab').innerHTML=f();}
@@ -125,7 +132,7 @@ function mo(m){m=String(m||'').toUpperCase().trim();const t=M(m);if(!D.ma[m]){$(
  ${((t.ct||{}).can_nguon_ngoai||[]).length?'<div class="mut">Cần nguồn ngoài BCTC (chưa có, không tự điền): '+t.ct.can_nguon_ngoai.map(esc).join(', ')+'</div>':''}
  <h3>Kho BCTC</h3><div class="mut">${b.so_quy||0} quý · kỳ cuối ${esc((b.ky_cuoi||{}).ky)} (hết kỳ ${esc((b.ky_cuoi||{}).period_end)}, công bố ${esc((b.ky_cuoi||{}).published_at)}, ghi kho ${esc((b.ky_cuoi||{}).ingested_at)}) · ${b.so_sua||0} lần Vietcap sửa số</div>
  ${(b.sua_gan||[]).length?'<ul>'+b.sua_gan.map(x=>`<li>${esc(x.ky)} ${esc(x.bang)}.${esc(x.dong)}: ${ty(x.cu)} → ${ty(x.moi)} tỷ (${esc(x.phat_hien)})</li>`).join('')+'</ul>':''}
- <h3>V3 (tham khảo)</h3><div class="mut">luận điểm cũ: ${esc(tt.luan_diem_cu||'—')} · Watchlist V3: ${(tt.v3||{}).watchlist?'có':'không'} · READY V3: ${(tt.v3||{}).ready?'có':'không'}</div>`;
+ `;
  $('#dr').classList.add('open');$('#tim_kq').textContent=''}
 function dong(){$('#dr').classList.remove('open')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')dong()});
@@ -133,6 +140,6 @@ $('#tim').addEventListener('keydown',e=>{if(e.key==='Enter')mo(e.target.value)})
 fetch('/port/v4/data',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(j.loi)throw new Error(j.loi);D=j;D.hang_cho_v4=j.hang_cho||[];
  const p=D.pheu||{};$('#meta').textContent=`Chốt ${p.ky_chot||'—'} ngày ${p.ngay_chot||'—'} · tính lại ${p.ngay||'—'} · rổ phiên bản ${D.ro.phien_ban} · trọng số ${((p.trong_so||{}).phien_ban)||''}`;
  $('#dsma').innerHTML=Object.keys(D.ma||{}).map(m=>`<option value="${m}">`).join('');
- const p1=(D.mau_thuan||[]).filter(x=>x.muc!=='P2').length;if(p1)$('#banner').innerHTML=`<div class="banner">${p1} mâu thuẫn P0/P1 giữa các sổ — xem tab "Đối chiếu sổ"</div>`;
+ const p1=(D.mau_thuan||[]).filter(x=>x.muc!=='P2').length;if(p1)$('#banner').innerHTML=`<div class="banner">${p1} mâu thuẫn P0/P1 giữa các sổ — xem tab "Sổ V4 + đối chiếu"</div>`;
  ve()}).catch(e=>{$('#meta').textContent='Không tải được dữ liệu V4: '+e.message})
 </script></body></html>

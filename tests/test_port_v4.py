@@ -6,7 +6,7 @@ Phủ các tiêu chí nghiệm thu PHẦN XI của master prompt V4 mà code ki�
             kỳ thiếu giữ số cũ, có ngày công bố/ghi kho; đơn vị
   Research  một dữ kiện một giá trị (đối chiếu chéo trang ↔ kho); Tầm soát chỉ hạ không nâng, có quyền REJECTED
   Selection Top 20/8/5 không tự thành READY; cổng cứng không bị điểm bù; không ép đủ số; sổ chốt chỉ nối thêm
-  An toàn   lớp V4 không ghi vào sổ cũ (so_gia_lap, so_intel, luận điểm)
+  An toàn   lớp V4 tự đủ — không đọc/ghi sổ V3 (đã lưu trữ 22/11); sổ giả lập V4 chỉ mua READY theo luật 24–28/10
 """
 import copy
 import json
@@ -202,48 +202,113 @@ class TestTamSoatTrangThai(_Kho):
         self.assertEqual(self.TS.hieu_luc(ts, date(2027, 6, 1))['ket_luan'], 'REJECTED', 'bác bỏ không bị nâng')
 
     def _tinh(self, **kw):
-        base = dict(ro={'ma': ['AAA', 'BBB', 'CCC'], 'phien_ban': 1}, luan={}, so_gl={}, intel_rows=[], danh_sach={}, danh_muc=None,
-                    funda={}, qa_v2={}, hom_nay=date(2026, 11, 22))
+        base = dict(ro={'ma': ['AAA', 'BBB', 'CCC'], 'phien_ban': 1}, so={}, funda={}, hom_nay=date(2026, 11, 22))
         base.update(kw)
         return self.T.tinh(**base)
 
     def test_vi_the_mot_nguon_va_mau_thuan(self):
-        so_gl = {'vi_the': {'BBB': {'ngay_mo': '2026-10-16'}, 'ZZZ': {'ngay_mo': '2026-11-17'}},
-                 'da_dong': [{'ma': 'AAA', 'dong': '2026-11-16', 'ly_do': 'cắt lỗ'}], 'lenh': []}
-        luan = {'AAA': {'trang_thai': 'trong_port'}, 'BBB': {'trang_thai': 'nghien_cuu'}}
-        out = self._tinh(so_gl=so_gl, luan=luan, danh_muc={'ngay': '2026-10-15', 'vi_tri': [{'ma': 'AAA', 'ty_trong': 12.5}]})
-        self.assertEqual(out['ma']['AAA']['vi_the']['trang_thai'], 'CLOSED', 'vị thế chỉ theo sổ giả lập')
+        so = {'vi_the': {'BBB': {'ngay_mo': '2026-10-16'}, 'ZZZ': {'ngay_mo': '2026-11-17'}},
+              'da_dong': [{'ma': 'AAA', 'dong': '2026-11-16', 'ly_do': 'cắt lỗ'}], 'lenh': []}
+        out = self._tinh(so=so)
+        self.assertEqual(out['ma']['AAA']['vi_the']['trang_thai'], 'CLOSED', 'vị thế chỉ theo sổ giả lập V4')
         self.assertEqual(out['ma']['BBB']['vi_the']['trang_thai'], 'HOLDING')
         loai = {(x['ma'], x['loai']) for x in out['mau_thuan']}
-        self.assertIn(('AAA', 'luan_diem_ghi_trong_port_nhung_so_khong_cam'), loai)
         self.assertIn(('ZZZ', 'cam_ngoai_ro'), loai)
-        self.assertIn(('AAA', 'danh_muc_pitch_cu'), loai)
+        self.assertIn(('BBB', 'cam_khi_het_ready'), loai)
 
     def test_ready_chi_tu_tam_soat(self):
-        intel = [{'ngay': '2026-11-20', 'ma': 'AAA', 'ready': True, 'review': 'INTACT'}]
-        out = self._tinh(intel_rows=intel, danh_sach={'giai_ngan': ['AAA']})
-        self.assertEqual(out['ma']['AAA']['dau_tu'], 'CONDITIONAL', 'READY V3 không còn là READY V4')
-        out = self._tinh(intel_rows=intel, danh_sach={'giai_ngan': ['AAA']}, tam_soat={'AAA': {'ket_luan': 'CONFIRMED'}})
+        self.assertEqual(self._tinh()['ma']['AAA']['dau_tu'], 'NOT_READY')
+        out = self._tinh(tam_soat={'AAA': {'ket_luan': 'CONFIRMED'}})
         self.assertEqual(out['ma']['AAA']['dau_tu'], 'CONDITIONAL', 'CONFIRMED mà bằng chứng MISSING → hạ (P0)')
         self.assertIn(('AAA', 'ready_thieu_bang_chung'), {(x['ma'], x['loai']) for x in out['mau_thuan']})
         goc = self.T.doi_chieu_trang
         self.T.doi_chieu_trang = lambda ma, fu: dict(trang_thai='PARTIAL', chi_tiet=['khớp'])
         try:
-            out = self._tinh(tam_soat={'AAA': {'ket_luan': 'CONFIRMED'}})
+            out = self._tinh(tam_soat={'AAA': {'ket_luan': 'CONFIRMED', 'ho_so': {'ngay': '2026-11-21'}},
+                                       'BBB': {'ket_luan': 'REJECTED'}})
         finally:
             self.T.doi_chieu_trang = goc
         self.assertEqual(out['ma']['AAA']['dau_tu'], 'READY')
-        out = self._tinh(luan={'BBB': {'trang_thai': 'loai'}})
-        self.assertEqual(out['ma']['BBB']['dau_tu'], 'NOT_READY', 'REJECTED chỉ đến từ Tầm soát')
+        self.assertEqual(out['ma']['AAA']['tam_soat_ngay'], '2026-11-21')
+        self.assertEqual(out['ma']['BBB']['dau_tu'], 'REJECTED', 'REJECTED chỉ đến từ Tầm soát')
+
+
+def _P(ngay, **gia):
+    P = {'VNINDEX': {d: 1800.0 for d in ngay}}
+    for m, xs in gia.items():
+        P[m] = dict(zip(ngay, xs))
+    return P
+
+
+class TestSoV4(_Kho):
+    NG = ['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26']
+
+    def setUp(self):
+        super().setUp()
+        import importlib
+        import v4.so
+        importlib.reload(v4.so)
+        self.SO = v4.so
+
+    def test_chi_mua_ready_dung_ty_trong_o_phien_sau_quyet_dinh(self):
+        so = self.SO.so_moi('2026-11-23')
+        P = _P(self.NG, AAA=[10, 11, 11, 11], BBB=[20, 20, 20, 20], CCC=[30] * 4)
+        ready = {'AAA': dict(diem=72, ngay_qd='2026-11-23'), 'BBB': dict(diem=63, ngay_qd='2026-11-23'),
+                 'CCC': dict(diem=55, ngay_qd='2026-11-23')}
+        so = self.SO.xu_ly(so, P, self.NG, ready, set(), {})
+        mua = [l for l in so['lenh'] if l['loai'] == 'MUA']
+        self.assertEqual({l['ma'] for l in mua}, {'AAA', 'BBB'}, 'điểm < 60 → 0, không mua')
+        self.assertTrue(all(l['ngay'] == '2026-11-24' for l in mua), 'khớp ở phiên SAU ngày quyết định, không mua bằng giá đã biết')
+        a = next(l for l in mua if l['ma'] == 'AAA')
+        self.assertAlmostEqual(a['tien'] / 1e9, 0.12, delta=0.002, msg='điểm ≥ 70 → 12% NAV, vào đủ một lần')
+        b = next(l for l in mua if l['ma'] == 'BBB')
+        self.assertAlmostEqual(b['tien'] / 1e9, 0.08, delta=0.0025, msg='60–69 → 8% NAV (sai số ≤ 1 lô)')
+        self.assertEqual(len(mua), 2, 'vào một lần — không mua thêm các phiên sau khi đã đủ tỷ trọng')
+
+    def test_khong_ready_thi_khong_mua(self):
+        so = self.SO.xu_ly(self.SO.so_moi('2026-11-23'), _P(self.NG, AAA=[10] * 4), self.NG, {}, set(), {})
+        self.assertEqual(so['lenh'], [])
+        self.assertEqual(so['nav'][-1]['nav'], self.SO.VON)
+
+    def test_cat_lo_15_va_bac_bo_ban_het_khong_mo_lai(self):
+        so = self.SO.so_moi('2026-11-23')
+        P = _P(self.NG, AAA=[10, 10, 8.4, 8.4], BBB=[20] * 4)
+        ready = {'AAA': dict(diem=75, ngay_qd='2026-11-23'), 'BBB': dict(diem=75, ngay_qd='2026-11-23')}
+        so = self.SO.xu_ly(so, P, self.NG[:2], ready, set(), {})
+        so = self.SO.xu_ly(so, P, self.NG, ready, {'BBB'}, {})
+        ban = {l['ma']: l['ly_do'] for l in so['lenh'] if l['loai'] == 'BÁN'}
+        self.assertIn('15%', ban['AAA'])
+        self.assertIn('REJECTED', ban['BBB'])
+        self.assertNotIn('AAA', so['vi_the'], 'đã đóng thì không tự mở lại khi Tầm soát chưa lập mới')
+
+    def test_tran_nganh_30_va_toi_da_10_ma(self):
+        ma = [f'M{i:02d}' for i in range(12)]
+        P = _P(self.NG, **{m: [10] * 4 for m in ma})
+        ready = {m: dict(diem=80, ngay_qd='2026-11-23') for m in ma}
+        so = self.SO.xu_ly(self.SO.so_moi('2026-11-23'), P, self.NG, ready, set(), {m: 'Ngân hàng' for m in ma})
+        self.assertLessEqual(sum(l['tien'] for l in so['lenh']), 0.30 * 1e9 + 1, 'mỗi ngành ≤ 30% NAV')
+        so = self.SO.xu_ly(self.SO.so_moi('2026-11-23'), P, self.NG, ready, set(), {})
+        self.assertLessEqual(len(so['vi_the']), 10, 'tối đa 10 mã có tiền')
+        self.assertLessEqual(sum(l['tien'] for l in so['lenh']), 0.90 * 1e9 + 1, 'tổng ≤ 90% NAV')
 
 
 class TestKhongDungSoCu(unittest.TestCase):
-    def test_v4_khong_ghi_so_cu(self):
+    def test_v4_tu_du_khong_doc_so_v3(self):
         src = '\n'.join(p.read_text(encoding='utf-8') for p in (ROOT / 'port' / 'v4').glob('*.py'))
-        for f in ('so_gia_lap.json', 'so_intel.json', 'luan_diem', 'danh_muc.json'):
-            for dong in src.splitlines():
-                if f in dong and ('wj(' in dong or 'write' in dong):
-                    self.fail(f'V4 không được ghi {f}: {dong.strip()}')
+        for f in ("'so_gia_lap.json'", 'so_intel', 'luan_diem/', 'danh_muc.json', 'danh_sach_du'):
+            self.assertNotIn(f, src, f'V4 không được đọc/ghi sổ V3: {f}')
+        for m in ('hoc', 'sim', 'giai_ngan', 'vong_moi', 'intel', 'pool', 'ho_so_v2', 'danh_sach', 'nhan_dinh'):
+            self.assertNotIn(f'import {m}', src, f'V4 không được import module V3 {m}')
+        self.assertFalse((ROOT / 'port' / 'sim.py').exists(), 'bộ máy V3 đã gỡ (anh Sơn 22/11)')
+
+    def test_chay_thu_chi_doc(self):
+        y = (ROOT / '.github' / 'workflows' / 'port_thu.yml').read_text(encoding='utf-8')
+        self.assertNotIn('CF_API_TOKEN', y, 'chạy thử không được có quyền ghi KV')
+        self.assertNotIn('git push', y, 'chạy thử không được ghi port-data')
+        self.assertIn("PORT_V4_MANG: '0'", y, 'chạy thử không gọi Vietcap')
+        self.assertIn("bien == '1' or (bien is None", (ROOT / 'port' / 'v4' / 'chay.py').read_text(encoding='utf-8'))
+        y = (ROOT / '.github' / 'workflows' / 'port.yml').read_text(encoding='utf-8')
+        self.assertTrue(y.startswith('name: Lọc port V4'), 'tên workflow là khóa bật lượt thật')
 
 
 if __name__ == '__main__':
