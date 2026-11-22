@@ -61,23 +61,23 @@
  },
  "diem": {
   "catalyst": {
-   "d": 15,
-   "ly_do": "Catalyst là độ bền lợi nhuận sau khi sản lượng đã lên mặt bằng mới; không còn cú hích sản lượng lớn (DQ2 đã 90–95%), thép ray/đặc biệt Q1/27 còn nhỏ. Có giải thích chu kỳ nên giữ 15.",
+   "d": 10,
+   "ly_do": "Catalyst là độ bền lợi nhuận sau khi sản lượng đã lên mặt bằng mới; không còn cú hích sản lượng lớn (DQ2 đã 90–95%), thép ray/đặc biệt Q1/27 còn nhỏ. Đây là độ bền, không phải sự kiện; mã đông người (GTGD ~420 tỷ/phiên) nên khó có sai lệch giá lớn → 10.",
    "bang_chung": [
     "VCCI 25/09/2026: nhà máy ray và thép đặc biệt >10.000 tỷ, sản phẩm đầu Q1/2027",
     "24hmoney: DQ2 90–95% công suất"
    ]
   },
   "bang_chung": {
-   "d": 16,
-   "ly_do": "Số BCTC khớp tin công bố; dữ liệu PARTIAL (thuyết minh chưa đọc) nên dưới trần 18.",
+   "d": 12,
+   "ly_do": "Số BCTC khớp tin công bố; chưa đọc thuyết minh (giá vốn than/quặng) nên chưa quá nửa.",
    "bang_chung": [
     "facts V4 Q3/26",
     "baophapluat 29/10/2026"
    ]
   },
   "dinh_gia": {
-   "d": 12,
+   "d": 11,
    "ly_do": "P/E 6,3 TTM, khoảng 8 lần trên EPS bình thường hóa; máy base +12%, bear −51% — rủi ro giảm còn rộng.",
    "bang_chung": [
     "máy: base +12%, bear −51%",
@@ -93,8 +93,8 @@
    ]
   },
   "thoi_diem": {
-   "d": 6,
-   "ly_do": "Nền 30 phiên chặt 6% ở vùng cách đỉnh −22%; chưa có tín hiệu giá xác nhận.",
+   "d": 3,
+   "ly_do": "Nền 6% nhưng khối lượng 94% mức thường (không xiết) và quá đông người — khó chạy.",
    "bang_chung": [
     "máy: nền 6%, khối lượng 94%"
    ]

@@ -45,7 +45,7 @@
  "giai_thich_chu_ky": "Đồng ý với cờ đỉnh chu kỳ (2,9×) — không chấm catalyst trên 15.",
  "diem": {
   "catalyst": {
-   "d": 10,
+   "d": 8,
    "ly_do": "Giảm đòn bẩy và WCM có lãi là thay đổi thật, nhưng phần tăng chính là vonfram.",
    "bang_chung": [
     "baophapluat 22/10/2026: WCM lãi 325 tỷ +86%",
@@ -53,7 +53,7 @@
    ]
   },
   "bang_chung": {
-   "d": 11,
+   "d": 8,
    "ly_do": "Dòng tiền lệch xa lợi nhuận và chưa có nợ cấp holding.",
    "bang_chung": [
     "facts V4: CFO/LNST 0,13"
@@ -74,8 +74,8 @@
    ]
   },
   "thoi_diem": {
-   "d": 5,
-   "ly_do": "Kỹ thuật đạt; cơ bản phụ thuộc hàng hóa.",
+   "d": 3,
+   "ly_do": "Đông người (GTGD ~334 tỷ/phiên), khối lượng 93% — không xiết.",
    "bang_chung": [
     "máy: điều kiện 3, 4"
    ]

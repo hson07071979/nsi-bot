@@ -52,7 +52,7 @@
    ]
   },
   "bang_chung": {
-   "d": 14,
+   "d": 11,
    "ly_do": "Số liệu khớp nhiều nguồn; thuyết minh nợ xấu theo nhóm chưa đọc trực tiếp.",
    "bang_chung": [
     "facts V4: bao phủ nợ xấu 91%, CASA 19%",
@@ -75,8 +75,8 @@
    ]
   },
   "thoi_diem": {
-   "d": 6,
-   "ly_do": "Nền giá chặt, đủ 3 điều kiện kỹ thuật, nhưng chưa có lý do để dòng tiền quay lại.",
+   "d": 4,
+   "ly_do": "Nền chặt nhưng khối lượng 82%, thanh khoản lớn (hạng 20/120), nhưng chưa có lý do để dòng tiền quay lại.",
    "bang_chung": [
     "máy: điều kiện 3, 4 đạt"
    ]

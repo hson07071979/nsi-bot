@@ -44,14 +44,14 @@
  "giai_thich_chu_ky": "Đúng là đỉnh ghi nhận (3,7×) — không chấm catalyst cao. Bằng chứng duy nhất cho tính bền là backlog chưa bàn giao, cần đối chiếu thuyết minh.",
  "diem": {
   "catalyst": {
-   "d": 10,
+   "d": 7,
    "ly_do": "Backlog lớn nhưng lợi nhuận 2026 đã là đỉnh ghi nhận; không đủ bằng chứng cho mức bền.",
    "bang_chung": [
     "Shinhan 09/2026: doanh thu chưa ghi nhận 196.800 tỷ"
    ]
   },
   "bang_chung": {
-   "d": 11,
+   "d": 8,
    "ly_do": "Cần thuyết minh người mua trả tiền trước, phải thu bên liên quan và RNAV — chưa đọc.",
    "bang_chung": [
     "máy: trả trước người mua ~127 nghìn tỷ, cần RNAV"
@@ -73,8 +73,8 @@
    ]
   },
   "thoi_diem": {
-   "d": 5,
-   "ly_do": "Kỹ thuật đạt nhưng không có lý do cơ bản để vào lúc này.",
+   "d": 3,
+   "ly_do": "Đông người (GTGD ~366 tỷ/phiên); không có lý do cơ bản để vào lúc này.",
    "bang_chung": [
     "máy: điều kiện 3, 4 đạt"
    ]

@@ -49,15 +49,15 @@
  },
  "diem": {
   "catalyst": {
-   "d": 12,
-   "ly_do": "Tăng trưởng trở lại là thật và có chuỗi nhân quả rõ, nhưng đã thấy trong giá.",
+   "d": 9,
+   "ly_do": "Tăng trưởng trở lại là thật và có chuỗi nhân quả rõ, nhưng đã thấy trong giá → không quá 10.",
    "bang_chung": [
     "baophapluat 22/10/2026",
     "lsvn: nền thấp Q3/25"
    ]
   },
   "bang_chung": {
-   "d": 14,
+   "d": 11,
    "ly_do": "Số liệu khớp; số cổ phiếu là suy luận từ cổ tức, cần đối chiếu.",
    "bang_chung": [
     "facts V4 Q3/26"
@@ -78,10 +78,10 @@
    ]
   },
   "thoi_diem": {
-   "d": 4,
-   "ly_do": "Thanh khoản 31% mức thường — khó vào/ra cho khách.",
+   "d": 7,
+   "ly_do": "Nền dưới (9% biên 52 tuần), khối lượng cạn còn 31% — xiết nền; GTGD ~54 tỷ vẫn đủ vào/ra. Nền 15% chưa rất chặt.",
    "bang_chung": [
-    "máy: khối lượng 31% mức thường"
+    "máy: khối lượng 31% mức thường, thế nền 8"
    ]
   }
  },

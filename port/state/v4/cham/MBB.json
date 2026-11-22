@@ -44,7 +44,7 @@
  "can_the_catalyst": false,
  "diem": {
   "catalyst": {
-   "d": 12,
+   "d": 9,
    "ly_do": "Tăng trưởng lợi nhuận là thật nhưng đã thấy trong giá; catalyst thật là \"nợ xấu đạt đỉnh\" — chưa có bằng chứng.",
    "bang_chung": [
     "Yuanta: chất lượng tài sản xấu đi dần",
@@ -52,7 +52,7 @@
    ]
   },
   "bang_chung": {
-   "d": 15,
+   "d": 11,
    "ly_do": "Số liệu lợi nhuận khớp; thuyết minh nợ theo nhóm có từ nguồn thứ cấp, chưa tự đọc PDF.",
    "bang_chung": [
     "facts V4: nob41–44",
@@ -60,14 +60,14 @@
    ]
   },
   "dinh_gia": {
-   "d": 15,
+   "d": 14,
    "ly_do": "Máy base +53%, bear −10% — tỷ lệ lời/lỗ tốt nhất nhóm ngân hàng trong 10 mã.",
    "bang_chung": [
     "máy: bear −10%, base +53%, bull +109%"
    ]
   },
   "chat_luong": {
-   "d": 8,
+   "d": 7,
    "ly_do": "ROE cao và CASA 33% tốt, nhưng nợ xấu tăng nhanh hơn tín dụng là cờ đỏ chất lượng.",
    "bang_chung": [
     "facts V4: CASA 32,8%",
@@ -75,8 +75,8 @@
    ]
   },
   "thoi_diem": {
-   "d": 6,
-   "ly_do": "Nền chặt; đang nắm giữ trong sổ giả lập nên không cần vội thêm.",
+   "d": 3,
+   "ly_do": "Khối lượng 100% mức thường (không xiết), thanh khoản lớn; đang nắm trong sổ giả lập.",
    "bang_chung": [
     "sổ giả lập: MBB HOLDING"
    ]

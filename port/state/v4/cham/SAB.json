@@ -53,8 +53,8 @@
    ]
   },
   "bang_chung": {
-   "d": 15,
-   "ly_do": "Số liệu khớp nhiều nguồn, BCTC đơn giản.",
+   "d": 12,
+   "ly_do": "Số liệu khớp nhiều nguồn, BCTC đơn giản; chưa đọc thuyết minh.",
    "bang_chung": [
     "facts V4 Q3/26"
    ]
@@ -74,10 +74,10 @@
    ]
   },
   "thoi_diem": {
-   "d": 6,
-   "ly_do": "Mùa Tết là mùa vụ thuận lợi nhưng đã được biết.",
+   "d": 7,
+   "ly_do": "Nền dưới (6% biên 52 tuần), nền rất chặt 4%, khối lượng 80% — chưa cạn hẳn.",
    "bang_chung": [
-    "vietstock: điểm rơi Tết trong năm"
+    "máy: thế nền 8"
    ]
   }
  },
