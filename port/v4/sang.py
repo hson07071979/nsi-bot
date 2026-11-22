@@ -53,18 +53,24 @@ def the_nen(f: dict, dd: dict) -> dict:
         tran -= 4; ly.append(f'giá ở nửa trên biên 52 tuần ({vt:.0%}) −4')
     elif vt > NGUONG['nen_duoi']:
         tran -= 2; ly.append(f'nền giữa biên 52 tuần ({vt:.0%}) −2')
+    # nền chặt nặng hơn khối lượng (luật 28/10: nền chặt hơn xếp cao hơn; soát hàng chờ thật 22/11: DPM nền 19% không được
+    # đứng trên VNM/HAG nền 9%)
     if nen is None or nen > NGUONG['nen_chat']:
-        tran -= 4; ly.append('nền lỏng/thiếu −4')
+        tran -= 6; ly.append('nền lỏng/thiếu −6')
+    elif nen > 0.16:
+        tran -= 5; ly.append(f'nền {nen:.0%} gần lỏng −5')
     elif nen > NGUONG['nen_rat_chat']:
-        tran -= 2; ly.append(f'nền {nen:.0%} chưa rất chặt −2')
+        tran -= 3; ly.append(f'nền {nen:.0%} chưa chặt −3')
     elif nen > 0.08:
         tran -= 1; ly.append(f'nền {nen:.0%} −1')
     if vol is None:
         tran -= 2; ly.append('thiếu khối lượng −2')
     elif vol > 1.0:
         tran -= 4; ly.append(f'khối lượng {vol:.0%} mức thường — không xiết −4')
+    elif vol > 0.9:
+        tran -= 2; ly.append(f'khối lượng {vol:.0%} — gần mức thường −2')
     elif vol > NGUONG['vol_can']:
-        tran -= 2; ly.append(f'khối lượng {vol:.0%} — chưa cạn −2')
+        tran -= 1; ly.append(f'khối lượng {vol:.0%} — chưa cạn hẳn −1')
     muc = (dd or {}).get('muc')
     if muc == 'dong':
         tran -= 4; ly.append(f"ĐÔNG NGƯỜI: GTGD TB20 {dd['gtgd']:.0f} tỷ, hạng {dd['hang']}/{dd['tren']} −4")

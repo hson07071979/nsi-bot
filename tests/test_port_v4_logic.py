@@ -248,12 +248,19 @@ class Y8_NenDuoiItVol(_Moi):
 
     def test_ma_dong_nguoi_vol_to_xep_sau_ma_nen_duoi_vol_can(self):
         POOL = [pool('DONG', -0.22, 0.06, vol=0.94, vt=0.30), pool('IT', -0.30, 0.10, vol=0.55, vt=0.10),
-                pool('VUA', -0.25, 0.08, vol=0.80, vt=0.20)] + [pool(f'X{i}', -0.05, 0.40) for i in range(40)]
+                pool('VUA', -0.25, 0.08, vol=0.95, vt=0.20)] + [pool(f'X{i}', -0.05, 0.40) for i in range(40)]
         S, out = self.chay(self._ct(), POOL, LK=self.LK)
         self.assertEqual(out['hang_cho'][:3], ['IT', 'VUA', 'DONG'], 'nền dưới + vol cạn + ít người đọc trước mã đông người dù nền chặt hơn')
         self.assertEqual(S['ma']['DONG']['the_nen']['do_dong']['muc'], 'dong')
         self.assertTrue(any('ĐÔNG NGƯỜI' in c for c in S['ma']['DONG']['canh_bao']))
         self.assertEqual(S['ma']['IT']['the_nen']['tran'], 9)
+
+    def test_nen_chat_xep_tren_nen_gan_long_du_vol_can_hon(self):
+        LK = dict(CHAT=dict(gtgd=30.0), LONG=dict(gtgd=30.0), **{f'X{i}': dict(gtgd=50.0 + i) for i in range(40)})
+        POOL = [pool('CHAT', -0.3, 0.09, vol=0.77, vt=0.02), pool('LONG', -0.3, 0.19, vol=0.65, vt=0.0)] + \
+               [pool(f'X{i}', -0.05, 0.40) for i in range(40)]
+        _, out = self.chay({m: ct(**CT_BT) for m in LK}, POOL, LK=LK)
+        self.assertEqual(out['hang_cho'][:2], ['CHAT', 'LONG'], 'luật 28/10: nền 9% đứng trên nền 19% dù vol của nền 19% cạn hơn')
 
     def test_dong_nguoi_chan_catalyst_va_thoi_diem_theo_the_nen(self):
         POOL = [pool('DONG', -0.22, 0.06, vol=0.94, vt=0.30)] + [pool(m, -0.05, 0.40) for m in self.LK if m != 'DONG']
