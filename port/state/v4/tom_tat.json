@@ -16,7 +16,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-11-22T13:28:19+07:00",
+   "luc": "2026-11-22T13:51:40+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -36,11 +36,9 @@
  },
  "trang_thai": {
   "nghien_cuu": {
-   "THEO_DOI": 72,
+   "THEO_DOI": 75,
    "LOAI": 45,
-   "NGOAI_RO": 9,
-   "TAM_SOAT5": 2,
-   "TOP20": 1
+   "NGOAI_RO": 9
   },
   "bang_chung": {
    "PARTIAL": 127,
@@ -127,19 +125,9 @@
  "pheu": {
   "ky_chot": "2026Q4",
   "ngay_chot": "2026-11-22",
-  "top20": [
-   "HPG",
-   "MBB",
-   "MCH"
-  ],
-  "pitch8": [
-   "HPG",
-   "MBB"
-  ],
-  "tam_soat5": [
-   "HPG",
-   "MBB"
-  ],
+  "top20": [],
+  "pitch8": [],
+  "tam_soat5": [],
   "so_vuong_cong": 15,
   "hang_cho": 51,
   "da_cham": 10

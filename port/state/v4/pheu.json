@@ -2,47 +2,39 @@
  "ngay": "2026-11-22",
  "ky_chot": "2026Q4",
  "ngay_chot": "2026-11-22",
- "id_chot": "a05c15dd0f",
+ "id_chot": "9e324cfb30",
  "trong_so": {
-  "phien_ban": "v1-claude-cham-2026-11-22",
+  "phien_ban": "v2-the-nen-catalyst-pitch-2026-11-22",
   "catalyst": 30,
   "bang_chung": 25,
   "dinh_gia": 20,
   "chat_luong": 15,
   "thoi_diem": 10
  },
- "top20": [
-  "HPG",
-  "MBB",
-  "MCH"
- ],
- "pitch8": [
-  "HPG",
-  "MBB"
- ],
- "tam_soat5": [
-  "HPG",
-  "MBB"
- ],
+ "top20": [],
+ "pitch8": [],
+ "tam_soat5": [],
  "ly_do_dung": {
-  "HAH": "điểm 49.0 < 50",
-  "SAB": "điểm 49.0 < 50",
-  "ACB": "điểm 48.0 < 50",
-  "MSN": "điểm 43.0 < 50",
-  "VHM": "điểm 41.0 < 50",
-  "GVR": "điểm 40.0 < 50",
-  "PC1": "điểm 0.0 < 50",
-  "MCH": "định giá < 10/20 — dừng ở Top 20"
+  "MCH": "điểm 49.0 < 50",
+  "HAH": "điểm 48.0 < 50",
+  "HPG": "điểm 47.0 < 50",
+  "SAB": "điểm 47.0 < 50",
+  "MBB": "điểm 44.0 < 50",
+  "ACB": "điểm 43.0 < 50",
+  "GVR": "điểm 38.0 < 50",
+  "MSN": "điểm 36.0 < 50",
+  "VHM": "điểm 33.0 < 50",
+  "PC1": "điểm 0.0 < 50"
  },
  "cham": {
   "ACB": {
-   "diem": 48.0,
+   "diem": 43.0,
    "thanh_phan": {
     "catalyst": 8.0,
-    "bang_chung": 14.0,
+    "bang_chung": 11.0,
     "dinh_gia": 9.0,
     "chat_luong": 11.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 4.0
    },
    "ha": [],
    "du_pitch": true,
@@ -54,13 +46,13 @@
    "ngay": "2026-11-22"
   },
   "GVR": {
-   "diem": 40.0,
+   "diem": 38.0,
    "thanh_phan": {
     "catalyst": 8.0,
-    "bang_chung": 13.0,
+    "bang_chung": 10.0,
     "dinh_gia": 6.0,
     "chat_luong": 8.0,
-    "thoi_diem": 5.0
+    "thoi_diem": 6.0
    },
    "ha": [],
    "du_pitch": true,
@@ -72,13 +64,13 @@
    "ngay": "2026-11-22"
   },
   "HAH": {
-   "diem": 49.0,
+   "diem": 48.0,
    "thanh_phan": {
     "catalyst": 9.0,
-    "bang_chung": 14.0,
+    "bang_chung": 11.0,
     "dinh_gia": 10.0,
     "chat_luong": 10.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 8.0
    },
    "ha": [],
    "du_pitch": true,
@@ -90,13 +82,13 @@
    "ngay": "2026-11-22"
   },
   "HPG": {
-   "diem": 60.0,
+   "diem": 47.0,
    "thanh_phan": {
-    "catalyst": 15.0,
-    "bang_chung": 16.0,
-    "dinh_gia": 12.0,
+    "catalyst": 10.0,
+    "bang_chung": 12.0,
+    "dinh_gia": 11.0,
     "chat_luong": 11.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 3.0
    },
    "ha": [],
    "du_pitch": true,
@@ -108,13 +100,13 @@
    "ngay": "2026-11-22"
   },
   "MBB": {
-   "diem": 56.0,
+   "diem": 44.0,
    "thanh_phan": {
-    "catalyst": 12.0,
-    "bang_chung": 15.0,
-    "dinh_gia": 15.0,
-    "chat_luong": 8.0,
-    "thoi_diem": 6.0
+    "catalyst": 9.0,
+    "bang_chung": 11.0,
+    "dinh_gia": 14.0,
+    "chat_luong": 7.0,
+    "thoi_diem": 3.0
    },
    "ha": [],
    "du_pitch": true,
@@ -126,13 +118,13 @@
    "ngay": "2026-11-22"
   },
   "MCH": {
-   "diem": 52.0,
+   "diem": 49.0,
    "thanh_phan": {
-    "catalyst": 12.0,
-    "bang_chung": 14.0,
+    "catalyst": 9.0,
+    "bang_chung": 11.0,
     "dinh_gia": 9.0,
     "chat_luong": 13.0,
-    "thoi_diem": 4.0
+    "thoi_diem": 7.0
    },
    "ha": [],
    "du_pitch": true,
@@ -144,13 +136,13 @@
    "ngay": "2026-11-22"
   },
   "MSN": {
-   "diem": 43.0,
+   "diem": 36.0,
    "thanh_phan": {
-    "catalyst": 10.0,
-    "bang_chung": 11.0,
+    "catalyst": 8.0,
+    "bang_chung": 8.0,
     "dinh_gia": 10.0,
     "chat_luong": 7.0,
-    "thoi_diem": 5.0
+    "thoi_diem": 3.0
    },
    "ha": [],
    "du_pitch": true,
@@ -180,13 +172,13 @@
    "ngay": "2026-11-22"
   },
   "SAB": {
-   "diem": 49.0,
+   "diem": 47.0,
    "thanh_phan": {
     "catalyst": 6.0,
-    "bang_chung": 15.0,
+    "bang_chung": 12.0,
     "dinh_gia": 10.0,
     "chat_luong": 12.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 7.0
    },
    "ha": [],
    "du_pitch": true,
@@ -198,13 +190,13 @@
    "ngay": "2026-11-22"
   },
   "VHM": {
-   "diem": 41.0,
+   "diem": 33.0,
    "thanh_phan": {
-    "catalyst": 10.0,
-    "bang_chung": 11.0,
+    "catalyst": 7.0,
+    "bang_chung": 8.0,
     "dinh_gia": 7.0,
     "chat_luong": 8.0,
-    "thoi_diem": 5.0
+    "thoi_diem": 3.0
    },
    "ha": [],
    "du_pitch": true,
@@ -230,56 +222,56 @@
  ],
  "hang_cho": [
   "KBC",
-  "VNM",
-  "REE",
-  "SJS",
   "GAS",
-  "MZG",
-  "DCM",
   "DPM",
+  "VRE",
+  "PLX",
+  "VNM",
+  "BVS",
+  "HAG",
+  "IDC",
+  "SJS",
+  "DCM",
   "EVF",
+  "MBS",
+  "KHG",
+  "MWG",
+  "OIL",
+  "VTP",
+  "NLG",
+  "FTS",
+  "REE",
+  "VCI",
+  "HSG",
+  "DBC",
+  "VND",
+  "SHS",
+  "HVN",
+  "HDG",
+  "ACV",
+  "TCX",
+  "BID",
+  "DIG",
+  "VCG",
+  "PAN",
+  "DXS",
+  "ANV",
+  "CEO",
   "SHB",
   "CTG",
   "SSI",
-  "VCI",
-  "BVS",
-  "TPB",
-  "MBS",
-  "VND",
-  "SHS",
-  "VPB",
-  "KHG",
-  "MWG",
-  "HAG",
-  "IDC",
-  "OIL",
-  "VRE",
-  "HVN",
-  "HDG",
-  "PLX",
-  "ACV",
-  "VTP",
-  "NLG",
-  "SSB",
-  "TCX",
-  "BID",
-  "FTS",
-  "VIX",
-  "LPB",
-  "HSG",
-  "DBC",
   "NVL",
-  "DIG",
+  "MZG",
+  "TPB",
+  "VPB",
+  "SSB",
+  "VIX",
   "POW",
-  "VCG",
   "DXG",
-  "PAN",
   "VSC",
-  "DXS",
   "EIB",
-  "ANV",
   "VCB",
-  "CEO"
+  "LPB"
  ],
  "vuong_cong": {
   "BAF": [
@@ -330,10 +322,6 @@
    "nợ vay ròng/EBITDA 11.7 > 6"
   ]
  },
- "tang": {
-  "HPG": "TAM_SOAT5",
-  "MBB": "TAM_SOAT5",
-  "MCH": "TOP20"
- },
+ "tang": {},
  "luu_y": "Máy chỉ sàng và kiểm tra; điểm là của Claude (có lý do, có bằng chứng). Top 20/8/5 là ưu tiên NGHIÊN CỨU, không phải lệnh mua; READY chỉ đến từ Tầm soát CONFIRMED."
 }
