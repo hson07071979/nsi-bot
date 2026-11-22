@@ -67,7 +67,7 @@ def chay(bundle: dict, D: dict, state: Path, root: Path, hom_nay: date, lay_bctc
     gia = {m: (lk.get(m) or {}).get('price') for m in ro['ma']}
     pb = dict(ro=ro['phien_ban'], gia_dinh_dinh_gia=V.GIA_DINH['phien_ban'], trong_so=P.TRONG_SO['phien_ban'], site_asof=D.get('asof'),
               facts={m: (F.doc_kho(m) or {}).get('phien_ban') for m in ro['ma']})
-    S = SG.sang(ro['ma'], CT, TT['ma'], ((bundle.get('pool') or {}).get('bang')) or [])
+    S = SG.sang(ro['ma'], CT, TT['ma'], ((bundle.get('pool') or {}).get('bang')) or [], lk)
     for m, t in luan.items():           # lý do V3 đã loại: hiện thành cờ cần đọc lại, không chặn, không bị bỏ qua lặng lẽ
         if m in S['ma'] and t.get('trang_thai') == 'loai':
             ld = [x.get('noi_dung') for x in (t.get('luan_diem') or []) if isinstance(x, dict) and x.get('nhan') == 'INTERPRETATION']

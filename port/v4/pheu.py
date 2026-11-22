@@ -7,7 +7,7 @@ trường phái phục hồi / đáy chu kỳ + 4 điều kiện mã bị hạ �
 
   120 ─ máy sàng ─→ hàng chờ (qua cổng cứng + có cờ phục hồi) ─ Claude đọc hồ sơ, viết phiếu chấm ─→
   Top 20  = phiếu kỳ này, sau khi máy hạ điểm không khớp bằng chứng, điểm ≥ 50, không vướng cổng      (không ép đủ)
-  Pitch 8 = Top 20 có đủ 7 câu pitch, định giá ≥ 10/20, tối đa 3 mã/nhóm ngành                         (không ép đủ)
+  Pitch 8 = Top 20 có đủ 7 câu pitch, định giá ≥ 10/20, catalyst ≥ 12/30, tối đa 3 mã/nhóm ngành                         (không ép đủ)
   Tầm soát 5 = Pitch 8 xếp theo điểm, không cờ ĐỈNH CHU KỲ chưa giải thích, tối đa 2 mã/nhóm           (không ép đủ)
 Không mã nào tự thành READY (chỉ Tầm soát CONFIRMED). Chốt theo quý; đổi logic hoặc số phiếu chấm trong quý → chốt lại,
 sổ chỉ nối thêm. Chưa có phiếu chấm nào → Top 20 rỗng, trang hiện HÀNG CHỜ cho Claude — đúng thiết kế, không phải lỗi.
@@ -21,8 +21,9 @@ from datetime import date
 from . import cham as CH
 from . import luu as IO
 
-TRONG_SO = dict(phien_ban='v1-claude-cham-2026-11-22', **CH.THANG)
+TRONG_SO = dict(phien_ban='v2-the-nen-catalyst-pitch-2026-11-22', **CH.THANG)
 SO_TOI_DA = dict(top20=20, pitch8=8, tam_soat5=5)
+CATALYST_PITCH = 12          # anh Sơn 22/11: catalyst yếu không được vào Pitch nhờ định giá
 DIEM_SAN_TOP20 = 50.0
 TOI_DA_MOT_NHOM = dict(pitch8=3, tam_soat5=2)
 
@@ -56,7 +57,8 @@ def chon(S: dict, K: dict[str, dict], ghi_de: dict | None = None) -> dict:
         return out
 
     pitch8 = _loc(top20, SO_TOI_DA['pitch8'], TOI_DA_MOT_NHOM['pitch8'],
-                  lambda m: K[m]['du_pitch'] and K[m]['thanh_phan']['dinh_gia'] >= 10)
+                  lambda m: K[m]['du_pitch'] and K[m]['thanh_phan']['dinh_gia'] >= 10
+                  and K[m]['thanh_phan']['catalyst'] >= CATALYST_PITCH)
     tam_soat5 = _loc(pitch8, SO_TOI_DA['tam_soat5'], TOI_DA_MOT_NHOM['tam_soat5'], lambda m: not _dinh_ck(K[m]))
     for t, ds in (ghi_de.get('them') or {}).items():
         tgt = dict(top20=top20, pitch8=pitch8, tam_soat5=tam_soat5).get(t)
@@ -69,7 +71,9 @@ def chon(S: dict, K: dict[str, dict], ghi_de: dict | None = None) -> dict:
     for m in top20:
         if m not in pitch8:
             ly[m] = ('chưa đủ 7 câu pitch' if not K[m]['du_pitch'] else
-                     ('định giá < 10/20' if K[m]['thanh_phan']['dinh_gia'] < 10 else 'Pitch đã đủ chỗ / giới hạn nhóm')) + ' — dừng ở Top 20'
+                     ('định giá < 10/20' if K[m]['thanh_phan']['dinh_gia'] < 10 else
+                      (f'catalyst < {CATALYST_PITCH}/30' if K[m]['thanh_phan']['catalyst'] < CATALYST_PITCH else
+                       'Pitch đã đủ chỗ / giới hạn nhóm'))) + ' — dừng ở Top 20'
     for m in pitch8:
         if m not in tam_soat5:
             ly[m] = ('đỉnh chu kỳ chưa giải thích' if _dinh_ck(K[m]) else 'Tầm soát đã đủ chỗ / giới hạn nhóm') + ' — dừng ở Pitch 8'
