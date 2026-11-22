@@ -1,0 +1,112 @@
+{
+ "ma": "HPG",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "tang_truong_gia_hop_ly",
+ "luan_diem": "Thị trường định giá HPG như thể lợi nhuận 2026 là đỉnh giá thép sẽ trôi đi, trong khi phần lớn mức tăng đến từ SẢN LƯỢNG Dung Quất 2 (tài sản đã xây xong) chứ không phải giá bán — P/E 6,3 lần chưa phản ánh mặt bằng sản lượng mới.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Dung Quất 2 chạy 90–95% công suất; HRC quý 3 hơn 2 triệu tấn (+64% so cùng kỳ); thép thô quý 3 3,7 triệu tấn (+85%).",
+   "bang_chung": [
+    "24hmoney/VCBS: HRC Q3/26 >2 triệu tấn, DQ2 90–95% công suất",
+    "baophapluat 29/10/2026: thép thô Q3 3,7 triệu tấn +85% YoY"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST quý 3 8.265 tỷ (+106%); 9 tháng 23.746 tỷ, vượt 8% kế hoạch năm; CFO/LNST 4 quý 1,07 → lợi nhuận có tiền thật.",
+   "bang_chung": [
+    "baophapluat 29/10/2026: Q3/26 LNST 8.265 tỷ +106%",
+    "facts V4: cfo_tren_lnst 1,07; lnst_me_ttm 27.446 tỷ"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Nếu biên gộp chỉ về 16–17% (mức KBSV dự 2026/27) thì lợi nhuận bình thường hóa vẫn cao hơn hẳn trung vị 3 năm vì sản lượng đã gấp ~1,6–1,8 lần.",
+   "bang_chung": [
+    "KBSV 12/2025: biên gộp dự 16,4%/16,8% 2026/27",
+    "máy: EPS TTM 3,25 vs trung vị 3 năm 1,71"
+   ]
+  },
+  {
+   "buoc": "kỳ vọng thị trường",
+   "noi_dung": "Cổ phiếu \"ì ạch\" dù vượt kế hoạch — thị trường đang chiết khấu rủi ro đỉnh giá; nếu biên quý 4–quý 1 giữ được, P/E sẽ được nới.",
+   "bang_chung": [
+    "vnbusiness: HPG vượt kế hoạch năm nhưng cổ phiếu ì ạch"
+   ]
+  }
+ ],
+ "da_vao_gia": "Sản lượng DQ2 đã công bố cả năm nên không còn bất ngờ; phần chưa vào giá là độ bền biên lợi nhuận. P/E 6,3 lần (vốn hóa 172.659 tỷ / LNST 4 quý 27.446 tỷ) cho thấy thị trường đang giả định lợi nhuận giảm mạnh.",
+ "sai_khi": [
+  "Biên gộp quý 4/26 hoặc quý 1/27 rơi dưới 14% (than cốc tăng, HRC giảm) → lợi nhuận về gần trung vị cũ, P/E thấp là bẫy.",
+  "Các thị trường xuất khẩu HRC lớn (ASEAN, Nam Á, Mỹ) đồng loạt áp thuế chống bán phá giá — sản lượng xuất 1,08 triệu tấn/quý mất đầu ra.",
+  "Nhu cầu thép xây dựng trong nước không phục hồi vào quý 4 như VCBS dự."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 4 quý 1,07, nợ vay ròng/EBITDA 1,2.",
+  "2": "Đạt nhưng cần đọc đúng: +106% quý là sản lượng + giá; máy cờ đỉnh chu kỳ 1,9×.",
+  "3": "Đạt — cách đỉnh 1 năm −22%, ngành thép trung vị −24%.",
+  "4": "Đạt — nền 30 phiên 6%, khối lượng 94% mức thường."
+ },
+ "can_the_catalyst": false,
+ "giai_thich_chu_ky": "Máy cờ lợi nhuận 4 quý = 1,9× trung vị 3 năm. Không phải bẫy đỉnh thuần túy vì: (1) sản lượng thép thô +85% so cùng kỳ là năng lực mới đã xây xong, không đảo ngược; (2) giá thép xây dựng chỉ +7% so cùng kỳ — phần giá đóng góp nhỏ. Rủi ro thật nằm ở biên (than cốc), nên catalyst chỉ chấm 15, không cao hơn.",
+ "dinh_gia_rieng": {
+  "phuong_phap": "P/E trên EPS bình thường hóa",
+  "gia_dinh": "EPS bình thường 2,5 (trung bình EPS TTM 3,25 và trung vị 1,71, có tính sản lượng mới); P/E 8–10 lần (vùng lịch sử ngoài đỉnh).",
+  "bear": "EPS 1,8 × 7 = 12,6 (−38%)",
+  "base": "EPS 2,5 × 9 = 22,5 (+10%)",
+  "bull": "EPS 3,0 × 10 = 30 (+47%)"
+ },
+ "diem": {
+  "catalyst": {
+   "d": 15,
+   "ly_do": "Catalyst là độ bền lợi nhuận sau khi sản lượng đã lên mặt bằng mới; không còn cú hích sản lượng lớn (DQ2 đã 90–95%), thép ray/đặc biệt Q1/27 còn nhỏ. Có giải thích chu kỳ nên giữ 15.",
+   "bang_chung": [
+    "VCCI 25/09/2026: nhà máy ray và thép đặc biệt >10.000 tỷ, sản phẩm đầu Q1/2027",
+    "24hmoney: DQ2 90–95% công suất"
+   ]
+  },
+  "bang_chung": {
+   "d": 16,
+   "ly_do": "Số BCTC khớp tin công bố; dữ liệu PARTIAL (thuyết minh chưa đọc) nên dưới trần 18.",
+   "bang_chung": [
+    "facts V4 Q3/26",
+    "baophapluat 29/10/2026"
+   ]
+  },
+  "dinh_gia": {
+   "d": 12,
+   "ly_do": "P/E 6,3 TTM, khoảng 8 lần trên EPS bình thường hóa; máy base +12%, bear −51% — rủi ro giảm còn rộng.",
+   "bang_chung": [
+    "máy: base +12%, bear −51%",
+    "tính từ vốn hóa 172.659 tỷ / LNST 27.446 tỷ"
+   ]
+  },
+  "chat_luong": {
+   "d": 11,
+   "ly_do": "Dòng tiền tốt, đòn bẩy vừa phải, đầu ngành; trừ điểm vì phụ thuộc giá nguyên liệu và rào cản thương mại.",
+   "bang_chung": [
+    "facts V4: nợ vay ròng/EBITDA 1,21; bao phủ lãi vay 6,4",
+    "VBSE 09/2026: rủi ro domino thuế CBPG trung hạn"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền 30 phiên chặt 6% ở vùng cách đỉnh −22%; chưa có tín hiệu giá xác nhận.",
+   "bang_chung": [
+    "máy: nền 6%, khối lượng 94%"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Đầu ngành thép đã nâng sản lượng lên mặt bằng mới nhờ Dung Quất 2, đang giao dịch P/E 6,3 lần.",
+  "now": "Kết quả quý 3 xác nhận sản lượng; giá đang tích lũy chặt sau khi cách đỉnh −22%.",
+  "mis": "Thị trường coi toàn bộ mức tăng lợi nhuận là giá thép đỉnh chu kỳ, bỏ qua phần sản lượng không đảo ngược.",
+  "chg": "Hai quý tới giữ được biên gộp ≥15–16% sẽ chứng minh lợi nhuận bình thường hóa cao hơn hẳn trước DQ2.",
+  "bad": "Biên gộp rơi dưới 14% hoặc HRC xuất khẩu bị chặn thêm thị trường.",
+  "miss": "Không có catalyst sản lượng mới đến 2027; nếu biên giảm thì cổ phiếu có thể đi ngang lâu.",
+  "alt": "So với NKG/HSG (tôn mạ, phụ thuộc xuất khẩu hơn), HPG có chuỗi khép kín và dòng tiền tốt hơn."
+ }
+}

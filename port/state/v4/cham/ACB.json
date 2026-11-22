@@ -1,0 +1,94 @@
+{
+ "ma": "ACB",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "ACB là ngân hàng bán lẻ chất lượng giao dịch P/B ~1,2 lần ở nửa dưới biên 3 năm, nhưng chưa thấy cú hích: lợi nhuận 4 quý còn −7%, nợ xấu CIC đang tăng — rẻ có lý do.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Tín dụng 9 tháng +11,5%, dẫn dắt bởi khách hàng doanh nghiệp; huy động 500 triệu USD vốn hợp vốn quốc tế.",
+   "bang_chung": [
+    "baophapluat: dư nợ 765.000 tỷ +11,5% YTD",
+    "vnba.org.vn: vay hợp vốn 500 triệu USD Q3/26"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "NIM quý 3 hồi lên 3,08%; LNTT quý 3 ~5.900 tỷ (+9%); 9 tháng 16.600 tỷ = 74% kế hoạch.",
+   "bang_chung": [
+    "baodautu: LNTT 9T 16.600 tỷ, Q3 ~5.900 tỷ +9%",
+    "Agriseco 13/11/2026: NIM Q3 3,08%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Nếu nợ xấu ổn định, ROE ~18% xứng đáng P/B 1,4–1,5; nhưng nợ xấu ảnh hưởng CIC tăng hơn 40% trong quý 3 làm chi phí dự phòng còn cao.",
+   "bang_chung": [
+    "vneconomy: nợ xấu ảnh hưởng CIC tăng >40% trong Q3/26",
+    "Rồng Việt: ROAE 2026F 17,9%"
+   ]
+  }
+ ],
+ "da_vao_gia": "P/B ~1,2 lần (vốn hóa 116.379 tỷ, vốn chủ ước 97.600 tỷ) đã phản ánh lo ngại dự phòng; Rồng Việt và Agriseco đều chỉ ở mức giữ/theo dõi.",
+ "sai_khi": [
+  "Nợ xấu (kể cả CIC) tiếp tục tăng thêm quý 4 khiến chi phí dự phòng ăn hết mức tăng thu nhập lãi.",
+  "NIM quay lại dưới 3% khi cạnh tranh huy động tăng."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng (ngân hàng).",
+  "2": "Đạt yếu — quý +10% nhưng 4 quý −7%.",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 8,
+   "ly_do": "Không có sự kiện thay đổi kỳ vọng; NIM hồi nhẹ và tín dụng theo kế hoạch là điều thị trường đã biết.",
+   "bang_chung": [
+    "Agriseco 13/11/2026: khuyến nghị giữ, theo dõi nợ xấu"
+   ]
+  },
+  "bang_chung": {
+   "d": 14,
+   "ly_do": "Số liệu khớp nhiều nguồn; thuyết minh nợ xấu theo nhóm chưa đọc trực tiếp.",
+   "bang_chung": [
+    "facts V4: bao phủ nợ xấu 91%, CASA 19%",
+    "vneconomy Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 9,
+   "ly_do": "Định giá máy base chỉ +4%; P/B rẻ tương đối nhưng không có biên an toàn lớn.",
+   "bang_chung": [
+    "máy: base +4%, bear −25%",
+    "Rồng Việt: P/B 1,30x nửa dưới biên 1,0–1,7"
+   ]
+  },
+  "chat_luong": {
+   "d": 11,
+   "ly_do": "Quản trị rủi ro thận trọng, Fitch nâng hạng BB; trừ điểm vì nợ xấu CIC tăng.",
+   "bang_chung": [
+    "vnba.org.vn: Fitch nâng ACB lên BB"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền giá chặt, đủ 3 điều kiện kỹ thuật, nhưng chưa có lý do để dòng tiền quay lại.",
+   "bang_chung": [
+    "máy: điều kiện 3, 4 đạt"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Ngân hàng bán lẻ chất lượng, ROE ~17–18%, giao dịch P/B nửa dưới biên 3 năm.",
+  "now": "NIM quý 3 hồi lên 3,08%, tín dụng tăng đúng kế hoạch.",
+  "mis": "Thị trường có thể đang lo quá mức về nợ xấu — nhưng chưa có bằng chứng ngược lại.",
+  "chg": "Nợ xấu đi ngang trong quý 4 và chi phí dự phòng giảm.",
+  "bad": "Nợ xấu CIC tiếp tục tăng mạnh.",
+  "miss": "Chưa thấy điểm khác biệt so với đồng thuận; chỉ là rẻ.",
+  "alt": "MBB tăng trưởng nhanh hơn nhưng chất lượng tài sản xấu hơn; VCB đắt hơn nhiều."
+ }
+}

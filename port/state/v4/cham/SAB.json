@@ -1,0 +1,93 @@
+{
+ "ma": "SAB",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "SAB giữ biên gộp cải thiện và 20.700 tỷ tiền mặt (~38% vốn hóa), P/E ~12 lần là rẻ cho thương hiệu đầu ngành; nhưng lợi nhuận quý 3 −9% và sản lượng không tăng dù có World Cup — chưa có động lực thay đổi kỳ vọng.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Hai lần tăng giá trong quý 2/26; sản lượng nửa đầu năm chỉ tăng một chữ số dù có World Cup.",
+   "bang_chung": [
+    "VCCI: tăng giá tháng 4, 5/2026",
+    "vietstock: sản lượng không tăng như kỳ vọng"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Quý 3 doanh thu +3,8%, lãi gộp +6,7%, LNST −9,4% do nền thu nhập khác cùng kỳ cao; 9 tháng LNST 3.761 tỷ (+8,9%).",
+   "bang_chung": [
+    "bbw.vn 31/10/2026: LNST Q3 −9,4%",
+    "thitruongtaichinhtiente: 9T LNST 3.761 tỷ +8,9%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Trừ tiền mặt, P/E phần kinh doanh chỉ ~7–8 lần; cổ tức 30% đợt 1.",
+   "bang_chung": [
+    "baophapluat: tiền mặt >20.700 tỷ 30/6/2026",
+    "tính: vốn hóa 54.830 tỷ / LNST 4.646 tỷ"
+   ]
+  }
+ ],
+ "da_vao_gia": "Thị trường đã chấp nhận SAB là doanh nghiệp không tăng trưởng; định giá máy base +2%.",
+ "sai_khi": [
+  "Sản lượng mùa Tết 2027 giảm so cùng kỳ.",
+  "Chi phí bán hàng tiếp tục tăng >20% ăn mòn biên."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 1,0.",
+  "2": "Trượt — LNST quý −9%.",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 6,
+   "ly_do": "Không có thay đổi — tăng giá đã có, sản lượng yếu.",
+   "bang_chung": [
+    "bbw.vn Q3/26",
+    "máy: điều kiện 2 trượt"
+   ]
+  },
+  "bang_chung": {
+   "d": 15,
+   "ly_do": "Số liệu khớp nhiều nguồn, BCTC đơn giản.",
+   "bang_chung": [
+    "facts V4 Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 10,
+   "ly_do": "Rẻ nếu trừ tiền mặt, nhưng máy base +2%.",
+   "bang_chung": [
+    "máy: base +2%, bear −34%"
+   ]
+  },
+  "chat_luong": {
+   "d": 12,
+   "ly_do": "Thương hiệu mạnh, tiền mặt lớn, không nợ.",
+   "bang_chung": [
+    "facts V4: nợ vay ròng/EBITDA −2,7"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Mùa Tết là mùa vụ thuận lợi nhưng đã được biết.",
+   "bang_chung": [
+    "vietstock: điểm rơi Tết trong năm"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Bia đầu ngành, tiền mặt ~38% vốn hóa, cổ tức cao.",
+  "now": "Giá tích lũy chặt trước mùa Tết.",
+  "mis": "Có thể thị trường đánh giá thấp tiền mặt — nhưng tiền không được dùng để tạo tăng trưởng.",
+  "chg": "Sản lượng Tết 2027 tăng rõ hoặc chi trả tiền mặt đặc biệt.",
+  "bad": "Sản lượng tiếp tục giảm.",
+  "miss": "Mua \"rẻ\" một doanh nghiệp không tăng trưởng.",
+  "alt": "MCH có tăng trưởng nhưng đắt."
+ }
+}

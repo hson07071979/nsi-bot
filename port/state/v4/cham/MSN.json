@@ -1,0 +1,93 @@
+{
+ "ma": "MSN",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "tai_cau_truc",
+ "luan_diem": "Lợi nhuận MSN gấp 3 lần chủ yếu từ giá vonfram (MSR) — chu kỳ hàng hóa; phần tiêu dùng chỉ +18%. Điểm đáng xem là chiết khấu holding: cổ phần ~75% MCH đã ≈ 130.000 tỷ so với vốn hóa MSN 102.372 tỷ, nhưng chưa trừ nợ cấp tập đoàn nên chưa kết luận được.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "sự kiện",
+   "noi_dung": "Giá APT/vonfram ở vùng cao kỷ lục → MSR quý 3 doanh thu 14.557 tỷ (×7,1), lãi trước CĐTS ~2.100 tỷ.",
+   "bang_chung": [
+    "vietnamnews 22/10/2026: MSR Q3 doanh thu 14,56 nghìn tỷ, lãi 2,1 nghìn tỷ"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST sau CĐTS quý 3 3.671 tỷ (×3); nợ vay ròng/EBITDA giảm 2,4 → 2,0; nhưng CFO/LNST 4 quý chỉ 0,13.",
+   "bang_chung": [
+    "lsvn: Q3 NPAT post-MI 3.671 tỷ, nợ ròng/EBITDA 2,0",
+    "facts V4: cfo_tren_lnst 0,13"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "HSC nâng giá mục tiêu lên 136.600 đ dựa trên MSR + MCH + WCM; nhưng phần MSR là lợi nhuận đỉnh hàng hóa.",
+   "bang_chung": [
+    "lsvn: HSC 26/10/2026 mục tiêu 136.600 đ"
+   ]
+  }
+ ],
+ "da_vao_gia": "Thị trường không trả cho lợi nhuận vonfram (đúng); chiết khấu holding có thể là sai lệch nhưng cần số nợ cấp công ty mẹ.",
+ "sai_khi": [
+  "Giá vonfram giảm mạnh trong 2027.",
+  "Nợ cấp holding lớn hơn phần chênh giá trị MCH.",
+  "CFO tiếp tục thấp xa lợi nhuận."
+ ],
+ "bon_dieu_kien": {
+  "1": "Trượt — CFO/LNST 0,13.",
+  "2": "Đạt (do vonfram).",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "giai_thich_chu_ky": "Đồng ý với cờ đỉnh chu kỳ (2,9×) — không chấm catalyst trên 15.",
+ "diem": {
+  "catalyst": {
+   "d": 10,
+   "ly_do": "Giảm đòn bẩy và WCM có lãi là thay đổi thật, nhưng phần tăng chính là vonfram.",
+   "bang_chung": [
+    "baophapluat 22/10/2026: WCM lãi 325 tỷ +86%",
+    "vietnamnews: MSR"
+   ]
+  },
+  "bang_chung": {
+   "d": 11,
+   "ly_do": "Dòng tiền lệch xa lợi nhuận và chưa có nợ cấp holding.",
+   "bang_chung": [
+    "facts V4: CFO/LNST 0,13"
+   ]
+  },
+  "dinh_gia": {
+   "d": 10,
+   "ly_do": "Chiết khấu holding là giả thuyết — chưa có định giá riêng đầy đủ nên giữ 10.",
+   "bang_chung": [
+    "tính: 75% × vốn hóa MCH 172.970 tỷ ≈ 129.700 tỷ vs MSN 102.372 tỷ"
+   ]
+  },
+  "chat_luong": {
+   "d": 7,
+   "ly_do": "Cấu trúc tập đoàn phức tạp, nợ cao, dòng tiền yếu.",
+   "bang_chung": [
+    "facts V4: nợ vay ròng/EBITDA 2,06"
+   ]
+  },
+  "thoi_diem": {
+   "d": 5,
+   "ly_do": "Kỹ thuật đạt; cơ bản phụ thuộc hàng hóa.",
+   "bang_chung": [
+    "máy: điều kiện 3, 4"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Nắm MCH, WCM, MSR — vốn hóa nhỏ hơn phần MCH nắm giữ.",
+  "now": "Lợi nhuận kỷ lục, nợ ròng/EBITDA giảm còn 2.",
+  "mis": "Có thể thị trường chiết khấu holding quá mức — cần số nợ công ty mẹ.",
+  "chg": "Dùng tiền MSR trả nợ mạnh, CFO cải thiện.",
+  "bad": "Vonfram đảo chiều khi nợ còn cao.",
+  "miss": "Lấy lợi nhuận hàng hóa làm tăng trưởng.",
+  "alt": "Mua trực tiếp MCH nếu muốn phần tiêu dùng."
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "ma": "MBB",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "tang_truong_gia_hop_ly",
+ "luan_diem": "MBB tăng lợi nhuận 4 quý +34% với P/E 5,8 lần, nhưng tăng trưởng tín dụng nhanh đang đi kèm nợ xấu tăng nhanh hơn — giá rẻ là phần bù cho rủi ro chất lượng tài sản, chưa phải định giá sai rõ ràng.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Dư nợ hợp nhất 1,28 triệu tỷ, +18,8% so đầu năm — nhanh nhất nhóm lớn.",
+   "bang_chung": [
+    "Yuanta (24hmoney): BCTC MBB Q3/26, dư nợ +18,8% YTD"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST 4 quý +34%, ROE 21,8%; nhưng nợ xấu nội bảng 21.474 tỷ (+53% YTD), tỷ lệ 1,67% từ 1,29%; nợ nhóm 3 gấp 2,2 lần; dự phòng quý +37,9%.",
+   "bang_chung": [
+    "facts V4: roe_ttm 0,218, tang_lnst_ttm +0,339",
+    "Yuanta: nợ xấu 1,67%, nhóm 3 ×2,2, dự phòng 5.241 tỷ"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Nếu nợ xấu đạt đỉnh trong 1–2 quý và bao phủ (85%) giữ được, ROE >20% xứng đáng P/B cao hơn 1,26 lần hiện tại.",
+   "bang_chung": [
+    "facts V4: bao phủ nợ xấu 84,7%",
+    "máy: base +53%"
+   ]
+  }
+ ],
+ "da_vao_gia": "P/E 5,8 lần (vốn hóa 188.286 tỷ / LNST 32.547 tỷ) — thị trường đã trừ rủi ro nợ xấu; phần chưa vào giá chỉ xuất hiện nếu nợ xấu đạt đỉnh.",
+ "sai_khi": [
+  "Tỷ lệ nợ xấu vượt 2% hoặc bao phủ dưới 70% ở BCTC quý 4/26.",
+  "NIM tiếp tục giảm do phải tăng huy động để nuôi tín dụng nhanh."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng (ngân hàng).",
+  "2": "Đạt — quý +44%, 4 quý +34%.",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 12,
+   "ly_do": "Tăng trưởng lợi nhuận là thật nhưng đã thấy trong giá; catalyst thật là \"nợ xấu đạt đỉnh\" — chưa có bằng chứng.",
+   "bang_chung": [
+    "Yuanta: chất lượng tài sản xấu đi dần",
+    "facts V4 Q3/26"
+   ]
+  },
+  "bang_chung": {
+   "d": 15,
+   "ly_do": "Số liệu lợi nhuận khớp; thuyết minh nợ theo nhóm có từ nguồn thứ cấp, chưa tự đọc PDF.",
+   "bang_chung": [
+    "facts V4: nob41–44",
+    "Yuanta Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 15,
+   "ly_do": "Máy base +53%, bear −10% — tỷ lệ lời/lỗ tốt nhất nhóm ngân hàng trong 10 mã.",
+   "bang_chung": [
+    "máy: bear −10%, base +53%, bull +109%"
+   ]
+  },
+  "chat_luong": {
+   "d": 8,
+   "ly_do": "ROE cao và CASA 33% tốt, nhưng nợ xấu tăng nhanh hơn tín dụng là cờ đỏ chất lượng.",
+   "bang_chung": [
+    "facts V4: CASA 32,8%",
+    "Yuanta: nợ xấu +53% YTD"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền chặt; đang nắm giữ trong sổ giả lập nên không cần vội thêm.",
+   "bang_chung": [
+    "sổ giả lập: MBB HOLDING"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Ngân hàng ROE gần 22%, lợi nhuận +34%, P/E dưới 6 lần.",
+  "now": "Kết quả quý 3 vẫn tăng mạnh; giá tích lũy chặt.",
+  "mis": "Có thể thị trường ngoại suy nợ xấu tăng mãi — nhưng hiện xu hướng nợ xấu vẫn đang xấu đi.",
+  "chg": "Quý 4 nợ xấu đi ngang, dự phòng đủ, NIM ổn định.",
+  "bad": "Nợ xấu >2%, phải trích lập dồn làm lợi nhuận 2027 chững lại.",
+  "miss": "Tăng trưởng tín dụng quá nhanh là nguồn gốc rủi ro, không chỉ là động lực.",
+  "alt": "ACB an toàn hơn nhưng không tăng trưởng; MBB phù hợp nếu chấp nhận rủi ro chất lượng tài sản."
+ }
+}

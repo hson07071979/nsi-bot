@@ -1,0 +1,108 @@
+{
+ "ma": "HAH",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "HAH có ROE 22%, dòng tiền gấp 1,6 lần lợi nhuận và P/E 6,8 lần, nhưng lợi nhuận đang ở vùng giá thuê tàu cao trong khi nguồn cung tàu mới 2026 tăng ~5% — P/E thấp ở cuối pha tăng tốc (đúng bài học V3), chưa phải tín hiệu mua.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "sự kiện",
+   "noi_dung": "Làn sóng bàn giao tàu mới 2026 khoảng 1,4 triệu TEU (~5% đội tàu toàn cầu) gây áp lực giá cước và giá thuê.",
+   "bang_chung": [
+    "tapchicongthuong: ban lãnh đạo HAH dự 1,4 triệu TEU tàu mới 2026"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Quý 3 LNST công ty mẹ 328,5 tỷ (+8%), thấp hơn quý 2 ~12%; ACBS dự LNST 2026 −5,7% do cước giảm.",
+   "bang_chung": [
+    "elibook 26/10/2026: Q3/26 328,5 tỷ, thấp hơn Q2 ~12%",
+    "ACBS: dự LNST 2026 −5,7%"
+   ]
+  },
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Chương trình đóng mới ~600 triệu USD (giao 2027–2029) — chi tiền trước, doanh thu về sau khi chu kỳ cước có thể đã yếu.",
+   "bang_chung": [
+    "24hmoney: kế hoạch đóng mới 10 tàu, tổng ~600 triệu USD"
+   ]
+  },
+  {
+   "buoc": "kỳ vọng thị trường",
+   "noi_dung": "Quỹ VietinBank Capital gom lên 18,24% và VSC 15,6% — dòng tiền tổ chức đỡ giá, nhưng không đổi chu kỳ ngành.",
+   "bang_chung": [
+    "vietbao: VietinBank Capital 18,24% cuối 9/2026",
+    "Shinhan: VSC 15,6%"
+   ]
+  }
+ ],
+ "da_vao_gia": "P/E 6,8 lần (vốn hóa 8.882 tỷ / LNST 1.308 tỷ) đã phản ánh kỳ vọng lợi nhuận đi xuống của ngành vận tải container.",
+ "sai_khi": [
+  "Giá thuê tàu định hạn giảm >20% khi các hợp đồng thuê tái ký.",
+  "Chi phí lãi và khấu hao đội tàu mới từ 2027 vượt lợi nhuận tàu mới mang lại."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 1,61.",
+  "2": "Đạt yếu — quý +8%, 4 quý +11%, quý giảm so quý trước.",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": true,
+ "the_catalyst": {
+  "chi_truoc": "Đóng mới ~600 triệu USD, giao 12/2027–11/2029",
+  "hoa_von": "Phụ thuộc giá thuê lúc tàu về; HAH nói giá thuê hiện gấp đôi hòa vốn",
+  "dieu_kien_can": "Giá thuê định hạn giữ trên mức hòa vốn khi tàu bàn giao",
+  "dieu_kien_du": "Ký được hợp đồng thuê dài hạn trước khi tàu về",
+  "tien_ve": "Từ 2028",
+  "moc_quy": "Q4/2027 tàu 3.000 TEU đầu tiên"
+ },
+ "diem": {
+  "catalyst": {
+   "d": 9,
+   "ly_do": "Catalyst đội tàu mới ở xa (2028+), trong khi ngắn hạn cước đi xuống; điểm dưới 10.",
+   "bang_chung": [
+    "ACBS: LNST 2026 −5,7%",
+    "24hmoney: lịch giao tàu 2027–2029"
+   ]
+  },
+  "bang_chung": {
+   "d": 14,
+   "ly_do": "Số BCTC khớp nguồn; hợp đồng thuê tàu chưa kiểm chứng.",
+   "bang_chung": [
+    "facts V4 Q3/26",
+    "elibook 26/10/2026"
+   ]
+  },
+  "dinh_gia": {
+   "d": 10,
+   "ly_do": "Máy base +52%, bear chỉ −2%, nhưng máy dùng P/E nhóm sản xuất cho doanh nghiệp vận tải chu kỳ và lợi nhuận đang đi xuống — P/E 6,8 trên lợi nhuận giảm không phải rẻ thật → 10.",
+   "bang_chung": [
+    "máy: bear −2%, base +52%"
+   ]
+  },
+  "chat_luong": {
+   "d": 10,
+   "ly_do": "Đội tàu trẻ, top 100 thế giới, 30% thị phần nội địa; rủi ro chu kỳ cước cao.",
+   "bang_chung": [
+    "vietbao: ~30% thị phần container nội địa đường biển"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Đủ 4 điều kiện kỹ thuật, nhưng giá cước đang trong pha giảm.",
+   "bang_chung": [
+    "máy: 4/4 điều kiện"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Vận tải container nội địa đầu ngành, ROE 22%, nợ thấp, P/E dưới 7 lần.",
+  "now": "Giá tích lũy chặt; tổ chức lớn đang gom.",
+  "mis": "Thị trường có thể bỏ qua giá trị đội tàu dài hạn — nhưng chu kỳ ngắn hạn đang xấu.",
+  "chg": "Giá cước/giá thuê ổn định trong 2027 thay vì giảm.",
+  "bad": "Cước giảm cùng lúc gánh nợ đóng tàu mới.",
+  "miss": "Mua P/E thấp ở cuối pha tăng tốc.",
+  "alt": "VSC (cảng) ít nhạy với cước hơn HAH."
+ }
+}

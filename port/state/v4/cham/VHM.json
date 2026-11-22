@@ -1,0 +1,92 @@
+{
+ "ma": "VHM",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "tang_truong_gia_hop_ly",
+ "luan_diem": "Lợi nhuận VHM gấp ~5 lần là ghi nhận bàn giao dồn, không phải mức bền — P/E 5 lần không nói lên gì; giá trị thật phải đo bằng RNAV và tiền bán hàng chưa bàn giao, mà hồ sơ chưa có RNAV kiểm chứng.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Doanh số bán 1H26 148.104 tỷ (+119%), doanh số chưa bàn giao 196.813 tỷ (+42%); dự án mới Sài Gòn Park, Global Gate Hạ Long, Hải Vân Bay.",
+   "bang_chung": [
+    "baomoi/cafef: doanh số 1H26 148.104 tỷ, chưa bàn giao 196.813 tỷ"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST quý 3 23.021 tỷ (+419%), 9 tháng 75.059 tỷ (+390%), biên gộp 60%; tổng tài sản 1,34 triệu tỷ (+69% từ đầu năm).",
+   "bang_chung": [
+    "viettimes: Q3/26 LNST 23.021 tỷ, biên gộp 60,3%",
+    "24hmoney: tổng tài sản 1.339.199 tỷ +69%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Đỉnh ghi nhận 2026 sẽ khó lặp lại 2027 trừ khi các dự án mới bàn giao kịp; máy định giá độ tin thấp (−70%/+12%/+162%).",
+   "bang_chung": [
+    "máy: chu kỳ 3,7×, tin thấp"
+   ]
+  }
+ ],
+ "da_vao_gia": "Thị trường không trả P/E cho lợi nhuận bàn giao dồn — đúng. Chưa thể nói phần nào chưa vào giá khi chưa có RNAV.",
+ "sai_khi": [
+  "Doanh số bán mới quý 4/26–quý 1/27 giảm mạnh (kiểm soát tín dụng BĐS) → backlog 2027–28 không đủ.",
+  "Giao dịch với bên liên quan trong hệ sinh thái Vingroup làm tài sản phình nhưng tiền không về."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 1,81.",
+  "2": "Đạt (do bàn giao dồn).",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "giai_thich_chu_ky": "Đúng là đỉnh ghi nhận (3,7×) — không chấm catalyst cao. Bằng chứng duy nhất cho tính bền là backlog chưa bàn giao, cần đối chiếu thuyết minh.",
+ "diem": {
+  "catalyst": {
+   "d": 10,
+   "ly_do": "Backlog lớn nhưng lợi nhuận 2026 đã là đỉnh ghi nhận; không đủ bằng chứng cho mức bền.",
+   "bang_chung": [
+    "Shinhan 09/2026: doanh thu chưa ghi nhận 196.800 tỷ"
+   ]
+  },
+  "bang_chung": {
+   "d": 11,
+   "ly_do": "Cần thuyết minh người mua trả tiền trước, phải thu bên liên quan và RNAV — chưa đọc.",
+   "bang_chung": [
+    "máy: trả trước người mua ~127 nghìn tỷ, cần RNAV"
+   ]
+  },
+  "dinh_gia": {
+   "d": 7,
+   "ly_do": "Không chấm cao khi máy độ tin thấp và chưa có RNAV riêng.",
+   "bang_chung": [
+    "máy: tin thấp; bear −70%"
+   ]
+  },
+  "chat_luong": {
+   "d": 8,
+   "ly_do": "Quỹ đất và năng lực triển khai mạnh, nhưng bảng cân đối phình +69% trong 9 tháng và rủi ro bên liên quan.",
+   "bang_chung": [
+    "24hmoney: tổng tài sản +69%",
+    "Shinhan: quỹ đất lớn"
+   ]
+  },
+  "thoi_diem": {
+   "d": 5,
+   "ly_do": "Kỹ thuật đạt nhưng không có lý do cơ bản để vào lúc này.",
+   "bang_chung": [
+    "máy: điều kiện 3, 4 đạt"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Chủ đầu tư lớn nhất, backlog gần 200.000 tỷ, P/E 5 lần.",
+  "now": "Kết quả 9 tháng kỷ lục, dự án mới mở bán mạnh.",
+  "mis": "Chưa xác định được — P/E thấp là do lợi nhuận dồn, thị trường không sai.",
+  "chg": "RNAV kiểm chứng cao hơn hẳn giá; doanh số bán mới giữ vững năm 2027.",
+  "bad": "Doanh số bán mới giảm, bên liên quan chiếm vốn.",
+  "miss": "Đọc nhầm lợi nhuận bàn giao dồn thành tăng trưởng.",
+  "alt": "KDH/NLG minh bạch hơn nhưng quy mô nhỏ."
+ }
+}

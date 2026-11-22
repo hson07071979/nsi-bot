@@ -1,0 +1,92 @@
+{
+ "ma": "GVR",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "mo_khoa_tai_san",
+ "luan_diem": "Câu chuyện chuyển đất cao su sang khu công nghiệp là thật và dài hạn, nhưng lợi nhuận 2026 dựa vào giá cao su cao nhất 13 năm và thu nhập đền bù một lần; ở P/E 13 lần với free float rất thấp, thị trường không định giá sai — V3 loại là đúng.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "sự kiện",
+   "noi_dung": "Giá cao su xuất khẩu tháng 9/2026 2.323 USD/tấn, +30%, cao nhất gần 13 năm.",
+   "bang_chung": [
+    "vietbao: giá cao su 9/2026 2.323 USD/tấn, cao nhất 13 năm"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Lợi nhuận quý 3 có ~600 tỷ thu nhập bồi thường đất; tổng thu nhập 9 tháng +29%.",
+   "bang_chung": [
+    "baophapluat: GVR Q3 dự ~2.258 tỷ, có ~600 tỷ bồi thường đất",
+    "24hmoney: tổng thu nhập 9T 29,4 nghìn tỷ +29%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Giá trị mở khóa đất KCN (~20.200 ha đến 2045 theo Vietcap) trải dài hàng chục năm, không có mốc ghi nhận lớn gần.",
+   "bang_chung": [
+    "DNSE/Vietcap: ~20.200 ha có thể chuyển sang KCN đến 2045"
+   ]
+  }
+ ],
+ "da_vao_gia": "P/E ~13 lần (vốn hóa 109.600 tỷ / LNST 8.444 tỷ) trên lợi nhuận đỉnh giá cao su + một lần — đã vào giá.",
+ "sai_khi": [
+  "Giá cao su giảm về mức trung bình 5 năm.",
+  "Tiến độ chuyển đổi đất chậm (thủ tục, đền bù)."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 1,44.",
+  "2": "Đạt nhưng chất lượng thấp (một lần + giá đỉnh).",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 8,
+   "ly_do": "Không có mốc gần; tăng trưởng 2026 phần lớn không lặp lại.",
+   "bang_chung": [
+    "V3 tag loai: thu nhập một lần từ đất",
+    "baophapluat: ~600 tỷ bồi thường"
+   ]
+  },
+  "bang_chung": {
+   "d": 13,
+   "ly_do": "Số liệu khớp; cơ cấu lợi nhuận khác chưa đọc thuyết minh.",
+   "bang_chung": [
+    "facts V4 Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 6,
+   "ly_do": "Máy base −7%; trên lợi nhuận bình thường hóa còn đắt hơn.",
+   "bang_chung": [
+    "máy: base −7%, bear −38%"
+   ]
+  },
+  "chat_luong": {
+   "d": 8,
+   "ly_do": "Tiền mặt ròng lớn, quỹ đất khổng lồ; quản trị doanh nghiệp nhà nước, free float ~3%.",
+   "bang_chung": [
+    "facts V4: nợ vay ròng/EBITDA −2,1",
+    "V3: free float 3%"
+   ]
+  },
+  "thoi_diem": {
+   "d": 5,
+   "ly_do": "Kỹ thuật đạt; cơ bản ngược chiều (giá cao su đỉnh).",
+   "bang_chung": [
+    "máy: 4/4"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Địa chủ đất công nghiệp lớn nhất phía Nam.",
+  "now": "Giá cao su cao kỷ lục 13 năm.",
+  "mis": "Không thấy — thị trường định giá hợp lý.",
+  "chg": "Một dự án KCN lớn ký cho thuê và ghi nhận trong 1–2 quý.",
+  "bad": "Giá cao su đảo chiều.",
+  "miss": "Lấy lợi nhuận một lần làm tăng trưởng.",
+  "alt": "Các KCN thuần (IDC, SIP) có dòng ghi nhận rõ hơn."
+ }
+}

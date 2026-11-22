@@ -1,0 +1,89 @@
+{
+ "ma": "PC1",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "khong_co_co_hoi",
+ "luan_diem": "PC1 đang có biến cố quản trị (thay chủ tịch), xây lắp sụt mạnh, niken và thủy điện giảm, nợ 10.880 tỷ cùng lô trái phiếu 900 tỷ phải thu xếp — lợi nhuận 4 quý cao là nền thấp, không có cơ hội rõ trong quý này.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "sự kiện",
+   "noi_dung": "Biến cố pháp lý ở cấp lãnh đạo làm chậm tiến độ một số dự án xây lắp.",
+   "bang_chung": [
+    "nguoiquansat 28/09/2026: sau biến cố pháp lý, MBS dự LN Q3 giảm mạnh"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Doanh thu quý 3 2.619 tỷ (−20%); MBS dự lợi nhuận ròng quý 3 −42%; nợ 10.880 tỷ.",
+   "bang_chung": [
+    "24hmoney: Q3/26 doanh thu 2.619 tỷ −20%, nợ 10.880 tỷ",
+    "MBS: Q3 LN ròng 176 tỷ −42%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Máy base 0%, bear −57% — rủi ro giảm lớn hơn tiềm năng.",
+   "bang_chung": [
+    "máy: base 0%, bear −57%"
+   ]
+  }
+ ],
+ "da_vao_gia": "Giá đã giảm, nhưng chưa có điểm đáy cơ bản.",
+ "sai_khi": [
+  "Ký mới được hợp đồng xây lắp lớn và quản trị ổn định trở lại."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 2,47.",
+  "2": "Trượt — LNST quý −14% (tin báo có nguồn ghi tăng — cần đối chiếu riêng/hợp nhất).",
+  "3": "Đạt.",
+  "4": "Đạt."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 0,
+   "ly_do": "Không có cơ hội.",
+   "bang_chung": [
+    "MBS Q3/26"
+   ]
+  },
+  "bang_chung": {
+   "d": 10,
+   "ly_do": "Nguồn tin lệch nhau về LNST quý 3.",
+   "bang_chung": [
+    "cafef 30/10 vs facts V4"
+   ]
+  },
+  "dinh_gia": {
+   "d": 0,
+   "ly_do": "Không có cơ hội.",
+   "bang_chung": [
+    "máy"
+   ]
+  },
+  "chat_luong": {
+   "d": 0,
+   "ly_do": "Không có cơ hội.",
+   "bang_chung": [
+    "biến cố quản trị"
+   ]
+  },
+  "thoi_diem": {
+   "d": 0,
+   "ly_do": "Không có cơ hội.",
+   "bang_chung": [
+    "máy"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "",
+  "now": "",
+  "mis": "",
+  "chg": "",
+  "bad": "",
+  "miss": "",
+  "alt": ""
+ }
+}

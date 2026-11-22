@@ -1,0 +1,97 @@
+{
+ "ma": "MCH",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-11-22",
+ "loai_co_hoi": "tang_truong_gia_hop_ly",
+ "luan_diem": "MCH là doanh nghiệp FMCG chất lượng cao (ROE 40%, tiền mặt ròng) vừa trở lại tăng trưởng hai chữ số sau giai đoạn tái cấu trúc phân phối; giá 132 nghìn (P/E ~24 lần) là hợp lý chứ không rẻ — định giá máy −51% sai vì so với trung vị nhóm bán lẻ.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Năm 2025 MCH chuyển kênh truyền thống từ nhà phân phối sang bán trực tiếp làm doanh thu quý 3/25 −6%; năm 2026 tăng trở lại.",
+   "bang_chung": [
+    "lsvn: Q3/25 doanh thu −6%, LNST −19% do chuyển kênh GT"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Quý 3/26 doanh thu 8.743 tỷ (+16,3%, nhanh nhất 3 năm), LNST trước CĐTS 1.938 tỷ (+14,1%); tạm ứng cổ tức 2.000 đ/cp.",
+   "bang_chung": [
+    "baophapluat 22/10/2026: Q3/26 doanh thu 8.743 tỷ +16,3%, LNST 1.938 tỷ +14,1%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Với tăng trưởng EPS ~12–15% và ROE 40%, P/E hợp lý 20–25 lần → giá trị quanh giá hiện tại, upside nằm ở tăng trưởng chứ không ở mở rộng P/E.",
+   "bang_chung": [
+    "facts V4: roe_ttm 0,398; nợ vay ròng/EBITDA −0,12"
+   ]
+  }
+ ],
+ "da_vao_gia": "Phần phục hồi tăng trưởng 2026 đã vào giá (P/E ~24 lần trên vốn hóa 172.970 tỷ / LNST 7.257 tỷ). Free float thấp (MSN ~75%) — thanh khoản 31% mức thường.",
+ "sai_khi": [
+  "Tăng trưởng doanh thu quay về dưới 10% trong quý 4/26–quý 1/27.",
+  "MSN cần tiền và bán bớt MCH, gây áp lực cung cổ phiếu."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt — CFO/LNST 0,91.",
+  "2": "Đạt — quý +15%.",
+  "3": "Đạt.",
+  "4": "Đạt nhưng thanh khoản rất thấp."
+ },
+ "can_the_catalyst": false,
+ "dinh_gia_rieng": {
+  "phuong_phap": "P/E so với doanh nghiệp FMCG chất lượng cao",
+  "gia_dinh": "EPS 2027 ≈ 6,3 (EPS TTM ~5,6 × 1,13); P/E 17/22/26 lần; ~1,3 tỷ cp (suy từ cổ tức 2.600 tỷ / 2.000 đ).",
+  "bear": "5,8 × 17 = 99 (−25%)",
+  "base": "6,3 × 22 = 139 (+5%)",
+  "bull": "6,5 × 26 = 169 (+28%)"
+ },
+ "diem": {
+  "catalyst": {
+   "d": 12,
+   "ly_do": "Tăng trưởng trở lại là thật và có chuỗi nhân quả rõ, nhưng đã thấy trong giá.",
+   "bang_chung": [
+    "baophapluat 22/10/2026",
+    "lsvn: nền thấp Q3/25"
+   ]
+  },
+  "bang_chung": {
+   "d": 14,
+   "ly_do": "Số liệu khớp; số cổ phiếu là suy luận từ cổ tức, cần đối chiếu.",
+   "bang_chung": [
+    "facts V4 Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 9,
+   "ly_do": "Định giá riêng base chỉ +5% — hợp lý, không rẻ.",
+   "bang_chung": [
+    "định giá riêng: base +5%"
+   ]
+  },
+  "chat_luong": {
+   "d": 13,
+   "ly_do": "ROE 40%, tiền mặt ròng, thương hiệu mạnh, ít cần vốn.",
+   "bang_chung": [
+    "facts V4: roe 0,398, nợ vay ròng âm"
+   ]
+  },
+  "thoi_diem": {
+   "d": 4,
+   "ly_do": "Thanh khoản 31% mức thường — khó vào/ra cho khách.",
+   "bang_chung": [
+    "máy: khối lượng 31% mức thường"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Doanh nghiệp FMCG tốt nhất sàn về ROE, tăng trưởng trở lại hai chữ số.",
+  "now": "Quý 3 tăng nhanh nhất 3 năm.",
+  "mis": "Không thấy sai lệch lớn — giá phản ánh đúng chất lượng.",
+  "chg": "Tăng trưởng EPS >15% bền trong 2027.",
+  "bad": "Tăng trưởng chậm lại về một chữ số.",
+  "miss": "Trả giá cao cho chất lượng khi thanh khoản thấp.",
+  "alt": "MSN cho phơi nhiễm MCH rẻ hơn nhưng kèm rủi ro hàng hóa và nợ."
+ }
+}
