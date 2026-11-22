@@ -15,7 +15,15 @@
   }
  },
  "kho_bctc": {
-  "bao_cao": null,
+  "bao_cao": {
+   "luc": "2026-11-22T13:14:30+07:00",
+   "can_lay": 0,
+   "da_lay": 0,
+   "loi": [],
+   "so_sua": 0,
+   "ky_moi": {},
+   "con_lai": 0
+  },
   "co": 120,
   "du_12_quy": 119,
   "co_cdkt": 120,
@@ -28,12 +36,9 @@
  },
  "trang_thai": {
   "nghien_cuu": {
-   "PITCH8": 3,
-   "THEO_DOI": 57,
-   "LOAI": 43,
-   "TAM_SOAT5": 5,
-   "NGOAI_RO": 9,
-   "TOP20": 12
+   "THEO_DOI": 75,
+   "LOAI": 45,
+   "NGOAI_RO": 9
   },
   "bang_chung": {
    "PARTIAL": 127,
@@ -120,49 +125,11 @@
  "pheu": {
   "ky_chot": "2026Q4",
   "ngay_chot": "2026-11-22",
-  "top20": [
-   "VHM",
-   "MWG",
-   "BSR",
-   "ABB",
-   "CTG",
-   "MBB",
-   "SJS",
-   "NT2",
-   "PVT",
-   "VIC",
-   "TCX",
-   "DCM",
-   "NAB",
-   "VNM",
-   "HPG",
-   "DHC",
-   "TCH",
-   "OPC",
-   "PLX",
-   "GAS"
-  ],
-  "pitch8": [
-   "VHM",
-   "BSR",
-   "ABB",
-   "CTG",
-   "MBB",
-   "NT2",
-   "PVT",
-   "VNM"
-  ],
-  "tam_soat5": [
-   "CTG",
-   "MBB",
-   "NT2",
-   "VHM",
-   "BSR"
-  ],
+  "top20": [],
+  "pitch8": [],
+  "tam_soat5": [],
   "so_vuong_cong": 15,
-  "bien_dong_hom_nay": {
-   "vao_top20_hom_nay": [],
-   "roi_top20_hom_nay": []
-  }
+  "hang_cho": 61,
+  "da_cham": 0
  }
 }
