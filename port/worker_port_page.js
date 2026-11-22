@@ -4,7 +4,7 @@
 
    BẢN 28/10/2026 (tối) — MỌI TRANG CỦA PORT NẰM Ở KV, KHÔNG NẰM TRONG WORKER
      Workflow "Lọc port" (nsi-bot) đẩy lên KV binding SLIDES:
-       port/html            trang /port            (port/trang_port.html)
+       port/html            trang /port            (port/trang_v4.html — Lọc Port V4)
        port/bundle          dữ liệu /port/data
        port/page/<tên>      trang /port/<tên>      (vd port/page/ho-so = Hồ sơ doanh nghiệp)
        port/page/<tên>/data dữ liệu /port/<tên>/data

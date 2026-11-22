@@ -2,7 +2,7 @@ name: Lọc port — chạy THỬ nhánh (không ghi KV, không ghi port-data)
 # 14/11/2026 (P1-O5): `port.yml` luôn chạy mã của main và có quyền ghi KV + port-data, nên trước đây không có cách thử một nhánh
 # trên dữ liệu thật trước khi merge. Workflow này CHỈ ĐỌC: chạy mã của nhánh được chọn ở nút "Run workflow" với cache BCTC + giá
 # của dây chuyền hằng ngày, rồi lưu gói kết quả thành artifact. Không có secret Cloudflare / chuông, quyền repo chỉ đọc.
-# tests/test_port_intel_v3.py::test_port_thu_chi_doc khoá các điều kiện này.
+# tests/test_port_v4.py::TestKhongDungSoCu::test_chay_thu_chi_doc khoá các điều kiện này.
 on:
   workflow_dispatch:
 
@@ -48,28 +48,23 @@ jobs:
           restore-keys: port-gia-
       - name: Ghép dữ liệu vào mã
         run: |
-          mkdir -p port/luan_diem port/state port/ho_so
-          cp -r _data/port/luan_diem/. port/luan_diem/ 2>/dev/null || true
-          cp -r _data/port/ho_so/. port/ho_so/ 2>/dev/null || true
-          cp -r _data/port/state/. port/state/ 2>/dev/null || true
-          for f in danh_muc so_lenh trong_so; do cp _data/port/$f.json port/$f.json 2>/dev/null || true; done
-      - name: Dựng và chấm (không KV, không chuông)
+          mkdir -p port/state/v4
+          cp -r _data/port/state/v4/. port/state/v4/ 2>/dev/null || true
+          cp -r _data/port/state/luu_tru_v3 port/state/ 2>/dev/null || true
+      - name: Chạy V4 (không KV, không ghi port-data, không gọi Vietcap)
         env:
-          PORT_KHONG_CHUONG: '1'
+          PORT_V4_MANG: '0'
         run: python port/build.py
       - name: Tóm tắt
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
-          b = json.load(open('port/out/bundle.json')); i = b.get('intel') or {}
+          t = json.load(open('port/out/bundle.json'))['v4']; p = t['pheu']; s = t.get('so_v4') or {}
           print('### Chạy thử nhánh `${{ github.ref_name }}` @ `${{ github.sha }}`')
-          print('- asof:', b.get('asof'), '· intel_loi:', b.get('intel_loi'))
-          print('- phễu:', i.get('pheu'), '· công thức:', (i.get('luat') or {}).get('cong_thuc_uu_tien'))
-          print('- WATCHLIST:', ', '.join(r['ma'] for r in i.get('watchlist') or []))
-          print('- READY:', i.get('ready'), '· đủ điều kiện ngoài top 10:', [x['ma'] for x in i.get('du_dieu_kien_ready_ngoai_watchlist') or []])
-          for ten, x in ((b.get('learning') or {}).get('doi_chieu_gia_tho') or {}).items():
-              print('- giá thô vs điều chỉnh,', ten + ':', [(k['ky'], k['so_sanh_duoc'], k['lech_qua_nguong'], k['doi_ket_luan_dung_sai'], k['sai_phien_thu_n']) for k in x.get('ky') or []] or x.get('ly_do'), '(kỳ, so sánh được, lệch > 2 điểm %, đổi đúng/sai, sai phiên thứ n)')
-          print('- dữ liệu:', (i.get('du_lieu') or {}).get('ok'), (i.get('du_lieu') or {}).get('ly_do'))
+          print('- rổ', t['ro']['so_ma'], '· hàng chờ', p['hang_cho'], '· đã chấm', p['da_cham'])
+          print('- Top 20:', ', '.join(p['top20']) or '—', '· Pitch 8:', ', '.join(p['pitch8']) or '—', '· Tầm soát 5:', ', '.join(p['tam_soat5']) or '—')
+          print('- sổ V4: mở', s.get('mo_ngay'), '· NAV', s.get('nav'), '·', len(s.get('vi_the') or []), 'mã')
+          print('- mâu thuẫn:', len(t.get('mau_thuan') or []))
           PY
       - name: Lưu gói thử
         if: always()

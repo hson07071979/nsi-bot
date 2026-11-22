@@ -13,7 +13,7 @@ Kho này (port/state/v4/facts/<MÃ>.json, về nhánh port-data):
     (kỳ, bảng, mã dòng, cũ, mới, lúc phát hiện). Kỳ đã có mà lần sau mất (Vietcap trả thiếu) → GIỮ số cũ, ghi `thieu`.
   · chạy lại cùng đầu vào → file y hệt (idempotent; `lay_luc` chỉ đổi khi nội dung đổi).
   · trạng thái kiểm chứng: số từ API = 'thu_cap' (Partially verified). Chỉ thành 'goc' khi khớp BCTC gốc (PDF) — xem
-    doi_chieu_goc() và hồ sơ v2 (NSI_PORT_INTELLIGENCE_V3/data/ho_so_v2).
+    doi_chieu_goc() (Tầm soát đọc thuyết minh / BCTC gốc).
 Từ điển tên dòng (titleVi, cấp, dòng cha) lưu riêng theo mã: facts/_tu_dien/<MÃ>.json (ngân hàng/CK/bảo hiểm khác mã dòng).
 """
 from __future__ import annotations
