@@ -21,7 +21,7 @@ from datetime import date
 from . import cham as CH
 from . import luu as IO
 
-TRONG_SO = dict(phien_ban='v2-the-nen-catalyst-pitch-2026-11-22', **CH.THANG)
+TRONG_SO = dict(phien_ban='v3-the-nen-nen-chat-2026-11-22', **CH.THANG)
 SO_TOI_DA = dict(top20=20, pitch8=8, tam_soat5=5)
 CATALYST_PITCH = 12          # anh Sơn 22/11: catalyst yếu không được vào Pitch nhờ định giá
 DIEM_SAN_TOP20 = 50.0
