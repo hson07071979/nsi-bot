@@ -8,9 +8,11 @@
  },
  "thong_ke": {
   "nghien_cuu": {
-   "THEO_DOI": 75,
+   "THEO_DOI": 72,
    "LOAI": 45,
-   "NGOAI_RO": 9
+   "NGOAI_RO": 9,
+   "TAM_SOAT5": 2,
+   "TOP20": 1
   },
   "bang_chung": {
    "PARTIAL": 127,
@@ -1078,7 +1080,7 @@
    }
   },
   "HPG": {
-   "nghien_cuu": "THEO_DOI",
+   "nghien_cuu": "TAM_SOAT5",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1094,7 +1096,7 @@
    },
    "trong_ro": true,
    "luan_diem_cu": "nghien_cuu",
-   "tam_soat": null,
+   "tam_soat": "INSUFFICIENT_EVIDENCE",
    "v3": {
     "watchlist": true,
     "ready": false,
@@ -1309,7 +1311,7 @@
    }
   },
   "MBB": {
-   "nghien_cuu": "THEO_DOI",
+   "nghien_cuu": "TAM_SOAT5",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -1353,7 +1355,7 @@
    }
   },
   "MCH": {
-   "nghien_cuu": "THEO_DOI",
+   "nghien_cuu": "TOP20",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"

@@ -2,7 +2,7 @@
  "ngay": "2026-11-22",
  "ky_chot": "2026Q4",
  "ngay_chot": "2026-11-22",
- "id_chot": "3ff3e9c5e2",
+ "id_chot": "a05c15dd0f",
  "trong_so": {
   "phien_ban": "v1-claude-cham-2026-11-22",
   "catalyst": 30,
@@ -11,23 +11,224 @@
   "chat_luong": 15,
   "thoi_diem": 10
  },
- "top20": [],
- "pitch8": [],
- "tam_soat5": [],
- "ly_do_dung": {},
- "cham": {},
- "da_cham": [],
- "hang_cho": [
+ "top20": [
   "HPG",
-  "ACB",
   "MBB",
-  "VHM",
-  "HAH",
-  "MCH",
+  "MCH"
+ ],
+ "pitch8": [
+  "HPG",
+  "MBB"
+ ],
+ "tam_soat5": [
+  "HPG",
+  "MBB"
+ ],
+ "ly_do_dung": {
+  "HAH": "điểm 49.0 < 50",
+  "SAB": "điểm 49.0 < 50",
+  "ACB": "điểm 48.0 < 50",
+  "MSN": "điểm 43.0 < 50",
+  "VHM": "điểm 41.0 < 50",
+  "GVR": "điểm 40.0 < 50",
+  "PC1": "điểm 0.0 < 50",
+  "MCH": "định giá < 10/20 — dừng ở Top 20"
+ },
+ "cham": {
+  "ACB": {
+   "diem": 48.0,
+   "thanh_phan": {
+    "catalyst": 8.0,
+    "bang_chung": 14.0,
+    "dinh_gia": 9.0,
+    "chat_luong": 11.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "ACB là ngân hàng bán lẻ chất lượng giao dịch P/B ~1,2 lần ở nửa dưới biên 3 năm, nhưng chưa thấy cú hích: lợi nhuận 4 quý còn −7%, nợ xấu CIC đang tăng — rẻ có lý do.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "GVR": {
+   "diem": 40.0,
+   "thanh_phan": {
+    "catalyst": 8.0,
+    "bang_chung": 13.0,
+    "dinh_gia": 6.0,
+    "chat_luong": 8.0,
+    "thoi_diem": 5.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "mo_khoa_tai_san",
+   "luan_diem": "Câu chuyện chuyển đất cao su sang khu công nghiệp là thật và dài hạn, nhưng lợi nhuận 2026 dựa vào giá cao su cao nhất 13 năm và thu nhập đền bù một lần; ở P/E 13 lần với free float rất thấp, thị trường không định giá sai — V3 loại là đúng.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "HAH": {
+   "diem": 49.0,
+   "thanh_phan": {
+    "catalyst": 9.0,
+    "bang_chung": 14.0,
+    "dinh_gia": 10.0,
+    "chat_luong": 10.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "HAH có ROE 22%, dòng tiền gấp 1,6 lần lợi nhuận và P/E 6,8 lần, nhưng lợi nhuận đang ở vùng giá thuê tàu cao trong khi nguồn cung tàu mới 2026 tăng ~5% — P/E thấp ở cuối pha tăng tốc (đúng bài học V3), chưa phải tín hiệu mua.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "HPG": {
+   "diem": 60.0,
+   "thanh_phan": {
+    "catalyst": 15.0,
+    "bang_chung": 16.0,
+    "dinh_gia": 12.0,
+    "chat_luong": 11.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tang_truong_gia_hop_ly",
+   "luan_diem": "Thị trường định giá HPG như thể lợi nhuận 2026 là đỉnh giá thép sẽ trôi đi, trong khi phần lớn mức tăng đến từ SẢN LƯỢNG Dung Quất 2 (tài sản đã xây xong) chứ không phải giá bán — P/E 6,3 lần chưa phản ánh mặt bằng sản lượng mới.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "MBB": {
+   "diem": 56.0,
+   "thanh_phan": {
+    "catalyst": 12.0,
+    "bang_chung": 15.0,
+    "dinh_gia": 15.0,
+    "chat_luong": 8.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tang_truong_gia_hop_ly",
+   "luan_diem": "MBB tăng lợi nhuận 4 quý +34% với P/E 5,8 lần, nhưng tăng trưởng tín dụng nhanh đang đi kèm nợ xấu tăng nhanh hơn — giá rẻ là phần bù cho rủi ro chất lượng tài sản, chưa phải định giá sai rõ ràng.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "MCH": {
+   "diem": 52.0,
+   "thanh_phan": {
+    "catalyst": 12.0,
+    "bang_chung": 14.0,
+    "dinh_gia": 9.0,
+    "chat_luong": 13.0,
+    "thoi_diem": 4.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tang_truong_gia_hop_ly",
+   "luan_diem": "MCH là doanh nghiệp FMCG chất lượng cao (ROE 40%, tiền mặt ròng) vừa trở lại tăng trưởng hai chữ số sau giai đoạn tái cấu trúc phân phối; giá 132 nghìn (P/E ~24 lần) là hợp lý chứ không rẻ — định giá máy −51% sai vì so với trung vị nhóm bán lẻ.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "MSN": {
+   "diem": 43.0,
+   "thanh_phan": {
+    "catalyst": 10.0,
+    "bang_chung": 11.0,
+    "dinh_gia": 10.0,
+    "chat_luong": 7.0,
+    "thoi_diem": 5.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tai_cau_truc",
+   "luan_diem": "Lợi nhuận MSN gấp 3 lần chủ yếu từ giá vonfram (MSR) — chu kỳ hàng hóa; phần tiêu dùng chỉ +18%. Điểm đáng xem là chiết khấu holding: cổ phần ~75% MCH đã ≈ 130.000 tỷ so với vốn hóa MSN 102.372 tỷ, nhưng chưa trừ nợ cấp tập đoàn nên chưa kết luận được.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "PC1": {
+   "diem": 0.0,
+   "thanh_phan": {
+    "catalyst": 0.0,
+    "bang_chung": 0.0,
+    "dinh_gia": 0.0,
+    "chat_luong": 0.0,
+    "thoi_diem": 0.0
+   },
+   "ha": [],
+   "du_pitch": false,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "khong_co_co_hoi",
+   "luan_diem": "PC1 đang có biến cố quản trị (thay chủ tịch), xây lắp sụt mạnh, niken và thủy điện giảm, nợ 10.880 tỷ cùng lô trái phiếu 900 tỷ phải thu xếp — lợi nhuận 4 quý cao là nền thấp, không có cơ hội rõ trong quý này.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "SAB": {
+   "diem": 49.0,
+   "thanh_phan": {
+    "catalyst": 6.0,
+    "bang_chung": 15.0,
+    "dinh_gia": 10.0,
+    "chat_luong": 12.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "SAB giữ biên gộp cải thiện và 20.700 tỷ tiền mặt (~38% vốn hóa), P/E ~12 lần là rẻ cho thương hiệu đầu ngành; nhưng lợi nhuận quý 3 −9% và sản lượng không tăng dù có World Cup — chưa có động lực thay đổi kỳ vọng.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  },
+  "VHM": {
+   "diem": 41.0,
+   "thanh_phan": {
+    "catalyst": 10.0,
+    "bang_chung": 11.0,
+    "dinh_gia": 7.0,
+    "chat_luong": 8.0,
+    "thoi_diem": 5.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tang_truong_gia_hop_ly",
+   "luan_diem": "Lợi nhuận VHM gấp ~5 lần là ghi nhận bàn giao dồn, không phải mức bền — P/E 5 lần không nói lên gì; giá trị thật phải đo bằng RNAV và tiền bán hàng chưa bàn giao, mà hồ sơ chưa có RNAV kiểm chứng.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-11-22"
+  }
+ },
+ "da_cham": [
+  "ACB",
   "GVR",
-  "SAB",
-  "PC1",
+  "HAH",
+  "HPG",
+  "MBB",
+  "MCH",
   "MSN",
+  "PC1",
+  "SAB",
+  "VHM"
+ ],
+ "hang_cho": [
   "KBC",
   "VNM",
   "REE",
@@ -129,6 +330,10 @@
    "nợ vay ròng/EBITDA 11.7 > 6"
   ]
  },
- "tang": {},
+ "tang": {
+  "HPG": "TAM_SOAT5",
+  "MBB": "TAM_SOAT5",
+  "MCH": "TOP20"
+ },
  "luu_y": "Máy chỉ sàng và kiểm tra; điểm là của Claude (có lý do, có bằng chứng). Top 20/8/5 là ưu tiên NGHIÊN CỨU, không phải lệnh mua; READY chỉ đến từ Tầm soát CONFIRMED."
 }
