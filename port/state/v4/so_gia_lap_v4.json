@@ -18,10 +18,17 @@
  "von": 1000000000,
  "tien": 1000000000.0,
  "mo_ngay": "2026-11-22",
- "da_xu_ly": null,
+ "da_xu_ly": "2026-11-23",
  "vi_the": {},
  "lenh": [],
- "nav": [],
+ "nav": [
+  {
+   "ngay": "2026-11-23",
+   "nav": 1000000000,
+   "tien": 1000000000,
+   "vni": 1697.14
+  }
+ ],
  "co": [],
  "da_dong": [],
  "ghi_chu": "Sổ giả lập V4: không phải lệnh thật. Chỉ mua mã READY (Tầm soát CONFIRMED)."
