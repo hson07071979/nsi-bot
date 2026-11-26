@@ -200,7 +200,9 @@ function danhMuc() {
     const shK = p.shares ? (kKH === 1 ? p.shares : Math.max(100, Math.round(p.shares * kKH / 100) * 100)) : null;
     them({
       sym: p.sym, name: tenCua(p.sym), sector: p.sector || nganhCua(p.sym),
-      entry: p.entry, entry_px: p.entry_raw ? p.entry_raw / 1000 : von, last: px, sh: shK,
+      // 26/11/2026 (VPI): giá vốn hiện = giá vốn ĐIỀU CHỈNH (cùng thang với giá hiện tại và lãi/lỗ, cùng số với
+      // trang Chuông). Trước đây hiện giá khớp gốc 57,40 cạnh giá 57,20 mà lãi +9% -> trông như lỗi.
+      entry: p.entry, entry_px: von, entry_goc: p.entry_raw ? p.entry_raw / 1000 : null, last: px, sh: shK,
       pnl: laiSauPhi(von, px) * 100,
       tien: p.shares ? p.shares * px * 1000 * kKH : null,
       // NAV của CHÍNH quyển sổ sinh ra dòng này. Sổ chạy của bộ máy xuất phát
@@ -359,7 +361,7 @@ function bangDanhMucNgan() {
       ${dm.map(p => `<tr><td class="sym">${esc(p.sym)}</td>
         <td class="muted" style="font-size:13px">${(p.sector || '').slice(0, 24)}</td>
         <td>${ddmm(p.entry)}</td>
-        <td style="text-align:right">${dec(+p.entry_px)}</td>
+        <td style="text-align:right">${dec(+p.entry_px)}${(p.entry_goc && Math.abs(p.entry_goc / p.entry_px - 1) > 0.01) ? `<div class="muted" style="font-size:11.5px" title="Giá khớp lúc mua ${dec(+p.entry_goc)}; mã đã chia cổ tức / phát hành thêm nên giá vốn được điều chỉnh cùng thang với giá hiện tại">gốc ${dec(+p.entry_goc)} · đã điều chỉnh quyền</div>` : ''}</td>
         <td style="text-align:right">${p.last != null ? dec(+p.last) : '—'}</td>
         <td style="text-align:right" class="muted">${p.sh ? num(p.sh) : '—'}</td>
         <td style="text-align:right">${p.tien ? vnd(p.tien) : '—'}</td>
@@ -451,7 +453,7 @@ function pageSoLenh(root) {
             ? ` <span title="Đèn tím — ${((D.lookup||{})[p.sym]||{}).tim_vi||''}" style="color:var(--s7)">●</span>` : ''}</td>
           <td class="muted" style="font-size:13px">${(p.name || '').slice(0, 30)}</td>
           <td>${ddmm(p.entry)}</td>
-          <td style="text-align:right">${dec(+p.entry_px)}</td>
+          <td style="text-align:right">${dec(+p.entry_px)}${(p.entry_goc && Math.abs(p.entry_goc / p.entry_px - 1) > 0.01) ? `<div class="muted" style="font-size:11.5px" title="Giá khớp lúc mua ${dec(+p.entry_goc)}; mã đã chia cổ tức / phát hành thêm nên giá vốn được điều chỉnh cùng thang với giá hiện tại">gốc ${dec(+p.entry_goc)} · đã điều chỉnh quyền</div>` : ''}</td>
           <td style="text-align:right">${p.last != null ? dec(+p.last) : '—'}</td>
           <td style="text-align:right" class="muted">${p.sh ? num(p.sh) : '—'}</td>
           <td style="text-align:right;font-weight:640">${p.tien ? vnd(p.tien) : '—'}</td>
