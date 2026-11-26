@@ -1,6 +1,6 @@
 {
  "ngay": "2026-11-26",
- "site_asof": "2026-11-23",
+ "site_asof": "2026-11-25",
  "ro": {
   "phien_ban": 1,
   "so_ma": 120,
@@ -9,15 +9,19 @@
    "phien_ban": 1,
    "so_ma": 120,
    "lech_thanh_khoan": {
-    "ngoai_ro_nay_thanh_khoan": [],
-    "trong_ro_nay_roi_top": []
+    "ngoai_ro_nay_thanh_khoan": [
+     "KDC"
+    ],
+    "trong_ro_nay_roi_top": [
+     "VTZ"
+    ]
    },
    "ra_soat": false
   }
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-11-26T03:28:43+07:00",
+   "luc": "2026-11-26T08:19:10+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -58,7 +62,7 @@
  "so_v4": {
   "co_du_lieu": true,
   "mo_ngay": "2026-11-22",
-  "den": "2026-11-23",
+  "den": "2026-11-25",
   "nav": 1000000000,
   "lai_pct": 0.0,
   "sut_giam_lon_nhat": 0.0,
@@ -92,7 +96,7 @@
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 15,
-  "hang_cho": 52,
+  "hang_cho": 48,
   "da_cham": 10
  }
 }
