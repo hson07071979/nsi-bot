@@ -245,8 +245,35 @@ def yearly(eq):
         s=p if p is not None else d[y][0]; o[y]=round(d[y][-1]/s-1,4); p=d[y][-1]
     return o
 
-def pack(r,name):
+def _dac_trung(r, tr):
+    """26/11/2026 (trang Hệ thống giao dịch, quản trị): đặc trưng phiên vào lệnh của từng lệnh, tính trên giá
+    ĐIỀU CHỈNH của chính bộ máy — chỉ để phân tích (vì sao cửa V thắng ít), KHÔNG dùng cho luật nào.
+    ngay = % tăng phiên vào · vol = KL ÷ TB20 · ma200 = giá so MA200 · bat10 = bật từ đáy đóng cửa 10 phiên ·
+    t3 = lãi cao nhất theo giá đóng cửa trong 3 phiên sau (None nếu chưa đủ phiên)."""
+    out = {}
+    try:
+        d = r['d']; AC = d['AdjClose']; V = d['Volume']
+        cal = {str(x): k for k, x in enumerate(d['cal'])}
+        sj = {str(x): k for k, x in enumerate(d['sym'])}
+        def rd(x):
+            x = float(x); return round(x * 100, 1) if x == x and abs(x) != float('inf') else None
+        for t in tr:
+            i = cal.get(str(t['entry'])); j = sj.get(t['sym'])
+            if i is None or j is None or i < 21: continue
+            a = AC[:, j]; v = V[:, j]; f = {}
+            f['ngay'] = rd(a[i] / a[i - 1] - 1)
+            tb = np.nanmean(v[i - 20:i]); f['vol'] = round(float(v[i] / tb), 2) if tb and tb == tb else None
+            if i >= 199: f['ma200'] = rd(a[i] / np.nanmean(a[i - 199:i + 1]) - 1)
+            f['bat10'] = rd(a[i] / np.nanmin(a[i - 9:i + 1]) - 1)
+            if i + 3 < len(a): f['t3'] = rd(np.nanmax(a[i + 1:i + 4]) / a[i] - 1)
+            out[(t['sym'], str(t['entry']))] = {k: x for k, x in f.items() if x is not None}
+    except Exception as e:
+        print('DAC TRUNG LENH LOI (bo qua):', type(e).__name__, e, flush=True)
+    return out
+
+def pack(r,name,dac_trung=False):
     eq=r['eq']; tr=r['trades']; m=E.metrics(r)
+    _ft = _dac_trung(r, tr) if dac_trung else {}
     doors=Counter(t['reason'] for t in tr)
     dmed={k:round(float(np.median([t['pnl_pct'] for t in tr if t['reason']==k])),2) for k in doors}
     return dict(name=name, metrics={k:(float(v) if isinstance(v,(np.floating,)) else v) for k,v in m.items()},
@@ -256,7 +283,8 @@ def pack(r,name):
         trades=[dict({k:t.get(k) for k in ('sym','sector','entry','exit','entry_px','exit_px','entry_raw','exit_raw','pyr_date','pyr_raw','pyr_adj','held','pnl_pct','pnl_vnd','reason','light','peak','sh','frac')},
                      # nhan lenh Hard (28/10/2026) — chi co khoa khi lenh/vi the do anh Son bam tay;
                      # 'door' = 'V' khi lenh vao bang cua V (R50, 11/11/2026)
-                     **{k:t[k] for k in ('hard','hard_id','door') if t.get(k)}) for t in tr])
+                     **{k:t[k] for k in ('hard','hard_id','door') if t.get(k)},
+                     **({'f':_ft[(t['sym'],str(t['entry']))]} if (t['sym'],str(t['entry'])) in _ft else {})) for t in tr])
 
 if __name__=='__main__':
     out={}
@@ -264,7 +292,7 @@ if __name__=='__main__':
     import hard as HD
     _hard, _hard_loi = HD.doc()
     for _e in _hard_loi: print('LENH HARD hong khuon:', _e, flush=True)
-    r=E.run(dict(PROD, hard_orders=_hard), log=True); out['prod']=pack(r,'Nguyễn Sơn Bot v3 — FireAnt')
+    r=E.run(dict(PROD, hard_orders=_hard), log=True); out['prod']=pack(r,'Nguyễn Sơn Bot v3 — FireAnt',dac_trung=True)
     _hk = r.get('hard') or {}
     out['hard'] = dict(
         # id da duoc ban dung xu ly (khop hoac tu choi) — trang khoa nut Hoan tac theo danh sach nay
