@@ -48,7 +48,7 @@ jobs:
           NSEED: '30'
           NSEED_FINAL: '120'
           PROCS: '4'
-        run: python research/${{ github.event.inputs.script || 'r57_du_phong_vao.py' }}
+        run: python research/${{ github.event.inputs.script || 'r37_mc_sizing.py' }}
       - name: Lưu kết quả
         if: always()
         uses: actions/upload-artifact@v4
