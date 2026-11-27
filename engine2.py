@@ -66,6 +66,7 @@ CFG = dict(
                             # (dung tin chuong hien tai); 'DK9' = chi DK9 toi quyet nhu lenh thuong.
   dp_now=0.75, dp_proj=0.90, dp_frac=0.903,   # = live_scan KL_NOW_K, KL_PROJ_K, clock_frac(14:25)
   dp_1429=False, dp_frac2=0.92,               # R57: xet them moc 14:29 (data/phut_1430c.json), clock_frac(14:30)
+  dp_ghi_tu=None,           # R57 PROD: tu phien nay dung lenh du phong chuong DA BAO (data/du_phong.json), khong dung lai
   # LENH HARD (28/10/2026, hard.py): khoa cfg 'hard_orders' — KHONG khai bao o day de prod_config_hash
   # (sha cua CFG + PROD) giu nguyen. Chi lan chay chinh cua produce2 truyen vao; preset / robustness /
   # walk-forward khong co lenh tay.
@@ -307,6 +308,8 @@ def dp_rows(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
     import signal_spec as _SP
     from spec_export import sp_ma as _spm
     ds=str(d['cal'][i])
+    if C.get('dp_ghi_tu') and ds >= str(C['dp_ghi_tu']):
+        return dp_rows_ghi(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG)
     moc=[(phut_chot(), float(C.get('dp_frac') or 0.903))]
     if C.get('dp_1429'): moc.append((phut_chot2(), float(C.get('dp_frac2') or 0.92)))
     if i<1 or not moc[0][0]: return []
@@ -348,6 +351,47 @@ def dp_rows(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
                         fill_adj=float(res['gia'])/ar, fill_raw=float(res['gia']),
                         dp=True, dp_phut=int(res['phut']), wv=False, dat_dk18_dong_cua=(sym in cr)))
     return out
+
+_DPG_F='data/du_phong.json'
+def du_phong_ghi():
+    """R57 PROD: {phien: {sym, luc, gia (dong, tho), volr, du_phong}} = lenh du phong CHUONG DA BAO that
+    (nguyensoninvest/du_phong.json, live_scan.ghi_du_phong; daily.yml keo ve)."""
+    if '_dpg' not in _CACHE:
+        try: _CACHE['_dpg']=json.load(open(_DPG_F, encoding='utf-8'))
+        except Exception: _CACHE['_dpg']={}
+    return _CACHE['_dpg']
+
+def dp_rows_ghi(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
+    """Tu phien dp_ghi_tu: bo may vao DUNG ma chuong da bao du phong, DUNG gia luc bao (khong dung lai).
+    Khong co ban ghi phien do -> khong co lenh du phong."""
+    from spec_export import sp_ma as _spm
+    import signal_spec as _SP
+    ds=str(d['cal'][i]); rec=du_phong_ghi().get(ds)
+    if not rec or not rec.get('sym') or not rec.get('gia'): return []
+    sym=str(rec['sym'])
+    if sym in held: return []
+    j=_SYMJ(d).get(sym)
+    if j is None: return []
+    PC=d['PriceClose']; AC=d['AdjClose']; PB=d['PriceBasic']
+    if not (PC[i,j]==PC[i,j] and AC[i,j]==AC[i,j] and AC[i,j]>0): return []
+    sp=_spm(d, I, tls, sect, C, i-1, j, day, MCE=MCE, rng=RNG)
+    if sp is None: return []
+    ar=float(PC[i,j]/AC[i,j]); cr={r['sym'] for r in rows_close}
+    st=(phut_chot().get(sym) or {}).get(ds)
+    res=_SP.chot_du(sp, st, float(PB[i,j]), C, ar=ar) if st else {}
+    sc=res.get('score') if res.get('score') is not None else float(C.get('score_floor', 45))
+    oi=float(_oi_arr(d, I, C)[i,j]); dk9=bool(oi>=C['ordimb_min'])
+    gia=float(rec['gia'])
+    return [dict(sc=float(sc),j=int(j),sym=sym,rmul=float(sp['rmul']),
+                 bm=(1.2 if base_rng[i,j]<=0.10 else 1.0),pts=dict(sp.get('pts_static') or {}),
+                 base=float(base_rng[i,j]),oi=oi,oi_ok=(dk9 if (sym in cr or C.get('dp_vao')=='DK9') else False),
+                 volr=float(rec.get('volr') or res.get('volr') or 0.0),rs=float(sp.get('rs_prev') or 0.0),
+                 mom=float(sp.get('mom_prev') or 0.0),pct=float(gia/float(PB[i,j])-1) if PB[i,j]>0 else 0.0,
+                 sector=sect.get(sym,'Khác'),
+                 fund=float(sum((sp.get('pts_static') or {}).get(k,0) for k in ('C1','C2','C3','A1','A2'))),
+                 liq=float(I['tvma20'][i-1,j]) if not np.isnan(I['tvma20'][i-1,j]) else 0.0,_day=ds,
+                 fill_adj=gia/ar, fill_raw=gia, dp=True, dp_ghi=True, dp_luc=rec.get('luc'), wv=False,
+                 dat_dk18_dong_cua=(sym in cr))]
 
 def _SYMJ(d):
     k=id(d['sym'])
@@ -888,8 +932,11 @@ def _run_core(cfg=None, log=True):
                     _dp=dp_rows(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
                     if _dp:
                         _ds={r['sym'] for r in _dp}
-                        rows=[r for r in rows if r['sym'] not in _ds]+_dp
-                        rank_rows(rows, _rmode, {q.sector for q in pos.values()})
+                        rows=[r for r in rows if r['sym'] not in _ds]
+                        if _dp[0].get('dp_ghi'):
+                            rows=_dp+rows      # lenh chuong da bao that -> dung truoc (khach da mua ma nay)
+                        else:
+                            rows=rows+_dp; rank_rows(rows, _rmode, {q.sector for q in pos.values()})
             day_log=[] if C.get('log_cands') and rows else None
             _rot_n=[0]
             for _uu, rw in enumerate(rows, 1):

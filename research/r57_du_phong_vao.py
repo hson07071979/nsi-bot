@@ -67,6 +67,11 @@ def chuan_bi():
     except Exception as e:
         print('khong lay duoc ban public:', e, flush=True)
     json.dump(P, open('data/phut_chot.json', 'w'), separators=(',', ':'), sort_keys=True)
+    try:
+        r = requests.get('https://raw.githubusercontent.com/hson07071979/nguyensoninvest/main/du_phong.json', timeout=60)
+        if r.status_code == 200: open('data/du_phong.json', 'w', encoding='utf-8').write(r.text); print('du_phong.json:', r.text[:200], flush=True)
+    except Exception as e:
+        print('khong lay duoc du_phong.json:', e, flush=True)
     d, I, *_ = E.load()
     cal = {str(x): k for k, x in enumerate(d['cal'])}; sj = {str(x): k for k, x in enumerate(d['sym'])}
     tz = dt.timezone(dt.timedelta(hours=SP.CHOT_TZ_GIO))
@@ -99,12 +104,13 @@ def chuan_bi():
 
 if __name__ == '__main__':
     chuan_bi()
-    A = dict(dp_vao='T3', dp_1429=True); B = dict(dp_vao='DK9', dp_1429=True)
-    ds = [('PROD', {}), ('A vào, hụt KL bán T+3', A), ('B vào, ĐK9 quyết', B),
-          ('A · chỉ mốc 14:25', dict(dp_vao='T3')), ('B · chỉ mốc 14:25', dict(dp_vao='DK9')),
+    A = dict(dp_vao='T3', dp_1429=True, dp_ghi_tu=None); B = dict(dp_vao='DK9', dp_1429=True, dp_ghi_tu=None)
+    CU = dict(dp_vao=None, dp_1429=False, dp_ghi_tu=None)
+    ds = [('PROD cũ (không vào dự phòng)', CU), ('PROD mới = A', {}), ('A vào, hụt KL bán T+3', A), ('B vào, ĐK9 quyết', B),
+          ('A · chỉ mốc 14:25', dict(A, dp_1429=False)), ('B · chỉ mốc 14:25', dict(B, dp_1429=False)),
           ('A · dự phóng 1,7x', dict(A, dp_proj=0.85)), ('A · dự phóng 1,9x', dict(A, dp_proj=0.95)),
           ('B · dự phóng 1,7x', dict(B, dp_proj=0.85)), ('B · dự phóng 1,9x', dict(B, dp_proj=0.95)),
-          ('PROD · trượt giá 0,2%', dict(slip=0.002)), ('A · trượt giá 0,2%', dict(A, slip=0.002)),
+          ('PROD cũ · trượt giá 0,2%', dict(CU, slip=0.002)), ('A · trượt giá 0,2%', dict(A, slip=0.002)),
           ('B · trượt giá 0,2%', dict(B, slip=0.002))]
     out = [chay(t, c) for t, c in ds]
     base = set(map(tuple, out[0]['_keys']))
