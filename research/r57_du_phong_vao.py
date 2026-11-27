@@ -116,5 +116,5 @@ if __name__ == '__main__':
         print('   mất so với PROD:', x['mat_so_voi_prod']); print('   mới so với PROD:', x['moi_so_voi_prod'])
     os.makedirs('evidence', exist_ok=True)
     json.dump(dict(cau_hoi='Chuông đã báo dự phòng ATC thì vào luôn (ca GAS 27/11/2026)', tu=TU, kq=out),
-              open('evidence/r57_du_phong_vao.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+              open('evidence/r57_du_phong_vao.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=float)
     print('SAVED evidence/r57_du_phong_vao.json')
