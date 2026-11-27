@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-26",
- "luc": "2026-11-26T15:39+07:00",
+ "ngay": "2026-11-27",
+ "luc": "2026-11-27T15:50+07:00",
  "so_bien": 31,
  "lay_duoc": 22,
  "bien": {
@@ -84,15 +84,15 @@
    "ten": "Tỷ giá USD/VND",
    "dv": "đồng",
    "kieu": "ngay",
-   "gia_tri": 25775.0,
-   "ngay_so": "2026-11-25",
+   "gia_tri": 25825.0,
+   "ngay_so": "2026-11-26",
    "nguon": "yahoo:VND=X",
-   "thay_doi": -0.221,
+   "thay_doi": -0.104,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.19,
+   "z": -0.09,
    "xu_huong": "ngang",
-   "thay_doi_5": 0.272
+   "thay_doi_5": 0.525
   },
   "usdcny": {
    "ten": "Tỷ giá USD/CNY",
@@ -109,7 +109,7 @@
    "thay_doi_5": 0.09,
    "doi_chieu": {
     "nguon": "yahoo:CNY=X",
-    "ngay_so": "2026-11-25",
+    "ngay_so": "2026-11-26",
     "gia_tri": 6.664,
     "lech_pct": 0.2
    }
@@ -129,9 +129,9 @@
    "thay_doi_5": 0.9,
    "doi_chieu": {
     "nguon": "yahoo:^VIX",
-    "ngay_so": "2026-11-25",
-    "gia_tri": 28.29,
-    "lech_pct": -6.82
+    "ngay_so": "2026-11-26",
+    "gia_tri": 26.8,
+    "lech_pct": -1.64
    }
   },
   "spx": {
@@ -419,12 +419,6 @@
   }
  },
  "lech_nguon": {
-  "vix": {
-   "nguon": "yahoo:^VIX",
-   "ngay_so": "2026-11-25",
-   "gia_tri": 28.29,
-   "lech_pct": -6.82
-  },
   "brent": {
    "nguon": "fred:DCOILBRENTEU",
    "ngay_so": "2026-11-24",
