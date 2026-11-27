@@ -281,6 +281,21 @@ jobs:
             rm -f data/.tmp.phut; echo "chưa có phut_chot.json sao lưu trên trang"
           fi
 
+      # R57 PROD (anh Sơn chốt A 27/11/2026): lệnh DỰ PHÒNG chuông đã báo (mã, giờ, giá) — bộ máy vào đúng
+      # mã đó, đúng giá đó. Không lấy được thì giữ bản trong repo (có thể thiếu phiên gần nhất -> in cảnh báo).
+      - name: Lấy lệnh dự phòng chuông đã báo
+        continue-on-error: true
+        env:
+          CHU:  ${{ vars.PAGES_OWNER }}
+          REPO: ${{ vars.PAGES_REPO }}
+        run: |
+          mkdir -p data
+          if curl -fsSL -o data/.tmp.dp "https://raw.githubusercontent.com/${CHU}/${REPO}/main/du_phong.json"; then
+            mv data/.tmp.dp data/du_phong.json && echo "đã lấy du_phong.json: $(python -c "import json;print(sorted(json.load(open('data/du_phong.json')))[-3:])")"
+          else
+            rm -f data/.tmp.dp; echo "::warning::chưa lấy được du_phong.json từ trang — bộ máy dùng bản trong repo"
+          fi
+
       - name: Cào nến phút lúc 14:25 (Vietcap)
         continue-on-error: true
         timeout-minutes: 15

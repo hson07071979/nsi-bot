@@ -133,6 +133,12 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # 14:25 +127,1% vs dong cua +128,7%, 6 thang +3,4% vs +2,9%; chot som kem (14:20 +120%, 14:15 +110%).
           # Mot dinh nghia: signal_spec.chot_du (engine2 + live_scan). Phien chua co nen phut -> nhu cu.
           chot_phut=1425,
+          # LENH DU PHONG = LENH THAT (anh Son chot A 27/11/2026, research R57, ca GAS 27/11): phien khong co ma chot
+          # 14:25 ma chuong bao MUA DU PHONG ATC (KL >= 1,5x, du phong >= 1,8x) -> bo may VAO ma do o GIA LUC BAO;
+          # dong cua hut KL (rot DK1-8) -> lenh do truot, ban 100% ATC T+3 (= tin chuong). Truoc 27/11 dung lai bang
+          # nen phut 14:25 + 14:29; tu 27/11 dung DUNG ban ghi chuong (nguyensoninvest/du_phong.json).
+          # R57 (01/2025-11/2026): +144,0% DD 9,55% PF 4,62 vs PROD cu +139,7% DD 9,21% PF 4,77; truot gia 0,2%: +113,8% vs +116,2%.
+          dp_vao='T3', dp_1429=True, dp_ghi_tu='2026-11-27',
           # LENH THU 3 x0,5 + SAN 10 NGAY (anh Son chot 08/11/2026, R49/R49b, ap tu phien 10/11/2026,
           # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
           # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
@@ -680,7 +686,7 @@ if __name__=='__main__':
         'cb_enable', 'stage1', 'entry_mode', 'entry_next_open', 'hs_from', 'sell_from', 'fill_ratio',
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
-        'max_unconf', 'unconf_count', 'chot_phut', 'nth_mul', 'nth_tu',
+        'max_unconf', 'unconf_count', 'chot_phut', 'dp_vao', 'dp_1429', 'dp_ghi_tu', 'nth_mul', 'nth_tu',
         'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu',
         'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
         'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}
