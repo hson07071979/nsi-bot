@@ -13,7 +13,7 @@ on:
         default: 'r37_mc_sizing.py'
   push:
     branches: ['claude/**']
-    paths: ['research/r37_mc_sizing.py']
+    paths: ['research/r37_mc_sizing.py', 'research/r57_du_phong_vao.py']
 
 concurrency:
   group: nghien-cuu
@@ -48,7 +48,7 @@ jobs:
           NSEED: '30'
           NSEED_FINAL: '120'
           PROCS: '4'
-        run: python research/${{ github.event.inputs.script || 'r37_mc_sizing.py' }}
+        run: python research/${{ github.event.inputs.script || 'r57_du_phong_vao.py' }}
       - name: Lưu kết quả
         if: always()
         uses: actions/upload-artifact@v4
@@ -57,4 +57,5 @@ jobs:
           path: |
             evidence/r3*_*.json
             evidence/r52_*.json
+            evidence/r57_*.json
           retention-days: 30
