@@ -1,5 +1,5 @@
 {
- "ngay": "2026-11-28",
+ "ngay": "2026-11-30",
  "ky_chot": "2026Q4",
  "ngay_chot": "2026-11-22",
  "id_chot": "9e324cfb30",
@@ -181,7 +181,7 @@
     "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (37%) −2; khối lượng 95% — gần mức thường −2) → 6"
+    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (49%) −2; khối lượng 100% — gần mức thường −2) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -223,9 +223,9 @@
   "VHM"
  ],
  "hang_cho": [
-  "VRE",
   "KBC",
   "HAG",
+  "VRE",
   "IDC",
   "VNM",
   "FTS",
@@ -234,7 +234,6 @@
   "REE",
   "GAS",
   "KHG",
-  "SJS",
   "DBC",
   "HSG",
   "DCM",
@@ -243,7 +242,6 @@
   "MWG",
   "OIL",
   "CTG",
-  "SSI",
   "TPB",
   "EVF",
   "NT2",
@@ -256,6 +254,7 @@
   "TCB",
   "SZC",
   "HDG",
+  "SSI",
   "SHS",
   "SSB",
   "VND",
@@ -264,6 +263,7 @@
   "POW",
   "DXG",
   "CEO",
+  "NKG",
   "VIX",
   "PHP",
   "VCB"
