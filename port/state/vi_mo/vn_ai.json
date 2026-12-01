@@ -1,6 +1,6 @@
 {
- "ngay": "2026-11-30",
- "luc": "2026-11-30T20:41+07:00",
+ "ngay": "2026-12-01",
+ "luc": "2026-12-01T23:19+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -11,7 +11,6 @@
   "ls_huy_dong_vn": "thiếu",
   "tin_dung_vn": "thiếu",
   "pmi_vn": "số mới lấy (2026-11-02) cũ hơn số đang có (2026-11-03)",
-  "gdp_vn": "thiếu",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
@@ -26,29 +25,29 @@
    "xu_huong_tu": "model",
    "ly_do": "Lãi suất ngân hàng ngày 15.11 ghi nhận kỳ hạn 12 tháng cao nhất 10%. — tin: \"Lãi suất ngân hàng hôm nay 15.11: Kỳ hạn 12 tháng cao nhất 10% - Laodong.vn\"",
    "nguon": "Laodong.vn 2026-11-15 (tin RSS)",
-   "loi": "2026-11-30: thiếu — giữ số cũ"
+   "loi": "2026-12-01: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
    "dv": "%/năm",
    "gia_tri": 10.7,
-   "ky": "11/2026",
+   "ky": "2026",
    "ngay": "2026-11-27",
-   "xu_huong": "giam",
+   "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất cho vay bình quân tăng lên 10,7%/năm trong tháng 11/2026. — tin: \"Lãi suất cho vay bình quân tăng lên 10,7%/năm - Cổng thông tin điện tử tỉnh Hà Tĩnh\"",
+   "ly_do": "Lãi suất cho vay bình quân tăng lên 10,7%/năm. — tin: \"Lãi suất cho vay bình quân tăng lên 10,7%/năm - Cổng thông tin điện tử tỉnh Hà Tĩnh\"",
    "nguon": "Cổng thông tin điện tử tỉnh Hà Tĩnh 2026-11-27 (tin RSS)"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 3.83,
-   "ky": "Phiên 27/11/2026",
-   "ngay": "2026-11-28",
-   "xu_huong": "giam",
+   "gia_tri": 8.8,
+   "ky": "11/2026",
+   "ngay": "2026-11-30",
+   "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất qua đêm neo 3,83% trong phiên 27/11/2026. — tin: \"Phiên 27/11: Ngân hàng Nhà nước bơm ròng 76.000 tỷ đồng, lãi suất qua đêm neo 3,83% - nguoiquansat.vn\"",
-   "nguon": "nguoiquansat.vn 2026-11-28 (tin RSS)"
+   "ly_do": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm. — tin: \"Lãi suất liên ngân hàng quay lại mức 8,8%/năm - Thanh Niên\"",
+   "nguon": "Thanh Niên 2026-11-30 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -60,18 +59,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng tăng gần 12% sau 10 tháng. — tin: \"Tín dụng tăng gần 12% sau 10 tháng, nhiều ngân hàng cạn dần dư địa giải ngân cuối năm - Doanh Nhân Trẻ\"",
    "nguon": "Doanh Nhân Trẻ 2026-11-06 (tin RSS)",
-   "loi": "2026-11-30: thiếu — giữ số cũ"
+   "loi": "2026-12-01: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
    "gia_tri": 77.0,
    "ky": "11/2026",
-   "ngay": "2026-11-28",
+   "ngay": "2026-11-30",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Giải ngân vốn đầu tư công đạt trên 77% kế hoạch tính đến cuối tháng 11/2026. — tin: \"Giải ngân vốn đầu tư công đạt trên 77% kế hoạch - Báo Thanh Hóa\"",
-   "nguon": "Báo Thanh Hóa 2026-11-28 (tin RSS)"
+   "ly_do": "Giải ngân vốn đầu tư công đạt trên 77% kế hoạch. — tin: \"Giải ngân vốn đầu tư công đạt trên 77% kế hoạch - Tạp chí Điện tử Luật sư Việt Nam\"",
+   "nguon": "Tạp chí Điện tử Luật sư Việt Nam 2026-11-30 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -92,7 +91,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -103,7 +102,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu hàng hóa 10 tháng năm 2026 đạt 499,24 tỷ USD, tăng 27,5% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "pmi_vn": {
@@ -125,20 +124,19 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn đầu tư trực tiếp nước ngoài thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng 13,1% so với cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "gdp_vn": {
    "ten": "Tăng trưởng GDP VN",
    "dv": "% so cùng kỳ",
-   "gia_tri": 10.0,
-   "ky": "Quý III/2026",
-   "ngay": "2026-10-23",
-   "xu_huong": "ngang",
+   "gia_tri": 8.39,
+   "ky": "Q2/2026",
+   "ngay": "2026-11-29",
+   "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "GDP quý III tăng gần 10%, kỳ vọng ba động lực tăng trưởng trong quý IV. — tin: \"GDP quý III tăng gần 10%, kỳ vọng ba động lực tăng trưởng trong quý IV - CafeF\"",
-   "nguon": "CafeF 2026-10-23 (tin RSS)",
-   "loi": "2026-11-30: thiếu — giữ số cũ"
+   "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
+   "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -150,7 +148,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Khối ngoại bán ròng hơn 500 tỷ đồng trong tháng 11. — tin: \"Khối ngoại bán ròng hơn 500 tỷ đồng, tâm điểm nhóm cổ phiếu ngân hàng - Thời báo Tài chính Việt Nam\"",
    "nguon": "Thời báo Tài chính Việt Nam 2026-11-02 (tin RSS)",
-   "loi": "2026-11-30: thiếu — giữ số cũ"
+   "loi": "2026-12-01: thiếu — giữ số cũ"
   }
  }
 }
