@@ -172,16 +172,16 @@
    "ngay": "2026-11-22"
   },
   "SAB": {
-   "diem": 46.0,
+   "diem": 44.0,
    "thanh_phan": {
     "catalyst": 6.0,
     "bang_chung": 12.0,
     "dinh_gia": 10.0,
     "chat_luong": 12.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (45%) −2; khối lượng 99% — gần mức thường −2) → 6"
+    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (41%) −2; khối lượng 104% mức thường — không xiết −4) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -225,20 +225,23 @@
  "hang_cho": [
   "HAG",
   "VRE",
+  "IDC",
   "VNM",
   "FTS",
   "MBS",
   "BVS",
   "KBC",
-  "IDC",
   "GAS",
   "SHB",
+  "VCI",
+  "SJS",
   "KHG",
   "DBC",
   "HSG",
   "DCM",
   "MWG",
   "OIL",
+  "NKG",
   "REE",
   "CTG",
   "TPB",
@@ -249,14 +252,13 @@
   "NT2",
   "DIG",
   "NLG",
-  "VCI",
   "TCX",
   "CTS",
   "VCG",
-  "NKG",
   "SZC",
   "DPG",
   "HDG",
+  "TCH",
   "SSB",
   "VND",
   "VCB",
