@@ -64,15 +64,17 @@
    "ngay": "2026-11-22"
   },
   "HAH": {
-   "diem": 47.0,
+   "diem": 45.0,
    "thanh_phan": {
     "catalyst": 9.0,
     "bang_chung": 11.0,
     "dinh_gia": 10.0,
     "chat_luong": 10.0,
-    "thoi_diem": 7.0
+    "thoi_diem": 5.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 7 vượt thế nền máy đo 5 (nền 17% gần lỏng −5) → 5"
+   ],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -181,7 +183,7 @@
     "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (41%) −2; khối lượng 104% mức thường — không xiết −4) → 4"
+    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (39%) −2; khối lượng 103% mức thường — không xiết −4) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -192,15 +194,17 @@
    "ngay": "2026-11-22"
   },
   "VHM": {
-   "diem": 33.0,
+   "diem": 31.0,
    "thanh_phan": {
     "catalyst": 7.0,
     "bang_chung": 8.0,
     "dinh_gia": 7.0,
     "chat_luong": 8.0,
-    "thoi_diem": 3.0
+    "thoi_diem": 1.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 3 vượt thế nền máy đo 1 (nền 17% gần lỏng −5; ĐÔNG NGƯỜI: GTGD TB20 334 tỷ, hạng 11/120 −4) → 1"
+   ],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -226,50 +230,50 @@
   "HAG",
   "VRE",
   "IDC",
-  "VNM",
-  "FTS",
   "MBS",
   "BVS",
+  "VNM",
+  "VCI",
   "KBC",
+  "CTG",
+  "TPB",
+  "DIG",
   "GAS",
   "SHB",
-  "VCI",
+  "TCX",
   "SJS",
   "KHG",
   "DBC",
   "HSG",
   "DCM",
+  "SSI",
   "MWG",
   "OIL",
+  "VTP",
+  "FTS",
   "NKG",
   "REE",
-  "CTG",
-  "TPB",
-  "SSI",
   "SHS",
   "EVF",
   "BID",
   "NT2",
-  "DIG",
   "NLG",
-  "TCX",
   "CTS",
   "VCG",
   "SZC",
-  "DPG",
   "HDG",
   "TCH",
   "SSB",
   "VND",
+  "VIX",
   "VCB",
   "BSI",
   "POW",
   "DXG",
   "CEO",
+  "TCB",
   "CTD",
-  "VIX",
-  "PHP",
-  "GMD"
+  "PHP"
  ],
  "vuong_cong": {
   "BAF": [

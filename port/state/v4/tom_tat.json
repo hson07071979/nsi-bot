@@ -1,6 +1,6 @@
 {
  "ngay": "2026-12-03",
- "site_asof": "2026-12-02",
+ "site_asof": "2026-12-03",
  "ro": {
   "phien_ban": 1,
   "so_ma": 120,
@@ -16,8 +16,7 @@
      "MVN",
      "SHI",
      "TIG",
-     "VAB",
-     "VCP"
+     "VAB"
     ],
     "trong_ro_nay_roi_top": [
      "ANV",
@@ -26,8 +25,7 @@
      "DHC",
      "PAN",
      "PVP",
-     "VGC",
-     "VTZ"
+     "VGC"
     ]
    },
    "ra_soat": false
@@ -35,7 +33,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-03T20:25:32+07:00",
+   "luc": "2026-12-03T21:35:42+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -76,7 +74,7 @@
  "so_v4": {
   "co_du_lieu": true,
   "mo_ngay": "2026-11-22",
-  "den": "2026-12-02",
+  "den": "2026-12-03",
   "nav": 1000000000,
   "lai_pct": 0.0,
   "sut_giam_lon_nhat": 0.0,
