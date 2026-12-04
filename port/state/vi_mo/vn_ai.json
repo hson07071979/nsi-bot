@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-03",
- "luc": "2026-12-03T04:46+07:00",
+ "ngay": "2026-12-04",
+ "luc": "2026-12-04T08:16+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -12,7 +12,8 @@
   "ls_cho_vay_vn": "thiếu",
   "tin_dung_vn": "thiếu",
   "gdp_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu"
+  "tpcp_10y_vn": "thiếu",
+  "von_ngoai_vn": "thiếu"
  },
  "bien": {
   "ls_huy_dong_vn": {
@@ -25,7 +26,7 @@
    "xu_huong_tu": "model",
    "ly_do": "Lãi suất ngân hàng ngày 15.11 ghi nhận kỳ hạn 12 tháng cao nhất 10%. — tin: \"Lãi suất ngân hàng hôm nay 15.11: Kỳ hạn 12 tháng cao nhất 10% - Laodong.vn\"",
    "nguon": "Laodong.vn 2026-11-15 (tin RSS)",
-   "loi": "2026-12-03: thiếu — giữ số cũ"
+   "loi": "2026-12-04: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -37,7 +38,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Lãi suất cho vay bình quân tăng lên 10,7%/năm. — tin: \"Lãi suất cho vay bình quân tăng lên 10,7%/năm - Cổng thông tin điện tử tỉnh Hà Tĩnh\"",
    "nguon": "Cổng thông tin điện tử tỉnh Hà Tĩnh 2026-11-27 (tin RSS)",
-   "loi": "2026-12-03: thiếu — giữ số cũ"
+   "loi": "2026-12-04: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
@@ -47,8 +48,8 @@
    "ngay": "2026-11-30",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm. — tin: \"Lãi suất liên ngân hàng quay lại mức 8,8%/năm - Thanh Niên\"",
-   "nguon": "Thanh Niên 2026-11-30 (tin RSS)"
+   "ly_do": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm trong tháng 11/2026. — tin: \"Lãi suất liên ngân hàng quay lại mức 8,8%/năm - Báo Thanh Niên\"",
+   "nguon": "Báo Thanh Niên 2026-11-30 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -60,7 +61,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng tăng gần 12% sau 10 tháng. — tin: \"Tín dụng tăng gần 12% sau 10 tháng, nhiều ngân hàng cạn dần dư địa giải ngân cuối năm - Doanh Nhân Trẻ\"",
    "nguon": "Doanh Nhân Trẻ 2026-11-06 (tin RSS)",
-   "loi": "2026-12-03: thiếu — giữ số cũ"
+   "loi": "2026-12-04: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
@@ -70,7 +71,7 @@
    "ngay": "2026-12-02",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Giải ngân vốn đầu tư công tăng tốc, 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao. — tin: \"Giải ngân vốn đầu tư công tăng tốc, 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao - Tin nhanh chứng khoán\"",
+   "ly_do": "Tỷ lệ giải ngân vốn đầu tư công 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao. — tin: \"Giải ngân vốn đầu tư công tăng tốc, 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao - Tin nhanh chứng khoán\"",
    "nguon": "Tin nhanh chứng khoán 2026-12-02 (tin RSS)"
   },
   "cpi_vn": {
@@ -81,7 +82,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Chỉ số giá tiêu dùng (CPI) tháng Mười tăng 5,09% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng 10/2026 tăng 5,09% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -92,7 +93,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tính chung mười tháng năm 2026, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng tăng 13,5% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -103,7 +104,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tính chung mười tháng năm 2026, kim ngạch xuất khẩu hàng hóa đạt 499,24 tỷ USD, tăng 27,5% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "pmi_vn": {
@@ -114,7 +115,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "Chỉ số PMI ngành sản xuất Việt Nam tháng 11/2026 đạt 52,1 điểm, duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -125,7 +126,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn đầu tư trực tiếp nước ngoài thực hiện tại Việt Nam mười tháng năm 2026 ước đạt 24,08 tỷ USD, tăng 13,1% so với cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện lũy kế 10 tháng năm 2026 đạt 24,08 tỷ USD, tăng so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "gdp_vn": {
@@ -138,7 +139,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
    "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)",
-   "loi": "2026-12-03: thiếu — giữ số cũ"
+   "loi": "2026-12-04: thiếu — giữ số cũ"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -149,7 +150,8 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Áp lực ngắn hạn lại tăng cao, khối ngoại xả ròng đột biến gần 1.500 tỷ. — tin: \"Áp lực ngắn hạn lại tăng cao, khối ngoại xả ròng đột biến gần 1.500 tỷ - VnEconomy\"",
-   "nguon": "VnEconomy 2026-12-02 (tin RSS)"
+   "nguon": "VnEconomy 2026-12-02 (tin RSS)",
+   "loi": "2026-12-04: thiếu — giữ số cũ"
   }
  }
 }
