@@ -1,20 +1,15 @@
 {
- "ngay": "2026-12-05",
- "luc": "2026-12-05T15:08+07:00",
+ "ngay": "2026-12-06",
+ "luc": "2026-12-06T14:53+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
  "nguon_web": [],
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-va-10-thang-nam-2026/",
- "loi_model": {
-  "gemini-3.5-flash-lite (nso)": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- },
+ "loi_model": {},
  "loai": {
   "ls_huy_dong_vn": "thiếu",
   "ls_cho_vay_vn": "thiếu",
-  "ls_lien_nh_vn": "thiếu",
-  "tin_dung_vn": "thiếu",
-  "dau_tu_cong_vn": "thiếu",
   "gdp_vn": "thiếu",
   "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
@@ -30,7 +25,7 @@
    "xu_huong_tu": "model",
    "ly_do": "Lãi suất ngân hàng ngày 15.11 ghi nhận kỳ hạn 12 tháng cao nhất 10%. — tin: \"Lãi suất ngân hàng hôm nay 15.11: Kỳ hạn 12 tháng cao nhất 10% - Laodong.vn\"",
    "nguon": "Laodong.vn 2026-11-15 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "loi": "2026-12-06: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -42,43 +37,40 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Lãi suất cho vay bình quân tăng lên 10,7%/năm. — tin: \"Lãi suất cho vay bình quân tăng lên 10,7%/năm - Cổng thông tin điện tử tỉnh Hà Tĩnh\"",
    "nguon": "Cổng thông tin điện tử tỉnh Hà Tĩnh 2026-11-27 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "loi": "2026-12-06: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 8.8,
-   "ky": "11/2026",
-   "ngay": "2026-11-30",
-   "xu_huong": "tang",
+   "gia_tri": 5.3,
+   "ky": "04/12/2026",
+   "ngay": "2026-12-05",
+   "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm trong tháng 11/2026. — tin: \"Lãi suất liên ngân hàng quay lại mức 8,8%/năm - Báo Thanh Niên\"",
-   "nguon": "Báo Thanh Niên 2026-11-30 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "ly_do": "Lãi suất qua đêm neo mức 5,3% trong phiên 4/12. — tin: \"Phiên 4/12: NHNN hút ròng 24.528 tỷ đồng, lãi suất qua đêm neo mức 5,3% - Người Quan Sát\"",
+   "nguon": "Người Quan Sát 2026-12-05 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
    "dv": "% từ đầu năm",
-   "gia_tri": 12.0,
-   "ky": "10/2026",
-   "ngay": "2026-11-06",
+   "gia_tri": 14.4,
+   "ky": "11/2026",
+   "ngay": "2026-12-05",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tín dụng tăng gần 12% sau 10 tháng. — tin: \"Tín dụng tăng gần 12% sau 10 tháng, nhiều ngân hàng cạn dần dư địa giải ngân cuối năm - Doanh Nhân Trẻ\"",
-   "nguon": "Doanh Nhân Trẻ 2026-11-06 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
+   "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 83.5,
+   "gia_tri": 77.4,
    "ky": "11/2026",
-   "ngay": "2026-12-02",
+   "ngay": "2026-12-04",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Tỷ lệ giải ngân vốn đầu tư công 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao. — tin: \"Giải ngân vốn đầu tư công tăng tốc, 11 tháng đạt 83,5% kế hoạch Thủ tướng Chính phủ giao - Tin nhanh chứng khoán\"",
-   "nguon": "Tin nhanh chứng khoán 2026-12-02 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "ly_do": "Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm. — tin: \"Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm - Báo Nhân Dân điện tử\"",
+   "nguon": "Báo Nhân Dân điện tử 2026-12-04 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -99,7 +91,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 10 tháng năm 2026 tăng 13,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -110,7 +102,7 @@
    "ngay": "2026-11-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 10 tháng năm 2026 tăng 27,5% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười và 10 tháng năm 2026"
   },
   "pmi_vn": {
@@ -121,8 +113,8 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì chuỗi tăng trưởng 17 tháng. — tin: \"PMI tháng 11 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì chuỗi tăng trưởng 17 tháng - MoneyF\"",
-   "nguon": "MoneyF 2026-12-01 (tin RSS)"
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
    "ten": "Vốn FDI vào VN",
@@ -145,7 +137,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
    "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "loi": "2026-12-06: thiếu — giữ số cũ"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -157,7 +149,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Áp lực ngắn hạn lại tăng cao, khối ngoại xả ròng đột biến gần 1.500 tỷ. — tin: \"Áp lực ngắn hạn lại tăng cao, khối ngoại xả ròng đột biến gần 1.500 tỷ - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-02 (tin RSS)",
-   "loi": "2026-12-05: thiếu — giữ số cũ"
+   "loi": "2026-12-06: thiếu — giữ số cũ"
   }
  }
 }
