@@ -183,7 +183,7 @@
     "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (41%) −2; khối lượng 105% mức thường — không xiết −4) → 4"
+    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (43%) −2; khối lượng 100% mức thường — không xiết −4) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -194,16 +194,16 @@
    "ngay": "2026-11-22"
   },
   "VHM": {
-   "diem": 31.0,
+   "diem": 30.0,
    "thanh_phan": {
     "catalyst": 7.0,
     "bang_chung": 8.0,
     "dinh_gia": 7.0,
     "chat_luong": 8.0,
-    "thoi_diem": 1.0
+    "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 1 (nền 17% gần lỏng −5; ĐÔNG NGƯỜI: GTGD TB20 326 tỷ, hạng 11/120 −4) → 1"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 343 tỷ, hạng 9/120 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -227,53 +227,58 @@
   "VHM"
  ],
  "hang_cho": [
+  "VRE",
   "TCX",
   "HAG",
-  "VRE",
-  "IDC",
   "MBS",
   "BVS",
-  "VNM",
-  "VCI",
   "CTG",
-  "TPB",
+  "VNM",
   "DIG",
+  "VCI",
+  "IDC",
+  "TPB",
+  "NT2",
   "GAS",
+  "DCM",
   "SHB",
+  "ORS",
   "SJS",
   "KHG",
-  "DBC",
-  "DCM",
-  "SSI",
-  "SHS",
-  "KBC",
-  "MWG",
+  "DXG",
   "OIL",
   "FTS",
+  "DBC",
+  "HCM",
+  "SSI",
+  "SHS",
+  "VND",
+  "KBC",
+  "MWG",
+  "EIB",
+  "ANV",
   "NKG",
   "REE",
+  "ACV",
   "EVF",
-  "VND",
   "BID",
-  "NT2",
-  "NLG",
+  "BSI",
+  "SSB",
   "CTS",
   "PHP",
   "HSG",
   "VCG",
-  "DXG",
+  "VIX",
   "VCB",
   "SZC",
+  "VPB",
   "HDG",
   "TCH",
-  "SSB",
-  "VIX",
-  "BSI",
   "POW",
   "VTP",
   "CEO",
   "CTD",
-  "GMD"
+  "PET"
  ],
  "vuong_cong": {
   "BAF": [
