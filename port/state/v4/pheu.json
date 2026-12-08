@@ -64,17 +64,15 @@
    "ngay": "2026-11-22"
   },
   "HAH": {
-   "diem": 45.0,
+   "diem": 47.0,
    "thanh_phan": {
     "catalyst": 9.0,
     "bang_chung": 11.0,
     "dinh_gia": 10.0,
     "chat_luong": 10.0,
-    "thoi_diem": 5.0
+    "thoi_diem": 7.0
    },
-   "ha": [
-    "thời điểm 7 vượt thế nền máy đo 5 (nền 17% gần lỏng −5) → 5"
-   ],
+   "ha": [],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -120,15 +118,17 @@
    "ngay": "2026-11-22"
   },
   "MCH": {
-   "diem": 49.0,
+   "diem": 43.0,
    "thanh_phan": {
     "catalyst": 9.0,
     "bang_chung": 11.0,
     "dinh_gia": 9.0,
     "chat_luong": 13.0,
-    "thoi_diem": 7.0
+    "thoi_diem": 1.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 7 vượt thế nền máy đo 1 (nền 14% chưa chặt −3; khối lượng 129% mức thường — không xiết −4; thanh khoản lớn: hạng 15/120 −2) → 1"
+   ],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -174,16 +174,16 @@
    "ngay": "2026-11-22"
   },
   "SAB": {
-   "diem": 44.0,
+   "diem": 46.0,
    "thanh_phan": {
     "catalyst": 6.0,
     "bang_chung": 12.0,
     "dinh_gia": 10.0,
     "chat_luong": 12.0,
-    "thoi_diem": 4.0
+    "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (43%) −2; khối lượng 100% mức thường — không xiết −4) → 4"
+    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (42%) −2; khối lượng 100% — gần mức thường −2) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -203,7 +203,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 343 tỷ, hạng 9/120 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 361 tỷ, hạng 9/120 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -227,58 +227,57 @@
   "VHM"
  ],
  "hang_cho": [
-  "VRE",
   "TCX",
+  "VRE",
   "HAG",
   "MBS",
-  "BVS",
   "CTG",
   "VNM",
-  "DIG",
-  "VCI",
   "IDC",
+  "DXG",
+  "EIB",
   "TPB",
   "NT2",
   "GAS",
-  "DCM",
   "SHB",
+  "BVS",
   "ORS",
   "SJS",
   "KHG",
-  "DXG",
   "OIL",
-  "FTS",
   "DBC",
+  "DIG",
   "HCM",
-  "SSI",
-  "SHS",
   "VND",
+  "SHS",
   "KBC",
   "MWG",
-  "EIB",
   "ANV",
-  "NKG",
+  "TCB",
   "REE",
   "ACV",
   "EVF",
   "BID",
-  "BSI",
-  "SSB",
-  "CTS",
   "PHP",
-  "HSG",
-  "VCG",
-  "VIX",
-  "VCB",
+  "SSI",
+  "VCI",
+  "NKG",
   "SZC",
-  "VPB",
+  "PET",
   "HDG",
   "TCH",
+  "SSB",
   "POW",
+  "HSG",
   "VTP",
+  "VCG",
   "CEO",
+  "MZG",
+  "VIX",
+  "VPB",
   "CTD",
-  "PET"
+  "LPB",
+  "GMD"
  ],
  "vuong_cong": {
   "BAF": [
