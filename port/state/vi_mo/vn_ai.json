@@ -1,18 +1,22 @@
 {
- "ngay": "2026-12-07",
- "luc": "2026-12-07T15:40+07:00",
+ "ngay": "2026-12-08",
+ "luc": "2026-12-08T18:03+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
  "nguon_web": [],
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {
-  "gemini-3.5-flash-lite (nso)": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-3.5-flash-lite (rss)": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  },
  "loai": {
-  "tin_dung_vn": "số mới lấy (2026-12-04) cũ hơn số đang có (2026-12-05)",
+  "ls_huy_dong_vn": "thiếu",
+  "ls_cho_vay_vn": "thiếu",
+  "tin_dung_vn": "thiếu",
+  "dau_tu_cong_vn": "thiếu",
   "gdp_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu"
+  "tpcp_10y_vn": "thiếu",
+  "von_ngoai_vn": "thiếu"
  },
  "bien": {
   "ls_huy_dong_vn": {
@@ -24,7 +28,8 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Gửi tiết kiệm 500 triệu đồng 1 năm hưởng lãi suất 9,1%/năm. — tin: \"Gửi tiết kiệm 500 triệu đồng 1 năm hưởng lãi suất 9,1%/năm - Laodong.vn\"",
-   "nguon": "Laodong.vn 2026-12-03 (tin RSS)"
+   "nguon": "Laodong.vn 2026-12-03 (tin RSS)",
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -35,18 +40,19 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm. — tin: \"Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm - Báo Thanh Niên\"",
-   "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)"
+   "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)",
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 5.3,
-   "ky": "04/12/2026",
-   "ngay": "2026-12-05",
+   "gia_tri": 4.5,
+   "ky": "07/12/2026",
+   "ngay": "2026-12-07",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Phiên 4/12: NHNN hút ròng 24.528 tỷ đồng, lãi suất qua đêm neo mức 5,3%. — tin: \"Phiên 4/12: NHNN hút ròng 24.528 tỷ đồng, lãi suất qua đêm neo mức 5,3% - Người Quan Sát\"",
-   "nguon": "Người Quan Sát 2026-12-05 (tin RSS)"
+   "ly_do": "Lãi suất qua đêm phiên 7/12 neo ở mức 4,5%. — tin: \"Phiên 7/12: NHNN hút ròng 22.229 tỷ đồng, lãi suất qua đêm neo 4,5% - Người Quan Sát\"",
+   "nguon": "Người Quan Sát 2026-12-07 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -57,7 +63,8 @@
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
-   "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)"
+   "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
@@ -68,7 +75,8 @@
    "xu_huong": "tang",
    "xu_huong_tu": "model",
    "ly_do": "Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm. — tin: \"Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm - Báo Nhân Dân điện tử\"",
-   "nguon": "Báo Nhân Dân điện tử 2026-12-04 (tin RSS)"
+   "nguon": "Báo Nhân Dân điện tử 2026-12-04 (tin RSS)",
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -89,7 +97,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ.",
+   "ly_do": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -100,7 +108,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu hàng hoá 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "pmi_vn": {
@@ -111,7 +119,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -122,7 +130,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng 13,6% so với cùng kỳ.",
+   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng so với mức cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
@@ -135,7 +143,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
    "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)",
-   "loi": "2026-12-07: thiếu — giữ số cũ"
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -146,7 +154,8 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank. — tin: \"Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank - Tin nhanh chứng khoán\"",
-   "nguon": "Tin nhanh chứng khoán 2026-12-05 (tin RSS)"
+   "nguon": "Tin nhanh chứng khoán 2026-12-05 (tin RSS)",
+   "loi": "2026-12-08: thiếu — giữ số cũ"
   }
  }
 }
