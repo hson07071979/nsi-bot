@@ -183,7 +183,7 @@
     "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (42%) −2; khối lượng 100% — gần mức thường −2) → 6"
+    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (41%) −2; khối lượng 98% — gần mức thường −2) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -203,7 +203,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 361 tỷ, hạng 9/120 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 376 tỷ, hạng 8/120 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -230,40 +230,40 @@
   "TCX",
   "VRE",
   "HAG",
+  "GAS",
   "MBS",
   "CTG",
+  "TPB",
   "VNM",
   "IDC",
   "DXG",
   "EIB",
-  "TPB",
+  "EVF",
+  "VGC",
   "NT2",
-  "GAS",
   "SHB",
+  "SHS",
   "BVS",
-  "ORS",
+  "PHP",
   "SJS",
   "KHG",
   "OIL",
+  "DGW",
   "DBC",
-  "DIG",
-  "HCM",
   "VND",
-  "SHS",
   "KBC",
   "MWG",
-  "ANV",
-  "TCB",
+  "DIG",
   "REE",
   "ACV",
-  "EVF",
   "BID",
-  "PHP",
+  "PET",
+  "ANV",
   "SSI",
   "VCI",
+  "TCB",
   "NKG",
   "SZC",
-  "PET",
   "HDG",
   "TCH",
   "SSB",
@@ -273,11 +273,10 @@
   "VCG",
   "CEO",
   "MZG",
-  "VIX",
   "VPB",
   "CTD",
-  "LPB",
-  "GMD"
+  "VIX",
+  "LPB"
  ],
  "vuong_cong": {
   "BAF": [
