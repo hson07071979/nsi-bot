@@ -10,8 +10,8 @@
  "ban": "chinh_thuc",
  "gia_tham_chieu": 48650.0,
  "ngay_gia": "2026-12-10",
- "tieu_de": "Dọn sạch trái phiếu doanh nghiệp trong quý 3 — P/B thấp nhất lịch sử nhưng vẫn đắt nhất nhóm",
- "tom_tat": "Lợi nhuận trước dự phòng quý 3 +45%, nhưng VCB trích 6.184 tỷ (gấp 8 lần cùng kỳ) nên LNTT đi ngang 11.218 tỷ. Dự phòng trái phiếu doanh nghiệp đã ~98% dư nợ — áp lực 2027 nhẹ hơn. P/B 1,60, dưới mức thấp 10% lịch sử (2,12). Cơ sở: LN 2027 50.561 tỷ (+12,7%), P/B 1,45 → 54,9 nghìn đ (+12,8%).",
+ "tieu_de": "Dọn sạch trái phiếu doanh nghiệp trong quý 3 — P/B thấp nhất lịch sử, dù vẫn cao nhất nhóm",
+ "tom_tat": "LN cổ đông 2026E ~44.878 tỷ (+27%). Cơ sở 2027: 50.561 tỷ (+13%), P/B 1,65 → 62,4 nghìn đ (+28,3%). ",
  "luan_diem": [
   {
    "so": "1,60",
@@ -35,80 +35,80 @@
    "nguon": "24hmoney · Mekong ASEAN"
   },
   {
-   "so": "54,9",
+   "so": "62,4",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/B 1,45 trên sổ sách cuối 2027: +12,8%",
-   "noi_dung": "ROE 2027E 17,4%, chi phí vốn 14,5% (thấp nhất nhóm, như thị trường đang hàm ý) → P/B 1,45. Xấu 42,1 (P/B 1,15 như nhóm); tốt 69,3 (P/B 1,80). DSC mục tiêu 64,0 nghìn, BETA 75,7 nghìn.",
-   "nguon": "mô hình · DSC 04/12 · BETA 03/11"
+   "tieu_de": "P/B 1,65: +28,3% so với giá",
+   "noi_dung": "ROE 2027E 17,4%, chi phí vốn 13,0% → P/B 1,65; sổ sách/cp cuối 2027E 37.839 đ. Xấu 51,3 (P/B 1,40); tốt 73,2 (P/B 1,90).",
+   "nguon": "mô hình"
   }
  ],
  "catalyst": [
   {
    "thoi_diem": "Cuối 1/2027",
    "loai": "hai_chieu",
-   "tieu_de": "KQKD Q4/2026: dự phòng có hạ nhiệt",
-   "noi_dung": "Mô hình cần LN cổ đông Q4 ~11.846 tỷ với dự phòng ~2.500 tỷ. Dự phòng Q4 lại trên 5.000 tỷ nghĩa là rủi ro chưa dọn xong.",
-   "tac_dong": "±2,1 nghìn đ/cp",
-   "tac_dong_ghi": "mỗi 20% dự phòng",
-   "theo_doi": "dự phòng, nợ xấu"
+   "tieu_de": "KQKD Q4/2026",
+   "noi_dung": "Mô hình cần LN cổ đông Q4 ~11.846 tỷ (cùng kỳ 8.663). Lệch quá 15% thì làm lại mô hình.",
+   "tac_dong": "±2,7 nghìn đ/cp",
+   "tac_dong_ghi": "mỗi 0,1 điểm % NIM",
+   "theo_doi": "LN Q4, NIM, nợ xấu"
   },
   {
    "thoi_diem": "Liên tục",
    "loai": "hai_chieu",
    "tieu_de": "Có thể hoàn nhập dự phòng trái phiếu",
    "noi_dung": "Khi khoản đầu tư được thu hồi, phần dự phòng đã trích có thể hoàn nhập — lợi nhuận \"đã giấu\" ~5.000 tỷ quay lại.",
-   "tac_dong": "+4,4 nghìn đ/cp",
-   "tac_dong_ghi": "nếu hoàn nhập 5.000 tỷ",
-   "theo_doi": "thu nhập khác"
+   "theo_doi": "thu nhập khác",
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
   },
   {
    "thoi_diem": "Liên tục",
    "loai": "rui_ro",
-   "muc": 2,
    "tieu_de": "Tín dụng tăng chậm",
    "noi_dung": "Tín dụng 9 tháng +8,5%. Nếu 2027 vẫn thận trọng, thu nhập lãi tăng chậm hơn kịch bản cơ sở.",
-   "tac_dong": "±2,4 nghìn đ/cp",
-   "tac_dong_ghi": "mỗi 0,1 điểm % NIM ≈ 3,4% thu nhập lãi",
-   "theo_doi": "tín dụng quý"
+   "theo_doi": "tín dụng quý",
+   "muc": 2,
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
   },
   {
    "thoi_diem": "2027",
    "loai": "catalyst",
    "tieu_de": "Tăng vốn và thoái vốn cho nhà đầu tư chiến lược",
    "noi_dung": "VCB là ngân hàng có chi phí vốn thấp nhất; tăng vốn giúp tăng tín dụng nhưng pha loãng ngắn hạn.",
+   "theo_doi": "kế hoạch ĐHĐCĐ",
    "tac_dong": "—",
-   "tac_dong_ghi": "hai chiều",
-   "theo_doi": "kế hoạch ĐHĐCĐ"
+   "tac_dong_ghi": ""
   }
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 48,65 nghìn, P/B 1,60 với ROE ~17,5%: giá hàm ý chi phí vốn ~14% — thị trường vẫn trả thêm cho chất lượng.",
+   "ky_vong_ngam": "Ở 48,6 nghìn, P/B 1,60 lần. Giá trị cơ sở cao hơn giá 28%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
    "nguoi_ban": "Dòng tiền rút khỏi nhóm ngân hàng; VCB từ đỉnh 76,0 nghìn.",
    "tin_xau_ke_tiep": "Dự phòng quý 4 có tiếp tục cao.",
-   "phep_thu": "Nếu dự phòng Q4 cao mà giá giữ trên đáy 52 tuần → tin xấu đã vào giá.",
-   "ket_luan": "Giá đã trả cho chất lượng; biên an toàn đến từ dự phòng 2027 giảm."
+   "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+   "ket_luan": "Kịch bản cơ sở +28,3%; kịch bản xấu +5,4%."
   },
   "bon_dk": [
    {
     "dk": "LN lõi tăng thật, CFO xác nhận",
-    "kq": "dat",
-    "gt": "LN trước dự phòng Q3 +45%."
+    "kq": "mot_phan",
+    "gt": "Ngân hàng: CFO không dùng làm phép thử."
    },
    {
     "dk": "Tăng trưởng không chậm lại",
-    "kq": "mot_phan",
-    "gt": "2027E cơ sở +13%; tín dụng chậm."
+    "kq": "dat",
+    "gt": "2026E +27%; 2027E cơ sở +13%."
    },
    {
     "dk": "Lý do giảm nằm ngoài doanh nghiệp",
-    "kq": "dat",
-    "gt": "Lãi suất toàn hệ thống."
+    "kq": "mot_phan",
+    "gt": "Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst."
    },
    {
     "dk": "Giá đã ổn định",
     "kq": "mot_phan",
-    "gt": "Gần đáy 52 tuần."
+    "gt": "Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã."
    }
   ],
   "bay_dinh": "Quý 2/2026 có thu nhập khác đột biến (thu nhập HĐ 26.372 tỷ); mô hình 2027 hạ thu nhập khác về 15.000 tỷ từ ~17.000 tỷ năm 2026E.",
@@ -126,19 +126,19 @@
  "dinh_gia": {
   "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
   "xau": {
-   "gia": 42100,
+   "gia": 51300,
    "eps": 36614,
-   "pe": 1.15
+   "pe": 1.4
   },
   "co_so": {
-   "gia": 54900,
+   "gia": 62400,
    "eps": 37839,
-   "pe": 1.45
+   "pe": 1.65
   },
   "tot": {
-   "gia": 69300,
+   "gia": 73200,
    "eps": 38501,
-   "pe": 1.8
+   "pe": 1.9
   },
   "ctck": {
    "thap": 64000,
@@ -350,9 +350,9 @@
     {
      "ten": "Chi phí vốn (%)",
      "gt": [
-      16.0,
       14.5,
-      13.0
+      13.0,
+      11.5
      ]
     },
     {
@@ -366,22 +366,22 @@
     {
      "ten": "P/B",
      "gt": [
-      1.15,
-      1.45,
-      1.8
+      1.4,
+      1.65,
+      1.9
      ]
     },
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      42100,
-      54900,
-      69300
+      51300,
+      62400,
+      73200
      ],
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 8%) / (chi phí vốn − 8%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 9,1 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 10,3 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "do_nhay": [
    {
@@ -390,15 +390,15 @@
    },
    {
     "bien": "Chi phí vốn ±1 điểm %",
-    "gt": 8441
+    "gt": 8919
    },
    {
     "bien": "NIM ±0,1 điểm %",
-    "gt": 2358
+    "gt": 2680
    },
    {
     "bien": "Dự phòng 2026E ±20%",
-    "gt": 2072
+    "gt": 2355
    }
   ],
   "gia_dinh": [
@@ -407,27 +407,20 @@
     "xau": "+6%",
     "co_so": "+10%",
     "tot": "+13%",
-    "can_cu": "Tín dụng 10–14%, NIM ~2,7%"
+    "can_cu": "2026E 78.179 tỷ"
    },
    {
-    "bien": "Thu nhập khác",
-    "xau": "12.000 tỷ",
-    "co_so": "15.000 tỷ",
-    "tot": "17.000 tỷ",
-    "can_cu": "2026E ~17.147 (có đột biến Q2)"
-   },
-   {
-    "bien": "Chi phí dự phòng",
+    "bien": "Chi phí dự phòng 2027",
     "xau": "14.000 tỷ",
     "co_so": "8.000 tỷ",
     "tot": "6.000 tỷ",
-    "can_cu": "2025 3.197; 2026E ~11.680; trái phiếu đã dự phòng ~98%"
+    "can_cu": "2025 3.197; 2026E 11.680"
    },
    {
     "bien": "Chi phí vốn → P/B",
-    "xau": "16% → 1,15",
-    "co_so": "14,5% → 1,45",
-    "tot": "13% → 1,80",
+    "xau": "14,5% → 1,40",
+    "co_so": "13,0% → 1,65",
+    "tot": "11,5% → 1,90",
     "can_cu": "P/B thấp 10% lịch sử 2,12, trung vị 2,81"
    }
   ],
@@ -848,39 +841,43 @@
    {
     "ten": "DSC 04/12 — giá mục tiêu",
     "url": "https://dsc.com.vn/bao-cao-phan-tich/vcb-capnhat26q3"
+   },
+   {
+    "ten": "BCTC hợp nhất (Vietcap IQ, kho facts NSI)",
+    "url": "https://iq.vietcap.com.vn/"
    }
   ]
  },
  "so_nganh": {
   "chi_so": "P/B",
-  "tieu_chi": "P/B tại 10/12/2026 (vốn chủ 30/9) · ROE 4 quý trong ghi chú",
+  "tieu_chi": "P/B tại 10/12/2026 (NSI tính từ BCTC) · cùng ngành, vốn hóa lớn nhất",
   "ma": [
    {
-    "ma": "HDB",
-    "pe": 1.42
-   },
-   {
-    "ma": "MBB",
-    "pe": 1.15
-   },
-   {
-    "ma": "TCB",
-    "pe": 1.13
+    "ma": "CTG",
+    "pe": 1.11
    },
    {
     "ma": "BID",
     "pe": 1.12
    },
    {
-    "ma": "CTG",
-    "pe": 1.11
+    "ma": "TCB",
+    "pe": 1.13
    },
    {
     "ma": "VPB",
     "pe": 1.0
+   },
+   {
+    "ma": "MBB",
+    "pe": 1.15
+   },
+   {
+    "ma": "HDB",
+    "pe": 1.42
    }
   ],
-  "ghi": "ROE: HDB 23,7% · CTG 22,6% · MBB 21,9% · BID 18,7% · VCB 17,5% · VPB 17,3% · TCB 15,2%."
+  "ghi": "ROE 4 quý: CTG 22,6% · BID 18,7% · TCB 15,2% · VPB 17,3% · MBB 21,9% · HDB 23,7%. Chỉ để định vị, không dùng làm giá mục tiêu."
  },
  "ln_theo_phan": {
   "tieu_de": "LN cổ đông theo kịch bản 2027E (tỷ đồng)",

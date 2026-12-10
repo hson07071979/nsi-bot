@@ -43,6 +43,7 @@ def _so_nganh(ma, nganh_sec, laPB):
 
 
 CANH_BAO = []
+COE_LECH = -0.015   # anh Sơn 11/12/2026: hạ chi phí vốn ngân hàng, cơ sở mặc định 17% → 15,5%
 
 
 def _tl(a, b, lo, hi, md, ten=''):
@@ -89,8 +90,10 @@ def mo_hinh(sp):
         A_kh = sum(D['toi'][:4]) - sum(D['nii'][:4]) - sum(D['phi'][:4])
         E_dp = sum(D['dp'][4:]) + q4['dp']
         g, dpx, coe = sp['g'], sp.get('dp', (1.6, 1.1, 0.9)), sp.get('coe', (0.185, 0.17, 0.155))
+        coe = tuple(round(c + COE_LECH, 4) for c in coe)   # anh Sơn 11/12: chi phí vốn cơ sở 15,5% (hạ 1,5 điểm cho mọi ngân hàng)
         khs, _ = _khac27(E_kh, A_kh, (0.85, 1.0, 1.1)) if not sp.get('kk') else (tuple(E_kh * k for k in sp['kk']), False)
         kb = {k: dict(g_nii=g[i], g_phi=g[i], khac=khs[i], g_cp=g[i] * 0.8 + 0.02, dp=max(E_dp, 500) * dpx[i]) for i, k in enumerate(KS)}
+        if sp.get('kb_tay'): kb = sp['kb_tay']   # giả định 2027 viết tay (4 mã ngân hàng chuyển từ bản viết tay)
         # Gordon: g 6% (audit: 8% + sàn 0,5 dồn mọi ngân hàng ROE ≤ 12,5% về cùng P/B 0,5)
         gG = sp.get('g_gordon', 0.06)
         san = sp.get('san_pb', 0.4)   # sàn tuyệt đối thấp để ROE khác nhau ra P/B khác nhau
@@ -199,6 +202,7 @@ def dung(sp, nganh_sec=None):
                  tieu_de='Quý 3 theo BCTC', nguon='BCTC hợp nhất',
                  noi_dung=(f'Q3/2026 {"thu nhập hoạt động" if laNH else "doanh thu"} {f0(dq[-1])} tỷ ({yy(dq[-1], dq[-5])}), LN cổ đông {f0(lq[-1])} tỷ ({yy(lq[-1], lq[-5])}). '
                            f'9 tháng LN cổ đông {f0(sum(lq[4:]))} tỷ ({yy(sum(lq[4:]), sum(lq[:3]))}).'))
+    if sp.get('ld0'): ld0 = sp['ld0']
     luan = [ld0] + [dict(zip(('so', 'nhan', 'tieu_de', 'noi_dung', 'nguon'), x)) for x in sp.get('ld', [])] + ([ld_so] if not sp.get('ld') else []) + [ldv]
     if sp.get('khong_dinh_gia'): luan = [x for x in luan if x is not ldv]
     tom = (f'LN cổ đông 2026E ~{f0(E["lnm"])} tỷ ({tang(g26)}). Cơ sở 2027: {f0(b["lnm"])} tỷ ({tang(g27)}), {ten_hs} {he("co_so")} → '

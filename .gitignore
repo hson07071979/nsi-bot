@@ -23,3 +23,7 @@ data/port_research.npz
 
 # NSI V4 (22/11/2026): trạng thái V4 chỉ sống ở nhánh port-data (một nguồn sự thật) — bản chạy thử/test không vào main
 port/state/v4/
+
+# vĩ mô chép từ nhánh port-data mỗi lần dựng (daily.yml) — không commit
+data/vi_mo_moi_nhat.json
+data/vi_mo_vn.json

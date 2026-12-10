@@ -31,7 +31,7 @@
    "so": "5,9",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
    "tieu_de": "P/B 0,40: −61,4% so với giá",
-   "noi_dung": "ROE 2027E 2,7%, chi phí vốn 18,5% → P/B 0,40; sổ sách/cp cuối 2027E 14.710 đ. Xấu 5,7 (P/B 0,40); tốt 9,7 (P/B 0,65).",
+   "noi_dung": "ROE 2027E 2,7%, chi phí vốn 17,0% → P/B 0,40; sổ sách/cp cuối 2027E 14.710 đ. Xấu 5,7 (P/B 0,40); tốt 9,7 (P/B 0,65).",
    "nguon": "mô hình"
   }
  ],
@@ -327,9 +327,9 @@
     {
      "ten": "Chi phí vốn (%)",
      "gt": [
-      20.0,
       18.5,
-      17.0
+      17.0,
+      15.5
      ]
     },
     {
@@ -367,7 +367,7 @@
    },
    {
     "bien": "Chi phí vốn ±1 điểm %",
-    "gt": 471
+    "gt": 535
    },
    {
     "bien": "NIM ±0,1 điểm %",
@@ -395,9 +395,9 @@
    },
    {
     "bien": "Chi phí vốn → P/B",
-    "xau": "20,0% → 0,40",
-    "co_so": "18,5% → 0,40",
-    "tot": "17,0% → 0,65",
+    "xau": "18,5% → 0,40",
+    "co_so": "17,0% → 0,40",
+    "tot": "15,5% → 0,65",
     "can_cu": "P/B thấp 10% lịch sử 1,30, trung vị 1,49"
    }
   ],
@@ -830,6 +830,10 @@
     "pe": 1.6
    },
    {
+    "ma": "CTG",
+    "pe": 1.11
+   },
+   {
     "ma": "BID",
     "pe": 1.12
    },
@@ -844,13 +848,9 @@
    {
     "ma": "MBB",
     "pe": 1.15
-   },
-   {
-    "ma": "HDB",
-    "pe": 1.42
    }
   ],
-  "ghi": "ROE 4 quý: VCB 17,5% · BID 18,7% · TCB 15,2% · VPB 17,3% · MBB 21,9% · HDB 23,7%. Chỉ để định vị, không dùng làm giá mục tiêu."
+  "ghi": "ROE 4 quý: VCB 17,5% · CTG 22,6% · BID 18,7% · TCB 15,2% · VPB 17,3% · MBB 21,9%. Chỉ để định vị, không dùng làm giá mục tiêu."
  },
  "ln_theo_phan": {
   "tieu_de": "LN cổ đông theo kịch bản 2027E (tỷ đồng)",

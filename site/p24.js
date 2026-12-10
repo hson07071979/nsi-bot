@@ -48,8 +48,7 @@ if (typeof document !== 'undefined') { if (document.readyState === 'loading') do
 
 function moPhanTich(ma) { _ptMa = ma || null; if (secs.phantich) { secs.phantich.rendered = false; secs.phantich.node.innerHTML = ''; } go('phantich'); }
 
-function pagePhanTich(root) {
-  root.setAttribute('data-pt', '1');
+function ptCss() {
   if (!document.getElementById('ptcss')) {
     const st = document.createElement('style'); st.id = 'ptcss';
     st.textContent = `
@@ -60,6 +59,7 @@ function pagePhanTich(root) {
 .ptband{background:var(--accent);color:#fff;border-radius:10px;padding:8px 14px;font-size:12.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 0}
 .ptgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
 .ptgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ptgrid>*,.ptgrid2>*{min-width:0}
 .ptrec{border-radius:12px;padding:14px 16px;color:#fff}
 .ptrec .t{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
 .ptrec .v{font-size:28px;font-weight:800;letter-spacing:-.01em;margin:2px 0}
@@ -84,10 +84,15 @@ function pagePhanTich(root) {
 .ptnote{font-size:11.5px;color:var(--text-muted);line-height:1.5;margin-top:6px}
 .ptbar{height:8px;border-radius:5px;background:var(--surface-2);position:relative;overflow:hidden}
 .ptbar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:5px}
-@media (max-width:900px){.ptgrid,.ptgrid2,.ptg1{grid-template-columns:1fr!important}.ptld{grid-template-columns:1fr}}
+@media (max-width:900px){.ptgrid,.ptgrid2,.ptg1{grid-template-columns:minmax(0,1fr)!important}.ptld{grid-template-columns:1fr}}
 .ptmob{display:none}@media (max-width:600px){.ptvl{display:none}.ptmob{display:flex;justify-content:space-between;font-size:12.5px;margin:2px 10px 0}}`;
     document.head.appendChild(st);
   }
+}
+
+function pagePhanTich(root) {
+  root.setAttribute('data-pt', '1');
+  ptCss();
   root.innerHTML = `<div class="muted">Đang tải phân tích…</div>`;
   ptLay('phan_tich/index.json').then(idx => {
     _ptIdx = idx;

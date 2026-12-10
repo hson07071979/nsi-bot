@@ -11,7 +11,7 @@
  "gia_tham_chieu": 12500.0,
  "ngay_gia": "2026-12-10",
  "tieu_de": "P/B 0,76 với ROE ~18% — rẻ, nhưng CIR cao và nợ xấu được dự báo xấu đi",
- "tom_tat": "LN cổ đông 2026E ~8.691 tỷ (+17%). Cơ sở 2027: 9.714 tỷ (+12%), P/B 0,95 → 19,3 nghìn đ (+54,4%). ",
+ "tom_tat": "LN cổ đông 2026E ~8.691 tỷ (+17%). Cơ sở 2027: 9.714 tỷ (+12%), P/B 1,10 → 22,3 nghìn đ (+78,4%). ",
  "luan_diem": [
   {
    "so": "0,76",
@@ -28,10 +28,10 @@
    "nguon": "Viettimes · Báo Pháp Luật · The Leader · MBS"
   },
   {
-   "so": "19,3",
+   "so": "22,3",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/B 0,95: +54,4% so với giá",
-   "noi_dung": "ROE 2027E 16,2%, chi phí vốn 17,0% → P/B 0,95; sổ sách/cp cuối 2027E 20.266 đ. Xấu 13,9 (P/B 0,70); tốt 24,7 (P/B 1,20).",
+   "tieu_de": "P/B 1,10: +78,4% so với giá",
+   "noi_dung": "ROE 2027E 16,2%, chi phí vốn 15,5% → P/B 1,10; sổ sách/cp cuối 2027E 20.266 đ. Xấu 16,8 (P/B 0,85); tốt 27,8 (P/B 1,35).",
    "nguon": "mô hình"
   }
  ],
@@ -41,7 +41,7 @@
    "loai": "hai_chieu",
    "tieu_de": "KQKD Q4/2026",
    "noi_dung": "Mô hình cần LN cổ đông Q4 ~2.804 tỷ (cùng kỳ 2.565). Lệch quá 15% thì làm lại mô hình.",
-   "tac_dong": "±0,8 nghìn đ/cp",
+   "tac_dong": "±1,0 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 0,1 điểm % NIM",
    "theo_doi": "LN Q4, NIM, nợ xấu"
   },
@@ -58,11 +58,11 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 12,5 nghìn, P/B 0,76 lần. Giá trị cơ sở cao hơn giá 54%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+   "ky_vong_ngam": "Ở 12,5 nghìn, P/B 0,76 lần. Giá trị cơ sở cao hơn giá 78%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
    "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
    "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
-   "ket_luan": "Kịch bản cơ sở +54,4%; kịch bản xấu +11,2%."
+   "ket_luan": "Kịch bản cơ sở +78,4%; kịch bản xấu +34,4%."
   },
   "bon_dk": [
    {
@@ -99,19 +99,19 @@
  "dinh_gia": {
   "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
   "xau": {
-   "gia": 13900,
+   "gia": 16800,
    "eps": 19794,
-   "pe": 0.7
+   "pe": 0.85
   },
   "co_so": {
-   "gia": 19300,
+   "gia": 22300,
    "eps": 20266,
-   "pe": 0.95
+   "pe": 1.1
   },
   "tot": {
-   "gia": 24700,
+   "gia": 27800,
    "eps": 20581,
-   "pe": 1.2
+   "pe": 1.35
   }
  },
  "du_phong": {
@@ -317,9 +317,9 @@
     {
      "ten": "Chi phí vốn (%)",
      "gt": [
-      18.5,
       17.0,
-      15.5
+      15.5,
+      14.0
      ]
     },
     {
@@ -333,22 +333,22 @@
     {
      "ten": "P/B",
      "gt": [
-      0.7,
-      0.95,
-      1.2
+      0.85,
+      1.1,
+      1.35
      ]
     },
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      13900,
-      19300,
-      24700
+      16800,
+      22300,
+      27800
      ],
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,3 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 7,3 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "do_nhay": [
    {
@@ -357,15 +357,15 @@
    },
    {
     "bien": "Chi phí vốn ±1 điểm %",
-    "gt": 1750
+    "gt": 2347
    },
    {
     "bien": "NIM ±0,1 điểm %",
-    "gt": 845
+    "gt": 976
    },
    {
     "bien": "Dự phòng 2026E ±20%",
-    "gt": 931
+    "gt": 1075
    }
   ],
   "gia_dinh": [
@@ -385,9 +385,9 @@
    },
    {
     "bien": "Chi phí vốn → P/B",
-    "xau": "18,5% → 0,70",
-    "co_so": "17,0% → 0,95",
-    "tot": "15,5% → 1,20",
+    "xau": "17,0% → 0,85",
+    "co_so": "15,5% → 1,10",
+    "tot": "14,0% → 1,35",
     "can_cu": "P/B thấp 10% lịch sử 0,89, trung vị 1,18"
    }
   ],
@@ -820,6 +820,10 @@
     "pe": 1.6
    },
    {
+    "ma": "CTG",
+    "pe": 1.11
+   },
+   {
     "ma": "BID",
     "pe": 1.12
    },
@@ -834,13 +838,9 @@
    {
     "ma": "MBB",
     "pe": 1.15
-   },
-   {
-    "ma": "HDB",
-    "pe": 1.42
    }
   ],
-  "ghi": "ROE 4 quý: VCB 17,5% · BID 18,7% · TCB 15,2% · VPB 17,3% · MBB 21,9% · HDB 23,7%. Chỉ để định vị, không dùng làm giá mục tiêu."
+  "ghi": "ROE 4 quý: VCB 17,5% · CTG 22,6% · BID 18,7% · TCB 15,2% · VPB 17,3% · MBB 21,9%. Chỉ để định vị, không dùng làm giá mục tiêu."
  },
  "ln_theo_phan": {
   "tieu_de": "LN cổ đông theo kịch bản 2027E (tỷ đồng)",
