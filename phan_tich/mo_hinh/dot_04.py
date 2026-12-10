@@ -17,7 +17,7 @@ SPECS = [
       nguon=[('VietnamFinance — Q3', 'https://vietnamfinance.vn/vndirect-loi-nhuan-giam-65-ganh-nang-tram-ty-vi-om-co-phieu-hsg-d152460.html'),
              ('Báo Pháp Luật — Q2', 'https://doanhnhan.baophapluat.vn/loi-nhuan-chung-khoan-vndirect-vnd-tang-139-trong-quy-ii-2026.html')]),
  dict(ma='ACB', ten='Ngân hàng TMCP Á Châu', nganh='Ngân hàng', loai='nh', g=(0.06, 0.12, 0.15), dp=(1.4, 1.1, 0.9),
-      tieu_de='Ngân hàng thận trọng nhất nhóm, Fitch nâng hạng — nhưng ROE 16% chỉ đáng quanh giá sổ sách',
+      tieu_de='Ngân hàng thận trọng nhất nhóm, Fitch nâng hạng — ROE 16% với P/B ~1,2 vẫn còn dư địa',
       ld=[('3,08%', 'NIM Q3', 'Chất lượng tốt, tăng trưởng chậm',
            'LNTT 9 tháng >16.600 tỷ (+3,4%), Q3 ~5.900 tỷ (+9%), đạt 74% kế hoạch. NIM Q3 3,08%, CASA ~22%, CIR 31%. Nợ xấu riêng 1,04% (gồm CIC 1,18%), bao phủ 104% (gồm CIC 91%). '
            'Tín dụng 9 tháng +11,5%. Fitch nâng xếp hạng lên BB. Phản biện cùng trục: nợ xấu CIC tăng >40% trong Q3 và ngân hàng giảm trích lập quý này.', 'VNBA · VnEconomy · 24hmoney')],

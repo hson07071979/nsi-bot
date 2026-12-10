@@ -10,9 +10,16 @@
  "ban": "chinh_thuc",
  "gia_tham_chieu": 21050.0,
  "ngay_gia": "2026-12-10",
- "tieu_de": "Lợi nhuận kỷ lục nhưng ROE 15% — P/B 1,13 đã trả đủ khi chi phí vốn cao",
- "tom_tat": "LNTT quý 3 10.375 tỷ (+26%), 9 tháng 28.915 tỷ (+24%); phí dịch vụ +40%, dự phòng thấp (chi phí tín dụng ~0,5%). Nhưng CASA rơi từ 42,5% xuống 35,5% trong một năm và ROE chỉ 15,2%. Cơ sở: LN 2027 33.272 tỷ (+12,0%), ROE 15,0%, P/B 0,90 → 20,2 nghìn đ (−4,0%).",
+ "tieu_de": "Lợi nhuận kỷ lục, ROE 15% — P/B 1,13 chỉ còn dư địa vừa phải khi CASA giảm",
+ "tom_tat": "LN cổ đông 2026E ~29.716 tỷ (+18%). Cơ sở 2027: 33.272 tỷ (+12%), P/B 1,05 → 23,5 nghìn đ (+11,6%). ",
  "luan_diem": [
+  {
+   "so": "1,13",
+   "nhan": "P/B hiện tại (lần)",
+   "tieu_de": "P/B trên mức thấp 10% lịch sử",
+   "noi_dung": "P/B từ 01/2022 có trung vị 1,21, mức thấp 10% 0,88; nay 1,13. LN cổ đông 4 quý 28.640 tỷ, ROE 15,2%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%.",
+   "nguon": "NSI tính từ BCTC + vốn hóa"
+  },
   {
    "so": "35,5%",
    "nhan": "CASA cuối Q3",
@@ -35,10 +42,10 @@
    "nguon": "NSI tính từ BCTC · Elibook"
   },
   {
-   "so": "20,2",
+   "so": "23,5",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/B 0,90 trên sổ sách cuối 2027: −4,0%",
-   "noi_dung": "ROE 2027E 15,0%, chi phí vốn 16% (thấp hơn CTG, MBB 1 điểm vì chất lượng tài sản tốt hơn) → P/B 0,90. Xấu 15,2 (dự phòng tăng gấp đôi, P/B 0,70); tốt 26,1 (P/B 1,15 như hiện nay).",
+   "tieu_de": "P/B 1,05: +11,6% so với giá",
+   "noi_dung": "ROE 2027E 15,0%, chi phí vốn 14,5% → P/B 1,05; sổ sách/cp cuối 2027E 22.424 đ. Xấu 17,4 (P/B 0,80); tốt 29,5 (P/B 1,30).",
    "nguon": "mô hình"
   }
  ],
@@ -46,79 +53,79 @@
   {
    "thoi_diem": "Cuối 1/2027",
    "loai": "hai_chieu",
-   "tieu_de": "KQKD Q4/2026: NIM và CASA",
-   "noi_dung": "Mô hình cần LN cổ đông Q4 ~7.752 tỷ (cùng kỳ 6.676). CASA và NIM quý 4 cho biết áp lực vốn có giảm.",
-   "tac_dong": "∓0,7 nghìn đ/cp",
+   "tieu_de": "KQKD Q4/2026",
+   "noi_dung": "Mô hình cần LN cổ đông Q4 ~7.752 tỷ (cùng kỳ 6.676). Lệch quá 15% thì làm lại mô hình.",
+   "tac_dong": "±0,8 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 0,1 điểm % NIM",
-   "theo_doi": "CASA, NIM"
+   "theo_doi": "LN Q4, NIM, nợ xấu"
   },
   {
    "thoi_diem": "Quý 4/2026",
    "loai": "hai_chieu",
    "tieu_de": "Cổ tức 50% bằng cổ phiếu",
    "noi_dung": "Số cổ phiếu tăng 50%; giá và sổ sách/cp điều chỉnh theo. Không đổi giá trị — đừng nhầm giá mục tiêu bị hạ.",
+   "theo_doi": "ngày GDKHQ",
    "tac_dong": "—",
-   "tac_dong_ghi": "trung tính",
-   "theo_doi": "ngày GDKHQ"
+   "tac_dong_ghi": ""
   },
   {
    "thoi_diem": "Liên tục",
    "loai": "rui_ro",
-   "muc": 2,
    "tieu_de": "Chi phí tín dụng thấp bất thường",
    "noi_dung": "Chi phí tín dụng ~0,5%, dự phòng 9 tháng chỉ ~2.500 tỷ. Khi lãi suất cao kéo dài, dự phòng khó giữ thấp vậy.",
-   "tac_dong": "−1,6 nghìn đ/cp",
-   "tac_dong_ghi": "nếu dự phòng gấp đôi",
-   "theo_doi": "nợ xấu, dự phòng"
+   "theo_doi": "nợ xấu, dự phòng",
+   "muc": 2,
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
   },
   {
    "thoi_diem": "2027",
    "loai": "catalyst",
    "tieu_de": "Tín dụng hạ tầng và thị trường vốn",
    "noi_dung": "TCB đẩy mạnh giải ngân hạ tầng; TCBS chiếm ~10% thị phần môi giới. Thanh khoản thị trường hồi là phần tăng thêm.",
+   "theo_doi": "tín dụng, KQ TCBS",
    "tac_dong": "—",
-   "tac_dong_ghi": "trong kịch bản tốt",
-   "theo_doi": "tín dụng, KQ TCBS"
+   "tac_dong_ghi": ""
   },
   {
    "thoi_diem": "Liên tục",
    "loai": "rui_ro",
-   "muc": 1,
    "tieu_de": "Khối ngoại hết room",
    "noi_dung": "Room còn ~1,8%; khối ngoại bán ròng ~1.900–2.300 tỷ trong quý 3. Dòng tiền, không đổi giá trị.",
+   "theo_doi": "khối ngoại ròng",
+   "muc": 1,
    "tac_dong": "—",
-   "tac_dong_ghi": "dòng tiền",
-   "theo_doi": "khối ngoại ròng"
+   "tac_dong_ghi": ""
   }
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 21,05 nghìn, P/B 1,13 với ROE ~15%: giá hàm ý chi phí vốn ~14% — thấp hơn mức mô hình dùng.",
+   "ky_vong_ngam": "Ở 21,1 nghìn, P/B 1,13 lần. Giá trị cơ sở cao hơn giá 12%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
    "nguoi_ban": "Khối ngoại bán ròng trong quý 3 khi room gần hết.",
    "tin_xau_ke_tiep": "CASA và NIM quý 4.",
-   "phep_thu": "Nếu CASA tiếp tục giảm mà giá giữ trên đáy 52 tuần → thị trường chấp nhận NIM thấp hơn.",
-   "ket_luan": "Giá đã trả đủ cho kịch bản cơ sở; cần ROE trở lại 17–18% mới có biên an toàn."
+   "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+   "ket_luan": "Kịch bản cơ sở +11,6%; kịch bản xấu −17,3%."
   },
   "bon_dk": [
    {
     "dk": "LN lõi tăng thật, CFO xác nhận",
-    "kq": "dat",
-    "gt": "LN trước dự phòng +16% (Q3)."
+    "kq": "mot_phan",
+    "gt": "Ngân hàng: CFO không dùng làm phép thử."
    },
    {
     "dk": "Tăng trưởng không chậm lại",
-    "kq": "mot_phan",
-    "gt": "2027E cơ sở +12%."
+    "kq": "dat",
+    "gt": "2026E +18%; 2027E cơ sở +12%."
    },
    {
     "dk": "Lý do giảm nằm ngoài doanh nghiệp",
     "kq": "mot_phan",
-    "gt": "Lãi suất chung + CASA giảm riêng."
+    "gt": "Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst."
    },
    {
     "dk": "Giá đã ổn định",
     "kq": "mot_phan",
-    "gt": "Chưa có nền rõ."
+    "gt": "Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã."
    }
   ],
   "bay_dinh": "Dự phòng thấp (chi phí tín dụng ~0,5%) làm lợi nhuận 2026 đẹp. Mô hình cơ sở cho dự phòng 2027 4.500 tỷ (gần gấp đôi 2026E).",
@@ -138,19 +145,19 @@
  "dinh_gia": {
   "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
   "xau": {
-   "gia": 15200,
+   "gia": 17400,
    "eps": 21778,
-   "pe": 0.7
+   "pe": 0.8
   },
   "co_so": {
-   "gia": 20200,
+   "gia": 23500,
    "eps": 22424,
-   "pe": 0.9
+   "pe": 1.05
   },
   "tot": {
-   "gia": 26100,
+   "gia": 29500,
    "eps": 22729,
-   "pe": 1.15
+   "pe": 1.3
   }
  },
  "du_phong": {
@@ -356,9 +363,9 @@
     {
      "ten": "Chi phí vốn (%)",
      "gt": [
-      17.5,
       16.0,
-      14.5
+      14.5,
+      13.0
      ]
     },
     {
@@ -372,22 +379,22 @@
     {
      "ten": "P/B",
      "gt": [
-      0.7,
-      0.9,
-      1.15
+      0.8,
+      1.05,
+      1.3
      ]
     },
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      15200,
-      20200,
-      26100
+      17400,
+      23500,
+      29500
      ],
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 8%) / (chi phí vốn − 8%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,5 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 7,5 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "do_nhay": [
    {
@@ -396,15 +403,15 @@
    },
    {
     "bien": "Chi phí vốn ±1 điểm %",
-    "gt": 2523
+    "gt": 2770
    },
    {
     "bien": "NIM ±0,1 điểm %",
-    "gt": 690
+    "gt": 803
    },
    {
     "bien": "Dự phòng 2026E ±20%",
-    "gt": 323
+    "gt": 376
    }
   ],
   "gia_dinh": [
@@ -413,27 +420,20 @@
     "xau": "+6%",
     "co_so": "+12%",
     "tot": "+16%",
-    "can_cu": "Tín dụng 14–18%, NIM chịu áp lực"
+    "can_cu": "2026E 43.985 tỷ"
    },
    {
-    "bien": "Phí dịch vụ",
-    "xau": "+8%",
-    "co_so": "+15%",
-    "tot": "+20%",
-    "can_cu": "9T/2026 +40%"
-   },
-   {
-    "bien": "Chi phí dự phòng",
+    "bien": "Chi phí dự phòng 2027",
     "xau": "9.000 tỷ",
     "co_so": "4.500 tỷ",
     "tot": "3.500 tỷ",
-    "can_cu": "2025 4.421; 2026E ~3.504"
+    "can_cu": "2025 4.421; 2026E 3.504"
    },
    {
     "bien": "Chi phí vốn → P/B",
-    "xau": "17,5% → 0,70",
-    "co_so": "16% → 0,90",
-    "tot": "14,5% → 1,15",
+    "xau": "16,0% → 0,80",
+    "co_so": "14,5% → 1,05",
+    "tot": "13,0% → 1,30",
     "can_cu": "P/B thấp 10% lịch sử 0,88, trung vị 1,21"
    }
   ],
@@ -858,39 +858,43 @@
    {
     "ten": "Báo Pháp Luật — TCBS kỷ lục",
     "url": "https://doanhnhan.baophapluat.vn/techcombank-tcb-lap-ky-luc-loi-nhuan-theo-quy-giai-ngan-manh-tay-cho-cac-du-an-ha-tang.html"
+   },
+   {
+    "ten": "BCTC hợp nhất (Vietcap IQ, kho facts NSI)",
+    "url": "https://iq.vietcap.com.vn/"
    }
   ]
  },
  "so_nganh": {
   "chi_so": "P/B",
-  "tieu_chi": "P/B tại 10/12/2026 (vốn chủ 30/9) · ROE 4 quý trong ghi chú",
+  "tieu_chi": "P/B tại 10/12/2026 (NSI tính từ BCTC) · cùng ngành, vốn hóa lớn nhất",
   "ma": [
    {
     "ma": "VCB",
     "pe": 1.6
    },
    {
-    "ma": "HDB",
-    "pe": 1.42
+    "ma": "CTG",
+    "pe": 1.11
+   },
+   {
+    "ma": "BID",
+    "pe": 1.12
+   },
+   {
+    "ma": "VPB",
+    "pe": 1.0
    },
    {
     "ma": "MBB",
     "pe": 1.15
    },
    {
-    "ma": "CTG",
-    "pe": 1.11
-   },
-   {
-    "ma": "ACB",
-    "pe": 1.11
-   },
-   {
-    "ma": "VPB",
-    "pe": 1.0
+    "ma": "HDB",
+    "pe": 1.42
    }
   ],
-  "ghi": "ROE: HDB 23,7% · CTG 22,6% · MBB 21,9% · VCB 17,5% · VPB 17,3% · ACB 16,5% · TCB 15,2%. TCB có ROE thấp nhất nhóm nhưng P/B ngang."
+  "ghi": "ROE 4 quý: VCB 17,5% · CTG 22,6% · BID 18,7% · VPB 17,3% · MBB 21,9% · HDB 23,7%. Chỉ để định vị, không dùng làm giá mục tiêu."
  },
  "ln_theo_phan": {
   "tieu_de": "LN cổ đông theo kịch bản 2027E (tỷ đồng)",
