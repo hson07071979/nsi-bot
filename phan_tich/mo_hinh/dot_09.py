@@ -6,14 +6,14 @@ from tu_dong import chay
 
 BDS_LS = ('Liên tục', 'rui_ro', 'Lãi suất cao làm chậm hấp thụ', 'Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.', 'doanh số bán quý', 2)
 SPECS = [
- dict(ma='GVR', ten='Tập đoàn Công nghiệp Cao su Việt Nam', nganh='Cao su, khu công nghiệp', loai='dn', pe=(13, 16, 19), g=(-0.08, 0.03, 0.1), db=(-5, -2.5, 0), kk=(0.5, 0.75, 1.0),
+ dict(ma='GVR', ten='Tập đoàn Công nghiệp Cao su Việt Nam', nganh='Cao su, khu công nghiệp', loai='dn', pe=(13, 16, 19), g=(-0.08, 0.03, 0.1), db=(-5, -2.5, 0), kk=(0.3, 0.5, 0.75),
       tieu_de='Lãi quý 3 kỷ lục >3.300 tỷ nhờ giá cao su cao nhất 13 năm và tiền đền bù đất — cả hai khó lặp lại đều',
       ld=[('+76%', 'LN ròng Q3', 'Giá mủ cao và thu nhập đền bù',
            'Q3 doanh thu ~9.500 tỷ (+2,3%), LN ròng >3.300 tỷ (+76%, kỷ lục). Giá cao su xuất khẩu tháng 9 bình quân 2.323 USD/tấn (+30%), cao nhất gần 13 năm. '
            'Đồng Nai đẩy nhanh thu hồi ~4.300 ha đất cao su làm hạ tầng — tiền đền bù vào lợi nhuận khác. MBS: lợi nhuận tốt nhưng dư địa tăng giá không cao.', '24hmoney · Vietbao · MBS · VDSC')],
       cat=[('Liên tục', 'hai_chieu', 'Giá cao su', 'Nguồn cung thiếu giữ giá cao; Trung Quốc giảm nhập cao su Việt Nam là rủi ro.', 'giá SVR10', 2),
            ('2027', 'catalyst', 'Chuyển đất cao su sang KCN', 'Hiệp Thạnh, Nam Tân Uyên 3, Rạch Bắp... cho thuê đất KCN.', 'diện tích cho thuê')],
-      bay='Giá cao su đỉnh 13 năm và đền bù đất là phần không đều. Mô hình hạ biên 2,5 điểm và lấy 75% thu nhập khác 2026.', sai=['Giá cao su xuất khẩu dưới 1.900 USD/tấn.'],
+      bay='Giá cao su đỉnh 13 năm và đền bù đất là phần không đều. Mô hình hạ biên 2,5 điểm và lấy 50% thu nhập khác 2026.', sai=['Giá cao su xuất khẩu dưới 1.900 USD/tấn.'],
       nguon=[('24hmoney — cỗ máy in tiền ngành cao su', 'https://24hmoney.vn/news/lo-dien-co-may-in-tien-cua-nganh-cao-su-c1a2857928.html'),
              ('Vietbao — giá cao su 13 năm', 'https://vietbao.vn/9-thang-boi-thu-cua-doanh-nghiep-trong-cao-su-614229.html')]),
  dict(ma='HVN', ten='Tổng Công ty Hàng không Việt Nam (Vietnam Airlines)', nganh='Hàng không', loai='dn', pe=(8, 10, 12), g=(0.04, 0.1, 0.15), db=(-1, 1.5, 3),

@@ -11,7 +11,7 @@
  "gia_tham_chieu": 10500.0,
  "ngay_gia": "2026-12-10",
  "tieu_de": "Lợi nhuận dồn theo đợt bàn giao, ROE ~6% — định giá quanh 0,75 lần sổ sách",
- "tom_tat": "LN cổ đông 2026E ~238 tỷ (−63%). Cơ sở 2027: 260 tỷ (+9%), P/B 0,75 → 11,0 nghìn đ (+4,8%). ",
+ "tom_tat": "LN cổ đông 2026E ~225 tỷ (−65%). Cơ sở 2027: 245 tỷ (+9%), P/B 0,75 → 10,9 nghìn đ (+3,8%). ",
  "luan_diem": [
   {
    "so": "0,80",
@@ -28,10 +28,10 @@
    "noi_dung": "Q3/2026 doanh thu 116 tỷ (+14%), LN cổ đông 63 tỷ (−88%). 9 tháng LN cổ đông 163 tỷ (−73%)."
   },
   {
-   "so": "11,0",
+   "so": "10,9",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/B 0,75: +4,8% so với giá",
-   "noi_dung": "Sổ sách/cp cuối 2027E 14.608 đ × P/B 0,75. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 7,8 (P/B 0,55); tốt 14,2 (P/B 0,95).",
+   "tieu_de": "P/B 0,75: +3,8% so với giá",
+   "noi_dung": "Sổ sách/cp cuối 2027E 14.483 đ × P/B 0,75. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 7,8 (P/B 0,55); tốt 14,1 (P/B 0,95).",
    "nguon": "mô hình"
   }
  ],
@@ -40,8 +40,8 @@
    "thoi_diem": "Cuối 1/2027",
    "loai": "hai_chieu",
    "tieu_de": "KQKD Q4/2026",
-   "noi_dung": "Mô hình cần LN cổ đông Q4 ~75 tỷ (cùng kỳ 30). Lệch quá 15% thì làm lại mô hình.",
-   "tac_dong": "±0,6 nghìn đ/cp",
+   "noi_dung": "Mô hình cần LN cổ đông Q4 ~62 tỷ (cùng kỳ 30). Lệch quá 15% thì làm lại mô hình.",
+   "tac_dong": "±0,5 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 5% doanh thu 2027",
    "theo_doi": "LN Q4, biên gộp"
   },
@@ -58,11 +58,11 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 10,5 nghìn, P/B 0,80 lần. Giá đang thấp hơn giá trị cơ sở 5%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình chừng đó.",
+   "ky_vong_ngam": "Ở 10,5 nghìn, P/B 0,80 lần. Giá trị cơ sở cao hơn giá 4%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
    "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
    "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
-   "ket_luan": "Kịch bản cơ sở +4,8%; kịch bản xấu −25,7%."
+   "ket_luan": "Kịch bản cơ sở +3,8%; kịch bản xấu −25,7%."
   },
   "bon_dk": [
    {
@@ -73,7 +73,7 @@
    {
     "dk": "Tăng trưởng không chậm lại",
     "kq": "mot_phan",
-    "gt": "2026E −63%; 2027E cơ sở +9%."
+    "gt": "2026E −65%; 2027E cơ sở +9%."
    },
    {
     "dk": "Lý do giảm nằm ngoài doanh nghiệp",
@@ -100,17 +100,17 @@
   "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
   "xau": {
    "gia": 7800,
-   "eps": 14199,
+   "eps": 14109,
    "pe": 0.55
   },
   "co_so": {
-   "gia": 11000,
-   "eps": 14608,
+   "gia": 10900,
+   "eps": 14483,
    "pe": 0.75
   },
   "tot": {
-   "gia": 14200,
-   "eps": 14982,
+   "gia": 14100,
+   "eps": 14821,
    "pe": 0.95
   }
  },
@@ -125,8 +125,8 @@
     "ten": "Doanh thu (tỷ)",
     "gt": [
      456,
-     745,
-     894
+     660,
+     792
     ]
    },
    {
@@ -142,8 +142,8 @@
     "ten": "LN cổ đông (tỷ)",
     "gt": [
      640,
-     238,
-     260
+     225,
+     245
     ],
     "dam": true
    },
@@ -151,8 +151,8 @@
     "ten": "Tăng trưởng",
     "gt": [
      null,
-     -62.8,
-     9.4
+     -64.8,
+     8.8
     ],
     "dv": "pct"
    },
@@ -160,16 +160,16 @@
     "ten": "EPS (đ)",
     "gt": [
      2786,
-     1036,
-     1133
+     980,
+     1066
     ]
    },
    {
     "ten": "Sổ sách/cp cuối kỳ (đ)",
     "gt": [
      null,
-     13474,
-     14608
+     13418,
+     14483
     ]
    },
    {
@@ -201,8 +201,8 @@
        "ten": "Doanh thu (tỷ)",
        "gt": [
         456,
-        745,
-        894
+        660,
+        792
        ],
        "tang": true
       },
@@ -210,8 +210,8 @@
        "ten": "Lãi gộp (tỷ)",
        "gt": [
         96,
-        277,
-        333
+        246,
+        295
        ],
        "tang": true
       },
@@ -227,8 +227,8 @@
        "ten": "Bán hàng + quản lý (tỷ)",
        "gt": [
         104,
-        133,
-        160
+        118,
+        141
        ]
       },
       {
@@ -243,8 +243,8 @@
        "ten": "LNTT (tỷ)",
        "gt": [
         814,
-        302,
-        331
+        285,
+        311
        ],
        "tang": true
       },
@@ -252,8 +252,8 @@
        "ten": "LN cổ đông (tỷ)",
        "gt": [
         640,
-        238,
-        260
+        225,
+        245
        ],
        "tang": true,
        "dam": true
@@ -261,7 +261,7 @@
      ]
     }
    ],
-   "ghi": "Q4/2026E: DT 286 tỷ, biên gộp 37,3% → LN cổ đông 75 tỷ."
+   "ghi": "Q4/2026E: DT 201 tỷ, biên gộp 37,3% → LN cổ đông 62 tỷ."
   },
   "dinh_gia_phan": {
    "cot": [
@@ -273,17 +273,17 @@
     {
      "ten": "LN cổ đông 2027E (tỷ)",
      "gt": [
-      166,
-      260,
-      346
+      159,
+      245,
+      322
      ]
     },
     {
      "ten": "Sổ sách/cp cuối 2027E (đ)",
      "gt": [
-      14199,
-      14608,
-      14982
+      14109,
+      14483,
+      14821
      ]
     },
     {
@@ -298,8 +298,8 @@
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
       7800,
-      11000,
-      14200
+      10900,
+      14100
      ],
      "dam": true
     }
@@ -309,19 +309,19 @@
   "do_nhay": [
    {
     "bien": "P/B ±0,1 lần",
-    "gt": 1461
+    "gt": 1448
    },
    {
     "bien": "Biên gộp 2027 ±1 điểm %",
-    "gt": 297
+    "gt": 278
    },
    {
     "bien": "Doanh thu 2027 ±5%",
-    "gt": 554
+    "gt": 517
    },
    {
     "bien": "Chi phí bán hàng + QL ±5%",
-    "gt": 266
+    "gt": 248
    }
   ],
   "gia_dinh": [
@@ -330,7 +330,7 @@
     "xau": "−30%",
     "co_so": "+20%",
     "tot": "+60%",
-    "can_cu": "2026E 745 tỷ"
+    "can_cu": "2026E 660 tỷ"
    },
    {
     "bien": "Biên gộp 2027",
@@ -357,16 +357,16 @@
   "cau_noi": {
    "dau": [
     "2026E",
-    238
+    225
    ],
    "cuoi": [
     "2027E",
-    260
+    245
    ],
    "buoc": [
     [
      "Doanh thu (giữ biên 2026E)",
-     44
+     39
     ],
     [
      "Biên gộp",
@@ -374,11 +374,11 @@
     ],
     [
      "Bán hàng, quản lý",
-     -21
+     -19
     ],
     [
      "Tài chính, liên kết, khác",
-     -1
+     0
     ]
    ]
   },
@@ -395,17 +395,17 @@
    {
     "ky": "Q4/2026",
     "cung_ky": 30,
-    "xau": 64,
-    "co_so": 75,
-    "tot": 86,
+    "xau": 53,
+    "co_so": 62,
+    "tot": 71,
     "thuc_te": null
    },
    {
     "ky": "Cả năm 2026",
     "cung_ky": 640,
-    "xau": 227,
-    "co_so": 238,
-    "tot": 249,
+    "xau": 216,
+    "co_so": 225,
+    "tot": 234,
     "thuc_te": null
    }
   ],
@@ -760,10 +760,10 @@
   "gt": [
    [
     640,
-    238,
-    166,
-    260,
-    346
+    225,
+    159,
+    245,
+    322
    ]
   ],
   "ghi": "Ba cột cuối là ba kịch bản năm 2027."

@@ -88,7 +88,8 @@ def chay(ghi=True):
             cs = round(r['dinh_gia']['co_so']['gia'] * hs, -2)
             tn = cs / gia - 1 if gia > 0 else None
             x.update(co_bao_cao=True, co_so=cs, xau=round(r['dinh_gia']['xau']['gia'] * hs, -2), tot=round(r['dinh_gia']['tot']['gia'] * hs, -2), he_so_cp=hs,
-                     tiem_nang=round(tn, 4) if tn is not None else None, nhan=nhan(tn), tieu_de=r.get('tieu_de'),
+                     tiem_nang=round(tn, 4) if tn is not None else None, nhan='KHONG_DG' if r['dinh_gia'].get('khong_dinh_gia') else nhan(tn),
+                     khong_dg=bool(r['dinh_gia'].get('khong_dinh_gia')), tieu_de=r.get('tieu_de'),
                      cap_nhat=r.get('cap_nhat'), ban=r.get('ban'))
         else:
             x.update(co_bao_cao=False, nhan=None)

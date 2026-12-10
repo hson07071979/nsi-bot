@@ -9,12 +9,13 @@ let _ptMa = null, _ptIdx = null;
 const _ptCache = {};
 const PT_NHAN = {
   TICH_CUC: ['TÍCH CỰC', 'var(--good)'], QUAN_SAT: ['QUAN SÁT', 'var(--warn)'], TIEU_CUC: ['TIÊU CỰC', 'var(--critical)'],
+  KHONG_DG: ['KHÔNG ĐỊNH GIÁ', 'var(--text-muted)'],
 };
 const ptF0 = x => x == null || !isFinite(x) ? '—' : Math.round(x).toLocaleString('vi-VN');
 const ptF1 = (x, n = 1) => x == null || !isFinite(x) ? '—' : (+x).toLocaleString('vi-VN', {minimumFractionDigits: n, maximumFractionDigits: n});
 const ptPc = (x, n = 1) => x == null || !isFinite(x) ? '—' : (x >= 0 ? '+' : '−') + ptF1(Math.abs(x) * 100, n) + '%';
 const ptNg = x => ptF1(x / 1000, 1);                    // đồng -> nghìn đồng
-const ptNhan = tn => tn == null ? null : (tn >= 0.15 ? 'TICH_CUC' : (tn < -0.05 ? 'TIEU_CUC' : 'QUAN_SAT'));
+const ptNhan = (tn, kdg) => kdg ? 'KHONG_DG' : tn == null ? null : (tn >= 0.15 ? 'TICH_CUC' : (tn < -0.05 ? 'TIEU_CUC' : 'QUAN_SAT'));
 function ptPill(n, big) {
   if (!n) return `<span class="ptpill" style="background:var(--surface-2);color:var(--text-muted)">chưa có luận điểm</span>`;
   const [t, c] = PT_NHAN[n];
@@ -119,12 +120,12 @@ function ptDanhSach(root, idx) {
   const ve = () => {
     const q = root.querySelector('#ptq').value.trim().toUpperCase(), ng = root.querySelector('#ptng').value;
     const rows = idx.ds.filter(x => (!q || x.ma.includes(q)) && (!ng || x.nganh === ng) &&
-      (loc === 'all' || (loc === 'co' ? x.co_bao_cao : (x.co_bao_cao && ptNhan(x.tiem_nang) === loc))));
+      (loc === 'all' || (loc === 'co' ? x.co_bao_cao : (x.co_bao_cao && ptNhan(x.tiem_nang, x.khong_dg) === loc))));
     root.querySelector('#ptbody').innerHTML = rows.map(x => `<tr class="ptrow" data-ma="${escA(x.ma)}">
       <td class="muted">${x.hang}</td><td style="text-align:left"><b>${esc(x.ma)}</b></td><td style="text-align:left" class="muted">${esc(x.nganh || '')}</td>
       <td>${ptNg(x.gia)}</td><td class="${(x.thay_doi || 0) >= 0 ? 'pos' : 'neg'}">${ptPc(x.thay_doi, 1)}</td><td>${ptF1(x.gtgd20_ty, 0)}</td><td>${ptF0(x.von_hoa_ty)}</td>
-      <td style="text-align:center">${ptPill(x.co_bao_cao ? ptNhan(x.tiem_nang) : null)}</td>
-      <td class="${x.tiem_nang == null ? '' : (x.tiem_nang >= 0 ? 'pos' : 'neg')}">${x.co_bao_cao ? ptPc(x.tiem_nang) : ''}</td>
+      <td style="text-align:center">${ptPill(x.co_bao_cao ? ptNhan(x.tiem_nang, x.khong_dg) : null)}</td>
+      <td class="${x.tiem_nang == null ? '' : (x.tiem_nang >= 0 ? 'pos' : 'neg')}">${x.co_bao_cao && !x.khong_dg ? ptPc(x.tiem_nang) : ''}</td>
       <td style="text-align:left;max-width:420px;white-space:normal;font-size:12.5px">${esc(x.tieu_de || '')}</td></tr>`).join('') ||
       `<tr><td colspan="10" class="muted" style="text-align:center;padding:18px">Không có mã nào khớp bộ lọc.</td></tr>`;
     root.querySelectorAll('.ptrow').forEach(tr => tr.onclick = () => moPhanTich(tr.dataset.ma));
@@ -190,7 +191,7 @@ async function ptChiTiet(root, ma) {
     if (r.dinh_gia.ctck) { r.dinh_gia.ctck.thap = Math.round(r.dinh_gia.ctck.thap * hs / 100) * 100; r.dinh_gia.ctck.cao = Math.round(r.dinh_gia.ctck.cao * hs / 100) * 100; }
     r.thong_tin.cp_luu_hanh_trieu = r.thong_tin.cp_luu_hanh_trieu / hs;
   }
-  const gia = m.gia || r.gia_tham_chieu, dg = r.dinh_gia, cs = dg.co_so.gia, tn = cs / gia - 1, nh = ptNhan(tn);
+  const gia = m.gia || r.gia_tham_chieu, dg = r.dinh_gia, cs = dg.co_so.gia, tn = cs / gia - 1, nh = ptNhan(tn, dg.khong_dinh_gia);
   const ngayG = (m.gia ? _ptIdx.ngay : r.ngay_gia).split('-').reverse().join('/');
   const capNhat = r.cap_nhat.split('-').reverse().join('/');
   const T = r.thong_tin || {}, cp = T.cp_luu_hanh_trieu;
@@ -232,7 +233,7 @@ async function ptChiTiet(root, ma) {
   <p style="margin:0 0 8px"><a href="#" id="ptback">← Rổ 150 mã</a></p>
   <div class="pthead"><div><span class="sym">${esc(r.ma)}</span> <span class="muted">${esc(r.ten)}</span>${ban}
       <div class="muted" style="font-size:12px">PHÂN TÍCH CHUYÊN SÂU · cập nhật ${capNhat} · ${esc(r.ky_so_lieu)} · làm lại: ${esc(r.lam_lai)}${r._hs ? ` · giá trị đã chia theo số cổ phiếu mới (×${ptF1(r._hs, 3)}) — các bảng trang 2 vẫn theo số cổ phiếu lúc viết` : ''}</div></div>
-    <div style="text-align:right">Giá ${ptNg(gia)} · Giá trị cơ sở ${ptNg(cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b> ${ptPill(nh)}</div></div>
+    <div style="text-align:right">Giá ${ptNg(gia)}${dg.khong_dinh_gia ? '' : ` · Giá trị cơ sở ${ptNg(cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b>`} ${ptPill(nh)}</div></div>
 
   <div class="ptband"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 1/2 · Tổng quan</span></div>
   <div class="ptgrid">
@@ -240,9 +241,9 @@ async function ptChiTiet(root, ma) {
       <div style="display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px" class="ptg1">
         <div class="ptrec" style="background:${nh ? PT_NHAN[nh][1] : 'var(--surface-2)'}">
           <div class="t">Khuyến nghị</div><div class="v">${nh ? PT_NHAN[nh][0] : '—'}</div>
-          <div style="font-size:13px">${ptPc(tn)} so với giá trị cơ sở</div>
+          <div style="font-size:13px">${dg.khong_dinh_gia ? esc(dg.khong_dinh_gia) : ptPc(tn) + ' so với giá trị cơ sở'}</div>
           <div style="font-size:11.5px;opacity:.9;margin-top:6px">Tích cực khi tiềm năng từ +15%, tiêu cực khi dưới −5% · tính theo giá ${ngayG}</div></div>
-        <div><div class="pth">Định giá 12 tháng</div><div class="muted" style="font-size:12px">${esc(dg.phuong_phap)} · cách tính ở trang 2</div>${thanh}</div>
+        <div><div class="pth">Định giá 12 tháng</div>${dg.khong_dinh_gia ? `<p style="font-size:13.5px">${esc(dg.khong_dinh_gia)}</p>` : `<div class="muted" style="font-size:12px">${esc(dg.phuong_phap)} · cách tính ở trang 2</div>${thanh}`}</div>
       </div>
       <div class="muted" style="font-size:12px;margin-top:16px;text-transform:uppercase;letter-spacing:.06em">${esc(r.ma)} · ${esc(r.ten)} · ${esc(r.nganh)}</div>
       <h2 style="margin:4px 0 6px;font-size:21px;line-height:1.3">${esc(r.tieu_de)}</h2>

@@ -27,7 +27,7 @@ SPECS = [
       tieu_de='ROE ~19% với P/B dưới 1 — rẻ nếu chất lượng tài sản giữ được', cat=[], sai=['Nợ xấu vượt 3%.'], nguon=[]),
  dict(ma='ORS', ten='Công ty Cổ phần Chứng khoán Tiên Phong', nganh='Chứng khoán', loai='dn', dg='pb', pb=(0.75, 0.95, 1.15), chia=0.0, g=(-0.2, 0.05, 0.2), db=(-5, 0, 3),
       tieu_de='Lợi nhuận phụ thuộc tự doanh trái phiếu, ROE ~6% — P/B 1,1 chưa rẻ', cat=[CK_TT], sai=['LN quý âm.'], nguon=[]),
- dict(ma='BVH', ten='Tập đoàn Bảo Việt', nganh='Bảo hiểm', loai='dn', pe=(11, 14, 17), g=(0.03, 0.08, 0.12), db=(0, 0, 0), kk=(0.9, 1.0, 1.05), q4=dict(bien=1.0), bien27=1.0,
+ dict(ma='BVH', ten='Tập đoàn Bảo Việt', nganh='Bảo hiểm', loai='dn', pe=(11, 14, 17), g=(0.03, 0.08, 0.12), db=(0, 0, 0), kk=(0.9, 1.0, 1.05), q4=dict(bien=1.0), bien27=1.0, bo_dong=['Biên gộp', 'Lãi gộp'],
       doi_chu=[('mỗi 5% doanh thu 2027', 'mỗi 5% lãi hoạt động 2027'), ('Doanh thu', 'Lãi HĐ trước CPBH, QL'), ('Biên gộp 2027', 'Tỷ lệ lãi HĐ (mặc định 100%)')],
       tieu_de='Lãi 9 tháng +24% nhờ bảo hiểm và lãi tiền gửi trên 9% — lợi nhuận đi theo lãi suất',
       ld=[('2.698', 'tỷ LNST hợp nhất 9 tháng (+24%)', 'Hai mảng bảo hiểm cùng tăng, đầu tư là bệ đỡ',

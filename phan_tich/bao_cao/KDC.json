@@ -67,7 +67,7 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 50,0 nghìn, P/E 19,1 lần. Giá đang cao hơn giá trị cơ sở 102%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+   "ky_vong_ngam": "Ở 50,0 nghìn, P/E 19,1 lần. Giá trị cơ sở thấp hơn giá 51%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
    "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
    "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
@@ -97,7 +97,8 @@
   ],
   "bay_dinh": "Lợi nhuận 2026 có khoản thoái vốn — mô hình vẫn giữ phần thu nhập khác bình quân, có thể còn lạc quan.",
   "sai_khi": [
-   "LN từ HĐKD quý âm."
+   "LN từ HĐKD quý âm.",
+   "Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~122 tỷ/quý) thì nhãn tiêu cực sai."
   ]
  },
  "thong_tin": {
@@ -134,8 +135,8 @@
     "ten": "Doanh thu (tỷ)",
     "gt": [
      9054,
-     9509,
-     10080
+     9499,
+     10068
     ]
    },
    {
@@ -201,8 +202,8 @@
        "ten": "Doanh thu (tỷ)",
        "gt": [
         9054,
-        9509,
-        10080
+        9499,
+        10068
        ],
        "tang": true
       },
@@ -210,8 +211,8 @@
        "ten": "Lãi gộp (tỷ)",
        "gt": [
         1675,
-        1919,
-        2034
+        1917,
+        2032
        ],
        "tang": true
       },
@@ -227,8 +228,8 @@
        "ten": "Bán hàng + quản lý (tỷ)",
        "gt": [
         1724,
-        1919,
-        2034
+        1917,
+        2032
        ]
       },
       {
@@ -261,7 +262,7 @@
      ]
     }
    ],
-   "ghi": "Q4/2026E: DT 2.592 tỷ, biên gộp 20,2% → LN cổ đông 95 tỷ."
+   "ghi": "Q4/2026E: DT 2.582 tỷ, biên gộp 20,2% → LN cổ đông 95 tỷ."
   },
   "dinh_gia_phan": {
    "cot": [
@@ -275,7 +276,7 @@
      "gt": [
       239,
       379,
-      489
+      488
      ]
     },
     {
@@ -313,15 +314,15 @@
    },
    {
     "bien": "Biên gộp 2027 ±1 điểm %",
-    "gt": 4446
+    "gt": 4441
    },
    {
     "bien": "Doanh thu 2027 ±5%",
-    "gt": 4486
+    "gt": 4481
    },
    {
     "bien": "Chi phí bán hàng + QL ±5%",
-    "gt": 4486
+    "gt": 4481
    }
   ],
   "gia_dinh": [
@@ -330,7 +331,7 @@
     "xau": "+0%",
     "co_so": "+6%",
     "tot": "+12%",
-    "can_cu": "2026E 9.509 tỷ"
+    "can_cu": "2026E 9.499 tỷ"
    },
    {
     "bien": "Biên gộp 2027",
@@ -711,7 +712,7 @@
     379,
     239,
     379,
-    489
+    488
    ]
   ],
   "ghi": "Ba cột cuối là ba kịch bản năm 2027."

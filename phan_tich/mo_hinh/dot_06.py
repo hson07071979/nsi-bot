@@ -12,7 +12,7 @@ SPECS = [
       cat=[('Liên tục', 'hai_chieu', 'Giá đường thế giới và đường nhập lậu', 'Biên gộp ngành đường phụ thuộc giá đường quốc tế và hàng lậu qua biên giới.', 'giá đường ICE')],
       sai=['LN cổ đông quý dưới 120 tỷ.'], nguon=[]),
  dict(ma='PVT', ten='Tổng Công ty Cổ phần Vận tải Dầu khí (PVTrans)', nganh='Vận tải dầu khí', loai='dn', pe=(6, 7.5, 9), g=(-0.15, -0.03, 0.08), db=(-3, -1.5, 0),
-      tieu_de='Lãi kỷ lục nhờ cước tàu dầu quanh eo Hormuz — năm 2027 khó giữ mức cước này',
+      tieu_de='Lãi kỷ lục nhờ cước tàu dầu quanh eo Hormuz — dù hạ cước 2027, P/E ~6 vẫn còn dư địa',
       ld=[('678', 'tỷ LNST Q2/2026 — cao nhất từ khi niêm yết', 'Cước tăng vì địa chính trị',
            'Q2 doanh thu 5.714 tỷ (+32%), biên gộp 17% (cùng kỳ 14%), LNST 678 tỷ (+88%); 6 tháng LNST 1.066 tỷ, đạt 89% kế hoạch 1.200 tỷ. '
            'Đóng góp có phần từ cước tăng và bồi thường liên quan tàu tại eo Hormuz. Q3 LN cổ đông 375 tỷ — đã hạ nhiệt so với Q2.', 'Stockbiz · Người Quan Sát · Tinnhanhchungkhoan')],

@@ -25,7 +25,7 @@ SPECS = [
       sai=['Nợ xấu (gồm CIC) vượt 1,5%.', 'NIM quý dưới 2,9%.'],
       nguon=[('VNBA — 9 tháng, Fitch', 'https://vnba.org.vn/vi/acb-dat-hon-16-600-ty-dong-loi-nhuan-truoc-thue-sau-9-thang--fitch-ratings-nang-xep-hang-len-bb-24042.htm'),
              ('VnEconomy — 74% kế hoạch', 'https://vneconomy.vn/9-thang-acb-lai-bao-16600-ty-bang-74-ke-hoach-nam.htm')]),
- dict(ma='POW', ten='Tổng Công ty Điện lực Dầu khí Việt Nam (PV Power)', nganh='Điện', loai='dn', g=(-0.1, 0.05, 0.15), db=(-5, -3, -1), kk=(0.4, 0.5, 0.7), pe=(7, 9, 11),
+ dict(ma='POW', ten='Tổng Công ty Điện lực Dầu khí Việt Nam (PV Power)', nganh='Điện', loai='dn', g=(-0.1, 0.05, 0.15), db=(-5, -3, -1), kk=(0.4, 0.5, 0.7), pe=(6, 8, 10),
       tieu_de='Nhơn Trạch 3&4 đổi quy mô lợi nhuận — nhưng 2026 có khoản hồi tố, biên quý 3 đã giảm',
       ld=[('614%', 'kế hoạch LNST 2026 đã đạt', 'Nhà máy mới chạy tốt, cộng khoản một lần',
            'LNST 9 tháng ~6.900 tỷ (×3), vượt 6 lần kế hoạch; LNTT Q3 2.414 tỷ. Nhơn Trạch 3&4 phát 3,9 tỷ kWh (×7,9), doanh thu Q3 ~4.456 tỷ; Qc tối thiểu 65% (~6 tỷ kWh/năm) theo Nghị định 100. '
@@ -66,7 +66,7 @@ SPECS = [
       tieu_de='ROE ~9% với P/B 1,2 — giá trị nằm ở mảng khách hàng tổ chức khi dòng vốn ngoại quay lại', cat=[CK_TT], sai=['ROE 4 quý dưới 8%.'], nguon=[]),
  dict(ma='SSB', ten='Ngân hàng TMCP Đông Nam Á (SeABank)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.10, 0.15), dp=(1.4, 1.1, 0.9),
       tieu_de='ROE ~8% thấp hơn nhiều chi phí vốn — P/B 1,2 khó giữ', cat=[], sai=['ROE dưới 8%.'], nguon=[]),
- dict(ma='VJC', ten='Công ty Cổ phần Hàng không Vietjet', nganh='Hàng không', loai='dn', g=(0.0, 0.07, 0.12), db=(-1, 1.5, 3), pe=(10, 14, 18),
+ dict(ma='VJC', ten='Công ty Cổ phần Hàng không Vietjet', nganh='Hàng không', loai='dn', g=(0.0, 0.07, 0.12), db=(-1, 1.5, 3), pe=(10, 14, 18), q4=dict(dt=25000, bien=0.085),
       tieu_de='Doanh thu +41% nhưng nhiên liệu ăn hết biên — lợi nhuận 2027 phụ thuộc giá dầu hạ',
       ld=[('+41%', 'doanh thu 9 tháng', 'Bay nhiều hơn, lãi mỏng hơn',
            'Doanh thu 9 tháng 74.385 tỷ (+41%), Q3 22.849 tỷ (+35%), LNST Q3 348 tỷ; 9 tháng 1.720 tỷ. 223 đường bay (176 quốc tế). Nợ ròng/vốn chủ 2,4 lần. '

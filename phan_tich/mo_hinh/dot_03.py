@@ -53,12 +53,13 @@ SPECS = [
            'Viettimes · 24hmoney · Vietcap')],
       cat=[('Quý 4/2026', 'hai_chieu', 'IPO Chứng khoán HD (HDS)', 'HDS lãi trước thuế 9 tháng 2.241 tỷ; chuẩn bị IPO trong quý 4. Có thể ghi thêm lãi đánh giá lại.', 'hồ sơ UBCK'),
            ('Liên tục', 'rui_ro', 'Cho vay bên liên quan', 'Ngân hàng cho nhóm công ty chịu ảnh hưởng đáng kể bởi thành viên HĐQT, BKS, BTGĐ vay 10.183 tỷ.', 'thuyết minh BCTC', 2)],
+      k5=dict(nguoi_ban='Nhà đầu tư lo bộ đệm dự phòng mỏng (bao phủ 46%) — bán trước khi phải trích bù.', tin_xau_ke_tiep='Nợ xấu và bao phủ trong BCTC Q4/2026; mức trích lập bù.'),
       sai=['Nợ xấu vượt 4%.', 'Bao phủ nợ xấu dưới 40%.'],
       nguon=[('Viettimes — nợ xấu, bao phủ 46%', 'https://viettimes.vn/lai-quy-iii-cua-hdbank-tang-cham-post207772.html'),
              ('24hmoney — HDS, nợ xấu hình thành', 'https://24hmoney.vn/posts/-c55a2860813.html'),
              ('24hmoney — Vietcap: quý 4 cần 11.700 tỷ', 'https://24hmoney.vn/news/hdbank-tham-vong-kiem-11-700-ty-dong-chi-trong-quy-4-c1a2859228.html')]),
  dict(ma='SHB', ten='Ngân hàng TMCP Sài Gòn – Hà Nội', nganh='Ngân hàng', loai='nh',
-      g=(0.02, 0.10, 0.15), dp=(1.3, 1.0, 0.8), coe=(0.19, 0.175, 0.16), q4=dict(nii=4500, phi=900, toi=7200, cp=2000, dp=1800),
+      g=(0.02, 0.10, 0.15), dp=(1.3, 1.0, 0.8), coe=(0.20, 0.185, 0.17), q4=dict(nii=4500, phi=900, toi=7200, cp=2000, dp=1800),
       tieu_de='P/B 0,69 thấp nhất nhóm — lãi bán SHBFinance quý 4 là một lần, câu hỏi là thu nhập lãi',
       ld=[('−54%', 'thu nhập lãi Q1/2026', 'Rẻ vì thu nhập lãi từng giảm mạnh và nợ cũ',
            'LNTT ước 9 tháng 14.300 tỷ (+17%). Quý 1/2026 thu nhập lãi thuần −54% so cùng kỳ, LNTT vẫn tăng nhờ dự phòng giảm. Quý 2 trích 3.825 tỷ, đưa 4.164 tỷ ra xử lý. '
@@ -84,7 +85,7 @@ SPECS = [
              ('Vietbao — hệ sinh thái', 'https://vietbao.vn/vpbank-va-he-sinh-thai-tao-don-bay-tang-truong-dai-han-614450.html')]),
  dict(ma='MSB', ten='Ngân hàng TMCP Hàng Hải Việt Nam', nganh='Ngân hàng', loai='nh',
       g=(0.08, 0.15, 0.20), dp=(1.6, 1.15, 0.9), coe=(0.19, 0.175, 0.16),
-      tieu_de='Lên đỉnh lịch sử +56% năm 2026 — ROE ~14% chưa đủ cho P/B 1,57',
+      tieu_de='Lên đỉnh lịch sử +56% năm 2026 — ROE ~14% chưa đủ cho P/B ~1,3 (đã tính tiền chào bán 936 triệu cổ phiếu)',
       ld=[('+27%', 'LNTT Q3', 'NIM hồi, nợ xấu hình thành nhanh',
            'LNTT Q3 2.017 tỷ (+27%), thu nhập lãi 9 tháng +21,7%, NIM 9 tháng 3,2%. Nợ xấu hình thành ròng Q3 926 tỷ (+55% so quý trước), bộ đệm mỏng đi. '
            'Đang tăng vốn lên tối đa 46.800 tỷ qua chào bán cho cổ đông hiện hữu — pha loãng. Cổ phiếu lập đỉnh lịch sử 16.050 đ ngày 29/10 (+56% từ đầu năm).',

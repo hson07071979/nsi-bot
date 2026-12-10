@@ -57,7 +57,7 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=Non
         x = dict(kb[k]); x['lg'] = x['dt'] * x['bien']; x['lntt'] = x['lg'] - x['bh'] - x['ql'] + x['khac']; x['lnm'] = x['lntt'] * tl_ln
         K[k] = x
     EPS = {k: K[k]['lnm'] / cp * 1000 for k in KS}
-    v26 = (S['vcsh'][-1] if S.get('vcsh') else 0) + q['lnm']
+    v26 = (S['vcsh'][-1] if S.get('vcsh') else 0) + S.get('von_them', 0) + q['lnm']
     for k in KS:
         K[k]['bvps'] = (v26 + K[k]['lnm'] * (1 - chia)) / cp * 1000
         K[k]['roe'] = K[k]['lnm'] / ((v26 + v26 + K[k]['lnm'] * (1 - chia)) / 2) if v26 > 0 else None
@@ -83,7 +83,7 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=Non
 
 
 # ---------------------------------------------------------------- ngân hàng
-def nh(ma, q4, kb, coe, tl_ln, g=0.08, co_tuc_tien=(0, 0), gia=None, pb_tay=None):
+def nh(ma, q4, kb, coe, tl_ln, g=0.08, co_tuc_tien=(0, 0), gia=None, pb_tay=None, san_pb=0.5):
     """q4: dict(nii, phi, toi, cp, dp). kb: {k: dict(g_nii, g_phi, khac, g_cp, dp)}. coe: {k: chi phí vốn}.
     co_tuc_tien: cổ tức tiền mặt (tỷ) chi trong Q4/2026 và trong 2027."""
     S = so_lieu(ma); cp = S['cp_trieu']; gia = gia or S['gia']
@@ -93,7 +93,7 @@ def nh(ma, q4, kb, coe, tl_ln, g=0.08, co_tuc_tien=(0, 0), gia=None, pb_tay=None
     q = dict(q4); q['lntt'] = q['toi'] - q['cp'] - q['dp']; q['lnm'] = round(q['lntt'] * tl_ln)
     E = {k: sum(D[k][4:]) + q[k] for k in ('nii', 'phi', 'toi', 'cp', 'dp', 'lntt', 'lnm')}
     E['khac'] = E['toi'] - E['nii'] - E['phi']
-    v26 = S['vcsh'][-1] + q['lnm'] - co_tuc_tien[0]
+    v26 = S['vcsh'][-1] + S.get('von_them', 0) + q['lnm'] - co_tuc_tien[0]
     K = {}
     for k in KS:
         p = kb[k]; x = dict(nii=E['nii'] * (1 + p['g_nii']), phi=E['phi'] * (1 + p['g_phi']), khac=p['khac'],
@@ -102,7 +102,7 @@ def nh(ma, q4, kb, coe, tl_ln, g=0.08, co_tuc_tien=(0, 0), gia=None, pb_tay=None
         x['v_cuoi'] = v26 + x['lnm'] - co_tuc_tien[1]; x['roe'] = x['lnm'] / ((v26 + x['v_cuoi']) / 2)
         x['bvps'] = x['v_cuoi'] / cp * 1000; x['cir'] = x['cp'] / x['toi']
         K[k] = x
-    PB = {k: round(max(0.5, (K[k]['roe'] - g) / (coe[k] - g)) * 20) / 20 for k in KS}
+    PB = {k: round(max(san_pb, (K[k]['roe'] - g) / (coe[k] - g)) * 20) / 20 for k in KS}
     PB.update(pb_tay or {})          # xấu/tốt có thể đặt tay trong biên lịch sử; cơ sở giữ Gordon
     GT = {k: r100(K[k]['bvps'] * PB[k]) for k in KS}
     TL = {k: GT[k] / gia - 1 for k in KS}
@@ -230,9 +230,9 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
     T2['cau_noi'] = dict(dau=['2026E', round(E['lnm'])], cuoi=['2027E', round(b['lnm'])], buoc=M['cau'])
     lq = M['D']['lnm']
     T2['theo_doi_quy'] = [dict(ky=M['Q'][-1], cung_ky=lq[-5], xau=None, co_so=None, tot=None, thuc_te=lq[-1], ghi='trước khi có mô hình'),
-                          dict(ky='Q4/2026', cung_ky=lq[3], xau=round(Q4['lnm'] * 0.85), co_so=Q4['lnm'], tot=round(Q4['lnm'] * 1.15), thuc_te=None),
-                          dict(ky='Cả năm 2026', cung_ky=round(A['lnm']), xau=round(E['lnm'] - Q4['lnm'] * 0.15), co_so=round(E['lnm']),
-                               tot=round(E['lnm'] + Q4['lnm'] * 0.15), thuc_te=None)]
+                          dict(ky='Q4/2026', cung_ky=lq[3], xau=round(Q4['lnm'] - abs(Q4['lnm']) * 0.15), co_so=Q4['lnm'], tot=round(Q4['lnm'] + abs(Q4['lnm']) * 0.15), thuc_te=None),
+                          dict(ky='Cả năm 2026', cung_ky=round(A['lnm']), xau=round(E['lnm'] - abs(Q4['lnm']) * 0.15), co_so=round(E['lnm']),
+                               tot=round(E['lnm'] + abs(Q4['lnm']) * 0.15), thuc_te=None)]
     T2['van_hanh'] = vh
     if ph: T2['pe_lich_su'] = ph
     if ke_hoach: T2['ke_hoach'] = ke_hoach; T2['ke_hoach_ghi'] = ke_hoach_ghi

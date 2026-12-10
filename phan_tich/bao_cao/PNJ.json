@@ -67,9 +67,9 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 11,2 nghìn, P/B 0,43 lần. Giá đang cao hơn giá trị cơ sở 38%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
-   "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
-   "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
+   "ky_vong_ngam": "Ở 11,2 nghìn, P/B 0,43 lần. Giá trị cơ sở thấp hơn giá 28%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+   "nguoi_ban": "Nhà đầu tư dài hạn và quỹ thoát vì rủi ro thương hiệu và nghĩa vụ mua lại sản phẩm chưa lượng hóa hết.",
+   "tin_xau_ke_tiep": "BCTC Q4/2026 ghi nhận khoản lỗ lớn theo kế hoạch điều chỉnh; giá chào bán cổ phiếu mới.",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
    "ket_luan": "Kịch bản cơ sở −27,7%; kịch bản xấu −59,8%."
   },
@@ -98,7 +98,8 @@
   "bay_dinh": "Không áp dụng — doanh nghiệp đang ở đáy khủng hoảng. Định giá P/B dưới sổ sách sau lỗ.",
   "sai_khi": [
    "Biên gộp 2027 dưới 12%.",
-   "Nghĩa vụ mua lại vượt mức đã dự phòng."
+   "Nghĩa vụ mua lại vượt mức đã dự phòng.",
+   "Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~558 tỷ/quý) thì nhãn tiêu cực sai."
   ]
  },
  "thong_tin": {
@@ -405,17 +406,17 @@
    {
     "ky": "Q4/2026",
     "cung_ky": 1218,
-    "xau": -5726,
+    "xau": -7748,
     "co_so": -6737,
-    "tot": -7748,
+    "tot": -5726,
     "thuc_te": null
    },
    {
     "ky": "Cả năm 2026",
     "cung_ky": 2829,
-    "xau": -5255,
+    "xau": -7277,
     "co_so": -6266,
-    "tot": -7277,
+    "tot": -5255,
     "thuc_te": null
    }
   ],
