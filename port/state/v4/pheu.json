@@ -211,7 +211,7 @@
     "thoi_diem": 1.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 1 (nền 14% chưa chặt −3; khối lượng 129% mức thường — không xiết −4; thanh khoản lớn: hạng 15/120 −2) → 1"
+    "thời điểm 7 vượt thế nền máy đo 1 (nền 14% chưa chặt −3; khối lượng 129% mức thường — không xiết −4; thanh khoản lớn: hạng 13/120 −2) → 1"
    ],
    "du_pitch": true,
    "cu": false,
@@ -267,7 +267,7 @@
     "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (41%) −2; khối lượng 98% — gần mức thường −2) → 6"
+    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (40%) −2; khối lượng 96% — gần mức thường −2) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -323,7 +323,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 376 tỷ, hạng 8/120 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 385 tỷ, hạng 7/120 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -391,48 +391,57 @@
   "VRE"
  ],
  "hang_cho": [
+  "VGC",
+  "SHB",
   "IDC",
   "DXG",
   "EIB",
-  "EVF",
-  "VGC",
   "NT2",
-  "SHB",
+  "PVP",
+  "PVT",
+  "DCM",
   "SHS",
   "BVS",
-  "PHP",
   "SJS",
   "KHG",
   "OIL",
+  "PLX",
   "DGW",
+  "VSC",
   "DBC",
+  "DIG",
   "VND",
   "KBC",
   "MWG",
-  "DIG",
+  "VCG",
+  "ANV",
   "REE",
   "ACV",
+  "EVF",
   "BID",
+  "PHP",
   "PET",
-  "ANV",
+  "GEE",
   "SSI",
   "VCI",
   "TCB",
+  "MZG",
   "NKG",
   "SZC",
   "HDG",
   "TCH",
   "SSB",
+  "VCB",
   "POW",
   "HSG",
   "VTP",
-  "VCG",
+  "PAN",
   "CEO",
-  "MZG",
   "VPB",
+  "PVD",
   "CTD",
-  "VIX",
-  "LPB"
+  "LPB",
+  "VIX"
  ],
  "vuong_cong": {
   "BAF": [
