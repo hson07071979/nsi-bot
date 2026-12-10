@@ -66,6 +66,8 @@ js = ''.join(open(f'site/{p}', encoding='utf-8').read() for p in [
     'p23.js',
     # p24 = trang Phan tich 150 ma (10/12/2026): tai phan_tich/*.json theo yeu cau, truoc p7
     'p24.js',
+    # p25 = trang Toan canh thi truong cho khach (11/12/2026): dung ham ve + CSS cua p24
+    'p25.js',
     'p7.js',
     # p17 = lop dien thoai + cai thanh app (service worker, thanh dieu huong duoi).
     #       Day la file DUY NHAT duoc nam SAU p7.js: no DOC `secs` va `go` ma p7

@@ -377,6 +377,13 @@ jobs:
       - name: Kiểm tra trước khi đăng
         run: python verify_build.py
 
+      - name: Vĩ mô cho trang Toàn cảnh (chép từ nhánh port-data)
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin port-data
+          git show FETCH_HEAD:port/state/vi_mo/moi_nhat.json > data/vi_mo_moi_nhat.json
+          git show FETCH_HEAD:port/state/vi_mo/vn_ai.json > data/vi_mo_vn.json
+
       - name: Đóng gói bản đăng
         run: python publish.py
 

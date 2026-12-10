@@ -154,6 +154,12 @@ def main():
         phan_tich.chay()
     except Exception as e:
         print('::warning::phan_tich.py loi:', type(e).__name__, e)
+    # Trang Toan canh (11/12/2026): out/phan_tich/toan_canh.json — can index.json o tren; thieu vi mo thi muc do trong
+    try:
+        import toan_canh
+        toan_canh.chay()
+    except Exception as e:
+        print('::warning::toan_canh.py loi:', type(e).__name__, e)
 
     cho = sum(1 for v in syms.values() if v['state'] == 'cho')
     fa  = sum(1 for v in syms.values() if v['state'] == 'fa')
