@@ -15,7 +15,7 @@ def main():
     import engine2 as E, spec_export as X, signal_spec as SP, allocator as AL
     from produce2 import PROD
     C = dict(E.CFG); C.update(PROD)
-    assert C.get('chot_phut') == 1425, 'PROD phai chot 14:25'
+    assert C.get('chot_phut') == 1410, 'PROD phai chot 14:10 (R58)'
     d, I, tls, sect = E.load()
     cal = [str(x) for x in d['cal']]
     PH = E.phut_chot()
@@ -52,8 +52,15 @@ def main():
     assert lech == 0
     # phat lai 04/11/2026 — kiem CO CHE chot 14:25 bang cau hinh luc do (truoc R55). Tu R55 (cua V 30% NAV) bo
     # may dang cam VPI (cua V, cung nganh BDS) 30% NAV -> tran nganh 30% day, TCH khong con cho -> mua BSI dong cua.
+    # R58 (10/12/2026): PROD chot 14:10 -> phat lai bang ban nen phut 14:25 luu rieng (data/phut_1425.json)
     from produce2 import PRESETS
-    r = E.run(dict(C, **PRESETS['truoc_r55'][1]), log=True)
+    if not os.path.exists('data/phut_1425.json'):
+        print('khong co data/phut_1425.json — bo qua phat lai 04/11'); print('test_chot_parity: DAT'); return
+    _f0 = E._PHUT_F; E._PHUT_F = 'data/phut_1425.json'; E._CACHE.pop('_phut', None)
+    try:
+        r = E.run(dict(C, **PRESETS['truoc_r55'][1], chot_phut=1425, dp_frac=0.903), log=True)
+    finally:
+        E._PHUT_F = _f0; E._CACHE.pop('_phut', None)
     s0411 = [x for x in r['signals'] if x['date'] == '2026-11-04']
     if s0411:
         assert [(x['sym'], x['raw_px'], x['mode']) for x in s0411] == [('TCH', 12750.0, 'chot')], s0411

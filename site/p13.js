@@ -266,7 +266,7 @@ function tinhLaiTinHieuVPS() {
   // thứ tự tạm tính (cùng công thức điểm + Vol/TB20) để khách kịp chuẩn bị lệnh LO. KHÔNG phải lệnh mua:
   // máy chủ vẫn là định nghĩa duy nhất (còn lượt mua dò, trần ngành, mã đang cầm) — chuông đỏ tới sau.
   const _t = gioVN(), _p = _t.getHours() * 60 + _t.getMinutes();
-  const _hm = +cpV('chot_phut', 1425) || 0, _ch = Math.floor(_hm / 100) * 60 + _hm % 100;
+  const _hm = +cpV('chot_phut', 1410) || 0, _ch = Math.floor(_hm / 100) * 60 + _hm % 100;
   if (_hm && mo && _p >= _ch && _p < _ch + 4 && !LIVE.firstLoad && !RTV.keu.has('TT:' + ses)) {
     const daCo = hits.some(h => (h.level === 'MUA' || h.level === 'MUA_DO') && !h.khong_mua);
     const du = hits.filter(h => h.level === 'SAP_DU' && !h.fa && !h.dang_cam && !h.khong_mua && !h.da_bao_do && h.cond
@@ -318,7 +318,7 @@ function reoChuong(list, loai) {
   const tieude = loai === 'ban' ? `🔻 ${list.length} mã phải BÁN ATC`
                : loai === 'nhoi' ? `➕ ${list.length} mã MUA THÊM (nhồi) ATC`
                : loai === 'cuav' ? `🟣 CỬA V — MUA ${list.map(x => x.sym).join(', ')}`
-               : loai === 'tamtinh' ? `⏱ Chốt 14:25 tạm tính: #1 ${list[0].sym} — chờ máy chủ xác nhận`
+               : loai === 'tamtinh' ? `⏱ Chốt ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')} tạm tính: #1 ${list[0].sym} — chờ máy chủ xác nhận`
                : mua ? `🔴 ${list.length} mã đủ điểm mua`
                      : `🟡 ${list.length} mã watchlist đang tăng mạnh`;
   CHUONG.lanCuoi = Date.now();

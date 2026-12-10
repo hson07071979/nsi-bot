@@ -374,8 +374,8 @@ function bangBao(list, loai) {
   if (loai === 'tamtinh') {
     box.innerHTML = `
     <div class="toastin heads">
-      <div class="tttl">⏱ Chốt 14:25 — tạm tính từ bảng giá</div>
-      <div class="tsub">Đủ biên độ + khối lượng + giá trị lúc 14:25. <b>Máy chủ xác nhận trong 1–2 phút</b> (còn lượt mua dò, trần ngành).
+      <div class="tttl">⏱ Chốt ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')} — tạm tính từ bảng giá</div>
+      <div class="tsub">Đủ biên độ + khối lượng + giá trị lúc ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')}. <b>Máy chủ xác nhận trong 1–2 phút</b> (còn lượt mua dò, trần ngành).
         Muốn kịp phiên khớp liên tục (tới 14:30) thì chuẩn bị lệnh LO cho mã #1 ngay.</div>
       ${list.map((h, i) => `<div class="trow"><b>#${i + 1} ${esc(h.sym)}</b> ${h.price}
         <span class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</span>
@@ -998,7 +998,7 @@ function pageLiveTrucTiep(root, L) {
         <td class="muted" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${h.ordimb.toFixed(2)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
           h.khong_mua && h.khong_mua !== 'max_unconf' ? `<b>Đủ điểm mua — bộ máy không vào (${esc(lyDoKV(h))}).</b> Bộ máy bỏ qua mã này, mã kế tiếp giữ lượt; sổ hệ thống không ghi, không có nhắc bán. Cỡ PROD tham khảo ${coMuaDoTxt(h.sym)} nếu tài khoản bạn còn chỗ.`
           : h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
-          : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1425)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`
+          : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`
           : h.cho_chot ? `Đang dẫn theo khối lượng dự phóng — <b>chưa mua</b>. ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')} chốt bằng khối lượng khớp thật${h.miss.length ? ' · lúc này thiếu: ' + h.miss.join(' · ') : ''}`
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`
           : h.dang_cam ? '<b>Hệ thống đang cầm mã này — không mua thêm.</b> Luật thoát xem ở Danh mục hệ thống.'

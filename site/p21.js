@@ -129,7 +129,7 @@ setInterval(kiemTraNguongBan, 15000);
    Luật = engine2 lớp 9: phiên 4–7 sau ngày mua · lãi ≥ 10% (giá vốn gồm phí mua) · giá ≥ 99,9% đỉnh
    10 phiên (gồm đỉnh trong phiên) · đèn Xanh · 1 lần · không nhồi cửa V / lệnh dò trượt / đã bán một phần
    · thêm 50% số cổ đang cầm (lô 100) · sau nhồi ≤ 50% NAV một mã, đủ tiền mặt.
-   Kêu 14h25–14h45 để kịp đặt ATC. Bộ máy tối xét lại bằng giá đóng cửa và đèn của chính phiên đó.
+   Kêu từ giờ chốt (14h10, R58) tới 14h45 để kịp đặt ATC. Bộ máy tối xét lại bằng giá đóng cửa và đèn của chính phiên đó.
    ========================================================================== */
 const NHOI = { keu: new Set() };
 function nhoiXet(vt, g, cao, h9, den, nav, cash) {

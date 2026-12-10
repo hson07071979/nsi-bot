@@ -8,7 +8,7 @@
    ========================================================================== */
 const HTGD_TU = '2023-01-01';
 const HTGD_CUA = {
-  C: ['Cửa chính · đã xác nhận', 'Bứt nền, mua thăm dò 14:25, ĐK9 tối xác nhận'],
+  C: ['Cửa chính · đã xác nhận', 'Bứt nền, mua thăm dò 14:10, ĐK9 tối xác nhận'],
   TD: ['Cửa chính · thăm dò trượt', 'Bứt nền nhưng ĐK9 tối không đạt → bán ATC T+3'],
   V: ['Cửa V', 'Thủng nền rồi bật ngược mạnh, mua thẳng ở giá đóng cửa'],
   Hard: ['Hard', 'Anh Sơn tự vào / tự bán'],
@@ -73,7 +73,7 @@ function pageHeThongGD(root) {
     <tr><td><b>Sân chơi</b></td><td>HOSE/HNX · TOP ${pl('top_n', null, 120)} thanh khoản TB20, xếp lại mỗi phiên · vốn hoá &gt; ${htgdSo(pl('min_mktcap', null, 1e12) / 1e9, 0)} tỷ (phiên trước) · ≥ ${pl('min_history', null, 250)} phiên lịch sử</td></tr>
     <tr><td><b>Cổng tài chính</b></td><td>ICR &lt; 1,5 chặn (1,5–2,5 cờ vàng × 0,5) · CFO cộng 4 quý âm → chặn (trừ CTCK, bảo hiểm) · Nợ/VCSH &gt; 4 · NH: nợ xấu &gt; 3% hoặc CAR &lt; 8%</td></tr>
     <tr><td><b>Cửa chính</b></td><td>Điểm ≥ ${pl('score_floor', null, 45)} · nền ${pl('base_len', null, 30)} phiên ≤ ${p100('base_range', null)}% · giá tăng HOSE ≥ ${p100('trig_hose', null)}% / HNX ≥ ${p100('trig_hnx', null)}% · KL ≥ ${htgdSo(pl('vol_floor', null, 2), 1)}× TB20 · GTGD ≥ ${htgdSo(pl('gtgd_min', null, 15e9) / 1e9, 0)} tỷ · biến động TB20 ≥ ${p100('volat_min', null)}%</td></tr>
-    <tr><td><b>Chốt lệnh</b></td><td>${String(pl('chot_phut', null, 1425)).replace(/(\d\d)$/, ':$1')}: mã số 1 theo điểm + Vol/TB20 (KL khớp thật đủ ngưỡng) → mua thăm dò đủ cỡ. Không mã nào → dự phòng ATC</td></tr>
+    <tr><td><b>Chốt lệnh</b></td><td>${String(pl('chot_phut', null, 1410)).replace(/(\d\d)$/, ':$1')}: mã số 1 theo điểm + Vol/TB20 (KL khớp thật đủ ngưỡng) → mua thăm dò đủ cỡ. Không mã nào → dự phòng ATC</td></tr>
     <tr><td><b>Xác nhận tối</b></td><td>ĐK9 lệnh mua ÷ lệnh bán ≥ ${htgdSo(pl('ordimb_min', null, 1.4), 1)} → giữ · không đạt → bán ATC T+${pl('sell_from', null, 3)} · tối đa ${pl('max_unconf', null, 1)} lệnh thăm dò chưa xác nhận</td></tr>
     <tr><td><b>Cửa V</b></td><td>Nền ≤ ${p100('v_base', null)}% đo ${pl('v_look', null, 20)} phiên trước · thủng đáy nền &gt; ${p100('v_brk', null)}% · đóng cửa bật ≥ ${p100('v_up', null)}% từ đáy ${pl('v_win', null, 10)} phiên · phiên đầu tiên đạt · qua cổng tài chính · mua thẳng ${p100('v_size', null)}% NAV · ${pl('v_per_day', null, 1)} mã/phiên, tối đa ${pl('v_max_n', null, 3)} mã · giữ tối đa ${pl('v_hold_cap', null, 40)} phiên</td></tr>
     <tr><td><b>Nhồi</b></td><td>Phiên 4–7, lãi ≥ 10%, sát đỉnh 10 phiên, đèn Xanh → +50% vị thế, 1 lần</td></tr>
