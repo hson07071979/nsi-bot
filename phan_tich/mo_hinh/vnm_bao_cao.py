@@ -28,7 +28,7 @@ PE_LS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 R = dict(
     ma='VNM', ten='Công ty Cổ phần Sữa Việt Nam (Vinamilk)', nganh='Thực phẩm & đồ uống', san='HOSE',
     cap_nhat='2026-12-10', ky_so_lieu='BCTC Q3/2026', lam_lai='Sau BCTC Q4/2026 (khoảng cuối 1/2027)',
-    nguoi_viet='Claude (Opus 5.5) · khung NSI', ban='lam_thu',
+    nguoi_viet='Claude (Opus 5.5) · khung NSI', ban='chinh_thuc',
     gia_tham_chieu=M.GIA, ngay_gia=M.NGAY_GIA,
     dinh_gia=dict(
         phuong_phap='P/E × LN cổ đông 2027E · P/E neo vào lãi suất, không neo vào lịch sử',

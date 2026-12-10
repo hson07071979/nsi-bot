@@ -40,6 +40,18 @@ def nhan(tiem_nang):
     return 'TICH_CUC' if tiem_nang >= TICH_CUC else ('TIEU_CUC' if tiem_nang < TIEU_CUC else 'QUAN_SAT')
 
 
+def cao_thap52(ph, pl, pc, mc):
+    """Cao/thấp 52 tuần đã điều chỉnh chia tách / cổ tức cổ phiếu.
+    Giá trong fa.npz là giá chưa điều chỉnh; số cổ phiếu ngày t = vốn hóa / giá đóng cửa.
+    Giá quá khứ × (số CP ngày t / số CP hôm nay) đưa về cùng gốc với giá hiện tại."""
+    with np.errstate(invalid='ignore', divide='ignore'):
+        sh = mc / pc
+        sh = np.where(np.isfinite(sh) & (sh > 0), sh, np.nan)
+        hs = sh / sh[np.isfinite(sh)][-1] if np.isfinite(sh).any() else np.ones_like(pc)
+        hs = np.where(np.isfinite(hs), hs, 1.0)
+        return dict(cao52=round(float(np.nanmax(ph * hs)), -1), thap52=round(float(np.nanmin(pl * hs)), -1))
+
+
 def chay(ghi=True):
     d = dict(np.load('data/fa.npz', allow_pickle=True))
     cal = [str(x) for x in d['cal']]; S = [str(x) for x in d['sym']]
@@ -62,7 +74,7 @@ def chay(ghi=True):
         gia = float(PC[-1, j]); truoc = float(PC[-2, j]) if len(cal) > 1 else gia
         x = dict(ma=s, hang=hang, nganh=nganh.get(s), gia=gia, thay_doi=round(gia / truoc - 1, 4) if truoc > 0 else None,
                  gtgd20_ty=round(float(np.nanmean(TV[-20:, j])) / 1e9, 1), von_hoa_ty=round(float(MC[-1, j]) / 1e9),
-                 cao52=float(np.nanmax(PH[-250:, j])), thap52=float(np.nanmin(PL[-250:, j])))
+                 **cao_thap52(PH[-250:, j], PL[-250:, j], PC[-250:, j], MC[-250:, j]))
         r = bc.get(s)
         if r:
             cs = r['dinh_gia']['co_so']['gia']

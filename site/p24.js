@@ -135,14 +135,15 @@ function ptDuong(nhan, gt, o = {}) {
   const W = o.w || 520, H = o.h || 180, l = 36, b = 24, t = 12;
   const v = gt.filter(x => x != null), mn = Math.min(...v, ...(o.vach || []).map(x => x[1])), mx = Math.max(...v, ...(o.vach || []).map(x => x[1]));
   const lo = mn - (mx - mn) * 0.12, hi = mx + (mx - mn) * 0.12;
+  const tp = Math.max(o.thap || 0, (hi - lo) < 3 ? 2 : (hi - lo) < 30 ? 1 : 0);
   const x = i => l + (W - l - 8) * i / Math.max(1, gt.length - 1), y = q => t + (H - t - b) * (1 - (q - lo) / (hi - lo || 1));
   let s = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
-  for (let k = 0; k <= 4; k++) { const q = lo + (hi - lo) * k / 4; s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--line)"/><text x="${l - 5}" y="${y(q) + 4}" font-size="10" text-anchor="end" fill="var(--text-muted)">${ptF1(q, o.thap || 0)}</text>`; }
-  (o.vach || []).forEach(([ten, q]) => { s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--text-muted)" stroke-dasharray="4 4"/><text x="${l + 4}" y="${y(q) - 4}" font-size="10" fill="var(--text-muted)">${esc(ten)} ${ptF1(q)}</text>`; });
+  for (let k = 0; k <= 4; k++) { const q = lo + (hi - lo) * k / 4; s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--line)"/><text x="${l - 5}" y="${y(q) + 4}" font-size="10" text-anchor="end" fill="var(--text-muted)">${ptF1(q, tp)}</text>`; }
+  (o.vach || []).forEach(([ten, q]) => { s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--text-muted)" stroke-dasharray="4 4"/><text x="${l + 4}" y="${y(q) - 4}" font-size="10" fill="var(--text-muted)">${esc(ten)} ${ptF1(q, Math.max(1, tp))}</text>`; });
   s += `<polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${gt.map((q, i) => q == null ? '' : `${x(i)},${y(q)}`).join(' ')}"/>`;
-  const ci = gt.length - 1; s += `<circle cx="${x(ci)}" cy="${y(gt[ci])}" r="4" fill="var(--accent)"/><text x="${x(ci) - 6}" y="${y(gt[ci]) - 8}" font-size="11" text-anchor="end" font-weight="700" fill="var(--text-primary)">${ptF1(gt[ci])}</text>`;
+  const ci = gt.length - 1; s += `<circle cx="${x(ci)}" cy="${y(gt[ci])}" r="4" fill="var(--accent)"/><text x="${x(ci) - 6}" y="${y(gt[ci]) - 8}" font-size="11" text-anchor="end" font-weight="700" fill="var(--text-primary)">${ptF1(gt[ci], Math.max(1, tp))}</text>`;
   const buoc = Math.max(1, Math.ceil(nhan.length / (o.nhan_toi_da || 7)));
-  nhan.forEach((n, i) => { if (i % buoc === 0 || i === nhan.length - 1) s += `<text x="${x(i)}" y="${H - 6}" font-size="10" text-anchor="middle" fill="var(--text-muted)">${esc(n)}</text>`; });
+  nhan.forEach((n, i) => { if (i % buoc === 0 || (i === nhan.length - 1 && i % buoc >= buoc / 2)) s += `<text x="${x(i)}" y="${H - 6}" font-size="10" text-anchor="middle" fill="var(--text-muted)">${esc(n)}</text>`; });
   return s + '</svg>';
 }
 
@@ -185,8 +186,8 @@ async function ptChiTiet(root, ma) {
   const dp = r.du_phong;
   const dongDP = d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td>${esc(d.ten)}</td>${d.gt.map((v, i) => {
       let x = v;
-      if (d.may_tinh && d.dv === 'x') { const eps = dp.dong.find(z => z.ten.startsWith('EPS')); x = eps && eps.gt[i] ? gia / eps.gt[i] : null; }
-      return `<td>${x == null ? '—' : d.dv === 'pct' ? ptPc(x / 100) : d.dv === '%' ? ptF1(x) : d.dv === 'x' ? ptF1(x) : ptF0(x)}</td>`; }).join('')}</tr>`;
+      if (d.may_tinh && d.dv === 'x') { const eps = dp.dong.find(z => z.ten.startsWith(d.goc || 'EPS')); x = eps && eps.gt[i] ? gia / eps.gt[i] : null; }
+      return `<td>${x == null ? '—' : d.dv === 'pct' ? ptPc(x / 100) : d.dv === '%' ? ptF1(x) : d.dv === 'x' ? ptF1(x, d.goc ? 2 : 1) : ptF0(x)}</td>`; }).join('')}</tr>`;
 
   const LOAI = {catalyst: ['▲ Catalyst', 'var(--good)'], rui_ro: ['▼ Rủi ro', 'var(--critical)'], hai_chieu: ['◆ Hai chiều', 'var(--warn)']};
   const cats = r.catalyst || [];
@@ -238,11 +239,11 @@ async function ptChiTiet(root, ma) {
 
   <div class="ptgrid2" style="margin-top:18px">
     <div class="card"><div class="pth">Định giá so với doanh nghiệp cùng ngành</div><div class="muted" style="font-size:12px">${esc(r.so_nganh.tieu_chi)}</div>
-      ${(() => { const ds = [{ma: r.ma, pe: lnTTM ? vh / lnTTM : null, toi: 1}, ...r.so_nganh.ma].filter(x => x.pe); const toi = ds.find(x => x.toi);
+      ${(() => { const laPB = r.so_nganh.chi_so === 'P/B', ds = [{ma: r.ma, pe: laPB ? (T.von_csh_ty ? vh / T.von_csh_ty : null) : (lnTTM ? vh / lnTTM : null), toi: 1}, ...r.so_nganh.ma].filter(x => x.pe); const toi = ds.find(x => x.toi);
         const mx = Math.max(...ds.map(x => x.pe)) * 1.15, tv = ds.slice(1).map(x => x.pe).sort((a, b) => a - b), med = tv.length ? (tv.length % 2 ? tv[(tv.length - 1) / 2] : (tv[tv.length / 2 - 1] + tv[tv.length / 2]) / 2) : null;
         return ds.map(x => `<div style="display:grid;grid-template-columns:52px minmax(0,1fr) 46px;gap:8px;align-items:center;margin:7px 0;font-size:13px">
-          <b style="${x.toi ? 'color:var(--accent)' : ''}">${esc(x.ma)}</b><div class="ptbar"><i style="width:${x.pe / mx * 100}%;${x.toi ? '' : 'background:var(--text-muted)'}"></i></div><span style="text-align:right">${ptF1(x.pe)}</span></div>`).join('') +
-          (med ? `<div class="ptnote">Trung vị nhóm so sánh ${ptF1(med)} lần · ${toi ? esc(r.ma) + ' ' + ptPc((toi.pe / med) - 1, 0) + '.' : ''} ${esc(r.so_nganh.ghi)}</div>` : ''); })()}</div>
+          <b style="${x.toi ? 'color:var(--accent)' : ''}">${esc(x.ma)}</b><div class="ptbar"><i style="width:${x.pe / mx * 100}%;${x.toi ? '' : 'background:var(--text-muted)'}"></i></div><span style="text-align:right">${ptF1(x.pe, laPB ? 2 : 1)}</span></div>`).join('') +
+          (med ? `<div class="ptnote">Trung vị nhóm so sánh ${ptF1(med, laPB ? 2 : 1)} lần · ${toi ? esc(r.ma) + ' ' + ptPc((toi.pe / med) - 1, 0) + '.' : ''} ${esc(r.so_nganh.ghi)}</div>` : ''); })()}</div>
     <div class="card"><div class="pth">${esc(r.ln_theo_phan.tieu_de)}</div>
       ${ptCot(r.ln_theo_phan.cot, r.ln_theo_phan.nhom.map((t, k) => ({ten: t, gt: r.ln_theo_phan.gt[k]})), {chong: true})}
       <div class="ptnote">${esc(r.ln_theo_phan.ghi || '')}</div></div>
@@ -283,7 +284,7 @@ async function ptChiTiet(root, ma) {
 function ptTrang2(r, gia) {
   const T2 = r.trang2 || {}, dp = T2.du_phong_mang, dg = T2.dinh_gia_phan;
   const tang = (g, i) => i > 0 && g[i - 1] ? `<div class="${g[i] >= g[i - 1] ? 'pos' : 'neg'}" style="font-size:11px">${ptPc(g[i] / g[i - 1] - 1, 0)}</div>` : '';
-  const fmtV = v => v == null ? '—' : (Math.abs(v) < 100 && v % 1 !== 0 ? ptF1(v) : ptF0(v));
+  const fmtV = v => v == null ? '—' : (Math.abs(v) < 100 && v % 1 !== 0 ? ptF1(v, Math.abs(v) < 10 && Math.abs(v * 10 - Math.round(v * 10)) > 1e-9 ? 2 : 1) : ptF0(v));
   const cn = T2.cau_noi;
   const cum = cn ? cn.buoc.reduce((a, [_, v]) => { a.push(a[a.length - 1] + v); return a; }, [cn.dau[1]]) : [1];
   const maxCN = Math.max(...cum, cn ? cn.cuoi[1] : 1) * 1.02;
@@ -343,9 +344,9 @@ function ptTrang2(r, gia) {
   <div class="ptgrid2">
     ${(T2.van_hanh || []).map(v => `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(v.tieu_de)}</div>
       ${v.loai === 'duong' ? ptDuong(v.nhan, v.chuoi[0].gt, {thap: 1}) : ptCot(v.nhan, v.chuoi)}<div class="ptnote">${esc(v.nguon || '')}</div></div>`).join('')}
-    ${ph && ph.diem && ph.diem.length ? `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">P/E 4 quý của ${esc(r.ma)} (cuối mỗi tháng)</div>
+    ${ph && ph.diem && ph.diem.length ? `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(ph.ten || 'P/E 4 quý')} của ${esc(r.ma)} (cuối mỗi tháng)</div>
       ${ptDuong(ph.diem.map(x => x[0].slice(5) + '/' + x[0].slice(2, 4)), ph.diem.map(x => x[1]), {vach: [['thấp 10%:', ph.p10], ['trung vị:', ph.trung_vi]], thap: 0, nhan_toi_da: 8})}
-      <div class="ptnote">${esc(ph.ghi || '')} P/E thấp so với lịch sử không tự dự báo giá.</div></div>` : ''}
+      <div class="ptnote">${esc(ph.ghi || '')} ${esc((ph.ten || 'P/E').split(' ')[0])} thấp so với lịch sử không tự dự báo giá.</div></div>` : ''}
   </div>
 
   ${T2.ke_hoach ? `<div class="card" style="margin-top:16px"><div class="pth">Kế hoạch năm và tiến độ</div>
