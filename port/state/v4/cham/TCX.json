@@ -1,0 +1,92 @@
+{
+ "ma": "TCX",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "TCX (TCBS) giảm 37% từ đỉnh sau IPO, lợi nhuận vẫn lập kỷ lục quý 3, ROE ~14%. Nhưng giá 1,9 lần sổ sách chưa rẻ, và lợi nhuận đang dựa vào cho vay ký quỹ và bán trái phiếu với chi phí vốn tăng nhanh.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Dư nợ cho vay 54.740 tỷ (+24,8% so với đầu năm), bán 45.600 tỷ trái phiếu trong quý 3 (gấp 2,4 lần).",
+   "bang_chung": [
+    "24hmoney: cho vay 54.740 tỷ +24,8%",
+    "elibook 24/10/2026: bán 45.600 tỷ trái phiếu"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNTT quý 3 2.152 tỷ (+6%), LNST +7,9%; chi phí tài chính +104%; 9 tháng đạt 76% kế hoạch.",
+   "bang_chung": [
+    "baophapluat: LNTT Q3 2.152 tỷ",
+    "elibook: chi phí tài chính +104%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "ROE ~14%, COE 15% thì P/B hợp lý ≈ 1,0–1,4 lần, thấp hơn giá hiện tại (1,9 lần).",
+   "bang_chung": [
+    "định giá máy: bvps 14,83, base 13,7"
+   ]
+  }
+ ],
+ "da_vao_gia": "Kỷ lục lợi nhuận đã được thấy; phần giảm 37% chủ yếu là xả định giá IPO. Giá vẫn cao hơn giá trị sổ sách theo ROE.",
+ "sai_khi": [
+  "Thanh khoản thị trường tiếp tục thấp làm dư nợ ký quỹ giảm.",
+  "Thị trường trái phiếu doanh nghiệp chững lại."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng CFO.",
+  "2": "Trượt: quý +8% so với 4 quý +30%.",
+  "3": "Đạt: ngành chứng khoán cùng giảm 32%.",
+  "4": "Đạt: nền 10%, khối lượng 68%."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 7,
+   "ly_do": "Không có cú hích ngoài việc thị trường hồi thanh khoản.",
+   "bang_chung": [
+    "elibook 24/10/2026"
+   ]
+  },
+  "bang_chung": {
+   "d": 12,
+   "ly_do": "Số liệu khớp, có phân tích độc lập về chi phí vốn.",
+   "bang_chung": [
+    "facts V4",
+    "HSC qua elibook"
+   ]
+  },
+  "dinh_gia": {
+   "d": 6,
+   "ly_do": "P/B 1,9 lần cho ROE 14%. Định giá máy base −51%.",
+   "bang_chung": [
+    "định giá máy"
+   ]
+  },
+  "chat_luong": {
+   "d": 10,
+   "ly_do": "Dẫn đầu ký quỹ và trái phiếu; rủi ro tập trung vào trái phiếu bất động sản.",
+   "bang_chung": [
+    "tcbs IR"
+   ]
+  },
+  "thoi_diem": {
+   "d": 9,
+   "ly_do": "Nền 10%, nền dưới (8% biên), khối lượng cạn 68%, ít người để ý. Thế nền 9.",
+   "bang_chung": [
+    "máy: thế nền 9"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Công ty chứng khoán lãi lớn nhất, nền giá rất đẹp.",
+  "now": "Nền dưới, khối lượng cạn.",
+  "mis": "Không thấy sai lệch lớn; giá vẫn trên giá trị sổ sách hợp lý.",
+  "chg": "Thanh khoản thị trường quay lại trên 30.000 tỷ/phiên.",
+  "bad": "Chi phí vốn tăng nhanh hơn thu nhập cho vay.",
+  "miss": "Định giá chưa có biên an toàn.",
+  "alt": "SSI/VCI rẻ hơn theo P/B và ít phụ thuộc trái phiếu."
+ }
+}

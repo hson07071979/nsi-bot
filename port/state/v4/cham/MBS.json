@@ -1,0 +1,74 @@
+{
+ "ma": "MBS",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "khong_co_co_hoi",
+ "luan_diem": "MBS có doanh thu kỷ lục nhưng lợi nhuận quý 3 −5%, môi giới lỗ gộp, dư nợ ký quỹ đi lùi. Kế hoạch năm gần như không khả thi. Rẻ có lý do, chưa có câu chuyện riêng.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Doanh thu quý 3 1.453 tỷ (+25%), LNST 315 tỷ (−5%), môi giới lỗ gộp; 9 tháng 61% kế hoạch.",
+   "bang_chung": [
+    "stockbiz: LNST Q3 315 tỷ −5%, 61% kế hoạch"
+   ]
+  }
+ ],
+ "da_vao_gia": "Đã vào giá.",
+ "sai_khi": [
+  "Thanh khoản thị trường bật mạnh trở lại."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng.",
+  "2": "Trượt.",
+  "3": "Đạt.",
+  "4": "Đạt một phần: nền 15%."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 0,
+   "ly_do": "Không có.",
+   "bang_chung": [
+    "stockbiz"
+   ]
+  },
+  "bang_chung": {
+   "d": 10,
+   "ly_do": "Khớp.",
+   "bang_chung": [
+    "facts V4"
+   ]
+  },
+  "dinh_gia": {
+   "d": 6,
+   "ly_do": "P/B 1,28 lần cho ROE 13%.",
+   "bang_chung": [
+    "định giá máy"
+   ]
+  },
+  "chat_luong": {
+   "d": 7,
+   "ly_do": "Bình thường.",
+   "bang_chung": [
+    "facts V4"
+   ]
+  },
+  "thoi_diem": {
+   "d": 7,
+   "ly_do": "Thế nền 7.",
+   "bang_chung": [
+    "máy"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "",
+  "now": "",
+  "mis": "",
+  "chg": "",
+  "bad": "",
+  "miss": "",
+  "alt": ""
+ }
+}
