@@ -1,8 +1,8 @@
 {
  "ngay": "2026-12-10",
  "ky_chot": "2026Q4",
- "ngay_chot": "2026-11-22",
- "id_chot": "9e324cfb30",
+ "ngay_chot": "2026-12-10",
+ "id_chot": "c7936a85eb",
  "trong_so": {
   "phien_ban": "v3-the-nen-nen-chat-2026-11-22",
   "catalyst": 30,
@@ -11,20 +11,32 @@
   "chat_luong": 15,
   "thoi_diem": 10
  },
- "top20": [],
+ "top20": [
+  "VNM",
+  "CTG",
+  "GAS"
+ ],
  "pitch8": [],
  "tam_soat5": [],
  "ly_do_dung": {
-  "MCH": "điểm 49.0 < 50",
   "HAH": "điểm 47.0 < 50",
   "HPG": "điểm 47.0 < 50",
-  "SAB": "điểm 47.0 < 50",
+  "VRE": "điểm 47.0 < 50",
+  "SAB": "điểm 46.0 < 50",
+  "TPB": "điểm 45.0 < 50",
   "MBB": "điểm 44.0 < 50",
+  "TCX": "điểm 44.0 < 50",
   "ACB": "điểm 43.0 < 50",
+  "MCH": "điểm 43.0 < 50",
+  "HAG": "điểm 39.0 < 50",
   "GVR": "điểm 37.0 < 50",
   "MSN": "điểm 36.0 < 50",
-  "VHM": "điểm 33.0 < 50",
-  "PC1": "điểm 0.0 < 50"
+  "VHM": "điểm 30.0 < 50",
+  "MBS": "điểm 0.0 < 50",
+  "PC1": "điểm 0.0 < 50",
+  "VNM": "catalyst < 12/30 — dừng ở Top 20",
+  "CTG": "catalyst < 12/30 — dừng ở Top 20",
+  "GAS": "catalyst < 12/30 — dừng ở Top 20"
  },
  "cham": {
   "ACB": {
@@ -45,6 +57,42 @@
    "nguoi_cham": "Claude (Opus 5.5)",
    "ngay": "2026-11-22"
   },
+  "CTG": {
+   "diem": 55.0,
+   "thanh_phan": {
+    "catalyst": 11.0,
+    "bang_chung": 12.0,
+    "dinh_gia": 16.0,
+    "chat_luong": 10.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "CTG có ROE trượt 4 quý 22,5% (cao nhất nhóm quốc doanh) nhưng chỉ giao dịch P/B ~1,1 lần sau khi giảm 27% từ đỉnh, cùng nhịp với cả nhóm Big 3. Thị trường đang trả giá cho rủi ro nợ xấu và áp lực tăng vốn, trong khi bộ đệm dự phòng đã được dựng lại (bao phủ 160%).",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
+  },
+  "GAS": {
+   "diem": 52.0,
+   "thanh_phan": {
+    "catalyst": 9.0,
+    "bang_chung": 12.0,
+    "dinh_gia": 11.0,
+    "chat_luong": 13.0,
+    "thoi_diem": 7.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "phuc_hoi_chu_ky",
+   "luan_diem": "GAS giảm 43% từ đỉnh dù lãi quý 3 +80%: thị trường đang định giá theo kịch bản giá dầu quay về mức thường. Với 50.800 tỷ tiền mặt (gần 22 nghìn/cp) và EPS bình thường hoá ~5, mức giá 71 không đắt, nhưng biên an toàn chưa lớn.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
+  },
   "GVR": {
    "diem": 37.0,
    "thanh_phan": {
@@ -62,6 +110,24 @@
    "luan_diem": "Câu chuyện chuyển đất cao su sang khu công nghiệp là thật và dài hạn, nhưng lợi nhuận 2026 dựa vào giá cao su cao nhất 13 năm và thu nhập đền bù một lần; ở P/E 13 lần với free float rất thấp, thị trường không định giá sai — V3 loại là đúng.",
    "nguoi_cham": "Claude (Opus 5.5)",
    "ngay": "2026-11-22"
+  },
+  "HAG": {
+   "diem": 39.0,
+   "thanh_phan": {
+    "catalyst": 7.0,
+    "bang_chung": 9.0,
+    "dinh_gia": 9.0,
+    "chat_luong": 6.0,
+    "thoi_diem": 8.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "tai_cau_truc",
+   "luan_diem": "HAG đã qua tái cấu trúc nợ, sầu riêng thu hoạch gấp đôi. Nhưng lợi nhuận 4 quý bị phồng bởi khoản miễn lãi trái phiếu, quý 3 lãi giảm 2%, nợ vay dài hạn đang tăng lại để trồng cà phê.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
   },
   "HAH": {
    "diem": 47.0,
@@ -116,6 +182,24 @@
    "luan_diem": "MBB tăng lợi nhuận 4 quý +34% với P/E 5,8 lần, nhưng tăng trưởng tín dụng nhanh đang đi kèm nợ xấu tăng nhanh hơn — giá rẻ là phần bù cho rủi ro chất lượng tài sản, chưa phải định giá sai rõ ràng.",
    "nguoi_cham": "Claude (Opus 5.5)",
    "ngay": "2026-11-22"
+  },
+  "MBS": {
+   "diem": 0.0,
+   "thanh_phan": {
+    "catalyst": 0.0,
+    "bang_chung": 0.0,
+    "dinh_gia": 0.0,
+    "chat_luong": 0.0,
+    "thoi_diem": 0.0
+   },
+   "ha": [],
+   "du_pitch": false,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "khong_co_co_hoi",
+   "luan_diem": "MBS có doanh thu kỷ lục nhưng lợi nhuận quý 3 −5%, môi giới lỗ gộp, dư nợ ký quỹ đi lùi. Kế hoạch năm gần như không khả thi. Rẻ có lý do, chưa có câu chuyện riêng.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
   },
   "MCH": {
    "diem": 43.0,
@@ -193,6 +277,42 @@
    "nguoi_cham": "Claude (Opus 5.5)",
    "ngay": "2026-11-22"
   },
+  "TCX": {
+   "diem": 44.0,
+   "thanh_phan": {
+    "catalyst": 7.0,
+    "bang_chung": 12.0,
+    "dinh_gia": 6.0,
+    "chat_luong": 10.0,
+    "thoi_diem": 9.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "TCX (TCBS) giảm 37% từ đỉnh sau IPO, lợi nhuận vẫn lập kỷ lục quý 3, ROE ~14%. Nhưng giá 1,9 lần sổ sách chưa rẻ, và lợi nhuận đang dựa vào cho vay ký quỹ và bán trái phiếu với chi phí vốn tăng nhanh.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
+  },
+  "TPB": {
+   "diem": 45.0,
+   "thanh_phan": {
+    "catalyst": 8.0,
+    "bang_chung": 9.0,
+    "dinh_gia": 15.0,
+    "chat_luong": 7.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "TPB chỉ giao dịch 0,75 lần sổ sách dù ROE 17,9% và lợi nhuận quý 3 tăng mạnh. Giá rẻ có lý do: bao phủ nợ xấu chỉ 57%, nợ nhóm 2 2,6%.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
+  },
   "VHM": {
    "diem": 30.0,
    "thanh_phan": {
@@ -212,29 +332,65 @@
    "luan_diem": "Lợi nhuận VHM gấp ~5 lần là ghi nhận bàn giao dồn, không phải mức bền — P/E 5 lần không nói lên gì; giá trị thật phải đo bằng RNAV và tiền bán hàng chưa bàn giao, mà hồ sơ chưa có RNAV kiểm chứng.",
    "nguoi_cham": "Claude (Opus 5.5)",
    "ngay": "2026-11-22"
+  },
+  "VNM": {
+   "diem": 56.0,
+   "thanh_phan": {
+    "catalyst": 10.0,
+    "bang_chung": 12.0,
+    "dinh_gia": 15.0,
+    "chat_luong": 13.0,
+    "thoi_diem": 6.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "Vinamilk đã quay lại tăng trưởng doanh thu nội địa (+11% 9 tháng) sau tái định vị thương hiệu, ROE 31%, tiền mặt ròng, FCF 7.800 tỷ. Giá chỉ ~10 lần lợi nhuận: thị trường vẫn định giá như giai đoạn đi lùi 2022–2024.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
+  },
+  "VRE": {
+   "diem": 47.0,
+   "thanh_phan": {
+    "catalyst": 8.0,
+    "bang_chung": 10.0,
+    "dinh_gia": 13.0,
+    "chat_luong": 7.0,
+    "thoi_diem": 9.0
+   },
+   "ha": [],
+   "du_pitch": true,
+   "cu": false,
+   "ky": "2026Q4",
+   "loai_co_hoi": "bi_ha_dinh_gia",
+   "luan_diem": "VRE giảm 37% từ đỉnh, giá ≈ 1,0 lần sổ sách, lợi nhuận cốt lõi cho thuê vẫn tăng 8–9%. Nhưng quý 4/26 sẽ báo lợi nhuận giảm mạnh so với nền một lần (Nguyễn Chí Thanh), CFO 4 quý âm và tiền đang nằm ở các khoản liên quan nhóm Vingroup.",
+   "nguoi_cham": "Claude (Opus 5.5)",
+   "ngay": "2026-12-10"
   }
  },
  "da_cham": [
   "ACB",
+  "CTG",
+  "GAS",
   "GVR",
+  "HAG",
   "HAH",
   "HPG",
   "MBB",
+  "MBS",
   "MCH",
   "MSN",
   "PC1",
   "SAB",
-  "VHM"
+  "TCX",
+  "TPB",
+  "VHM",
+  "VNM",
+  "VRE"
  ],
  "hang_cho": [
-  "TCX",
-  "VRE",
-  "HAG",
-  "GAS",
-  "MBS",
-  "CTG",
-  "TPB",
-  "VNM",
   "IDC",
   "DXG",
   "EIB",
@@ -327,6 +483,10 @@
    "nợ vay ròng/EBITDA 11.7 > 6"
   ]
  },
- "tang": {},
+ "tang": {
+  "VNM": "TOP20",
+  "CTG": "TOP20",
+  "GAS": "TOP20"
+ },
  "luu_y": "Máy chỉ sàng và kiểm tra; điểm là của Claude (có lý do, có bằng chứng). Top 20/8/5 là ưu tiên NGHIÊN CỨU, không phải lệnh mua; READY chỉ đến từ Tầm soát CONFIRMED."
 }
