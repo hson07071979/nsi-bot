@@ -147,6 +147,14 @@ def main():
     for f in ('__init__.py', 'vietstock.py', 'hnx.py'):
         shutil.copy(f'sources/{f}', f'{OUT}/sources/{f}')
 
+    # Trang Phan tich 150 ma (10/12/2026): out/phan_tich/index.json + bao cao tung ma. Hong thi trang
+    # Phan tich bao 'chua tai duoc', khong lam do ca buoc dang trang.
+    try:
+        import phan_tich
+        phan_tich.chay()
+    except Exception as e:
+        print('::warning::phan_tich.py loi:', type(e).__name__, e)
+
     cho = sum(1 for v in syms.values() if v['state'] == 'cho')
     fa  = sum(1 for v in syms.values() if v['state'] == 'fa')
     lo  = sum(1 for v in syms.values() if v['state'] == 'loai')

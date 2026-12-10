@@ -417,6 +417,8 @@ jobs:
           # sao luu nen phut 14:25 (13/11/2026) — buoc 'Lay so lenh...' keo ve lan chay sau
           cp data/phut_chot.json public/phut_chot.json 2>/dev/null || echo "::warning::không có data/phut_chot.json để sao lưu"
           mkdir -p public/sources && cp out/sources/*.py public/sources/
+          # trang Phan tich 150 ma (10/12/2026): index may + bao cao tung ma
+          mkdir -p public/phan_tich && cp out/phan_tich/*.json public/phan_tich/ 2>/dev/null || echo "::warning::không có out/phan_tich"
           # Trí nhớ watchlist đi cùng bản đăng: lần chạy sau kéo lại file này ở
           # bước "Lấy sổ lệnh…" nên nhật ký thêm/loại mới cộng dồn được qua ngày.
           cp data/watchlist_state.json public/watchlist_state.json || \
