@@ -1,0 +1,102 @@
+{
+ "ma": "CTG",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "CTG có ROE trượt 4 quý 22,5% (cao nhất nhóm quốc doanh) nhưng chỉ giao dịch P/B ~1,1 lần sau khi giảm 27% từ đỉnh, cùng nhịp với cả nhóm Big 3. Thị trường đang trả giá cho rủi ro nợ xấu và áp lực tăng vốn, trong khi bộ đệm dự phòng đã được dựng lại (bao phủ 160%).",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "NIM riêng quý 3 lên 3,0% (cùng kỳ 2,6%), thu nhập lãi thuần quý 3 +27%.",
+   "bang_chung": [
+    "TCBS Research 03/11/2026: NIM Q3 3,0%, NII 21.816 tỷ +27%"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNTT quý 3 13.689 tỷ (+29%), dù trích dự phòng 7.780 tỷ; 9 tháng 39.557 tỷ (+34%), cao nhất nhóm Big 3 về tốc độ.",
+   "bang_chung": [
+    "bbw.vn 03/11/2026: dự phòng Q3 7.780 tỷ, LNTT +29%",
+    "vnbusiness: 9T LNTT 39.557 tỷ +34%",
+    "facts V4: lnst_me_ttm 42.559 tỷ, +27,7%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Với ROE ~20% bền và COE 15%, P/B hợp lý 1,4–1,8 lần, tức 38–48 nghìn/cp so với giá 29,9.",
+   "bang_chung": [
+    "định giá máy base 49,2 (P/B 1,83 theo ROE)",
+    "VDSC 09/2026: mục tiêu 45.000 đ, P/B 2026F 1,64 lần"
+   ]
+  },
+  {
+   "buoc": "kỳ vọng thị trường",
+   "noi_dung": "Giá đang hàm ý ROE quay về ~15–16%, tức nợ xấu phải tăng mạnh. Nếu quý 4 và quý 1/27 giữ được nợ xấu quanh 1,2% thì khoảng chiết khấu này phải thu hẹp.",
+   "bang_chung": [
+    "vietnamplus: nợ xấu 1,2%, bao phủ 160% tại 30/9/2026"
+   ]
+  }
+ ],
+ "da_vao_gia": "Tăng trưởng lợi nhuận 2026 đã được biết từ quý 2. Chưa vào giá là việc ROE giữ được trên 20%: P/B 1,1 lần là mức của ngân hàng có ROE khoảng 16%.",
+ "sai_khi": [
+  "Nợ xấu vượt 1,5% hoặc bao phủ dưới 130% ở quý 4/26–quý 1/27.",
+  "Tăng vốn bằng phát hành giá thấp làm pha loãng trên 15% mà ROE không giữ được.",
+  "NIM quay về dưới 2,7% khi lãi suất huy động tăng."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng CFO (ngân hàng). Dùng chất lượng tài sản: nợ xấu 1,2%, bao phủ 160%, đạt.",
+  "2": "Đạt: LNST quý 3 +28%, 4 quý +28%.",
+  "3": "Đạt một phần: cả nhóm Big 3 cùng bị bán. CTG giảm 27%, sâu hơn trung vị ngành (−18%). Lý do chung là lo chất lượng tài sản và định giá.",
+  "4": "Đạt: nền 30 phiên 8%, khối lượng 82% mức thường."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 11,
+   "ly_do": "Có chuỗi nhân quả đầy đủ từ NIM tới ROE tới P/B. Chưa có sự kiện kích hoạt riêng; cú hích là quý 4 giữ được nợ xấu và room tín dụng cuối năm.",
+   "bang_chung": [
+    "TCBS 03/11/2026",
+    "bbw.vn 03/11/2026"
+   ]
+  },
+  "bang_chung": {
+   "d": 12,
+   "ly_do": "Số liệu quý 3 khớp giữa nhiều nguồn và facts V4 (đối chiếu 4/4 quý). Chưa đọc thuyết minh nợ nhóm 2 và cơ cấu tái cơ cấu.",
+   "bang_chung": [
+    "facts V4 Q3/26",
+    "trạng thái dữ liệu PARTIAL, đối chiếu 4"
+   ]
+  },
+  "dinh_gia": {
+   "d": 16,
+   "ly_do": "P/B 1,11 lần cho ROE 22,5%. Định giá máy base +65%, bear −5%: biên an toàn rộng.",
+   "bang_chung": [
+    "định giá máy: bear 28,4 / base 49,2 / bull 67,1"
+   ]
+  },
+  "chat_luong": {
+   "d": 10,
+   "ly_do": "Quy mô và hiệu quả đầu ngành. Trừ điểm vì nợ xấu tăng 14% từ đầu năm và áp lực vốn CAR.",
+   "bang_chung": [
+    "cafeland: nợ xấu 25.079 tỷ cuối Q2, +14,4% YTD"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền dưới (10% biên 52 tuần), nền 8% rất chặt. Thanh khoản lớn (hạng 20/120) nên thế nền chỉ 6.",
+   "bang_chung": [
+    "máy: thế nền 6"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Ngân hàng quốc doanh có ROE cao nhất nhóm, giá chỉ 1,1 lần sổ sách.",
+  "now": "Đã dựng bộ đệm dự phòng 160% và NIM đang lên; giá đã điều chỉnh 27%.",
+  "mis": "Thị trường định giá như thể ROE sẽ rơi về 15–16%.",
+  "chg": "Quý 4 và quý 1/27 nợ xấu đi ngang, room tín dụng mới.",
+  "bad": "Nợ xấu bùng lên hoặc tăng vốn pha loãng mạnh.",
+  "miss": "Mã lớn, nhiều người theo dõi; P/B thấp có thể kéo dài nhiều quý.",
+  "alt": "VCB an toàn hơn nhưng đắt gấp đôi; BID rẻ nhưng nợ xấu lớn nhất nhóm."
+ }
+}

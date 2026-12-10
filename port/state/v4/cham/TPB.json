@@ -1,0 +1,94 @@
+{
+ "ma": "TPB",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "TPB chỉ giao dịch 0,75 lần sổ sách dù ROE 17,9% và lợi nhuận quý 3 tăng mạnh. Giá rẻ có lý do: bao phủ nợ xấu chỉ 57%, nợ nhóm 2 2,6%.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Tổng tài sản gần 600.000 tỷ, tín dụng +13% so với cùng kỳ, huy động +16%.",
+   "bang_chung": [
+    "thitruongtaichinhtiente: tổng tài sản gần 600.000 tỷ",
+    "facts V4: tăng cho vay 13,1%, tiền gửi 15,9%"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNTT 9 tháng 7.464 tỷ (+23%), suy ra quý 3 ~2.800 tỷ (+~47%). Facts V4 ghi LNST quý 3 +57%.",
+   "bang_chung": [
+    "vnbusiness: 9T LNTT 7.464 tỷ +23,4%",
+    "baomoi: 6T LNTT 4.668 tỷ",
+    "facts V4: isa22 Q3/26 2.393 tỷ"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "ROE ~17% thì P/B hợp lý 1,0–1,3 lần, tức 16–21 nghìn.",
+   "bang_chung": [
+    "định giá máy: bvps 16,48, base 21,8"
+   ]
+  }
+ ],
+ "da_vao_gia": "Thị trường chưa trả cho tăng trưởng, vì bộ đệm nợ xấu mỏng. Một báo cáo (MBS) ghi LNST quý 3 +12,7%, lệch với facts V4 (+57%) và với phép trừ 9T − 6T. Cần đối chiếu BCTC gốc.",
+ "sai_khi": [
+  "Bao phủ nợ xấu dưới 50% hoặc nợ nhóm 2 trên 3%.",
+  "Lợi nhuận quý 4 giảm vì phải trích dự phòng bù."
+ ],
+ "bon_dieu_kien": {
+  "1": "Không áp dụng CFO. Chất lượng tài sản yếu: bao phủ 57%.",
+  "2": "Đạt: quý 3 +57% (facts), 4 quý +29%.",
+  "3": "Đạt: −21%, gần trung vị ngành.",
+  "4": "Đạt: nền 9%, khối lượng 87%."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 8,
+   "ly_do": "Lợi nhuận tăng nhanh nhưng phần lớn nhờ dự phòng thấp, không có cú hích riêng.",
+   "bang_chung": [
+    "facts V4",
+    "vnbusiness Q3/26"
+   ]
+  },
+  "bang_chung": {
+   "d": 9,
+   "ly_do": "Có mâu thuẫn số liệu quý 3 giữa các nguồn, cần BCTC gốc.",
+   "bang_chung": [
+    "MBS: LNST Q3 1.714 tỷ +12,7%",
+    "facts V4: 2.393 tỷ"
+   ]
+  },
+  "dinh_gia": {
+   "d": 15,
+   "ly_do": "P/B 0,75 lần, định giá máy bear +12%.",
+   "bang_chung": [
+    "định giá máy: bear 13,8 / base 21,8"
+   ]
+  },
+  "chat_luong": {
+   "d": 7,
+   "ly_do": "ROE tốt nhưng bao phủ nợ xấu 57%, nhóm 2 cao.",
+   "bang_chung": [
+    "facts V4: bao_phu 0,57, no_nhom_2 2,6%"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền 9% chặt, nhưng vị trí 20% biên và thanh khoản hạng 36. Thế nền 6.",
+   "bang_chung": [
+    "máy: thế nền 6"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Ngân hàng tăng trưởng nhanh, giá dưới sổ sách.",
+  "now": "Lợi nhuận quý 3 bứt lên, cổ phiếu nằm nền chặt.",
+  "mis": "Thị trường định giá như ngân hàng có ROE dưới 12%.",
+  "chg": "Bao phủ nợ xấu lên trên 80% mà lợi nhuận vẫn tăng.",
+  "bad": "Trích lập bù làm lợi nhuận đi lùi.",
+  "miss": "Lợi nhuận hiện tại có thể đang được làm đẹp bằng dự phòng thấp.",
+  "alt": "CTG có ROE cao hơn và bộ đệm 160%, giá P/B 1,1."
+ }
+}

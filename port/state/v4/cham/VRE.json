@@ -1,0 +1,100 @@
+{
+ "ma": "VRE",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "VRE giảm 37% từ đỉnh, giá ≈ 1,0 lần sổ sách, lợi nhuận cốt lõi cho thuê vẫn tăng 8–9%. Nhưng quý 4/26 sẽ báo lợi nhuận giảm mạnh so với nền một lần (Nguyễn Chí Thanh), CFO 4 quý âm và tiền đang nằm ở các khoản liên quan nhóm Vingroup.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Doanh thu cho thuê quý 3 2.285 tỷ (+8%), 9 tháng +9%. Vincom Plaza Đan Phượng lấp đầy 100%, quý 4 không mở thêm.",
+   "bang_chung": [
+    "24hmoney Q3/26: cho thuê +8%, không khai trương Q4"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST quý 3 1.522 tỷ (+11%). Quý 4/25 có ~1.891 tỷ thu nhập tài chính một lần, nên quý 4/26 sẽ giảm mạnh so với cùng kỳ. Biên gộp cho thuê quý 3 giảm về 53%.",
+   "bang_chung": [
+    "24hmoney: biên gộp cho thuê Q3 53% (Q2 61,1%)",
+    "VDSC: Q4/25 có 1.891 tỷ một lần"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Lợi nhuận cốt lõi ~5.500 tỷ/năm, EPS ~2,4. P/E cốt lõi ~10 lần cho tài sản bán lẻ dẫn đầu.",
+   "bang_chung": [
+    "MBS: LNST 2026F 5.454 tỷ, 2027F 6.502 tỷ",
+    "facts V4: bvps 22,8"
+   ]
+  }
+ ],
+ "da_vao_gia": "Tin quý 4 giảm đã được nhiều báo cáo nói trước; giá −37% phần lớn đã phản ánh. Chưa rõ là CFO âm: tiền đi đâu.",
+ "sai_khi": [
+  "CFO vẫn âm sau quý 4/26, hoặc tiền tiếp tục cho bên liên quan vay hoặc mua trái phiếu nội bộ.",
+  "Biên gộp cho thuê dưới 55% hai quý liên tiếp.",
+  "Kế hoạch 2027 không có trung tâm mới."
+ ],
+ "bon_dieu_kien": {
+  "1": "Trượt: CFO/LNST 4 quý −0,18.",
+  "2": "Trượt: lợi nhuận 4 quý phồng vì nền một lần.",
+  "3": "Đạt: cả nhóm BĐS giảm 42%.",
+  "4": "Đạt: nền 6%, khối lượng 76%."
+ },
+ "can_the_catalyst": false,
+ "giai_thich_chu_ky": "Máy cờ đỉnh chu kỳ vì khoản một lần quý 4/25. Catalyst chấm thấp (8), không dựa vào mức tăng này.",
+ "dinh_gia_rieng": {
+  "phuong_phap": "P/E trên lợi nhuận cốt lõi cho thuê",
+  "gia_dinh": "EPS cốt lõi 2027 ≈ 2,6 (LNST 6.000 tỷ / ~2.272 triệu cp); P/E 9 / 11 / 14.",
+  "bear": "2,4 × 9 = 22 (−7%)",
+  "base": "2,6 × 11 = 29 (+21%)",
+  "bull": "2,8 × 14 = 39 (+66%)"
+ },
+ "diem": {
+  "catalyst": {
+   "d": 8,
+   "ly_do": "Cho thuê tăng đều nhưng không có cú hích trong 1–2 quý tới; quý 4 sẽ ra tin giảm.",
+   "bang_chung": [
+    "24hmoney Q3/26"
+   ]
+  },
+  "bang_chung": {
+   "d": 10,
+   "ly_do": "Số liệu khớp, nhưng chưa đọc thuyết minh để biết vì sao CFO âm (cho vay, trái phiếu).",
+   "bang_chung": [
+    "facts V4: cfo_ttm −1.331 tỷ, fcf −4.769 tỷ"
+   ]
+  },
+  "dinh_gia": {
+   "d": 13,
+   "ly_do": "Định giá riêng base +21%, bear −7%.",
+   "bang_chung": [
+    "định giá riêng"
+   ]
+  },
+  "chat_luong": {
+   "d": 7,
+   "ly_do": "Tài sản tốt, nợ thấp, nhưng CFO âm và rủi ro bên liên quan.",
+   "bang_chung": [
+    "mekongasean: nắm hơn 2.200 tỷ trái phiếu"
+   ]
+  },
+  "thoi_diem": {
+   "d": 9,
+   "ly_do": "Nền 6% rất chặt, nền dưới (14%), ít người để ý. Thế nền 9.",
+   "bang_chung": [
+    "máy: thế nền 9"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Chủ trung tâm thương mại lớn nhất, giá bằng sổ sách.",
+  "now": "Nền giá 6% rất chặt, tin xấu quý 4 đã được biết trước.",
+  "mis": "Thị trường gộp VRE vào rủi ro chung nhóm Vingroup.",
+  "chg": "CFO dương trở lại, cho thuê tăng 10% trong 2027.",
+  "bad": "Tiền tiếp tục chảy sang bên liên quan.",
+  "miss": "Rủi ro quản trị không đo được bằng số.",
+  "alt": "Không có mã niêm yết cùng mô hình; KDH/NLG là BĐS dân cư, khác hẳn."
+ }
+}

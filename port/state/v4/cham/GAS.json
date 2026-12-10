@@ -1,0 +1,109 @@
+{
+ "ma": "GAS",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "phuc_hoi_chu_ky",
+ "luan_diem": "GAS giảm 43% từ đỉnh dù lãi quý 3 +80%: thị trường đang định giá theo kịch bản giá dầu quay về mức thường. Với 50.800 tỷ tiền mặt (gần 22 nghìn/cp) và EPS bình thường hoá ~5, mức giá 71 không đắt, nhưng biên an toàn chưa lớn.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "sự kiện",
+   "noi_dung": "Brent bình quân quý 3/26 97 USD (+41%), tháng 10 ~125 USD, rồi giảm về ~90 USD đầu tháng 11.",
+   "bang_chung": [
+    "Vietstock ngành dầu khí Q3/26: Brent Q3 97,0 USD; T10 125 USD; 92,1 USD ngày 11/11"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Biên gộp quý 3 15,7% (cùng kỳ 11,5%), sản lượng khí khô và LNG +24%, LNST 4.576 tỷ (+80%). 9 tháng vượt 50% kế hoạch.",
+   "bang_chung": [
+    "24hmoney: biên gộp 15,7%, LNST +80%",
+    "TBTC: 9T LNST 13.595 tỷ +33,5%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "Giá dầu về 75–85 USD thì EPS về ~5. Với P/E 15 lần thì giá trị ~78. Tiền mặt ròng ~20 nghìn/cp là đệm.",
+   "bang_chung": [
+    "facts V4: nợ vay ròng/vốn −0,62, cfo_ttm 12.562 tỷ",
+    "baophapluat 04/11/2026: tiền và tiền gửi 50.800 tỷ"
+   ]
+  },
+  {
+   "buoc": "kỳ vọng thị trường",
+   "noi_dung": "Cổ phiếu đã tách khỏi giá dầu (tương quan với Brent ~0) và giao dịch cùng rổ năng lượng Nhà nước. Lực kéo tiếp theo là dự án Lô B Ô Môn và câu chuyện thoái vốn.",
+   "bang_chung": [
+    "elibook 30/11/2026: tương quan GAS–PLX 0,92, với Brent ~0",
+    "baophapluat 18/11/2026: chờ lực đẩy Lô B Ô Môn"
+   ]
+  }
+ ],
+ "da_vao_gia": "Lợi nhuận đỉnh từ dầu 2026 thị trường đã bỏ qua (giá giảm 43%). Chưa vào giá là sản lượng khí mới từ Lô B, nhưng mốc thời gian còn xa.",
+ "sai_khi": [
+  "Brent dưới 70 USD kéo dài, EPS 2027 dưới 4,5.",
+  "Lô B Ô Môn chậm thêm một năm nữa.",
+  "Phải thu từ EVN và POW tăng tiếp, nợ khó đòi quay lại."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt: CFO/LNST 0,85.",
+  "2": "Đạt: quý 3 +80%, 4 quý +22%.",
+  "3": "Trượt: giảm sâu hơn ngành (−43% so với −25%). Lý do là lợi nhuận đỉnh dầu bị chiết khấu, không phải lỗi riêng của công ty.",
+  "4": "Đạt một phần: khối lượng cạn 62%, nhưng nền 15% chưa chặt."
+ },
+ "can_the_catalyst": false,
+ "giai_thich_chu_ky": "Máy không cờ đỉnh (tỷ lệ 1,22). Chấm catalyst ≤ 10 vì phần lợi nhuận đỉnh dầu không được coi là catalyst.",
+ "dinh_gia_rieng": {
+  "phuong_phap": "P/E trên EPS bình thường hoá theo giá dầu 75–85 USD",
+  "gia_dinh": "EPS 2027: bear 4,5 / base 5,2 / bull 6,0 (2025 ~4,9; 2026 ~6,6 nhờ dầu đỉnh). P/E 12 / 15 / 17; tiền mặt ròng ~20 nghìn/cp không cộng thêm để tránh đếm trùng lãi tiền gửi.",
+  "bear": "4,5 × 12 = 54 (−24%)",
+  "base": "5,2 × 15 = 78 (+10%)",
+  "bull": "6,0 × 17 = 102 (+43%)"
+ },
+ "diem": {
+  "catalyst": {
+   "d": 9,
+   "ly_do": "Lô B Ô Môn và thoái vốn là câu chuyện dài, chưa có mốc chắc. Lợi nhuận tăng nhờ dầu không tính.",
+   "bang_chung": [
+    "baophapluat 18/11/2026",
+    "elibook 30/11/2026"
+   ]
+  },
+  "bang_chung": {
+   "d": 12,
+   "ly_do": "Số liệu khớp nhiều nguồn và facts V4.",
+   "bang_chung": [
+    "facts V4 Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 11,
+   "ly_do": "Định giá riêng base +10%, bear −24%. Rẻ so với chất lượng nhưng chưa có biên an toàn lớn.",
+   "bang_chung": [
+    "định giá riêng"
+   ]
+  },
+  "chat_luong": {
+   "d": 13,
+   "ly_do": "Độc quyền hạ tầng khí, tiền mặt ròng lớn, ROE 21%.",
+   "bang_chung": [
+    "facts V4: roe 0,211, FCF 8.088 tỷ"
+   ]
+  },
+  "thoi_diem": {
+   "d": 7,
+   "ly_do": "Nền dưới (18% biên), khối lượng cạn 62% nhưng nền 15% chưa chặt. Thế nền 7.",
+   "bang_chung": [
+    "máy: thế nền 7"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Doanh nghiệp độc quyền khí, tiền mặt ròng ~20 nghìn/cp, giá đã giảm 43%.",
+  "now": "Thị trường đã chiết khấu hết lợi nhuận đỉnh dầu; khối lượng đang cạn.",
+  "mis": "Định giá như thể lợi nhuận về mức thấp của 2025 và ở yên đó.",
+  "chg": "Lô B Ô Môn cấp khí, sản lượng LNG tăng.",
+  "bad": "Dầu dưới 70 USD lâu dài, phải thu điện tăng.",
+  "miss": "Lợi nhuận 2027 chắc chắn giảm so với 2026; tin xấu theo quý sẽ còn.",
+  "alt": "PVS/PVD hưởng lợi Lô B trực tiếp hơn nhưng biến động mạnh hơn."
+ }
+}

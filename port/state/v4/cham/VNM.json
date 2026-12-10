@@ -1,0 +1,94 @@
+{
+ "ma": "VNM",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "bi_ha_dinh_gia",
+ "luan_diem": "Vinamilk đã quay lại tăng trưởng doanh thu nội địa (+11% 9 tháng) sau tái định vị thương hiệu, ROE 31%, tiền mặt ròng, FCF 7.800 tỷ. Giá chỉ ~10 lần lợi nhuận: thị trường vẫn định giá như giai đoạn đi lùi 2022–2024.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Doanh thu nội địa quý 3 +8,8%, 9 tháng +11,1%; nước ngoài 9 tháng +27,9%. Kênh cửa hàng và thương mại điện tử tăng hai chữ số.",
+   "bang_chung": [
+    "baovanhoa: nội địa Q3 14.718 tỷ +8,8%, 9T +11,1%",
+    "thitruongtaichinhtiente 09/11/2026: nước ngoài 9T +27,9%"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "LNST 9 tháng 8.605 tỷ (+30,6%), quý 3 +17%. Lợi nhuận từ bán hàng quý 3 chỉ +5,4% vì biên gộp giảm về 41,4%; phần còn lại đến từ tài chính và công ty liên kết.",
+   "bang_chung": [
+    "baophapluat 31/10/2026: LNST 9T 8.605 tỷ +30,6%",
+    "bbw.vn: lợi nhuận bán hàng Q3 +5,4%, biên gộp 41,4%"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "EPS TTM 5,5; P/E 10 lần cho ROE 31% và cổ tức cao. P/E 13–15 lần (mức trung bình dài hạn thấp) ứng với 71–82.",
+   "bang_chung": [
+    "facts V4: roe_ttm 0,311, nợ vay ròng/EBITDA −1,07, fcf_ttm 7.828 tỷ",
+    "định giá máy: base 81,6"
+   ]
+  }
+ ],
+ "da_vao_gia": "Một phần đã vào giá: cổ phiếu đã hồi từ đáy. Phần chưa vào giá là tăng trưởng nội địa bền vững; P/E 10 lần vẫn là định giá của doanh nghiệp đi lùi.",
+ "sai_khi": [
+  "Doanh thu nội địa quý 4/26–quý 1/27 quay về dưới +3%.",
+  "Biên gộp giảm dưới 40% hai quý liên tiếp vì giá sữa bột nguyên liệu.",
+  "Lợi nhuận tăng chủ yếu nhờ tài chính và liên kết, còn lợi nhuận bán hàng đi ngang."
+ ],
+ "bon_dieu_kien": {
+  "1": "Đạt: CFO/LNST 0,83.",
+  "2": "Trượt nhẹ: quý 3 +17% thấp hơn 4 quý +31%. Lợi nhuận lõi chỉ +5%, đang chậm lại.",
+  "3": "Đạt: giảm 19%, bằng trung vị ngành.",
+  "4": "Đạt: nền 9%, khối lượng 74%."
+ },
+ "can_the_catalyst": false,
+ "diem": {
+  "catalyst": {
+   "d": 10,
+   "ly_do": "Phục hồi nội địa là thật và đã 3 quý. Nhưng lợi nhuận lõi quý 3 chậm lại (+5%) nên chưa có cú hích mới.",
+   "bang_chung": [
+    "baovanhoa Q3/26",
+    "bbw.vn Q3/26"
+   ]
+  },
+  "bang_chung": {
+   "d": 12,
+   "ly_do": "Số liệu khớp nhiều nguồn và facts V4. Chưa tách thu nhập liên kết trong thuyết minh.",
+   "bang_chung": [
+    "facts V4 Q3/26"
+   ]
+  },
+  "dinh_gia": {
+   "d": 15,
+   "ly_do": "P/E 10 lần, định giá máy base +48%, bear −2%.",
+   "bang_chung": [
+    "định giá máy: bear 54,2 / base 81,6 / bull 104"
+   ]
+  },
+  "chat_luong": {
+   "d": 13,
+   "ly_do": "ROE 31%, tiền mặt ròng, FCF dương mạnh, thương hiệu dẫn đầu.",
+   "bang_chung": [
+    "facts V4"
+   ]
+  },
+  "thoi_diem": {
+   "d": 6,
+   "ly_do": "Nền 9% chặt nhưng vị trí 24% biên 52 tuần, thanh khoản lớn (hạng 35). Thế nền 6.",
+   "bang_chung": [
+    "máy: thế nền 6"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Doanh nghiệp tiêu dùng chất lượng hàng đầu, giá 10 lần lợi nhuận.",
+  "now": "Nội địa đã tăng trở lại 3 quý liên tiếp; biên gộp 9 tháng vẫn cao hơn cùng kỳ.",
+  "mis": "Thị trường còn định giá như giai đoạn suy giảm 2022–2024.",
+  "chg": "Lợi nhuận bán hàng tăng trên 10% trong 2027.",
+  "bad": "Giá nguyên liệu bào mòn biên gộp, tăng trưởng chỉ đến từ tài chính.",
+  "miss": "Mã quen thuộc, ít bất ngờ; upside chủ yếu từ mở rộng P/E chậm.",
+  "alt": "MCH tăng trưởng tốt hơn nhưng đắt hơn gấp đôi."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "ma": "HAG",
+ "ky": "2026Q4",
+ "nguoi_cham": "Claude (Opus 5.5)",
+ "ngay": "2026-12-10",
+ "loai_co_hoi": "tai_cau_truc",
+ "luan_diem": "HAG đã qua tái cấu trúc nợ, sầu riêng thu hoạch gấp đôi. Nhưng lợi nhuận 4 quý bị phồng bởi khoản miễn lãi trái phiếu, quý 3 lãi giảm 2%, nợ vay dài hạn đang tăng lại để trồng cà phê.",
+ "chuoi_nhan_qua": [
+  {
+   "buoc": "hoạt động",
+   "noi_dung": "Sầu riêng 9 tháng 7.500 tấn, gấp đôi cả năm 2025; chuyển sang cà phê và dâu tằm.",
+   "bang_chung": [
+    "nguoiquansat 24/09/2026: 7.500 tấn",
+    "nhadautu: dồn lực cà phê, dâu tằm"
+   ]
+  },
+  {
+   "buoc": "chỉ tiêu tài chính",
+   "noi_dung": "Doanh thu quý 3 ~1.900 tỷ đi ngang, lãi ròng 406 tỷ (−2%). 9 tháng 2.400 tỷ phần lớn nhờ miễn lãi trái phiếu.",
+   "bang_chung": [
+    "baophapluat: Q3 lãi 406 tỷ −2%",
+    "vnbusiness: lợi nhuận đột biến từ miễn giảm lãi trái phiếu"
+   ]
+  },
+  {
+   "buoc": "giá trị",
+   "noi_dung": "EPS lõi ~1,5 (trung vị 3 năm), P/E ~9 lần ở giá 14.",
+   "bang_chung": [
+    "định giá máy: EPS lõi 2,07, cảnh báo EPS TTM lệch trung vị"
+   ]
+  }
+ ],
+ "da_vao_gia": "Thị trường đã nhận ra lợi nhuận một lần (giá −24%). Chưa vào giá là việc niêm yết công ty con, nhưng chưa có mốc.",
+ "sai_khi": [
+  "Nợ vay tăng tiếp mà doanh thu không tăng.",
+  "Giá sầu riêng xuất khẩu giảm mạnh."
+ ],
+ "bon_dieu_kien": {
+  "1": "Trượt nhẹ: CFO/LNST 0,79.",
+  "2": "Trượt: quý 3 −2%.",
+  "3": "Đạt một phần.",
+  "4": "Đạt: nền 7%, khối lượng 87%."
+ },
+ "can_the_catalyst": true,
+ "the_catalyst": {
+  "chi_truoc": "Chi phí phát triển vườn cà phê tăng mạnh (chưa có số trong facts).",
+  "hoa_von": "",
+  "dieu_kien_can": "",
+  "dieu_kien_du": "",
+  "tien_ve": ""
+ },
+ "giai_thich_chu_ky": "Máy cờ đỉnh chu kỳ vì khoản miễn lãi trái phiếu. Catalyst chấm 7.",
+ "diem": {
+  "catalyst": {
+   "d": 7,
+   "ly_do": "Niêm yết công ty con và cà phê là chuyện dài, phải chi tiền trước, thẻ catalyst chưa đủ số.",
+   "bang_chung": [
+    "nhadautu",
+    "baophapluat"
+   ]
+  },
+  "bang_chung": {
+   "d": 9,
+   "ly_do": "Chưa tách được lợi nhuận lõi theo mảng.",
+   "bang_chung": [
+    "facts V4"
+   ]
+  },
+  "dinh_gia": {
+   "d": 9,
+   "ly_do": "P/E lõi ~9 lần, không rẻ nổi bật.",
+   "bang_chung": [
+    "định giá máy: base +69% nhưng dựa trên EPS TTM phồng"
+   ]
+  },
+  "chat_luong": {
+   "d": 6,
+   "ly_do": "Nợ vay tăng lại, lịch sử quản trị rủi ro cao.",
+   "bang_chung": [
+    "facts V4: nợ vay 8.724 tỷ"
+   ]
+  },
+  "thoi_diem": {
+   "d": 8,
+   "ly_do": "Nền 7% chặt, nền dưới, ít người để ý.",
+   "bang_chung": [
+    "máy: thế nền 9"
+   ]
+  }
+ },
+ "pitch": {
+  "why": "Nông nghiệp đã sạch nợ cũ, sầu riêng tăng sản lượng.",
+  "now": "Nền chặt ở vùng thấp.",
+  "mis": "Không rõ; lợi nhuận lõi chưa tăng.",
+  "chg": "Niêm yết công ty con hoặc cà phê cho thu hoạch.",
+  "bad": "Nợ tăng lại, chi phí vườn mới đè lợi nhuận.",
+  "miss": "Lợi nhuận một lần làm đẹp số.",
+  "alt": "DBC nếu muốn nông nghiệp có dòng tiền ổn định hơn."
+ }
+}
