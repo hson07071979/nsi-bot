@@ -32,7 +32,7 @@ def _q(S, k, n=7):
 
 
 # ---------------------------------------------------------------- doanh nghiệp
-def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None):
+def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=None, chia=0.3):
     """q4: dict(dt, bien, bh, ql, khac). kb: {k: dict(dt, bien, bh, ql, khac)} (tỷ). pe: {k: P/E}.
     a25: ghi đè số 2025A (khi BCTC 2025 không so sánh được, vd FPT tách FPT Telecom)."""
     S = so_lieu(ma); cp = S['cp_trieu']; gia = gia or S['gia']
@@ -52,12 +52,20 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None):
         x = dict(kb[k]); x['lg'] = x['dt'] * x['bien']; x['lntt'] = x['lg'] - x['bh'] - x['ql'] + x['khac']; x['lnm'] = x['lntt'] * tl_ln
         K[k] = x
     EPS = {k: K[k]['lnm'] / cp * 1000 for k in KS}
-    GT = {k: r100(EPS[k] * pe[k]) for k in KS}
+    v26 = (S['vcsh'][-1] if S.get('vcsh') else 0) + q['lnm']
+    for k in KS:
+        K[k]['bvps'] = (v26 + K[k]['lnm'] * (1 - chia)) / cp * 1000
+        K[k]['roe'] = K[k]['lnm'] / ((v26 + v26 + K[k]['lnm'] * (1 - chia)) / 2) if v26 > 0 else None
+    if dg == 'pb':
+        GT = {k: r100(K[k]['bvps'] * pb[k]) for k in KS}
+    else:
+        GT = {k: r100(EPS[k] * pe[k]) for k in KS}
     TL = {k: GT[k] / gia - 1 for k in KS}
     b = K['co_so']
-    hs = pe['co_so'] / cp * 1000 * tl_ln            # đ/cp cho mỗi tỷ LNTT
-    dnh = dict(pe=round(EPS['co_so']), bien=round(b['dt'] * 0.01 * hs), dt=round(b['dt'] * 0.05 * b['bien'] * hs),
-               cp=round((b['bh'] + b['ql']) * 0.05 * hs))
+    pe_ngam = GT['co_so'] / EPS['co_so'] if EPS['co_so'] > 0 else (pe or {}).get('co_so', 10)
+    hs = pe_ngam / cp * 1000 * tl_ln            # đ/cp cho mỗi tỷ LNTT
+    dnh = dict(pe=round(abs(EPS['co_so'])) if dg == 'pe' else round(K['co_so']['bvps'] * 0.1), bien=round(abs(b['dt'] * 0.01 * hs)),
+               dt=round(abs(b['dt'] * 0.05 * b['bien'] * hs)), cp=round(abs((b['bh'] + b['ql']) * 0.05 * hs)))
     cau = [['Doanh thu (giữ biên 2026E)', round((b['dt'] - E['dt']) * E['bien'] * tl_ln)],
            ['Biên gộp', round(b['dt'] * (b['bien'] - E['bien']) * tl_ln)],
            ['Bán hàng, quản lý', round(-((b['bh'] + b['ql']) - (E['bh'] + E['ql'])) * tl_ln)],
@@ -66,7 +74,7 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None):
     cau.append(['Thuế, cổ đông thiểu số', du])
     if abs(cau[-1][1]) < 50: cau[-2][1] += cau[-1][1]; cau.pop()
     return dict(loai='dn', ma=ma, S=S, cp=cp, gia=gia, Q=Q, D=D, A=A, q4=q, E=E, K=K, pe=pe, EPS=EPS, GT=GT, TL=TL,
-                dn=dnh, cau=cau, tl_ln=tl_ln, b=b)
+                dn=dnh, cau=cau, tl_ln=tl_ln, b=b, dg=dg, pb=pb, v26=v26, chia=chia, pe_ngam=pe_ngam)
 
 
 # ---------------------------------------------------------------- ngân hàng
@@ -120,8 +128,13 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
     T.update(thong_tin or {})
     R['thong_tin'] = T
     if M['loai'] == 'dn':
-        R['dinh_gia'] = dict(phuong_phap=phuong_phap or 'P/E × LN cổ đông 2027E · P/E neo vào lãi suất',
-                             **{k: dict(gia=M['GT'][k], eps=round(M['EPS'][k]), pe=M['pe'][k]) for k in KS})
+        laPB = M.get('dg') == 'pb'
+        if laPB:
+            R['dinh_gia'] = dict(phuong_phap=phuong_phap or 'P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E',
+                                 **{k: dict(gia=M['GT'][k], eps=round(K[k]['bvps']), pe=M['pb'][k]) for k in KS})
+        else:
+            R['dinh_gia'] = dict(phuong_phap=phuong_phap or 'P/E × LN cổ đông 2027E · P/E neo vào lãi suất',
+                                 **{k: dict(gia=M['GT'][k], eps=round(M['EPS'][k]), pe=M['pe'][k]) for k in KS})
         eps = lambda x: round(x / M['cp'] * 1000)
         R['du_phong'] = dict(cot=nam, dong=[
             dict(ten='Doanh thu (tỷ)', gt=[round(A['dt']), round(E['dt']), round(b['dt'])]),
@@ -129,7 +142,9 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
             dict(ten='LN cổ đông (tỷ)', gt=[round(A['lnm']), round(E['lnm']), round(b['lnm'])], dam=True),
             dict(ten='Tăng trưởng', gt=[None, round((E['lnm'] / A['lnm'] - 1) * 100, 1), round((b['lnm'] / E['lnm'] - 1) * 100, 1)], dv='pct'),
             dict(ten='EPS (đ)', gt=[eps(A['lnm']), eps(E['lnm']), round(M['EPS']['co_so'])]),
-            dict(ten='P/E tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True)],
+            dict(ten='Sổ sách/cp cuối kỳ (đ)', gt=[None, round(M['v26'] / M['cp'] * 1000), round(b['bvps'])]) if laPB else
+            dict(ten='P/E tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True),
+            *([dict(ten='P/B tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True, goc='Sổ sách')] if laPB else [])],
             ghi=ghi_dp or f'2026E = 9 tháng BCTC + Q4 ước tính. EPS theo {f1(M["cp"])} triệu cổ phiếu.')
         dong = lambda t, f, **kw: dict(ten=t, gt=[round(f(A)), round(f(E)), round(f(b))], **kw)
         R['trang2'] = dict(
@@ -139,12 +154,15 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
                 dong('Bán hàng + quản lý (tỷ)', lambda x: x['bh'] + x['ql']), dong('Tài chính, liên kết, khác (tỷ)', lambda x: x['khac']),
                 dong('LNTT (tỷ)', lambda x: x['lntt'], tang=True), dong('LN cổ đông (tỷ)', lambda x: x['lnm'], tang=True, dam=True)])],
                 ghi=ghi_mang or f'Q4/2026E: DT {f0(Q4["dt"])} tỷ, biên gộp {f1(Q4["bien"] * 100)}% → LN cổ đông {f0(Q4["lnm"])} tỷ.'),
-            dinh_gia_phan=dict(cot=['Xấu', 'Cơ sở', 'Tốt'], dong=[
+            dinh_gia_phan=dict(cot=['Xấu', 'Cơ sở', 'Tốt'], dong=([
+                dict(ten='LN cổ đông 2027E (tỷ)', gt=[round(K[k]['lnm']) for k in KS]),
+                dict(ten='Sổ sách/cp cuối 2027E (đ)', gt=[round(K[k]['bvps']) for k in KS]),
+                dict(ten='P/B', gt=[M['pb'][k] for k in KS])] if laPB else [
                 dict(ten='LN cổ đông 2027E (tỷ)', gt=[round(K[k]['lnm']) for k in KS]),
                 dict(ten='EPS 2027E (đ)', gt=[round(M['EPS'][k]) for k in KS]),
-                dict(ten='P/E', gt=[M['pe'][k] for k in KS]),
+                dict(ten='P/E', gt=[M['pe'][k] for k in KS])]) + [
                 dict(ten='Giá trị mỗi cổ phiếu (đ)', gt=[M['GT'][k] for k in KS], dam=True)], ghi=ghi_dinh_gia),
-            do_nhay=[dict(bien='P/E ±1 lần', gt=M['dn']['pe']), dict(bien='Biên gộp 2027 ±1 điểm %', gt=M['dn']['bien']),
+            do_nhay=[dict(bien='P/B ±0,1 lần' if laPB else 'P/E ±1 lần', gt=M['dn']['pe']), dict(bien='Biên gộp 2027 ±1 điểm %', gt=M['dn']['bien']),
                      dict(bien='Doanh thu 2027 ±5%', gt=M['dn']['dt']), dict(bien='Chi phí bán hàng + QL ±5%', gt=M['dn']['cp'])])
         D = M['D']
         vh = van_hanh or [

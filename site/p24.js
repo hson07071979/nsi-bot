@@ -134,19 +134,24 @@ function ptDanhSach(root, idx) {
 
 /* ---------------- biểu đồ SVG nhỏ ---------------- */
 const PT_MAU = ['var(--accent)', 'var(--s2)', 'var(--s3)', 'var(--s4)'];
-function ptCot(nhan, chuoi, o = {}) {           // cột nhóm hoặc chồng
+function ptCot(nhan, chuoi, o = {}) {           // cột nhóm hoặc chồng; có giá trị âm (lỗ) thì vẽ dưới trục 0
   const W = o.w || 520, H = o.h || 190, l = 44, b = 26, t = 14, ch = o.chong;
-  const tong = nhan.map((_, i) => ch ? chuoi.reduce((s, c) => s + (c.gt[i] || 0), 0) : Math.max(...chuoi.map(c => c.gt[i] || 0)));
-  const mx = Math.max(...tong) * 1.12 || 1, bw = (W - l - 8) / nhan.length;
-  const y = v => t + (H - t - b) * (1 - v / mx);
+  const tong = nhan.map((_, i) => ch ? chuoi.reduce((s, c) => s + Math.max(0, c.gt[i] || 0), 0) : Math.max(...chuoi.map(c => c.gt[i] || 0)));
+  const am = Math.min(0, ...nhan.map((_, i) => ch ? chuoi.reduce((s, c) => s + Math.min(0, c.gt[i] || 0), 0) : Math.min(...chuoi.map(c => c.gt[i] || 0))));
+  const mx = (Math.max(...tong, 0) * 1.12) || 1, mn = am * 1.12, bw = (W - l - 8) / nhan.length;
+  const y = v => t + (H - t - b) * (mx - v) / (mx - mn);
   let s = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
-  for (let k = 0; k <= 4; k++) { const v = mx * k / 4; s += `<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${l - 6}" y="${y(v) + 4}" font-size="10" text-anchor="end" fill="var(--text-muted)">${ptF0(v)}</text>`; }
+  for (let k = 0; k <= 4; k++) { const v = mn + (mx - mn) * k / 4; s += `<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${l - 6}" y="${y(v) + 4}" font-size="10" text-anchor="end" fill="var(--text-muted)">${ptF0(v)}</text>`; }
+  if (mn < 0) s += `<line x1="${l}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--text-muted)"/>`;
+  const cot = (x, w, v, mau, ten) => `<rect x="${x}" y="${Math.min(y(0), y(v))}" width="${w}" height="${Math.abs(y(0) - y(v))}" fill="${v < 0 ? 'var(--critical)' : mau}" rx="2"><title>${esc(ten)}: ${ptF0(v)}</title></rect>`;
   nhan.forEach((n, i) => {
     const x0 = l + i * bw + bw * 0.15, w = bw * 0.7;
-    if (ch) { let acc = 0; chuoi.forEach((c, k) => { const v = c.gt[i] || 0; s += `<rect x="${x0}" y="${y(acc + v)}" width="${w}" height="${y(acc) - y(acc + v)}" fill="${PT_MAU[k]}" rx="2"><title>${esc(c.ten)}: ${ptF0(v)}</title></rect>`; acc += v; });
-      s += `<text x="${x0 + w / 2}" y="${y(acc) - 4}" font-size="10.5" text-anchor="middle" fill="var(--text-primary)" font-weight="600">${ptF0(acc)}</text>`; }
-    else { const ww = w / chuoi.length; chuoi.forEach((c, k) => { const v = c.gt[i] || 0; s += `<rect x="${x0 + k * ww}" y="${y(v)}" width="${ww - 2}" height="${y(0) - y(v)}" fill="${PT_MAU[k]}" rx="2"><title>${esc(c.ten)}: ${ptF0(v)}</title></rect>`;
-      if (chuoi.length === 1) s += `<text x="${x0 + w / 2}" y="${y(v) - 4}" font-size="10" text-anchor="middle" fill="var(--text-secondary)">${ptF0(v)}</text>`; }); }
+    if (ch) { let duong = 0, amv = 0; chuoi.forEach((c, k) => { const v = c.gt[i] || 0;
+        if (v >= 0) { s += `<rect x="${x0}" y="${y(duong + v)}" width="${w}" height="${y(duong) - y(duong + v)}" fill="${PT_MAU[k]}" rx="2"><title>${esc(c.ten)}: ${ptF0(v)}</title></rect>`; duong += v; }
+        else { s += `<rect x="${x0}" y="${y(amv)}" width="${w}" height="${y(amv + v) - y(amv)}" fill="var(--critical)" rx="2"><title>${esc(c.ten)}: ${ptF0(v)}</title></rect>`; amv += v; } });
+      s += `<text x="${x0 + w / 2}" y="${y(duong) - 4}" font-size="10.5" text-anchor="middle" fill="var(--text-primary)" font-weight="600">${ptF0(duong + amv)}</text>`; }
+    else { const ww = w / chuoi.length; chuoi.forEach((c, k) => { const v = c.gt[i] || 0; s += cot(x0 + k * ww, ww - 2, v, PT_MAU[k], c.ten);
+      if (chuoi.length === 1) s += `<text x="${x0 + w / 2}" y="${v >= 0 ? y(v) - 4 : y(v) + 12}" font-size="10" text-anchor="middle" fill="var(--text-secondary)">${ptF0(v)}</text>`; }); }
     s += `<text x="${x0 + w / 2}" y="${H - 8}" font-size="10.5" text-anchor="middle" fill="var(--text-muted)">${esc(n)}</text>`;
   });
   return s + '</svg>' + (chuoi.length > 1 ? `<div class="legend">${chuoi.map((c, k) => `<span><i style="background:${PT_MAU[k]}"></i>${esc(c.ten)}</span>`).join('')}</div>` : '');
