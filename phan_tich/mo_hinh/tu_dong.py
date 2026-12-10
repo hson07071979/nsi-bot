@@ -122,7 +122,13 @@ def dung(sp, nganh_sec=None):
                tieu_de=f'{ten_hs} {he("co_so")}: {pc(TL["co_so"])} so với giá',
                noi_dung=cach + f'Xấu {ngh(GT["xau"])} ({ten_hs} {he("xau")}); tốt {ngh(GT["tot"])} ({ten_hs} {he("tot")}).',
                nguon='mô hình')
-    luan = [ld0] + [dict(zip(('so', 'nhan', 'tieu_de', 'noi_dung', 'nguon'), x)) for x in sp.get('ld', [])] + [ldv]
+    lq, dq = M['D']['lnm'], (M['D']['toi'] if laNH else M['D']['dt'])
+    yy = lambda a, c: pc(a / c - 1, 0) if c and c > 0 and a is not None else ('lãi trở lại' if a and a > 0 else '—')
+    ld_so = dict(so=yy(lq[-1], lq[-5]) if lq[-5] and lq[-5] > 0 else f0(lq[-1]), nhan='LN cổ đông Q3/2026 so cùng kỳ' if lq[-5] and lq[-5] > 0 else 'tỷ LN cổ đông Q3/2026',
+                 tieu_de='Quý 3 theo BCTC', nguon='BCTC hợp nhất',
+                 noi_dung=(f'Q3/2026 {"thu nhập hoạt động" if laNH else "doanh thu"} {f0(dq[-1])} tỷ ({yy(dq[-1], dq[-5])}), LN cổ đông {f0(lq[-1])} tỷ ({yy(lq[-1], lq[-5])}). '
+                           f'9 tháng LN cổ đông {f0(sum(lq[4:]))} tỷ ({yy(sum(lq[4:]), sum(lq[:3]))}).'))
+    luan = [ld0] + [dict(zip(('so', 'nhan', 'tieu_de', 'noi_dung', 'nguon'), x)) for x in sp.get('ld', [])] + ([ld_so] if not sp.get('ld') else []) + [ldv]
     tom = (f'LN cổ đông 2026E ~{f0(E["lnm"])} tỷ ({tang(g26)}). Cơ sở 2027: {f0(b["lnm"])} tỷ ({tang(g27)}), {ten_hs} {he("co_so")} → '
            f'{ngh(GT["co_so"])} nghìn đ ({pc(TL["co_so"])}). ' + sp.get('tom', ''))
     q4 = M['q4']
