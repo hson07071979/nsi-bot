@@ -179,6 +179,7 @@ R = dict(
     ),
 )
 
+os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 os.makedirs('phan_tich/bao_cao', exist_ok=True)
 json.dump(R, open('phan_tich/bao_cao/VNM.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('ghi phan_tich/bao_cao/VNM.json', M.GT, {k: round(v, 3) for k, v in M.TL.items()})

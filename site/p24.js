@@ -26,9 +26,29 @@ async function ptLay(url) {
   if (!r.ok) throw new Error(r.status);
   return (_ptCache[url] = await r.json());
 }
+/* Bấm mã ở bất kỳ trang nào (Watchlist, Bộ lọc, Chuông, Chi tiết mã…) -> mở phân tích mã đó.
+   Chỉ áp cho ô .sym chứa đúng một mã có trong rổ 150; bỏ qua ô đã có hành động riêng (onclick, link, nút). */
+let _ptRo = null;
+function ptMaTu(el) {
+  const o = el && el.closest && el.closest('.sym');
+  if (!o || o.closest('[data-pt]') || o.closest('a,button,[onclick]') || o.hasAttribute('onclick')) return null;
+  const tx = (o.firstChild && o.firstChild.nodeType === 3 ? o.firstChild.textContent : o.textContent).trim().split(/\s/)[0];
+  return /^[A-Z][A-Z0-9]{2}$/.test(tx) && _ptRo && _ptRo.has(tx) ? [o, tx] : null;
+}
+function ptGanBam() {
+  if (window._ptGan) return; window._ptGan = 1;
+  ptLay('phan_tich/index.json').then(i => { _ptRo = new Set(i.ds.map(x => x.ma)); }).catch(() => {});
+  const st = document.createElement('style'); st.textContent = '.sym.ptlink{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}';
+  document.head.appendChild(st);
+  document.addEventListener('mouseover', ev => { const k = ptMaTu(ev.target); if (k && !k[0].classList.contains('ptlink')) { k[0].classList.add('ptlink'); k[0].title = 'Xem phân tích ' + k[1]; } });
+  document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('a,button,input,select,[onclick]')) return; const k = ptMaTu(ev.target); if (k) { ev.preventDefault(); moPhanTich(k[1]); } });
+}
+if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ptGanBam); else ptGanBam(); }
+
 function moPhanTich(ma) { _ptMa = ma || null; if (secs.phantich) { secs.phantich.rendered = false; secs.phantich.node.innerHTML = ''; } go('phantich'); }
 
 function pagePhanTich(root) {
+  root.setAttribute('data-pt', '1');
   if (!document.getElementById('ptcss')) {
     const st = document.createElement('style'); st.id = 'ptcss';
     st.textContent = `
@@ -158,6 +178,13 @@ async function ptChiTiet(root, ma) {
     root.querySelector('#ptback').onclick = ev => { ev.preventDefault(); moPhanTich(null); };
     return;
   }
+  const hs = m.he_so_cp && m.he_so_cp !== 1 ? m.he_so_cp : 1;
+  if (hs !== 1 && !r._hs) {   // chia tách / cổ tức cổ phiếu sau ngày viết: đưa giá trị/cp về số CP mới
+    r._hs = hs;
+    ['xau', 'co_so', 'tot'].forEach(k => { r.dinh_gia[k].gia = Math.round(r.dinh_gia[k].gia * hs / 100) * 100; });
+    if (r.dinh_gia.ctck) { r.dinh_gia.ctck.thap = Math.round(r.dinh_gia.ctck.thap * hs / 100) * 100; r.dinh_gia.ctck.cao = Math.round(r.dinh_gia.ctck.cao * hs / 100) * 100; }
+    r.thong_tin.cp_luu_hanh_trieu = r.thong_tin.cp_luu_hanh_trieu / hs;
+  }
   const gia = m.gia || r.gia_tham_chieu, dg = r.dinh_gia, cs = dg.co_so.gia, tn = cs / gia - 1, nh = ptNhan(tn);
   const ngayG = (m.gia ? _ptIdx.ngay : r.ngay_gia).split('-').reverse().join('/');
   const capNhat = r.cap_nhat.split('-').reverse().join('/');
@@ -199,7 +226,7 @@ async function ptChiTiet(root, ma) {
   root.innerHTML = `
   <p style="margin:0 0 8px"><a href="#" id="ptback">← Rổ 150 mã</a></p>
   <div class="pthead"><div><span class="sym">${esc(r.ma)}</span> <span class="muted">${esc(r.ten)}</span>${ban}
-      <div class="muted" style="font-size:12px">PHÂN TÍCH CHUYÊN SÂU · cập nhật ${capNhat} · ${esc(r.ky_so_lieu)} · làm lại: ${esc(r.lam_lai)}</div></div>
+      <div class="muted" style="font-size:12px">PHÂN TÍCH CHUYÊN SÂU · cập nhật ${capNhat} · ${esc(r.ky_so_lieu)} · làm lại: ${esc(r.lam_lai)}${r._hs ? ` · giá trị đã chia theo số cổ phiếu mới (×${ptF1(r._hs, 3)}) — các bảng trang 2 vẫn theo số cổ phiếu lúc viết` : ''}</div></div>
     <div style="text-align:right">Giá ${ptNg(gia)} · Giá trị cơ sở ${ptNg(cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b> ${ptPill(nh)}</div></div>
 
   <div class="ptband"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 1/2 · Tổng quan</span></div>

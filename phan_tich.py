@@ -77,9 +77,17 @@ def chay(ghi=True):
                  **cao_thap52(PH[-250:, j], PL[-250:, j], PC[-250:, j], MC[-250:, j]))
         r = bc.get(s)
         if r:
-            cs = r['dinh_gia']['co_so']['gia']
+            # chia tách / cổ tức cổ phiếu sau ngày viết: giá trị/cp phải chia theo số CP mới
+            hs = 1.0
+            try:
+                cp_bc = float(r['thong_tin']['cp_luu_hanh_trieu']); cp_nay = float(MC[-1, j]) / gia / 1e6
+                if cp_bc > 0 and cp_nay > 0 and abs(cp_bc / cp_nay - 1) > 0.02:
+                    hs = round(cp_bc / cp_nay, 4)
+            except Exception:
+                pass
+            cs = round(r['dinh_gia']['co_so']['gia'] * hs, -2)
             tn = cs / gia - 1 if gia > 0 else None
-            x.update(co_bao_cao=True, co_so=cs, xau=r['dinh_gia']['xau']['gia'], tot=r['dinh_gia']['tot']['gia'],
+            x.update(co_bao_cao=True, co_so=cs, xau=round(r['dinh_gia']['xau']['gia'] * hs, -2), tot=round(r['dinh_gia']['tot']['gia'] * hs, -2), he_so_cp=hs,
                      tiem_nang=round(tn, 4) if tn is not None else None, nhan=nhan(tn), tieu_de=r.get('tieu_de'),
                      cap_nhat=r.get('cap_nhat'), ban=r.get('ban'))
         else:
