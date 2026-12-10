@@ -108,7 +108,7 @@ def tinh(ro: dict, so: dict, funda: dict, hom_nay: date, pheu: dict | None = Non
                        dau_tu=dt, vi_the=vi, trong_ro=ma in ro_set, tam_soat=kl,
                        tam_soat_ngay=((ts.get('ho_so') or {}).get('ngay') or ''))
         if ma in vt and ma not in ro_set:
-            mt.append(dict(ma=ma, muc='P1', loai='cam_ngoai_ro', mo_ta=f"sổ V4 cầm từ {vt[ma].get('ngay_mo')} nhưng mã KHÔNG thuộc rổ 120"))
+            mt.append(dict(ma=ma, muc='P1', loai='cam_ngoai_ro', mo_ta=f"sổ V4 cầm từ {vt[ma].get('ngay_mo')} nhưng mã KHÔNG thuộc rổ nghiên cứu"))
         if ma in vt and bc['trang_thai'] == 'MISSING':
             mt.append(dict(ma=ma, muc='P1', loai='cam_khong_co_bctc', mo_ta='sổ V4 cầm nhưng kho BCTC không có số'))
         if ma in vt and dt != 'READY':

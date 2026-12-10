@@ -43,7 +43,7 @@ def tat_ca() -> dict[str, dict]:
     return {p.stem: IO.rj(p) for p in sorted(d.glob('*.json'))} if d.exists() else {}
 
 
-def kiem(ph: dict, sang: dict, tt: dict, dg: dict, ky_nay: str) -> dict:
+def kiem(ph: dict, sang: dict, tt: dict, dg: dict, ky_nay: str, pt: dict | None = None) -> dict:
     """→ {diem, thanh_phan (sau khi hạ), ha: [lý do hạ], du_pitch, cu: phiếu kỳ cũ?}."""
     ha, tp = [], {}
     dm = ph.get('diem') or {}
@@ -93,6 +93,11 @@ def kiem(ph: dict, sang: dict, tt: dict, dg: dict, ky_nay: str) -> dict:
     base = (((dg or {}).get('kich_ban') or {}).get('base') or {}).get('so_voi_gia')
     if tp['dinh_gia'] > 10 and (base is None or base <= 0) and not (ph.get('dinh_gia_rieng') or {}).get('gia_dinh'):
         ha.append('định giá > 10 trong khi định giá máy base ≤ 0 và không có định giá riêng có giả định → 10')
+        tp['dinh_gia'] = 10.0
+    # 11/12/2026 đối chiếu trang Phân tích (SPEC 10/12): báo cáo cùng mã TIÊU CỰC (giá cao hơn giá trị cơ sở > 5%) mà phiếu
+    # chấm định giá > 10 thì phải có định giá riêng giải thích vì sao lệch báo cáo; không có → 10
+    if (pt or {}).get('nhan') == 'TIEU_CUC' and tp['dinh_gia'] > 10 and not (ph.get('dinh_gia_rieng') or {}).get('gia_dinh'):
+        ha.append(f"định giá > 10 trong khi báo cáo Phân tích TIÊU CỰC ({pt.get('tiem_nang') or 0:+.0%}) và phiếu không có định giá riêng → 10")
         tp['dinh_gia'] = 10.0
     if ph.get('loai_co_hoi') not in LOAI:
         ha.append(f"loại cơ hội '{ph.get('loai_co_hoi')}' không hợp lệ")
