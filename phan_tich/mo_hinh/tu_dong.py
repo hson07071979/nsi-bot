@@ -80,13 +80,15 @@ def mo_hinh(sp):
     q4.update(sp.get('q4', {}))
     tl = sp.get('tl') or _tl(sum(D['lnm'][4:]), sum(D['lntt'][4:]), 0.1, 1.05, 0.8)
     E_dt = dt9 + q4['dt']; E_lg = sum(D['lg'][4:]) + q4['dt'] * q4['bien']
+    if sp.get('bien27'): E_lg = E_dt * sp['bien27']      # gốc biên 2027 khi biên 2026 bất thường
     E_bien = E_lg / E_dt if E_dt else bien
     E_kh = kh9 + q4['khac']
     g, db, kk = sp['g'], sp.get('db', (-1.5, 0, 1)), sp.get('kk', (0.8, 1.0, 1.1))
     kb = {}
     for i, k in enumerate(KS):
         dt = E_dt * (1 + g[i])
-        kb[k] = dict(dt=dt, bien=E_bien + db[i] / 100, bh=dt * rbh, ql=dt * max(rql, 0), khac=E_kh * kk[i] if E_kh >= 0 else E_kh * (2 - kk[i]))
+        kh = sp['khac27'][i] if sp.get('khac27') else (E_kh * kk[i] if E_kh >= 0 else E_kh * (2 - kk[i]))
+        kb[k] = dict(dt=dt, bien=E_bien + db[i] / 100, bh=dt * rbh, ql=dt * max(rql, 0), khac=kh)
     if sp.get('dg') == 'pb':
         return dn(sp['ma'], q4, kb, None, tl, dg='pb', pb=dict(zip(KS, sp['pb'])), chia=sp.get('chia', 0.3))
     return dn(sp['ma'], q4, kb, dict(zip(KS, sp['pe'])), tl)
