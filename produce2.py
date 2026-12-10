@@ -132,7 +132,11 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # (du KL nho thoa thuan) -> bao luc dong cua thi khong vao lenh duoc. Khung co nen phut 01/2025-11/2026:
           # 14:25 +127,1% vs dong cua +128,7%, 6 thang +3,4% vs +2,9%; chot som kem (14:20 +120%, 14:15 +110%).
           # Mot dinh nghia: signal_spec.chot_du (engine2 + live_scan). Phien chua co nen phut -> nhu cu.
-          chot_phut=1425,
+          # R58 (anh Son chot 10/12/2026, sau ca CMG cua V: "chuong 14:28 tre qua, khong vao kip"): DOI GIO CHOT
+          # 14:25 -> 14:10. Nen phut 01/2025-12/2026, tu 2025: 14:25 +148,5% DD 9,55 PF 4,60 -> 14:10 +130,0%
+          # DD 12,76 PF 3,61 (truot 0,2%: +113,5% -> +107,6%). Anh Son chap nhan muc kem hon de kip dat lenh.
+          # Chuong mua do + cua V keu tu 14:10. dp_frac = clock_frac(14:10) (VOL_CURVE live_scan) = 0,837.
+          chot_phut=1410, dp_frac=0.837,
           # LENH DU PHONG = LENH THAT (anh Son chot A 27/11/2026, research R57, ca GAS 27/11): phien khong co ma chot
           # 14:25 ma chuong bao MUA DU PHONG ATC (KL >= 1,5x, du phong >= 1,8x) -> bo may VAO ma do o GIA LUC BAO;
           # dong cua hut KL (rot DK1-8) -> lenh do truot, ban 100% ATC T+3 (= tin chuong). Truoc 27/11 dung lai bang

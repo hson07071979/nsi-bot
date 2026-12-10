@@ -101,7 +101,10 @@ OUT_DEM = 'data/phut_chot_dem.json'     # ban cua dem truoc (cache GitHub) — g
 OUT_PUB = 'data/phut_chot_pub.json'
 
 
-def doc():
+def doc(chot=None):
+    """Gop ba nguon. chot (HHMM): bo trang thai tinh toi moc MUON hon gio chot hien hanh (vd ban 14:25 cu con
+    trong cache / ban public sau khi doi gio chot 14:25 -> 14:10, R58) — phien do se duoc lay lai neu con trong
+    cua so SO_PHIEN, khong thi bo may xep bang so dong cua."""
     P = {}
     for f in (OUT, OUT_PUB, OUT_DEM):
         try:
@@ -109,6 +112,15 @@ def doc():
                 P.setdefault(s, {}).update(by)
         except Exception:
             pass
+    if chot:
+        bo = 0
+        for s in list(P):
+            for ng in [ng for ng, st in P[s].items() if not st or int(st[0]) >= int(chot)]:
+                del P[s][ng]; bo += 1
+            if not P[s]:
+                del P[s]
+        if bo:
+            print(f'bo {bo} (ma, phien) nen phut tinh toi sau {chot} (ban cu)', flush=True)
     return P
 
 
@@ -130,7 +142,7 @@ def hang_dem():
     by = {}
     for s, ng, j, i in can:
         by.setdefault(s, []).append(ng)
-    P = doc()
+    P = doc(chot)
     ok = loi = 0
 
     def job(s):
