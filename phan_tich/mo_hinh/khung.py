@@ -22,6 +22,11 @@ ngh = lambda x: f'{x / 1000:,.1f}'.replace('.', ',')
 r100 = lambda x: int(round(x / 100) * 100)
 
 
+def _tt(a, b):
+    """Tăng trưởng %, None khi gốc bằng 0 (vd. NVB: LN 2025 cộng lại đúng 0)."""
+    return round((a / b - 1) * 100, 1) if b else None
+
+
 def so_lieu(ma):
     return json.load(open(os.path.join(HERE, 'so_lieu', f'{ma}.json'), encoding='utf-8'))
 
@@ -140,7 +145,7 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
             dict(ten='Doanh thu (tỷ)', gt=[round(A['dt']), round(E['dt']), round(b['dt'])]),
             dict(ten='Biên gộp (%)', gt=[round(A['lg'] / A['dt'] * 100, 1), round(E['bien'] * 100, 1), round(b['bien'] * 100, 1)], dv='%'),
             dict(ten='LN cổ đông (tỷ)', gt=[round(A['lnm']), round(E['lnm']), round(b['lnm'])], dam=True),
-            dict(ten='Tăng trưởng', gt=[None, round((E['lnm'] / A['lnm'] - 1) * 100, 1), round((b['lnm'] / E['lnm'] - 1) * 100, 1)], dv='pct'),
+            dict(ten='Tăng trưởng', gt=[None, _tt(E['lnm'], A['lnm']), _tt(b['lnm'], E['lnm'])], dv='pct'),
             dict(ten='EPS (đ)', gt=[eps(A['lnm']), eps(E['lnm']), round(M['EPS']['co_so'])]),
             dict(ten='Sổ sách/cp cuối kỳ (đ)', gt=[None, round(M['v26'] / M['cp'] * 1000), round(b['bvps'])]) if laPB else
             dict(ten='P/E tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True),
@@ -179,7 +184,7 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
             dict(ten='Tổng thu nhập HĐ (tỷ)', gt=[A['toi'], E['toi'], round(b['toi'])]),
             dict(ten='Chi phí dự phòng (tỷ)', gt=[A['dp'], E['dp'], round(b['dp'])]),
             dict(ten='LN cổ đông (tỷ)', gt=[A['lnm'], E['lnm'], round(b['lnm'])], dam=True),
-            dict(ten='Tăng trưởng', gt=[None, round((E['lnm'] / A['lnm'] - 1) * 100, 1), round((b['lnm'] / E['lnm'] - 1) * 100, 1)], dv='pct'),
+            dict(ten='Tăng trưởng', gt=[None, _tt(E['lnm'], A['lnm']), _tt(b['lnm'], E['lnm'])], dv='pct'),
             dict(ten='ROE (%)', gt=[None, round(S['roe_ttm'] * 100, 1), round(b['roe'] * 100, 1)], dv='%'),
             dict(ten='Sổ sách/cp cuối kỳ (đ)', gt=[None, round(M['v26'] / M['cp'] * 1000), round(b['bvps'])]),
             dict(ten='P/B tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True, goc='Sổ sách')],

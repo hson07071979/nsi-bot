@@ -1,0 +1,784 @@
+{
+ "ma": "ACV",
+ "ten": "Tổng Công ty Cảng hàng không Việt Nam",
+ "nganh": "Cảng hàng không",
+ "san": "HOSE",
+ "cap_nhat": "2026-12-11",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "lam_lai": "Sau BCTC Q4/2026 (khoảng cuối 1/2027)",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "ban": "chinh_thuc",
+ "gia_tham_chieu": 35300.0,
+ "ngay_gia": "2026-12-10",
+ "tieu_de": "Khách +12,7% nhưng LNST quý 3 −35% — giá vốn tăng nhanh hơn doanh thu trước khi Long Thành vào khấu hao",
+ "tom_tat": "LN cổ đông 2026E ~10.036 tỷ (−7%). Cơ sở 2027: 10.578 tỷ (+5%), P/E 14 → 41,3 nghìn đ (+17,0%). ",
+ "luan_diem": [
+  {
+   "so": "12,0",
+   "nhan": "P/E hiện tại (lần)",
+   "tieu_de": "P/E dưới mức thấp 10% lịch sử",
+   "noi_dung": "P/E từ 10/2022 có trung vị 22,2, mức thấp 10% 14,2; nay 12,0. LN cổ đông 4 quý 10.558 tỷ, ROE 14,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%.",
+   "nguon": "NSI tính từ BCTC + vốn hóa"
+  },
+  {
+   "so": "−35%",
+   "nhan": "LNST quý 3 so cùng kỳ",
+   "tieu_de": "Biên gộp rơi từ 62% xuống 47%",
+   "noi_dung": "Q3 phục vụ 33,1 triệu lượt khách (+12,7%), 9 tháng 94,1 triệu (+8,6%). Nhưng doanh thu thuần Q3 6.066 tỷ (−6%), giá vốn +29%, LNTT 2.537 tỷ (−36%), LNST hợp nhất ~2.083 tỷ (−35%). Lũy kế 9 tháng LNTT chỉ −2,5% nhờ nửa đầu năm. DSC hạ dự phóng LNTT 2026 xuống ~13.864 tỷ; chi phí là áp lực chính.",
+   "nguon": "Mekong ASEAN · DSC · Thương hiệu & Công luận"
+  },
+  {
+   "so": "41,3",
+   "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
+   "tieu_de": "P/E 14: +17,0% so với giá",
+   "noi_dung": "EPS 2027E 2.953 đ × P/E 14 = 41,3 nghìn. Xấu 31,5 (P/E 12); tốt 54,2 (P/E 17).",
+   "nguon": "mô hình"
+  }
+ ],
+ "catalyst": [
+  {
+   "thoi_diem": "Cuối 1/2027",
+   "loai": "hai_chieu",
+   "tieu_de": "KQKD Q4/2026",
+   "noi_dung": "Mô hình cần LN cổ đông Q4 ~2.600 tỷ (cùng kỳ 3.123). Lệch quá 15% thì làm lại mô hình.",
+   "tac_dong": "±2,2 nghìn đ/cp",
+   "tac_dong_ghi": "mỗi 5% doanh thu 2027",
+   "theo_doi": "LN Q4, biên gộp"
+  },
+  {
+   "thoi_diem": "2026–2027",
+   "loai": "hai_chieu",
+   "tieu_de": "Sân bay Long Thành vào khai thác",
+   "noi_dung": "Nguồn thu mới về dài hạn, nhưng khấu hao và lãi vay của dự án lớn sẽ ép lợi nhuận những năm đầu.",
+   "theo_doi": "khấu hao, chi phí lãi",
+   "muc": 2,
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
+  },
+  {
+   "thoi_diem": "Liên tục",
+   "loai": "rui_ro",
+   "tieu_de": "Giá vốn tăng nhanh hơn doanh thu",
+   "noi_dung": "Biên gộp Q3 47% so với 62% cùng kỳ; nếu không hồi, LN 2027 thấp hơn mô hình.",
+   "theo_doi": "biên gộp quý",
+   "muc": 2,
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
+  }
+ ],
+ "lop_nsi": {
+  "khau5": {
+   "ky_vong_ngam": "Ở 35,3 nghìn, P/E 12,0 lần. Giá đang thấp hơn giá trị cơ sở 15%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình chừng đó.",
+   "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+   "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
+   "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+   "ket_luan": "Kịch bản cơ sở +17,0%; kịch bản xấu −10,8%."
+  },
+  "bon_dk": [
+   {
+    "dk": "LN lõi tăng thật, CFO xác nhận",
+    "kq": "mot_phan",
+    "gt": "CFO 4 quý / LN 4 quý = 1,14."
+   },
+   {
+    "dk": "Tăng trưởng không chậm lại",
+    "kq": "mot_phan",
+    "gt": "2026E −7%; 2027E cơ sở +5%."
+   },
+   {
+    "dk": "Lý do giảm nằm ngoài doanh nghiệp",
+    "kq": "mot_phan",
+    "gt": "Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst."
+   },
+   {
+    "dk": "Giá đã ổn định",
+    "kq": "mot_phan",
+    "gt": "Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã."
+   }
+  ],
+  "bay_dinh": "Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất.",
+  "sai_khi": [
+   "Biên gộp quý dưới 45% hai quý liên tiếp."
+  ]
+ },
+ "thong_tin": {
+  "cp_luu_hanh_trieu": 3582.3,
+  "lnst_ttm_ty": 10558,
+  "von_csh_ty": 76339
+ },
+ "dinh_gia": {
+  "phuong_phap": "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+  "xau": {
+   "gia": 31500,
+   "eps": 2626,
+   "pe": 12
+  },
+  "co_so": {
+   "gia": 41300,
+   "eps": 2953,
+   "pe": 14
+  },
+  "tot": {
+   "gia": 54200,
+   "eps": 3189,
+   "pe": 17
+  }
+ },
+ "du_phong": {
+  "cot": [
+   "2025A",
+   "2026E",
+   "2027E"
+  ],
+  "dong": [
+   {
+    "ten": "Doanh thu (tỷ)",
+    "gt": [
+     25897,
+     25978,
+     28056
+    ]
+   },
+   {
+    "ten": "Biên gộp (%)",
+    "gt": [
+     60.3,
+     58.3,
+     57.3
+    ],
+    "dv": "%"
+   },
+   {
+    "ten": "LN cổ đông (tỷ)",
+    "gt": [
+     10815,
+     10036,
+     10578
+    ],
+    "dam": true
+   },
+   {
+    "ten": "Tăng trưởng",
+    "gt": [
+     null,
+     -7.2,
+     5.4
+    ],
+    "dv": "pct"
+   },
+   {
+    "ten": "EPS (đ)",
+    "gt": [
+     3019,
+     2802,
+     2953
+    ]
+   },
+   {
+    "ten": "P/E tại giá hiện tại",
+    "gt": [
+     null,
+     null,
+     null
+    ],
+    "dv": "x",
+    "may_tinh": true
+   }
+  ],
+  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 3.582,3 triệu cổ phiếu."
+ },
+ "trang2": {
+  "du_phong_mang": {
+   "cot": [
+    "2025A",
+    "2026E",
+    "2027E"
+   ],
+   "nhom": [
+    {
+     "ten": "Hợp nhất",
+     "dong": [
+      {
+       "ten": "Doanh thu (tỷ)",
+       "gt": [
+        25897,
+        25978,
+        28056
+       ],
+       "tang": true
+      },
+      {
+       "ten": "Lãi gộp (tỷ)",
+       "gt": [
+        15617,
+        15146,
+        16077
+       ],
+       "tang": true
+      },
+      {
+       "ten": "Biên gộp (%)",
+       "gt": [
+        60.3,
+        58.3,
+        57.3
+       ]
+      },
+      {
+       "ten": "Bán hàng + quản lý (tỷ)",
+       "gt": [
+        1729,
+        1815,
+        1960
+       ]
+      },
+      {
+       "ten": "Tài chính, liên kết, khác (tỷ)",
+       "gt": [
+        1521,
+        1219,
+        1219
+       ]
+      },
+      {
+       "ten": "LNTT (tỷ)",
+       "gt": [
+        15409,
+        14550,
+        15335
+       ],
+       "tang": true
+      },
+      {
+       "ten": "LN cổ đông (tỷ)",
+       "gt": [
+        10815,
+        10036,
+        10578
+       ],
+       "tang": true,
+       "dam": true
+      }
+     ]
+    }
+   ],
+   "ghi": "Q4/2026E: DT 6.752 tỷ, biên gộp 58,3% → LN cổ đông 2.600 tỷ."
+  },
+  "dinh_gia_phan": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027E (tỷ)",
+     "gt": [
+      9406,
+      10578,
+      11424
+     ]
+    },
+    {
+     "ten": "EPS 2027E (đ)",
+     "gt": [
+      2626,
+      2953,
+      3189
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      12,
+      14,
+      17
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      31500,
+      41300,
+      54200
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "do_nhay": [
+   {
+    "bien": "P/E ±1 lần",
+    "gt": 2953
+   },
+   {
+    "bien": "Biên gộp 2027 ±1 điểm %",
+    "gt": 756
+   },
+   {
+    "bien": "Doanh thu 2027 ±5%",
+    "gt": 2165
+   },
+   {
+    "bien": "Chi phí bán hàng + QL ±5%",
+    "gt": 264
+   }
+  ],
+  "gia_dinh": [
+   {
+    "bien": "Doanh thu 2027",
+    "xau": "+3%",
+    "co_so": "+8%",
+    "tot": "+12%",
+    "can_cu": "2026E 25.978 tỷ"
+   },
+   {
+    "bien": "Biên gộp 2027",
+    "xau": "54,3%",
+    "co_so": "57,3%",
+    "tot": "59,3%",
+    "can_cu": "2026E 58,3%"
+   },
+   {
+    "bien": "Tài chính, liên kết, khác",
+    "xau": "975 tỷ",
+    "co_so": "1.219 tỷ",
+    "tot": "1.341 tỷ",
+    "can_cu": "2026E 1.219 tỷ"
+   },
+   {
+    "bien": "P/E",
+    "xau": "12",
+    "co_so": "14",
+    "tot": "17",
+    "can_cu": "Thấp 10% lịch sử 14,2, trung vị 22,2"
+   }
+  ],
+  "cau_noi": {
+   "dau": [
+    "2026E",
+    10036
+   ],
+   "cuoi": [
+    "2027E",
+    10578
+   ],
+   "buoc": [
+    [
+     "Doanh thu (giữ biên 2026E)",
+     836
+    ],
+    [
+     "Biên gộp",
+     -194
+    ],
+    [
+     "Bán hàng, quản lý",
+     -100
+    ],
+    [
+     "Tài chính, liên kết, khác",
+     0
+    ]
+   ]
+  },
+  "theo_doi_quy": [
+   {
+    "ky": "Q3/26",
+    "cung_ky": 2767,
+    "xau": null,
+    "co_so": null,
+    "tot": null,
+    "thuc_te": 2206,
+    "ghi": "trước khi có mô hình"
+   },
+   {
+    "ky": "Q4/2026",
+    "cung_ky": 3123,
+    "xau": 2210,
+    "co_so": 2600,
+    "tot": 2990,
+    "thuc_te": null
+   },
+   {
+    "ky": "Cả năm 2026",
+    "cung_ky": 10815,
+    "xau": 9646,
+    "co_so": 10036,
+    "tot": 10426,
+    "thuc_te": null
+   }
+  ],
+  "van_hanh": [
+   {
+    "loai": "cot",
+    "tieu_de": "Doanh thu theo quý (tỷ)",
+    "nhan": [
+     "Q1/25",
+     "Q2/25",
+     "Q3/25",
+     "Q4/25",
+     "Q1/26",
+     "Q2/26",
+     "Q3/26"
+    ],
+    "chuoi": [
+     {
+      "ten": "Doanh thu",
+      "gt": [
+       6350,
+       6340,
+       6476,
+       6731,
+       6840,
+       6320,
+       6066
+      ]
+     }
+    ],
+    "nguon": "BCTC"
+   },
+   {
+    "loai": "duong",
+    "tieu_de": "Biên gộp theo quý (%)",
+    "nhan": [
+     "Q1/25",
+     "Q2/25",
+     "Q3/25",
+     "Q4/25",
+     "Q1/26",
+     "Q2/26",
+     "Q3/26"
+    ],
+    "chuoi": [
+     {
+      "ten": "Biên gộp",
+      "gt": [
+       68.5,
+       61.8,
+       61.8,
+       49.8,
+       63.5,
+       63.1,
+       47.4
+      ]
+     }
+    ],
+    "nguon": "BCTC"
+   },
+   {
+    "loai": "cot",
+    "tieu_de": "LN cổ đông theo quý (tỷ)",
+    "nhan": [
+     "Q1/25",
+     "Q2/25",
+     "Q3/25",
+     "Q4/25",
+     "Q1/26",
+     "Q2/26",
+     "Q3/26"
+    ],
+    "chuoi": [
+     {
+      "ten": "LN cổ đông",
+      "gt": [
+       2713,
+       2212,
+       2767,
+       3123,
+       2575,
+       2655,
+       2206
+      ]
+     }
+    ],
+    "nguon": "BCTC"
+   }
+  ],
+  "pe_lich_su": {
+   "ten": "P/E 4 quý",
+   "diem": [
+    [
+     "2022-10",
+     30.2
+    ],
+    [
+     "2022-11",
+     34.3
+    ],
+    [
+     "2022-12",
+     34.3
+    ],
+    [
+     "2023-01",
+     29.7
+    ],
+    [
+     "2023-02",
+     29.4
+    ],
+    [
+     "2023-03",
+     28.6
+    ],
+    [
+     "2023-04",
+     27.2
+    ],
+    [
+     "2023-05",
+     24.8
+    ],
+    [
+     "2023-06",
+     23.4
+    ],
+    [
+     "2023-07",
+     25.6
+    ],
+    [
+     "2023-08",
+     24.1
+    ],
+    [
+     "2023-09",
+     24.0
+    ],
+    [
+     "2023-10",
+     21.5
+    ],
+    [
+     "2023-11",
+     20.9
+    ],
+    [
+     "2023-12",
+     20.3
+    ],
+    [
+     "2024-01",
+     23.0
+    ],
+    [
+     "2024-02",
+     24.7
+    ],
+    [
+     "2024-03",
+     25.2
+    ],
+    [
+     "2024-04",
+     21.1
+    ],
+    [
+     "2024-05",
+     26.2
+    ],
+    [
+     "2024-06",
+     30.8
+    ],
+    [
+     "2024-07",
+     29.3
+    ],
+    [
+     "2024-08",
+     27.8
+    ],
+    [
+     "2024-09",
+     24.5
+    ],
+    [
+     "2024-10",
+     29.3
+    ],
+    [
+     "2024-11",
+     31.2
+    ],
+    [
+     "2024-12",
+     31.2
+    ],
+    [
+     "2025-01",
+     25.4
+    ],
+    [
+     "2025-02",
+     22.2
+    ],
+    [
+     "2025-03",
+     20.7
+    ],
+    [
+     "2025-04",
+     19.4
+    ],
+    [
+     "2025-05",
+     20.2
+    ],
+    [
+     "2025-06",
+     20.3
+    ],
+    [
+     "2025-07",
+     20.7
+    ],
+    [
+     "2025-08",
+     22.2
+    ],
+    [
+     "2025-09",
+     20.3
+    ],
+    [
+     "2025-10",
+     18.6
+    ],
+    [
+     "2025-11",
+     17.7
+    ],
+    [
+     "2025-12",
+     16.5
+    ],
+    [
+     "2026-01",
+     18.4
+    ],
+    [
+     "2026-02",
+     17.9
+    ],
+    [
+     "2026-03",
+     15.0
+    ],
+    [
+     "2026-04",
+     14.6
+    ],
+    [
+     "2026-05",
+     14.7
+    ],
+    [
+     "2026-06",
+     14.8
+    ],
+    [
+     "2026-07",
+     13.2
+    ],
+    [
+     "2026-08",
+     14.2
+    ],
+    [
+     "2026-09",
+     12.6
+    ],
+    [
+     "2026-10",
+     12.8
+    ],
+    [
+     "2026-11",
+     12.5
+    ],
+    [
+     "2026-12",
+     12.0
+    ]
+   ],
+   "p10": 14.2,
+   "trung_vi": 22.2,
+   "ghi": "P/E 4 quý cuối mỗi tháng từ 10/2022. NSI tính từ BCTC và vốn hóa."
+  },
+  "nguon": [
+   {
+    "ten": "Mekong ASEAN — LN Q3 −35%",
+    "url": "https://mekongasean.vn/acv-giam-gan-3700-nhan-su-loi-nhuan-quy-3-giam-35-61373.html"
+   },
+   {
+    "ten": "DSC — cập nhật Q3",
+    "url": "https://www.dsc.com.vn/en/bao-cao-phan-tich/acv-capnhat26q3"
+   },
+   {
+    "ten": "Thương hiệu & Công luận — 9 tháng",
+    "url": "https://thuonghieucongluan.com.vn/acv-vuot-31-chi-tieu-loi-nhuan-nam-sau-9-thang-a338266.html"
+   },
+   {
+    "ten": "BCTC hợp nhất (Vietcap IQ, kho facts NSI)",
+    "url": "https://iq.vietcap.com.vn/"
+   }
+  ]
+ },
+ "so_nganh": {
+  "chi_so": null,
+  "tieu_chi": "P/E 4 quý tại 10/12/2026 (NSI tính từ BCTC) · cùng ngành, vốn hóa lớn nhất",
+  "ma": [
+   {
+    "ma": "MVN",
+    "pe": 21.8
+   },
+   {
+    "ma": "VEA",
+    "pe": 5.2
+   },
+   {
+    "ma": "GEE",
+    "pe": 14.6
+   },
+   {
+    "ma": "GMD",
+    "pe": 11.8
+   },
+   {
+    "ma": "GEX",
+    "pe": 24.3
+   },
+   {
+    "ma": "PHP",
+    "pe": 10.2
+   }
+  ],
+  "ghi": "ROE 4 quý: MVN 14,2% · VEA 27,4% · GEE 30,6% · GMD 17,7% · GEX 3,2% · PHP 19,2%. Chỉ để định vị, không dùng làm giá mục tiêu."
+ },
+ "ln_theo_phan": {
+  "tieu_de": "LN cổ đông theo kịch bản 2027E (tỷ đồng)",
+  "nhom": [
+   "LN cổ đông"
+  ],
+  "cot": [
+   "2025A",
+   "2026E",
+   "Xấu",
+   "Cơ sở",
+   "Tốt"
+  ],
+  "gt": [
+   [
+    10815,
+    10036,
+    9406,
+    10578,
+    11424
+   ]
+  ],
+  "ghi": "Ba cột cuối là ba kịch bản năm 2027."
+ }
+}
