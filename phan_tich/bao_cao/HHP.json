@@ -10,7 +10,7 @@
  "ban": "chinh_thuc",
  "gia_tham_chieu": 9350.0,
  "ngay_gia": "2026-12-10",
- "tieu_de": "Doanh thu ~800 tỷ/quý, lãi ~15 tỷ — ROE ~5%",
+ "tieu_de": "Giảm sàn 6 phiên liên tiếp cuối tháng 11 — doanh thu ~800 tỷ/quý nhưng lãi chỉ ~15 tỷ, ROE ~5%",
  "tom_tat": "LN cổ đông 2026E ~61 tỷ (+24%). Cơ sở 2027: 69 tỷ (+13%), P/B 0,70 → 9,9 nghìn đ (+5,9%). ",
  "luan_diem": [
   {
@@ -44,6 +44,16 @@
    "tac_dong": "±1,4 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 5% doanh thu 2027",
    "theo_doi": "LN Q4, biên gộp"
+  },
+  {
+   "thoi_diem": "Liên tục",
+   "loai": "rui_ro",
+   "tieu_de": "Bán tháo cuối tháng 11/2026",
+   "noi_dung": "Cùng nhóm với DCL giảm sàn 6 phiên liên tiếp (đến 26/11), giá từ ~15.000 về ~9.000 đ.",
+   "theo_doi": "thanh khoản, dư bán",
+   "muc": 3,
+   "tac_dong": "—",
+   "tac_dong_ghi": ""
   }
  ],
  "lop_nsi": {
@@ -698,6 +708,10 @@
    "ghi": "P/E 4 quý cuối mỗi tháng từ 10/2022. NSI tính từ BCTC và vốn hóa."
   },
   "nguon": [
+   {
+    "ten": "Mekong ASEAN — DCL, HHP giảm sàn 6 phiên",
+    "url": "https://mekongasean.vn/tag/duoc-pham-cuu-long-125118.tag"
+   },
    {
     "ten": "BCTC hợp nhất (Vietcap IQ, kho facts NSI)",
     "url": "https://iq.vietcap.com.vn/"

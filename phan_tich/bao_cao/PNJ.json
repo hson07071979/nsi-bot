@@ -11,7 +11,7 @@
  "gia_tham_chieu": 11200.0,
  "ngay_gia": "2026-12-10",
  "tieu_de": "Sự cố P-Lab: kế hoạch lỗ 6.300 tỷ năm 2026 vì nghĩa vụ mua lại — giá dưới sổ sách nhưng sổ sách sắp co",
- "tom_tat": "LN cổ đông 2026E ~-6.266 tỷ (−321%). Cơ sở 2027: 1.785 tỷ (—), P/B 0,50 → 8,1 nghìn đ (−27,7%). ",
+ "tom_tat": "LN cổ đông 2026E ~-6.266 tỷ (—). Cơ sở 2027: 1.785 tỷ (—), P/B 0,50 → 8,1 nghìn đ (−27,7%). ",
  "luan_diem": [
   {
    "so": "0,43",
@@ -82,7 +82,7 @@
    {
     "dk": "Tăng trưởng không chậm lại",
     "kq": "truot",
-    "gt": "2026E −321%; 2027E cơ sở —."
+    "gt": "2026E —; 2027E cơ sở —."
    },
    {
     "dk": "Lý do giảm nằm ngoài doanh nghiệp",
@@ -162,7 +162,7 @@
     "gt": [
      null,
      -321.5,
-     -128.5
+     null
     ],
     "dv": "pct"
    },

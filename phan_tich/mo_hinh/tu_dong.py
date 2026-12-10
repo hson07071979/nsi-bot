@@ -124,6 +124,7 @@ def dung(sp, nganh_sec=None):
     p10, tv, nay = (S.get('pb_p10'), S.get('pb_tv'), S.get('pb_nay')) if laPB else (S.get('pe_p10'), S.get('pe_tv'), S.get('pe_nay'))
     pdau = f'{lich[0][0][5:]}/{lich[0][0][:4]}' if lich else '—'
     tang = lambda x: pc(x, 0) if x is not None else '—'
+    if g26 is not None and E['lnm'] <= 0: g26 = None   # chuyển lỗ: không ghi % âm >100
     # luận điểm định giá lịch sử
     ld0 = dict(so=f1(nay, 2 if laPB else 1) if nay else '—', nhan=f'{ten_hs} hiện tại (lần)',
                tieu_de=(f'{ten_hs} {"dưới" if nay and p10 and nay < p10 else "trên"} mức thấp 10% lịch sử' if nay and p10 else f'{ten_hs} so với lịch sử'),
@@ -142,7 +143,7 @@ def dung(sp, nganh_sec=None):
                noi_dung=cach + f'Xấu {ngh(GT["xau"])} ({ten_hs} {he("xau")}); tốt {ngh(GT["tot"])} ({ten_hs} {he("tot")}).',
                nguon='mô hình')
     lq, dq = M['D']['lnm'], (M['D']['toi'] if laNH else M['D']['dt'])
-    yy = lambda a, c: pc(a / c - 1, 0) if c and c > 0 and a is not None else ('lãi trở lại' if a and a > 0 else '—')
+    yy = lambda a, c: ('chuyển lỗ' if a is not None and a < 0 and c and c > 0 else (pc(a / c - 1, 0) if c and c > 0 and a is not None else ('lãi trở lại' if a and a > 0 else '—')))
     ld_so = dict(so=yy(lq[-1], lq[-5]) if lq[-5] and lq[-5] > 0 else f0(lq[-1]), nhan='LN cổ đông Q3/2026 so cùng kỳ' if lq[-5] and lq[-5] > 0 else 'tỷ LN cổ đông Q3/2026',
                  tieu_de='Quý 3 theo BCTC', nguon='BCTC hợp nhất',
                  noi_dung=(f'Q3/2026 {"thu nhập hoạt động" if laNH else "doanh thu"} {f0(dq[-1])} tỷ ({yy(dq[-1], dq[-5])}), LN cổ đông {f0(lq[-1])} tỷ ({yy(lq[-1], lq[-5])}). '
