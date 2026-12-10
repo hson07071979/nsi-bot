@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-09",
- "luc": "2026-12-09T18:45+07:00",
+ "ngay": "2026-12-10",
+ "luc": "2026-12-10T21:39+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -8,6 +8,7 @@
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {},
  "loai": {
+  "ls_huy_dong_vn": "thiếu",
   "ls_cho_vay_vn": "thiếu",
   "tin_dung_vn": "thiếu",
   "dau_tu_cong_vn": "thiếu",
@@ -25,7 +26,8 @@
    "xu_huong": "tang",
    "xu_huong_tu": "model",
    "ly_do": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại nhóm ngân hàng thương mại lớn lên mức 8,6%/năm. — tin: \"Lãi suất ngân hàng hôm nay 8/12/2026: Cộng thêm 2,8%, lãi suất lên 8,6%/năm - Báo VietNamNet\"",
-   "nguon": "Báo VietNamNet 2026-12-08 (tin RSS)"
+   "nguon": "Báo VietNamNet 2026-12-08 (tin RSS)",
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -37,17 +39,17 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm. — tin: \"Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm - Báo Thanh Niên\"",
    "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)",
-   "loi": "2026-12-09: thiếu — giữ số cũ"
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
    "gia_tri": 4.0,
-   "ky": "12/2026",
+   "ky": "08/12/2026",
    "ngay": "2026-12-08",
-   "xu_huong": "giam",
+   "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất bình quân liên ngân hàng kỳ hạn qua đêm neo mức 4% trong phiên 8/12. — tin: \"Phiên 8/12: NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát\"",
+   "ly_do": "Phiên 8/12, NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4%. — tin: \"Phiên 8/12: NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát\"",
    "nguon": "Người Quan Sát 2026-12-08 (tin RSS)"
   },
   "tin_dung_vn": {
@@ -60,7 +62,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
    "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
-   "loi": "2026-12-09: thiếu — giữ số cũ"
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
@@ -72,7 +74,7 @@
    "xu_huong_tu": "model",
    "ly_do": "Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm. — tin: \"Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm - Báo Nhân Dân điện tử\"",
    "nguon": "Báo Nhân Dân điện tử 2026-12-04 (tin RSS)",
-   "loi": "2026-12-09: thiếu — giữ số cũ"
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -115,7 +117,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Chỉ số PMI ngành sản xuất Việt Nam tháng 11/2026 đạt 52,1 điểm, duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -126,7 +128,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn đầu tư trực tiếp nước ngoài thực hiện tại Việt Nam 11 tháng năm 2026 ước đạt 26,80 tỷ USD, tăng so với cùng kỳ.",
+   "ly_do": "Vốn đầu tư trực tiếp nước ngoài thực hiện tại Việt Nam 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
@@ -139,7 +141,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
    "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)",
-   "loi": "2026-12-09: thiếu — giữ số cũ"
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -151,7 +153,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank. — tin: \"Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank - Tin nhanh chứng khoán\"",
    "nguon": "Tin nhanh chứng khoán 2026-12-05 (tin RSS)",
-   "loi": "2026-12-09: thiếu — giữ số cũ"
+   "loi": "2026-12-10: thiếu — giữ số cũ"
   }
  }
 }
