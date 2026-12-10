@@ -185,6 +185,8 @@ PAGES.forEach(([id,label,fn,hidden],i)=>{
 });
 function go(id){
   // 03/10/2026: tab Lich su lenh da gop vao trang Hieu suat -> #lenh mo Hieu suat, cuon toi bang
+  // 10/12/2026: #phantich-VNM mo thang trang phan tich cua ma
+  if(typeof id==='string' && id.startsWith('phantich-')){ const _m=id.slice(9).toUpperCase()||null; if(_m!==_ptMa){_ptMa=_m; if(secs.phantich){secs.phantich.rendered=false; secs.phantich.node.innerHTML='';}} id='phantich'; }
   if(id==='lenh'){ setTimeout(()=>{const e=document.getElementById('lichsulenh'); if(e) e.scrollIntoView({behavior:'instant'});},80); id=HOME; }
   if(!secs[id]) id=HOME;
   // 13/11/2026 (anh Sơn): trang ẨN (kiểm định, backtest, tổng quan… có số từ 2019) chỉ mở được ở trang quản trị.
@@ -194,7 +196,7 @@ function go(id){
   document.body.classList.toggle('inpriv', !!secs[id].hidden);
   Object.entries(secs).forEach(([k,v])=>v.node.classList.toggle('on',k===id));
   const s=secs[id]; if(!s.rendered){s.fn(s.node);s.rendered=true;}
-  window.scrollTo({top:0,behavior:'instant'}); location.hash=id;
+  window.scrollTo({top:0,behavior:'instant'}); location.hash=(id==='phantich'&&typeof _ptMa!=='undefined'&&_ptMa)?'phantich-'+_ptMa:id;
 }
 // 14/10/2026 (anh Son): giao dien SANG la mac dinh; nut ghi chu tieng Viet (Sang/Toi) thay icon.
 // Nut ghi giao dien SE CHUYEN SANG khi bam. Lua chon duoc nho tren may nguoi xem (localStorage, loi thi bo qua).
@@ -211,6 +213,6 @@ themeBtn.onclick=()=>{
 };
 go(location.hash?location.hash.slice(1):HOME);
 // cho phep dieu huong bang thanh dia chi / nut back cua trinh duyet
-window.addEventListener('hashchange',()=>{const id=location.hash.slice(1)||HOME; if(secs[id]||id==='lenh')go(id);});
+window.addEventListener('hashchange',()=>{const id=location.hash.slice(1)||HOME; if(secs[id]||id==='lenh'||id.startsWith('phantich-'))go(id);});
 // lop truc tiep: doc live.json va tu cap nhat
 if (typeof batDauLive === 'function') batDauLive();

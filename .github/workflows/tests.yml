@@ -31,6 +31,8 @@ jobs:
         run: python tests/test_s1_prod.py
       - name: R57 lệnh dự phòng chuông đã báo
         run: python tests/test_r57_du_phong_ghi.py
+      - name: Trang Phân tích 150 mã (nhãn, báo cáo, rổ)
+        run: python tests/test_phan_tich.py
       - name: Test lớp quan sát R27A (đường đi sau breakout + gần đạt 7/8 — chỉ hiển thị)
         run: python tests/test_observability.py
       - name: Khoá cổng CFO (nút nghiên cứu không lọt vào PROD)
