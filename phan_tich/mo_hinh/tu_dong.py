@@ -95,6 +95,22 @@ def mo_hinh(sp):
     return dn(sp['ma'], q4, kb, dict(zip(KS, sp['pe'])), tl)
 
 
+_SAN = None
+
+
+def san_cua(ma):
+    """Sàn niêm yết theo data/by_exchange.csv (HSX→HOSE, UPCOM→UPCoM)."""
+    global _SAN
+    if _SAN is None:
+        import csv
+        try:
+            _SAN = {r['symbol']: {'HSX': 'HOSE', 'UPCOM': 'UPCoM'}.get(r['exchange'], r['exchange'])
+                    for r in csv.DictReader(open(os.path.join(HERE, '..', '..', 'data', 'by_exchange.csv'), encoding='utf-8'))}
+        except Exception:
+            _SAN = {}
+    return _SAN.get(ma, 'HOSE')
+
+
 def dung(sp, nganh_sec=None):
     M = mo_hinh(sp); S, E, b, GT, TL, K = M['S'], M['E'], M['b'], M['GT'], M['TL'], M['K']
     laNH = M['loai'] == 'nh'; laPB = laNH or M.get('dg') == 'pb'
@@ -178,7 +194,7 @@ def dung(sp, nganh_sec=None):
     for g_ in sp.get('gd', []):
         gd.append(dict(zip(('bien', 'xau', 'co_so', 'tot', 'can_cu'), g_)))
     sn = sp.get('so_nganh') or _so_nganh(ma, nganh_sec or sp.get('sec'), laPB)
-    R = ghep(M, ten=sp['ten'], nganh=sp['nganh'], san=sp.get('san', 'HOSE'), tieu_de=sp['tieu_de'], tom_tat=tom, luan_diem=luan,
+    R = ghep(M, ten=sp['ten'], nganh=sp['nganh'], san=sp.get('san') or san_cua(sp['ma']), tieu_de=sp['tieu_de'], tom_tat=tom, luan_diem=luan,
              catalyst=cat, lop_nsi=lop, gia_dinh=gd, nguon=[dict(ten=a, url=u) for a, u in sp.get('nguon', [])] + [dict(ten='BCTC hợp nhất (Vietcap IQ, kho facts NSI)', url='https://iq.vietcap.com.vn/')],
              so_nganh=sn, ctck=sp.get('ctck'), thong_tin=sp.get('tt'), ghi_dp=sp.get('ghi_dp', ''))
     if sp.get('doi_chu'):   # đổi nhãn khi chuỗi 'doanh thu' là đại diện (vd. BVH)

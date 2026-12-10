@@ -43,7 +43,7 @@ SPECS = [
       bay='Năm 2025 có khoản bán NCT; mô hình bỏ phần này khỏi Q4/2026E.', sai=['Doanh thu cho thuê quý tăng dưới 3%.'],
       nguon=[('24hmoney — Q3, biên cho thuê', 'https://24hmoney.vn/posts/-c55a2852013.html'),
              ('Báo Pháp Luật — 9 tháng 88% kế hoạch', 'https://doanhnhan.baophapluat.vn/vincom-retail-vre-bao-lai-9-thang-dat-4-737-ty-dong-hoan-thanh-88-chi-tieu-nam-2026.html')]),
- dict(ma='PVS', ten='Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam', nganh='Dịch vụ dầu khí', loai='dn', san='HNX', pe=(8, 10, 12), g=(-0.1, 0.05, 0.15), db=(-1, 0, 1),
+ dict(ma='PVS', ten='Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam', nganh='Dịch vụ dầu khí', loai='dn', pe=(8, 10, 12), g=(-0.1, 0.05, 0.15), db=(-1, 0, 1),
       tieu_de='Lợi nhuận phụ thuộc dự án cơ khí và Lô B — định giá quanh 10 lần lợi nhuận 2027', cat=[DAU,
       ('2027', 'catalyst', 'Lô B – Ô Môn và điện gió ngoài khơi', 'Khối lượng EPC lớn nhất ngành dịch vụ dầu khí trong 2026–2028.', 'giá trị hợp đồng ký mới')],
       sai=['Biên gộp quý dưới 3%.'], nguon=[('Elibook — Luật Dầu khí, nhóm dầu khí', 'https://elibook.vn/?p=124696')]),

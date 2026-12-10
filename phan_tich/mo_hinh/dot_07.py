@@ -8,7 +8,7 @@ CK_TT = ('Liên tục', 'rui_ro', 'Thanh khoản thị trường thấp', 'Lãi 
 BDS_LS = ('Liên tục', 'rui_ro', 'Lãi suất cao làm chậm hấp thụ', 'Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.', 'doanh số bán quý', 2)
 HEO = ('Liên tục', 'rui_ro', 'Giá heo hơi', 'Tháng 10/2026 heo hơi về 46–49 nghìn đ/kg, sát hòa vốn ngành; quý 3 bình quân thịt heo 56.100 đ/kg (−11% so quý 2).', 'giá heo hơi', 3)
 SPECS = [
- dict(ma='MBS', ten='Công ty Cổ phần Chứng khoán MB', nganh='Chứng khoán', loai='dn', san='HNX', dg='pb', pb=(1.0, 1.25, 1.5), chia=0.3, g=(-0.1, 0.08, 0.2), db=(-3, 0, 2),
+ dict(ma='MBS', ten='Công ty Cổ phần Chứng khoán MB', nganh='Chứng khoán', loai='dn', dg='pb', pb=(1.0, 1.25, 1.5), chia=0.3, g=(-0.1, 0.08, 0.2), db=(-3, 0, 2),
       tieu_de='Lợi nhuận đều ~300 tỷ/quý, vốn vay ngân hàng trong nước hưởng lợi khi lãi suất hạ', cat=[CK_TT,
       ('Liên tục', 'catalyst', 'Chi phí vốn giảm', 'Nguồn vay gần như toàn bộ từ ngân hàng trong nước — hưởng lợi trực tiếp khi lãi suất hạ.', 'chi phí lãi vay')],
       sai=['ROE 4 quý dưới 11%.'], nguon=[('Elibook — chi phí vốn CTCK', 'https://elibook.vn/2026/10/24/tcx-ban-trai-phieu-gap-2-4-lan-ma-chi-loi-them-30-ky-luc-dang-chay-bang-san-luong/')]),
@@ -27,7 +27,7 @@ SPECS = [
            ('Liên tục', 'rui_ro', 'Lợi nhuận chia cho cổ đông thiểu số', 'Long Châu có cổ đông thiểu số; LN cổ đông thấp hơn LNST hợp nhất ~20%.', 'LN cổ đông/LNST', 2)],
       sai=['Doanh thu Long Châu quý tăng dưới 20%.'], nguon=[('BBW — Q3 nhờ biên gộp', 'https://bbw.vn/frt-quy-iii-loi-nhuan-gap-doi-nho-bien-gop-61346.html'),
                                                     ('24hmoney — Long Châu 85% LN', 'https://24hmoney.vn/posts/-c55a2862193.html')]),
- dict(ma='ABB', ten='Ngân hàng TMCP An Bình (ABBank)', nganh='Ngân hàng', loai='nh', san='UPCoM', g=(0.05, 0.15, 0.22), dp=(1.6, 1.15, 0.9), coe=(0.195, 0.18, 0.165),
+ dict(ma='ABB', ten='Ngân hàng TMCP An Bình (ABBank)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.15, 0.22), dp=(1.6, 1.15, 0.9), coe=(0.195, 0.18, 0.165),
       tieu_de='LNTT 9 tháng +87%, đạt 96% kế hoạch — nhưng nợ xấu tăng 92% từ đầu năm và dự phòng giảm',
       ld=[('+91,6%', 'nợ xấu từ đầu năm', 'Lợi nhuận tăng nhanh, rủi ro tăng nhanh hơn',
            'LNTT 9 tháng 4.301 tỷ (+87%), 96% kế hoạch; LNST Q3 1.028 tỷ (cùng kỳ 499 tỷ), thu nhập lãi Q3 +31%, CIR 33% → 27%. '
@@ -85,7 +85,7 @@ SPECS = [
  dict(ma='REE', ten='Công ty Cổ phần Cơ Điện Lạnh', nganh='Điện, hạ tầng, cơ điện', loai='dn', pe=(9, 11, 13), g=(0.0, 0.06, 0.12), db=(-1, 0, 1),
       tieu_de='Lợi nhuận đều ~700 tỷ/quý từ điện, nước, văn phòng — định giá quanh 12 lần lợi nhuận',
       cat=[('Liên tục', 'hai_chieu', 'Thủy văn', 'Thủy điện chiếm phần lớn lợi nhuận mảng điện; năm nước tốt hay xấu đổi lợi nhuận.', 'sản lượng thủy điện')], sai=['LN cổ đông quý dưới 550 tỷ.'], nguon=[]),
- dict(ma='HUT', ten='Công ty Cổ phần Tasco', nganh='Phân phối ô tô, hạ tầng', loai='dn', san='HNX', dg='pb', pb=(0.5, 0.7, 0.9), chia=0.0, g=(-0.1, 0.05, 0.15), db=(-0.5, 0, 0.5),
+ dict(ma='HUT', ten='Công ty Cổ phần Tasco', nganh='Phân phối ô tô, hạ tầng', loai='dn', dg='pb', pb=(0.5, 0.7, 0.9), chia=0.0, g=(-0.1, 0.05, 0.15), db=(-0.5, 0, 0.5),
       tieu_de='Doanh thu >10.000 tỷ/quý từ phân phối ô tô nhưng lãi rất mỏng — ROE ~2%', cat=[], sai=['LN cổ đông âm.'], nguon=[]),
 ]
 

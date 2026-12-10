@@ -50,7 +50,7 @@ SPECS = [
       bay='Có yếu tố đỉnh chu kỳ giá linh kiện ở Q2/2026 — mô hình hạ biên 1 điểm.', sai=['Biên gộp quý dưới 7%.'],
       nguon=[('24hmoney — Q3 nhanh', 'https://24hmoney.vn/news/bao-cao-nhanh-ket-qua-kinh-doanh-q3-va-9t-2026-cua-ctcp-the-gioi-so-digiworld-ma-dgw-c30a2851028.html'),
              ('Vietbao — rút khỏi chứng khoán', 'https://vietbao.vn/dai-gia-phan-phoi-hang-cong-nghe-manh-tay-rut-570-ty-dong-khoi-danh-muc-chung-khoan-613882.html')]),
- dict(ma='IDC', ten='Tổng Công ty IDICO', nganh='Bất động sản khu công nghiệp', loai='dn', san='HNX', pe=(8, 10, 12), g=(-0.1, 0.05, 0.15), db=(-2, 0, 1),
+ dict(ma='IDC', ten='Tổng Công ty IDICO', nganh='Bất động sản khu công nghiệp', loai='dn', pe=(8, 10, 12), g=(-0.1, 0.05, 0.15), db=(-2, 0, 1),
       tieu_de='KCN và điện cho lợi nhuận đều, ROE ~20% với P/E 8', cat=[('Liên tục', 'catalyst', 'FDI vào KCN', 'Nhu cầu thuê đất KCN phía Nam và Bắc.', 'diện tích cho thuê mới')],
       sai=['LN cổ đông quý dưới 250 tỷ.'], nguon=[]),
  dict(ma='HDG', ten='Công ty Cổ phần Tập đoàn Hà Đô', nganh='Năng lượng, bất động sản', loai='dn', dg='pb', pb=(0.6, 0.8, 1.0), chia=0.0, g=(-0.15, 0.05, 0.2), db=(-3, 0, 2),

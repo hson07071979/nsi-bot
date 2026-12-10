@@ -26,7 +26,7 @@ SPECS = [
       bay='Năm 2026 là đáy biên do nhiên liệu; mô hình cho biên 2027 hồi 1,5 điểm.', sai=['Biên gộp quý dưới 6%.'],
       nguon=[('TTTC — 9 tháng', 'https://thitruongtaichinhtiente.vn/vietnam-airlines-thu-hon-114-000-ty-dong-sau-9-thang-loi-nhuan-dat-gan-4-200-ty-dong-86711.html'),
              ('VNBusiness — sức ép nhiên liệu', 'https://vnbusiness.vn/vietnam-airlines-tang-doanh-thu-loi-nhuan-van-chiu-suc-ep-lon.html')]),
- dict(ma='VC3', ten='Công ty Cổ phần Tập đoàn Nam Mê Kông', nganh='Xây dựng, bất động sản', loai='dn', san='HNX', dg='pb', pb=(0.9, 1.3, 1.7), chia=0.0, g=(-0.3, 0.2, 0.6), db=(-3, 0, 3),
+ dict(ma='VC3', ten='Công ty Cổ phần Tập đoàn Nam Mê Kông', nganh='Xây dựng, bất động sản', loai='dn', dg='pb', pb=(0.9, 1.3, 1.7), chia=0.0, g=(-0.3, 0.2, 0.6), db=(-3, 0, 3),
       tieu_de='ROE ~5% với P/B 2,2 — giá đi trước lợi nhuận rất xa', cat=[BDS_LS], sai=['LN quý âm.'], nguon=[]),
  dict(ma='HHV', ten='Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả', nganh='Hạ tầng giao thông (BOT)', loai='dn', dg='pb', pb=(0.3, 0.42, 0.55), chia=0.0, g=(0.0, 0.08, 0.15), db=(-2, 0, 2),
       tieu_de='Thu phí BOT đều ~150–180 tỷ/quý nhưng ROE ~5% — P/B 0,4 phản ánh nợ lớn', cat=[('Liên tục', 'catalyst', 'Lưu lượng xe và dự án mới', 'Các dự án cao tốc mới cần vốn lớn, pha loãng.', 'phát hành thêm')],
