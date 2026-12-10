@@ -52,6 +52,7 @@ def _tl(a, b, lo, hi, md):
 
 def mo_hinh(sp):
     S = so_lieu(sp['ma'])
+    S.update(sp.get('S_them', {}))   # bổ sung chuỗi thiếu (vd. bảo hiểm không có doanh thu chuẩn)
     if sp['loai'] == 'nh':
         D = {k: S[k][-7:] for k in ('nii', 'phi', 'toi', 'cp', 'dp', 'lntt', 'lnm')}
         g9 = {k: _tl(sum(D[k][4:]), sum(D[k][:3]), 0.5, 1.8, 1.0) for k in ('nii', 'phi', 'toi', 'cp')}
@@ -180,6 +181,11 @@ def dung(sp, nganh_sec=None):
     R = ghep(M, ten=sp['ten'], nganh=sp['nganh'], san=sp.get('san', 'HOSE'), tieu_de=sp['tieu_de'], tom_tat=tom, luan_diem=luan,
              catalyst=cat, lop_nsi=lop, gia_dinh=gd, nguon=[dict(ten=a, url=u) for a, u in sp.get('nguon', [])] + [dict(ten='BCTC hợp nhất (Vietcap IQ, kho facts NSI)', url='https://iq.vietcap.com.vn/')],
              so_nganh=sn, ctck=sp.get('ctck'), thong_tin=sp.get('tt'), ghi_dp=sp.get('ghi_dp', ''))
+    if sp.get('doi_chu'):   # đổi nhãn khi chuỗi 'doanh thu' là đại diện (vd. BVH)
+        import json as _j
+        t = _j.dumps(R, ensure_ascii=False)
+        for x, y in sp['doi_chu']: t = t.replace(x, y)
+        R = _j.loads(t)
     return R, M
 
 
