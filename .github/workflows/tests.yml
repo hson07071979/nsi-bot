@@ -4,9 +4,12 @@ name: Kiểm thử (PR)
 # kiem cu phap JavaScript cua trang, va chay bo test hoi quy (cac test can du
 # lieu thi tu bo qua khi khong co data/fa.npz). Khong cao du lieu, khong dang web.
 on:
+  # port-data la nhanh DU LIEU (phieu cham, state): ma nam o main, kiem o main.
+  # Ban sao test cu (V3) tren port-data khong con module de import -> bo qua nhanh nay.
   pull_request:
+    branches-ignore: [port-data]
   push:
-    branches-ignore: [main]
+    branches-ignore: [main, port-data]
   workflow_dispatch:
 
 jobs:
