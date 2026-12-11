@@ -42,12 +42,14 @@
      "VGC"
     ]
    },
-   "ra_soat": false
+   "ra_soat": false,
+   "nguon": "cờ inuni",
+   "chuyen_150": false
   }
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-11T08:31:11+07:00",
+   "luc": "2026-12-11T11:24:29+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -118,7 +120,7 @@
  },
  "pheu": {
   "ky_chot": "2026Q4",
-  "ngay_chot": "2026-12-10",
+  "ngay_chot": "2026-12-11",
   "top20": [
    "VNM",
    "CTG",
@@ -127,7 +129,9 @@
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 15,
-  "hang_cho": 51,
-  "da_cham": 18
- }
+  "hang_cho": 52,
+  "da_cham": 18,
+  "doi_chieu_pt": 0
+ },
+ "phan_tich": null
 }
