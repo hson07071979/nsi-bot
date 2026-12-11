@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Lọc Port V4 — một lượt chạy (22/11/2026: bộ máy V3 đã gỡ — anh Sơn "bộ máy mới thay bộ máy cũ, cook đi").
 
-Phễu nghiên cứu: Hồ sơ DN (rổ 120) → Lọc Port Top 20 → Pitching 8 → Tầm soát 5 → READY (có thể 0) → sổ giả lập V4.
+Phễu nghiên cứu: Hồ sơ DN (rổ 150 mã trang Phân tích, từ 11/12/2026) → Lọc Port Top 20 → Pitching 8 → Tầm soát 5 → READY (có thể 0) → sổ giả lập V4.
 Máy chỉ SÀNG và KIỂM TRA; Claude CHẤM (state/v4/cham/<MÃ>.json) và lập Tầm soát (state/v4/tam_soat/<MÃ>.json).
 Toàn bộ logic ở port/v4/ (xem port/v4/chay.py). File này chỉ: đọc trang đã công bố → chạy V4 → đẩy trang + dữ liệu lên KV.
 

@@ -278,3 +278,50 @@ class Y8_NenDuoiItVol(_Moi):
         self.assertNotIn('A', out['pitch8'], 'catalyst 11/30 mà định giá 20/20 vẫn không được vào Pitch')
         self.assertIn('B', out['pitch8'])
         self.assertIn('catalyst < 12', out['ly_do_dung']['A'])
+
+
+class Y9_DoiChieuPhanTich(_Moi):
+    """11/12/2026: rổ 150 + đối chiếu trang Phân tích (SPEC anh Sơn 10/12)."""
+    def _pt(self, **nhan):
+        return {m: (dict(co_bao_cao=True, nhan=n, ten_nhan=n, tiem_nang={'TICH_CUC': 0.3, 'QUAN_SAT': 0.05, 'TIEU_CUC': -0.2}.get(n, 0),
+                         cap_nhat='2026-11-01') if n else dict(co_bao_cao=False)) for m, n in nhan.items()}
+
+    def _chay_pt(self, CT, POOL, pt):
+        ro = sorted(CT)
+        TT = {m: TT_OK for m in ro}
+        DG = {m: dict(co=True, kich_ban={'base': {'so_voi_gia': 0.2}}) for m in ro}
+        S = self.SG.sang(ro, CT, TT, POOL, None, pt)
+        return S, self.P.chay(ro, S, TT, DG, date(2026, 12, 11), {}, {}, pt)
+
+    def test_tam_soat_chi_nhan_bao_cao_khong_tieu_cuc(self):
+        ma = ['A', 'B', 'C']
+        self.nop(*[phieu(m, ky='2026Q4', d=(20, 14, 12, 12, 8)) for m in ma])
+        CT = {m: ct(nhom=f'n{i}', **CT_BT) for i, m in enumerate(ma)}
+        POOL = [pool(m, -0.3, 0.06, vol=0.5, vt=0.1) for m in ma]
+        _, out = self._chay_pt(CT, POOL, self._pt(A='TICH_CUC', B='TIEU_CUC', C=None))
+        self.assertEqual(set(out['pitch8']), set(ma))
+        self.assertEqual(out['tam_soat5'], ['A'])
+        self.assertIn('TIEU_CUC', out['ly_do_dung']['B'])
+        self.assertIn('chưa có báo cáo Phân tích', out['ly_do_dung']['C'])
+
+    def test_khong_doc_duoc_phan_tich_thi_chay_nhu_cu(self):
+        self.nop(phieu('A', ky='2026Q4', d=(20, 14, 12, 12, 8)))
+        CT = {'A': ct(**CT_BT)}
+        _, out = self._chay_pt(CT, [pool('A', -0.3, 0.06, vol=0.5, vt=0.1)], None)
+        self.assertEqual(out['tam_soat5'], ['A'])
+
+    def test_dinh_gia_cao_ma_bao_cao_tieu_cuc_bi_chan_va_ghi_venh(self):
+        k = self.CH.kiem(phieu('A', d=(20, 14, 16, 12, 8)), {}, TT_OK, {'kich_ban': {'base': {'so_voi_gia': 0.2}}}, '2026Q4',
+                         dict(co_bao_cao=True, nhan='TIEU_CUC', tiem_nang=-0.2))
+        self.assertEqual(k['thanh_phan']['dinh_gia'], 10)
+        import v4.pt as PT
+        self.assertTrue(PT.doi_chieu('A', k, dict(co_bao_cao=True, nhan='TIEU_CUC', tiem_nang=-0.2)))
+        k2 = self.CH.kiem(phieu('A', d=(20, 14, 16, 12, 8), dinh_gia_rieng=dict(gia_dinh='EPS bình thường hoá')), {}, TT_OK,
+                          {'kich_ban': {'base': {'so_voi_gia': 0.2}}}, '2026Q4', dict(co_bao_cao=True, nhan='TIEU_CUC', tiem_nang=-0.2))
+        self.assertEqual(k2['thanh_phan']['dinh_gia'], 16, 'có định giá riêng giải thích thì giữ điểm')
+
+    def test_hang_cho_cung_the_nen_doc_bao_cao_tich_cuc_truoc(self):
+        CT = {'A': ct(**CT_BT), 'B': ct(**CT_BT)}
+        POOL = [pool('A', -0.3, 0.1), pool('B', -0.3, 0.1)]
+        S = self.SG.sang(['A', 'B'], CT, {m: TT_OK for m in CT}, POOL, None, self._pt(A='TIEU_CUC', B='TICH_CUC'))
+        self.assertEqual(S['hang_cho'], ['B', 'A'])

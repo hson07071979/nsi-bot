@@ -76,6 +76,26 @@ class TestRo(_Kho):
         self.assertFalse(bc['ra_soat'])
 
 
+    def test_chuyen_ro_150_ngay_va_ra_soat_theo_ro_150(self):
+        goc = [f'M{i:03d}' for i in range(120)]
+        ro, _ = self.R.cap_nhat(None, self.D(goc), date(2026, 11, 22), goc)
+        r150 = goc + [f'N{i:02d}' for i in range(30)]
+        ro2, bc = self.R.cap_nhat(ro, self.D(goc), date(2026, 12, 11), goc, r150)
+        self.assertTrue(bc['chuyen_150'])
+        self.assertEqual((ro2['phien_ban'], ro2['so_ma']), (2, 150))
+        self.assertEqual(len(ro2['lich_su'][-1]['them']), 30)
+        self.assertIn('rổ 150', ro2['lich_su'][-1]['ly_do'])
+        ro3, bc3 = self.R.cap_nhat(ro2, self.D(goc), date(2026, 12, 20), goc, r150[:-1] + ['Z'])
+        self.assertEqual(ro3['ma'], ro2['ma'], 'đã chuyển rồi thì giữa quý không đổi rổ')
+        self.assertFalse(bc3['chuyen_150'])
+        self.assertEqual(bc3['lech_thanh_khoan']['ngoai_ro_nay_thanh_khoan'], ['Z'])
+        ro4, bc4 = self.R.cap_nhat(ro3, self.D(goc), date(2027, 2, 20), goc, r150[:-1] + ['Z'])
+        self.assertTrue(bc4['ra_soat'])
+        self.assertIn('Z', ro4['ma'])
+        ro5, bc5 = self.R.cap_nhat(ro4, self.D(goc), date(2027, 5, 20), goc, None)
+        self.assertEqual(ro5['ma'], ro4['ma'], 'không đọc được rổ 150 thì không quay về cờ inuni')
+
+
 class TestFacts(_Kho):
     def test_idempotent_sua_khong_ghi_de_ky_thieu_giu(self):
         F = self.F

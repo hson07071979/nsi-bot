@@ -105,7 +105,7 @@ def cong_cung(ct: dict, tt: dict) -> list[str]:
         if nx is not None and bp is not None and nx > 0.03 and bp < 0.5:
             ly.append(f'nợ xấu {nx:.1%} > 3% và bao phủ {bp:.0%} < 50%')
     if (tt or {}).get('nghien_cuu') == 'NGOAI_RO':
-        ly.append('ngoài rổ 120')
+        ly.append('ngoài rổ nghiên cứu')
     return ly
 
 
@@ -161,7 +161,7 @@ def bon_dieu_kien(ct: dict, f: dict, nganh_tu_dinh) -> list[dict]:
     return out
 
 
-def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict], lk: dict | None = None) -> dict:
+def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict], lk: dict | None = None, pt: dict | None = None) -> dict:
     pb = {r.get('ma'): r for r in pool_bang or [] if r.get('ma')}
     DD = do_dong(ro, lk or {})
     out = {}
@@ -211,6 +211,10 @@ def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict], lk: dict | No
     cho = [m for m in ro if out[m]['hang_cho']]
     # thứ tự đọc (anh Sơn 22/11): THẾ NỀN trước (nền dưới, chặt, vol cạn, ít người); rồi tỷ lệ đạt 4 điều kiện
     # (ngân hàng/CK không áp dụng được điều kiện CFO → so theo TỶ LỆ); rồi nền chặt hơn
-    cho.sort(key=lambda m: (-out[m]['the_nen']['tran'], -out[m]['ty_le_dk'], out[m]['tin_hieu']['nen30'], m))
+    # 11/12/2026: cùng thế nền thì đọc trước mã mà báo cáo Phân tích TÍCH CỰC, rồi QUAN SÁT, chưa có báo cáo, TIÊU CỰC
+    BAC = dict(TICH_CUC=0, QUAN_SAT=1, TIEU_CUC=3, KHONG_DG=3)
+    pt = pt or {}
+    cho.sort(key=lambda m: (-out[m]['the_nen']['tran'], BAC.get((pt.get(m) or {}).get('nhan'), 2), -out[m]['ty_le_dk'],
+                            out[m]['tin_hieu']['nen30'], m))
     return dict(ma=out, hang_cho=cho, nguong=NGUONG,
                 luu_y='Máy chỉ sàng — thứ tự hàng chờ là thứ tự Claude đọc, KHÔNG phải xếp hạng đầu tư.')
