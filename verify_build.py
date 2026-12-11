@@ -295,6 +295,12 @@ except Exception as e:
 # (e) paper book: nothing booked without Condition 9, and the ledger reconciles
 for _p in (_pf.get('open') or []):
     if _p.get('position_source') in ('live_scan_MUA', 'engine_signal'):
+        if _p.get('door') == 'V' or _p.get('cond9') == 'CUA_V':
+            # CUA V (R50, PROD tu 11/11/2026): mua thang khong qua lenh do -> khong co Dieu kien 9 de chung minh;
+            # thay vao do phai co dung dau cua V (day chu V + muc giat len)
+            check(_p.get('v_low') is not None and _p.get('v_up') is not None,
+                  f"so paper vao {_p['sym']} {_p['entry']} qua cua V ma thieu day V / muc giat")
+            continue
         if CFP.get('stage1') is not None and _p.get('probe_fail'):
             # lenh do truot DK9: chi duoc nam trong so toi da toi phien ban duoc dau tien
             _sf = int(CFP.get('sell_from', 2) or 2)
