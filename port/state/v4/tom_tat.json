@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-11",
+ "ngay": "2026-12-12",
  "site_asof": "2026-12-10",
  "ro": {
   "phien_ban": 1,
@@ -49,7 +49,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-11T11:24:29+07:00",
+   "luc": "2026-12-12T11:11:45+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -129,7 +129,7 @@
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 15,
-  "hang_cho": 52,
+  "hang_cho": 51,
   "da_cham": 18,
   "doi_chieu_pt": 0
  },
