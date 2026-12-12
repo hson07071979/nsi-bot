@@ -85,7 +85,19 @@ function ptCss() {
 .ptbar{height:8px;border-radius:5px;background:var(--surface-2);position:relative;overflow:hidden}
 .ptbar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:5px}
 @media (max-width:900px){.ptgrid,.ptgrid2,.ptg1{grid-template-columns:minmax(0,1fr)!important}.ptld{grid-template-columns:1fr}}
-.ptmob{display:none}@media (max-width:600px){.ptvl{display:none}.ptmob{display:flex;justify-content:space-between;font-size:12.5px;margin:2px 10px 0}}`;
+.ptmob{display:none}@media (max-width:600px){.ptvl{display:none}.ptmob{display:flex;justify-content:space-between;font-size:12.5px;margin:2px 10px 0}}
+@media print{@page{size:A4;margin:10mm}
+body:has([data-pt]) header.top,body:has([data-pt]) footer,[data-pt] #ptback{display:none!important}
+[data-pt]{-webkit-print-color-adjust:exact;print-color-adjust:exact;zoom:.72}
+[data-pt] .card{overflow:visible!important;break-inside:avoid;padding:12px 14px}
+[data-pt] .ptld,[data-pt] .ptrec,[data-pt] tr,[data-pt] svg{break-inside:avoid}
+[data-pt] .pth{break-after:avoid}
+[data-pt] .ptband.ptp2{break-before:page;margin-top:0!important}
+[data-pt] .ptcat{min-width:0!important}[data-pt] .ptcat td{min-width:0!important}
+[data-pt] .ptgrid{grid-template-columns:minmax(0,1fr) 300px!important}
+[data-pt] .ptgrid2{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+[data-pt] .ptg1{grid-template-columns:200px minmax(0,1fr)!important}
+[data-pt] .ptvl{display:block!important}[data-pt] .ptmob{display:none!important}}`;
     document.head.appendChild(st);
   }
 }
@@ -165,12 +177,14 @@ function ptCot(nhan, chuoi, o = {}) {           // cột nhóm hoặc chồng; c
 function ptDuong(nhan, gt, o = {}) {
   const W = o.w || 520, H = o.h || 180, l = 36, b = 24, t = 12;
   const v = gt.filter(x => x != null), mn = Math.min(...v, ...(o.vach || []).map(x => x[1])), mx = Math.max(...v, ...(o.vach || []).map(x => x[1]));
-  const lo = mn - (mx - mn) * 0.12, hi = mx + (mx - mn) * 0.12;
+  const lo = mn >= 0 ? Math.max(0, mn - (mx - mn) * 0.12) : mn - (mx - mn) * 0.12, hi = mx + (mx - mn) * 0.12;
   const tp = Math.max(o.thap || 0, (hi - lo) < 3 ? 2 : (hi - lo) < 30 ? 1 : 0);
   const x = i => l + (W - l - 8) * i / Math.max(1, gt.length - 1), y = q => t + (H - t - b) * (1 - (q - lo) / (hi - lo || 1));
   let s = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
   for (let k = 0; k <= 4; k++) { const q = lo + (hi - lo) * k / 4; s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--line)"/><text x="${l - 5}" y="${y(q) + 4}" font-size="10" text-anchor="end" fill="var(--text-muted)">${ptF1(q, tp)}</text>`; }
-  (o.vach || []).forEach(([ten, q]) => { s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--text-muted)" stroke-dasharray="4 4"/><text x="${l + 4}" y="${y(q) - 4}" font-size="10" fill="var(--text-muted)">${esc(ten)} ${ptF1(q, Math.max(1, tp))}</text>`; });
+  const vs = (o.vach || []).slice().sort((a, b) => b[1] - a[1]);   // cao trước; nhãn sát nhau thì nhãn sau dịch sang phải
+  vs.forEach(([ten, q], k) => { const duoi = k > 0 && Math.abs(y(q) - y(vs[k - 1][1])) < 14;
+    s += `<line x1="${l}" x2="${W}" y1="${y(q)}" y2="${y(q)}" stroke="var(--text-muted)" stroke-dasharray="4 4"/><text x="${l + 4 + (duoi ? 110 : 0)}" y="${y(q) - 4}" font-size="10" fill="var(--text-muted)" stroke="var(--surface-1)" stroke-width="3" paint-order="stroke">${esc(ten)} ${ptF1(q, Math.max(1, tp))}</text>`; });
   s += `<polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${gt.map((q, i) => q == null ? '' : `${x(i)},${y(q)}`).join(' ')}"/>`;
   const ci = gt.length - 1; s += `<circle cx="${x(ci)}" cy="${y(gt[ci])}" r="4" fill="var(--accent)"/><text x="${x(ci) - 6}" y="${y(gt[ci]) - 8}" font-size="11" text-anchor="end" font-weight="700" fill="var(--text-primary)">${ptF1(gt[ci], Math.max(1, tp))}</text>`;
   const buoc = Math.max(1, Math.ceil(nhan.length / (o.nhan_toi_da || 7)));
@@ -313,9 +327,9 @@ async function ptChiTiet(root, ma) {
       <td style="text-align:left;white-space:nowrap"><b>${esc(c.tac_dong)}</b><div class="muted" style="font-size:11.5px;white-space:normal">${esc(c.tac_dong_ghi || '')}</div></td>
       <td style="text-align:left" class="muted">${esc(c.theo_doi || '')}</td></tr>`; }).join('')}</tbody></table></div>
 
-  <div class="ptband" style="margin-top:26px"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 2/2 · Chi tiết</span></div>
+  <div class="ptband ptp2" style="margin-top:26px"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 2/2 · Chi tiết</span></div>
   ${ptTrang2(r, gia)}
-  <p class="ptnote" style="margin-top:16px">Số liệu ${esc(r.ky_so_lieu)} · giá ${ngayG}. Mô hình và định giá do Nguyễn Sơn Invest tự dựng; báo cáo CTCK chỉ để tham khảo. Người viết: ${esc(r.nguoi_viet || '')}.</p>`;
+  <p class="ptnote" style="margin-top:16px">Số liệu ${esc(r.ky_so_lieu)} · giá ${ngayG}. Mô hình và định giá do Nguyễn Sơn Invest tự dựng; báo cáo CTCK chỉ để tham khảo.</p>`;
   root.querySelector('#ptback').onclick = ev => { ev.preventDefault(); moPhanTich(null); };
 }
 
@@ -378,14 +392,14 @@ function ptTrang2(r, gia) {
     ${tq.map(q => `<tr><td>${esc(q.ky)}</td><td>${ptF0(q.cung_ky)}</td><td>${q.xau == null ? '—' : ptF0(q.xau)}</td><td style="font-weight:700">${q.co_so == null ? '—' : ptF0(q.co_so)}</td><td>${q.tot == null ? '—' : ptF0(q.tot)}</td>
       <td>${q.thuc_te == null ? '<span class="muted">chờ BCTC</span>' : '◆ ' + ptF0(q.thuc_te)}</td><td>${q.thuc_te != null && q.co_so ? ptPc(q.thuc_te / q.co_so - 1) : (q.ghi ? `<span class="muted">${esc(q.ghi)}</span>` : '')}</td></tr>`).join('')}</tbody></table></div>
 
-  <div class="pth" style="margin-top:18px">Động lực vận hành</div>
+  ${(T2.van_hanh || []).length || (ph && ph.diem && ph.diem.length) ? `<div class="pth ptvh" style="margin-top:18px">Động lực vận hành</div>
   <div class="ptgrid2">
     ${(T2.van_hanh || []).map(v => `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(v.tieu_de)}</div>
       ${v.loai === 'duong' ? ptDuong(v.nhan, v.chuoi[0].gt, {thap: 1}) : ptCot(v.nhan, v.chuoi)}<div class="ptnote">${esc(v.nguon || '')}</div></div>`).join('')}
     ${ph && ph.diem && ph.diem.length ? `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(ph.ten || 'P/E 4 quý')} của ${esc(r.ma)} (cuối mỗi tháng)</div>
       ${ptDuong(ph.diem.map(x => x[0].slice(5) + '/' + x[0].slice(2, 4)), ph.diem.map(x => x[1]), {vach: [['thấp 10%:', ph.p10], ['trung vị:', ph.trung_vi]], thap: 0, nhan_toi_da: 8})}
       <div class="ptnote">${esc(ph.ghi || '')} ${esc((ph.ten || 'P/E').split(' ')[0])} thấp so với lịch sử không tự dự báo giá.</div></div>` : ''}
-  </div>
+  </div>` : ''}
 
   ${T2.ke_hoach ? `<div class="card" style="margin-top:16px"><div class="pth">Kế hoạch năm và tiến độ</div>
     ${T2.ke_hoach.map(k => { const p = k.dat / k.ke_hoach; return `<div style="display:grid;grid-template-columns:110px minmax(0,1fr) 200px;gap:10px;align-items:center;margin:9px 0;font-size:13px">
