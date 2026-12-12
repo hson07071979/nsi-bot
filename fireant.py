@@ -12,13 +12,14 @@ BASE='https://www.fireant.vn/api/Data'
 START='2017-01-01'
 
 ERR={}
-def daily(sym, start=START, end=None):
+def daily(sym, start=START, end=None, timeout=90, lan=4):
+    """-> list (co the rong neu khung ngay khong co phien) khi FireAnt tra loi; None khi hong."""
     end = end or time.strftime('%Y-%m-%d')
     last=None
-    for a in range(4):
+    for a in range(lan):
         try:
             r=requests.get(BASE+'/Companies/HistoricalQuotes',
-                params={'symbol':sym,'startDate':start,'endDate':end}, headers=H, timeout=90)
+                params={'symbol':sym,'startDate':start,'endDate':end}, headers=H, timeout=timeout)
             if r.status_code!=200:
                 last=f'HTTP {r.status_code}: {r.text[:120]!r}'
                 if r.status_code in (400,404): break
@@ -32,6 +33,55 @@ def daily(sym, start=START, end=None):
         time.sleep(1.5*(a+1))
     if last: ERR[sym]=last
     return None
+
+
+# ---- CAO NOI TIEP (12/12/2026) ---------------------------------------------
+# 12/12/2026 FireAnt cham ~7 lan roi gan nhu khong tra loi: ca 3 luot bi cat o moc 90 phut vi moi luot
+# cao lai TOAN BO lich su tu 2017 cho 1.758 ma, du lieu da tai mat sach khi luot bi cat.
+# Tu nay data/fireant_daily.json duoc giu qua cache GitHub (daily.yml). Luot sau chi cao CUA_SO ngay gan nhat
+# roi noi vao ban cu — voi dieu kien phan chong len nhau khop gia dieu chinh (AdjClose). Lech (co chia co
+# tuc / tach co phieu lam FireAnt tinh lai gia dieu chinh ca qua khu) -> cao lai toan bo ma do.
+# Ma da chet co lich su dong bang -> khong cao lai. Moi 7 ngay (hoac FIREANT_FULL=1) cao toan bo nhu cu.
+CUA_SO_NGAY = 45            # lui 45 ngay lich truoc phien cuoi da co (~30 phien) de co phan chong
+DAY_DU_SAU_NGAY = 7
+LECH_ADJ = 1e-3
+
+def noi(cu, moi):
+    """cu, moi: dict compact. -> compact da noi, hoac None neu phai cao lai toan bo."""
+    if not moi['d']:
+        return cu
+    vi = {d: i for i, d in enumerate(cu['d'])}
+    chung = [(i, vi[d]) for i, d in enumerate(moi['d']) if d in vi]
+    if not chung:
+        return None                       # khong co phien chong de doi chieu gia dieu chinh
+    for i, j in chung:
+        a, b = moi['AdjClose'][i], cu['AdjClose'][j]
+        if a is None or b is None:
+            if a != b: return None
+        elif abs(a - b) > LECH_ADJ * max(abs(b), 1e-9):
+            return None
+    dau = moi['d'][0]
+    k = sum(1 for d in cu['d'] if d < dau)
+    out = {'d': cu['d'][:k] + moi['d']}
+    for f in KEEP[1:]:
+        out[f] = cu[f][:k] + moi[f]
+    return out
+
+
+def doc_cu(path='data/fireant_daily.json'):
+    try:
+        o = json.load(open(path))
+        return o if isinstance(o.get('data'), dict) and o['data'] else None
+    except Exception:
+        return None
+
+
+def tu_tu(ma, start):
+    """Do FireAnt truoc khi chay: 3 ma lon, cho 20 giay. Khong ma nao tra loi -> dung ngay, khong ngoi cho 90 phut."""
+    for s in ma:
+        if daily(s, start=start, timeout=20, lan=2) is not None:
+            return True
+    return False
 
 # ---- INTEGRITY GUARD (audit 23/09/2026) -----------------------------------
 # A partial fetch must never be published as a normal healthy build. Coverage is
@@ -118,36 +168,72 @@ def suy_ra_san(rows):
                key=lambda x: abs(p98 - x[1]))[0]
 
 if __name__=='__main__':
+    import datetime as _dt
     ex=universe(); syms=sorted(ex)
     print('universe',len(syms),flush=True)
-    res={}; bad=[]; fetched=set()
+    hom_nay=time.strftime('%Y-%m-%d')
+    CU=doc_cu()
+    full_at=(CU or {}).get('full_at') or ''
+    day_du = (os.environ.get('FIREANT_FULL')=='1' or not CU or not full_at
+              or (_dt.date.fromisoformat(hom_nay)-_dt.date.fromisoformat(full_at)).days>=DAY_DU_SAU_NGAY)
+    cu_data=(CU or {}).get('data') or {}; cu_ex=(CU or {}).get('ex') or {}; cu_bo=set((CU or {}).get('bo') or [])
+    if CU and day_du: print(f'cao TOAN BO (lan day du gan nhat {full_at or "?"})', flush=True)
+    elif CU: print(f'cao NOI TIEP tu ban cu {len(cu_data)} ma (day du gan nhat {full_at})', flush=True)
+    else: print('chua co ban cu (cache trong) -> cao toan bo', flush=True)
+    if not tu_tu(['FPT','VNM','HPG'], (_dt.date.today()-_dt.timedelta(days=10)).isoformat()):
+        sys.exit('HONG: FireAnt KHONG PHAN HOI (FPT, VNM, HPG deu het gio 2 lan x 20 giay) — dung ngay, '
+                 'KHONG ghi de data/fireant_daily.json. Chay lai khi FireAnt song lai.')
+    res={}; bad=[]; fetched=set(); n_noi=[0,0,0]   # noi duoc / phai cao lai / giu ma chet
+
     def job(s):
+        chet = ex.get(s)=='?'
+        if not day_du and chet and (s in cu_data or s in cu_bo):
+            return s, cu_data.get(s), None, 'giu'
+        if not day_du and s in cu_data:
+            c0=cu_data[s]
+            bd=(_dt.date.fromisoformat(c0['d'][-1])-_dt.timedelta(days=CUA_SO_NGAY)).isoformat()
+            d=daily(s, start=bd, timeout=45, lan=3)
+            if d is None: return s, c0, None, 'hong'   # giu ban cu (cu), khong tinh la da tra loi
+            m=noi(c0, compact(d))
+            cu_data.pop(s, None)                     # nhả bộ nhớ bản cũ (~2 GB khi nạp hết)
+            if m is not None: return s, m, None, 'noi'
         d=daily(s)
-        if not d: return s, None, None
+        if not d: return s, None, None, ('hong' if d is None else 'rong')
         # Suy ra san NGAY TAI DAY roi vut du lieu tho di. Giu lai ca 1.751 cuc
         # du lieu tho de xu ly sau thi het sach bo nho — da bi giet mot lan vi vay.
-        san = suy_ra_san(sorted(d, key=lambda x: x['Date'])) if ex.get(s) == '?' else None
-        return s, compact(d), san
+        san = suy_ra_san(sorted(d, key=lambda x: x['Date'])) if chet else None
+        return s, compact(d), san, ('lai' if (s in cu_data or not day_du and CU and s in cu_ex) else 'moi')
     t0=time.time()
-    n_suy = 0
+    n_suy = 0; bo_mai=set()
     with ThreadPoolExecutor(8) as pool:
-        for i,(s,c,san) in enumerate(pool.map(job,syms)):
-            if c and c['d']: fetched.add(s)
+        for i,(s,c,san,cach) in enumerate(pool.map(job,syms)):
+            if cach=='noi': n_noi[0]+=1
+            elif cach=='lai': n_noi[1]+=1
+            elif cach=='giu': n_noi[2]+=1
+            if c and c['d'] and cach in ('noi','lai','moi'): fetched.add(s)
+            if cach=='giu' and not c:
+                bad.append(s); ex.pop(s, None); bo_mai.add(s); continue
             if c and len(c['d'])>=250:
                 res[s]=c
                 if san: ex[s]=san; n_suy+=1
+                elif cach=='giu' and cu_ex.get(s): ex[s]=cu_ex[s]
             else:
                 bad.append(s); ex.pop(s, None)
+                if cach!='hong': bo_mai.add(s)
             if i%200==0: print(i,len(res),round(time.time()-t0),'s',flush=True)
+            # hong qua nhieu ngay tu dau -> dung som, khong de luot bi cat o moc 90 phut
+            if i>=150 and len(ERR)>0.6*(i+1):
+                print(f'HONG: {len(ERR)}/{i+1} ma dau tien FireAnt khong tra loi — dung som, giu ban cu.', flush=True)
+                os._exit(1)
+    print(f'noi tiep {n_noi[0]} ma, cao lai toan bo {n_noi[1]} ma (gia dieu chinh doi), giu nguyen {n_noi[2]} ma da chet', flush=True)
     print(f'suy ra san lich su cho {n_suy} ma da chet', flush=True)
     from collections import Counter
     print('  phan bo:', dict(Counter(ex[s] for s in res)), flush=True)
     # UPCOM khong nam trong pham vi giao dich cua he — bo khoi vu tru
     bo_upcom = [s for s in res if ex.get(s) == 'UPCOM']
-    for s in bo_upcom: res.pop(s, None); ex.pop(s, None)
+    for s in bo_upcom: res.pop(s, None); ex.pop(s, None); bo_mai.add(s)
     print(f'bo {len(bo_upcom)} ma suy ra la UPCOM (he chi giao dich HOSE + HNX)', flush=True)
     # ---------------- guard ----------------
-    import datetime as _dt
     song=[s for s,v in universe_live().items()]
     got=[s for s in song if s in fetched]            # answered with data (any length)
     last=max((res[s]['d'][-1] for s in res), default='')
@@ -179,7 +265,8 @@ if __name__=='__main__':
         sys.exit(f"HONG: FireAnt chi phu {H_['coverage']:.1%} ma dang niem yet / {H_['latest_session_coverage']:.1%} "
                  "co phien moi nhat — KHONG ghi de data/fireant_daily.json, KHONG dang ban thieu.")
     tmp='data/fireant_daily.json.tmp'
-    json.dump({'ex':ex,'data':res}, open(tmp,'w'))
+    json.dump({'ex':ex,'data':res,'full_at':(hom_nay if day_du else full_at),
+               'bo':sorted(s for s in bo_mai if s not in universe_live())}, open(tmp,'w'))
     os.replace(tmp,'data/fireant_daily.json')
     print('OK',len(res),'bad',len(bad),'time',round(time.time()-t0),'s',
           'size MB',round(os.path.getsize('data/fireant_daily.json')/1e6,1))
