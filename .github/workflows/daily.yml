@@ -192,8 +192,28 @@ jobs:
       - name: Khởi tạo dữ liệu tĩnh
         run: python bootstrap.py
 
+      # 12/12/2026: giữ bản FireAnt đã cào qua cache — lượt sau chỉ cào nối tiếp ~30 phiên gần nhất
+      # (fireant.py tự cào lại toàn bộ mã nào đổi giá điều chỉnh, và cào toàn bộ mỗi 7 ngày).
+      # Cache trống / hỏng thì fireant.py tự cào toàn bộ như cũ.
+      - name: Lấy bản FireAnt lượt trước
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: data/fireant_daily.json
+          key: fireant-daily-${{ github.run_id }}
+          restore-keys: fireant-daily-
+
       - name: Cào giá và dòng tiền (FireAnt)
+        timeout-minutes: 60
         run: python fireant.py
+
+      # Cất ngay sau khi cào xong (trước các bước kiểm tra) — lượt bị chặn đăng vẫn giữ được dữ liệu.
+      - name: Cất bản FireAnt
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/fireant_daily.json
+          key: fireant-daily-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Nén dữ liệu giá
         run: python fa_prep.py
