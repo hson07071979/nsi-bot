@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-12",
+ "ngay": "2026-12-13",
  "ky_chot": "2026Q4",
  "ngay_chot": "2026-12-11",
  "id_chot": "c7936a85eb",
@@ -59,12 +59,12 @@
    "ngay": "2026-11-22"
   },
   "CTG": {
-   "diem": 55.0,
+   "diem": 60.0,
    "thanh_phan": {
-    "catalyst": 11.0,
-    "bang_chung": 12.0,
-    "dinh_gia": 16.0,
-    "chat_luong": 10.0,
+    "catalyst": 12.0,
+    "bang_chung": 14.0,
+    "dinh_gia": 17.0,
+    "chat_luong": 11.0,
     "thoi_diem": 6.0
    },
    "ha": [],
@@ -72,9 +72,9 @@
    "cu": false,
    "ky": "2026Q4",
    "loai_co_hoi": "bi_ha_dinh_gia",
-   "luan_diem": "CTG có ROE trượt 4 quý 22,5% (cao nhất nhóm quốc doanh) nhưng chỉ giao dịch P/B ~1,1 lần sau khi giảm 27% từ đỉnh, cùng nhịp với cả nhóm Big 3. Thị trường đang trả giá cho rủi ro nợ xấu và áp lực tăng vốn, trong khi bộ đệm dự phòng đã được dựng lại (bao phủ 160%).",
+   "luan_diem": "CTG có ROE 4 quý 22,6% (cao nhất nhóm quốc doanh) nhưng giao dịch P/B 1,11 lần, ngang đáy 2022. Lãi đến từ lõi (thu nhập lãi thuần 9T +27,7%) và ngân hàng đã trích dư ~6.800 tỷ dự phòng so với mức bao phủ cũ (bao phủ 160%). Nợ xấu tăng 17,6% từ đầu năm (nhóm 3–4 gấp ~5 lần) là rủi ro thật, nhưng kể cả kịch bản nợ xấu kiểu 2023 giá trị vẫn ~35,5 nghìn, trên giá.",
    "nguoi_cham": "Claude (Opus 5.5)",
-   "ngay": "2026-12-10"
+   "ngay": "2026-12-13"
   },
   "GAS": {
    "diem": 52.0,
@@ -335,11 +335,11 @@
    "ngay": "2026-11-22"
   },
   "VNM": {
-   "diem": 56.0,
+   "diem": 50.0,
    "thanh_phan": {
     "catalyst": 10.0,
     "bang_chung": 12.0,
-    "dinh_gia": 15.0,
+    "dinh_gia": 9.0,
     "chat_luong": 13.0,
     "thoi_diem": 6.0
    },
@@ -350,7 +350,7 @@
    "loai_co_hoi": "bi_ha_dinh_gia",
    "luan_diem": "Vinamilk đã quay lại tăng trưởng doanh thu nội địa (+11% 9 tháng) sau tái định vị thương hiệu, ROE 31%, tiền mặt ròng, FCF 7.800 tỷ. Giá chỉ ~10 lần lợi nhuận: thị trường vẫn định giá như giai đoạn đi lùi 2022–2024.",
    "nguoi_cham": "Claude (Opus 5.5)",
-   "ngay": "2026-12-10"
+   "ngay": "2026-12-13"
   },
   "VRE": {
    "diem": 47.0,

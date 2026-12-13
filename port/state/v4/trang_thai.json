@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-12",
+ "ngay": "2026-12-13",
  "nguon": {
   "vi_the": "state/v4/so_gia_lap_v4.json",
   "dau_tu": "state/v4/tam_soat (Tầm soát V4)",
@@ -15,7 +15,8 @@
    "PARTIAL": 120
   },
   "dau_tu": {
-   "NOT_READY": 120
+   "NOT_READY": 119,
+   "READY": 1
   },
   "vi_the": {
    "NO_POSITION": 120
@@ -255,13 +256,13 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
-   "dau_tu": "NOT_READY",
+   "dau_tu": "READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
    },
    "trong_ro": true,
-   "tam_soat": "INSUFFICIENT_EVIDENCE",
-   "tam_soat_ngay": ""
+   "tam_soat": "CONFIRMED",
+   "tam_soat_ngay": "2026-12-13"
   },
   "CTS": {
    "nghien_cuu": "THEO_DOI",

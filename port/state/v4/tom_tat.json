@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-12",
+ "ngay": "2026-12-13",
  "site_asof": "2026-12-10",
  "ro": {
   "phien_ban": 1,
@@ -49,7 +49,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-12T11:11:45+07:00",
+   "luc": "2026-12-13T12:58:41+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -81,7 +81,8 @@
    "PARTIAL": 120
   },
   "dau_tu": {
-   "NOT_READY": 120
+   "NOT_READY": 119,
+   "READY": 1
   },
   "vi_the": {
    "NO_POSITION": 120
