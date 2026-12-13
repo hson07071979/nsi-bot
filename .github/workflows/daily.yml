@@ -218,6 +218,15 @@ jobs:
       - name: Nén dữ liệu giá
         run: python fa_prep.py
 
+      # 13/12/2026 (dự phòng FireAnt chết): cất ma trận giá vừa dựng — workflow "Đăng dự phòng Phân tích"
+      # dùng bản này để tính lại trang Phân tích / Toàn cảnh mà không cần cào FireAnt.
+      - name: Cất ma trận giá cho bản đăng dự phòng
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/fa.npz
+          key: fa-npz-${{ github.run_id }}-${{ github.run_attempt }}
+
       # Lọc port (22/10/2026): cắt bảng giá gọn (giá thô + giá điều chỉnh từ 2019, mã đủ thanh khoản)
       # cho workflow "Lọc port" — sổ giả lập + nhận định hằng ngày. Chỉ đọc fa.npz đã có; hỏng thì bỏ qua.
       - name: Xuất bảng giá cho Lọc port
@@ -468,6 +477,8 @@ jobs:
           git config user.name  "Bot Nguyễn Sơn Invest"
           git config user.email "bot@users.noreply.github.com"
           git add index.html thresholds.json loai.txt ghim.txt watchlist_state.json .nojekyll signal_spec.py allocator.py exit_rules.py regime_live.py nhoi_live.py sources/
+          # 13/12/2026: thu muc phan_tich/ (trang Phan tich + Toan canh) truoc day bi chep sang nhung KHONG duoc add
+          git add phan_tich/ 2>/dev/null || true
           git add phut_chot.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Không có gì thay đổi, bỏ qua."
