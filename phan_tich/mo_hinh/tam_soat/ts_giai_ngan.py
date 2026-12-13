@@ -81,6 +81,50 @@ TS = {
         F=('Không mua', 'khuyến nghị hiện tại', 'Rủi ro lớn hơn mức rẻ',
            'Chất lượng tài sản đang xấu đi và lợi nhuận phụ thuộc vào việc trích ít phòng hờ. Xem lại khi tiền phòng hờ về trên 70% nợ xấu.'),
     ),
+    'CTR': dict(
+        A=('1,4 lần', 'tiền thu về / lợi nhuận', 'Lãi chắc, tiền về đủ', 'Lãi 4 quý gần nhất 669 tỷ, tiền thu thật từ kinh doanh 936 tỷ — lãi trên giấy đi kèm tiền thật.'),
+        B=('Viettel', 'khách hàng chính', 'Xây và vận hành hạ tầng viễn thông', 'Công ty xây trạm phát sóng, vận hành mạng và cho thuê trạm, chủ yếu cho Viettel. Ổn định, nhưng phụ thuộc một khách hàng.'),
+        C=('+9%', 'lãi 2027 dự kiến', 'Chưa có cú hích mới', 'Tăng trưởng đang chậm lại. Mốc cần xem: quý 4 (mùa cao điểm) và kế hoạch 2027.'),
+        D=('~83k', 'giá hợp lý', 'Rẻ hơn lịch sử', 'Giá đang thấp hơn hầu hết thời gian trước đây so với lợi nhuận. Giá hợp lý ~83 nghìn (+35%).'),
+        E=('~50k', 'nếu Viettel giảm đầu tư', 'Rủi ro: khách hàng lớn chậm chi', 'Nếu Viettel giãn đầu tư 5G, lãi đi ngang, giá có thể về ~50 nghìn (−18%).'),
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Tốt nhưng thiếu động lực', 'Theo dõi. Mua khi lãi quý 4 ≥200 tỷ và kế hoạch 2027 tăng ≥15%. Xem lại 15/2/2027.'),
+    ),
+    'FPT': dict(
+        A=('~12%', 'tiền thu về / lợi nhuận 9 tháng', 'Lãi tăng, nhưng tiền thu về rất yếu',
+           'Lãi 9 tháng 7.778 tỷ (+13%), quý 3 kỷ lục. Nhưng tiền thu thật từ kinh doanh chỉ ~950 tỷ — khách hàng trả chậm hơn. '
+           'Doanh thu giảm từ quý 2 là do đổi cách ghi FPT Telecom, không phải kinh doanh sụt.', 'BCTC Q3/2026 · NSI đối chiếu'),
+        B=('+3,7%', 'CNTT nước ngoài quý 3', 'Đầu tàu đang chậm lại', 'Mảng làm phần mềm cho khách nước ngoài là động lực chính, nhưng quý 3 chỉ tăng 3,7%; hợp đồng mới ký chỉ ngang doanh thu.'),
+        C=('Quý 4', 'mốc kiểm tra', 'Chờ hợp đồng mới', 'Thị trường lo AI làm giảm nhu cầu thuê ngoài lập trình. Quý 4 cần hợp đồng mới ≥1,2 lần doanh thu để xóa nỗi lo này.'),
+        D=('~69k', 'giá hợp lý', 'Rẻ nhất lịch sử — nhưng rẻ có lý do', 'Giá chỉ ~9 lần lợi nhuận, so với trung bình 19 lần. Nếu tăng trưởng giữ ~10%, giá hợp lý ~69 nghìn (+43%).'),
+        E=('~38k', 'nếu nước ngoài đi ngang', 'Rủi ro: nỗi lo AI thành thật', 'Nếu mảng nước ngoài không tăng năm 2027, giá có thể về ~38 nghìn (−21%).'),
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Doanh nghiệp tốt, chờ bằng chứng', 'Mua khi quý 4 có hợp đồng mới ≥1,2 lần doanh thu và tiền thu về bắt kịp lợi nhuận. Xem lại 15/2/2027.'),
+    ),
+    'IDC': dict(
+        A=('0,65 lần', 'tiền thu về / lợi nhuận', 'Lãi đi ngang, tiền về yếu', 'Lãi 4 quý 1.823 tỷ nhưng tiền thu thật chỉ 1.182 tỷ. Lãi khu công nghiệp ghi nhận theo đợt bàn giao nên lên xuống mạnh.'),
+        B=('KCN', 'mảng chính', 'Cho thuê đất khu công nghiệp và bán điện', 'Thu tiền thuê đất theo từng đợt bàn giao; muốn tăng trưởng phải có khu mới được duyệt.'),
+        C=('−4%', 'lãi 2026', 'Không có động lực tăng trưởng', 'Lãi 2026 giảm nhẹ, 2027 chỉ +2%. Chưa có khu công nghiệp mới để kỳ vọng.'),
+        D=('~45k', 'giá hợp lý', 'Rẻ vừa phải nhưng không tăng trưởng', 'Giá hợp lý ~45 nghìn (+25%), nhưng phần tăng này chỉ đến từ thị trường trả giá cao hơn, không từ lãi tăng.'),
+        E=('~27k', 'nếu bàn giao chậm', 'Rủi ro: lãi 2027 giảm', 'Nếu bàn giao đất chậm, lãi có thể giảm ~15%, giá về ~27 nghìn (−25%).'),
+        F=('Không mua', 'khuyến nghị hiện tại', 'Chưa có lý do để mua', 'Xem lại khi có khu công nghiệp mới được duyệt hoặc hợp đồng thuê lớn.'),
+    ),
+    'VGC': dict(
+        A=('1,1 lần', 'tiền thu về / lợi nhuận', 'Lãi có tiền thật đi kèm', 'Lãi 4 quý 1.795 tỷ, tiền thu thật 1.955 tỷ. Lãi theo quý lên xuống do ghi nhận khu công nghiệp theo đợt.'),
+        B=('2 mảng', 'KCN + vật liệu xây dựng', 'Khu công nghiệp nuôi lãi, vật liệu xây dựng biên mỏng', 'Lãi chính từ cho thuê đất khu công nghiệp; mảng kính, gạch, sứ đi theo thị trường bất động sản và lãi mỏng.'),
+        C=('+5%', 'lãi 2027 dự kiến', 'Năm 2027 chậm lại', 'Lãi 2026 tăng 22% nhưng 2027 dự kiến chỉ +5%.'),
+        D=('~48k', 'giá hợp lý', 'Không còn rẻ nhiều', 'Giá hợp lý ~48 nghìn, chỉ cao hơn giá hiện tại ~22% — biên an toàn mỏng.'),
+        E=('~33k', 'nếu vật liệu lỗ', 'Rủi ro: bất động sản trầm lắng', 'Nếu mảng vật liệu lỗ và khu công nghiệp chậm, giá có thể về ~33 nghìn (−16%).'),
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Tốt nhưng chưa đủ rẻ', 'Mua khi giá ≤35 nghìn hoặc kế hoạch 2027 tăng ≥15%. Xem lại 15/2/2027.'),
+    ),
+    'VPB': dict(
+        A=('+47%', 'lãi trước thuế 9 tháng', 'Lãi tăng mạnh; cần xem thêm tiền phòng hờ',
+           'Lãi trước thuế 9 tháng ~30.000 tỷ (+47%). Nợ xấu ngân hàng mẹ ~2%, cả tập đoàn (gồm FE Credit) dưới 3%. '
+           'Số liệu tiền phòng hờ sẽ được cập nhật khi có báo cáo chi tiết.', 'Thông cáo VPBank Q3/2026 · NSI đối chiếu'),
+        B=('FE Credit', 'công ty cho vay tiêu dùng', 'Ngân hàng lớn + công ty tài chính đang hồi phục', 'Lãi đến từ cho vay doanh nghiệp, cá nhân và FE Credit. FE Credit từng lỗ nặng, nay đã có lãi trở lại.'),
+        C=('+26%', 'lãi 2027 dự kiến', 'Có động lực rõ', 'FE Credit hồi phục và tín dụng tăng giúp lãi 2027 dự kiến tăng thêm ~26%.'),
+        D=('~27,5k', 'giá hợp lý NSI', 'Rẻ hơn hầu hết lịch sử', 'Giá đang thấp hơn gần như mọi thời điểm trước so với giá trị sổ sách. NSI tính thận trọng ~27,5 nghìn (+37%).'),
+        E=('~17k', 'nếu FE Credit xấu lại', 'Rủi ro: cho vay tiêu dùng', 'Nếu nợ xấu cho vay tiêu dùng tăng lại, lãi 2027 đi ngang, giá có thể về ~17 nghìn (−15%).'),
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Ứng viên sáng giá, chờ kiểm nốt', 'Mua khi báo cáo cho thấy tiền phòng hờ đủ ≥60% nợ xấu và nợ cần chú ý không tăng. Xem lại 15/2/2027.'),
+    ),
     'MWG': dict(
         A=('0,2', 'lần: tiền thu về / lợi nhuận', 'Lãi kỷ lục khớp báo cáo — nhưng tiền thật về chậm',
            'Quý 3 lãi kỷ lục 3.521 tỷ, 9 tháng phần của cổ đông 9.111 tỷ (+84%), khớp báo cáo tài chính hợp nhất. '

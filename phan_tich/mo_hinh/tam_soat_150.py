@@ -125,7 +125,9 @@ def diem_may(R, k, sg):
 
 
 # Kết luận Tầm soát TAY (giai_ngan/<MÃ>.md) — ghi đè xếp loại máy
-KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đạt'), 'TPB': ('LOẠI', 'Loại')}
+KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đạt'), 'TPB': ('LOẠI', 'Loại'),
+           'CTR': ('THEO DÕI', 'Chưa đạt'), 'FPT': ('THEO DÕI', 'Chưa đạt'), 'IDC': ('LOẠI', 'Loại'),
+           'VGC': ('THEO DÕI', 'Chưa đạt'), 'VPB': ('THEO DÕI', 'Chưa đạt — ứng viên NH thứ 2')}
 
 
 def xep(R, k, d):

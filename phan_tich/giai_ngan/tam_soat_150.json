@@ -92,11 +92,11 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt",
    "co_do": [],
    "co_vang": [],
    "trong_sang": false,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "FPT",
@@ -116,37 +116,13 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt",
    "co_do": [],
    "co_vang": [
     "tiền từ kinh doanh 4 quý 0,49 lần LN"
    ],
    "trong_sang": true,
-   "tay": false
-  },
-  {
-   "ma": "IDC",
-   "ten": "Tổng Công ty IDICO",
-   "nganh": "Bất động sản khu công nghiệp",
-   "gia": 36100.0,
-   "co_so": 45000,
-   "tiem_nang": 0.24653739612188375,
-   "xau": -0.20498614958448758,
-   "diem_may": 46,
-   "thanh_phan": {
-    "catalyst": 8,
-    "bang_chung": 12,
-    "dinh_gia": 9,
-    "chat_luong": 11,
-    "thoi_diem": 6
-   },
-   "diem_tay": null,
-   "xep_loai": "THEO DÕI",
-   "ket_tay": null,
-   "co_do": [],
-   "co_vang": [],
-   "trong_sang": true,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "VGC",
@@ -166,11 +142,11 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt",
    "co_do": [],
    "co_vang": [],
    "trong_sang": true,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "VPB",
@@ -190,13 +166,13 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt — ứng viên NH thứ 2",
    "co_do": [],
    "co_vang": [
     "máy cờ đỉnh chu kỳ lợi nhuận"
    ],
    "trong_sang": true,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "MWG",
@@ -1220,6 +1196,30 @@
    "co_vang": [],
    "trong_sang": true,
    "tay": false
+  },
+  {
+   "ma": "IDC",
+   "ten": "Tổng Công ty IDICO",
+   "nganh": "Bất động sản khu công nghiệp",
+   "gia": 36100.0,
+   "co_so": 45000,
+   "tiem_nang": 0.24653739612188375,
+   "xau": -0.20498614958448758,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 11,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "ket_tay": "Loại",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true,
+   "tay": true
   },
   {
    "ma": "VNM",

@@ -4,8 +4,8 @@
  "nganh": "Bất động sản khu công nghiệp",
  "ngay": "2026-12-13",
  "loai": "may_tham_khao",
- "ket_luan": "INSUFFICIENT_EVIDENCE",
- "xep_loai": "THEO DÕI",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
  "diem_may": 46,
  "thanh_phan": {
   "catalyst": 8,
@@ -89,11 +89,11 @@
   "ket_luan": {
    "ma_muc": "F",
    "noi_dung": [
-    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 46/100 (catalyst 8, bang_chung 12, dinh_gia 9, chat_luong 11, thoi_diem 6).",
-    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 46 < 50.",
+    "LOẠI → REJECTED (tham khảo). Điểm máy 46/100 (catalyst 8, bang_chung 12, dinh_gia 9, chat_luong 11, thoi_diem 6).",
+    "Không giải ngân: tiềm năng cơ sở +25% < +15%.",
     "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN cổ đông quý dưới 250 tỷ."
    ]
   }
  },
- "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/IDC.md"
 }
