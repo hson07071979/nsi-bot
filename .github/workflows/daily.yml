@@ -416,11 +416,8 @@ jobs:
           git show FETCH_HEAD:port/state/toan_canh/luan_diem.json > data/toan_canh_luan_diem.json || rm -f data/toan_canh_luan_diem.json
 
       - name: Đóng gói bản đăng
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # nhận định Toàn cảnh (toan_canh_viet.py) — thiếu thì bỏ qua
-        run: |
-          pip install -q anthropic || echo "::warning::không cài được anthropic — Toàn cảnh không có nhận định mới"
-          python publish.py
+        # nhận định Toàn cảnh: viết bằng gói Claude ở workflow toan_canh_nhan_dinh.yml (không dùng API trả tiền)
+        run: python publish.py
 
       - name: Lưu nhận định Toàn cảnh về port-data (bản Claude API vừa viết)
         continue-on-error: true
