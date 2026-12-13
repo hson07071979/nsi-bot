@@ -1,0 +1,293 @@
+{
+ "ma": "GMD",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Gemalink kéo sản lượng và giá xếp dỡ — nhưng 9 tháng có khoảng 600 tỷ lãi hoán đổi vốn, phần cốt lõi tăng chậm hơn con số báo cáo",
+ "mot_cau": "Gemadept sở hữu cụm cảng nước sâu tốt nhất phía Nam và đang tăng giá dịch vụ, nhưng lợi nhuận năm nay được làm đẹp bởi một khoản lãi một lần. Giá hiện tại đã gần với giá trị hợp lý.",
+ "muc": {
+  "A": {
+   "so": "~608 tỷ",
+   "nhan": "lãi một lần từ hoán đổi vốn với CJ (quý 2)",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — cần tách lãi một lần",
+   "noi_dung": "Quý 3 doanh thu 2.209,7 tỷ (+42%), lãi thuộc cổ đông khoảng 444 tỷ (cùng kỳ 315 tỷ); 9 tháng lãi trước thuế 2.977 tỷ (+68%), lãi sau thuế 2.524 tỷ (+61%), vượt 6% kế hoạch lãi trước thuế năm — khớp giữa kho dữ liệu NSI và báo cáo công ty. Nhưng quý 2 có khoản lãi khoảng 608 tỷ từ việc đổi 49,1% cổ phần CJ Gemadept Logistics lấy toàn quyền Gemadept Shipping — không lặp lại. Doanh thu quý 3 tăng mạnh một phần vì từ quý này bắt đầu hợp nhất Gemadept Shipping, nên không so trực tiếp với cùng kỳ được. Tiền thu thật từ kinh doanh đều đặn khoảng 400–630 tỷ mỗi quý, nợ vay thấp.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · ACBS · Elibook"
+  },
+  "B": {
+   "so": "+23%",
+   "nhan": "sản lượng Gemalink 6 tháng",
+   "tone": "tot",
+   "tieu_de": "Chủ cảng container: Gemalink (Cái Mép) là tài sản quý nhất",
+   "noi_dung": "Gemadept khai thác hệ thống cảng container từ Hải Phòng (Nam Đình Vũ) đến Cái Mép (Gemalink, liên doanh với CMA CGM) và có mảng vận tải biển. Gemalink chạy vượt công suất thiết kế (quý 1 đạt khoảng 139%), sản lượng 6 tháng +23% và giá xếp dỡ tăng khoảng 10% từ tháng 2/2026 theo khung giá sàn mới; lợi nhuận Gemalink 6 tháng 532 tỷ (+67%). Lợi nhuận từ Gemalink ghi qua dòng \"lãi liên doanh, liên kết\", không nằm trong doanh thu. Công ty có kế hoạch chia cổ phiếu thưởng 50%.",
+   "nguon": "ACBS · Elibook · Báo Pháp Luật"
+  },
+  "C": {
+   "so": "Q4/2027",
+   "nhan": "Gemalink giai đoạn 2 vận hành",
+   "tone": "tot",
+   "tieu_de": "Động lực dài hạn: công suất Gemalink lên khoảng 3 triệu TEU",
+   "noi_dung": "Gemalink giai đoạn 2 khởi công tháng 4/2026, dự kiến vận hành từ quý 4/2027, nâng công suất cụm lên khoảng 3 triệu TEU — giải bài toán quá tải hiện nay. Mốc gần: mô hình cần lãi cổ đông quý 4 khoảng 753 tỷ (cùng kỳ 592 tỷ), cao hơn quý 3, phụ thuộc phần lãi liên doanh và vận tải biển. Năm 2027 mô hình cơ sở cho doanh thu +12%, biên gộp 41,7%, phần lãi tài chính – liên kết giảm từ 2.277 tỷ (có lãi một lần) về khoảng 1.594 tỷ — lãi cổ đông khoảng 2.522 tỷ. Rủi ro tạm thời: năm 2027 Gemalink vẫn kẹt công suất trước khi giai đoạn 2 chạy.",
+   "nguon": "ACBS · Mô hình NSI"
+  },
+  "D": {
+   "so": "+11%",
+   "nhan": "giá trị hợp lý 54,4 nghìn",
+   "tone": "trung",
+   "tieu_de": "Hợp lý — dư địa vừa phải",
+   "noi_dung": "Ở giá tham chiếu 49.000đ (10/12), GMD khoảng 11,8 lần lãi 4 quý (P/E) — nhưng lãi 4 quý đã gồm khoản lãi một lần; loại ra thì P/E khoảng 14,5. NSI định giá trên lãi 2027 cơ sở khoảng 3.884đ/cp (đã bỏ lãi một lần) nhân P/E 14, thấp hơn trung vị lịch sử 16,6: giá trị 54,4 nghìn, cao hơn giá khoảng 11%. ACBS (8/2026) giữ quan điểm trung lập — tương tự đánh giá của NSI. Phần chênh nằm ở việc có trả thêm cho Gemalink giai đoạn 2 ngay từ bây giờ hay không.",
+   "nguon": "Mô hình NSI · ACBS"
+  },
+  "E": {
+   "so": "34,7 nghìn",
+   "nhan": "giá trị nếu thương mại chậm lại (−29%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: thương mại toàn cầu và cạnh tranh cảng",
+   "noi_dung": "Kịch bản xấu: xuất nhập khẩu chững lại vì thuế quan và căng thẳng thương mại, doanh thu 2027 đi ngang, biên gộp 40,2% và lãi liên doanh giảm — lãi khoảng 2.051 tỷ; với P/E 11, giá trị khoảng 34,7 nghìn (−29%). Cụm Cái Mép đang có thêm nhiều bến mới của các hãng tàu lớn, nên giá xếp dỡ có thể bị cạnh tranh sau giai đoạn tăng giá. Quỹ ngoại lớn đã rời ghế cổ đông lớn gần đây, tạo áp lực cung. Dấu hiệu cần lo: sản lượng Gemalink quý giảm so với cùng kỳ hoặc lãi liên doanh quý dưới 200 tỷ.",
+   "nguon": "Mô hình NSI · Elibook"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Tài sản tốt nhất ngành cảng, nhưng giá đã phản ánh phần lớn",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 11%, kịch bản tốt khoảng 76,6 nghìn (+56%), kịch bản xấu khoảng 34,7 nghìn (−29%). Mua hợp lý hơn khi giá về khoảng 47.300đ (đủ 15% biên an toàn) hoặc khi Gemalink giai đoạn 2 chạy đúng hẹn. Luận điểm (thận trọng) sai nếu lãi cốt lõi 2027 tăng trên 25% nhờ giá xếp dỡ tiếp tục tăng — khi đó P/E 14 là quá thấp. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "2.210 tỷ",
+     "ngoai": "2.209,7 tỷ (+42%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "710 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "31,8%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "2.636 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "444 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "2.102 tỷ",
+     "ngoai": "LNTT 9 tháng 2.977 tỷ (+68%); LNST 2.524 tỷ (+61%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "2.055 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "16.308 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi hoán đổi vốn CJ (quý 2)",
+     "nsi": "Nằm trong LN quý 2 1.124 tỷ",
+     "ngoai": "~608 tỷ",
+     "khop": "khop",
+     "nguon": "ACBS"
+    },
+    {
+     "chi_tieu": "Lãi Gemalink 6 tháng",
+     "nsi": "—",
+     "ngoai": "532 tỷ (+67%)",
+     "khop": "chu_y",
+     "nguon": "ACBS"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Cảng",
+    "y": [
+     "Gemalink chạy ~139% công suất (quý 1).",
+     "Giá xếp dỡ +10% từ 2/2026.",
+     "Nam Đình Vũ kỳ vọng hồi nửa cuối năm."
+    ]
+   },
+   {
+    "tieu_de": "Tái cấu trúc",
+    "y": [
+     "Đổi 49,1% CJ Logistics lấy 100% Gemadept Shipping.",
+     "Lãi một lần ~608 tỷ (quý 2).",
+     "Hợp nhất Gemadept Shipping từ quý 3."
+    ]
+   },
+   {
+    "tieu_de": "Dài hạn",
+    "y": [
+     "Gemalink GĐ2 vận hành Q4/2027.",
+     "Công suất lên ~3 triệu TEU.",
+     "Kế hoạch cổ phiếu thưởng 50%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "KQKD quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 753 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±3,9 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "Q4/2027",
+    "su_kien": "Gemalink giai đoạn 2",
+    "dieu_kien": "Vận hành đúng hẹn",
+    "tac_dong": "Tăng trưởng 2028",
+    "neu_tre": "Trễ: kéo dài kẹt công suất."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "2.051",
+      "2.522",
+      "2.927"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "3.159",
+      "3.884",
+      "4.507"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "11,0",
+      "14,0",
+      "17,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "34.700",
+      "54.400",
+      "76.600"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 11,8 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "45.800",
+    "so_gia": "−6%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 11,0",
+    "gia_tri": "34.700",
+    "so_gia": "−29%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (7,90)",
+    "gia_tri": "25.000",
+    "so_gia": "−49%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 17,0",
+    "gia_tri": "76.600",
+    "so_gia": "+56%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±3,9 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±1,3 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±2,7 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±1,2 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Thương mại chững; doanh thu 2027 đi ngang; biên gộp 40,2%; P/E 11.",
+   "ung_ho": "Lãi một lần làm đẹp 2026; cạnh tranh Cái Mép; quỹ ngoại thoái.",
+   "phan_bac": "Gemalink vượt công suất; giá xếp dỡ tăng; nợ thấp.",
+   "tac_dong": "Lãi 2027 ~2.051 tỷ, giá trị ~34,7 nghìn (−29%).",
+   "xac_nhan": "Sản lượng Gemalink giảm so cùng kỳ.",
+   "bac_bo": "Lãi cốt lõi 2027 > +25%."
+  },
+  "sai_khi": [
+   "Lãi cốt lõi 2027 tăng trên 25%.",
+   "Gemalink giai đoạn 2 vận hành sớm hơn kế hoạch."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp Luật — Gemadept lãi 2.524 tỷ sau 9 tháng",
+    "url": "https://doanhnhan.baophapluat.vn/gemadept-gmd-lai-2-524-ty-dong-sau-9-thang-doanh-thu-tai-chinh-tang-dot-bien.html"
+   },
+   {
+    "ten": "ACBS — Cập nhật GMD quý 2/2026",
+    "url": "https://acbs.com.vn/acbsmedia/2026/08/GMD_Cap-nhat-Q2-2026.pdf"
+   },
+   {
+    "ten": "Elibook — GMD lợi nhuận quý 3 và cổ phiếu thưởng 50%",
+    "url": "https://elibook.vn/2026/10/05/gmd-loi-nhuan-quy-3-uoc-tang-67-86-so-voi-cung-ky-nho-gemalink-cho-co-phieu-thuong-50-keo-gia/"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 649.33,
+  "ln": [
+   1009,
+   4540,
+   2522
+  ],
+  "buoc_ln": 50,
+  "he": [
+   8,
+   22,
+   14
+  ],
+  "buoc_he": 0.5
+ }
+}
