@@ -43,7 +43,7 @@
    "nhan": "giá trị nếu kênh nhà thuốc tiếp tục yếu (−28%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: kênh bán chính thay đổi",
-   "noi_dung": "Kịch bản xấu: kênh nhà thuốc tiếp tục co lại vì quy định mới, doanh thu 2027 đi ngang, biên gộp giảm nhẹ và lãi khoảng 102 tỷ; với P/E 10, giá trị khoảng 13,7 nghìn (−28%). Áp lực bán từ người nội bộ (gần 12 triệu cổ phiếu đăng ký bán) có thể đè giá trong ngắn hạn. Dấu hiệu cần lo: doanh thu quý 4 giảm so với cùng kỳ hoặc biên gộp dưới 39%.",
+   "noi_dung": "Kịch bản xấu: kênh nhà thuốc tiếp tục co lại vì quy định mới, doanh thu 2027 đi ngang, biên gộp giảm nhẹ và lãi khoảng 102 tỷ; với P/E 10, giá trị khoảng 13,7 nghìn (−28%). Áp lực bán từ người nội bộ (gần 12 triệu cổ phiếu đăng ký bán) có thể đè giá trong ngắn hạn. Dấu hiệu cần lo: doanh thu quý 4 giảm so với cùng kỳ hoặc biên gộp dưới 39% — quý 4 là mùa bán mạnh nhất nên yếu ở quý này là tín hiệu rõ.",
    "nguon": "Mô hình NSI · Báo Pháp Luật"
   },
   "F": {
@@ -51,7 +51,7 @@
    "nhan": "giữ để nhận cổ tức",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp ổn định, giá hợp lý — không có lý do mua thêm",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở ngang giá, kịch bản xấu thấp hơn giá khoảng 28%. Mua hợp lý hơn khi giá về khoảng 16.500đ (đủ 15% biên an toàn) hoặc khi doanh thu quay lại tăng trên 8% nhờ kênh phân phối mới. Luận điểm sai nếu doanh thu 2027 tăng trên 10% với biên gộp giữ trên 41%. Xem lại chậm nhất 15/2/2027.",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở ngang giá, kịch bản xấu thấp hơn giá khoảng 28%. Mua hợp lý hơn khi giá về khoảng 16.500đ (đủ 15% biên an toàn) hoặc khi doanh thu quay lại tăng trên 8% nhờ kênh phân phối mới. Luận điểm sai nếu doanh thu 2027 tăng trên 10% với biên gộp giữ trên 41% — khi đó lãi gần kịch bản tốt, giá trị khoảng 24.900đ. Xem lại chậm nhất 15/2/2027.",
    "nguon": "NSI"
   }
  },
@@ -243,7 +243,8 @@
    "bac_bo": "Doanh thu quay lại tăng > 8%."
   },
   "sai_khi": [
-   "Doanh thu 2027 tăng trên 10% với biên gộp trên 41%."
+   "Doanh thu 2027 tăng trên 10% với biên gộp trên 41%.",
+   "Lãi quý 4/2026 vượt 45 tỷ (cao hơn cùng kỳ hơn 20%)."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [
