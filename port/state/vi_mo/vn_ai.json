@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-10",
- "luc": "2026-12-10T21:39+07:00",
+ "ngay": "2026-12-14",
+ "luc": "2026-12-14T00:48+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -8,26 +8,21 @@
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {},
  "loai": {
-  "ls_huy_dong_vn": "thiếu",
-  "ls_cho_vay_vn": "thiếu",
+  "ls_cho_vay_vn": "18.0 ngoài khoảng hợp lý 4–16",
   "tin_dung_vn": "thiếu",
-  "dau_tu_cong_vn": "thiếu",
-  "gdp_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu",
-  "von_ngoai_vn": "thiếu"
+  "tpcp_10y_vn": "thiếu"
  },
  "bien": {
   "ls_huy_dong_vn": {
    "ten": "Lãi suất huy động VN (12 tháng)",
    "dv": "%/năm",
-   "gia_tri": 8.6,
+   "gia_tri": 5.5,
    "ky": "12/2026",
-   "ngay": "2026-12-08",
-   "xu_huong": "tang",
+   "ngay": "2026-12-13",
+   "xu_huong": "ngang",
    "xu_huong_tu": "model",
-   "ly_do": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại nhóm ngân hàng thương mại lớn lên mức 8,6%/năm. — tin: \"Lãi suất ngân hàng hôm nay 8/12/2026: Cộng thêm 2,8%, lãi suất lên 8,6%/năm - Báo VietNamNet\"",
-   "nguon": "Báo VietNamNet 2026-12-08 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "ly_do": "Lãi suất Vietcombank cao nhất 5,5%/năm theo tin mới nhất. — tin: \"Lãi suất Vietcombank cao nhất 5,5%/năm, gửi 550 triệu đồng nhận lãi 132 triệu đồng - Laodong.vn\"",
+   "nguon": "Laodong.vn 2026-12-13 (tin RSS)"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -39,18 +34,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm. — tin: \"Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm - Báo Thanh Niên\"",
    "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "loi": "2026-12-14: 18.0 ngoài khoảng hợp lý 4–16 — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
    "gia_tri": 4.0,
-   "ky": "08/12/2026",
-   "ngay": "2026-12-08",
+   "ky": "12/2026",
+   "ngay": "2026-12-10",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Phiên 8/12, NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4%. — tin: \"Phiên 8/12: NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát\"",
-   "nguon": "Người Quan Sát 2026-12-08 (tin RSS)"
+   "ly_do": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên hút ròng. — tin: \"Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF\"",
+   "nguon": "MoneyF 2026-12-10 (tin RSS)"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -62,19 +57,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
    "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "loi": "2026-12-14: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 77.4,
-   "ky": "11/2026",
-   "ngay": "2026-12-04",
+   "gia_tri": 85.0,
+   "ky": "12/2026",
+   "ngay": "2026-12-13",
    "xu_huong": "tang",
-   "xu_huong_tu": "model",
-   "ly_do": "Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm. — tin: \"Vốn đầu tư công 11 tháng đạt 77,4% kế hoạch năm - Báo Nhân Dân điện tử\"",
-   "nguon": "Báo Nhân Dân điện tử 2026-12-04 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "xu_huong_tu": "code (so kỳ trước)",
+   "ly_do": "Giải ngân đầu tư công cả nước đạt 85% kế hoạch theo báo cáo mới nhất. — tin: \"Giải ngân đầu tư công cả nước đạt 85% kế hoạch, áp lực tăng tốc cuối năm - Báo Thanh Hóa\"",
+   "nguon": "Báo Thanh Hóa 2026-12-13 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -84,7 +78,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
+   "ly_do": "Chỉ số giá tiêu dùng tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -95,7 +89,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -106,7 +100,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu hàng hóa 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hoá 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "pmi_vn": {
@@ -117,7 +111,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -128,32 +122,30 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn đầu tư trực tiếp nước ngoài thực hiện tại Việt Nam 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng so với cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng 13,6% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
    "ten": "Tăng trưởng GDP VN",
    "dv": "% so cùng kỳ",
-   "gia_tri": 8.39,
-   "ky": "Q2/2026",
-   "ngay": "2026-11-29",
-   "xu_huong": "giam",
+   "gia_tri": 9.2,
+   "ky": "Q3/2026",
+   "ngay": "2026-12-09",
+   "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6. — tin: \"Sau kết quả GDP quý II tăng 8,39%, liệu tăng trưởng kinh tế của Việt Nam quý III/2026 có tiếp tục dẫn đầu ASEAN-6 theo dự báo mới nhất? - tin.skydoor.net\"",
-   "nguon": "tin.skydoor.net 2026-11-29 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "ly_do": "World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%. — tin: \"World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%. - Cộng đồng Kinh doanh Việt Nam\"",
+   "nguon": "Cộng đồng Kinh doanh Việt Nam 2026-12-09 (tin RSS)"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
    "dv": "nghìn tỷ đồng (+ mua ròng, − bán ròng)",
-   "gia_tri": -3.185,
-   "ky": "04/12/2026",
-   "ngay": "2026-12-05",
+   "gia_tri": -2.3,
+   "ky": "12/2026",
+   "ngay": "2026-12-11",
    "xu_huong": "giam",
    "xu_huong_tu": "code (dấu)",
-   "ly_do": "Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank. — tin: \"Giao dịch khối ngoại tuần 30/11-4/12: Bán ròng 3.185 tỷ đồng, tâm điểm là một mã bank - Tin nhanh chứng khoán\"",
-   "nguon": "Tin nhanh chứng khoán 2026-12-05 (tin RSS)",
-   "loi": "2026-12-10: thiếu — giữ số cũ"
+   "ly_do": "Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng. — tin: \"[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử\"",
+   "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)"
   }
  }
 }

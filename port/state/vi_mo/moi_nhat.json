@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-13",
- "luc": "2026-12-13T01:13+07:00",
+ "ngay": "2026-12-14",
+ "luc": "2026-12-14T00:48+07:00",
  "so_bien": 31,
  "lay_duoc": 31,
  "bien": {
@@ -109,9 +109,9 @@
    "thay_doi_5": 0.239,
    "doi_chieu": {
     "nguon": "yahoo:CNY=X",
-    "ngay_so": "2026-12-12",
-    "gia_tri": 6.6723,
-    "lech_pct": -0.03
+    "ngay_so": "2026-12-11",
+    "gia_tri": 6.6781,
+    "lech_pct": -0.12
    }
   },
   "vix": {
@@ -158,20 +158,20 @@
    "ten": "Dầu Brent",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 84.77,
+   "gia_tri": 83.04,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:BZ=F",
-   "thay_doi": -11.532,
+   "thay_doi": -13.338,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.02,
+   "z": -1.18,
    "xu_huong": "giam",
-   "thay_doi_5": -7.487,
+   "thay_doi_5": -9.375,
    "doi_chieu": {
     "nguon": "fred:DCOILBRENTEU",
     "ngay_so": "2026-12-08",
     "gia_tri": 101.36,
-    "lech_pct": -16.37
+    "lech_pct": -18.07
    }
   },
   "wti": {
@@ -232,29 +232,29 @@
    "ten": "Đồng (COMEX)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 5.389,
+   "gia_tri": 5.464,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:HG=F",
-   "thay_doi": -12.835,
+   "thay_doi": -11.622,
    "do": "pct",
    "cua_so": 20,
-   "z": -1.97,
+   "z": -1.79,
    "xu_huong": "giam",
-   "thay_doi_5": -3.388
+   "thay_doi_5": -2.044
   },
   "hrc_my": {
    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 1418.0,
+   "gia_tri": 1452.0,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:HRC=F",
-   "thay_doi": 4.882,
+   "thay_doi": 7.396,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.43,
-   "xu_huong": "ngang",
-   "thay_doi_5": 0.0
+   "z": 0.65,
+   "xu_huong": "tang",
+   "thay_doi_5": 2.398
   },
   "quang_sat_ngay": {
    "ten": "Quặng sắt (SGX)",
@@ -274,71 +274,71 @@
    "ten": "Đường thô",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 17.57,
+   "gia_tri": 17.53,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:SB=F",
-   "thay_doi": -3.568,
+   "thay_doi": -3.787,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.4,
+   "z": -0.43,
    "xu_huong": "ngang",
-   "thay_doi_5": -2.821
+   "thay_doi_5": -3.042
   },
   "bong": {
    "ten": "Bông",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 92.39,
+   "gia_tri": 92.23,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:CT=F",
-   "thay_doi": 17.44,
+   "thay_doi": 17.237,
    "do": "pct",
    "cua_so": 20,
-   "z": 2.12,
+   "z": 2.1,
    "xu_huong": "tang",
-   "thay_doi_5": 6.073
+   "thay_doi_5": 5.89
   },
   "ngo": {
    "ten": "Ngô (CBOT)",
    "dv": "US cent/giạ",
    "kieu": "ngay",
-   "gia_tri": 427.25,
+   "gia_tri": 444.0,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:ZC=F",
-   "thay_doi": -3.446,
+   "thay_doi": 0.339,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.48,
+   "z": 0.05,
    "xu_huong": "ngang",
-   "thay_doi_5": -3.881
+   "thay_doi_5": -0.112
   },
   "kho_dau": {
    "ten": "Khô đậu tương (CBOT)",
    "dv": "USD/short ton",
    "kieu": "ngay",
-   "gia_tri": 351.3,
+   "gia_tri": 343.2,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:ZM=F",
-   "thay_doi": 7.959,
+   "thay_doi": 5.47,
    "do": "pct",
    "cua_so": 20,
-   "z": 1.22,
+   "z": 0.84,
    "xu_huong": "tang",
-   "thay_doi_5": -1.265
+   "thay_doi_5": -3.541
   },
   "sua_bot": {
    "ten": "Sữa bột gầy (CME)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 200.2,
+   "gia_tri": 187.525,
    "ngay_so": "2026-12-11",
    "nguon": "yahoo:GNF=F",
-   "thay_doi": -3.981,
+   "thay_doi": -10.06,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.67,
+   "z": -1.69,
    "xu_huong": "giam",
-   "thay_doi_5": 2.667
+   "thay_doi_5": -3.833
   },
   "quang_sat": {
    "ten": "Quặng sắt (IMF, tháng)",
@@ -492,7 +492,7 @@
    "nguon": "fred:DCOILBRENTEU",
    "ngay_so": "2026-12-08",
    "gia_tri": 101.36,
-   "lech_pct": -16.37
+   "lech_pct": -18.07
   },
   "wti": {
    "nguon": "fred:DCOILWTICO",
@@ -507,5 +507,9 @@
    "lech_pct": 28.51
   }
  },
- "loi_nguon": []
+ "loi_nguon": [
+  "https://stooq.com/q/d/l/ {'s': 'dx.f', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=dx.f&i=d (Caused by ConnectTim",
+  "https://stooq.com/q/d/l/ {'s': 'usdvnd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=usdvnd&i=d (Caused by ConnectT",
+  "https://stooq.com/q/d/l/ {'s': 'xauusd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=xauusd&i=d (Caused by ConnectT"
+ ]
 }
