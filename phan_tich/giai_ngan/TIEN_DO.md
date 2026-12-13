@@ -2,6 +2,9 @@
 Quy trình mỗi mã (tiết kiệm token): 1) in gọn tom_tat + luan_diem tiêu đề + lnm/dp từ bao_cao & so_lieu;
 2) ≤1 nimble_search lite (không full_content) kiểm số Q3 then chốt; 3) viết giai_ngan/<MÃ>.md (A–F, ≤12 dòng);
 4) thêm TS['<MÃ>'] A–F lời dễ hiểu vào tam_soat/ts_*.py; 5) KET_TAY trong tam_soat_150.py; 6) ~5 mã/đợt → test → commit/push.
+NGÔN NGỮ TRANG KH (TS A–F): đại chúng, chỉ A–F. CẤM: sổ giả lập, V4, port, NAV, tỷ trọng, Tầm soát, giải ngân (nghĩa NSI mua),
+CONFIRMED, điểm chấm, slot, tên người/công cụ (anh Sơn, Claude). F chỉ ghi: "Đã xác nhận — có thể mua" + giá mua tham khảo,
+hoặc "Chưa mua"/"Không mua" + điều kiện xem lại. Thuật ngữ nội bộ chỉ để trong giai_ngan/<MÃ>.md.
 KHÔNG sửa luật V4. Chỉ "sẵn sàng" khi Tầm soát tay CONFIRMED; tối đa 1 ngân hàng nữa ngoài CTG.
 
 Xong (6): CTG, MBB, MWG, SHB, TPB, VNM

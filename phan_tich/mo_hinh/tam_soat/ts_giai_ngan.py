@@ -26,9 +26,9 @@ TS = {
            'Thử kịch bản nợ xấu kiểu 2023 (thêm ~40.000 tỷ dự phòng): giá trị ~35,5 nghìn, vẫn trên giá hiện tại. '
            'Chỉ khi thị trường trả giá thấp hơn mọi mức từng có (0,9 lần tài sản ròng) thì giá trị mới về đúng bằng giá hiện tại (~29,6 nghìn). '
            'Dấu hiệu cần lo: nợ xấu cộng nợ cần chú ý vượt 2,8% tổng cho vay.'),
-        F=('8%', 'tỷ trọng tối đa trong danh mục mẫu', 'Tích cực — đủ chuẩn giải ngân, nhưng chỉ ở mức vừa',
-           'CTG là mã duy nhất trong rổ 150 qua đủ bộ lọc giải ngân của NSI: rẻ nhất vài năm, lãi tốt, kịch bản xấu vẫn không lỗ. '
-           'Vì nợ xấu đang tăng, NSI chỉ dành tối đa 8% danh mục (không phải 12%), và bán nếu giá đóng cửa dưới giá mua 15%. '
+        F=('≤29.700đ', 'giá mua tham khảo', 'Đã xác nhận — có thể mua',
+           'Rẻ nhất vài năm, lãi tốt, và kể cả kịch bản xấu giá trị vẫn cao hơn giá hiện tại. Mua quanh hoặc dưới 29.700đ. '
+           'Vì nợ xấu đang tăng nên không nên mua quá tay; nếu giá đóng cửa dưới 25.250đ (−15%) thì cắt lỗ. '
            'Xem lại sau báo cáo quý 4, chậm nhất 15/2/2027.'),
     ),
     'MBB': dict(
@@ -46,7 +46,7 @@ TS = {
            '(+30%) thay vì 27 nghìn.'),
         E=('~16k', 'nếu nợ xấu tiếp tục tăng', 'Rủi ro chính: nợ xấu vượt 1,8%',
            'Nếu nợ xấu tăng như quý 3 thêm 2 quý, sẽ vượt 1,8% — mốc NSI coi là luận điểm sai. Khi đó giá có thể về ~16 nghìn (−15%).'),
-        F=('Chưa', 'sẵn sàng giải ngân', 'Doanh nghiệp tốt, thời điểm chưa tốt',
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Doanh nghiệp tốt, thời điểm chưa tốt',
            'Theo dõi. Chỉ mua khi quý 4 cho thấy nợ xấu mới chậm lại và tiền phòng hờ quay về ≥85%. Xem lại 15/2/2027.'),
     ),
     'SHB': dict(
@@ -63,7 +63,7 @@ TS = {
            'có chi phí vốn cao → ~14 nghìn (+35–40%).'),
         E=('~8k', 'nếu nợ xấu bùng', 'Rủi ro: nợ cần chú ý chuyển thành nợ xấu',
            'Nếu tiền phòng hờ tụt dưới 75% nợ xấu, thị trường có thể định giá ~0,55 lần sổ sách → ~8 nghìn (−20%).'),
-        F=('Chưa', 'sẵn sàng giải ngân', 'Rẻ thật, nhưng chờ quý 4 "sạch"',
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Rẻ thật, nhưng chờ quý 4 "sạch"',
            'Theo dõi. Mua khi lãi quý 4 (trừ khoản bán SHBFinance) vẫn tăng ≥15% và nợ cần chú ý giảm dưới 1,2%. Xem lại 15/2/2027.'),
     ),
     'TPB': dict(
@@ -78,7 +78,7 @@ TS = {
            'Giá 0,76 lần sổ sách. Bản cũ giả định lên 1,1 lần (+78%) — không hợp lý khi tiền phòng hờ mỏng như hiện tại.'),
         E=('~10k', 'nếu phải trích bù', 'Rủi ro: lợi nhuận 2027 bị cắt',
            'Nếu ngân hàng buộc phải trích bù, giá có thể về ~10 nghìn (−20%).'),
-        F=('Loại', 'khỏi danh sách giải ngân', 'Không mua',
+        F=('Không mua', 'khuyến nghị hiện tại', 'Rủi ro lớn hơn mức rẻ',
            'Chất lượng tài sản đang xấu đi và lợi nhuận phụ thuộc vào việc trích ít phòng hờ. Xem lại khi tiền phòng hờ về trên 70% nợ xấu.'),
     ),
     'MWG': dict(
@@ -92,8 +92,8 @@ TS = {
            'Điểm mới quan trọng: quý 3 Điện Máy Xanh bán cổ phần cho nhà đầu tư khác, MWG chỉ còn giữ ~86% (trước ~99%) — '
            'nên ~14% lợi nhuận của mảng lớn nhất từ nay thuộc về người khác.',
            'Thuyết minh BCTC Q3/2026 qua docnhanh, vnfinance'),
-        F=('Chưa', 'đủ chuẩn giải ngân', 'Tích cực về giá, nhưng chưa đủ chuẩn giải ngân của NSI',
-           'Giá rẻ so với lịch sử và lợi nhuận tăng mạnh là thật. Nhưng NSI chưa giải ngân vì hai điều: tiền thật về còn yếu so với lợi nhuận, '
+        F=('Chưa mua', 'khuyến nghị hiện tại', 'Giá hấp dẫn, nhưng chưa đến lúc mua',
+           'Giá rẻ so với lịch sử và lợi nhuận tăng mạnh là thật. Nhưng chưa nên mua vì hai điều: tiền thật về còn yếu so với lợi nhuận, '
            'và năm 2026 có thể là đỉnh tăng trưởng (2027 dự kiến chỉ +9%). Chờ báo cáo quý 4: hàng tồn kho phải giảm và tiền thu về phải bắt kịp lợi nhuận.'),
     ),
     'VNM': dict(

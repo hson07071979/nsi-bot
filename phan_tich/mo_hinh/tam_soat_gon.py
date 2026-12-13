@@ -361,6 +361,7 @@ def ban_kh(R):
         ld.append(m)
     R['luan_diem'] = ld
     R['luan_diem_khung'] = 'ban_kh_v1'
+    R['nguoi_viet'] = 'Bộ phận Phân tích – Nguyễn Sơn Invest'   # trang KH: không ghi tên công cụ/người nội bộ
     return R
 
 
