@@ -1,0 +1,296 @@
+{
+ "ma": "MSN",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi gấp ba nhờ vonfram — phần bền là hàng tiêu dùng và WinMart, phần không chắc là giá kim loại",
+ "mot_cau": "Masan đang có năm lợi nhuận tốt nhất nhiều năm, một phần lớn từ mỏ vonfram Núi Pháo khi giá kim loại lên kỷ lục. NSI đã giả định biên lãi hạ về năm 2027 mà giá trị vẫn cao hơn giá khoảng 19%.",
+ "muc": {
+  "A": {
+   "so": "3.671 tỷ",
+   "nhan": "lãi cổ đông quý 3 (gấp 3 cùng kỳ)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — lãi tăng vọt nhưng tiền về yếu",
+   "noi_dung": "Quý 3 doanh thu 36.981 tỷ (+74,7%), lãi trước thuế 5.021 tỷ, lãi thuộc cổ đông 3.671 tỷ (cùng kỳ 1.209 tỷ) — khớp giữa kho dữ liệu NSI và công bố của Masan; 9 tháng lãi đã vượt kế hoạch năm. Riêng Masan High-Tech Materials (MSR) quý 3 doanh thu 14.560 tỷ (gấp 7 lần) và lãi khoảng 2.100 tỷ, so với 5 tỷ cùng kỳ — đây là phần tăng đột biến. Điểm cần nói rõ: tiền thu thật từ kinh doanh quý 2 và quý 3 đều âm, nợ vay ngắn hạn tăng từ 28.140 lên 35.920 tỷ trong quý 3 — lãi kế toán chưa chuyển thành tiền.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · Vietnam News · Znews"
+  },
+  "B": {
+   "so": "5.486",
+   "nhan": "cửa hàng WinMart/WinMart+",
+   "tone": "trung",
+   "tieu_de": "Tập đoàn tiêu dùng – bán lẻ, cộng một mỏ vonfram",
+   "noi_dung": "Masan gồm ba khối: hàng tiêu dùng (Masan Consumer – nước mắm Nam Ngư, mì Omachi…, thịt chế biến MEATLife), bán lẻ (WinCommerce với 5.486 cửa hàng, mở ròng 345 trong quý 3) và vật liệu (MSR khai thác mỏ Núi Pháo). Khối tiêu dùng – bán lẻ quý 3 doanh thu 22.656 tỷ (+18,7%), lãi trước lợi ích thiểu số 3.640 tỷ (+18,1%); WinCommerce lãi 325 tỷ (+86%), biên ròng 2,5%. MSR hưởng lợi khi giá vonfram ở vùng kỷ lục, nợ/EBITDA giảm còn 1,4 lần; MSR vừa bán 4,99% cho đối tác Mỹ, dự kiến chia thêm 5.500 tỷ cổ tức tiền mặt và chuẩn bị lên HOSE.",
+   "nguon": "Báo Pháp Luật · Znews · Diễn đàn Doanh nghiệp"
+  },
+  "C": {
+   "so": "~2.480 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "tot",
+   "tieu_de": "Mốc gần: quý 4 thấp hơn quý 3 vẫn đạt",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.478 tỷ (cùng kỳ 1.474 tỷ), thấp hơn hẳn quý 3 — có đệm nếu giá vonfram hạ. Năm 2027 mô hình cơ sở cho doanh thu 136.800 tỷ (Masan Consumer +15%, WinCommerce +20%), biên gộp 28,5% (2026E 29,9%) và lãi cổ đông khoảng 10.710 tỷ. Biên gộp là biến số quyết định và gần như do giá vonfram định đoạt. Mốc dài hơn là MSR lên HOSE và khoản cổ tức 5.500 tỷ — giúp Masan có tiền trả nợ.",
+   "nguon": "Mô hình NSI · Znews"
+  },
+  "D": {
+   "so": "+19%",
+   "nhan": "giá trị hợp lý 80,7 nghìn",
+   "tone": "tot",
+   "tieu_de": "Rẻ so với lịch sử — đã trừ phần vonfram",
+   "noi_dung": "Ở giá tham chiếu 67.900đ (10/12), MSN khoảng 10,4 lần lãi 4 quý (P/E) và 1,85 lần sổ sách, dưới mức thấp 10% lịch sử của cả hai (14,3 và 2,16). NSI định giá trên lãi 2027 cơ sở khoảng 7.334đ/cp nhân P/E 11 — thấp hơn nhiều so với lịch sử vì một phần lãi đến từ giá kim loại: giá trị 80,7 nghìn, cao hơn giá khoảng 19%. HSC (26/10) cho giá mục tiêu 136.600đ, cao hơn nhiều vì giả định giá vonfram giữ cao lâu hơn.",
+   "nguon": "Mô hình NSI · LSVN (HSC)"
+  },
+  "E": {
+   "so": "38,8 nghìn",
+   "nhan": "giá trị nếu vonfram về mức cũ (−43%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: giá kim loại quay đầu và nợ vay",
+   "noi_dung": "Kịch bản xấu: giá vonfram giảm mạnh, biên gộp 2027 về 26,5%, chi phí bán hàng 14,8% doanh thu — lãi khoảng 7.088 tỷ; với P/E 8, giá trị khoảng 38,8 nghìn (−43%). Mức giảm lớn vì thị trường sẽ hạ cả lãi lẫn hệ số khi phần \"lãi kim loại\" biến mất. Rủi ro thứ hai là nợ: tổng vay khoảng 69.700 tỷ, chi phí lãi vay lớn, và tiền kinh doanh đang âm. Dấu hiệu cần lo: biên gộp quý dưới 27% hoặc tiền kinh doanh tiếp tục âm ở quý 4.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Phần tiêu dùng – bán lẻ tự nó đã đáng giá — vonfram là phần thưởng thêm",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 127,8 nghìn (+88%). Vì kịch bản xấu thấp hơn giá tới 43%, hợp lý là mua dần và theo dõi biên gộp cùng dòng tiền mỗi quý. Luận điểm sai nếu biên gộp hai quý liền dưới 27% hoặc nợ vay tiếp tục tăng khi lãi đã cao — hai dấu hiệu cho thấy phần lãi kim loại không chuyển thành giá trị cho cổ đông. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "36.981 tỷ",
+     "ngoai": "36.981 tỷ (+74,7%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "5.021 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "28,2%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "69.657 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "3.671 tỷ",
+     "ngoai": "Lãi 9 tháng vượt kế hoạch năm",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "8.042 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "1.273 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "53.631 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "MSR quý 3",
+     "nsi": "—",
+     "ngoai": "DT 14.560 tỷ (×7,1); LN ~2.100 tỷ",
+     "khop": "chu_y",
+     "nguon": "Vietnam News"
+    },
+    {
+     "chi_tieu": "WinCommerce quý 3",
+     "nsi": "—",
+     "ngoai": "DT 12.775 tỷ (+21,2%); LN 325 tỷ (+86%)",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Tiêu dùng – bán lẻ",
+    "y": [
+     "cOS quý 3 DT 22.656 tỷ (+18,7%).",
+     "WinCommerce 5.486 cửa hàng, biên ròng 2,5%.",
+     "Masan Consumer tăng doanh thu nhanh nhất 3 năm."
+    ]
+   },
+   {
+    "tieu_de": "Vonfram (MSR)",
+    "y": [
+     "Quý 3 lãi ~2.100 tỷ (cùng kỳ 5 tỷ).",
+     "Nợ/EBITDA 1,4 lần.",
+     "Chuẩn bị lên HOSE; cổ tức 5.500 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Tổng vay ~69.700 tỷ.",
+     "Tiền kinh doanh quý 2–3 âm.",
+     "HSC mục tiêu 136.600đ."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "KQKD quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 2.480 tỷ; tiền kinh doanh dương",
+    "tac_dong": "P/E ±1 ↔ ±7,3 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "MSR lên HOSE + cổ tức",
+    "dieu_kien": "Hoàn tất",
+    "tac_dong": "Giảm nợ tập đoàn",
+    "neu_tre": "Chậm: nợ vay giữ cao."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "7.088",
+      "10.710",
+      "13.332"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "4.853",
+      "7.334",
+      "9.129"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "8,0",
+      "11,0",
+      "14,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "38.800",
+      "80.700",
+      "127.800"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 10,4 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "76.300",
+    "so_gia": "+12%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 8,0",
+    "gia_tri": "38.800",
+    "so_gia": "−43%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 14,0",
+    "gia_tri": "127.800",
+    "so_gia": "+88%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±7,3 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±7,2 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±10,3 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±6,5 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": [
+    {
+     "ten": "HSC (26/10/2026)",
+     "gia": "136.600"
+    }
+   ]
+  },
+  "bear": {
+   "gia_dinh": "Vonfram giảm mạnh; biên gộp 26,5%; P/E 8.",
+   "ung_ho": "Lãi phụ thuộc giá kim loại; tiền kinh doanh âm; nợ vay tăng.",
+   "phan_bac": "Tiêu dùng – bán lẻ tăng 18%; WinCommerce lãi tăng; MSR giảm nợ.",
+   "tac_dong": "Lãi 2027 ~7.088 tỷ, giá trị ~38,8 nghìn (−43%).",
+   "xac_nhan": "Biên gộp quý < 27%.",
+   "bac_bo": "Tiền kinh doanh quý 4 dương và vay giảm."
+  },
+  "sai_khi": [
+   "Biên gộp hai quý liền dưới 27%.",
+   "Nợ vay tiếp tục tăng trong khi lãi đã cao."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp Luật — Masan báo lãi 9 tháng vượt 10.300 tỷ",
+    "url": "https://doanhnhan.baophapluat.vn/tap-doan-masan-msn-bao-lai-9-thang-vuot-moc-10-300-ty-dong-hoan-thanh-som-ke-hoach-nam.html"
+   },
+   {
+    "ten": "Znews — Masan lãi đậm nhất 5 năm qua",
+    "url": "https://znews.vn/masan-lai-dam-nhat-5-nam-qua-post1691174.html"
+   },
+   {
+    "ten": "Vietnam News — Masan’s earnings more than double in Q3",
+    "url": "https://vietnamnews.vn/economy/1802648/masan-s-earnings-more-than-double-in-q3.html"
+   },
+   {
+    "ten": "LSVN — Từ lợi nhuận đến dòng tiền (HSC 136.600đ)",
+    "url": "https://lsvn.vn/tu-loi-nhuan-den-dong-tien-nhung-yeu-to-cung-co-dinh-gia-masan-a181773.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 1460.32,
+  "ln": [
+   4284,
+   19278,
+   10710
+  ],
+  "buoc_ln": 100,
+  "he": [
+   5,
+   19,
+   11
+  ],
+  "buoc_he": 0.5
+ }
+}
