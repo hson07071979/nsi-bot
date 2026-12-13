@@ -2,9 +2,9 @@
  "ma": "CTG",
  "ky": "2026Q4",
  "nguoi_cham": "Claude (Opus 5.5)",
- "ngay": "2026-12-10",
+ "ngay": "2026-12-13",
  "loai_co_hoi": "bi_ha_dinh_gia",
- "luan_diem": "CTG có ROE trượt 4 quý 22,5% (cao nhất nhóm quốc doanh) nhưng chỉ giao dịch P/B ~1,1 lần sau khi giảm 27% từ đỉnh, cùng nhịp với cả nhóm Big 3. Thị trường đang trả giá cho rủi ro nợ xấu và áp lực tăng vốn, trong khi bộ đệm dự phòng đã được dựng lại (bao phủ 160%).",
+ "luan_diem": "CTG có ROE 4 quý 22,6% (cao nhất nhóm quốc doanh) nhưng giao dịch P/B 1,11 lần, ngang đáy 2022. Lãi đến từ lõi (thu nhập lãi thuần 9T +27,7%) và ngân hàng đã trích dư ~6.800 tỷ dự phòng so với mức bao phủ cũ (bao phủ 160%). Nợ xấu tăng 17,6% từ đầu năm (nhóm 3–4 gấp ~5 lần) là rủi ro thật, nhưng kể cả kịch bản nợ xấu kiểu 2023 giá trị vẫn ~35,5 nghìn, trên giá.",
  "chuoi_nhan_qua": [
   {
    "buoc": "hoạt động",
@@ -32,61 +32,66 @@
   },
   {
    "buoc": "kỳ vọng thị trường",
-   "noi_dung": "Giá đang hàm ý ROE quay về ~15–16%, tức nợ xấu phải tăng mạnh. Nếu quý 4 và quý 1/27 giữ được nợ xấu quanh 1,2% thì khoảng chiết khấu này phải thu hẹp.",
+   "noi_dung": "Giá hàm ý ROE quay về ~15–16%. Nếu BCTC Q4 cho LNTT ≥ 14.000 tỷ với bao phủ ≥ 150% và nợ nhóm 2 không tăng tiếp thì khoảng chiết khấu phải thu hẹp.",
    "bang_chung": [
-    "vietnamplus: nợ xấu 1,2%, bao phủ 160% tại 30/9/2026"
+    "vietnamplus: bao phủ 160% tại 30/9/2026",
+    "MBS 17/11: nợ xấu 9T +17,6% YTD, nhóm 2 +33% YTD"
    ]
   }
  ],
  "da_vao_gia": "Tăng trưởng lợi nhuận 2026 đã được biết từ quý 2. Chưa vào giá là việc ROE giữ được trên 20%: P/B 1,1 lần là mức của ngân hàng có ROE khoảng 16%.",
  "sai_khi": [
-  "Nợ xấu vượt 1,5% hoặc bao phủ dưới 130% ở quý 4/26–quý 1/27.",
-  "Tăng vốn bằng phát hành giá thấp làm pha loãng trên 15% mà ROE không giữ được.",
-  "NIM quay về dưới 2,7% khi lãi suất huy động tăng."
+  "BCTC Q4/2026: nợ nhóm 2 + nợ xấu > 2,8% dư nợ.",
+  "Bao phủ nợ xấu < 130%.",
+  "NIM quý < 2,7% khi lãi huy động tăng."
  ],
  "bon_dieu_kien": {
   "1": "Không áp dụng CFO (ngân hàng). Dùng chất lượng tài sản: nợ xấu 1,2%, bao phủ 160%, đạt.",
   "2": "Đạt: LNST quý 3 +28%, 4 quý +28%.",
-  "3": "Đạt một phần: cả nhóm Big 3 cùng bị bán. CTG giảm 27%, sâu hơn trung vị ngành (−18%). Lý do chung là lo chất lượng tài sản và định giá.",
-  "4": "Đạt: nền 30 phiên 8%, khối lượng 82% mức thường."
+  "3": "Đạt: cách đỉnh −28%, cả ngành −20% (máy sàng 12/12).",
+  "4": "Đạt: nền 30 phiên 8%, khối lượng 76% mức thường (máy sàng 12/12)."
  },
  "can_the_catalyst": false,
  "diem": {
   "catalyst": {
-   "d": 11,
-   "ly_do": "Có chuỗi nhân quả đầy đủ từ NIM tới ROE tới P/B. Chưa có sự kiện kích hoạt riêng; cú hích là quý 4 giữ được nợ xấu và room tín dụng cuối năm.",
+   "d": 12,
+   "ly_do": "Mốc cụ thể trong 2 tháng: BCTC Q4 cuối 1/2027, quý CTG thường trích lập thấp (Q4/24: 2.464 tỷ, Q4/25: 351 tỷ); còn ~3.100 tỷ thu hồi nợ đã xử lý để đạt mục tiêu 10.000 tỷ. Chưa có catalyst đổi cấu trúc nên giữ thấp.",
    "bang_chung": [
-    "TCBS 03/11/2026",
-    "bbw.vn 03/11/2026"
+    "facts V4: dự phòng Q4/24 2.464, Q4/25 351 tỷ",
+    "MBS họp NĐT 17/11/2026: thu hồi nợ 9T 6.900 tỷ"
    ]
   },
   "bang_chung": {
-   "d": 12,
-   "ly_do": "Số liệu quý 3 khớp giữa nhiều nguồn và facts V4 (đối chiếu 4/4 quý). Chưa đọc thuyết minh nợ nhóm 2 và cơ cấu tái cơ cấu.",
+   "d": 14,
+   "ly_do": "9/9 chỉ tiêu quý 3 khớp giữa kho facts và nguồn ngoài (LNTT, NII, phí, PPOP, dự phòng, LN 9T, vốn chủ). Cơ cấu nhóm nợ lấy từ thuyết minh qua báo chí/MBS, chưa đọc PDF gốc → PARTIAL, trần 14.",
    "bang_chung": [
-    "facts V4 Q3/26",
-    "trạng thái dữ liệu PARTIAL, đối chiếu 4"
+    "phan_tich/giai_ngan/CTG.md mục A",
+    "MBS 17/11/2026",
+    "facts V4 Q3/26"
    ]
   },
   "dinh_gia": {
-   "d": 16,
-   "ly_do": "P/B 1,11 lần cho ROE 22,5%. Định giá máy base +65%, bear −5%: biên an toàn rộng.",
+   "d": 17,
+   "ly_do": "P/B 1,11 ngang đáy 1,08 (9/2022). Giá trị cơ sở 48,0 nghìn (+62%), xấu 37,8 (+27%); stress nợ xấu kiểu 2023 vẫn 35,5 nghìn; chỉ về hòa vốn khi P/B 0,9 — thấp hơn mọi tháng từ 2019. COE 17% vẫn ~41,5 nghìn. 7 CTCK trung vị 48,3.",
    "bang_chung": [
-    "định giá máy: bear 28,4 / base 49,2 / bull 67,1"
+    "phan_tich/bao_cao/CTG.json",
+    "phan_tich/giai_ngan/CTG.md mục D",
+    "Elibook 06/11/2026: 7 CTCK 38,8–50,2"
    ]
   },
   "chat_luong": {
-   "d": 10,
-   "ly_do": "Quy mô và hiệu quả đầu ngành. Trừ điểm vì nợ xấu tăng 14% từ đầu năm và áp lực vốn CAR.",
+   "d": 11,
+   "ly_do": "ROE 22,6% cao nhất nhóm quốc doanh, CIR 25%, bao phủ 160% cao nhất nhóm ROE > 20%. Trừ điểm: nợ nhóm 3–4 gấp ~5 lần từ đầu năm, LDR ~83% sát trần 85%.",
    "bang_chung": [
-    "cafeland: nợ xấu 25.079 tỷ cuối Q2, +14,4% YTD"
+    "MBS 17/11/2026",
+    "Xa Luận: nợ xấu 27 ngân hàng Q3/2026"
    ]
   },
   "thoi_diem": {
    "d": 6,
-   "ly_do": "Nền dưới (10% biên 52 tuần), nền 8% rất chặt. Thanh khoản lớn (hạng 20/120) nên thế nền chỉ 6.",
+   "ly_do": "Không vượt trần thế nền máy đo (6): nền 30 phiên 8%, giá trong 5% biên dưới 52 tuần, khối lượng 76% mức thường.",
    "bang_chung": [
-    "máy: thế nền 6"
+    "máy: sang.json 12/12/2026, thế nền 6"
    ]
   }
  },
@@ -98,5 +103,13 @@
   "bad": "Nợ xấu bùng lên hoặc tăng vốn pha loãng mạnh.",
   "miss": "Mã lớn, nhiều người theo dõi; P/B thấp có thể kéo dài nhiều quý.",
   "alt": "VCB an toàn hơn nhưng đắt gấp đôi; BID rẻ nhưng nợ xấu lớn nhất nhóm."
- }
+ },
+ "lich_su": [
+  {
+   "ngay": "2026-12-13",
+   "tu": 55,
+   "len": 60,
+   "ly_do": "Tầm soát 12–13/12 (phan_tich/giai_ngan/CTG.md), anh Sơn duyệt 13/12"
+  }
+ ]
 }

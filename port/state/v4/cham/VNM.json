@@ -2,7 +2,7 @@
  "ma": "VNM",
  "ky": "2026Q4",
  "nguoi_cham": "Claude (Opus 5.5)",
- "ngay": "2026-12-10",
+ "ngay": "2026-12-13",
  "loai_co_hoi": "bi_ha_dinh_gia",
  "luan_diem": "Vinamilk đã quay lại tăng trưởng doanh thu nội địa (+11% 9 tháng) sau tái định vị thương hiệu, ROE 31%, tiền mặt ròng, FCF 7.800 tỷ. Giá chỉ ~10 lần lợi nhuận: thị trường vẫn định giá như giai đoạn đi lùi 2022–2024.",
  "chuoi_nhan_qua": [
@@ -61,10 +61,11 @@
    ]
   },
   "dinh_gia": {
-   "d": 15,
-   "ly_do": "P/E 10 lần, định giá máy base +48%, bear −2%.",
+   "d": 9,
+   "ly_do": "Audit 13/12: EPS mô hình chưa trừ quỹ khen thưởng phúc lợi ~10% LN (858 tỷ 9T, BCTC Q3 KPMG soát xét). Sau sửa, báo cáo Phân tích: cơ sở 57,0 nghìn (+4,6%), xấu 40,7 (−25%) — không còn biên an toàn.",
    "bang_chung": [
-    "định giá máy: bear 54,2 / base 81,6 / bull 104"
+    "phan_tich/bao_cao/VNM.json (13/12/2026)",
+    "BCTC hợp nhất Q3/2026 VNM: EPS 3.685 đ sau quỹ"
    ]
   },
   "chat_luong": {
@@ -90,5 +91,11 @@
   "bad": "Giá nguyên liệu bào mòn biên gộp, tăng trưởng chỉ đến từ tài chính.",
   "miss": "Mã quen thuộc, ít bất ngờ; upside chủ yếu từ mở rộng P/E chậm.",
   "alt": "MCH tăng trưởng tốt hơn nhưng đắt hơn gấp đôi."
- }
+ },
+ "lich_su": [
+  {
+   "ngay": "2026-12-13",
+   "ly_do": "định giá 15 → 9 sau sửa quỹ KTPL, anh Sơn duyệt 13/12"
+  }
+ ]
 }

@@ -1,48 +1,71 @@
 {
  "ma": "CTG",
  "tao_luc": "2026-11-22",
- "ket_luan": "INSUFFICIENT_EVIDENCE",
- "nguoi_lap": null,
- "ngay": null,
- "review_tiep": null,
+ "ket_luan": "CONFIRMED",
+ "nguoi_lap": "Claude (Opus 5.5) · anh Sơn duyệt 13/12/2026",
+ "ngay": "2026-12-13",
+ "review_tiep": "2027-02-15",
  "muc": {
   "audit_du_lieu": {
    "ma_muc": "A",
    "mo_ta": "Audit dữ liệu: đối chiếu BCTC gốc + thuyết minh, kỳ/phạm vi hợp nhất, số trọng yếu",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "9/9 chỉ tiêu Q3/2026 khớp kho facts và nguồn ngoài (LNTT 13.689 tỷ +29%, NII 21.816, phí 2.487, PPOP 21.469, dự phòng 7.780/20.781, LN cổ đông 9T 31.492 +34%, vốn chủ 207.466). Sửa 3 lỗi bản cũ: nợ xấu +2,8% là QoQ — YTD +17,6% (nhóm 3 ×5, nhóm 4 ×5,1, nhóm 5 −22,9%, nhóm 2 +33% YTD); bốn điều kiện lệch máy sàng (ĐK2–4 đạt); NIM 3,01–3,06% tùy cách tính. Giả định lớn nhất: Q4 trích lập 5.000 tỷ (bình quân 3Q 6.927); nếu 7.000 tỷ, LN Q4 −14%, vẫn trong ngưỡng 15%. Chưa đọc PDF gốc → bằng chứng PARTIAL.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md",
+    "facts V4 Q3/26",
+    "MBS họp NĐT 17/11/2026",
+    "Markettimes"
+   ]
   },
   "kinh_doanh_tai_chinh": {
    "ma_muc": "B",
    "mo_ta": "Business & financial deep dive: động cơ lợi nhuận, dòng tiền, nợ, đầu tư, thực thi",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "Lãi từ lõi: NII 9T +27,7% với dư nợ +7,5% — chọn biên dày (lợi suất cho vay 8,42%) và nguồn vốn rẻ (tiền gửi KH +8,4% QoQ, giấy tờ có giá −13,9%). CIR 25%. Dự phòng trích dư: số dư +23% trong quý lên 41.353 tỷ, bao phủ 134% → 160%; ~6.800 tỷ đệm đã trừ vào LN nhưng chưa dùng. Điểm yếu: LDR ~83%/trần 85%, NIM 2027 đi ngang hoặc giảm nhẹ.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md",
+    "MBS 17/11/2026",
+    "Xa Luận: nợ xấu 27 ngân hàng Q3"
+   ]
   },
   "catalyst_stress": {
    "ma_muc": "C",
    "mo_ta": "Catalyst stress test: điều kiện, thời gian, tác động tài chính, nếu trễ 6–12 tháng",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "Cuối 1/2027 BCTC Q4 (cần LN cổ đông Q4 ~11.781 tỷ; điều kiện catalyst: LNTT ≥ 14.000 tỷ và bao phủ ≥ 150%). Đầu 2027 hạn mức tín dụng: nếu chỉ +8–10% thì LN 2027 ~đi ngang, ROE ~18%, P/B ~1,25 → ~42.000 đ (+41%). Thu hồi nợ đã xử lý (9T 6.900/10.000 tỷ) là phần tăng thêm chưa tính. Cổ tức cổ phiếu ~16.200 tỷ trung tính. Giá trị không phụ thuộc catalyst đúng hẹn: phần lớn upside từ sổ sách tăng ~28% đến cuối 2027.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md",
+    "Elibook 06/11/2026",
+    "ACBS"
+   ]
   },
   "dinh_gia": {
    "ma_muc": "D",
    "mo_ta": "Định giá Bull/Base/Bear riêng (DCF/SOTP/RNAV theo ngành) + độ nhạy",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "P/B Gordon (ROE−6%)/(COE−6%) × BVPS cuối 2027E. Xấu 37.800 (+27%, ROE 15,1%, COE 17%, P/B 1,15) / cơ sở 48.000 (+62%, ROE 19,3%, COE 15,5%, P/B 1,40) / tốt 58.100 (+96%). Stress: P/B giữ 1,11 → 36.500; nợ xấu kiểu 2023 (dự phòng 40.000 tỷ) P/B 1,08 → 35.500; P/B 0,9 → 29.600 (hòa vốn). COE 17% → ~41.500 (+40%). Độ nhạy: COE ±1đ% ↔ ±5,0 nghìn; P/B ±0,1 ↔ ±3,4; NIM ±0,1đ% ↔ ±2,3; dự phòng ±20% ↔ ±4,2. 7 CTCK 38,8–50,2, trung vị 48,3.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md",
+    "phan_tich/bao_cao/CTG.json",
+    "Elibook 06/11/2026"
+   ]
   },
   "bear_case": {
    "ma_muc": "E",
    "mo_ta": "Bear case độc lập: giả định – bằng chứng – tác động – điều kiện xác nhận/bác bỏ",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "Giả định: lãi huy động tiếp tục lên, nhóm 2 chuyển nhanh sang nợ xấu 2027 như 2022–23, dự phòng 2027 34.000–40.000 tỷ, NIM ~2,85–2,90%. Ủng hộ: nhóm 3–4 ×5 YTD, nhóm 2 +33%, ngành bao phủ 74% thấp nhất 5 năm; MAS/SSI 38,8–41,5. Phản bác: nhóm 5 −22,9%, nhóm 2 + nợ xấu 2,28% còn cách ngưỡng 2,8% ~11.000 tỷ ≈ bộ đệm dư. Tác động: LN 2027 ~36.000 tỷ, giá trị 35.500–37.800 (+20–27%) — rủi ro là chi phí cơ hội, không phải mất vốn lớn. Xác nhận bear: Q4 nhóm 2 + nợ xấu > 2,8% hoặc bao phủ < 130% hoặc NIM quý < 2,7%. Bác bỏ: LNTT Q4 ≥ 14.000 tỷ với bao phủ ≥ 150% và nhóm 2 không tăng tiếp. Dòng tiền: khối ngoại bán ròng ~3.080 tỷ/12 tháng, room ~5,6%.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md",
+    "Xa Luận",
+    "MBS 17/11/2026"
+   ]
   },
   "ket_luan": {
    "ma_muc": "F",
    "mo_ta": "Kết luận + lịch review tiếp theo",
-   "noi_dung": null,
-   "nguon": []
+   "noi_dung": "CONFIRMED, điểm 60 → 8% NAV (không 12% vì điểm mới chạm 60 và bằng chứng PARTIAL). Vào đủ tỷ trọng một lần. Ngân hàng dùng 8/30% trần ngành. Cờ xem lại: đóng cửa ≤ giá vốn −10%. Cắt lỗ: đóng cửa < giá vốn −15%. Một điều kiện 'xác nhận bear' xảy ra → REJECTED và bán. Review sau BCTC Q4/2026, chậm nhất 15/2/2027; đọc thuyết minh gốc khớp và đủ 70 điểm thì nâng 12%.",
+   "nguon": [
+    "phan_tich/giai_ngan/CTG.md"
+   ]
   }
  },
  "phan_hoi_ho_so": [],
- "ghi_chu": "khung máy dựng khi mã vào Tầm soát 5 — chưa có nội dung"
+ "ghi_chu": "Tầm soát đầy đủ: phan_tich/giai_ngan/CTG.md (nhánh claude/jolly-wozniak-n8zvsx). Đây là kết quả nghiên cứu, không phải lệnh."
 }
