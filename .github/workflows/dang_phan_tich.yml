@@ -1,0 +1,70 @@
+name: Đăng dự phòng Phân tích + Toàn cảnh (không cần FireAnt)
+
+# 13/12/2026 — anh Sơn yêu cầu đăng được trang Phân tích 150 mã khi FireAnt chết.
+# Bấm tay ở tab Actions. Chỉ thay index.html (ghép DATA của bản đang đăng với mã JS mới nhất) và thư mục
+# phan_tich/ trên repo public; KHÔNG đụng sổ lệnh, ngưỡng, live.json hay bất kỳ phần nào của bộ máy giao dịch.
+# Lượt "Cập nhật Nguyễn Sơn Invest" thành công kế tiếp sẽ ghi đè index.html như bình thường.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dang-trang          # không chạy chồng với chính nó
+  cancel-in-progress: false
+
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cài thư viện
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # Có thì tính lại Phân tích từ ma trận giá của lượt cập nhật gần nhất; không có thì dùng du_phong/phan_tich/
+      - name: Lấy ma trận giá lượt cập nhật gần nhất
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: data/fa.npz
+          key: fa-npz-${{ github.run_id }}
+          restore-keys: fa-npz-
+
+      - name: Vĩ mô cho trang Toàn cảnh (chép từ nhánh port-data)
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin port-data
+          git show FETCH_HEAD:port/state/vi_mo/moi_nhat.json > data/vi_mo_moi_nhat.json
+          git show FETCH_HEAD:port/state/vi_mo/vn_ai.json > data/vi_mo_vn.json
+
+      - name: Ghép trang và đăng
+        env:
+          TOKEN: ${{ secrets.PAGES_TOKEN }}
+          CHU:   ${{ vars.PAGES_OWNER }}
+          REPO:  ${{ vars.PAGES_REPO }}
+        run: |
+          set -e
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${CHU}/${REPO}.git" public
+          python dang_phan_tich.py public
+          cd public
+          git config user.name  "Bot Nguyễn Sơn Invest"
+          git config user.email "bot@users.noreply.github.com"
+          git add index.html phan_tich/
+          if git diff --cached --quiet; then
+            echo "Không có gì thay đổi."
+          else
+            git commit -m "Đăng dự phòng Phân tích + Toàn cảnh $(TZ=Asia/Ho_Chi_Minh date '+%d/%m/%Y %H:%M')"
+            git pull --rebase -q || true
+            git push
+          fi
