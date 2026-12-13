@@ -7,16 +7,17 @@ D = runpy.run_path(sys.argv[1])['D']
 for m, x in D.items():
     open(f'{P}/giai_ngan/{m}.md', 'w', encoding='utf-8').write(x['md'].strip() + '\n')
 p = f'{P}/mo_hinh/tam_soat/ts_giai_ngan.py'; s = open(p, encoding='utf-8').read()
-add = ''.join(f"    {m!r}: {dict(zip('ABCDEF', x['ts']))!r},\n" for m, x in D.items() if m not in s)
+s = '\n'.join(l for l in s.split('\n') if not any(l.startswith(f"    {m!r}: {{'A'") for m in D))
+add = ''.join(f"    {m!r}: {dict(zip('ABCDEF', x['ts']))!r},\n" for m, x in D.items())
 s = s.replace("    'MWG': dict(", add + "    'MWG': dict(", 1); open(p, 'w', encoding='utf-8').write(s)
 p = f'{P}/mo_hinh/tam_soat_150.py'; s = open(p, encoding='utf-8').read()
 i = s.index('KET_TAY = {'); j = s.index('}', i)
-s = s[:j] + ''.join(f",\n           {m!r}: {x['ket']!r}" for m, x in D.items()) + s[j:]
+s = s[:j] + ''.join(f",\n           {m!r}: {x['ket']!r}" for m, x in D.items() if f"{m!r}: (" not in s[i:j]) + s[j:]
 open(p, 'w', encoding='utf-8').write(s)
 p = f'{P}/giai_ngan/TIEN_DO.md'; s = open(p, encoding='utf-8').read()
 def sua(s, nhan, bo=(), them=()):
     mm = re.search(rf'^{nhan} \((\d+)\): ?(.*)$', s, re.M)
-    ds = [t.strip() for t in mm.group(2).split(',') if t.strip() and t.strip() not in bo] + list(them)
+    ds = [t.strip() for t in mm.group(2).split(',') if t.strip() and t.strip() not in bo]; ds += [t for t in them if t not in ds]
     return s[:mm.start()] + f"{nhan} ({len(ds)}): {', '.join(ds)}" + s[mm.end():]
 s = sua(s, 'Xong', them=list(D)); s = sua(s, 'Hàng chờ THEO DÕI', bo=D); s = sua(s, 'Hàng chờ LOẠI', bo=D)
 open(p, 'w', encoding='utf-8').write(s)

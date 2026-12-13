@@ -158,7 +158,27 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'KSB': ('LOẠI', 'Loại — đỉnh, tiền âm'),
            'NLG': ('LOẠI', 'Loại — LN sụp, tiền âm'),
            'DXS': ('LOẠI', 'Loại — lỗ 2 quý, tiền âm'),
-           'OIL': ('LOẠI', 'Loại — LN 2027 giảm, tiền âm')}
+           'OIL': ('LOẠI', 'Loại — LN 2027 giảm, tiền âm'),
+           'GAS': ('LOẠI', 'Loại — lãi đang nhờ giá dầu và hoàn nhập'),
+           'SAB': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'HVN': ('LOẠI', 'Loại — lãi bất thường, tiềm năng thấp'),
+           'PHP': ('LOẠI', 'Loại — tiềm năng thấp, tiền về yếu'),
+           'TCB': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'PC1': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'DCM': ('LOẠI', 'Loại — đỉnh giá phân bón'),
+           'DGW': ('LOẠI', 'Loại — đỉnh, tiền về rất yếu'),
+           'DRI': ('LOẠI', 'Loại — lãi 2027 giảm'),
+           'HAG': ('LOẠI', 'Loại — đỉnh, lãi 2027 giảm mạnh'),
+           'MBS': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'TV2': ('LOẠI', 'Loại — giá đã hợp lý'),
+           'GVR': ('LOẠI', 'Loại — đỉnh, giá đã phản ánh'),
+           'PHR': ('LOẠI', 'Loại — đỉnh, giá đã phản ánh'),
+           'TCX': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'VEA': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'VHM': ('LOẠI', 'Loại — lãi 2027 giảm mạnh'),
+           'MCH': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'NT2': ('LOẠI', 'Loại — lãi 2027 giảm'),
+           'PVS': ('LOẠI', 'Loại — tiềm năng thấp')}
 
 
 def xep(R, k, d):
