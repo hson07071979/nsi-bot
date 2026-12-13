@@ -54,6 +54,12 @@ def so_lieu_phan_tich():
     os.makedirs(OUT, exist_ok=True)
     for f in glob.glob(os.path.join(SEED, '*.json')):
         shutil.copy(f, OUT)
+    # nhận định hằng ngày (toan_canh_ld) vẫn gắn được vào bản dựng sẵn — đúng ngày số liệu thì hiện
+    import toan_canh_ld
+    f_tc = os.path.join(OUT, 'toan_canh.json')
+    T = json.load(open(f_tc, encoding='utf-8'))
+    toan_canh_ld.gan(T)
+    json.dump(T, open(f_tc, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return 'bản dựng sẵn du_phong/phan_tich/'
 
 

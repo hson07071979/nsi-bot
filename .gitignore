@@ -27,3 +27,4 @@ port/state/v4/
 # vĩ mô chép từ nhánh port-data mỗi lần dựng (daily.yml) — không commit
 data/vi_mo_moi_nhat.json
 data/vi_mo_vn.json
+data/toan_canh_luan_diem.json

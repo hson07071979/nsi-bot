@@ -47,6 +47,8 @@ jobs:
           git fetch --depth=1 origin port-data
           git show FETCH_HEAD:port/state/vi_mo/moi_nhat.json > data/vi_mo_moi_nhat.json
           git show FETCH_HEAD:port/state/vi_mo/vn_ai.json > data/vi_mo_vn.json
+          # nhận định Toàn cảnh Claude viết mỗi ngày (toan_canh_ld.py) — chưa có thì bỏ qua
+          git show FETCH_HEAD:port/state/toan_canh/luan_diem.json > data/toan_canh_luan_diem.json || rm -f data/toan_canh_luan_diem.json
 
       - name: Ghép trang và đăng
         env:
