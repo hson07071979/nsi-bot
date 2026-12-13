@@ -48,3 +48,12 @@ Gợi ý thứ tự Tầm soát tay: **MBB → SHB → TPB**.
 | NAB | +37% | +2% | 40 | dự phòng 9T giảm −79% — lợi nhuận được đỡ |
 
 Đủ 43 mã theo dõi và 103 mã loại: `TAM_SOAT_150.md`. Hồ sơ A–F từng mã: `tam_soat/<MÃ>.json`.
+
+## Cập nhật 13/12/2026 — Tầm soát tay đợt 1 (hàng chờ ngân hàng)
+| Mã | Kết luận tay | Lý do chính | Điều kiện xem lại |
+|---|---|---|---|
+| MBB | Chưa đạt | Nợ xấu thực 1,67% (báo cáo ghi 1,42% — số cũ), nợ chuyển quá hạn 0,99%/quý, LDR 99,4% | Q4: chuyển quá hạn <0,6%, bao phủ ≥85% |
+| SHB | Chưa đạt | Lãi Q4 có khoản bán SHBFinance một lần; pha loãng ~9%; P/B mục tiêu 1,0 quá tay (NSI: 0,85 → ~14k) | Q4 lõi +15%, nhóm 2 <1,2% |
+| TPB | Loại | Nợ xấu +750 tỷ Q3 nhưng dự phòng giảm → bao phủ 57% | Bao phủ >70% |
+
+→ Danh sách sẵn sàng giải ngân vẫn chỉ **CTG**. Slot ngân hàng thứ 2 để trống. Đợt tiếp: 43 mã THEO DÕI ngoài ngân hàng.

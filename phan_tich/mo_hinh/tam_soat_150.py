@@ -124,7 +124,13 @@ def diem_may(R, k, sg):
     return round(sum(tp.values())), tp
 
 
+# Kết luận Tầm soát TAY (giai_ngan/<MÃ>.md) — ghi đè xếp loại máy
+KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đạt'), 'TPB': ('LOẠI', 'Loại')}
+
+
 def xep(R, k, d):
+    if R['ma'] in KET_TAY:
+        return KET_TAY[R['ma']][0]
     if R['ma'] in DIEM_TAY and DIEM_TAY[R['ma']] >= 60:
         return 'SẴN SÀNG (Tầm soát tay)'
     if k['up'] is None or k['up'] < 0.15:
@@ -143,11 +149,11 @@ def chay(sang_p=None, facts=None):
         d, tp = diem_may(R, k, sg)
         out.append(dict(ma=ma, ten=R['ten'], nganh=R['nganh'], gia=R['gia_tham_chieu'],
                         co_so=None if k['up'] is None else R['dinh_gia']['co_so']['gia'], tiem_nang=k['up'], xau=k['xu'],
-                        diem_may=d, thanh_phan=tp, diem_tay=DIEM_TAY.get(ma), xep_loai=xep(R, k, d),
+                        diem_may=d, thanh_phan=tp, diem_tay=DIEM_TAY.get(ma), xep_loai=xep(R, k, d), ket_tay=(KET_TAY.get(ma) or (None, None))[1],
                         co_do=[t for m, t in k['co'] if m == 'do'], co_vang=[t for m, t in k['co'] if m == 'vang'],
-                        trong_sang=bool(sg)))
-    thu = {'SẴN SÀNG (Tầm soát tay)': 0, 'ỨNG VIÊN': 1, 'THEO DÕI': 2, 'LOẠI': 3}
-    out.sort(key=lambda x: (thu[x['xep_loai']], -(x['diem_tay'] or x['diem_may']), x['ma']))
+                        trong_sang=bool(sg), tay=os.path.exists(os.path.join(GOC, 'phan_tich', 'giai_ngan', ma + '.md'))))
+    thu = {'SẴN SÀNG': 0, 'ỨNG VIÊN': 1, 'THEO DÕI': 2, 'LOẠI': 3}
+    out.sort(key=lambda x: (thu[x['xep_loai'].split(' (')[0]], -(x['diem_tay'] or x['diem_may']), x['ma']))
     gd = os.path.join(GOC, 'phan_tich', 'giai_ngan')
     json.dump(dict(ngay='2026-12-13', ghi='Tham khảo — không phải phiếu chấm V4, không đổi luật vào lệnh.', ma=out),
               open(os.path.join(gd, 'tam_soat_150.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -157,7 +163,7 @@ def chay(sang_p=None, facts=None):
 def md(out):
     from collections import Counter
     n = Counter(x['xep_loai'] for x in out)
-    L = ['# Tầm soát máy — rổ 150 mã (tham khảo, 13/12/2026)', '',
+    L = ['# Sàng lọc máy — rổ 150 mã (tham khảo, 13/12/2026; chưa đọc BCTC gốc — mã TAY đã Tầm soát tay)', '',
          '**Bản tham khảo nội bộ.** Không phải phiếu chấm V4, không ghi port-data, không đổi luật vào lệnh.',
          'Điểm máy dùng thang V4 (30/25/20/15/10) với công thức cố định trong `mo_hinh/tam_soat_150.py`, chỉ để xếp hạng.',
          'Chỉ Tầm soát tay mới đưa một mã thành READY.', '',

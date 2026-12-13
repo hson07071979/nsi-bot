@@ -4,8 +4,8 @@
  "nganh": "Ngân hàng",
  "ngay": "2026-12-13",
  "loai": "may_tham_khao",
- "ket_luan": "CONDITIONAL",
- "xep_loai": "ỨNG VIÊN",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
  "diem_may": 52,
  "thanh_phan": {
   "catalyst": 4,
@@ -90,11 +90,11 @@
   "ket_luan": {
    "ma_muc": "F",
    "noi_dung": [
-    "ỨNG VIÊN → CONDITIONAL (tham khảo). Điểm máy 52/100 (catalyst 4, bang_chung 12, dinh_gia 20, chat_luong 10, thoi_diem 6).",
-    "Đủ điều kiện làm Tầm soát tay: đọc BCTC gốc + thuyết minh, viết phiếu chấm V4. Chưa giải ngân trước khi có Tầm soát tay CONFIRMED.",
+    "LOẠI → REJECTED (tham khảo). Điểm máy 52/100 (catalyst 4, bang_chung 12, dinh_gia 20, chat_luong 10, thoi_diem 6).",
+    "Không giải ngân: tiềm năng cơ sở +78% < +15%.",
     "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Nợ xấu vượt 2%."
    ]
   }
  },
- "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/TPB.md"
 }

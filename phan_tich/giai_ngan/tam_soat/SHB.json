@@ -4,8 +4,8 @@
  "nganh": "Ngân hàng",
  "ngay": "2026-12-13",
  "loai": "may_tham_khao",
- "ket_luan": "CONDITIONAL",
- "xep_loai": "ỨNG VIÊN",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
  "diem_may": 57,
  "thanh_phan": {
   "catalyst": 8,
@@ -91,11 +91,11 @@
   "ket_luan": {
    "ma_muc": "F",
    "noi_dung": [
-    "ỨNG VIÊN → CONDITIONAL (tham khảo). Điểm máy 57/100 (catalyst 8, bang_chung 12, dinh_gia 20, chat_luong 10, thoi_diem 7).",
-    "Đủ điều kiện làm Tầm soát tay: đọc BCTC gốc + thuyết minh, viết phiếu chấm V4. Chưa giải ngân trước khi có Tầm soát tay CONFIRMED.",
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 57/100 (catalyst 8, bang_chung 12, dinh_gia 20, chat_luong 10, thoi_diem 7).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 57 < 50.",
     "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Thu nhập lãi thuần quý giảm so cùng kỳ."
    ]
   }
  },
- "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/SHB.md"
 }
