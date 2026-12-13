@@ -6,3 +6,14 @@ C. 2027 chỉ +5%: không có catalyst tăng trưởng.
 D. Upside 22% sát ngưỡng 15%; không có biên an toàn.
 E. Bear: VLXD lỗ + KCN chậm → P/E 10 → ~33k (−16%).
 F. CHƯA ĐẠT: lợi nhuận tốt nhưng tăng trưởng 2027 thấp. Nâng khi giá ≤35k hoặc kế hoạch 2027 ≥+15%.
+
+## MỨC 2 — 13/12/2026 · KẾT LUẬN: CHƯA ĐẠT
+Nguồn ngoài (BCTC Q3/2026 qua các kênh tổng hợp): LNST Q3 616 tỷ, gấp 5,2× cùng kỳ (Q3/25 bị bão), DT +16,6%, biên gộp ~31%. Repo LN CĐ mẹ Q3 464 — chênh do lợi ích CĐ thiểu số; xu hướng khớp.
+Thuyết minh: chưa đọc được thuyết minh (doanh thu chưa thực hiện KCN, nợ vay).
+Định giá chạy lại (EPS27 ~4,0k; giá ~39,3k):
+| Kịch bản | Giả định | Giá |
+|---|---|---|
+| Base báo cáo | P/E 12 × EPS 2027 | 48,1k (+22%) |
+| Thận trọng | P/E 10 × EPS 2027 | 40,1k (+2%) |
+| Bear | VLXD lỗ + KCN chậm, P/E 10 | ~33k (−16%) |
+→ Thận trọng ~0%, bear −16%. Chưa đạt.
