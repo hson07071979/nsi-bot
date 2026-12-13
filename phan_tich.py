@@ -18,23 +18,66 @@ SO_MA = 150
 TICH_CUC, TIEU_CUC = 0.15, -0.05
 OUT = 'out/phan_tich'
 
-try:   # bản brief cho KH (khung Tầm soát A–F, lời dễ hiểu) — lỗi thì giữ bản gốc, không làm hỏng build
-    import sys as _sys
-    _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phan_tich', 'mo_hinh'))
-    from tam_soat_gon import ban_kh as _ban_kh
-except Exception as _e:
-    print('!! không nạp được tam_soat_gon:', _e)
-    _ban_kh = None
+# 13/12/2026: bỏ bản brief máy (tam_soat_gon.ban_kh) khỏi trang KH — phần chữ cho khách nay lấy từ phan_tich/kh/<MÃ>.json
+# (viết tay + audit theo chuẩn CTG). tam_soat_gon.py vẫn giữ trong mo_hinh/ để tham khảo nội bộ.
+
+KH_DIR = 'phan_tich/kh'
+# Trường của báo cáo máy được giữ cho trang KH (bảng dự phóng, so sánh ngành, P/E–P/B lịch sử, theo dõi quý, kịch bản).
+# luan_diem / lop_nsi / catalyst / tom_tat cũ KHÔNG đưa ra ngoài: phần chữ cho khách lấy từ kh/<MÃ>.json.
+GIU = ('ma', 'ten', 'nganh', 'san', 'cap_nhat', 'ky_so_lieu', 'gia_tham_chieu', 'ngay_gia', 'thong_tin', 'dinh_gia', 'du_phong', 'so_nganh')
+GIU_T2 = ('du_phong_mang', 'dinh_gia_phan', 'gia_dinh', 'theo_doi_quy', 'pe_lich_su')
 
 
-def ban_kh(r):
-    if _ban_kh is None:
-        return r
-    try:
-        return _ban_kh(r)
-    except Exception as e:
-        print('!! ban_kh', r.get('ma'), e)
-        return r
+def doc_kh():
+    """phan_tich/kh/<MÃ>.json — bản viết lại + audit (A–F + phân tích chi tiết). Hỏng file nào thì bỏ file đó, báo ra log."""
+    kh = {}
+    for f in sorted(glob.glob(os.path.join(KH_DIR, '*.json'))):
+        try:
+            x = json.load(open(f, encoding='utf-8'))
+            if set('ABCDEF') - set(x.get('muc', {})):
+                print('!! kh thiếu mục A–F', f); continue
+            kh[x['ma']] = x
+        except Exception as e:
+            print('!! kh hỏng', f, e)
+    return kh
+
+
+def ban_khach(r, k):
+    if not k:
+        return dict(ma=r['ma'], ten=r.get('ten'), nganh=r.get('nganh'), dang_cap_nhat=True)
+    o = {f: r[f] for f in GIU if f in r}
+    o['trang2'] = {f: r['trang2'][f] for f in GIU_T2 if f in (r.get('trang2') or {})}
+    o['kh'] = k
+    o['luan_diem_khung'] = 'v2'
+    return o
+
+
+def doc_bc():
+    bc = {}
+    for f in sorted(glob.glob('phan_tich/bao_cao/*.json')):
+        try:
+            r = json.load(open(f, encoding='utf-8')); bc[r['ma']] = r
+        except Exception as e:
+            print('!! báo cáo hỏng', f, e)
+    return bc
+
+
+def ghi_ban_khach(bc=None, kh=None, out=OUT):
+    """Ghi out/phan_tich/<MÃ>.json cho trang KH. 13/12/2026 (anh Sơn): chỉ mã đã viết lại + audit theo chuẩn CTG
+    (phan_tich/kh/<MÃ>.json) mới có luận điểm; mã chưa viết lại chỉ ghi "đang cập nhật".
+    Gọi được riêng (bản đăng dự phòng): cập nhật luôn cờ kh trong out/phan_tich/index.json nếu có."""
+    bc = doc_bc() if bc is None else bc
+    kh = doc_kh() if kh is None else kh
+    os.makedirs(out, exist_ok=True)
+    for s, r in bc.items():
+        json.dump(ban_khach(r, kh.get(s)), open(f'{out}/{s}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    fi = f'{out}/index.json'
+    if os.path.exists(fi):
+        idx = json.load(open(fi, encoding='utf-8'))
+        for x in idx.get('ds', []):
+            x['kh'] = x['ma'] in kh
+        json.dump(idx, open(fi, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    return len([s for s in bc if s in kh])
 
 
 def ro_150(d, ngay_chot=None):
@@ -78,12 +121,7 @@ def chay(ghi=True):
     except Exception:
         nganh = {}
     ro, thang = ro_150(d)
-    bc = {}
-    for f in sorted(glob.glob('phan_tich/bao_cao/*.json')):
-        try:
-            r = json.load(open(f, encoding='utf-8')); bc[r['ma']] = r
-        except Exception as e:
-            print('!! báo cáo hỏng', f, e)
+    bc = doc_bc()
     PC, TV, MC = d['PriceClose'], d['TotalValue'], d['MarketCap']
     PH, PL = d['PriceHigh'], d['PriceLow']
     ds = []
@@ -112,15 +150,16 @@ def chay(ghi=True):
         else:
             x.update(co_bao_cao=False, nhan=None)
         ds.append(x)
+    kh = doc_kh()
+    for x in ds:
+        x['kh'] = x['ma'] in kh
     ngoai_ro = sorted(set(bc) - {S[j] for j in ro})
     idx = dict(ngay=cal[-1], thang_chot=thang, so_ma=len(ds), so_bao_cao=sum(1 for x in ds if x['co_bao_cao']),
                nguong=dict(tich_cuc=TICH_CUC, tieu_cuc=TIEU_CUC), ds=ds, bao_cao_ngoai_ro=ngoai_ro)
     if ghi:
         os.makedirs(OUT, exist_ok=True)
         json.dump(idx, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        for s, r in bc.items():
-            r = ban_kh(r)   # trang KH: luận điểm bản brief dễ hiểu; bản chi tiết ở lại phan_tich/bao_cao (nội bộ)
-            json.dump(r, open(f'{OUT}/{s}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        ghi_ban_khach(bc, kh)
     print(f'PHÂN TÍCH: rổ {len(ds)} mã (GTGD tháng {thang}) · {idx["so_bao_cao"]} mã có báo cáo'
           + (f' · báo cáo ngoài rổ: {", ".join(ngoai_ro)}' if ngoai_ro else ''), flush=True)
     return idx

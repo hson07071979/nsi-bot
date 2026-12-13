@@ -1,0 +1,129 @@
+{
+  "ma": "MWG",
+  "cap_nhat": "2026-12-13",
+  "ky_so_lieu": "BCTC Q3/2026 + KQKD 10 tháng",
+  "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+  "tieu_de": "Lãi kỷ lục, giá gần mức rẻ nhất 4 năm —nhưng tiền mặt chưa về theo lãi và từ quý 3 phải chia bớt lãi Điện Máy Xanh",
+  "mot_cau": "Thị trường đang trả cho MWG như thể lợi nhuận năm 2027 không tăng. NSI cho rằng mức giá này đã quá bi quan, nhưng cần báo cáo quý 4 xác nhận hai điều: tồn kho giảm và tiền thu thật bắt kịp tiền lãi.",
+  "muc": {
+    "A": {
+      "so": "0,22 lần", "nhan": "tiền thu thật / tiền lãi 4 quý", "tone": "chu_y",
+      "tieu_de": "Số liệu khớp báo cáo — điểm yếu là tiền mặt về chậm hơn tiền lãi",
+      "noi_dung": "Quý 3 doanh thu 52.614 tỷ (+32%), lãi thuộc cổ đông MWG 3.094 tỷ (+75%); 9 tháng lãi 9.111 tỷ, đạt 99% kế hoạch cả năm. Các con số này khớp giữa kho dữ liệu NSI và số công ty công bố. Điểm phải nói rõ: dòng tiền thu thật từ kinh doanh (CFO — tiền mặt thật sự chảy vào, khác với lãi trên sổ sách) quý 3 âm 531 tỷ, cả 4 quý gần nhất chỉ bằng khoảng 1/5 tiền lãi. Nguyên nhân chính là tồn kho lên 35.830 tỷ (+45% so cùng kỳ, trong khi giá vốn chỉ +27%), riêng laptop tăng từ 2.039 lên 5.302 tỷ trong 9 tháng. Ngoài ra chi phí quản lý quý 3 giảm 25% so quý 2 — nếu giữ như quý 2, lãi quý 3 thấp hơn khoảng 250 tỷ.",
+      "nguon": "BCTC hợp nhất Q3/2026 (kho NSI) · Elibook 29/10/2026 · CafeF 28/10/2026"
+    },
+    "B": {
+      "so": "86%", "nhan": "phần MWG còn giữ ở Điện Máy Xanh", "tone": "tot",
+      "tieu_de": "Hai cỗ máy: Điện Máy Xanh lãi đậm, Bách Hóa Xanh đang lớn nhanh",
+      "noi_dung": "Chuỗi Thế Giới Di Động – Điện Máy Xanh (điện thoại, điện máy) vẫn là nguồn lãi chính: quý 3 lãi 2.825 tỷ (+105%) dù số cửa hàng gần như đứng yên quanh 3.000 — tức lãi tăng nhờ mỗi cửa hàng bán được nhiều hơn và biên lãi gộp (phần còn lại sau khi trừ giá vốn) lên 20,4%. Bách Hóa Xanh 9 tháng lãi khoảng 1.470 tỷ; riêng quý 3 mở ròng 713 cửa hàng mà vẫn lãi khoảng 563 tỷ, cửa hàng mới có lãi sau 3–6 tháng. Thay đổi lớn nhất năm nay: Điện Máy Xanh bán cổ phần ra công chúng, MWG chỉ còn giữ 85,96%, nên từ quý 3 khoảng 14% lãi của mảng lớn nhất thuộc về cổ đông khác (gọi là cổ đông thiểu số). Đó là lý do quý 3 lãi hợp nhất tăng 5% so quý 2 nhưng phần thuộc cổ đông MWG lại giảm 6%.",
+      "nguon": "Thuyết minh BCTC Q3/2026 · Elibook 29/10/2026 · Znews"
+    },
+    "C": {
+      "so": "Cuối 1/2027", "nhan": "mốc kiểm tra gần nhất", "tone": "trung",
+      "tieu_de": "Quý 4 cần lãi khoảng 2.700 tỷ và tồn kho phải giảm",
+      "noi_dung": "Kết quả quý 4 (công bố cuối tháng 1/2027) là quý đầu tiên chia lãi Điện Máy Xanh trọn quý. Mô hình cần lãi quý 4 khoảng 2.701 tỷ (cùng kỳ 2.069 tỷ, +31%); doanh thu 10 tháng đã đạt 167.235 tỷ (+30%, 90% kế hoạch năm), nên mốc này khả thi. Động lực tiếp theo là Bách Hóa Xanh: tháng 11 mở bình quân 10 cửa hàng mỗi ngày, lên 4.613 cửa hàng, doanh thu 10 tháng gần 52.000 tỷ, và công ty đặt lộ trình xóa lỗ lũy kế để đưa chuỗi lên sàn. Nếu quý 4 — mùa bán hàng cao điểm — tồn kho giảm và tiền thu thật dương mạnh, nỗi lo lớn nhất ở mục A được gỡ.",
+      "nguon": "MWG công bố KQKD 10 tháng · Báo Pháp Luật (Bách Hóa Xanh tháng 11/2026)"
+    },
+    "D": {
+      "so": "+35%", "nhan": "giá trị hợp lý 95,7 nghìn", "tone": "tot",
+      "tieu_de": "Rẻ so với chính nó — giá đang ngầm định lãi 2027 gần như không tăng",
+      "noi_dung": "Ở giá tham chiếu 70.700đ (10/12), MWG giao dịch khoảng 9,3 lần lãi 4 quý gần nhất (P/E — giá cổ phiếu chia cho lãi mỗi cổ phiếu, càng thấp càng rẻ), sát mức thấp nhất từ cuối 2022 (9,2) và xa trung vị lịch sử 23,5. NSI tính giá trị hợp lý 95,7 nghìn (+35%) với giả định thận trọng: lãi 2027 chỉ tăng 8,7% lên 12.835 tỷ và P/E 11 — vẫn thấp hơn mọi mốc lịch sử. Tám công ty chứng khoán cho 102.000–140.000đ, bình quân khoảng 116.400đ; NSI thấp hơn vì đã trừ phần lãi chia cho cổ đông Điện Máy Xanh và chi phí mở Bách Hóa Xanh. Muốn giá hiện tại là đúng, lãi 2027 phải đi ngang hoặc giảm.",
+      "nguon": "Mô hình NSI · Elibook tổng hợp 8 CTCK (29/10/2026)"
+    },
+    "E": {
+      "so": "62,7 nghìn", "nhan": "giá trị nếu sức mua điện máy yếu (−11%)", "tone": "chu_y",
+      "tieu_de": "Rủi ro: đồ điện tử hạ nhiệt đúng lúc kho hàng đang cao",
+      "noi_dung": "Kịch bản xấu: năm 2027 nhu cầu điện thoại, laptop chậm lại sau một năm thay máy mạnh, trong khi kho laptop đã gấp 2,6 lần đầu năm — công ty phải giảm giá để xả hàng, biên lãi gộp về 20,8% và lãi 2027 chỉ khoảng 10.300 tỷ (−13%). Nhân với P/E 9, giá trị còn khoảng 62,7 nghìn (−11%). Hai khoản chắc chắn sẽ đè lên lãi: từ 2027 Bách Hóa Xanh dùng hết khoản lỗ cũ được trừ khi tính thuế (còn khoảng 3.504 tỷ) nên bắt đầu nộp thuế thu nhập đầy đủ; và chi phí hỗ trợ lãi suất cho khách mua trả góp đã tăng từ 173 lên 352 tỷ từ đầu năm. Dấu hiệu cần lo: biên lãi gộp quý dưới 20%, hoặc tồn kho tiếp tục tăng nhanh hơn doanh thu.",
+      "nguon": "Mô hình NSI · Elibook 29/10/2026 (rủi ro do MBS, HSC, SSI, Vietcap nêu)"
+    },
+    "F": {
+      "so": "Chờ Q4", "nhan": "hoặc giá ≤ 68.000đ", "tone": "trung",
+      "tieu_de": "Doanh nghiệp tốt, giá rẻ — chờ tiền mặt xác nhận trước khi mua mạnh",
+      "noi_dung": "Nhãn TÍCH CỰC vì giá trị hợp lý cao hơn giá khoảng 35%, trong khi kịch bản xấu chỉ thấp hơn giá khoảng 11%. Nhưng lãi đang chạy nhanh hơn tiền mặt, nên cách hợp lý là chờ báo cáo quý 4 (cuối 1/2027): tồn kho giảm và tiền thu thật cả năm đạt ít nhất một nửa tiền lãi thì luận điểm được xác nhận. Nếu giá về dưới khoảng 68.000đ trước đó, biên an toàn đã đủ dày (+41% đến giá trị hợp lý). Luận điểm sai nếu biên lãi gộp dưới 20% hai quý liền. Xem lại chậm nhất 15/2/2027.",
+      "nguon": "NSI"
+    }
+  },
+  "ct": {
+    "doi_chieu": {
+      "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026 và số công ty công bố. Chưa đọc bản PDF thuyết minh gốc.",
+      "dong": [
+        {"chi_tieu": "Doanh thu Q3/2026", "nsi": "52.614 tỷ", "ngoai": "52.614 tỷ (+32%)", "khop": "khop", "nguon": "CafeF, Elibook"},
+        {"chi_tieu": "LN cổ đông Q3/2026", "nsi": "3.094 tỷ", "ngoai": "3.094 tỷ (+75%)", "khop": "khop", "nguon": "Elibook"},
+        {"chi_tieu": "LN cổ đông 9 tháng", "nsi": "9.111 tỷ", "ngoai": "9.111 tỷ, 99% kế hoạch 9.200 tỷ", "khop": "khop", "nguon": "Elibook, CafeF"},
+        {"chi_tieu": "Biên lãi gộp Q3", "nsi": "21,7%", "ngoai": "21,7%", "khop": "khop", "nguon": "Elibook"},
+        {"chi_tieu": "Tiền từ kinh doanh Q3", "nsi": "−531 tỷ", "ngoai": "−531 tỷ", "khop": "khop", "nguon": "Elibook"},
+        {"chi_tieu": "Tiền từ kinh doanh 9 tháng", "nsi": "3.044 tỷ", "ngoai": "3.044 tỷ", "khop": "khop", "nguon": "Elibook"},
+        {"chi_tieu": "Tỷ lệ MWG sở hữu Điện Máy Xanh", "nsi": "mô hình: LN cổ đông / LN trước thuế 0,73–0,74", "ngoai": "85,96% sau phát hành", "khop": "khop", "nguon": "Thuyết minh BCTC qua Elibook"},
+        {"chi_tieu": "Tồn kho 30/9/2026", "nsi": "kho NSI chưa có dòng này", "ngoai": "35.830 tỷ (+45%)", "khop": "chu_y", "nguon": "Elibook", "ghi": "Chỉ có một nguồn; cần đối chiếu PDF gốc."},
+        {"chi_tieu": "Vốn chủ sở hữu 30/9/2026", "nsi": "52.395 tỷ (+16.044 tỷ trong quý)", "ngoai": "—", "khop": "chu_y", "ghi": "Phần lớn là chênh lệch khi Điện Máy Xanh phát hành cổ phần (~8.368 tỷ), không phải lãi. Không dùng để tính ROE quá khứ."},
+        {"chi_tieu": "Doanh thu 10 tháng 2026", "nsi": "—", "ngoai": "167.235 tỷ (+30,4%)", "khop": "chu_y", "nguon": "MWG công bố", "ghi": "Số tháng chưa kiểm toán."}
+      ]
+    },
+    "kinh_doanh": [
+      {"tieu_de": "Điện thoại, điện máy (Thế Giới Di Động + Điện Máy Xanh)", "y": [
+        "Quý 3 lãi 2.825 tỷ (+105%); doanh thu +22%; biên gộp 16,7% → 20,4%; biên lãi ròng 8,3% (DGW 2,5%).",
+        "Số cửa hàng trong nước ~3.003, gần như không đổi: tăng trưởng đến từ năng suất mỗi cửa hàng, không phải mở mới.",
+        "Bán trả góp +50%, chiếm 38–40% doanh thu điện máy; chi phí hỗ trợ lãi suất trả góp 173 → 352 tỷ từ đầu năm.",
+        "10 tháng doanh thu ~112.100 tỷ (+28%)."]},
+      {"tieu_de": "Bách Hóa Xanh", "y": [
+        "9 tháng lãi ~1.470 tỷ (quý 1 ~383, quý 2 ~510, quý 3 ~563 tỷ). Biên lãi ròng quý 3 ~3,2%.",
+        "Cửa hàng: 3.904 (30/9) → 4.318 (31/10) → 4.613 (tháng 11). Doanh thu 10 tháng gần 52.000 tỷ.",
+        "Doanh thu mỗi cửa hàng lần đầu giảm (~1,5–1,65 tỷ/tháng) vì cửa hàng mới chưa chín.",
+        "Lỗ cũ được trừ thuế còn ~3.504 tỷ, dự kiến dùng hết trong 2027 → từ đó BHX nộp thuế đầy đủ."]},
+      {"tieu_de": "Điểm yếu", "y": [
+        "Tồn kho 35.830 tỷ (+45%), laptop gấp 2,6 lần đầu năm; vòng quay tiền ~33 → 42 ngày.",
+        "Tiền từ kinh doanh 4 quý ~2.432 tỷ so với lãi 4 quý 11.180 tỷ.",
+        "Quý 3 chi phí quản lý giảm 25% so quý 2 — khó lặp lại đều đặn."]}
+    ],
+    "moc": [
+      {"khi": "Cuối 1/2027", "su_kien": "KQKD quý 4/2026", "dieu_kien": "LN cổ đông Q4 ≥ ~2.700 tỷ; tồn kho giảm; tiền từ kinh doanh cả năm ≥ 50% lãi", "tac_dong": "Mỗi 1 điểm % biên gộp 2027 ↔ ±12,9 nghìn/cp", "neu_tre": "Không trễ được (lịch công bố). Rủi ro là số xấu hơn — xem kịch bản xấu."},
+      {"khi": "Hằng tháng", "su_kien": "Doanh thu tháng và số cửa hàng Bách Hóa Xanh", "dieu_kien": "Doanh thu mỗi cửa hàng BHX ngừng giảm", "tac_dong": "Doanh thu 2027 ±5% ↔ ±13,8 nghìn/cp", "neu_tre": "Lãi 2027 thấp hơn, giá trị giảm nhẹ; luận điểm dựa trên giá rẻ không gãy."},
+      {"khi": "2027–2028", "su_kien": "Bách Hóa Xanh xóa lỗ lũy kế, chuẩn bị niêm yết", "dieu_kien": "Lãi BHX giữ ≥ 500 tỷ/quý", "tac_dong": "Thị trường định giá lại riêng mảng BHX (HSC ước ~55.140 tỷ)", "neu_tre": "Không nằm trong giá trị cơ sở — trễ không làm giảm giá trị."}
+    ],
+    "kich_ban": {
+      "cot": ["Xấu", "Cơ sở", "Tốt"],
+      "dong": [
+        {"ten": "Doanh thu 2027 (tỷ)", "gt": ["220.000", "233.000", "245.000"]},
+        {"ten": "Biên lãi gộp 2027", "gt": ["20,8%", "21,5%", "22,0%"]},
+        {"ten": "LN cổ đông 2027 (tỷ)", "gt": ["10.286", "12.835", "15.085"]},
+        {"ten": "EPS 2027 (đ)", "gt": ["6.970", "8.698", "10.222"]},
+        {"ten": "P/E", "gt": ["9", "11", "14"]},
+        {"ten": "Giá trị mỗi cổ phiếu", "gt": ["62.700", "95.700", "143.100"], "dam": true}
+      ],
+      "ghi": "Lãi cổ đông = lãi trước thuế × ~0,74 sau khi chia phần cổ đông Điện Máy Xanh và thuế."
+    },
+    "stress": [
+      {"tinh_huong": "Thị trường giữ nguyên mức giá hôm nay (P/E 8,1 trên lãi cơ sở 2027)", "gia_tri": "70.500", "so_gia": "0%", "ghi": "Giá hôm nay tương đương lãi 2027 tăng 8,7% nhưng không ai trả thêm."},
+      {"tinh_huong": "Lãi 2027 đi ngang 2026 (11.812 tỷ), P/E 9", "gia_tri": "72.000", "so_gia": "+2%", "ghi": "Giá hiện tại ngầm định đúng kịch bản này."},
+      {"tinh_huong": "Kịch bản xấu: lãi 10.286 tỷ, P/E 9", "gia_tri": "62.700", "so_gia": "−11%", "ghi": ""},
+      {"tinh_huong": "Cực đoan: lãi 10.286 tỷ, P/E 7 — thấp hơn mọi tháng từ 11/2022", "gia_tri": "48.800", "so_gia": "−31%", "ghi": "Cần cùng lúc lãi giảm và thị trường bi quan nhất 4 năm."}
+    ],
+    "do_nhay": ["P/E ±1 lần ↔ ±8,7 nghìn/cp", "Biên lãi gộp 2027 ±1 điểm % ↔ ±12,9 nghìn/cp", "Doanh thu 2027 ±5% ↔ ±13,8 nghìn/cp", "Chi phí bán hàng + quản lý ±5% ↔ ±9,6 nghìn/cp"],
+    "ctck": {
+      "ghi": "Giá mục tiêu do các CTCK công bố quanh 10/2026, Elibook tổng hợp. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+      "ds": [
+        {"ten": "Vietcap", "gia": "140.000"}, {"ten": "VNDirect", "gia": "125.700"}, {"ten": "KBSV", "gia": "121.600"},
+        {"ten": "HSC", "gia": "119.800"}, {"ten": "VDSC", "gia": "110.400"}, {"ten": "MBS", "gia": "109.000"},
+        {"ten": "BSC", "gia": "102.500"}, {"ten": "SSI", "gia": "102.000"}
+      ]
+    },
+    "bear": {
+      "gia_dinh": "Năm 2027 nhu cầu điện thoại, laptop giảm sau chu kỳ thay máy; MWG phải xả kho laptop bằng khuyến mãi, biên gộp về ~20,8%; Bách Hóa Xanh mở nhanh làm chi phí tăng trước doanh thu và bắt đầu nộp thuế đầy đủ.",
+      "ung_ho": "Tồn kho +45% so với giá vốn +27%; laptop gấp 2,6 lần; tiền từ kinh doanh quý 3 âm; doanh thu mỗi cửa hàng BHX lần đầu giảm; MBS cảnh báo chu kỳ điện tử đi xuống trong 2027.",
+      "phan_bac": "Quý 4 là mùa cao điểm, thường là quý thu tiền mạnh nhất; biên gộp quý 3 là mức cao nhất mọi quý 3; nhà sáng lập mua 1 triệu cổ phiếu quanh 72.000đ; BHX có lãi ngay cả khi mở 713 cửa hàng/quý.",
+      "tac_dong": "Lãi 2027 ~10.300 tỷ (−13% so 2026E), giá trị ~62,7 nghìn (−11%). Chỉ về −31% nếu đồng thời P/E rơi xuống 7.",
+      "xac_nhan": "BCTC quý 4: biên gộp < 20% hoặc tồn kho tăng tiếp so với quý 3, hoặc tiền từ kinh doanh cả năm < 30% lãi.",
+      "bac_bo": "BCTC quý 4: tồn kho giảm, tiền từ kinh doanh quý 4 dương mạnh, lãi quý 4 ≥ 2.700 tỷ."
+    },
+    "sai_khi": ["Biên lãi gộp dưới 20% hai quý liền.", "Tồn kho tiếp tục tăng nhanh hơn doanh thu ở quý 4/2026.", "Lãi Bách Hóa Xanh một quý dưới 400 tỷ trong khi vẫn mở nhanh."],
+    "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+    "nguon": [
+      {"ten": "Elibook — MWG: lãi tăng 75% nhưng lần đầu phải chia bánh (29/10/2026)", "url": "https://elibook.vn/2026/10/29/mwg-lai-tang-75-nhung-lan-dau-phai-chia-banh-dong-co-tang-truong-dang-do-nhien-lieu-dat/"},
+      {"ten": "CafeF — MWG lãi kỷ lục quý 3, vượt kế hoạch cả năm sau 9 tháng", "url": "https://cafef.vn/mwg-lai-ky-luc-quy-3-vuot-ke-hoach-ca-nam-sau-9-thang-188261028142151129.chn"},
+      {"ten": "Báo Pháp Luật — MWG doanh thu 10 tháng 167.200 tỷ", "url": "https://doanhnhan.baophapluat.vn/the-gioi-di-dong-mwg-vuot-ke-hoach-loi-nhuan-nam-sau-9-thang-doanh-thu-10-thang-dat-hon-167-200-ty-dong.html"},
+      {"ten": "Báo Pháp Luật — Bách Hóa Xanh 4.613 cửa hàng, doanh thu 10 tháng gần 52.000 tỷ", "url": "https://doanhnhan.baophapluat.vn/bach-hoa-xanh-cua-the-gioi-di-dong-mwg-vuot-ke-hoach-mo-moi-voi-4-613-cua-hang-doanh-thu-10-thang-gan-52-000-ty-dong.html"},
+      {"ten": "Znews — Thế Giới Di Động lãi kỷ lục hơn 3.500 tỷ một quý", "url": "https://znews.vn/the-gioi-di-dong-lai-ky-luc-hon-3500-ty-mot-quy-post1692775.html"}
+    ]
+  },
+  "truot": {"loai": "pe", "cp": 1475.7, "ln": [7000, 17000, 12835], "buoc_ln": 100, "he": [6, 16, 11], "buoc_he": 0.5}
+}

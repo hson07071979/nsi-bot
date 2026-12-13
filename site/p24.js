@@ -1,9 +1,9 @@
 /* ==========================================================================
-   p24 — TRANG PHÂN TÍCH 150 MÃ (anh Sơn chốt 10/12/2026; SPEC trong Project)
-   Danh sách rổ 150 (phan_tich/index.json, máy dựng hằng ngày) + trang chi tiết từng mã
-   (phan_tich/<MÃ>.json, Claude viết theo đợt: khung c Quyên + IES + lớp port NSI).
+   p24 — PHÂN TÍCH CHUYÊN SÂU rổ 150 mã (anh Sơn chốt 10/12/2026; SPEC trong Project)
+   13/12/2026: không còn tab riêng — khối phân tích nằm trong Chi tiết mã, dưới bảng số liệu quý.
+   Dữ liệu: phan_tich/index.json (máy dựng hằng ngày: giá, nhãn) + phan_tich/<MÃ>.json (kh = bản viết tay đã audit).
    Nhãn TÍCH CỰC / QUAN SÁT / TIÊU CỰC tính lại theo giá hôm nay so với giá trị cơ sở 12 tháng.
-   Tải JSON theo yêu cầu, không nhúng vào index.html. Mở thẳng: #phantich-VNM.
+   Hàm vẽ + CSS ở đây dùng chung với trang Toàn cảnh (p25).
    ========================================================================== */
 let _ptMa = null, _ptIdx = null;
 const _ptCache = {};
@@ -46,7 +46,6 @@ function ptGanBam() {
 }
 if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ptGanBam); else ptGanBam(); }
 
-function moPhanTich(ma) { _ptMa = ma || null; if (secs.phantich) { secs.phantich.rendered = false; secs.phantich.node.innerHTML = ''; } go('phantich'); }
 
 function ptCss() {
   if (!document.getElementById('ptcss')) {
@@ -91,54 +90,6 @@ function ptCss() {
   }
 }
 
-function pagePhanTich(root) {
-  root.setAttribute('data-pt', '1');
-  ptCss();
-  root.innerHTML = `<div class="muted">Đang tải phân tích…</div>`;
-  ptLay('phan_tich/index.json').then(idx => {
-    _ptIdx = idx;
-    if (_ptMa) ptChiTiet(root, _ptMa); else ptDanhSach(root, idx);
-  }).catch(e => {
-    root.innerHTML = `<div class="card"><b>Chưa tải được dữ liệu phân tích.</b><div class="muted">Trang này cần mở trên web (không chạy khi mở file trên máy). Lỗi: ${esc(String(e))}</div></div>`;
-  });
-}
-
-/* ---------------- danh sách rổ 150 ---------------- */
-function ptDanhSach(root, idx) {
-  const nganh = [...new Set(idx.ds.map(x => x.nganh).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'vi'));
-  root.innerHTML = `
-  <h1 style="margin-bottom:4px">Phân tích chuyên sâu</h1>
-  <p class="muted" style="margin-top:0">Rổ ${idx.so_ma} mã HOSE + HNX có giá trị giao dịch lớn nhất tháng ${esc(idx.thang_chot.slice(5))}/${esc(idx.thang_chot.slice(0, 4))} · giá phiên ${esc(idx.ngay.split('-').reverse().join('/'))} ·
-    ${idx.so_bao_cao} mã đã có luận điểm. Nhãn tính lại mỗi ngày theo giá so với giá trị cơ sở 12 tháng: tích cực khi tiềm năng từ +15%, tiêu cực khi dưới −5%.</p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 14px">
-    <input id="ptq" placeholder="Tìm mã…" style="padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-1);color:var(--text-primary);width:130px">
-    <select id="ptng" style="padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-1);color:var(--text-primary)">
-      <option value="">Tất cả ngành</option>${nganh.map(n => `<option>${esc(n)}</option>`).join('')}</select>
-    <div class="seg" id="ptseg"></div>
-  </div>
-  <div class="card" style="padding:0;overflow:auto"><table class="ptt"><thead><tr>
-    <th>#</th><th style="text-align:left">Mã</th><th style="text-align:left">Ngành</th><th>Giá</th><th>±</th><th>GTGD 20 phiên (tỷ)</th><th>Vốn hóa (tỷ)</th>
-    <th style="text-align:center">Nhãn</th><th>So với giá trị cơ sở</th><th style="text-align:left">Luận điểm</th></tr></thead><tbody id="ptbody"></tbody></table></div>`;
-  const LOC = [['all', 'Tất cả'], ['co', 'Có luận điểm'], ['TICH_CUC', 'Tích cực'], ['QUAN_SAT', 'Quan sát'], ['TIEU_CUC', 'Tiêu cực']];
-  let loc = 'all';
-  const seg = root.querySelector('#ptseg');
-  LOC.forEach(([k, t]) => { const b = el('button', k === loc ? 'on' : '', t); b.onclick = () => { loc = k; seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); ve(); }; seg.appendChild(b); });
-  const ve = () => {
-    const q = root.querySelector('#ptq').value.trim().toUpperCase(), ng = root.querySelector('#ptng').value;
-    const rows = idx.ds.filter(x => (!q || x.ma.includes(q)) && (!ng || x.nganh === ng) &&
-      (loc === 'all' || (loc === 'co' ? x.co_bao_cao : (x.co_bao_cao && ptNhan(x.tiem_nang, x.khong_dg) === loc))));
-    root.querySelector('#ptbody').innerHTML = rows.map(x => `<tr class="ptrow" data-ma="${escA(x.ma)}">
-      <td class="muted">${x.hang}</td><td style="text-align:left"><b>${esc(x.ma)}</b></td><td style="text-align:left" class="muted">${esc(x.nganh || '')}</td>
-      <td>${ptNg(x.gia)}</td><td class="${(x.thay_doi || 0) >= 0 ? 'pos' : 'neg'}">${ptPc(x.thay_doi, 1)}</td><td>${ptF1(x.gtgd20_ty, 0)}</td><td>${ptF0(x.von_hoa_ty)}</td>
-      <td style="text-align:center">${ptPill(x.co_bao_cao ? ptNhan(x.tiem_nang, x.khong_dg) : null)}</td>
-      <td class="${x.tiem_nang == null ? '' : (x.tiem_nang >= 0 ? 'pos' : 'neg')}">${x.co_bao_cao && !x.khong_dg ? ptPc(x.tiem_nang) : ''}</td>
-      <td style="text-align:left;max-width:420px;white-space:normal;font-size:12.5px">${esc(x.tieu_de || '')}</td></tr>`).join('') ||
-      `<tr><td colspan="10" class="muted" style="text-align:center;padding:18px">Không có mã nào khớp bộ lọc.</td></tr>`;
-    root.querySelectorAll('.ptrow').forEach(tr => tr.onclick = () => moPhanTich(tr.dataset.ma));
-  };
-  root.querySelector('#ptq').oninput = ve; root.querySelector('#ptng').onchange = ve; ve();
-}
-
 /* ---------------- biểu đồ SVG nhỏ ---------------- */
 const PT_MAU = ['var(--accent)', 'var(--s2)', 'var(--s3)', 'var(--s4)'];
 function ptCot(nhan, chuoi, o = {}) {           // cột nhóm hoặc chồng; có giá trị âm (lỗ) thì vẽ dưới trục 0
@@ -179,222 +130,448 @@ function ptDuong(nhan, gt, o = {}) {
   return s + '</svg>';
 }
 
-/* ---------------- trang chi tiết ---------------- */
-async function ptChiTiet(root, ma) {
-  const m = (_ptIdx && _ptIdx.ds.find(x => x.ma === ma)) || {};
-  let r;
-  try { r = await ptLay(`phan_tich/${encodeURIComponent(ma)}.json`); }
-  catch (e) {
-    root.innerHTML = `<p><a href="#" id="ptback">← Rổ 150 mã</a></p><div class="card"><h2 style="margin-top:0">${esc(ma)}</h2>
-      <p class="muted">Chưa có luận điểm cho mã này. Máy vẫn theo dõi giá: ${m.gia ? ptNg(m.gia) + ' nghìn đ' : '—'} · GTGD 20 phiên ${ptF1(m.gtgd20_ty, 0)} tỷ.</p></div>`;
-    root.querySelector('#ptback').onclick = ev => { ev.preventDefault(); moPhanTich(null); };
-    return;
-  }
-  const hs = m.he_so_cp && m.he_so_cp !== 1 ? m.he_so_cp : 1;
-  if (hs !== 1 && !r._hs) {   // chia tách / cổ tức cổ phiếu sau ngày viết: đưa giá trị/cp về số CP mới
-    r._hs = hs;
-    ['xau', 'co_so', 'tot'].forEach(k => { r.dinh_gia[k].gia = Math.round(r.dinh_gia[k].gia * hs / 100) * 100; });
-    if (r.dinh_gia.ctck) { r.dinh_gia.ctck.thap = Math.round(r.dinh_gia.ctck.thap * hs / 100) * 100; r.dinh_gia.ctck.cao = Math.round(r.dinh_gia.ctck.cao * hs / 100) * 100; }
-    r.thong_tin.cp_luu_hanh_trieu = r.thong_tin.cp_luu_hanh_trieu / hs;
-  }
-  const gia = m.gia || r.gia_tham_chieu, dg = r.dinh_gia, cs = dg.co_so.gia, tn = cs / gia - 1, nh = ptNhan(tn, dg.khong_dinh_gia);
-  const ngayG = (m.gia ? _ptIdx.ngay : r.ngay_gia).split('-').reverse().join('/');
-  const capNhat = r.cap_nhat.split('-').reverse().join('/');
-  const T = r.thong_tin || {}, cp = T.cp_luu_hanh_trieu;
-  const vh = gia * cp / 1e3;
-  const lnTTM = T.lnst_ttm_ty;
-  const ban = r.ban === 'lam_thu' ? `<span class="ptpill" style="background:var(--warn);color:#fff;margin-left:6px">BẢN LÀM THỬ — CHỜ ANH SƠN DUYỆT</span>` : '';
+/* ---------------- 13/12/2026: khối Phân tích nằm trong trang Chi tiết mã ----------------
+   Anh Sơn chốt 13/12/2026: bỏ tab "Phân tích" riêng; khối phân tích hiện ngay dưới bảng số liệu quý của Chi tiết mã.
+   - Mã ngoài rổ 150: không hiện gì. Mã trong rổ nhưng chưa viết lại theo chuẩn mới: "đang cập nhật".
+   - Lớp 1: tóm tắt A–F (thanh A–F dính trên đầu khối, bấm để mở từng mục; điện thoại = accordion).
+   - Lớp 2: nút "Xem phân tích chi tiết" — đối chiếu số liệu, kịch bản, stress test, mốc, dự phóng, so sánh ngành…
+   - Tương tác: thanh trượt kịch bản, biểu đồ giá đặt cạnh 3 kịch bản (rê/chạm để xem giả định), tooltip thuật ngữ.
+   Trang khách KHÔNG hiện điểm chấm, tỷ trọng, sổ giả lập (chỉ ở trang quản trị /port). */
+let _ptCuon = false;          // mở từ nơi khác (bấm mã, #phantich-XXX) -> cuộn tới khối phân tích sau khi vẽ
+function moPhanTich(ma) {
+  if (ma) _chartSym = ma;
+  _ptCuon = true;
+  if (secs.bieudo && secs.bieudo.rendered) { secs.bieudo.rendered = false; secs.bieudo.node.innerHTML = ''; }
+  go('bieudo');
+}
+// Giữ tên hàm cho dang_phan_tich.py / liên kết cũ: #phantich mở Chi tiết mã (p7 chuyển hướng trước khi tới đây).
+function pagePhanTich(root) { root.innerHTML = ''; moPhanTich(_ptMa); }
 
-  // thanh xấu / cơ sở / tốt
-  const lo = Math.min(dg.xau.gia, gia, dg.ctck ? dg.ctck.thap : 1e12) * 0.92, hi = Math.max(dg.tot.gia, gia, dg.ctck ? dg.ctck.cao : 0) * 1.04;
-  const px = v => ((v - lo) / (hi - lo) * 100).toFixed(2) + '%';
-  const vach = (v, ten, mau, tren) => `<div style="position:absolute;left:${px(v)};top:${tren ? '-2px' : '8px'};transform:translateX(-50%);text-align:center;white-space:nowrap">
-     ${tren ? `<div class="ptvl" style="font-size:11px;color:var(--text-muted)">${ten}</div><div style="width:12px;height:12px;border-radius:50%;background:${mau};margin:2px auto"></div>`
-            : `<div style="width:3px;height:16px;background:${mau};margin:0 auto"></div><div class="ptvl" style="font-size:11.5px"><b>${ten}</b></div>`}</div>`;
-  const thanh = `<div style="position:relative;height:84px;margin:6px 10px 0">
-    <div style="position:absolute;left:0;right:0;top:26px;height:4px;background:var(--line);border-radius:3px"></div>
-    ${dg.ctck ? `<div title="Giá mục tiêu CTCK (tham khảo)" style="position:absolute;left:${px(dg.ctck.thap)};width:calc(${px(dg.ctck.cao)} - ${px(dg.ctck.thap)});top:40px;height:5px;background:var(--surface-2);border:1px solid var(--line);border-radius:3px"></div>` : ''}
-    <div style="position:absolute;left:0;right:0;top:16px">${vach(gia, `Giá hiện tại ${ptNg(gia)}`, 'var(--text-primary)', true)}</div>
-    <div style="position:absolute;left:0;right:0;top:20px">
-      ${vach(dg.xau.gia, `Xấu ${ptNg(dg.xau.gia)} <span class="${dg.xau.gia >= gia ? 'pos' : 'neg'}">${ptPc(dg.xau.gia / gia - 1, 0)}</span>`, 'var(--critical)')}
-      ${vach(cs, `Cơ sở ${ptNg(cs)} <span class="${cs >= gia ? 'pos' : 'neg'}">${ptPc(tn, 0)}</span>`, 'var(--text-primary)')}
-      ${vach(dg.tot.gia, `Tốt ${ptNg(dg.tot.gia)} <span class="pos">${ptPc(dg.tot.gia / gia - 1, 0)}</span>`, 'var(--good)')}</div></div>
-    <div class="ptmob"><span>Xấu <b>${ptNg(dg.xau.gia)}</b> <span class="${dg.xau.gia >= gia ? 'pos' : 'neg'}">${ptPc(dg.xau.gia / gia - 1, 0)}</span></span><span>Giá <b>${ptNg(gia)}</b></span><span>Cơ sở <b>${ptNg(cs)}</b></span><span>Tốt <b>${ptNg(dg.tot.gia)}</b></span></div>
-    ${dg.ctck ? `<div class="ptnote" style="text-align:center">dải xám: giá mục tiêu ${dg.ctck.so} CTCK ${ptNg(dg.ctck.thap)}–${ptNg(dg.ctck.cao)} (${esc(dg.ctck.ghi)}) · cán cân lên/xuống = ${gia > dg.xau.gia ? ptF1((dg.tot.gia - gia) / (gia - dg.xau.gia)) + ' lần' : '—'}</div>` : ''}`;
+const PT_GL = [   // [chữ hiện trên trang, giải nghĩa ngắn]
+  ['P/E', 'Giá cổ phiếu chia cho lãi mỗi cổ phiếu: trả bao nhiêu đồng cho 1 đồng lãi mỗi năm. Thấp = rẻ, nhưng phải xem lãi đó có bền không.'],
+  ['P/B', 'Giá cổ phiếu chia cho giá trị sổ sách (tài sản trừ nợ) mỗi cổ phiếu. Dưới 1 = thị trường trả thấp hơn sổ sách.'],
+  ['ROE', 'Lãi trên vốn chủ sở hữu: mỗi 100 đồng vốn của cổ đông làm ra bao nhiêu đồng lãi mỗi năm.'],
+  ['CFO', 'Dòng tiền thuần từ hoạt động kinh doanh: tiền mặt thật sự thu về, khác với lãi trên sổ sách.'],
+  ['biên lãi gộp', 'Phần còn lại của doanh thu sau khi trừ giá vốn hàng bán, tính theo %.'],
+  ['biên gộp', 'Phần còn lại của doanh thu sau khi trừ giá vốn hàng bán, tính theo %.'],
+  ['cổ đông thiểu số', 'Cổ đông khác cùng sở hữu công ty con. Phần lãi của họ bị trừ ra trước khi tính lãi cho cổ đông công ty mẹ.'],
+  ['nợ xấu', 'Khoản vay trễ hạn trên 90 ngày (nhóm 3–5), khả năng thu hồi thấp.'],
+  ['nợ nhóm 2', 'Khoản vay trễ hạn 10–90 ngày — chưa là nợ xấu nhưng dễ chuyển thành nợ xấu.'],
+  ['bao phủ', 'Tiền dự phòng đã trích so với nợ xấu. Trên 100% = đã để riêng đủ tiền cho toàn bộ nợ xấu.'],
+  ['LDR', 'Tỷ lệ cho vay trên huy động. Ngân hàng Nhà nước đặt trần 85%.'],
+  ['NIM', 'Biên lãi ròng: chênh lệch giữa lãi thu từ cho vay và lãi trả cho người gửi, tính trên tài sản sinh lãi.'],
+  ['chi phí vốn', 'Mức lãi tối thiểu nhà đầu tư đòi hỏi khi nắm cổ phiếu, thường cao hơn lãi tiết kiệm.'],
+  ['tồn kho', 'Hàng hóa (hoặc đất, dự án) đã bỏ tiền ra nhưng chưa bán được.'],
+  ['HRC', 'Thép cuộn cán nóng — nguyên liệu làm ống thép, tôn, vỏ ô tô, kết cấu.'],
+  ['liên doanh', 'Công ty làm chung với đối tác; lãi được ghi theo tỷ lệ sở hữu ở dòng lãi liên doanh, không vào doanh thu.'],
+  ['sổ sách', 'Giá trị tài sản trừ nợ trên báo cáo tài chính, chia cho số cổ phiếu.'],
+  ['dự phòng', 'Khoản ngân hàng (hoặc doanh nghiệp) trích từ lợi nhuận để bù cho khoản có thể mất.'],
+];
+function ptGl(t) {             // escape trước, rồi gắn tooltip cho lần xuất hiện đầu tiên của mỗi thuật ngữ
+  let s = esc(t || ''); const da = new Set();
+  PT_GL.forEach(([w, g]) => {
+    if (da.has(g)) return;
+    const re = new RegExp('(^|[\\s(\'"“,;:—–-])(' + w.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&') + ')(?=[\\s).,;:\'"”—–-]|$)', 'i');
+    const m = s.match(re); if (!m) return;
+    const i = m.index + m[1].length;
+    if (s.lastIndexOf('<', i) > s.lastIndexOf('>', i)) return;           // đang ở trong thẻ
+    s = s.slice(0, i) + `<abbr class="ptg" tabindex="0" data-g="${escA(g)}">${m[2]}</abbr>` + s.slice(i + m[2].length);
+    da.add(g);
+  });
+  return s;
+}
+const PT_TONE = {tot: 'var(--good)', trung: 'var(--accent)', chu_y: 'var(--warn)', xau: 'var(--critical)'};
+const PT_HOI = {A: 'Số liệu có đáng tin không?', B: 'Công ty kiếm tiền thế nào?', C: 'Điều gì có thể đẩy giá lên, khi nào?',
+  D: 'Giá đang đắt hay rẻ?', E: 'Nếu mọi chuyện xấu đi?', F: 'Tóm lại'};
+const PT_NGAN = {A: 'Số liệu', B: 'Kinh doanh', C: 'Động lực', D: 'Định giá', E: 'Rủi ro', F: 'Kết luận'};
+const ptVnd = s => +String(s).replace(/\./g, '').replace(',', '.');
+const ptNgay = s => (s || '').split('-').reverse().join('/');
 
-  const dp = r.du_phong;
-  const dongDP = d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td>${esc(d.ten)}</td>${d.gt.map((v, i) => {
-      let x = v;
-      if (d.may_tinh && d.dv === 'x') { const eps = dp.dong.find(z => z.ten.startsWith(d.goc || 'EPS')); x = eps && eps.gt[i] ? gia / eps.gt[i] : null; }
-      return `<td>${x == null ? '—' : d.dv === 'pct' ? ptPc(x / 100) : d.dv === '%' ? ptF1(x) : d.dv === 'x' ? ptF1(x, d.goc ? 2 : 1) : ptF0(x)}</td>`; }).join('')}</tr>`;
-
-  const LOAI = {catalyst: ['▲ Catalyst', 'var(--good)'], rui_ro: ['▼ Rủi ro', 'var(--critical)'], hai_chieu: ['◆ Hai chiều', 'var(--warn)']};
-  const cats = r.catalyst || [];
-  const nc = k => cats.filter(c => c.loai === k).length;
-  const L = r.lop_nsi || {}, K5 = L.khau5 || {};
-  const DK = {dat: ['✓', 'var(--good)'], truot: ['✗', 'var(--critical)'], mot_phan: ['~', 'var(--warn)']};
-  const T2 = r.trang2 || {};
-
-  root.innerHTML = `
-  <p style="margin:0 0 8px"><a href="#" id="ptback">← Rổ 150 mã</a></p>
-  <div class="pthead"><div><span class="sym">${esc(r.ma)}</span> <span class="muted">${esc(r.ten)}</span>${ban}
-      <div class="muted" style="font-size:12px">PHÂN TÍCH CHUYÊN SÂU · cập nhật ${capNhat} · ${esc(r.ky_so_lieu)} · làm lại: ${esc(r.lam_lai)}${r._hs ? ` · giá trị đã chia theo số cổ phiếu mới (×${ptF1(r._hs, 3)}) — các bảng trang 2 vẫn theo số cổ phiếu lúc viết` : ''}</div></div>
-    <div style="text-align:right">Giá ${ptNg(gia)}${dg.khong_dinh_gia ? '' : ` · Giá trị cơ sở ${ptNg(cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b>`} ${ptPill(nh)}</div></div>
-
-  <div class="ptband"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 1/2 · Tổng quan</span></div>
-  <div class="ptgrid">
-    <div>
-      <div style="display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px" class="ptg1">
-        <div class="ptrec" style="background:${nh ? PT_NHAN[nh][1] : 'var(--surface-2)'}">
-          <div class="t">Khuyến nghị</div><div class="v">${nh ? PT_NHAN[nh][0] : '—'}</div>
-          <div style="font-size:13px">${dg.khong_dinh_gia ? esc(dg.khong_dinh_gia) : ptPc(tn) + ' so với giá trị cơ sở'}</div>
-          <div style="font-size:11.5px;opacity:.9;margin-top:6px">Tích cực khi tiềm năng từ +15%, tiêu cực khi dưới −5% · tính theo giá ${ngayG}</div></div>
-        <div><div class="pth">Định giá 12 tháng</div>${dg.khong_dinh_gia ? `<p style="font-size:13.5px">${esc(dg.khong_dinh_gia)}</p>` : `<div class="muted" style="font-size:12px">${esc(dg.phuong_phap)} · cách tính ở trang 2</div>${thanh}`}</div>
-      </div>
-      <div class="muted" style="font-size:12px;margin-top:16px;text-transform:uppercase;letter-spacing:.06em">${esc(r.ma)} · ${esc(r.ten)} · ${esc(r.nganh)}</div>
-      <h2 style="margin:4px 0 6px;font-size:21px;line-height:1.3">${esc(r.tieu_de)}</h2>
-      <p style="margin:0 0 10px;font-size:14px;line-height:1.6;color:var(--text-secondary)">${esc(r.tom_tat)}</p>
-      <div class="pth" style="margin-top:14px">${r.luan_diem_khung === 'ban_kh_v1' ? 'Luận điểm đầu tư — 6 câu hỏi trước khi mua' : 'Luận điểm đầu tư'}</div>
-      ${(r.luan_diem || []).map(x => `<div class="ptld"><div><div class="so">${esc(x.so)}</div><div class="nh">${esc(x.nhan)}</div></div>
-        <div>${x.hoi ? `<div class="hoi">${esc(x.muc)} · ${esc(x.hoi)}</div>` : ''}<h4>${esc(x.tieu_de)}</h4><p>${esc(x.noi_dung)} <span class="ptsrc">${esc(x.nguon)}</span></p></div></div>`).join('')}
-    </div>
-    <div>
-      <div class="card" style="padding:14px 16px"><div class="pth">Thông tin cổ phiếu</div>
-        <div class="ptkv"><span>Vốn hóa</span><b>${ptF0(vh)} tỷ</b></div>
-        <div class="ptkv"><span>Cổ phiếu lưu hành</span><b>${ptF1(cp)} triệu</b></div>
-        <div class="ptkv"><span>GTGD bình quân 20 phiên</span><b>${ptF1(m.gtgd20_ty, 0)} tỷ</b></div>
-        ${lnTTM ? `<div class="ptkv"><span>P/E 4 quý gần nhất</span><b>${ptF1(vh / lnTTM)} lần</b></div>` : ''}
-        ${T.von_csh_ty ? `<div class="ptkv"><span>P/B</span><b>${ptF1(vh / T.von_csh_ty, 2)} lần</b></div>` : ''}
-        ${T.co_tuc_d ? `<div class="ptkv"><span>Tỷ suất cổ tức</span><b>${ptF1(T.co_tuc_d / gia * 100)}% · ${ptF0(T.co_tuc_d)} đ/cp</b></div>` : ''}
-        ${T.tien_rong_ty ? `<div class="ptkv"><span>Tiền ròng</span><b>${ptF0(T.tien_rong_ty)} tỷ (${ptF0(T.tien_rong_ty / vh * 100)}% vốn hóa)</b></div>` : ''}
-        ${T.so_huu_nn ? `<div class="ptkv"><span>Sở hữu nước ngoài</span><b>${esc(T.so_huu_nn)}</b></div>` : ''}
-        ${m.cao52 ? `<div class="ptkv"><span>Cao / thấp 52 tuần</span><b>${ptNg(m.cao52)} / ${ptNg(m.thap52)}</b></div>` : ''}
-        ${T.ghi ? `<div class="ptnote">${esc(T.ghi)}</div>` : ''}</div>
-      <div class="card" style="padding:14px 12px;margin-top:12px;overflow:auto"><div class="pth">Tóm tắt dự phóng</div>
-        <table class="ptt ptnho"><thead><tr><th></th>${dp.cot.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${dp.dong.map(dongDP).join('')}</tbody></table>
-        <div class="ptnote">${esc(dp.ghi || '')}</div></div>
-    </div>
-  </div>
-
-  <div class="ptgrid2" style="margin-top:18px">
-    <div class="card"><div class="pth">Định giá so với doanh nghiệp cùng ngành</div><div class="muted" style="font-size:12px">${esc(r.so_nganh.tieu_chi)}</div>
-      ${(() => { const laPB = r.so_nganh.chi_so === 'P/B', ds = [{ma: r.ma, pe: laPB ? (T.von_csh_ty ? vh / T.von_csh_ty : null) : (lnTTM ? vh / lnTTM : null), toi: 1}, ...r.so_nganh.ma].filter(x => x.pe); const toi = ds.find(x => x.toi);
-        const mx = Math.max(...ds.map(x => x.pe)) * 1.15, tv = ds.slice(1).map(x => x.pe).sort((a, b) => a - b), med = tv.length ? (tv.length % 2 ? tv[(tv.length - 1) / 2] : (tv[tv.length / 2 - 1] + tv[tv.length / 2]) / 2) : null;
-        return ds.map(x => `<div style="display:grid;grid-template-columns:52px minmax(0,1fr) 46px;gap:8px;align-items:center;margin:7px 0;font-size:13px">
-          <b style="${x.toi ? 'color:var(--accent)' : ''}">${esc(x.ma)}</b><div class="ptbar"><i style="width:${x.pe / mx * 100}%;${x.toi ? '' : 'background:var(--text-muted)'}"></i></div><span style="text-align:right">${ptF1(x.pe, laPB ? 2 : 1)}</span></div>`).join('') +
-          (med ? `<div class="ptnote">Trung vị nhóm so sánh ${ptF1(med, laPB ? 2 : 1)} lần · ${toi ? esc(r.ma) + ' ' + ptPc((toi.pe / med) - 1, 0) + '.' : ''} ${esc(r.so_nganh.ghi)}</div>` : ''); })()}</div>
-    <div class="card"><div class="pth">${esc(r.ln_theo_phan.tieu_de)}</div>
-      ${ptCot(r.ln_theo_phan.cot, r.ln_theo_phan.nhom.map((t, k) => ({ten: t, gt: r.ln_theo_phan.gt[k]})), {chong: true})}
-      <div class="ptnote">${esc(r.ln_theo_phan.ghi || '')}</div></div>
-  </div>
-
-  <div class="card" style="margin-top:18px"><div class="pth">Lớp lập luận NSI — tin xấu đã vào giá chưa?</div>
-    <div class="ptgrid2">
-      <div>
-        <div class="ptkv" style="display:block"><b>Thị trường đang kỳ vọng gì:</b> ${esc(K5.ky_vong_ngam || '')}</div>
-        <div class="ptkv" style="display:block"><b>Ai đang bán:</b> ${esc(K5.nguoi_ban || '')}</div>
-        <div class="ptkv" style="display:block"><b>Tin xấu kế tiếp:</b> ${esc(K5.tin_xau_ke_tiep || '')}</div>
-        <div class="ptkv" style="display:block"><b>Phép thử:</b> ${esc(K5.phep_thu || '')}</div>
-        <div class="ptkv" style="display:block;border:0"><b>Kết luận:</b> ${esc(K5.ket_luan || '')}</div>
-      </div>
-      <div>
-        <div class="pth" style="margin-top:4px">Bốn điều kiện cho mã bị hạ định giá</div>
-        ${(L.bon_dk || []).map(x => `<div class="ptdk"><span class="k" style="color:${(DK[x.kq] || DK.mot_phan)[1]}">${(DK[x.kq] || DK.mot_phan)[0]}</span><div><b>${esc(x.dk)}</b><div class="muted">${esc(x.gt)}</div></div></div>`).join('')}
-        <div class="pth" style="margin-top:12px">Bẫy đỉnh chu kỳ</div><div style="font-size:13px;line-height:1.5">${esc(L.bay_dinh || '')}</div>
-        <div class="pth" style="margin-top:12px">Luận điểm sai khi</div><ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.6">${(L.sai_khi || []).map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-      </div>
-    </div></div>
-
-  <div class="card" style="margin-top:18px;padding:0;overflow:auto">
-    <div style="padding:14px 16px 0"><div class="pth">Catalyst & rủi ro</div><div class="muted" style="font-size:12px">${nc('catalyst')} catalyst · ${nc('rui_ro')} rủi ro · ${nc('hai_chieu')} sự kiện hai chiều — theo thời gian; tác động tính trên giá trị cơ sở</div></div>
-    <table class="ptt ptcat"><thead><tr><th style="text-align:left">Thời điểm</th><th style="text-align:left">Loại</th><th style="text-align:left">Sự kiện / biến số</th><th style="text-align:left">Tác động</th><th style="text-align:left">Theo dõi</th></tr></thead><tbody>
-    ${cats.map(c => { const [t, mau] = LOAI[c.loai] || LOAI.hai_chieu; return `<tr><td style="text-align:left;white-space:nowrap">${esc(c.thoi_diem)}</td>
-      <td style="text-align:left"><span class="ptloai" style="color:${mau}">${t}${c.muc ? ' ' + '●'.repeat(c.muc) : ''}</span></td>
-      <td style="text-align:left;min-width:320px"><b>${esc(c.tieu_de)}.</b> ${esc(c.noi_dung)}</td>
-      <td style="text-align:left;white-space:nowrap"><b>${esc(c.tac_dong)}</b><div class="muted" style="font-size:11.5px;white-space:normal">${esc(c.tac_dong_ghi || '')}</div></td>
-      <td style="text-align:left" class="muted">${esc(c.theo_doi || '')}</td></tr>`; }).join('')}</tbody></table></div>
-
-  <div class="ptband" style="margin-top:26px"><b>NGUYỄN SƠN INVEST · Báo cáo phân tích cổ phiếu</b><span>Trang 2/2 · Chi tiết</span></div>
-  ${ptTrang2(r, gia)}
-  <p class="ptnote" style="margin-top:16px">Số liệu ${esc(r.ky_so_lieu)} · giá ${ngayG}. Mô hình và định giá do Nguyễn Sơn Invest tự dựng; báo cáo CTCK chỉ để tham khảo. Người viết: ${esc(r.nguoi_viet || '')}.</p>`;
-  root.querySelector('#ptback').onclick = ev => { ev.preventDefault(); moPhanTich(null); };
+function ptCss2() {
+  if (document.getElementById('ptcss2')) return;
+  const st = document.createElement('style'); st.id = 'ptcss2';
+  st.textContent = `
+.ptk{margin-top:26px}
+.ptk h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ptk .meta{font-size:12px;color:var(--text-muted)}
+.ptk .td{font-size:20px;line-height:1.35;margin:6px 0 6px;font-weight:750;letter-spacing:-.01em}
+.ptk .hr{text-align:right}
+.ptk .mc{font-size:14.5px;line-height:1.6;color:var(--text-secondary);margin:0 0 14px}
+.ptxn{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:color-mix(in srgb,var(--good) 14%,transparent);border:1px solid color-mix(in srgb,var(--good) 45%,transparent);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:13.5px}
+.ptxn b.t{color:var(--good);letter-spacing:.04em}
+.ptgg{position:relative;height:118px;margin:4px 6px 0;touch-action:pan-y}
+.ptgg .tr{position:absolute;left:0;right:0;top:58px;height:6px;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--critical) 45%,transparent),color-mix(in srgb,var(--warn) 35%,transparent),color-mix(in srgb,var(--good) 45%,transparent))}
+.ptgg .b52{position:absolute;top:70px;height:4px;border-radius:3px;background:var(--text-muted);opacity:.45}
+.ptgg .bct{position:absolute;top:47px;height:4px;border-radius:3px;background:var(--s7);opacity:.6}
+.ptgg .mk{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap;cursor:default;outline:none}
+.ptgg .mk .d{width:12px;height:12px;border-radius:50%;margin:0 auto;border:2px solid var(--surface-1);box-shadow:0 0 0 1px var(--line)}
+.ptgg .mk .l{font-size:11.5px;line-height:1.25}
+.ptgg .mk.duoi{top:54px}.ptgg .mk.duoi .l{margin-top:3px}
+.ptgg .mk.tren{top:0}.ptgg .mk.tren .l{margin-bottom:3px}
+.ptgg .mk.gia .d{width:4px;height:30px;border-radius:2px;background:var(--text-primary);border:0;box-shadow:none}
+.ptgg .mk.tt .d{background:transparent;border:2px dashed var(--accent);box-shadow:none}
+.ptgg .tip{position:absolute;z-index:5;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--text-primary);color:var(--bg);font-size:12px;line-height:1.45;padding:8px 10px;border-radius:8px;width:max-content;max-width:260px;white-space:normal;text-align:left;display:none;pointer-events:none}
+.ptgg .mk:hover .tip,.ptgg .mk:focus .tip{display:block}
+.ptgg .mk.duoi .tip{bottom:auto;top:calc(100% + 6px)}
+.ptleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--text-muted);margin:2px 6px 0}
+.ptleg i{display:inline-block;width:14px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.pttr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(180px,.9fr);gap:14px 18px;align-items:end;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.pttr label{font-size:12px;color:var(--text-secondary);display:block}
+.pttr label b{color:var(--text-primary);font-variant-numeric:tabular-nums}
+.pttr input[type=range]{width:100%;accent-color:var(--accent);margin:6px 0 0}
+.pttr .kq{font-size:13px;line-height:1.5}
+.pttr .kq .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.pttr .rs{font-size:11.5px;color:var(--accent);cursor:pointer;background:none;border:0;padding:0;text-decoration:underline}
+.ptaf{position:sticky;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);padding:8px 0;margin:16px 0 4px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.ptaf button{all:unset;cursor:pointer;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;background:var(--surface-1);padding:6px 9px;min-width:0}
+.ptaf button:hover,.ptaf button.on{background:var(--surface-2)}
+.ptaf button:focus-visible{outline:2px solid var(--accent)}
+.ptaf .k{font-size:11px;font-weight:800;color:var(--c);letter-spacing:.05em}
+.ptaf .s{font-size:14px;font-weight:750;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.ptaf .n{font-size:11px;color:var(--text-muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptm{border:1px solid var(--line);border-radius:12px;background:var(--surface-1);margin:10px 0;overflow:hidden;scroll-margin-top:var(--ptoff,140px)}
+.ptm>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
+.ptm>summary::-webkit-details-marker{display:none}
+.ptm .lt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--c)}
+.ptm .q{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.ptm .h{font-size:15px;font-weight:700;line-height:1.35}
+.ptm .so{text-align:right;white-space:nowrap}
+.ptm .so b{font-size:18px;font-variant-numeric:tabular-nums;color:var(--c)}
+.ptm .so span{display:block;font-size:11px;color:var(--text-muted);max-width:180px;white-space:normal}
+.ptm .bd{padding:0 14px 14px 60px;font-size:14px;line-height:1.65;color:var(--text-secondary)}
+.ptm .bd p{margin:0}
+.ptm[open]>summary .chev{transform:rotate(180deg)}
+.ptm .so .chev{display:none}
+abbr.ptg{text-decoration:underline dotted;text-underline-offset:3px;cursor:help;position:relative;outline:none}
+abbr.ptg:hover::after,abbr.ptg:focus::after{content:attr(data-g);position:absolute;z-index:20;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:min(260px,70vw);background:var(--text-primary);color:var(--bg);font-size:12px;line-height:1.45;padding:8px 10px;border-radius:8px;font-weight:400;white-space:normal}
+.ptmo{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin:16px 0 4px;padding:12px;border-radius:12px;border:1px solid var(--accent);color:var(--accent);font-weight:700;font-size:14px}
+.ptmo:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.ptmo:focus-visible{outline:2px solid var(--accent)}
+.ptct h3{font-size:15px;margin:22px 0 8px;display:flex;gap:8px;align-items:baseline}
+.ptct h3 .n{font-size:12px;color:var(--text-muted);font-weight:600}
+.ptok{font-weight:800}.ptok.khop{color:var(--good)}.ptok.lech{color:var(--critical)}.ptok.chu_y{color:var(--warn)}
+.ptul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6;color:var(--text-secondary)}
+.ptbear td{vertical-align:top;text-align:left!important;white-space:normal!important;font-size:13.5px;line-height:1.5}
+.ptbear td:first-child{width:170px;font-weight:700;color:var(--text-primary)}
+@media (min-width:601px){.ptw{min-width:560px}}
+@media (max-width:600px){
+  .ptmb thead{display:none}.ptmb,.ptmb tbody,.ptmb tr{display:block;min-width:0!important}
+  .ptmb tr{padding:8px 10px;border-bottom:1px solid var(--line)}
+  .ptmb td{display:block;position:relative;border:0!important;padding:3px 0 3px 38%!important;text-align:left!important;white-space:normal!important;max-width:none!important;min-width:0!important;font-size:13px}
+  .ptmb td::before{content:attr(data-l);position:absolute;left:0;top:4px;width:35%;color:var(--text-muted);font-size:11.5px;font-weight:600}
+  .ptmb td div{text-align:left!important}
+  .ptmb td:first-child{font-weight:700}
+  .ptct .ptgrid2{grid-template-columns:minmax(0,1fr)!important}
+}
+.ptpool{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--text-muted)}
+.ptpool input{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-1);color:var(--text-primary);width:170px}
+@media (max-width:900px){.pttr{grid-template-columns:minmax(0,1fr)}.ptaf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ptgg .mk.lo2{top:84px}.ptgg.co2{height:146px}
+.ptsum{display:none}
+@media (max-width:600px){
+  .ptk .td{font-size:17.5px}.ptk .hr{text-align:left}
+  .ptm .so .chev{display:inline-block;transition:transform .15s;color:var(--text-muted)}
+  .ptm>summary{grid-template-columns:30px minmax(0,1fr) auto;gap:10px;padding:11px 12px}
+  .ptm .so span{display:none}.ptm .so b{font-size:15px}
+  .ptm .bd{padding:0 12px 12px 12px;font-size:14px}
+  .ptaf{display:flex;overflow-x:auto;scrollbar-width:none;gap:6px;padding:6px 0}.ptaf::-webkit-scrollbar{display:none}.ptaf button{flex:0 0 auto;min-width:84px;max-width:120px;padding:5px 8px}.ptaf .n{display:none}.ptaf .s{font-size:13px}
+  .ptgg .mk.duoi .l{display:none}.ptgg{height:96px}.ptgg.co2{height:96px}.ptgg .mk.lo2{top:54px}
+  .ptsum{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-size:12.5px;margin:0 4px 4px}.ptsum b{display:block;font-size:14px}
+  .ptgg .mk .l{font-size:10.5px}.ptgg .mk.ctx{display:none}
+  .ptbear td:first-child{width:110px}
+}`;
+  document.head.appendChild(st);
 }
 
-function ptTrang2(r, gia) {
-  const T2 = r.trang2 || {}, dp = T2.du_phong_mang, dg = T2.dinh_gia_phan;
-  const tang = (g, i) => i > 0 && g[i - 1] ? `<div class="${g[i] >= g[i - 1] ? 'pos' : 'neg'}" style="font-size:11px">${ptPc(g[i] / g[i - 1] - 1, 0)}</div>` : '';
-  const fmtV = v => v == null ? '—' : (Math.abs(v) < 100 && v % 1 !== 0 ? ptF1(v, Math.abs(v) < 10 && Math.abs(v * 10 - Math.round(v * 10)) > 1e-9 ? 2 : 1) : ptF0(v));
-  const cn = T2.cau_noi;
-  const cum = cn ? cn.buoc.reduce((a, [_, v]) => { a.push(a[a.length - 1] + v); return a; }, [cn.dau[1]]) : [1];
-  const maxCN = Math.max(...cum, cn ? cn.cuoi[1] : 1) * 1.02;
-  let acc = cn ? cn.dau[1] : 0;
-  const lo = cn ? Math.min(...cum, cn.cuoi[1]) * 0.94 : 0;
-  const pxw = v => ((v - lo) / (maxCN - lo) * 100);
-  const dn = T2.do_nhay || [], mxdn = Math.max(...dn.map(x => x.gt), 1);
-  const tq = T2.theo_doi_quy || [];
-  const ph = T2.pe_lich_su;
+/* Rổ 150 trong trang Chi tiết mã: ô tìm trong rổ (gợi ý có nhãn), đếm số mã đã có phân tích. */
+function ptPool(el, chon) {
+  if (!el) return;
+  ptLay('phan_tich/index.json').then(idx => {
+    _ptIdx = idx; _ptRo = new Set(idx.ds.map(x => x.ma));
+    const co = idx.ds.filter(x => x.kh);
+    el.innerHTML = `<span class="ptpool">
+      <input id="ptPoolIn" list="ptPoolList" placeholder="Tìm trong rổ phân tích…" maxlength="8">
+      <datalist id="ptPoolList">${idx.ds.map(x => `<option value="${escA(x.ma)}">${esc(x.nganh || '')}${x.kh ? '' : ' · đang cập nhật'}</option>`).join('')}</datalist>
+      <span>${co.length}/${idx.ds.length} mã đã có phân tích chuyên sâu</span></span>`;
+    const inp = el.querySelector('#ptPoolIn');
+    const di = () => { const v = (inp.value || '').trim().toUpperCase(); if (_ptRo.has(v)) { inp.value = ''; _ptCuon = true; chon(v); } };
+    inp.onchange = di; inp.onkeydown = e => { if (e.key === 'Enter') di(); };
+  }).catch(() => { el.innerHTML = ''; });
+}
+
+/* Khối phân tích dưới bảng số liệu quý. root = <div id="ctPhanTich">. */
+async function ptKhoi(sym, root) {
+  if (!root) return;
+  root.setAttribute('data-pt', '1');
+  ptCss(); ptCss2();
+  root._sym = sym; root.innerHTML = '';
+  let idx;
+  try { idx = await ptLay('phan_tich/index.json'); } catch (e) { return; }
+  if (root._sym !== sym) return;                         // người xem đã đổi mã trong lúc tải
+  _ptIdx = idx; _ptRo = new Set(idx.ds.map(x => x.ma));
+  const m = idx.ds.find(x => x.ma === sym);
+  if (!m) return;                                        // ngoài rổ 150: không hiện gì
+  const dau = `<h2>Phân tích chuyên sâu <span class="meta" style="font-weight:400">· rổ ${idx.so_ma} mã thanh khoản lớn nhất</span></h2>`;
+  if (!m.kh) {
+    root.innerHTML = `<div class="ptk">${dau}<div class="card"><b>${esc(sym)} đang được cập nhật phân tích theo khung mới.</b>
+      <div class="muted" style="font-size:13px;margin-top:4px">Mỗi mã được đối chiếu lại số liệu với báo cáo tài chính, công ty chứng khoán và tin tức trước khi đăng. Bảng số liệu quý phía trên vẫn cập nhật hằng ngày.</div></div></div>`;
+    return;
+  }
+  let r;
+  try { r = await ptLay(`phan_tich/${encodeURIComponent(sym)}.json`); } catch (e) { return; }
+  if (root._sym !== sym || !r.kh) return;
+  root.innerHTML = `<div class="ptk">${dau}${ptVeKhoi(r, m, idx)}</div>`;
+  ptGanKhoi(root, r, m);
+  if (_ptCuon) { _ptCuon = false; setTimeout(() => root.scrollIntoView({behavior: 'smooth', block: 'start'}), 60); }
+}
+
+function ptGiaNay(r, m) {
+  const hs = m.he_so_cp && m.he_so_cp !== 1 ? m.he_so_cp : 1;   // chia tách sau ngày viết
+  const dg = r.dinh_gia, f = v => Math.round(v * hs / 100) * 100;
+  return {hs, gia: m.gia || r.gia_tham_chieu, xau: f(dg.xau.gia), cs: f(dg.co_so.gia), tot: f(dg.tot.gia),
+          ngay: m.gia ? (_ptIdx && _ptIdx.ngay) : r.ngay_gia};
+}
+
+function ptVeKhoi(r, m, idx) {
+  const K = r.kh, G = ptGiaNay(r, m), gia = G.gia, tn = G.cs / gia - 1;
+  const nh = ptNhan(tn, r.dinh_gia.khong_dinh_gia);
+  const xn = K.trang_thai === 'da_xac_nhan' ? `<div class="ptxn"><b class="t">✓ ĐÃ XÁC NHẬN</b>
+      <span>Giá mua tham khảo <b>${esc(K.gia_mua)}</b></span><span>Cắt lỗ: ${esc(K.cat_lo)}</span>
+      <span class="muted" style="font-size:12px">Đã qua đối chiếu số liệu và kiểm tra kịch bản xấu. Đây là tham khảo, không phải lệnh.</span></div>` : '';
+  const af = 'ABCDEF'.split('').map(k => { const x = K.muc[k];
+    return `<button data-m="${k}" style="--c:${PT_TONE[x.tone]}" title="${escA(PT_HOI[k] + ' — ' + x.tieu_de)}"><span class="k">${k} · ${PT_NGAN[k]}</span><span class="s">${esc(x.so)}</span><span class="n">${esc(x.nhan)}</span></button>`; }).join('');
+  const muc = 'ABCDEF'.split('').map(k => { const x = K.muc[k];
+    return `<details class="ptm" id="ptm-${k}" style="--c:${PT_TONE[x.tone]}" open>
+      <summary><span class="lt">${k}</span><span><span class="q">${esc(PT_HOI[k])}</span><div class="h">${esc(x.tieu_de)}</div></span>
+        <span class="so"><b>${esc(x.so)}</b><span>${esc(x.nhan)}</span><span class="chev">▾</span></span></summary>
+      <div class="bd"><p>${ptGl(x.noi_dung)}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');
   return `
-  <div class="ptgrid2">
-    <div class="card" style="overflow:auto"><div class="pth">Dự phóng theo mảng</div>
-      <table class="ptt"><thead><tr><th></th>${dp.cot.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>
-      ${dp.nhom.map(n => `<tr><td colspan="${dp.cot.length + 1}" style="text-align:left;font-weight:700;background:var(--surface-2);font-size:12px;text-transform:uppercase;letter-spacing:.05em">${esc(n.ten)}</td></tr>` +
-        n.dong.map(d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td>${esc(d.ten)}</td>${d.gt.map((v, i) => `<td>${fmtV(v)}${d.tang ? tang(d.gt, i) : ''}</td>`).join('')}</tr>`).join('')).join('')}
-      </tbody></table><div class="ptnote">${esc(dp.ghi || '')}</div></div>
-    <div class="card"><div class="pth">Định giá theo kịch bản</div>
-      ${(() => { const g = dg.dong.find(d => d.dam).gt, mx = Math.max(...g, gia) * 1.08;
-        return dg.cot.map((c, i) => `<div style="display:grid;grid-template-columns:58px minmax(0,1fr) 92px;gap:8px;align-items:center;margin:8px 0;font-size:13px">
-          <b>${esc(c)}</b><div style="position:relative;height:20px;background:var(--surface-2);border-radius:5px">
-            <div style="position:absolute;left:0;top:0;bottom:0;width:${g[i] / mx * 100}%;background:${['var(--critical)', 'var(--accent)', 'var(--good)'][i]};border-radius:5px;opacity:.85"></div>
-            <div style="position:absolute;left:${gia / mx * 100}%;top:-3px;bottom:-3px;width:2px;background:var(--text-primary)" title="Giá hiện tại"></div></div>
-          <span style="text-align:right"><b>${ptNg(g[i])}</b> <span class="${g[i] >= gia ? 'pos' : 'neg'}" style="font-size:12px">${ptPc(g[i] / gia - 1, 0)}</span></span></div>`).join('') +
-          `<div class="ptnote">vạch đen = giá hiện tại ${ptNg(gia)}</div>`; })()}
-      <table class="ptt" style="margin-top:10px"><thead><tr><th>Cách tính</th>${dg.cot.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>
-        ${dg.dong.map(d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td>${esc(d.ten)}</td>${d.gt.map(v => `<td>${fmtV(v)}</td>`).join('')}</tr>`).join('')}
-        <tr><td>So với giá hiện tại</td>${dg.dong.find(d => d.dam).gt.map(v => `<td class="${v >= gia ? 'pos' : 'neg'}">${ptPc(v / gia - 1)}</td>`).join('')}</tr></tbody></table>
-      <div class="ptnote">${esc(dg.ghi || '')}</div></div>
+  <div class="meta">Cập nhật ${ptNgay(K.cap_nhat)} · số liệu ${esc(K.ky_so_lieu)} · giá ${ptNgay(G.ngay)}${G.hs !== 1 ? ' · giá trị đã chia theo số cổ phiếu mới' : ''}</div>
+  <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-top:6px">
+    <div class="td" style="flex:1 1 420px">${esc(K.tieu_de)}</div>
+    <div class="hr">${ptPill(nh, true)}<div class="meta" style="margin-top:4px">Giá ${ptNg(gia)} · Giá trị hợp lý ${ptNg(G.cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b></div></div>
   </div>
-
-  <div class="card" style="margin-top:16px;overflow:auto"><div class="pth">Giả định chính <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">xấu · cơ sở · tốt — làm lại mỗi quý khi có BCTC</span></div>
-    <table class="ptt"><thead><tr><th>Biến số</th><th>Xấu</th><th>Cơ sở</th><th>Tốt</th><th style="text-align:left">Căn cứ</th></tr></thead><tbody>
-    ${(T2.gia_dinh || []).map(g => `<tr><td>${esc(g.bien)}</td><td>${esc(g.xau)}</td><td style="background:var(--surface-2);font-weight:700">${esc(g.co_so)}</td><td>${esc(g.tot)}</td><td style="text-align:left;font-size:12.5px;color:var(--text-secondary)">${esc(g.can_cu)}</td></tr>`).join('')}</tbody></table></div>
-
-  <div class="ptgrid2" style="margin-top:16px">
-    ${cn ? `<div class="card"><div class="pth">LN cổ đông ${esc(cn.dau[0])} → ${esc(cn.cuoi[0])} <span class="muted" style="text-transform:none;font-weight:400">kịch bản cơ sở, tỷ đồng</span></div>
-      <div style="font-size:13px">
-      <div style="display:grid;grid-template-columns:190px minmax(0,1fr) 64px;gap:8px;align-items:center;margin:6px 0"><b>${esc(cn.dau[0])}</b><div style="height:14px;background:var(--text-muted);width:${pxw(cn.dau[1])}%;border-radius:3px"></div><b style="text-align:right">${ptF0(cn.dau[1])}</b></div>
-      ${cn.buoc.map(([t, v]) => { const a0 = acc; acc += v; const l1 = pxw(Math.min(a0, acc)), w1 = Math.abs(pxw(acc) - pxw(a0));
-        return `<div style="display:grid;grid-template-columns:190px minmax(0,1fr) 64px;gap:8px;align-items:center;margin:6px 0"><span>${esc(t)}</span>
-          <div style="position:relative;height:14px"><div style="position:absolute;left:${l1}%;width:${Math.max(w1, .6)}%;top:0;bottom:0;background:${v >= 0 ? 'var(--good)' : 'var(--critical)'};border-radius:3px"></div></div>
-          <span class="${v >= 0 ? 'pos' : 'neg'}" style="text-align:right">${v >= 0 ? '+' : '−'}${ptF0(Math.abs(v))}</span></div>`; }).join('')}
-      <div style="display:grid;grid-template-columns:190px minmax(0,1fr) 64px;gap:8px;align-items:center;margin:6px 0"><b>${esc(cn.cuoi[0])}</b><div style="height:14px;background:var(--accent);width:${pxw(cn.cuoi[1])}%;border-radius:3px"></div><b style="text-align:right">${ptF0(cn.cuoi[1])}</b></div>
-      </div><div class="ptnote">Thanh bắt đầu từ ${ptF0(lo)} tỷ để thấy rõ phần thay đổi.</div></div>` : ''}
-    <div class="card"><div class="pth">Độ nhạy giá trị cơ sở <span class="muted" style="text-transform:none;font-weight:400">nghìn đ/cp</span></div>
-      ${dn.map(x => `<div style="display:grid;grid-template-columns:200px minmax(0,1fr) 56px;gap:8px;align-items:center;margin:9px 0;font-size:13px"><span>${esc(x.bien)}</span>
-        <div style="position:relative;height:14px"><div style="position:absolute;right:50%;width:${x.gt / mxdn * 50}%;top:0;bottom:0;background:var(--critical);opacity:.75;border-radius:3px 0 0 3px"></div>
-        <div style="position:absolute;left:50%;width:${x.gt / mxdn * 50}%;top:0;bottom:0;background:var(--good);opacity:.75;border-radius:0 3px 3px 0"></div></div><b style="text-align:right">±${ptNg(x.gt)}</b></div>`).join('')}</div>
+  <p class="mc">${ptGl(K.mot_cau)}</p>
+  ${xn}
+  <div class="card" style="padding:14px 16px 12px">
+    <div class="pth" style="margin-bottom:2px">Giá hôm nay so với ba kịch bản <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">· rê chuột hoặc chạm vào từng mốc để xem giả định</span></div>
+    <div class="ptgg" id="ptgg"></div>
+    <div class="ptsum">${[['Xấu', G.xau, 'var(--critical)'], ['Cơ sở', G.cs, 'var(--accent)'], ['Tốt', G.tot, 'var(--good)']].map(([t, v, c]) => `<span><span style="color:${c};font-weight:700">${t}</span><b>${ptNg(v)}</b><span class="${v >= gia ? 'pos' : 'neg'}">${ptPc(v / gia - 1, 0)}</span></span>`).join('')}</div>
+    <div class="ptleg"><span><i style="background:var(--text-muted);opacity:.5"></i>vùng giá 52 tuần</span>${K.ct.ctck && K.ct.ctck.ds && K.ct.ctck.ds.length > 1 ? '<span><i style="background:var(--s7);opacity:.6"></i>giá mục tiêu các CTCK</span>' : ''}<span><i style="border:2px dashed var(--accent);height:0;width:10px"></i>giá trị theo thanh trượt</span></div>
+    ${ptTruotHtml(K.truot)}
   </div>
+  <div class="ptaf" id="ptaf">${af}</div>
+  ${muc}
+  <button class="ptmo" id="ptmo" aria-expanded="false">Xem phân tích chi tiết <span>▾</span></button>
+  <div class="ptct" id="ptct" hidden></div>
+  <p class="ptnote" style="margin-top:14px">Phân tích của Nguyễn Sơn Invest dựa trên báo cáo tài chính, công bố của doanh nghiệp, tin tức và báo cáo công ty chứng khoán (chỉ để tham khảo). Nhãn tính lại mỗi ngày theo giá: TÍCH CỰC khi giá trị hợp lý cao hơn giá từ 15%, TIÊU CỰC khi thấp hơn giá trên 5%. Đây không phải lời mời mua bán.</p>`;
+}
 
-  <div class="card" style="margin-top:16px;overflow:auto"><div class="pth">Theo dõi theo quý <span class="muted" style="text-transform:none;font-weight:400">LN cổ đông, tỷ đồng · xấu – cơ sở – tốt · ◆ thực tế</span></div>
-    <table class="ptt"><thead><tr><th>Kỳ</th><th>Cùng kỳ</th><th>Xấu</th><th>Cơ sở</th><th>Tốt</th><th>Thực tế</th><th>So với cơ sở</th></tr></thead><tbody>
-    ${tq.map(q => `<tr><td>${esc(q.ky)}</td><td>${ptF0(q.cung_ky)}</td><td>${q.xau == null ? '—' : ptF0(q.xau)}</td><td style="font-weight:700">${q.co_so == null ? '—' : ptF0(q.co_so)}</td><td>${q.tot == null ? '—' : ptF0(q.tot)}</td>
-      <td>${q.thuc_te == null ? '<span class="muted">chờ BCTC</span>' : '◆ ' + ptF0(q.thuc_te)}</td><td>${q.thuc_te != null && q.co_so ? ptPc(q.thuc_te / q.co_so - 1) : (q.ghi ? `<span class="muted">${esc(q.ghi)}</span>` : '')}</td></tr>`).join('')}</tbody></table></div>
+function ptTruotHtml(t) {
+  if (!t) return '';
+  // min căn theo giá trị cơ sở để bước trượt đi qua đúng giả định cơ sở (không bị làm tròn lệch)
+  const o = (id, ten, a, buoc, f) => { const mn = +(a[2] - Math.floor((a[2] - a[0]) / buoc + 1e-9) * buoc).toFixed(4);
+    return `<label>${ten}: <b id="${id}v">${f(a[2])}</b><input type="range" id="${id}" min="${mn}" max="${a[1]}" step="${buoc}" value="${a[2]}"></label>`; };
+  let a = '', b = '';
+  if (t.loai === 'pe') {
+    a = o('ptT1', 'Lãi cổ đông năm 2027', t.ln, t.buoc_ln || 100, v => ptF0(v) + ' tỷ');
+    b = o('ptT2', 'P/E thị trường trả', t.he, t.buoc_he || 0.5, v => ptF1(v, 1) + ' lần');
+  } else if (t.loai === 'pb') {
+    a = o('ptT1', 'Lãi cổ đông năm 2027', t.ln, t.buoc_ln || 25, v => ptF0(v) + ' tỷ');
+    b = o('ptT2', 'P/B thị trường trả', t.he, t.buoc_he || 0.05, v => ptF1(v, 2) + ' lần');
+  } else {
+    a = o('ptT1', 'ROE năm 2027', t.roe, t.buoc_roe || 0.1, v => ptF1(v, 1) + '%');
+    b = o('ptT2', 'Chi phí vốn', t.coe, t.buoc_coe || 0.1, v => ptF1(v, 1) + '%');
+  }
+  return `<div class="pttr">${a}${b}<div class="kq">Giá trị theo giả định của bạn<div><span class="v" id="ptTv">—</span> <span id="ptTp"></span></div>
+    <div id="ptTn"></div><button class="rs" id="ptTr" type="button">về giả định cơ sở</button></div></div>`;
+}
 
-  <div class="pth" style="margin-top:18px">Động lực vận hành</div>
-  <div class="ptgrid2">
-    ${(T2.van_hanh || []).map(v => `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(v.tieu_de)}</div>
-      ${v.loai === 'duong' ? ptDuong(v.nhan, v.chuoi[0].gt, {thap: 1}) : ptCot(v.nhan, v.chuoi)}<div class="ptnote">${esc(v.nguon || '')}</div></div>`).join('')}
-    ${ph && ph.diem && ph.diem.length ? `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(ph.ten || 'P/E 4 quý')} của ${esc(r.ma)} (cuối mỗi tháng)</div>
+function ptTinh(t, v1, v2) {         // giá trị mỗi cổ phiếu (chưa nhân hệ số chia tách)
+  if (t.loai === 'pe') return v1 / t.cp * 1000 * v2;
+  if (t.loai === 'pb') return (t.bv + (v1 - t.ln[2]) / t.cp * 1000) * v2;
+  if (v2 - t.g <= 0.3) return null;
+  return t.bv * Math.max(0, (v1 - t.g) / (v2 - t.g));
+}
+
+function ptGanKhoi(root, r, m) {
+  const K = r.kh, G = ptGiaNay(r, m), gia = G.gia;
+  // ---- biểu đồ giá vs kịch bản ----
+  const kb = K.ct.kich_ban, cot = kb.cot;
+  const giaTri = [G.xau, G.cs, G.tot];
+  // giá mục tiêu CTCK quá cũ/xa (> 1,5 lần kịch bản tốt) không đưa vào thang, tránh ép ba kịch bản vào một góc
+  const ctck = ((K.ct.ctck || {}).ds || []).map(x => ptVnd(x.gia) * G.hs).filter(v => v > 0 && v <= G.tot * 1.5);
+  const catLo = K.cat_lo ? ptVnd((K.cat_lo.match(/[\d.]{5,}/) || [])[0] || 0) : 0;
+  const pts = [...giaTri, gia, ...(m.cao52 ? [m.cao52, m.thap52] : []), ...(ctck.length > 1 ? ctck : []), ...(catLo ? [catLo] : [])];
+  const lo = Math.min(...pts) * 0.93, hi = Math.max(...pts) * 1.05;
+  const px = v => Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100));
+  const giaDinh = i => kb.dong.filter(d => !d.dam).map(d => `${esc(d.ten)}: <b>${esc(d.gt[i])}</b>`).join('<br>');
+  const MAU = ['var(--critical)', 'var(--accent)', 'var(--good)'];
+  let h = '';
+  if (m.cao52) h += `<div class="b52" style="left:${px(m.thap52)}%;width:${px(m.cao52) - px(m.thap52)}%" title="Vùng giá 52 tuần ${ptNg(m.thap52)}–${ptNg(m.cao52)}"></div>`;
+  if (ctck.length > 1) h += `<div class="bct" style="left:${px(Math.min(...ctck))}%;width:${px(Math.max(...ctck)) - px(Math.min(...ctck))}%" title="Giá mục tiêu các CTCK ${ptNg(Math.min(...ctck))}–${ptNg(Math.max(...ctck))}"></div>`;
+  h += '<div class="tr"></div>';
+  giaTri.forEach((v, i) => {
+    h += `<div class="mk duoi" tabindex="0" style="left:${px(v)}%"><div class="d" style="background:${MAU[i]}"></div>
+      <div class="l"><b>${esc(cot[i])}</b> ${ptNg(v)}<br><span class="${v >= gia ? 'pos' : 'neg'}">${ptPc(v / gia - 1, 0)}</span></div>
+      <div class="tip"><b>Kịch bản ${esc(cot[i].toLowerCase())}: ${ptNg(v)} nghìn</b><br>${giaDinh(i)}</div></div>`;
+  });
+  h += `<div class="mk tren gia" tabindex="0" style="left:${px(gia)}%"><div class="l"><b>Giá ${ptNg(gia)}</b></div><div class="d"></div>
+     <div class="tip">Giá đóng cửa ${ptNgay(G.ngay)}.${m.cao52 ? `<br>52 tuần: ${ptNg(m.thap52)} – ${ptNg(m.cao52)}` : ''}</div></div>`;
+  if (catLo) h += `<div class="mk tren ctx" tabindex="0" style="left:${px(catLo)}%"><div class="l" style="color:var(--critical)">Cắt lỗ ${ptNg(catLo)}</div><div class="d" style="width:2px;height:16px;border-radius:0;background:var(--critical);border:0;box-shadow:none"></div><div class="tip">${esc(K.cat_lo)}</div></div>`;
+  h += `<div class="mk tt" id="ptTmk" style="left:0;top:52px;display:none"><div class="d"></div></div>`;
+  const gg = root.querySelector('#ptgg'); gg.innerHTML = h;
+  // nhãn kịch bản sát nhau thì đẩy nhãn sau xuống hàng dưới (không chồng chữ)
+  const w = gg.getBoundingClientRect().width || 600, can = 96 / w * 100;
+  let truoc = -1e9, lech = false;
+  [...gg.querySelectorAll('.mk.duoi')].map(e => [parseFloat(e.style.left), e]).sort((a, b) => a[0] - b[0]).forEach(([l, e]) => {
+    if (l - truoc < can && !lech) { e.classList.add('lo2'); lech = true; gg.classList.add('co2'); } else { lech = false; truoc = l; }
+  });
+
+  // ---- thanh trượt ----
+  const t = K.truot;
+  if (t) {
+    const i1 = root.querySelector('#ptT1'), i2 = root.querySelector('#ptT2');
+    const f1 = t.loai === 'gordon' ? v => ptF1(v, 1) + '%' : v => ptF0(v) + ' tỷ';
+    const f2 = t.loai === 'pe' ? v => ptF1(v, 1) + ' lần' : t.loai === 'pb' ? v => ptF1(v, 2) + ' lần' : v => ptF1(v, 1) + '%';
+    const coSo = t.loai === 'gordon' ? [t.roe[2], t.coe[2]] : [t.ln[2], t.he[2]];
+    const ve = () => {
+      const a = +i1.value, b = +i2.value;
+      root.querySelector('#ptT1v').textContent = f1(a); root.querySelector('#ptT2v').textContent = f2(b);
+      const v0 = ptTinh(t, a, b), v = v0 == null ? null : v0 * G.hs;
+      const mk = root.querySelector('#ptTmk');
+      if (v == null) { root.querySelector('#ptTv').textContent = '—'; root.querySelector('#ptTp').innerHTML = ''; root.querySelector('#ptTn').innerHTML = '<span class="muted">Chi phí vốn phải cao hơn tăng trưởng dài hạn.</span>'; mk.style.display = 'none'; return; }
+      const p = v / gia - 1;
+      root.querySelector('#ptTv').textContent = ptNg(v) + ' nghìn';
+      root.querySelector('#ptTp').innerHTML = `<b class="${p >= 0 ? 'pos' : 'neg'}">${ptPc(p)}</b> so với giá`;
+      root.querySelector('#ptTn').innerHTML = ptPill(ptNhan(p, false)) + ` <span class="muted" style="font-size:11.5px">gần kịch bản ${esc(cot[[0, 1, 2].sort((x, y) => Math.abs(giaTri[x] - v) - Math.abs(giaTri[y] - v))[0]].toLowerCase())}</span>`;
+      const doi = Math.abs(a - coSo[0]) > 1e-9 || Math.abs(b - coSo[1]) > 1e-9;
+      mk.style.display = doi ? '' : 'none'; mk.style.left = px(v) + '%'; mk.title = 'Giá trị theo thanh trượt ' + ptNg(v);
+    };
+    i1.oninput = ve; i2.oninput = ve;
+    root.querySelector('#ptTr').onclick = () => { i1.value = coSo[0]; i2.value = coSo[1]; ve(); };
+    ve();
+  }
+
+  // ---- thanh A–F dính ----
+  const af = root.querySelector('#ptaf');
+  const dat = () => {
+    let off = 0;
+    const hd = document.querySelector('header.top'); if (hd) off += hd.getBoundingClientRect().height;
+    const lb = document.querySelector('.lookbar'); if (lb && getComputedStyle(lb).position === 'sticky' && lb.offsetParent) off += lb.getBoundingClientRect().height;
+    af.style.top = off + 'px'; root.style.setProperty('--ptoff', (off + af.getBoundingClientRect().height + 10) + 'px');
+  };
+  dat(); window.addEventListener('resize', dat, {passive: true});
+  const hep = () => window.matchMedia('(max-width:600px)').matches;
+  if (hep()) root.querySelectorAll('.ptm').forEach((d, i) => { if (i > 0) d.removeAttribute('open'); });   // điện thoại: accordion, mở A
+  af.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const d = root.querySelector('#ptm-' + b.dataset.m);
+    if (hep()) root.querySelectorAll('.ptm').forEach(x => { if (x !== d) x.removeAttribute('open'); });
+    d.setAttribute('open', ''); d.scrollIntoView({behavior: 'smooth', block: 'start'});
+  });
+  root.querySelectorAll('.ptm').forEach(d => d.addEventListener('toggle', () => {
+    if (d.open && hep()) root.querySelectorAll('.ptm').forEach(x => { if (x !== d) x.removeAttribute('open'); });
+  }));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) af.querySelectorAll('button').forEach(b => b.classList.toggle('on', 'ptm-' + b.dataset.m === e.target.id)); }), {rootMargin: '-30% 0px -60% 0px'});
+    root.querySelectorAll('.ptm').forEach(d => io.observe(d));
+  }
+
+  // ---- lớp 2 ----
+  const nut = root.querySelector('#ptmo'), ct = root.querySelector('#ptct');
+  nut.onclick = () => {
+    const mo = ct.hidden;
+    if (mo && !ct.innerHTML) ct.innerHTML = ptChiTiet2(r, m, G);
+    ct.hidden = !mo; nut.setAttribute('aria-expanded', String(mo));
+    nut.innerHTML = mo ? 'Thu gọn phân tích chi tiết <span>▴</span>' : 'Xem phân tích chi tiết <span>▾</span>';
+    if (!mo) nut.scrollIntoView({behavior: 'smooth', block: 'center'});
+  };
+}
+
+function ptChiTiet2(r, m, G) {
+  const K = r.kh, C = K.ct, gia = G.gia, T = r.thong_tin || {}, T2 = r.trang2 || {};
+  const OK = {khop: ['✓', 'khớp'], lech: ['✗', 'lệch'], chu_y: ['!', 'cần lưu ý']};
+  let n = 0; const tieu = (t, phu) => `<h3>${++n}. ${esc(t)}${phu ? ` <span class="n">${esc(phu)}</span>` : ''}</h3>`;
+  // the=true: trên điện thoại mỗi dòng thành một thẻ (nhãn cột hiện trước mỗi ô), không phải kéo ngang
+  const bang = (dau, hang, cls = '', the = false) => {
+    let h = hang; if (the) { let k = 0; h = hang.replace(/<td(?=[\s>])/g, () => `<td data-l="${escA(String(dau[k++ % dau.length]).replace(/<[^>]+>/g, ''))}"`); }
+    return `<div class="card" style="padding:0;overflow:auto"><table class="ptt ptw ${cls}${the ? ' ptmb' : ''}"><thead><tr>${dau.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${h}</tbody></table></div>`; };
+  let s = '';
+  // 1. đối chiếu
+  const dc = C.doi_chieu;
+  s += tieu('Đối chiếu số liệu', `${dc.dong.filter(d => d.khop === 'khop').length}/${dc.dong.length} chỉ tiêu khớp`) +
+    bang(['Chỉ tiêu', 'Kho dữ liệu NSI', 'Nguồn ngoài', 'Kết quả'], dc.dong.map(d => `<tr><td style="text-align:left">${esc(d.chi_tieu)}</td><td>${esc(d.nsi)}</td><td>${esc(d.ngoai)}${d.nguon ? `<div class="muted" style="font-size:11px">${esc(d.nguon)}</div>` : ''}</td>
+      <td style="white-space:normal;max-width:260px"><span class="ptok ${d.khop}">${OK[d.khop][0]} ${OK[d.khop][1]}</span>${d.ghi ? `<div class="muted" style="font-size:11.5px;text-align:left">${esc(d.ghi)}</div>` : ''}</td></tr>`).join(''), '', true) +
+    `<div class="ptnote">${esc(dc.ghi)}</div>`;
+  // 2. kinh doanh
+  s += tieu('Kinh doanh và tài chính') + `<div class="ptgrid2" style="grid-template-columns:repeat(${Math.min(3, C.kinh_doanh.length)},minmax(0,1fr))">${C.kinh_doanh.map(k => `<div class="card"><div style="font-weight:700;font-size:13.5px;margin-bottom:6px">${esc(k.tieu_de)}</div><ul class="ptul">${k.y.map(y => `<li>${ptGl(y)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+  // 3. mốc
+  s += tieu('Các mốc cần theo dõi') + bang(['Khi nào', 'Sự kiện', 'Điều kiện để là tin tốt', 'Tác động', 'Nếu trễ 6–12 tháng'],
+    C.moc.map(x => `<tr><td style="text-align:left;white-space:nowrap">${esc(x.khi)}</td><td style="text-align:left;white-space:normal"><b>${esc(x.su_kien)}</b></td><td style="text-align:left;white-space:normal">${esc(x.dieu_kien)}</td><td style="text-align:left;white-space:normal">${esc(x.tac_dong)}</td><td style="text-align:left;white-space:normal" class="muted">${esc(x.neu_tre)}</td></tr>`).join(''), 'ptcat', true);
+  // 4. định giá
+  const kb = C.kich_ban;
+  s += tieu('Định giá theo ba kịch bản', r.dinh_gia.phuong_phap) +
+    bang(['', ...kb.cot], kb.dong.map(d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td style="text-align:left">${esc(d.ten)}</td>${d.gt.map(v => `<td>${esc(v)}</td>`).join('')}</tr>`).join('') +
+      `<tr><td style="text-align:left">So với giá ${ptNg(gia)}</td>${[G.xau, G.cs, G.tot].map(v => `<td class="${v >= gia ? 'pos' : 'neg'}">${ptPc(v / gia - 1)}</td>`).join('')}</tr>`) +
+    `<div class="ptnote">${esc(kb.ghi || '')}</div>`;
+  if (T2.gia_dinh && T2.gia_dinh.length) s += `<div class="card" style="margin-top:12px;padding:0;overflow:auto"><table class="ptt" style="min-width:560px"><thead><tr><th>Giả định</th><th>Xấu</th><th>Cơ sở</th><th>Tốt</th><th style="text-align:left">Căn cứ</th></tr></thead><tbody>
+    ${T2.gia_dinh.map(g => `<tr><td style="text-align:left">${esc(g.bien)}</td><td>${esc(g.xau)}</td><td style="font-weight:700">${esc(g.co_so)}</td><td>${esc(g.tot)}</td><td style="text-align:left;font-size:12.5px;white-space:normal" class="muted">${esc(g.can_cu)}</td></tr>`).join('')}</tbody></table></div>`;
+  s += `<div class="ptgrid2" style="margin-top:12px"><div class="card"><div class="pth">Thử sức chịu đựng</div>
+      ${C.stress.map(x => `<div class="ptkv" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px"><span style="font-size:13px">${esc(x.tinh_huong)}${x.ghi ? `<div class="muted" style="font-size:11.5px">${esc(x.ghi)}</div>` : ''}</span>
+        <b style="text-align:right;white-space:nowrap">${esc(x.gia_tri)}<div class="${/^[−-]/.test(x.so_gia) ? 'neg' : 'pos'}" style="font-size:12px">${esc(x.so_gia)}</div></b></div>`).join('')}</div>
+    <div class="card"><div class="pth">Độ nhạy của giá trị cơ sở</div><ul class="ptul">${C.do_nhay.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      ${C.ctck && C.ctck.ds ? `<div class="pth" style="margin-top:14px">Giá mục tiêu công ty chứng khoán</div>${ptCtck(C.ctck, gia, G)}` : ''}</div></div>`;
+  // 5. kịch bản xấu
+  const B = C.bear, BT = [['Giả định', B.gia_dinh], ['Bằng chứng ủng hộ', B.ung_ho], ['Bằng chứng phản bác', B.phan_bac], ['Tác động', B.tac_dong], ['Dấu hiệu xác nhận kịch bản xấu', B.xac_nhan], ['Dấu hiệu bác bỏ', B.bac_bo]];
+  s += tieu('Kịch bản xấu, nhìn độc lập') + `<div class="card" style="padding:0;overflow:auto"><table class="ptt ptbear"><tbody>${BT.map(([a, b]) => `<tr><td>${a}</td><td>${ptGl(b)}</td></tr>`).join('')}</tbody></table></div>`;
+  // 6. dự phóng
+  const dp = r.du_phong;
+  if (dp) {
+    const dongDP = d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td style="text-align:left">${esc(d.ten)}</td>${d.gt.map((v, i) => {
+      let x = v; if (d.may_tinh && d.dv === 'x') { const eps = dp.dong.find(z => z.ten.startsWith(d.goc || 'EPS')); x = eps && eps.gt[i] ? gia / eps.gt[i] : null; }
+      return `<td>${x == null ? '—' : d.dv === 'pct' ? ptPc(x / 100) : d.dv === '%' ? ptF1(x) : d.dv === 'x' ? ptF1(x, d.goc ? 2 : 1) : ptF0(x)}</td>`; }).join('')}</tr>`;
+    s += tieu('Dự phóng', 'tỷ đồng, trừ khi ghi khác') + bang(['', ...dp.cot], dp.dong.map(dongDP).join('')) + `<div class="ptnote">${esc(dp.ghi || '')}</div>`;
+    const dm = T2.du_phong_mang;
+    if (dm && dm.nhom) s += `<div class="card" style="margin-top:12px;padding:0;overflow:auto"><table class="ptt" style="min-width:560px"><thead><tr><th>Theo mảng</th>${dm.cot.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>
+      ${dm.nhom.map(g => `<tr><td colspan="${dm.cot.length + 1}" style="text-align:left;font-weight:700;background:var(--surface-2);font-size:12px;text-transform:uppercase;letter-spacing:.05em">${esc(g.ten)}</td></tr>` +
+        g.dong.map(d => `<tr${d.dam ? ' style="font-weight:700"' : ''}><td style="text-align:left">${esc(d.ten)}</td>${d.gt.map(v => `<td>${v == null ? '—' : (Math.abs(v) < 100 && v % 1 !== 0 ? ptF1(v) : ptF0(v))}</td>`).join('')}</tr>`).join('')).join('')}</tbody></table></div>`;
+  }
+  // 7. so sánh ngành + 8. lịch sử định giá
+  const sn = r.so_nganh, ph = T2.pe_lich_su;
+  if (sn || (ph && ph.diem && ph.diem.length)) {
+    s += tieu('So sánh và lịch sử định giá') + '<div class="ptgrid2">';
+    if (sn) {
+      const laPB = sn.chi_so === 'P/B', vh = gia * (T.cp_luu_hanh_trieu || 0) / 1e3;
+      const ds = [{ma: r.ma, pe: laPB ? (T.von_csh_ty ? vh / T.von_csh_ty : null) : (T.lnst_ttm_ty ? vh / T.lnst_ttm_ty : null), toi: 1}, ...sn.ma].filter(x => x.pe && x.pe > 0);
+      const mx = Math.max(...ds.map(x => x.pe)) * 1.15;
+      s += `<div class="card"><div class="pth">${laPB ? 'P/B' : 'P/E'} so với doanh nghiệp cùng ngành</div><div class="muted" style="font-size:12px">${esc(sn.tieu_chi)}</div>
+        ${ds.map(x => `<div style="display:grid;grid-template-columns:52px minmax(0,1fr) 46px;gap:8px;align-items:center;margin:7px 0;font-size:13px"><b style="${x.toi ? 'color:var(--accent)' : ''}">${esc(x.ma)}</b><div class="ptbar"><i style="width:${x.pe / mx * 100}%;${x.toi ? '' : 'background:var(--text-muted)'}"></i></div><span style="text-align:right">${ptF1(x.pe, laPB ? 2 : 1)}</span></div>`).join('')}
+        <div class="ptnote">${esc(sn.ghi || '')}</div></div>`;
+    }
+    if (ph && ph.diem && ph.diem.length) s += `<div class="card"><div class="pth">${esc(ph.ten || 'P/E 4 quý')} của ${esc(r.ma)} (cuối mỗi tháng)</div>
       ${ptDuong(ph.diem.map(x => x[0].slice(5) + '/' + x[0].slice(2, 4)), ph.diem.map(x => x[1]), {vach: [['thấp 10%:', ph.p10], ['trung vị:', ph.trung_vi]], thap: 0, nhan_toi_da: 8})}
-      <div class="ptnote">${esc(ph.ghi || '')} ${esc((ph.ten || 'P/E').split(' ')[0])} thấp so với lịch sử không tự dự báo giá.</div></div>` : ''}
-  </div>
+      <div class="ptnote">${esc(ph.ghi || '')} Rẻ so với lịch sử không tự nó dự báo giá tăng.</div></div>`;
+    s += '</div>';
+  }
+  // 9. theo dõi quý
+  const tq = T2.theo_doi_quy || [];
+  if (tq.length) s += tieu('Theo dõi theo quý', 'lãi cổ đông, tỷ đồng · ◆ số thực tế') + bang(['Kỳ', 'Cùng kỳ', 'Xấu', 'Cơ sở', 'Tốt', 'Thực tế', 'So với cơ sở'],
+    tq.map(q => `<tr><td style="text-align:left">${esc(q.ky)}</td><td>${ptF0(q.cung_ky)}</td><td>${q.xau == null ? '—' : ptF0(q.xau)}</td><td style="font-weight:700">${q.co_so == null ? '—' : ptF0(q.co_so)}</td><td>${q.tot == null ? '—' : ptF0(q.tot)}</td>
+      <td>${q.thuc_te == null ? '<span class="muted">chờ BCTC</span>' : '◆ ' + ptF0(q.thuc_te)}</td><td>${q.thuc_te != null && q.co_so ? ptPc(q.thuc_te / q.co_so - 1) : (q.ghi ? `<span class="muted">${esc(q.ghi)}</span>` : '')}</td></tr>`).join(''), '', true);
+  // 10. sai khi + nguồn
+  s += tieu('Luận điểm sai khi') + `<div class="card"><ul class="ptul">${C.sai_khi.map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="ptnote"><b>Xem lại:</b> ${esc(C.xem_lai)}</div></div>`;
+  if (C.nguon && C.nguon.length) s += tieu('Nguồn') + `<div class="card"><ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.7">${C.nguon.map(x => `<li>${x.url ? `<a href="${escA(x.url)}" target="_blank" rel="noopener">${esc(x.ten)}</a>` : esc(x.ten)}</li>`).join('')}</ol></div>`;
+  return s;
+}
 
-  ${T2.ke_hoach ? `<div class="card" style="margin-top:16px"><div class="pth">Kế hoạch năm và tiến độ</div>
-    ${T2.ke_hoach.map(k => { const p = k.dat / k.ke_hoach; return `<div style="display:grid;grid-template-columns:110px minmax(0,1fr) 200px;gap:10px;align-items:center;margin:9px 0;font-size:13px">
-      <b>${esc(k.ten)}</b><div style="position:relative;height:12px;background:var(--surface-2);border-radius:6px"><div style="position:absolute;left:0;top:0;bottom:0;width:${Math.min(p, 1) * 100}%;background:${p >= 0.75 ? 'var(--good)' : 'var(--warn)'};border-radius:6px"></div>
-      <div style="position:absolute;left:75%;top:-4px;bottom:-4px;width:2px;background:var(--text-primary)"></div></div>
-      <span style="text-align:right">${ptF0(k.dat)} / ${ptF0(k.ke_hoach)} tỷ · <b>${ptF0(p * 100)}%</b></span></div>`; }).join('')}
-    <div class="ptnote">${esc(T2.ke_hoach_ghi || '')} Vạch dọc = phần thời gian đã qua.</div></div>` : ''}
-
-  <div class="card" style="margin-top:16px"><div class="pth">Nguồn</div>
-    <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.7">${(T2.nguon || []).map(n => `<li><a href="${escA(n.url)}" target="_blank" rel="noopener">${esc(n.ten)}</a></li>`).join('')}</ol></div>`;
+function ptCtck(c, gia, G) {
+  const ds = c.ds.map(x => ({t: x.ten, v: ptVnd(x.gia) * G.hs})).filter(x => x.v > 0);
+  const mx = Math.max(...ds.map(x => x.v), gia, G.cs) * 1.06;
+  return ds.map(x => `<div style="display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr) 62px;gap:8px;align-items:center;margin:5px 0;font-size:12.5px">
+      <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(x.t)}</span>
+      <div style="position:relative;height:10px;background:var(--surface-2);border-radius:5px"><div style="position:absolute;left:0;top:0;bottom:0;width:${x.v / mx * 100}%;background:var(--s7);opacity:.7;border-radius:5px"></div>
+        <div style="position:absolute;left:${gia / mx * 100}%;top:-3px;bottom:-3px;width:2px;background:var(--text-primary)"></div>
+        <div style="position:absolute;left:${G.cs / mx * 100}%;top:-3px;bottom:-3px;width:2px;background:var(--accent)"></div></div>
+      <b style="text-align:right">${ptNg(x.v)}</b></div>`).join('') +
+    `<div class="ptnote">vạch đen = giá ${ptNg(gia)} · vạch xanh = giá trị hợp lý NSI ${ptNg(G.cs)}. ${esc(c.ghi || '')}</div>`;
 }

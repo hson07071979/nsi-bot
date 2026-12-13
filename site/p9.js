@@ -275,7 +275,8 @@ function openChart(sym){
 function pageChart(root){
   const L = D.lookup || {};
   const FS = D.funda || {};
-  const cur = (_chartSym && (L[_chartSym] || D.candles[_chartSym])) ? _chartSym
+  // 13/12/2026: mã trong rổ phân tích 150 (mở từ khối Phân tích) cũng là mã hợp lệ dù ngoài vũ trụ bot
+  const cur = (_chartSym && (L[_chartSym] || D.candles[_chartSym] || (typeof _ptRo !== 'undefined' && _ptRo && _ptRo.has(_chartSym)))) ? _chartSym
             : ((danhMuc()[0] || {}).sym || (D.watchlist.members || [])[0] && D.watchlist.members[0].sym
                || Object.keys(D.candles || {})[0]);
 
@@ -295,6 +296,7 @@ function pageChart(root){
     <input id="ctIn" list="ctList" class="fin" placeholder="Nhập mã rồi Enter…" maxlength="8" style="width:210px">
     <datalist id="ctList">${Object.keys(L).map(x => `<option value="${x}">`).join('')}</datalist>
     <div id="ctTen"></div>
+    <div id="ctPool" style="margin-left:auto"></div>
   </div>
   <div id="ctBanner"></div>
 
@@ -343,6 +345,7 @@ function pageChart(root){
 
   <h2 style="margin-top:26px">Bảng số liệu quý</h2>
   <div id="ctBang"></div>
+  <div id="ctPhanTich"></div>
   `;
 
   const ve = sym => {
@@ -377,6 +380,8 @@ function pageChart(root){
     moBieuDo(sym);
 
     document.getElementById('ctQuy').innerHTML = F ? dongQuyBCTC(F.tt) : '';
+    // 13/12/2026 (anh Sơn): khối Phân tích chuyên sâu (rổ 150) nằm dưới bảng số liệu quý — mã ngoài rổ không hiện gì
+    if (typeof ptKhoi === 'function') ptKhoi(sym, document.getElementById('ctPhanTich'));
 
     // ---- bốn biểu đồ cơ bản ----
     if (!F) {
@@ -467,6 +472,7 @@ function pageChart(root){
     const v = (inp.value || '').trim().toUpperCase();
     if (v) { ve(v); chips(); noiChip(); inp.value = ''; }
   };
+  if (typeof ptPool === 'function') ptPool(document.getElementById('ctPool'), v => { ve(v); chips(); noiChip(); });
   if (cur) ve(cur);
 }
 

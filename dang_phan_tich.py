@@ -54,6 +54,9 @@ def so_lieu_phan_tich():
     os.makedirs(OUT, exist_ok=True)
     for f in glob.glob(os.path.join(SEED, '*.json')):
         shutil.copy(f, OUT)
+    # 13/12/2026: bản dựng sẵn có thể còn luận điểm cũ -> ghi lại phần chữ cho khách từ bao_cao + kh/ (chuẩn CTG)
+    import phan_tich
+    print('ĐĂNG DỰ PHÒNG: mã đã viết lại theo chuẩn mới:', phan_tich.ghi_ban_khach(out=OUT))
     # nhận định hằng ngày (toan_canh_ld) vẫn gắn được vào bản dựng sẵn — đúng ngày số liệu thì hiện
     import toan_canh_ld
     f_tc = os.path.join(OUT, 'toan_canh.json')

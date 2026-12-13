@@ -40,18 +40,73 @@ def main():
                 assert 0.3 < x['he_so_cp'] < 3, (x['ma'], x['he_so_cp'])      # hệ số chia tách hợp lý
                 assert x['xau'] < x['co_so'] < x['tot'], x['ma']
         print('ro', i['so_ma'], 'ma thang', i['thang_chot'], 'DAT')
-    test_ban_kh_brief(); print('ban_kh brief DAT')
+    test_kh_chuan(); print('kh chuan CTG DAT')
+    test_ban_khach(); print('ban khach DAT')
     print('test_phan_tich: DAT')
 
 
-def test_ban_kh_brief():
-    """Trang KH nhận bản brief 6 câu hỏi; bản chi tiết trong bao_cao không bị sửa."""
+CAM = ('Tầm soát', 'tầm soát', 'CONFIRMED', 'NAV', 'V4', 'anh Sơn', 'sổ giả lập', 'phiếu chấm')
+
+
+def _so_cau(t):
+    import re
+    return len([c for c in re.split(r'(?<=[.!?])\s+', t.strip()) if len(c) > 15])
+
+
+def _vnd(x):
+    return int(str(x).replace('.', '').replace(',', ''))
+
+
+def test_kh_chuan():
+    """13/12/2026 (anh Sơn): mỗi mã trên trang KH phải đạt chuẩn CTG — A–F 3–5 câu có số + nguồn, lớp chi tiết đủ phần,
+    không lộ chữ nội bộ, kịch bản khớp định giá của mô hình."""
+    fs = sorted(glob.glob('phan_tich/kh/*.json'))
+    assert fs, 'chưa có mã nào viết lại'
+    for f in fs:
+        k = json.load(open(f, encoding='utf-8')); ma = k['ma']
+        toan = json.dumps(k, ensure_ascii=False)
+        lo = [w for w in CAM if w in toan]
+        assert not lo, (ma, 'lộ chữ nội bộ', lo)
+        assert k['tieu_de'] and k['mot_cau'] and k['ky_so_lieu'] and k['cap_nhat'], ma
+        for m in 'ABCDEF':
+            x = k['muc'][m]
+            assert x['tone'] in ('tot', 'trung', 'chu_y', 'xau'), (ma, m)
+            assert x['so'] and x['nhan'] and x['tieu_de'] and x['nguon'], (ma, m)
+            n = _so_cau(x['noi_dung'])
+            assert 3 <= n <= 6 and len(x['noi_dung']) >= 350, (ma, m, n, len(x['noi_dung']))
+            assert any(ch.isdigit() for ch in x['noi_dung']), (ma, m, 'không có số')
+        c = k['ct']
+        assert len(c['doi_chieu']['dong']) >= 6 and all(d['khop'] in ('khop', 'lech', 'chu_y') for d in c['doi_chieu']['dong']), ma
+        assert len(c['stress']) >= 3 and len(c['sai_khi']) >= 2 and c['xem_lai'] and len(c['moc']) >= 2, ma
+        assert set(c['bear']) == {'gia_dinh', 'ung_ho', 'phan_bac', 'tac_dong', 'xac_nhan', 'bac_bo'}, ma
+        # kịch bản trên trang KH phải khớp định giá mô hình (nhãn tính từ đó)
+        r = json.load(open(f'phan_tich/bao_cao/{ma}.json', encoding='utf-8'))
+        gt = [d for d in c['kich_ban']['dong'] if d.get('dam')][0]['gt']
+        dg = r['dinh_gia']
+        assert [_vnd(v) for v in gt] == [dg['xau']['gia'], dg['co_so']['gia'], dg['tot']['gia']], (ma, gt)
+        t = k['truot']; assert t['loai'] in ('pe', 'pb', 'gordon'), ma
+        if t['loai'] == 'pe':
+            v = t['ln'][2] / t['cp'] * 1000 * t['he'][2]
+        elif t['loai'] == 'pb':
+            v = t['bv'] * t['he'][2]
+        else:
+            v = t['bv'] * (t['roe'][2] - t['g']) / (t['coe'][2] - t['g'])
+        assert abs(v / dg['co_so']['gia'] - 1) < 0.01, (ma, 'thanh trượt lệch giá trị cơ sở', v)
+        if k.get('trang_thai') == 'da_xac_nhan':
+            assert k.get('gia_mua') and k.get('cat_lo'), ma
+        print('kh', ma, 'DAT')
+
+
+def test_ban_khach():
+    """Mã chưa viết lại: chỉ 'đang cập nhật'. Mã đã viết: không mang luận điểm/lớp NSI cũ ra ngoài."""
+    kh = PT.doc_kh()
     for f in sorted(glob.glob('phan_tich/bao_cao/*.json')):
         goc = json.load(open(f, encoding='utf-8'))
-        r = PT.ban_kh(goc)
-        assert [x['muc'] for x in r['luan_diem']] == list('ABCDEF'), f
-        assert all(x['noi_dung'] and 'None' not in x['noi_dung'] for x in r['luan_diem']), f
-        assert goc.get('luan_diem_khung') != 'ban_kh_v1', f   # không đè bản gốc
+        o = PT.ban_khach(goc, kh.get(goc['ma']))
+        if goc['ma'] in kh:
+            assert o['kh']['ma'] == goc['ma'] and 'luan_diem' not in o and 'lop_nsi' not in o and 'catalyst' not in o
+        else:
+            assert o.get('dang_cap_nhat') and 'luan_diem' not in o and 'dinh_gia' not in o
 
 
 if __name__ == '__main__':
