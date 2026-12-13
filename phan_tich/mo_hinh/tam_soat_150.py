@@ -126,9 +126,9 @@ def diem_may(R, k, sg):
 
 # Kết luận Tầm soát TAY (giai_ngan/<MÃ>.md) — ghi đè xếp loại máy
 KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đạt'), 'TPB': ('LOẠI', 'Loại'),
-           'CTR': ('THEO DÕI', 'Chưa đạt mức 2 — số sạch, thiếu catalyst'), 'FPT': ('THEO DÕI', 'Chưa đạt'), 'IDC': ('LOẠI', 'Loại'),
+           'CTR': ('THEO DÕI', 'Chưa đạt mức 2 — số sạch, thiếu catalyst'), 'FPT': ('THEO DÕI', 'Chưa đạt mức 2 — tiền thu về ~12% LN, bear −21%'), 'IDC': ('LOẠI', 'Loại'),
            'VGC': ('THEO DÕI', 'Chưa đạt'), 'VPB': ('THEO DÕI', 'Chưa đạt mức 2 — nhóm 2 hợp nhất 3,6%, tăng 2 quý'),
-           'ACB': ('THEO DÕI', 'Chưa đạt mức 2 — nhóm 2 +48% QoQ, bao phủ 91%'), 'DHC': ('THEO DÕI', 'Chưa đạt'), 'GEE': ('THEO DÕI', 'Chưa đạt'),
+           'ACB': ('THEO DÕI', 'Chưa đạt mức 2 — nhóm 2 +48% QoQ, bao phủ 91%'), 'DHC': ('THEO DÕI', 'Chưa đạt mức 2 — thận trọng +11%, bear −22%'), 'GEE': ('THEO DÕI', 'Chưa đạt'),
            'HAH': ('LOẠI', 'Loại — đỉnh chu kỳ'), 'VCP': ('LOẠI', 'Loại — đỉnh thủy văn'),
            'ACV': ('LOẠI', 'Loại — LN giảm 2 năm'), 'VCB': ('THEO DÕI', 'Chưa đạt'), 'VVS': ('LOẠI', 'Loại — đỉnh chu kỳ'),
            'NAB': ('THEO DÕI', 'Chưa đạt'), 'PVT': ('LOẠI', 'Loại — đỉnh cước'),
@@ -150,7 +150,7 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'VGS': ('LOẠI', 'Loại — tiền về âm, LN 2027 giảm'),
            'VHC': ('LOẠI', 'Loại — LN giảm, tiền về yếu'),
            'CTD': ('THEO DÕI', 'Chưa đạt'),
-           'MZG': ('THEO DÕI', 'Chưa đạt — ứng viên mức 2'),
+           'MZG': ('THEO DÕI', 'Chưa đạt mức 2 — phát hành thêm 300 tỷ, bear −29%'),
            'TCM': ('LOẠI', 'Loại — LN giảm'),
            'VCG': ('LOẠI', 'Loại — LN giảm, tiền âm'),
            'BVH': ('THEO DÕI', 'Chưa đạt'),

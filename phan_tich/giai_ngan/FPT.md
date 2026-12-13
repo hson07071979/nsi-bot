@@ -6,3 +6,14 @@ C. Mốc: đơn ký mới Q4. Nỗi sợ AI thay outsourcing là lý do P/E sậ
 D. Rẻ nhất lịch sử, nhưng rẻ có lý do; P/E 11 hợp lý nếu tăng ~10%.
 E. Bear: CNTT nước ngoài đi ngang 2027, P/E 8 → ~38k (−21%).
 F. CHƯA ĐẠT. Nâng khi: Q4 đơn ký mới ≥1,2x DT VÀ CFO quý 4 ≥ LN quý.
+
+## MỨC 2 — 13/12/2026 · KẾT LUẬN: CHƯA ĐẠT
+Nguồn ngoài (fpt.com, markettimes, baocaocongty — KQKD Q3/2026): DT 9T 40.023 tỷ (+12,4%), LNTT 8.770 tỷ (+17%), LN CĐ mẹ Q3 2.723 tỷ kỷ lục; AI/dữ liệu +55%; hợp đồng ký mới chậm lại. Repo khớp (lnm Q3 2.723).
+Thuyết minh: chưa đọc được thuyết minh (phải thu chi tiết); cờ đỏ từ repo: CFO 9T ~950 tỷ (~12% LN), CFO/LN 4 quý 0,49 → phải thu tăng.
+Định giá chạy lại (EPS27 ~6,3k; giá ~48,3k):
+| Kịch bản | Giả định | Giá |
+|---|---|---|
+| Base báo cáo | P/E 11 × EPS 2027 | 69,1k (+43%) |
+| Thận trọng | P/E 9 × EPS 2027 | 56,5k (+17%) |
+| Bear | nước ngoài đi ngang, P/E 8 | ~38k (−21%) |
+→ Base thận trọng đạt, nhưng bear −21% < −15% và tiền thu về yếu (cờ đỏ). Chưa xác nhận. Xem lại khi Q4 ký mới ≥1,2× DT và CFO/LN ≥0,8.
