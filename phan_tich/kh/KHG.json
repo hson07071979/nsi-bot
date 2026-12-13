@@ -1,0 +1,286 @@
+{
+ "ma": "KHG",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "ROE khoảng 2%, P/B 0,35 — rẻ theo sổ sách nhưng lợi nhuận chưa có, tiền kinh doanh âm liên tục",
+ "mot_cau": "Khải Hoàn Land chuyển từ môi giới sang phát triển dự án, với dự án lớn Khải Hoàn Prime bàn giao từ quý 2/2027. Giá rất thấp so với sổ sách, nhưng lãi nhỏ, tiền âm và nhiều giao dịch nội bộ; NSI thấy giá gần đúng giá trị.",
+ "muc": {
+  "A": {
+   "so": "~39 tỷ",
+   "nhan": "lãi cổ đông quý 3",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — doanh thu tăng, tiền kinh doanh âm nặng",
+   "noi_dung": "Quý 3 doanh thu khoảng 353 tỷ, lãi trước thuế khoảng 48 tỷ, lãi thuộc cổ đông khoảng 39 tỷ — theo kho dữ liệu NSI; quý 2 lãi 20,27 tỷ. Kế hoạch năm 2026 là doanh thu 1.250 tỷ và lãi trước thuế 155 tỷ; 9 tháng lãi khoảng 72 tỷ. Tiền kinh doanh âm 6 quý liên tiếp (quý 2 khoảng −475 tỷ, quý 3 khoảng −420 tỷ) do đầu tư dự án; tiền mặt chỉ khoảng 53 tỷ. Công ty vay qua trái phiếu với lãi suất cao (có lô 13,5%/năm).",
+   "nguon": "BCTC Q3/2026 (kho NSI) · DNSE · vnbusiness · Stockbiz"
+  },
+  "B": {
+   "so": "Khải Hoàn Prime",
+   "nhan": "cất nóc 9/7/2026, bàn giao từ quý 2/2027",
+   "tone": "trung",
+   "tieu_de": "Từ môi giới thành chủ đầu tư",
+   "noi_dung": "Khải Hoàn Land vốn mạnh về môi giới bất động sản phía Nam, nay phát triển dự án riêng như Khải Hoàn Prime (3 tòa căn hộ cao cấp, shophouse trên 19.820 m²), Khải Hoàn Imperial và Khải Hoàn Grande. Công ty từng thông qua chủ trương mua lại sản phẩm Khải Hoàn Prime với giá trị tối đa 2.000 tỷ để kinh doanh và bán lại. Chủ tịch và vợ đã/đang chuyển nhượng cổ phần cho KH Invest — một công ty mới thành lập — với tổng gần 15% vốn. Đội ngũ nhân sự môi giới lớn là lợi thế bán hàng.",
+   "nguon": "Stockbiz · Báo Pháp Luật · The Investor"
+  },
+  "C": {
+   "so": "~36 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "chu_y",
+   "tieu_de": "Mốc gần: bàn giao Khải Hoàn Prime 2027",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 36 tỷ (cùng kỳ 15 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 22,7% — lãi cổ đông khoảng 115 tỷ, ROE khoảng 2%. Bàn giao Khải Hoàn Prime từ quý 2/2027 có thể đẩy doanh thu lên mạnh nếu bán hàng và thu tiền tốt. Kế hoạch phát hành riêng lẻ và ESOP có thể làm pha loãng cổ đông hiện hữu trong năm 2027.",
+   "nguon": "Mô hình NSI · Stockbiz"
+  },
+  "D": {
+   "so": "+2%",
+   "nhan": "giá trị hợp lý 4,3 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,35 — dưới mức thấp lịch sử nhưng đúng với ROE 2%",
+   "noi_dung": "Ở giá tham chiếu 4.230đ (10/12), KHG bằng khoảng 0,35 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,40), và 22 lần lãi 4 quý. NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 12.268đ/cp × 0,35 = 4,3 nghìn, gần bằng giá. Với ROE khoảng 2% và tiền âm, sổ sách khó chuyển thành tiền đúng giá trị; mức chiết khấu sâu so với sổ sách là hợp lý cho đến khi dự án tạo ra tiền.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "3,0 nghìn",
+   "nhan": "giá trị nếu bán hàng chậm (−29%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: dòng tiền, trái phiếu và giao dịch nội bộ",
+   "noi_dung": "Kịch bản xấu: bán hàng chậm, doanh thu 2027 giảm 30% — lãi khoảng 62 tỷ; với P/B 0,25, giá trị khoảng 3,0 nghìn (−29%). Tiền kinh doanh âm kéo dài khiến công ty phụ thuộc vào trái phiếu lãi suất cao. Việc công ty có chủ trương mua lại sản phẩm của chính dự án và chuyển nhượng cổ phần nội bộ là điểm cần theo dõi về minh bạch. Dấu hiệu cần lo: chậm trả trái phiếu hoặc Khải Hoàn Prime trễ bàn giao.",
+   "nguon": "Mô hình NSI · Báo Pháp Luật"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Rẻ theo sổ sách, chưa rẻ theo lợi nhuận",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần bằng giá (+2%), kịch bản tốt khoảng 5,6 nghìn (+32%), kịch bản xấu khoảng 3,0 nghìn (−29%). Mua hợp lý hơn khi giá về khoảng 3.700đ (đủ 15% biên an toàn) hoặc khi Khải Hoàn Prime bàn giao đúng hẹn và tiền kinh doanh dương. Luận điểm (thận trọng) sai nếu lãi năm 2027 vượt 300 tỷ — khi đó P/B 0,5 là có cơ sở. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "353 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "48 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "29,2%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "1.081 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "39 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "72 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-1.008 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "5.362 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi quý 2/2026",
+     "nsi": "20 tỷ",
+     "ngoai": "20,27 tỷ (−1,08%)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "Kế hoạch 2026",
+     "nsi": "—",
+     "ngoai": "DT 1.250 tỷ; LNTT 155 tỷ",
+     "khop": "chu_y",
+     "nguon": "Stockbiz"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Dự án",
+    "y": [
+     "Khải Hoàn Prime (bàn giao 2027).",
+     "Khải Hoàn Imperial, Grande.",
+     "Môi giới mạnh."
+    ]
+   },
+   {
+    "tieu_de": "Cổ đông",
+    "y": [
+     "Chuyển nhượng cho KH Invest.",
+     "Chủ tịch ~30,5%.",
+     "ESOP, phát hành riêng lẻ."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Tiền âm 6 quý.",
+     "Trái phiếu 13,5%.",
+     "ROE ~2%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 36 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,2 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "Quý 2/2027",
+    "su_kien": "Bàn giao Khải Hoàn Prime",
+    "dieu_kien": "Đúng hẹn",
+    "tac_dong": "Lãi tăng",
+    "neu_tre": "Trễ: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "62",
+      "115",
+      "185"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "12.149",
+      "12.268",
+      "12.423"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,25",
+      "0,35",
+      "0,45"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "3.000",
+      "4.300",
+      "5.600"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,35 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "4.300",
+    "so_gia": "+2%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,25",
+    "gia_tri": "3.000",
+    "so_gia": "−29%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,45",
+    "gia_tri": "5.600",
+    "so_gia": "+32%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,2 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,3 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,4 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Bán chậm; doanh thu −30%; P/B 0,25.",
+   "ung_ho": "Tiền âm; trái phiếu lãi cao; giao dịch nội bộ.",
+   "phan_bac": "Môi giới mạnh; dự án sắp bàn giao.",
+   "tac_dong": "Lãi 2027 ~62 tỷ, giá trị ~3,0 nghìn (−29%).",
+   "xac_nhan": "Chậm trả trái phiếu.",
+   "bac_bo": "Lãi 2027 > 300 tỷ."
+  },
+  "sai_khi": [
+   "Lãi năm 2027 vượt 300 tỷ.",
+   "Tiền kinh doanh dương cả năm 2027."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Stockbiz — Khải Hoàn Prime cất nóc, KH Invest nhận chuyển nhượng",
+    "url": "https://stockbiz.vn/ma-chung-khoan/KHG"
+   },
+   {
+    "ten": "Báo Pháp Luật — Khải Hoàn Land muốn mua lại hàng tại Khải Hoàn Prime",
+    "url": "https://doanhnhan.baophapluat.vn/khai-hoan-land-khg-muon-om-hang-tai-du-an-khai-hoan-prime-de-kinh-doanh-va-ban-lai-90409.html"
+   },
+   {
+    "ten": "DNSE — BCTC quý 2/2026 KHG",
+    "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-khg-loi-nhuan-sau-thue-cong-ty-me-q22026-dat-2027-ty-dong-giam-108-so-voi-cung-ky-35255560"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 449.4,
+  "bv": 12268,
+  "he": [
+   0.2,
+   1.0,
+   0.35
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1115,
+   115
+  ],
+  "buoc_ln": 25
+ }
+}
