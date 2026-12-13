@@ -1,0 +1,306 @@
+{
+ "ma": "SHB",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "P/B 0,69 thấp nhất nhóm dù ROE gần 19% — lãi bán SHBFinance quý 4 là một lần, câu hỏi là thu nhập lãi có giữ được không",
+ "mot_cau": "SHB làm ra lãi tốt và đã dọn bớt nợ xấu trong quý 2, nhưng thị trường vẫn định giá ngân hàng này rẻ nhất nhóm. NSI cho rằng mức chiết khấu đã quá lớn, kể cả sau khi trừ phần lãi một lần.",
+ "muc": {
+  "A": {
+   "so": "~14.300 tỷ",
+   "nhan": "lãi trước thuế 9 tháng (+17%)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — đã xử lý nợ lớn trong quý 2",
+   "noi_dung": "Lãi trước thuế 9 tháng ước 14.300 tỷ (+17%), đạt khoảng 81% kế hoạch 17.655 tỷ; quý 3 khoảng 5.166 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng. Trong quý 2, SHB trích lập 3.825 tỷ và xóa 4.164 tỷ nợ, kéo nợ xấu từ 2,6% về khoảng 2,1% (theo NHNN 1,76% cuối tháng 6). Điểm cần nói rõ: kho dữ liệu cho thấy thu nhập lãi thuần quý 4/2025 chỉ 187 tỷ — một quý bất thường do hoàn lãi dự thu khi xử lý nợ, không phải mặt bằng mới. Thu phí đã lên khoảng 26% tổng thu nhập, nên lợi nhuận gần đây đỡ nhiều bởi phí hơn là cho vay.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · TCBS (Q2/2026)"
+  },
+  "B": {
+   "so": "~1 triệu tỷ",
+   "nhan": "tổng tài sản",
+   "tone": "trung",
+   "tieu_de": "Ngân hàng lớn thứ nhóm tư nhân, cho vay doanh nghiệp lớn và hạ tầng",
+   "noi_dung": "SHB là ngân hàng tư nhân quy mô lớn, cho vay tập trung vào doanh nghiệp lớn, hạ tầng và chuỗi cung ứng, với tỷ trọng bán lẻ đang được nâng dần. Ngân hàng vừa nhận đủ tiền bán 50% còn lại của SHBFinance cho Krungsri (thuộc MUFG) và dự kiến ghi lãi trong quý 4 — TCBS ước khoảng 1.000 tỷ. SHB đang tăng vốn qua cổ tức cổ phiếu (vốn điều lệ từ 53.442 lên 58.786 tỷ) và phát hành trái phiếu quốc tế niêm yết tại Singapore được S&P xếp hạng AA nhờ bảo lãnh của quỹ thuộc ADB. Mỗi 100 đồng vốn chủ đang làm ra khoảng 19 đồng lãi mỗi năm (ROE).",
+   "nguon": "VNBA · Báo Đầu tư · Báo Pháp Luật"
+  },
+  "C": {
+   "so": "~2.720 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "tot",
+   "tieu_de": "Mốc gần: quý 4 có lãi một lần từ SHBFinance",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.720 tỷ (cùng kỳ 2.210 tỷ) — khá an toàn vì có thêm lãi từ thương vụ SHBFinance. Phần lãi này không lặp lại nên NSI không tính vào năm 2027. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +10% và dự phòng khoảng 8.810 tỷ (ngang 2026) — lãi cổ đông khoảng 15.060 tỷ. Điều cần theo dõi nhất là thu nhập lãi thuần quý 3 (6.493 tỷ) đã thấp hơn quý 2 (6.761 tỷ): nếu tiếp tục giảm thì giả định +10% là lạc quan.",
+   "nguon": "Mô hình NSI · TCBS"
+  },
+  "D": {
+   "so": "+77%",
+   "nhan": "giá trị hợp lý 18,1 nghìn",
+   "tone": "tot",
+   "tieu_de": "Rẻ ngay cả khi so với lịch sử định giá thấp của chính SHB",
+   "noi_dung": "Ở giá tham chiếu 10.200đ (10/12), SHB bằng khoảng 0,69 lần sổ sách (P/B) và chỉ 4 lần lãi 4 quý (P/E). NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 17% (cao hơn nhóm ngân hàng lớn để trừ rủi ro tập trung khách hàng) cho P/B 1,0, nhân sổ sách cuối 2027 khoảng 18.148đ/cp = 18,1 nghìn, cao hơn giá khoảng 77%. Ngay cả ở P/B trung vị lịch sử 0,84, giá trị vẫn khoảng 15,2 nghìn (+49%) — nghĩa là luận điểm không dựa vào việc thị trường \"đổi cách nhìn\" SHB.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "13,1 nghìn",
+   "nhan": "giá trị nếu thu nhập lãi đi ngang (+28%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: tập trung khách hàng lớn và nợ xấu quay lại",
+   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +2%, dự phòng lên khoảng 11.453 tỷ — lãi khoảng 11.091 tỷ; với P/B 0,75, giá trị khoảng 13,1 nghìn, vẫn cao hơn giá khoảng 28%. Lý do thị trường chiết khấu SHB lâu nay là dư nợ tập trung vào một số tập đoàn lớn và lịch sử xử lý nợ tồn đọng; nếu một khách hàng lớn gặp khó, chi phí dự phòng có thể tăng đột biến như quý 2. Dấu hiệu cần lo: nợ xấu quay lại trên 2,5% hoặc thu nhập lãi thuần giảm hai quý liền.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Biên an toàn lớn nhất nhóm ngân hàng — kể cả kịch bản xấu",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 77% và kịch bản xấu vẫn cao hơn giá khoảng 28%. Vì rủi ro chính là sự kiện tín dụng khó dự báo, hợp lý là mua dần và tránh để tỷ trọng quá lớn. Luận điểm sai nếu nợ xấu vượt 2,5% hoặc thu nhập lãi thuần năm 2027 giảm so với 2026 — hai dấu hiệu cho thấy rủi ro tập trung đã thành hiện thực. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "5.166 tỷ",
+     "ngoai": "9 tháng ước 14.300 tỷ (+17%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Thu nhập lãi thuần Q3",
+     "nsi": "6.493 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y",
+     "ghi": "Q4/2025 kho ghi 187 tỷ — quý bất thường."
+    },
+    {
+     "chi_tieu": "Lãi từ dịch vụ Q3",
+     "nsi": "1.920 tỷ",
+     "ngoai": "Phí ~26,1% tổng thu nhập (Q2)",
+     "khop": "chu_y",
+     "nguon": "TCBS"
+    },
+    {
+     "chi_tieu": "Chi phí dự phòng Q3",
+     "nsi": "1.653 tỷ",
+     "ngoai": "Q2: trích 3.825 tỷ, xóa 4.164 tỷ nợ",
+     "khop": "khop",
+     "nguon": "TCBS"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "4.119 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "11.448 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "79.200 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ xấu",
+     "nsi": "—",
+     "ngoai": "2,6% → 2,1% (Q2); 1,76% theo NHNN 30/6",
+     "khop": "chu_y",
+     "nguon": "TCBS, CafeF"
+    },
+    {
+     "chi_tieu": "Lãi bán SHBFinance",
+     "nsi": "—",
+     "ngoai": "~1.000 tỷ, ghi quý 4",
+     "khop": "chu_y",
+     "nguon": "TCBS, VNBA"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "LNTT 9 tháng ~14.300 tỷ (+17%), 81% kế hoạch.",
+     "Phí ~26% tổng thu nhập.",
+     "Quý 2 xử lý nợ mạnh."
+    ]
+   },
+   {
+    "tieu_de": "Sự kiện",
+    "y": [
+     "Đã nhận đủ tiền bán SHBFinance; lãi ghi quý 4.",
+     "Vốn điều lệ 53.442 → 58.786 tỷ (cổ tức 16%).",
+     "Trái phiếu quốc tế xếp hạng AA (có bảo lãnh)."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B 0,69; P/E 4.",
+     "P/B trung vị lịch sử 0,84.",
+     "ROE ~19%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 2.720 tỷ; nợ xấu ≤ 2,1%",
+    "tac_dong": "P/B ±0,1 ↔ ±1,8 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Thu nhập lãi thuần",
+    "dieu_kien": "Tăng ≥ 8%",
+    "tac_dong": "Giữ kịch bản cơ sở",
+    "neu_tre": "Đi ngang: kịch bản xấu (vẫn trên giá)."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "11.091",
+      "15.060",
+      "17.641"
+     ]
+    },
+    {
+     "ten": "ROE 2027 (%)",
+     "gt": [
+      "12,7%",
+      "16,8%",
+      "19,4%"
+     ]
+    },
+    {
+     "ten": "Chi phí vốn (%)",
+     "gt": [
+      "18,5%",
+      "17,0%",
+      "15,5%"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "17.406",
+      "18.148",
+      "18.632"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,75",
+      "1,00",
+      "1,25"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "13.100",
+      "18.100",
+      "23.300"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,4 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,69 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "12.500",
+    "so_gia": "+23%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,75",
+    "gia_tri": "13.100",
+    "so_gia": "+28%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/B thấp nhất từ 2022 (0,67)",
+    "gia_tri": "11.700",
+    "so_gia": "+14%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,25",
+    "gia_tri": "23.300",
+    "so_gia": "+128%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,8 nghìn/cp",
+   "Chi phí vốn ±1 điểm % ↔ ±1,6 nghìn/cp",
+   "NIM ±0,1 điểm % ↔ ±0,8 nghìn/cp",
+   "Dự phòng 2026E ±20% ↔ ±1,7 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Thu nhập lãi 2027 +2%; dự phòng ~11.453 tỷ; P/B 0,75.",
+   "ung_ho": "Dư nợ tập trung; lịch sử xử lý nợ; thu nhập lãi quý 3 giảm.",
+   "phan_bac": "ROE ~19%; đã dọn nợ quý 2; vốn tăng; P/B rất thấp.",
+   "tac_dong": "Lãi 2027 ~11.091 tỷ, giá trị ~13,1 nghìn (+28%).",
+   "xac_nhan": "Nợ xấu > 2,5% hoặc thu nhập lãi giảm hai quý liền.",
+   "bac_bo": "Thu nhập lãi quý 4 tăng lại."
+  },
+  "sai_khi": [
+   "Nợ xấu vượt 2,5%.",
+   "Thu nhập lãi thuần 2027 thấp hơn 2026."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp Luật — Chốt thương vụ SHBFinance, SHB báo lãi 14.300 tỷ",
+    "url": "https://doanhnhan.baophapluat.vn/chot-thuong-vu-ban-shbfinance-shb-bao-lai-14-300-ty-dong-va-don-dap-don-dong-von-ngoai.html"
+   },
+   {
+    "ten": "VNBA — SHB cập nhật kế hoạch kinh doanh, tăng vốn và huy động vốn quốc tế",
+    "url": "https://vnba.org.vn/vi/shb-cap-nhat-ke-hoach-kinh-doanh--tien-do-tang-von-va-huy-dong-von-quoc-te-23983.htm"
+   },
+   {
+    "ten": "TCBS — SHB cập nhật KQKD quý 2/2026",
+    "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/08/20260813_SHB_Bao_cao_cap_nhat_KQKD_Q2_2026.pdf"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 5343.7,
+  "bv": 18148,
+  "he": [
+   0.4,
+   2.3,
+   1.0
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   30120,
+   15060
+  ],
+  "buoc_ln": 250
+ }
+}
