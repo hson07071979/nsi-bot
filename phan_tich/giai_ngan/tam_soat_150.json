@@ -220,11 +220,11 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt — dự bị NH",
    "co_do": [],
    "co_vang": [],
    "trong_sang": true,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "DHC",
@@ -244,13 +244,13 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt",
    "co_do": [],
    "co_vang": [
     "máy cờ đỉnh chu kỳ lợi nhuận"
    ],
    "trong_sang": true,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "GEE",
@@ -270,61 +270,13 @@
    },
    "diem_tay": null,
    "xep_loai": "THEO DÕI",
-   "ket_tay": null,
+   "ket_tay": "Chưa đạt",
    "co_do": [],
    "co_vang": [
     "tiền từ kinh doanh 4 quý 0,33 lần LN"
    ],
    "trong_sang": true,
-   "tay": false
-  },
-  {
-   "ma": "HAH",
-   "ten": "Công ty Cổ phần Vận tải và Xếp dỡ Hải An",
-   "nganh": "Vận tải container",
-   "gia": 45900.0,
-   "co_so": 54400,
-   "tiem_nang": 0.18518518518518512,
-   "xau": -0.28104575163398693,
-   "diem_may": 43,
-   "thanh_phan": {
-    "catalyst": 4,
-    "bang_chung": 12,
-    "dinh_gia": 7,
-    "chat_luong": 13,
-    "thoi_diem": 7
-   },
-   "diem_tay": null,
-   "xep_loai": "THEO DÕI",
-   "ket_tay": null,
-   "co_do": [],
-   "co_vang": [],
-   "trong_sang": true,
-   "tay": false
-  },
-  {
-   "ma": "VCP",
-   "ten": "Công ty Cổ phần Xây dựng và Năng lượng VCP",
-   "nganh": "Thủy điện",
-   "gia": 33400.0,
-   "co_so": 45300,
-   "tiem_nang": 0.3562874251497006,
-   "xau": -0.3383233532934131,
-   "diem_may": 42,
-   "thanh_phan": {
-    "catalyst": 4,
-    "bang_chung": 12,
-    "dinh_gia": 10,
-    "chat_luong": 13,
-    "thoi_diem": 3
-   },
-   "diem_tay": null,
-   "xep_loai": "THEO DÕI",
-   "ket_tay": null,
-   "co_do": [],
-   "co_vang": [],
-   "trong_sang": false,
-   "tay": false
+   "tay": true
   },
   {
    "ma": "ACV",
@@ -1244,6 +1196,54 @@
    "co_vang": [],
    "trong_sang": true,
    "tay": false
+  },
+  {
+   "ma": "HAH",
+   "ten": "Công ty Cổ phần Vận tải và Xếp dỡ Hải An",
+   "nganh": "Vận tải container",
+   "gia": 45900.0,
+   "co_so": 54400,
+   "tiem_nang": 0.18518518518518512,
+   "xau": -0.28104575163398693,
+   "diem_may": 43,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 13,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "ket_tay": "Loại — đỉnh chu kỳ",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true,
+   "tay": true
+  },
+  {
+   "ma": "VCP",
+   "ten": "Công ty Cổ phần Xây dựng và Năng lượng VCP",
+   "nganh": "Thủy điện",
+   "gia": 33400.0,
+   "co_so": 45300,
+   "tiem_nang": 0.3562874251497006,
+   "xau": -0.3383233532934131,
+   "diem_may": 42,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 10,
+    "chat_luong": 13,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "ket_tay": "Loại — đỉnh thủy văn",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false,
+   "tay": true
   },
   {
    "ma": "SAB",

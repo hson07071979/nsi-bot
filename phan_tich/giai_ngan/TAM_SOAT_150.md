@@ -8,8 +8,8 @@ Chỉ Tầm soát tay mới đưa một mã thành READY.
 |---|---|---|
 | SẴN SÀNG (Tầm soát tay) | 1 | Đã Tầm soát tay, CONFIRMED |
 | ỨNG VIÊN | 0 | Tiềm năng ≥ +15%, kịch bản xấu ≥ −30%, không cờ đỏ, điểm máy ≥ 50: đáng làm Tầm soát tay tiếp |
-| THEO DÕI | 44 | Tiềm năng ≥ +15% nhưng có cờ đỏ, kịch bản xấu sâu hoặc điểm thấp |
-| LOẠI | 105 | Tiềm năng dưới +15% hoặc không định giá |
+| THEO DÕI | 42 | Tiềm năng ≥ +15% nhưng có cờ đỏ, kịch bản xấu sâu hoặc điểm thấp |
+| LOẠI | 107 | Tiềm năng dưới +15% hoặc không định giá |
 
 ## Ứng viên và theo dõi
 
@@ -26,40 +26,38 @@ Chỉ Tầm soát tay mới đưa một mã thành READY.
 | 9 | **ACB** | Ngân hàng | +28% | −2% | 43 | THEO DÕI | — |
 | 10 | **DHC** | Giấy, bao bì | +30% | −6% | 43 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
 | 11 | **GEE** | Thiết bị điện | +23% | −22% | 43 | THEO DÕI | tiền từ kinh doanh 4 quý 0,33 lần LN |
-| 12 | **HAH** | Vận tải container | +19% | −28% | 43 | THEO DÕI | — |
-| 13 | **VCP** | Thủy điện | +36% | −34% | 42 | THEO DÕI | — |
-| 14 | **ACV** | Hạ tầng hàng không | +19% | −16% | 41 | THEO DÕI | — |
-| 15 | **VCB** | Ngân hàng | +28% | +5% | 41 | THEO DÕI | — |
-| 16 | **VVS** | Phân phối xe tải | +25% | −34% | 41 | THEO DÕI | — |
-| 17 | **NAB** | Ngân hàng | +37% | +2% | 40 | THEO DÕI | dự phòng 9T giảm −79% — lợi nhuận được đỡ |
-| 18 | **PVT** | Vận tải dầu khí | +18% | −29% | 40 | THEO DÕI | — |
-| 19 | **VIB** | Ngân hàng | +39% | +3% | 40 | THEO DÕI | 🔴 vướng cổng cứng máy sàng: nợ xấu 3.2% > 3% và bao phủ 42% < 50% |
-| 20 | **ANV** | Thủy sản (cá tra) | +22% | −22% | 39 | THEO DÕI | — |
-| 21 | **HPG** | Thép | +19% | −39% | 39 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
-| 22 | **TNG** | Dệt may | +60% | −20% | 39 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,14 lần LN |
-| 23 | **VRE** | Bất động sản bán lẻ | +25% | −13% | 39 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,18 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
-| 24 | **BMP** | Nhựa xây dựng | +20% | −6% | 38 | THEO DÕI | tiền từ kinh doanh 4 quý 0,58 lần LN |
-| 25 | **CSV** | Hóa chất | +20% | −27% | 38 | THEO DÕI | — |
-| 26 | **DPG** | Xây dựng, thủy điện | +24% | −24% | 38 | THEO DÕI | 2026E cần Q4 ~161 tỷ = 1,6 lần bình quân 3 quý |
-| 27 | **MSN** | Tiêu dùng, bán lẻ, tài nguyên | +19% | −43% | 38 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,13 lần LN; kịch bản xấu −43%; máy cờ đỉnh chu kỳ lợi nhuận |
-| 28 | **PVP** | Vận tải dầu khí | +24% | −28% | 38 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
-| 29 | **HHV** | Hạ tầng giao thông (BOT) | +18% | −17% | 37 | THEO DÕI | 🔴 vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.2 > 6; 2026E cần Q4 ~257 tỷ = 1,5 lần bình quân 3 quý |
-| 30 | **PAN** | Nông nghiệp, thực phẩm | +47% | −21% | 37 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
-| 31 | **REE** | Điện, hạ tầng, cơ điện | +24% | −9% | 37 | THEO DÕI | — |
-| 32 | **POW** | Điện | +45% | −24% | 36 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,20 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
-| 33 | **DPR** | Cao su, khu công nghiệp | +19% | −27% | 35 | THEO DÕI | — |
-| 34 | **VGS** | Thép (ống thép) | +27% | −38% | 35 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,39 lần LN |
-| 35 | **VHC** | Thủy sản (cá tra) | +25% | −22% | 35 | THEO DÕI | tiền từ kinh doanh 4 quý 0,38 lần LN |
-| 36 | **CTD** | Xây dựng | +18% | −31% | 33 | THEO DÕI | — |
-| 37 | **MZG** | Giấy, bao bì | +26% | −46% | 33 | THEO DÕI | kịch bản xấu −46%; máy cờ đỉnh chu kỳ lợi nhuận |
-| 38 | **TCM** | Dệt may | +17% | −25% | 32 | THEO DÕI | — |
-| 39 | **VCG** | Xây dựng | +20% | −12% | 31 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,75 lần LN |
-| 40 | **BVH** | Bảo hiểm | +24% | −7% | 30 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -1,71 lần LN |
-| 41 | **HDG** | Năng lượng, bất động sản | +15% | −16% | 29 | THEO DÕI | — |
-| 42 | **KSB** | Đá xây dựng, KCN | +19% | −34% | 29 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,31 lần LN |
-| 43 | **NLG** | Bất động sản | +19% | −21% | 27 | THEO DÕI | 🔴 EPS công bố chỉ bằng 0,81 lần LN/cp (năm 1,20, 0,94) — mô hình chưa trừ phần không về cổ đông; 🔴 tiền từ kinh doanh 4 quý chỉ -2,27 lần LN |
-| 44 | **DXS** | Môi giới bất động sản | +16% | −23% | 26 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -2,77 lần LN |
-| 45 | **OIL** | Phân phối xăng dầu | +16% | −34% | 23 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,64 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
+| 12 | **ACV** | Hạ tầng hàng không | +19% | −16% | 41 | THEO DÕI | — |
+| 13 | **VCB** | Ngân hàng | +28% | +5% | 41 | THEO DÕI | — |
+| 14 | **VVS** | Phân phối xe tải | +25% | −34% | 41 | THEO DÕI | — |
+| 15 | **NAB** | Ngân hàng | +37% | +2% | 40 | THEO DÕI | dự phòng 9T giảm −79% — lợi nhuận được đỡ |
+| 16 | **PVT** | Vận tải dầu khí | +18% | −29% | 40 | THEO DÕI | — |
+| 17 | **VIB** | Ngân hàng | +39% | +3% | 40 | THEO DÕI | 🔴 vướng cổng cứng máy sàng: nợ xấu 3.2% > 3% và bao phủ 42% < 50% |
+| 18 | **ANV** | Thủy sản (cá tra) | +22% | −22% | 39 | THEO DÕI | — |
+| 19 | **HPG** | Thép | +19% | −39% | 39 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
+| 20 | **TNG** | Dệt may | +60% | −20% | 39 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,14 lần LN |
+| 21 | **VRE** | Bất động sản bán lẻ | +25% | −13% | 39 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,18 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
+| 22 | **BMP** | Nhựa xây dựng | +20% | −6% | 38 | THEO DÕI | tiền từ kinh doanh 4 quý 0,58 lần LN |
+| 23 | **CSV** | Hóa chất | +20% | −27% | 38 | THEO DÕI | — |
+| 24 | **DPG** | Xây dựng, thủy điện | +24% | −24% | 38 | THEO DÕI | 2026E cần Q4 ~161 tỷ = 1,6 lần bình quân 3 quý |
+| 25 | **MSN** | Tiêu dùng, bán lẻ, tài nguyên | +19% | −43% | 38 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,13 lần LN; kịch bản xấu −43%; máy cờ đỉnh chu kỳ lợi nhuận |
+| 26 | **PVP** | Vận tải dầu khí | +24% | −28% | 38 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
+| 27 | **HHV** | Hạ tầng giao thông (BOT) | +18% | −17% | 37 | THEO DÕI | 🔴 vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.2 > 6; 2026E cần Q4 ~257 tỷ = 1,5 lần bình quân 3 quý |
+| 28 | **PAN** | Nông nghiệp, thực phẩm | +47% | −21% | 37 | THEO DÕI | máy cờ đỉnh chu kỳ lợi nhuận |
+| 29 | **REE** | Điện, hạ tầng, cơ điện | +24% | −9% | 37 | THEO DÕI | — |
+| 30 | **POW** | Điện | +45% | −24% | 36 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ 0,20 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
+| 31 | **DPR** | Cao su, khu công nghiệp | +19% | −27% | 35 | THEO DÕI | — |
+| 32 | **VGS** | Thép (ống thép) | +27% | −38% | 35 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,39 lần LN |
+| 33 | **VHC** | Thủy sản (cá tra) | +25% | −22% | 35 | THEO DÕI | tiền từ kinh doanh 4 quý 0,38 lần LN |
+| 34 | **CTD** | Xây dựng | +18% | −31% | 33 | THEO DÕI | — |
+| 35 | **MZG** | Giấy, bao bì | +26% | −46% | 33 | THEO DÕI | kịch bản xấu −46%; máy cờ đỉnh chu kỳ lợi nhuận |
+| 36 | **TCM** | Dệt may | +17% | −25% | 32 | THEO DÕI | — |
+| 37 | **VCG** | Xây dựng | +20% | −12% | 31 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,75 lần LN |
+| 38 | **BVH** | Bảo hiểm | +24% | −7% | 30 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -1,71 lần LN |
+| 39 | **HDG** | Năng lượng, bất động sản | +15% | −16% | 29 | THEO DÕI | — |
+| 40 | **KSB** | Đá xây dựng, KCN | +19% | −34% | 29 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,31 lần LN |
+| 41 | **NLG** | Bất động sản | +19% | −21% | 27 | THEO DÕI | 🔴 EPS công bố chỉ bằng 0,81 lần LN/cp (năm 1,20, 0,94) — mô hình chưa trừ phần không về cổ đông; 🔴 tiền từ kinh doanh 4 quý chỉ -2,27 lần LN |
+| 42 | **DXS** | Môi giới bất động sản | +16% | −23% | 26 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -2,77 lần LN |
+| 43 | **OIL** | Phân phối xăng dầu | +16% | −34% | 23 | THEO DÕI | 🔴 tiền từ kinh doanh 4 quý chỉ -0,64 lần LN; máy cờ đỉnh chu kỳ lợi nhuận |
 
 ## Cờ đỏ số liệu (52 mã)
 
@@ -118,7 +116,7 @@ Chỉ Tầm soát tay mới đưa một mã thành READY.
 
 ## Loại (tiềm năng < +15% hoặc không định giá)
 
-TPB (+78%), GAS (+3%), IDC (+25%), VNM (+5%), SAB (+13%), HVN (+12%), PHP (+14%), TCB (+12%), PC1 (+7%), DCM (+2%), DGW (+14%), DRI (+13%), HAG (+5%), MBS (+7%), TV2 (+0%), GVR (−0%), PHR (−2%), TCX (−3%), VEA (+14%), VHM (+12%), MCH (−7%), NT2 (+0%), PVS (+3%), BID (+2%), BSR (+4%), DBC (+3%), DGC (+2%), OCB (−18%), VIC (−60%), GMD (+11%), KLB (−6%), VSC (+9%), KDC (−51%), ABB (−9%), LPB (−0%), NVL (+4%), SSI (+3%), VC3 (−38%), DIG (+10%), DPM (+3%), FRT (+12%), MVN (−16%), PLX (−22%), PVD (−0%), CDC (−30%), DXG (−1%), EIB (KĐG), HSG (+7%), KDH (+8%), MSR (−24%), NKG (+8%), SHS (+7%), SZC (−10%), VND (+10%), GEX (−8%), HDB (−17%), KBC (+5%), OPC (+1%), BVS (+1%), LGC (−51%), SHI (−23%), TIG (−4%), VFS (+7%), VJC (−47%), VTZ (−2%), EVF (KĐG), IJC (+13%), MSB (−51%), SJS (−18%), HHS (+10%), NAF (−17%), ORS (−10%), SAM (+11%), TAL (+1%), FTS (−7%), KHG (+2%), PET (−35%), SSB (KĐG), STB (−33%), BAF (−43%), BCM (−3%), BSI (+6%), DSE (−15%), HCM (−40%), HUT (−3%), VTP (−25%), VCI (−7%), KOS (−9%), SBT (−35%), TCH (+4%), CII (+1%), CTS (−37%), HDC (+4%), HNG (KĐG), MST (−5%), NVB (KĐG), PDR (−22%), PNJ (−28%), VDS (−17%), VIX (−6%), VPL (−72%), CEO (−19%), DCL (−12%), HHP (+6%), VPI (−60%)
+TPB (+78%), GAS (+3%), IDC (+25%), VNM (+5%), HAH (+19%), VCP (+36%), SAB (+13%), HVN (+12%), PHP (+14%), TCB (+12%), PC1 (+7%), DCM (+2%), DGW (+14%), DRI (+13%), HAG (+5%), MBS (+7%), TV2 (+0%), GVR (−0%), PHR (−2%), TCX (−3%), VEA (+14%), VHM (+12%), MCH (−7%), NT2 (+0%), PVS (+3%), BID (+2%), BSR (+4%), DBC (+3%), DGC (+2%), OCB (−18%), VIC (−60%), GMD (+11%), KLB (−6%), VSC (+9%), KDC (−51%), ABB (−9%), LPB (−0%), NVL (+4%), SSI (+3%), VC3 (−38%), DIG (+10%), DPM (+3%), FRT (+12%), MVN (−16%), PLX (−22%), PVD (−0%), CDC (−30%), DXG (−1%), EIB (KĐG), HSG (+7%), KDH (+8%), MSR (−24%), NKG (+8%), SHS (+7%), SZC (−10%), VND (+10%), GEX (−8%), HDB (−17%), KBC (+5%), OPC (+1%), BVS (+1%), LGC (−51%), SHI (−23%), TIG (−4%), VFS (+7%), VJC (−47%), VTZ (−2%), EVF (KĐG), IJC (+13%), MSB (−51%), SJS (−18%), HHS (+10%), NAF (−17%), ORS (−10%), SAM (+11%), TAL (+1%), FTS (−7%), KHG (+2%), PET (−35%), SSB (KĐG), STB (−33%), BAF (−43%), BCM (−3%), BSI (+6%), DSE (−15%), HCM (−40%), HUT (−3%), VTP (−25%), VCI (−7%), KOS (−9%), SBT (−35%), TCH (+4%), CII (+1%), CTS (−37%), HDC (+4%), HNG (KĐG), MST (−5%), NVB (KĐG), PDR (−22%), PNJ (−28%), VDS (−17%), VIX (−6%), VPL (−72%), CEO (−19%), DCL (−12%), HHP (+6%), VPI (−60%)
 
 ## Công thức điểm máy
 
