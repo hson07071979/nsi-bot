@@ -1,0 +1,117 @@
+name: Toàn cảnh — nhận định Claude (gói Claude, không tốn tiền API)
+
+# Như watchlist: mỗi lần web cập nhật xong (lượt hằng ngày hoặc đăng dự phòng) thì chạy.
+# Đã có nhận định đạt khung cho đúng ngày số liệu đang đăng → dừng ngay, KHÔNG gọi Claude.
+# Chưa có → Claude (claude-code-action, đăng nhập bằng gói Pro/Max qua CLAUDE_CODE_OAUTH_TOKEN) viết theo
+# toan_canh_khung.md; máy kiểm lại (toan_canh_ld.py kiem), lưu port-data rồi bấm đăng dự phòng để web hiện ngay.
+# Claude chỉ được đọc file, ghi 1 file ld_moi.json và chạy đúng 1 lệnh kiểm; git/đăng do các bước máy làm.
+on:
+  workflow_run:
+    workflows: ['Cập nhật Nguyễn Sơn Invest', 'Đăng dự phòng Phân tích + Toàn cảnh (không cần FireAnt)']
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: toan-canh-nhan-dinh
+  cancel-in-progress: false
+
+permissions:
+  contents: write     # ghi port-data
+  actions: write      # bấm workflow đăng dự phòng
+  id-token: write     # claude-code-action cần
+
+jobs:
+  viet:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    timeout-minutes: 20
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kiểm rẻ — đã có nhận định cho ngày số liệu đang đăng chưa?
+        id: kiem
+        env:
+          CHU:  ${{ vars.PAGES_OWNER }}
+          REPO: ${{ vars.PAGES_REPO }}
+        run: |
+          set -e
+          U="https://raw.githubusercontent.com/${CHU}/${REPO}/main"
+          curl -sfL "$U/phan_tich/toan_canh.json" -o toan_canh.json || { echo "chay=0" >> $GITHUB_OUTPUT; echo "web chưa có toan_canh.json"; exit 0; }
+          curl -sfL "$U/index.html" -o index_web.html || true
+          git fetch -q --depth=1 origin port-data
+          git show FETCH_HEAD:port/state/toan_canh/luan_diem.json > tc_cu.json 2>/dev/null || echo 'null' > tc_cu.json
+          python - <<'EOF' >> $GITHUB_OUTPUT
+          import json, toan_canh_ld as L
+          T = json.load(open('toan_canh.json', encoding='utf-8'))
+          cu = json.load(open('tc_cu.json', encoding='utf-8'))
+          ok = isinstance(cu, dict) and cu.get('ngay_so_lieu') == T.get('ngay') and not L.kiem(cu, T.get('ngay'))
+          print('chay=' + ('0' if ok or not T.get('ngay') else '1'))
+          print('ngay=' + str(T.get('ngay')))
+          EOF
+          cat $GITHUB_OUTPUT
+
+      - name: Gói số liệu cho người viết
+        if: steps.kiem.outputs.chay == '1'
+        run: python toan_canh_ld.py dau_vao toan_canh.json index_web.html > tc_dau_vao.json
+
+      - name: Claude viết nhận định (gói Claude)
+        if: steps.kiem.outputs.chay == '1'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Viết phần NHẬN ĐỊNH cho trang "Toàn cảnh thị trường" của Nguyễn Sơn Invest, phiên số liệu ${{ steps.kiem.outputs.ngay }}.
+            1. Đọc toan_canh_khung.md và làm ĐÚNG từng điều (khung, giọng văn, không hô hào mua bán, không nhắc AI).
+            2. Số liệu: tc_dau_vao.json (chỉ dùng số trong file này, không bịa số, không đoán điểm VN-Index).
+               Nhận định phiên trước: tc_cu.json (để so hôm nay đổi gì; null = chưa có).
+            3. Ghi kết quả vào file ld_moi.json (một object JSON đúng khung, ngay_so_lieu = "${{ steps.kiem.outputs.ngay }}").
+            4. Chạy: python toan_canh_ld.py kiem ld_moi.json toan_canh.json — phải in ĐẠT; chưa đạt thì sửa file rồi chạy lại.
+            Không làm gì khác, không đọc file khác, không sửa file nào ngoài ld_moi.json. Tiết kiệm: đọc mỗi file 1 lần.
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 12
+            --permission-mode default
+            --allowedTools "Read,Write,Edit,Bash(python toan_canh_ld.py kiem ld_moi.json toan_canh.json)"
+
+      - name: Máy kiểm lại và lưu về port-data
+        id: luu
+        if: steps.kiem.outputs.chay == '1'
+        run: |
+          set -e
+          test -f ld_moi.json || { echo "::warning::Claude không ghi ld_moi.json — web giữ số liệu như cũ"; exit 0; }
+          python - <<'EOF'
+          import datetime as dt, json, toan_canh_ld as L
+          x = json.load(open('ld_moi.json', encoding='utf-8'))
+          ngay = json.load(open('toan_canh.json', encoding='utf-8'))['ngay']
+          x['ngay_so_lieu'] = ngay
+          x['viet_luc'] = dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime('%Y-%m-%dT%H:%M+07:00')
+          x['tac_gia'] = 'claude-code-action'
+          loi = L.kiem(x, ngay)
+          if loi:
+              raise SystemExit('KHÔNG ĐẠT: ' + '; '.join(loi[:4]))
+          json.dump(x, open('ld_moi.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          EOF
+          N=${{ steps.kiem.outputs.ngay }}
+          rm -rf _pd && git clone -q --depth 1 -b port-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" _pd
+          F=_pd/port/state/toan_canh && mkdir -p $F/lich_su
+          cp ld_moi.json $F/luan_diem.json
+          [ -f $F/lich_su/$N.json ] || cp ld_moi.json $F/lich_su/$N.json
+          cd _pd
+          git config user.name  "Bot Nguyễn Sơn Invest"
+          git config user.email "bot@users.noreply.github.com"
+          git add port/state/toan_canh
+          git commit -qm "Toàn cảnh: nhận định phiên $N (Claude)"
+          for i in 1 2 3; do git pull --rebase -q origin port-data && git push -q origin HEAD:port-data && break; sleep 5; done
+          echo "da_luu=1" >> $GITHUB_OUTPUT
+
+      - name: Đăng lại để web hiện nhận định
+        if: steps.luu.outputs.da_luu == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dang_phan_tich.yml --ref main

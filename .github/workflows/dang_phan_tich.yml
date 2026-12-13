@@ -52,13 +52,11 @@ jobs:
 
       - name: Ghép trang và đăng
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # nhận định Toàn cảnh — thiếu thì bỏ qua
           TOKEN: ${{ secrets.PAGES_TOKEN }}
           CHU:   ${{ vars.PAGES_OWNER }}
           REPO:  ${{ vars.PAGES_REPO }}
         run: |
           set -e
-          pip install -q anthropic || echo "::warning::không cài được anthropic"
           git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${CHU}/${REPO}.git" public
           python dang_phan_tich.py public
           cd public
