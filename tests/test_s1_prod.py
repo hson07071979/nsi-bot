@@ -185,7 +185,7 @@ def test_no_stale_top105_or_breakeven_in_active_layers():
     assert 'luật về bờ' not in open('site/p15.js', encoding='utf-8').read()
     assert "'exit_rules.py'" in open('publish.py', encoding='utf-8').read()
     assert 'exit_rules.py' in open('.github/workflows/daily.yml', encoding='utf-8').read()
-    assert "'exit_rules.js'" in open('build_site2.py', encoding='utf-8').read()
+    assert "'exit_rules.js'" in open('site_ghep.py', encoding='utf-8').read()
 
 
 if __name__ == '__main__':
