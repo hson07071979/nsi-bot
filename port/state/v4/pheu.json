@@ -203,16 +203,16 @@
    "ngay": "2026-12-10"
   },
   "MCH": {
-   "diem": 43.0,
+   "diem": 42.0,
    "thanh_phan": {
     "catalyst": 9.0,
     "bang_chung": 11.0,
     "dinh_gia": 9.0,
     "chat_luong": 13.0,
-    "thoi_diem": 1.0
+    "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 1 (nền 15% chưa chặt −3; khối lượng 130% mức thường — không xiết −4; thanh khoản lớn: hạng 13/120 −2) → 1"
+    "thời điểm 7 vượt thế nền máy đo 0 (nền 15% chưa chặt −3; khối lượng 130% mức thường — không xiết −4; ĐÔNG NGƯỜI: GTGD TB20 292 tỷ, hạng 14/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -324,7 +324,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 385 tỷ, hạng 7/120 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; ĐÔNG NGƯỜI: GTGD TB20 390 tỷ, hạng 7/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -392,57 +392,74 @@
   "VRE"
  ],
  "hang_cho": [
+  "BMP",
+  "VHC",
+  "DSE",
+  "KSB",
   "VGC",
-  "SHB",
-  "DXG",
   "DGW",
-  "NT2",
+  "PHR",
+  "DXG",
+  "DRI",
+  "DPR",
+  "TNG",
   "PHP",
   "IDC",
   "MWG",
-  "EIB",
+  "NT2",
+  "IJC",
+  "DGC",
+  "VAB",
+  "CSV",
   "ACV",
-  "DCM",
   "PVP",
-  "BID",
-  "SHS",
-  "BVS",
-  "SJS",
-  "KHG",
-  "PLX",
+  "SHB",
   "OIL",
+  "TV2",
+  "DCM",
+  "BVS",
+  "KHG",
   "VSC",
+  "SAM",
   "DBC",
+  "SJS",
+  "PLX",
+  "VDS",
+  "VCG",
+  "ANV",
   "DIG",
   "VND",
   "KBC",
-  "VCG",
-  "ANV",
-  "TCB",
+  "EIB",
   "REE",
+  "TCB",
+  "BID",
+  "SHS",
+  "HSG",
   "HCM",
   "EVF",
-  "HSG",
-  "GEE",
   "SSI",
   "VCI",
   "MZG",
-  "NKG",
-  "SZC",
-  "PVD",
+  "VGS",
   "HDG",
-  "VTP",
-  "TCH",
-  "SSB",
+  "TCM",
   "VCB",
   "POW",
+  "GEE",
   "PAN",
+  "NKG",
+  "PVD",
+  "SZC",
+  "VTP",
+  "SSB",
   "CEO",
   "VPB",
   "CTD",
+  "TCH",
   "LPB",
-  "VIX",
-  "GMD"
+  "GMD",
+  "VIX"
  ],
  "vuong_cong": {
   "BAF": [
@@ -467,6 +484,10 @@
   "HHV": [
    "nợ vay ròng/EBITDA 7.2 > 6"
   ],
+  "HNG": [
+   "nợ vay ròng/EBITDA 853.4 > 6",
+   "bao phủ lãi vay -1.3 < 1,5"
+  ],
   "HUT": [
    "bao phủ lãi vay 1.3 < 1,5"
   ],
@@ -474,11 +495,18 @@
    "nợ vay ròng/EBITDA 10.0 > 6",
    "bao phủ lãi vay 1.3 < 1,5"
   ],
+  "MST": [
+   "bao phủ lãi vay 1.2 < 1,5"
+  ],
   "NVB": [
    "nợ xấu 4.9% > 3% và bao phủ 25% < 50%"
   ],
   "PDR": [
    "nợ vay ròng/EBITDA 7.7 > 6"
+  ],
+  "SHI": [
+   "nợ vay ròng/EBITDA 8.5 > 6",
+   "bao phủ lãi vay 1.3 < 1,5"
   ],
   "STB": [
    "nợ xấu 7.3% > 3% và bao phủ 35% < 50%"

@@ -4,22 +4,22 @@
   "vi_the": "state/v4/so_gia_lap_v4.json",
   "dau_tu": "state/v4/tam_soat (Tầm soát V4)",
   "bang_chung": "state/v4/facts + DATA.funda trang",
-  "ro": "ro_120 phiên bản 1"
+  "ro": "ro_120 phiên bản 2"
  },
  "thong_ke": {
   "nghien_cuu": {
-   "THEO_DOI": 117,
+   "THEO_DOI": 147,
    "TOP20": 3
   },
   "bang_chung": {
-   "PARTIAL": 120
+   "PARTIAL": 150
   },
   "dau_tu": {
-   "NOT_READY": 119,
+   "NOT_READY": 149,
    "READY": 1
   },
   "vi_the": {
-   "NO_POSITION": 120
+   "NO_POSITION": 150
   }
  },
  "mau_thuan": [],
@@ -115,6 +115,21 @@
    "tam_soat_ngay": ""
   },
   "BID": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "BMP": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -234,6 +249,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "CSV": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "CTD": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -263,6 +293,21 @@
    "trong_ro": true,
    "tam_soat": "CONFIRMED",
    "tam_soat_ngay": "2026-12-13"
+  },
+  "CTR": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
   },
   "CTS": {
    "nghien_cuu": "THEO_DOI",
@@ -310,6 +355,21 @@
    "tam_soat_ngay": ""
   },
   "DCM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "DGC": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -385,6 +445,51 @@
    "tam_soat_ngay": ""
   },
   "DPM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "DPR": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "DRI": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "doi_chieu": 0,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "DSE": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -684,6 +789,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "HHS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "HHV": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -691,6 +811,21 @@
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
    ],
    "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "HNG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "doi_chieu": 0,
    "dau_tu": "NOT_READY",
    "vi_the": {
     "trang_thai": "NO_POSITION"
@@ -774,7 +909,37 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "IJC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "KBC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "KDC": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -819,7 +984,52 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "KLB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "KOS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "KSB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "LGC": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -925,6 +1135,36 @@
    "tam_soat_ngay": ""
   },
   "MSR": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "doi_chieu": 0,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "MST": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "MVN": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -1209,6 +1449,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "PHR": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "PLX": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -1344,6 +1599,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "SAM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "SBT": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -1360,6 +1630,21 @@
    "tam_soat_ngay": ""
   },
   "SHB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "SHI": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -1464,6 +1749,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "TAL": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "TCB": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -1494,6 +1794,21 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "TCM": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "TCX": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -1509,7 +1824,67 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "TIG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "TNG": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "TPB": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "TV2": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "VAB": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -1584,6 +1959,36 @@
    "tam_soat": null,
    "tam_soat_ngay": ""
   },
+  "VCP": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "trang không có bảng 12 quý để đối chiếu chéo"
+   ],
+   "doi_chieu": 0,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "VDS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
   "VEA": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
@@ -1600,6 +2005,36 @@
    "tam_soat_ngay": ""
   },
   "VGC": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "VGS": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "VHC": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
@@ -1810,6 +2245,21 @@
    "tam_soat_ngay": ""
   },
   "VTZ": {
+   "nghien_cuu": "THEO_DOI",
+   "bang_chung": "PARTIAL",
+   "bang_chung_chi_tiet": [
+    "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
+   ],
+   "doi_chieu": 4,
+   "dau_tu": "NOT_READY",
+   "vi_the": {
+    "trang_thai": "NO_POSITION"
+   },
+   "trong_ro": true,
+   "tam_soat": null,
+   "tam_soat_ngay": ""
+  },
+  "VVS": {
    "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
