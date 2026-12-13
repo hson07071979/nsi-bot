@@ -34,18 +34,18 @@ Các mã còn lại đều có lý do cụ thể để **chưa** giải ngân:
 Nếu muốn thêm mã thứ hai: ứng viên gần nhất là MWG sau BCTC Q4 (cuối 1/2027), với điều kiện CFO cải thiện.
 Mã ngân hàng thứ hai (MBB) chỉ vào khi bao phủ cải thiện; trần ngân hàng còn dư 22%.
 
-## Lỗi kiểm toán phát hiện trong rổ 150 (cần anh Sơn quyết)
+## Lỗi kiểm toán — anh Sơn duyệt 13/12/2026, đã xử lý
 
-1. **VNM — quỹ khen thưởng phúc lợi:** đã sửa trong `mo_hinh/vnm.py`; báo cáo dựng lại.
-   - Các doanh nghiệp khác có trích quỹ lớn (thường là DN nhà nước: GAS, PLX, BSR, DGC…) cũng cần kiểm cùng lỗi này.
-   - Chưa sửa hàng loạt vì phải đọc tỷ lệ trích của từng mã.
-2. **MWG — lợi nhuận chưa phân phối +11.400 tỷ trong Q3** chủ yếu là chênh lệch ghi thẳng vào vốn khi ĐMX phát hành (~8.368 tỷ), không phải lãi kinh doanh, không chia cổ tức được. Mô hình không dùng khoản này — chỉ ghi để không ai đọc nhầm ROE.
-3. **Ngân hàng chạm sàn P/B 0,4** (EIB, SSB, NVB, EVF) cho giá trị cơ sở −60%: đây là do sàn mô hình, không phải nhận định. Nên đổi sang "không định giá" hoặc dùng ROE chuẩn hóa.
-4. **CTG bản cũ:**
-   - "Nợ xấu +2,8%" là so với quý trước; so với đầu năm là +17,6%.
-   - Nợ nhóm 3–4 tăng khoảng 5 lần.
-   - Đã ghi trong `CTG.md` và bản brief.
-5. **COE ngân hàng 15,5%** (anh Sơn hạ từ 17% ngày 11/12): CTG ở COE 17% vẫn ~41,5 nghìn (+40%). Các ngân hàng có P/B cơ sở dưới p10 lịch sử (ACB, BID, HDB, MSB, OCB, VCB, VIB) nhạy hơn.
+1. **Quỹ khen thưởng phúc lợi.**
+   - Dò cả rổ bằng EPS công bố (kho facts, isa23) so với LN cổ đông/cp. Áp `quy_ktpl` (EPS = LN × (1 − quỹ) / cp) cho các mã lệch ổn định nhiều quý/năm.
+   - **VNM** 10% (BCTC Q3 KPMG): 63,3 → 57,0 nghìn.
+   - **PLX** 30% (BCTN 2025: LN mẹ 2.675 tỷ, EPS 1.472 đ): 33,2 → 23,3 nghìn — chuyển TIÊU CỰC.
+   - **DCM** 12%: 33,7 → 29,6. **DPM** 10%: 19,6 → 17,7. **VHC** 6,5%: 60,3 → 56,4. **SZC** 8% (định giá P/B, gần như không đổi).
+   - Chưa áp: mã thiếu EPS trong kho (CTG, MBB, TCB, SSI, DGC, BMP, PHR…), mã lệch không ổn định (NLG, HHP, BCM ~4%). Ngân hàng định giá P/B nên ảnh hưởng nhỏ.
+2. **Ngân hàng chạm sàn P/B 0,4** (EIB, SSB, NVB, EVF) → chuyển **không định giá** (ROE 4 quý 0,7–9,7% dưới chi phí vốn); định giá lại khi ROE ổn định > 10%.
+3. **CTG vào port V4:** phiếu chấm 55 → 60 và hồ sơ Tầm soát CONFIRMED đã ghi vào port-data (`port/state/v4/cham/CTG.json`, `tam_soat/CTG.json`), review 15/2/2027. Mô phỏng phễu với state mới: CTG qua Top 20 → Pitch 8 → Tầm soát 5 → READY 8%; lượt chạy port kế tiếp sẽ vào sổ giả lập V4. VNM phiếu chấm định giá 15 → 9 (còn 50 điểm, dừng ở Top 20).
+
+Còn mở (không thuộc 3 ý đã duyệt): MWG lợi nhuận chưa phân phối +11.400 tỷ Q3 phần lớn là chênh lệch vốn khi ĐMX phát hành (~8.368 tỷ), không phải lãi; COE ngân hàng 15,5% nhạy với ACB, BID, HDB, MSB, OCB, VCB, VIB.
 
 ## Trang khách hàng
 

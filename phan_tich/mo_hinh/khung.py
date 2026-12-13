@@ -37,9 +37,10 @@ def _q(S, k, n=7):
 
 
 # ---------------------------------------------------------------- doanh nghiệp
-def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=None, chia=0.3):
+def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=None, chia=0.3, quy=0.0):
     """q4: dict(dt, bien, bh, ql, khac). kb: {k: dict(dt, bien, bh, ql, khac)} (tỷ). pe: {k: P/E}.
-    a25: ghi đè số 2025A (khi BCTC 2025 không so sánh được, vd FPT tách FPT Telecom)."""
+    a25: ghi đè số 2025A (khi BCTC 2025 không so sánh được, vd FPT tách FPT Telecom).
+    quy: tỷ lệ LN cổ đông trích quỹ khen thưởng phúc lợi trước khi tới cổ đông (EPS công bố đã trừ) — audit 13/12/2026."""
     S = so_lieu(ma); cp = S['cp_trieu']; gia = gia or S['gia']
     Q = S['ky'][-7:]
     D = {k: _q(S, k) for k in ('dt', 'lg', 'bh', 'ql', 'lntt', 'lnm', 'cfo')}
@@ -56,10 +57,10 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=Non
     for k in KS:
         x = dict(kb[k]); x['lg'] = x['dt'] * x['bien']; x['lntt'] = x['lg'] - x['bh'] - x['ql'] + x['khac']; x['lnm'] = x['lntt'] * tl_ln
         K[k] = x
-    EPS = {k: K[k]['lnm'] / cp * 1000 for k in KS}
+    EPS = {k: K[k]['lnm'] * (1 - quy) / cp * 1000 for k in KS}
     v26 = (S['vcsh'][-1] if S.get('vcsh') else 0) + S.get('von_them', 0) + q['lnm']
     for k in KS:
-        K[k]['bvps'] = (v26 + K[k]['lnm'] * (1 - chia)) / cp * 1000
+        K[k]['bvps'] = (v26 + K[k]['lnm'] * (1 - quy) * (1 - chia)) / cp * 1000
         K[k]['roe'] = K[k]['lnm'] / ((v26 + v26 + K[k]['lnm'] * (1 - chia)) / 2) if v26 > 0 else None
     if dg == 'pb':
         GT = {k: r100(K[k]['bvps'] * pb[k]) for k in KS}
@@ -79,7 +80,7 @@ def dn(ma, q4, kb, pe, tl_ln, tl_ln_q4=None, a25=None, gia=None, dg='pe', pb=Non
     cau.append(['Thuế, cổ đông thiểu số', du])
     if abs(cau[-1][1]) < 50: cau[-2][1] += cau[-1][1]; cau.pop()
     return dict(loai='dn', ma=ma, S=S, cp=cp, gia=gia, Q=Q, D=D, A=A, q4=q, E=E, K=K, pe=pe, EPS=EPS, GT=GT, TL=TL,
-                dn=dnh, cau=cau, tl_ln=tl_ln, b=b, dg=dg, pb=pb, v26=v26, chia=chia, pe_ngam=pe_ngam)
+                dn=dnh, cau=cau, tl_ln=tl_ln, b=b, dg=dg, pb=pb, v26=v26, chia=chia, pe_ngam=pe_ngam, quy=quy)
 
 
 # ---------------------------------------------------------------- ngân hàng
@@ -140,7 +141,7 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
         else:
             R['dinh_gia'] = dict(phuong_phap=phuong_phap or 'P/E × LN cổ đông 2027E · P/E neo vào lãi suất',
                                  **{k: dict(gia=M['GT'][k], eps=round(M['EPS'][k]), pe=M['pe'][k]) for k in KS})
-        eps = lambda x: round(x / M['cp'] * 1000)
+        eps = lambda x: round(x * (1 - M.get('quy', 0)) / M['cp'] * 1000)
         R['du_phong'] = dict(cot=nam, dong=[
             dict(ten='Doanh thu (tỷ)', gt=[round(A['dt']), round(E['dt']), round(b['dt'])]),
             dict(ten='Biên gộp (%)', gt=[round(A['lg'] / A['dt'] * 100, 1), round(E['bien'] * 100, 1), round(b['bien'] * 100, 1)], dv='%'),
@@ -150,7 +151,8 @@ def ghep(M, ten, nganh, san, tieu_de, tom_tat, luan_diem, catalyst, lop_nsi, gia
             dict(ten='Sổ sách/cp cuối kỳ (đ)', gt=[None, round(M['v26'] / M['cp'] * 1000), round(b['bvps'])]) if laPB else
             dict(ten='P/E tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True),
             *([dict(ten='P/B tại giá hiện tại', gt=[None, None, None], dv='x', may_tinh=True, goc='Sổ sách')] if laPB else [])],
-            ghi=ghi_dp or f'2026E = 9 tháng BCTC + Q4 ước tính. EPS theo {f1(M["cp"])} triệu cổ phiếu.')
+            ghi=ghi_dp or (f'2026E = 9 tháng BCTC + Q4 ước tính. EPS theo {f1(M["cp"])} triệu cổ phiếu'
+                         + (f', sau trích quỹ khen thưởng phúc lợi ~{f0(M["quy"] * 100)}% LN (như EPS công bố).' if M.get('quy') else '.')))
         dong = lambda t, f, **kw: dict(ten=t, gt=[round(f(A)), round(f(E)), round(f(b))], **kw)
         R['trang2'] = dict(
             du_phong_mang=dict(cot=nam, nhom=[dict(ten='Hợp nhất', dong=[

@@ -21,7 +21,7 @@ SPECS = [
            ('Liên tục', 'rui_ro', 'Sức mua tiêu dùng', 'Hàng tiêu dùng thiết yếu ít nhạy, nhưng mảng cao cấp phụ thuộc thu nhập.', 'doanh thu theo ngành hàng', 1)],
       sai=['Doanh thu quý tăng dưới 8%.'], nguon=[('Báo Pháp Luật — MCH Q3', 'https://doanhnhan.baophapluat.vn/masan-consumer-mch-dat-tang-truong-doanh-thu-quy-3-cao-nhat-3-nam-loi-nhuan-9-thang-vuot-5-200-ty-dong.html'),
                                                   ('Báo Pháp Luật — MSN nâng sở hữu MCH', 'https://doanhnhan.baophapluat.vn/tap-doan-masan-msn-bao-lai-9-thang-vuot-moc-10-300-ty-dong-hoan-thanh-som-ke-hoach-nam.html')]),
- dict(ma='EVF', ten='Công ty Tài chính Cổ phần Điện lực (EVNFinance)', nganh='Công ty tài chính', loai='nh', g=(0.0, 0.1, 0.15), dp=(1.6, 1.15, 0.9), coe=(0.20, 0.185, 0.17),
+ dict(ma='EVF', khong_dinh_gia='Không định giá: lãi trên vốn 4 quý chỉ ~9,7%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi; NSI định giá lại khi lãi trên vốn ổn định trên 10%.', ten='Công ty Tài chính Cổ phần Điện lực (EVNFinance)', nganh='Công ty tài chính', loai='nh', g=(0.0, 0.1, 0.15), dp=(1.6, 1.15, 0.9), coe=(0.20, 0.185, 0.17),
       tieu_de='ROE ~10% dưới chi phí vốn — P/B 0,77 là hợp lý, chưa rẻ', cat=[], sai=['Nợ xấu tăng hai quý liên tiếp.'], nguon=[]),
  dict(ma='NAB', ten='Ngân hàng TMCP Nam Á', nganh='Ngân hàng', loai='nh', g=(0.05, 0.12, 0.16), dp=(1.5, 1.1, 0.9), coe=(0.195, 0.18, 0.165),
       tieu_de='ROE ~19% với P/B dưới 1 — rẻ nếu chất lượng tài sản giữ được', cat=[], sai=['Nợ xấu vượt 3%.'], nguon=[]),
@@ -69,7 +69,8 @@ SPECS = [
       bay='Lợi nhuận 2026 có khoản miễn giảm lãi một lần — P/E 5 là ảo. Mô hình bỏ khoản này khỏi 2027.', sai=['LN lõi quý dưới 250 tỷ.'],
       nguon=[('Báo Pháp Luật — 9 tháng', 'https://doanhnhan.baophapluat.vn/hoang-anh-gia-lai-hag-lai-9-thang-vuot-2-400-ty-dong-chi-phi-phat-trien-vuon-ca-phe-phinh-to.html'),
              ('VNBusiness — miễn giảm lãi trái phiếu', 'https://vnbusiness.vn/hagl-lai-nghin-ty-bau-duc-bat-day-co-phieu-van-tam-lo.html')]),
- dict(ma='DPM', ten='Tổng Công ty Phân bón và Hóa chất Dầu khí (Đạm Phú Mỹ)', nganh='Phân bón', loai='dn', pe=(9, 11, 13), g=(-0.2, -0.08, 0.05), db=(-5, -2.5, 0),
+ dict(ma='DPM', quy_ktpl=0.1,  # quỹ KTPL: EPS công bố 2025 ≈ 0,90 LN/cp
+      ten='Tổng Công ty Phân bón và Hóa chất Dầu khí (Đạm Phú Mỹ)', nganh='Phân bón', loai='dn', pe=(9, 11, 13), g=(-0.2, -0.08, 0.05), db=(-5, -2.5, 0),
       tieu_de='Quý 2 lãi 906 tỷ, quý 3 chỉ 45 tỷ (−81%) — chu kỳ urê đang quay đầu',
       ld=[('−81%', 'LNST Q3', 'Biên co nhanh khi giá urê giảm',
            'Q3 doanh thu 4.128 tỷ nhưng LNST chỉ ~45 tỷ (−81%), bằng 1/10 Đạm Cà Mau. Q2 từng lãi 906 tỷ nhờ giá urê đỉnh (căng thẳng Mỹ – Iran tháng 3). '

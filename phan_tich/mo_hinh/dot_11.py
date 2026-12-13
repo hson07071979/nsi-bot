@@ -8,7 +8,8 @@ CK_TT = ('Liên tục', 'rui_ro', 'Thanh khoản thị trường thấp', 'Lãi 
 BDS_LS = ('Liên tục', 'rui_ro', 'Lãi suất cao làm chậm hấp thụ', 'Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.', 'doanh số bán quý', 2)
 KCN = ('Liên tục', 'catalyst', 'FDI vào khu công nghiệp', 'Nhu cầu thuê đất KCN theo dòng FDI; doanh thu ghi nhận theo đợt bàn giao.', 'diện tích cho thuê mới')
 SPECS = [
- dict(ma='SZC', ten='Công ty Cổ phần Sonadezi Châu Đức', nganh='Bất động sản khu công nghiệp', loai='dn', dg='pb', pb=(0.8, 1.0, 1.2), chia=0.2, g=(-0.2, 0.3, 0.8), db=(-3, 0, 3),
+ dict(ma='SZC', quy_ktpl=0.08,  # quỹ KTPL: EPS công bố 2025 ≈ 0,92 LN/cp
+      ten='Công ty Cổ phần Sonadezi Châu Đức', nganh='Bất động sản khu công nghiệp', loai='dn', dg='pb', pb=(0.8, 1.0, 1.2), chia=0.2, g=(-0.2, 0.3, 0.8), db=(-3, 0, 3),
       tieu_de='Lãi 9 tháng −76% vì hụt bàn giao đất KCN — ROE 5% với P/B 1,15',
       ld=[('−76%', 'LN 9 tháng', 'Hụt thu mảng KCN',
            'Q3 doanh thu 112 tỷ (+30%), LNST 21,6 tỷ (+3,8%) — không đủ bù nửa đầu năm hụt bàn giao đất KCN; 9 tháng LN −76%.', 'Báo Pháp Luật')],
@@ -42,7 +43,7 @@ SPECS = [
              ('DNSE — Q2 lãi giảm 60%', 'https://www.dnse.com.vn/senses/tin-tuc/lai-quy-2-giam-60-kido-moi-hoan-thanh-13-ke-hoach-loi-nhuan-nam-35258588')]),
  dict(ma='SHI', ten='Công ty Cổ phần Quốc tế Sơn Hà', nganh='Gia dụng, inox', loai='dn', dg='pb', pb=(0.6, 0.8, 1.0), chia=0.0, g=(-0.05, 0.05, 0.12), db=(-0.5, 0, 0.5),
       tieu_de='Doanh thu ~3.000 tỷ/quý nhưng lãi ~10 tỷ — ROE ~2%, P/E 59', cat=[], sai=['Lỗ quý.'], nguon=[]),
- dict(ma='NVB', ten='Ngân hàng TMCP Quốc Dân (NCB)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.15, 0.25), dp=(1.5, 1.1, 0.9), coe=(0.21, 0.195, 0.18), q4=dict(nii=1500),
+ dict(ma='NVB', khong_dinh_gia='Không định giá: lãi trên vốn 4 quý chỉ ~5,8%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng tái cơ cấu và tăng vốn; NSI định giá lại khi lãi trên vốn ổn định trên 10%.', ten='Ngân hàng TMCP Quốc Dân (NCB)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.15, 0.25), dp=(1.5, 1.1, 0.9), coe=(0.21, 0.195, 0.18), q4=dict(nii=1500),
       tieu_de='Đang tái cơ cấu: Q4/2024 lỗ hơn 5.000 tỷ, 2026 có lãi lại — P/B 1,8 cho ROE ~6% là đắt',
       cat=[('Liên tục', 'hai_chieu', 'Tái cơ cấu và tăng vốn', 'Đã xử lý mạnh tài sản xấu cuối 2024; lợi nhuận 2026 hồi phục từ nền thấp.', 'nợ xấu, vốn')],
       bay='Lợi nhuận đang hồi phục từ đáy — ROE 2027 vẫn thấp hơn chi phí vốn.', sai=['Thu nhập lãi quý giảm về dưới 1.000 tỷ.', 'Nợ xấu tăng lại sau tái cơ cấu.'], nguon=[]),

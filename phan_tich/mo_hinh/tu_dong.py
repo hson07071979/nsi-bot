@@ -142,9 +142,9 @@ def mo_hinh(sp):
         kb[k] = dict(dt=dt, bien=E_bien + db[i] / 100, bh=E_bh if bh_tuyet is not None else dt * rbh,
                      ql=E_ql if ql_tuyet is not None else dt * max(rql, 0), khac=khs[i])
     if sp.get('dg') == 'pb':
-        M = dn(ma, q4, kb, None, tl, dg='pb', pb=dict(zip(KS, sp['pb'])), chia=sp.get('chia', 0.3))
+        M = dn(ma, q4, kb, None, tl, dg='pb', pb=dict(zip(KS, sp['pb'])), chia=sp.get('chia', 0.3), quy=sp.get('quy_ktpl', 0.0))
     else:
-        M = dn(ma, q4, kb, dict(zip(KS, sp['pe'])), tl)
+        M = dn(ma, q4, kb, dict(zip(KS, sp['pe'])), tl, quy=sp.get('quy_ktpl', 0.0))
     M['khac_mot_lan'] = mot_lan; M['A_kh'] = A_kh
     return M
 

@@ -49,7 +49,8 @@ SPECS = [
       sai=['LN vận hành (trước thu nhập tài chính) quý âm.'],
       nguon=[('Viettimes — Q3', 'https://viettimes.vn/chuoi-nghi-duong-cua-ong-pham-nhat-vuong-bo-tui-hon-10-ty-dong-moi-ngay-post207678.html'),
              ('Znews — Q3, trái phiếu Vingroup', 'https://znews.vn/vinpearl-lai-lon-post1693131.html')]),
- dict(ma='DCM', ten='Công ty Cổ phần Phân bón Dầu khí Cà Mau', nganh='Phân bón', loai='dn', pe=(7, 9, 11), g=(-0.25, -0.1, 0.05), db=(-8, -4, 0),
+ dict(ma='DCM', quy_ktpl=0.12,  # quỹ KTPL: EPS công bố 2024–2025 ≈ 0,87–0,89 LN/cp
+      ten='Công ty Cổ phần Phân bón Dầu khí Cà Mau', nganh='Phân bón', loai='dn', pe=(7, 9, 11), g=(-0.25, -0.1, 0.05), db=(-8, -4, 0),
       tieu_de='Giá urê đưa lợi nhuận 9 tháng +50% — nhưng biên quý 3 đã thu hẹp và cổ phiếu từng giảm 31% từ đỉnh',
       ld=[('2.285', 'tỷ LNST 9 tháng (+49,6%)', 'Chu kỳ giá urê',
            'Q2 LNST 1.067 tỷ (cao nhất 10 quý), biên gộp 29,8%; Q3 doanh thu 5.742 tỷ (+92%) nhưng LNST 430 tỷ, biên gộp thu hẹp, chi phí tài chính ×5. '
@@ -64,7 +65,8 @@ SPECS = [
       ld=[('−42%', 'LN ròng Q3', 'Doanh thu tăng, giá heo giảm',
            'Q3 doanh thu 5.138 tỷ (+6%), LN ròng ~200 tỷ (−42%); Q2 LN ~290 tỷ (−43%). Giá thịt heo Q3 bình quân 56.100 đ/kg; tháng 10 heo hơi 46–49 nghìn đ/kg.', 'CafeF · Người Quan Sát · The Leader')],
       cat=[HEO], sai=['LN quý dưới 100 tỷ.'], nguon=[('CafeF — giá heo, ông lớn chăn nuôi', 'https://cafef.vn/gia-heo-sut-giam-loat-ong-lon-chan-nuoi-bao-loi-nhuan-di-lui-18826111221560848.chn')]),
- dict(ma='PLX', ten='Tập đoàn Xăng dầu Việt Nam (Petrolimex)', nganh='Phân phối xăng dầu', loai='dn', pe=(10, 12, 14), g=(-0.15, -0.05, 0.05), db=(-0.4, -0.2, 0),
+ dict(ma='PLX', quy_ktpl=0.3,  # quỹ KTPL: BCTN 2025: LN mẹ 2.675 tỷ, EPS 1.472đ
+      ten='Tập đoàn Xăng dầu Việt Nam (Petrolimex)', nganh='Phân phối xăng dầu', loai='dn', pe=(10, 12, 14), g=(-0.15, -0.05, 0.05), db=(-0.4, -0.2, 0),
       tieu_de='Lãi quý 3 gấp đôi, biên hoạt động 1,2% — nhưng tồn kho và nợ vay phình to, lợi nhuận đi theo giá dầu',
       ld=[('1,2%', 'biên hoạt động Q3 (cùng kỳ 0,6%)', 'Lợi nhuận đảo chiều theo giá dầu và dự phòng tồn kho',
            'Q1 lỗ 763 tỷ, Q2 lãi 2.809 tỷ (có hoàn nhập ~6.074 tỷ dự phòng tồn kho), Q3 LN cổ đông 1.241 tỷ (+103%). Doanh thu Q3 138.482 tỷ (+66%). '

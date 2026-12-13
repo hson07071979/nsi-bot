@@ -11,7 +11,7 @@
  "gia_tham_chieu": 17250.0,
  "ngay_gia": "2026-12-10",
  "tieu_de": "Quý 2 lãi 906 tỷ, quý 3 chỉ 45 tỷ (−81%) — chu kỳ urê đang quay đầu",
- "tom_tat": "LN cổ đông 2026E ~1.704 tỷ (+59%). Cơ sở 2027: 1.213 tỷ (−29%), P/E 11 → 19,6 nghìn đ (+13,6%). ",
+ "tom_tat": "LN cổ đông 2026E ~1.704 tỷ (+59%). Cơ sở 2027: 1.213 tỷ (−29%), P/E 11 → 17,7 nghìn đ (+2,6%). ",
  "luan_diem": [
   {
    "so": "7,4",
@@ -28,10 +28,10 @@
    "nguon": "24hmoney · Stockbiz"
   },
   {
-   "so": "19,6",
+   "so": "17,7",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/E 11: +13,6% so với giá",
-   "noi_dung": "EPS 2027E 1.784 đ × P/E 11 = 19,6 nghìn. Xấu 9,4 (P/E 9); tốt 34,5 (P/E 13).",
+   "tieu_de": "P/E 11: +2,6% so với giá",
+   "noi_dung": "EPS 2027E 1.605 đ × P/E 11 = 17,7 nghìn. Xấu 8,5 (P/E 9); tốt 31,0 (P/E 13).",
    "nguon": "mô hình"
   }
  ],
@@ -58,11 +58,11 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 17,2 nghìn, P/E 7,4 lần. Giá trị cơ sở cao hơn giá 14%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+   "ky_vong_ngam": "Ở 17,2 nghìn, P/E 7,4 lần. Giá trị cơ sở cao hơn giá 3%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
    "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
    "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
-   "ket_luan": "Kịch bản cơ sở +13,6%; kịch bản xấu −45,5%."
+   "ket_luan": "Kịch bản cơ sở +2,6%; kịch bản xấu −50,7%."
   },
   "bon_dk": [
    {
@@ -99,18 +99,18 @@
  "dinh_gia": {
   "phuong_phap": "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
   "xau": {
-   "gia": 9400,
-   "eps": 1046,
+   "gia": 8500,
+   "eps": 941,
    "pe": 9
   },
   "co_so": {
-   "gia": 19600,
-   "eps": 1784,
+   "gia": 17700,
+   "eps": 1605,
    "pe": 11
   },
   "tot": {
-   "gia": 34500,
-   "eps": 2650,
+   "gia": 31000,
+   "eps": 2385,
    "pe": 13
   }
  },
@@ -159,9 +159,9 @@
    {
     "ten": "EPS (đ)",
     "gt": [
-     1578,
-     2506,
-     1784
+     1420,
+     2256,
+     1605
     ]
    },
    {
@@ -175,7 +175,7 @@
     "may_tinh": true
    }
   ],
-  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 679,9 triệu cổ phiếu."
+  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 679,9 triệu cổ phiếu, sau trích quỹ khen thưởng phúc lợi ~10% LN (như EPS công bố)."
  },
  "trang2": {
   "du_phong_mang": {
@@ -272,9 +272,9 @@
     {
      "ten": "EPS 2027E (đ)",
      "gt": [
-      1046,
-      1784,
-      2650
+      941,
+      1605,
+      2385
      ]
     },
     {
@@ -288,9 +288,9 @@
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      9400,
-      19600,
-      34500
+      8500,
+      17700,
+      31000
      ],
      "dam": true
     }
@@ -300,19 +300,19 @@
   "do_nhay": [
    {
     "bien": "P/E ±1 lần",
-    "gt": 1784
+    "gt": 1605
    },
    {
     "bien": "Biên gộp 2027 ±1 điểm %",
-    "gt": 2424
+    "gt": 2433
    },
    {
     "bien": "Doanh thu 2027 ±5%",
-    "gt": 2005
+    "gt": 2012
    },
    {
     "bien": "Chi phí bán hàng + QL ±5%",
-    "gt": 1226
+    "gt": 1230
    }
   ],
   "gia_dinh": [

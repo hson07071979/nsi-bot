@@ -11,7 +11,7 @@
  "gia_tham_chieu": 10800.0,
  "ngay_gia": "2026-12-10",
  "tieu_de": "ROE ~10% dưới chi phí vốn — P/B 0,77 là hợp lý, chưa rẻ",
- "tom_tat": "LN cổ đông 2026E ~1.077 tỷ (+20%). Cơ sở 2027: 1.162 tỷ (+8%), P/B 0,40 → 6,4 nghìn đ (−40,7%). ",
+ "tom_tat": "LN cổ đông 2026E ~1.077 tỷ; cơ sở 2027 1.162 tỷ. Không định giá: lãi trên vốn 4 quý chỉ ~9,7%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi; NSI định giá lại khi lãi trên vốn ổn định trên 10%.",
  "luan_diem": [
   {
    "so": "0,77",
@@ -26,13 +26,6 @@
    "tieu_de": "Quý 3 theo BCTC",
    "nguon": "BCTC hợp nhất",
    "noi_dung": "Q3/2026 thu nhập hoạt động 591 tỷ (−17%), LN cổ đông 279 tỷ (+10%). 9 tháng LN cổ đông 836 tỷ (+14%)."
-  },
-  {
-   "so": "6,4",
-   "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/B 0,40: −40,7% so với giá",
-   "noi_dung": "ROE 2027E 10,1%, chi phí vốn 17,0% → P/B 0,40; sổ sách/cp cuối 2027E 15.905 đ. Xấu 6,2 (P/B 0,40); tốt 10,5 (P/B 0,65).",
-   "nguon": "mô hình"
   }
  ],
  "catalyst": [
@@ -103,7 +96,8 @@
    "gia": 10500,
    "eps": 16168,
    "pe": 0.65
-  }
+  },
+  "khong_dinh_gia": "Không định giá: lãi trên vốn 4 quý chỉ ~9,7%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi; NSI định giá lại khi lãi trên vốn ổn định trên 10%."
  },
  "du_phong": {
   "cot": [
