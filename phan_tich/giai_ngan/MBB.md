@@ -21,3 +21,14 @@ vượt ngưỡng sai_khi 1,8% → luận điểm gãy. Bear thực tế nên co
 **F. Kết luận** — CHƯA ĐẠT. Ba ngưỡng sai_khi: NPL >1,8% (đang 1,67%, sát), bao phủ <75% (84,7%, còn đệm),
 NIM quý <3,6% (4,19%, ổn). Điều kiện nâng lên SẴN SÀNG: Q4 nợ chuyển quá hạn về <0,6%/quý VÀ bao phủ ≥85%.
 Không tốn slot ngân hàng thứ 2 lúc này.
+
+## MỨC 2 — 13/12/2026 · KẾT LUẬN: CHƯA ĐẠT
+Nguồn ngoài (VISC, Báo Mới, baocaocongty — BCTC Q3/2026): LNST 9T ~24.400 tỷ; LNTT Q3 10.330 tỷ (+42%); NII Q3 17.836 tỷ (+37%); nợ xấu 1,67% (+53% YTD, vượt trần tự đặt), nợ dưới tiêu chuẩn gấp đôi; khối ngoại bán ròng mạnh. Repo khớp.
+Thuyết minh (từ nguồn trên): nhóm 2 1,32% (+33bps QoQ), bao phủ 84,7% (từ 93,6%) — CỜ ĐỎ như VPB/ACB.
+Định giá chạy lại (Gordon, g 8%, BVPS 2027 ~20,3k; giá ~18,35k):
+| Kịch bản | ROE | COE | P/B | Giá |
+|---|---|---|---|---|
+| Base báo cáo | — | — | 1,35 | 27,4k (+49%) |
+| Thận trọng (trích thêm) | 18,0% | 16,0% | 1,25 | 25,4k (+38%) |
+| Bear: dự phòng ×2 | 15,0% | 17,0% | 0,78 | 15,8k (−14%) |
+→ Định giá qua ngưỡng nhưng thuyết minh có cờ đỏ (nợ xấu, nhóm 2, bao phủ cùng xấu đi). Chưa đạt. Xem lại khi Q4 nhóm 2 giảm.
