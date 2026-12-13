@@ -69,9 +69,9 @@ R = dict(
         dict(ten='Biên gộp (%)', gt=[round(A['lg'] / A['dt'] * 100, 1), round(E['bien'] * 100, 1), round(B['bien'] * 100, 1)], dv='%'),
         dict(ten='LN cổ đông (tỷ)', gt=[A['lnm'], round(E['lnm']), round(B['lnm'])], dam=True),
         dict(ten='Tăng trưởng', gt=[None, round((E['lnm'] / A['lnm'] - 1) * 100, 1), round((B['lnm'] / E['lnm'] - 1) * 100, 1)], dv='pct'),
-        dict(ten='EPS (đ)', gt=[round(A['lnm'] / M.CP * 1000), round(E['lnm'] / M.CP * 1000), M.EPS['co_so']]),
-        dict(ten='P/E tại giá hiện tại', gt=[round(M.GIA / (A['lnm'] / M.CP * 1000), 1), round(M.GIA / (E['lnm'] / M.CP * 1000), 1), round(M.GIA / M.EPS['co_so'], 1)], dv='x', may_tinh=True),
-    ], ghi='2025A: BCTC. 2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 2.090 triệu cổ phiếu.'),
+        dict(ten='EPS (đ)', gt=[round(A['lnm'] * (1 - M.QUY_KTPL) / M.CP * 1000), round(E['lnm'] * (1 - M.QUY_KTPL) / M.CP * 1000), M.EPS['co_so']]),
+        dict(ten='P/E tại giá hiện tại', gt=[round(M.GIA / (A['lnm'] * (1 - M.QUY_KTPL) / M.CP * 1000), 1), round(M.GIA / (E['lnm'] * (1 - M.QUY_KTPL) / M.CP * 1000), 1), round(M.GIA / M.EPS['co_so'], 1)], dv='x', may_tinh=True),
+    ], ghi='2025A: BCTC. 2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 2.090 triệu cổ phiếu, sau trích quỹ khen thưởng phúc lợi ~10% LN (như EPS công bố).'),
     so_nganh=dict(tieu_chi='P/E 4 quý (NSI tính từ BCTC, giá 10/12/2026)', ma=[
         dict(ma='MCH', pe=22.4), dict(ma='KDC', pe=19.1), dict(ma='SAB', pe=12.1), dict(ma='MSN', pe=10.4)],
         ghi='So với doanh nghiệp tiêu dùng niêm yết trong nước. MCH, KDC có tăng trưởng hoặc biên khác hẳn; SAB, MSN có nợ hoặc chu kỳ riêng — chỉ để định vị, không dùng làm giá mục tiêu.'),

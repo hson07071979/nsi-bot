@@ -67,6 +67,7 @@ function ptCss() {
 .ptld .so{font-size:22px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
 .ptld .nh{font-size:11.5px;color:var(--text-muted)}
 .ptld h4{margin:0 0 4px;font-size:14.5px}
+.ptld .hoi{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
 .ptld p{margin:0;font-size:13.5px;line-height:1.55;color:var(--text-secondary)}
 .ptsrc{display:inline-block;margin-left:4px;font-size:11px;color:var(--text-muted);background:var(--surface-2);border-radius:6px;padding:0 6px}
 .ptkv{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
@@ -253,9 +254,9 @@ async function ptChiTiet(root, ma) {
       <div class="muted" style="font-size:12px;margin-top:16px;text-transform:uppercase;letter-spacing:.06em">${esc(r.ma)} · ${esc(r.ten)} · ${esc(r.nganh)}</div>
       <h2 style="margin:4px 0 6px;font-size:21px;line-height:1.3">${esc(r.tieu_de)}</h2>
       <p style="margin:0 0 10px;font-size:14px;line-height:1.6;color:var(--text-secondary)">${esc(r.tom_tat)}</p>
-      <div class="pth" style="margin-top:14px">Luận điểm đầu tư</div>
+      <div class="pth" style="margin-top:14px">${r.luan_diem_khung === 'ban_kh_v1' ? 'Luận điểm đầu tư — 6 câu hỏi trước khi mua' : 'Luận điểm đầu tư'}</div>
       ${(r.luan_diem || []).map(x => `<div class="ptld"><div><div class="so">${esc(x.so)}</div><div class="nh">${esc(x.nhan)}</div></div>
-        <div><h4>${esc(x.tieu_de)}</h4><p>${esc(x.noi_dung)} <span class="ptsrc">${esc(x.nguon)}</span></p></div></div>`).join('')}
+        <div>${x.hoi ? `<div class="hoi">${esc(x.muc)} · ${esc(x.hoi)}</div>` : ''}<h4>${esc(x.tieu_de)}</h4><p>${esc(x.noi_dung)} <span class="ptsrc">${esc(x.nguon)}</span></p></div></div>`).join('')}
     </div>
     <div>
       <div class="card" style="padding:14px 16px"><div class="pth">Thông tin cổ phiếu</div>
