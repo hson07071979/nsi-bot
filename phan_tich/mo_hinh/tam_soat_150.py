@@ -129,7 +129,9 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'CTR': ('THEO DÕI', 'Chưa đạt'), 'FPT': ('THEO DÕI', 'Chưa đạt'), 'IDC': ('LOẠI', 'Loại'),
            'VGC': ('THEO DÕI', 'Chưa đạt'), 'VPB': ('THEO DÕI', 'Chưa đạt — ứng viên NH thứ 2'),
            'ACB': ('THEO DÕI', 'Chưa đạt — dự bị NH'), 'DHC': ('THEO DÕI', 'Chưa đạt'), 'GEE': ('THEO DÕI', 'Chưa đạt'),
-           'HAH': ('LOẠI', 'Loại — đỉnh chu kỳ'), 'VCP': ('LOẠI', 'Loại — đỉnh thủy văn')}
+           'HAH': ('LOẠI', 'Loại — đỉnh chu kỳ'), 'VCP': ('LOẠI', 'Loại — đỉnh thủy văn'),
+           'ACV': ('LOẠI', 'Loại — LN giảm 2 năm'), 'VCB': ('THEO DÕI', 'Chưa đạt'), 'VVS': ('LOẠI', 'Loại — đỉnh chu kỳ'),
+           'NAB': ('THEO DÕI', 'Chưa đạt'), 'PVT': ('LOẠI', 'Loại — đỉnh cước')}
 
 
 def xep(R, k, d):
