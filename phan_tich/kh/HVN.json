@@ -1,0 +1,290 @@
+{
+ "ma": "HVN",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Giá nhiên liệu làm lãi 9 tháng −42% — năm 2027 phụ thuộc giá Jet A1 hạ nhiệt",
+ "mot_cau": "Vietnam Airlines đã có vốn chủ dương trở lại và doanh thu tăng mạnh, nhưng lợi nhuận bị giá nhiên liệu ăn mòn. Vốn chủ còn mỏng và nghĩa vụ thuê máy bay lớn; NSI thấy giá gần đúng giá trị, rủi ro hai chiều rất rộng.",
+ "muc": {
+  "A": {
+   "so": "4.172 tỷ",
+   "nhan": "lãi sau thuế 9 tháng (−42%)",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — doanh thu tăng, biên giảm mạnh",
+   "noi_dung": "Quý 3 doanh thu 39.168 tỷ (+28,6%), biên gộp khoảng 7,3% (cùng kỳ 12,5%), lãi trước thuế 470 tỷ (−45,7%), lãi sau thuế 319 tỷ; lãi thuộc cổ đông khoảng 145 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 114.480 tỷ (+28,5%), lãi 4.172 tỷ (−42%), chủ yếu từ quý 1; quý 2 lỗ. Chi phí nhiên liệu công ty mẹ quý 3 tăng khoảng 4.360 tỷ (+61%) do căng thẳng Trung Đông. Tiền kinh doanh quý 3 khoảng 4.700 tỷ, nhưng tiền đầu tư âm hơn 11.200 tỷ trong 9 tháng cho đội bay.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Thị trường Tài chính Tiền tệ · vnbusiness · Giáo dục"
+  },
+  "B": {
+   "so": "2,84 triệu ghế",
+   "nhan": "tải cung ứng tháng 7 — số 1 Đông Nam Á",
+   "tone": "trung",
+   "tieu_de": "Hãng hàng không quốc gia, đang tái cơ cấu",
+   "noi_dung": "Vietnam Airlines giữ khoảng 47% thị phần nội địa (năm 2024) và mạng quốc tế rộng, vừa mở thêm Amsterdam, Phuket. Sau giai đoạn lỗ nặng, vốn chủ đã dương trở lại (khoảng 10.200 tỷ) nhờ lãi và đề án tái cơ cấu; cổ phiếu vẫn trong diện cảnh báo. Mỗi 1 USD/thùng giá Jet A1 tương đương khoảng 300 tỷ chi phí/năm; giá bình quân quý 2 khoảng 182 USD/thùng so với kế hoạch 128,5. Phụ thu nhiên liệu nội địa hết hiệu lực từ 30/6/2026, giá vé bị neo bởi khung giá trần.",
+   "nguon": "TCBS · Stockbiz · Báo Pháp Luật"
+  },
+  "C": {
+   "so": "~1.300 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: Tết và giá nhiên liệu",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.316 tỷ (cùng kỳ 330 tỷ) — dựa vào mùa Tết và giá nhiên liệu hạ. Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 11,8% (2026E 10,3%) — lãi cổ đông khoảng 7.515 tỷ. Kế hoạch năm 2026 của chính công ty rất thận trọng (lãi trước thuế 510 tỷ) và đã vượt xa. Chương trình hiện đại hóa đội bay 2026–2030 cần vốn lớn, có thể dẫn đến phát hành thêm cổ phiếu.",
+   "nguon": "Mô hình NSI · Thị trường Tài chính Tiền tệ"
+  },
+  "D": {
+   "so": "+12%",
+   "nhan": "giá trị hợp lý 24,2 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/E 10 cho lãi phục hồi — nhưng vốn mỏng",
+   "noi_dung": "Ở giá tham chiếu 21.550đ (10/12), HVN khoảng 16,5 lần lãi 4 quý (P/E) và 6,5 lần sổ sách vì vốn chủ còn mỏng. NSI định giá trên lãi 2027 cơ sở khoảng 2.415đ/cp nhân P/E 10 (thấp hơn trung vị 12,6 vì rủi ro nhiên liệu và pha loãng): giá trị 24,2 nghìn, cao hơn giá khoảng 12%. Nghĩa vụ thuê máy bay ngoài bảng (khoảng 65.800 tỷ theo TCBS) là khoản nợ thực tế mà P/E không phản ánh.",
+   "nguon": "Mô hình NSI · TCBS"
+  },
+  "E": {
+   "so": "9,8 nghìn",
+   "nhan": "giá trị nếu nhiên liệu cao kéo dài (−55%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: nhiên liệu, tỷ giá và pha loãng",
+   "noi_dung": "Kịch bản xấu: giá nhiên liệu cao kéo dài, doanh thu 2027 chỉ +4%, biên gộp 9,3% — lãi khoảng 3.797 tỷ; với P/E 8, giá trị khoảng 9,8 nghìn (−55%). Chi phí thuê máy bay và nhiên liệu tính bằng USD nên tỷ giá tăng làm chi phí tăng theo. Vốn chủ mỏng khiến một vài quý lỗ có thể đưa vốn chủ về gần 0 lần nữa. Dấu hiệu cần lo: Jet A1 trên 150 USD/thùng kéo dài hoặc kế hoạch phát hành giá thấp.",
+   "nguon": "Mô hình NSI · TCBS"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Hồi phục có thật, nhưng phụ thuộc giá dầu",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 38,9 nghìn (+81%), kịch bản xấu khoảng 9,8 nghìn (−55%). Biên độ hai chiều rất rộng vì lợi nhuận hàng không cực nhạy với giá nhiên liệu. Mua hợp lý hơn khi giá về khoảng 20.500đ hoặc khi giá Jet A1 về dưới 120 USD/thùng ổn định. Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 10.000 tỷ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "39.078 tỷ",
+     "ngoai": "39.168 tỷ (+28,6%)",
+     "khop": "khop",
+     "nguon": "Thị trường Tài chính Tiền tệ"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "470 tỷ",
+     "ngoai": "470 tỷ (−45,7%)",
+     "khop": "khop",
+     "nguon": "Thị trường Tài chính Tiền tệ"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "7,3%",
+     "ngoai": "~7,3% (cùng kỳ 12,5%)",
+     "khop": "khop",
+     "nguon": "Thị trường Tài chính Tiền tệ"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "11.346 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "145 tỷ",
+     "ngoai": "LNST hợp nhất 319 tỷ",
+     "khop": "chu_y",
+     "nguon": "Giáo dục",
+     "ghi": "Kho NSI là lãi cổ đông mẹ ~145 tỷ."
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "3.741 tỷ",
+     "ngoai": "9 tháng LNST 4.172 tỷ (−41,9%)",
+     "khop": "khop",
+     "nguon": "Thị trường Tài chính Tiền tệ"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "11.498 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "10.249 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Chi phí nhiên liệu công ty mẹ quý 3",
+     "nsi": "—",
+     "ngoai": "+~4.360 tỷ (+61,1%)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Thị trường",
+    "y": [
+     "~47% thị phần nội địa.",
+     "Mở Amsterdam, Phuket.",
+     "Số 1 Đông Nam Á về ghế."
+    ]
+   },
+   {
+    "tieu_de": "Chi phí",
+    "y": [
+     "Jet A1 ~182 USD/thùng (quý 2).",
+     "1 USD/thùng ≈ 300 tỷ/năm.",
+     "Hết phụ thu nội địa."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Vốn chủ ~10.200 tỷ.",
+     "Thuê máy bay ~65.800 tỷ.",
+     "Đầu tư đội bay lớn."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 1.300 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±2,4 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Giá Jet A1",
+    "dieu_kien": "≤ 120 USD/thùng",
+    "tac_dong": "Gần kịch bản tốt",
+    "neu_tre": "Trên 150: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "3.797",
+      "7.515",
+      "10.079"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "1.220",
+      "2.415",
+      "3.239"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "8,0",
+      "10,0",
+      "12,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "9.800",
+      "24.200",
+      "38.900"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 16,5 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "39.800",
+    "so_gia": "+85%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 8,0",
+    "gia_tri": "9.800",
+    "so_gia": "−55%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2024 (7,80)",
+    "gia_tri": "9.500",
+    "so_gia": "−56%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 12,0",
+    "gia_tri": "38.900",
+    "so_gia": "+81%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±2,4 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±4,4 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±2,6 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±1,4 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Nhiên liệu cao; doanh thu +4%; biên 9,3%; P/E 8.",
+   "ung_ho": "Vốn mỏng; thuê máy bay; pha loãng.",
+   "phan_bac": "Sản lượng tăng; vốn chủ dương; mạng bay mạnh.",
+   "tac_dong": "Lãi 2027 ~3.797 tỷ, giá trị ~9,8 nghìn (−55%).",
+   "xac_nhan": "Jet A1 > 150 USD.",
+   "bac_bo": "Lãi 2027 > 10.000 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 vượt 10.000 tỷ.",
+   "Jet A1 dưới 110 USD/thùng cả năm 2027."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Thị trường Tài chính Tiền tệ — Vietnam Airlines 9 tháng 2026",
+    "url": "https://thitruongtaichinhtiente.vn/vietnam-airlines-thu-hon-114-000-ty-dong-sau-9-thang-loi-nhuan-dat-gan-4-200-ty-dong-86711.html"
+   },
+   {
+    "ten": "vnbusiness — Vietnam Airlines tăng doanh thu, lợi nhuận chịu sức ép",
+    "url": "https://vnbusiness.vn/vietnam-airlines-tang-doanh-thu-loi-nhuan-van-chiu-suc-ep-lon.html"
+   },
+   {
+    "ten": "Vietstock — TCBS báo cáo phân tích lần đầu HVN",
+    "url": "https://finance.vietstock.vn/downloadedoc/22225"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 3111.8,
+  "ln": [
+   3006,
+   13527,
+   7515
+  ],
+  "buoc_ln": 100,
+  "he": [
+   4,
+   18,
+   10
+  ],
+  "buoc_he": 0.5
+ }
+}

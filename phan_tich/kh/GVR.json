@@ -1,0 +1,293 @@
+{
+ "ma": "GVR",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi quý 3 kỷ lục hơn 3.300 tỷ nhờ giá cao su cao nhất 13 năm và tiền đền bù đất — cả hai khó lặp lại đều",
+ "mot_cau": "Tập đoàn Cao su sở hữu quỹ đất khổng lồ, vừa hưởng lợi giá mủ cao vừa có tiền đền bù khi chuyển đất cao su sang khu công nghiệp. Năm 2026 là năm đỉnh; giá cổ phiếu đã gần đúng giá trị NSI ước tính.",
+ "muc": {
+  "A": {
+   "so": ">3.300 tỷ",
+   "nhan": "lãi cổ đông quý 3 (+76%)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — lãi kỷ lục, có phần đền bù một lần",
+   "noi_dung": "Quý 3 doanh thu khoảng 9.506 tỷ (+2,3%), lãi trước thuế khoảng 4.423 tỷ, lãi thuộc cổ đông hơn 3.300 tỷ (+76%, kỷ lục) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Động lực là giá cao su xuất khẩu tháng 9 khoảng 2.323 USD/tấn (+30%, cao nhất gần 13 năm) và các khoản đền bù đất, cho thuê đất khu công nghiệp. Sau 10 tháng, tập đoàn ước lãi trước thuế gần 6.300 tỷ, vượt kế hoạch năm. Tiền kinh doanh quý 3 khoảng 4.130 tỷ; tiền mặt khoảng 9.900 tỷ, nợ vay chỉ khoảng 2.700 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Viettimes · Dân Việt"
+  },
+  "B": {
+   "so": "2.296 ha",
+   "nhan": "đất cao su chuyển sang khu công nghiệp 2025–2030",
+   "tone": "tot",
+   "tieu_de": "Quỹ đất lớn nhất, chuyển dần sang khu công nghiệp",
+   "noi_dung": "GVR là tập đoàn nhà nước quản lý diện tích cao su lớn nhất cả nước, cùng mảng chế biến gỗ, công nghiệp cao su và khu công nghiệp. Kế hoạch chuyển khoảng 2.296 ha đất cao su sang khu công nghiệp giai đoạn 2025–2030 tạo nguồn đền bù và cho thuê đất (Nam Tân Uyên 3, Hiệp Thạnh, Rạch Bắp...). Giá cao su cao do thiếu hụt nguồn cung toàn cầu; sản lượng xuất khẩu cao su của Việt Nam 9 tháng giảm 15,8% nhưng kim ngạch chỉ giảm 3,7% nhờ giá. Cổ tức tiền 400đ/cp.",
+   "nguon": "KBSV · MBS · 24hmoney · ACBS"
+  },
+  "C": {
+   "so": "~2.800 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: đền bù quý 4 và giá mủ 2027",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.808 tỷ (cùng kỳ 694 tỷ) — dựa vào việc tiếp tục ghi nhận đền bù và mùa khai thác cao điểm. Năm 2027 mô hình cơ sở cho doanh thu +3%, biên gộp 26,7% (2026E 29,2%) và thu nhập tài chính – đền bù khoảng 3.578 tỷ (một nửa năm 2026) — lãi cổ đông khoảng 7.316 tỷ. Giá cao su có thể hạ từ mức đỉnh khi nguồn cung phục hồi. Tiền đền bù đến theo tiến độ phê duyệt của địa phương, khó dự báo.",
+   "nguon": "Mô hình NSI · MBS"
+  },
+  "D": {
+   "so": "0%",
+   "nhan": "giá trị hợp lý 29,3 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/E 16 trên lãi bình thường hóa — đúng giá",
+   "noi_dung": "Ở giá tham chiếu 29.350đ (10/12), GVR khoảng 13,9 lần lãi 4 quý (P/E), thấp hơn mức thấp 10% lịch sử (14,6), và 1,7 lần sổ sách. Nhưng lãi 4 quý ở đỉnh; NSI định giá trên lãi 2027 cơ sở khoảng 1.829đ/cp nhân P/E 16 (thấp hơn trung vị 24,4 vì lợi nhuận đỉnh chu kỳ): giá trị 29,3 nghìn, gần bằng giá. Giá trị quỹ đất dài hạn có thể cao hơn, nhưng thời điểm chuyển đổi kéo dài nhiều năm.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "16,7 nghìn",
+   "nhan": "giá trị nếu giá cao su giảm và đền bù chậm (−43%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: giá mủ, tiến độ đền bù và cổ phiếu nhà nước",
+   "noi_dung": "Kịch bản xấu: giá cao su giảm, doanh thu 2027 giảm 8%, biên gộp 24,2%, đền bù chậm (khoảng 2.147 tỷ) — lãi khoảng 5.125 tỷ; với P/E 13, giá trị khoảng 16,7 nghìn (−43%). Trung Quốc giảm nhập khẩu cao su Việt Nam là rủi ro cho sản lượng. Thủ tục chuyển đổi đất và đền bù phụ thuộc chính quyền địa phương. Dấu hiệu cần lo: giá cao su xuất khẩu dưới 1.900 USD/tấn hoặc không có khoản đền bù mới trong hai quý.",
+   "nguon": "Mô hình NSI · KBSV"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Năm đỉnh đã được giá phản ánh",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần bằng giá, kịch bản tốt khoảng 46,2 nghìn (+57%), kịch bản xấu khoảng 16,7 nghìn (−43%). Tài chính rất mạnh, nhưng lợi nhuận 2027 khó giữ mức năm 2026. Mua hợp lý hơn khi giá về khoảng 25.000đ (đủ 15% biên an toàn). Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 9.000 tỷ nhờ đền bù đất nhanh hơn dự kiến. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "9.506 tỷ",
+     "ngoai": "Hơn 9.500 tỷ (+2,3%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "4.423 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "30,8%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "2.670 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "3.336 tỷ",
+     "ngoai": "Lãi ròng >3.300 tỷ (+76%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "7.750 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "12.161 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "69.789 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "10 tháng (ước)",
+     "nsi": "—",
+     "ngoai": "DT ~24.600 tỷ; LNTT gần 6.300 tỷ",
+     "khop": "chu_y",
+     "nguon": "Dân Việt"
+    },
+    {
+     "chi_tieu": "Giá cao su xuất khẩu tháng 9",
+     "nsi": "—",
+     "ngoai": "2.323 USD/tấn (+30%)",
+     "khop": "chu_y",
+     "nguon": "Viettimes"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Cao su",
+    "y": [
+     "Diện tích lớn nhất cả nước.",
+     "Giá cao nhất ~13 năm.",
+     "Chế biến gỗ, công nghiệp cao su."
+    ]
+   },
+   {
+    "tieu_de": "Đất",
+    "y": [
+     "Chuyển ~2.296 ha sang KCN.",
+     "Nam Tân Uyên 3, Hiệp Thạnh.",
+     "Đền bù theo tiến độ."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Tiền mặt ~9.900 tỷ.",
+     "Nợ vay ~2.700 tỷ.",
+     "Cổ tức 400đ/cp."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 2.800 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±1,8 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Giá cao su + đền bù",
+    "dieu_kien": "Giá ≥ 2.000 USD/tấn",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Thấp hơn: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "5.125",
+      "7.316",
+      "9.719"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "1.281",
+      "1.829",
+      "2.430"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "13,0",
+      "16,0",
+      "19,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "16.700",
+      "29.300",
+      "46.200"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 13,9 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "25.400",
+    "so_gia": "−13%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 13,0",
+    "gia_tri": "16.700",
+    "so_gia": "−43%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (12,70)",
+    "gia_tri": "16.300",
+    "so_gia": "−45%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 19,0",
+    "gia_tri": "46.200",
+    "so_gia": "+57%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±1,8 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±1,1 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,5 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Cao su giảm; doanh thu −8%; biên 24,2%; đền bù chậm; P/E 13.",
+   "ung_ho": "Lãi đỉnh; đền bù khó dự báo.",
+   "phan_bac": "Quỹ đất lớn; tài chính mạnh; KCN mới.",
+   "tac_dong": "Lãi 2027 ~5.125 tỷ, giá trị ~16,7 nghìn (−43%).",
+   "xac_nhan": "Giá cao su < 1.900 USD/tấn.",
+   "bac_bo": "Lãi 2027 > 9.000 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 vượt 9.000 tỷ.",
+   "Giá cao su xuất khẩu giữ trên 2.300 USD/tấn cả năm 2027."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "24hmoney — Cỗ máy in tiền của ngành cao su",
+    "url": "https://24hmoney.vn/news/lo-dien-co-may-in-tien-cua-nganh-cao-su-c1a2857928.html"
+   },
+   {
+    "ten": "Viettimes — 9 tháng bội thu của doanh nghiệp trồng cao su",
+    "url": "https://viettimes.vn/9-thang-boi-thu-cua-doanh-nghiep-trong-cao-su-post207674.html"
+   },
+   {
+    "ten": "Dân Việt — GVR lãi cao nhất lịch sử",
+    "url": "https://danviet.vn/malaysia-indonesia-tang-vot-nhap-khau-cao-su-tu-viet-nam-loi-nhuan-cua-tap-doan-cao-su-cao-nhat-lich-su-d1376559.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 4000.0,
+  "ln": [
+   2926,
+   13169,
+   7316
+  ],
+  "buoc_ln": 100,
+  "he": [
+   10,
+   24,
+   16
+  ],
+  "buoc_he": 0.5
+ }
+}
