@@ -11,7 +11,8 @@ còn đèn thị trường NSI (G1/G2/G3, độ rộng, VN-Index) lấy thẳng 
      (port/state/vi_mo/) trong daily.yml; thiếu file thì mục đó trống, trang vẫn dựng.
   4. Khối ngoại: mua/bán ròng toàn sàn 60 phiên và top mã trong rổ 20 phiên (fa.npz).
   5. Hàng hóa → ngành: giá và xu hướng 20 phiên (z) kèm nhóm mã chịu tác động.
-Mọi câu "đọc nhanh" sinh bằng luật từ số — không viết tay, không dự báo.
+Mọi câu "đọc nhanh" sinh bằng luật từ số — không viết tay, không dự báo. Phần NHẬN ĐỊNH (13/12/2026) do Claude
+viết mỗi ngày theo khung cố định — xem toan_canh_ld.py và toan_canh_khung.md.
 Dùng: python toan_canh.py   (sau phan_tich.chay())."""
 import json
 import os
@@ -213,6 +214,11 @@ def chay(ghi=True):
     K = khoi_ngoai([x['ma'] for x in ds])
     R = dict(ngay=I.get('ngay'), cap_nhat=I.get('ngay'), dinh_gia=D, buc_tranh=B, vi_mo=M, khoi_ngoai=K,
              doc_nhanh=doc_nhanh(D, B, M, K))
+    # 13/12/2026: nhận định Claude viết mỗi ngày (toan_canh_ld.py) — chỉ gắn khi đúng ngày số liệu và đạt khung
+    import toan_canh_ld
+    if ghi:
+        toan_canh_ld.tu_viet(R)   # như watchlist: chưa có nhận định đúng ngày → Claude API viết (1 lần/phiên)
+    toan_canh_ld.gan(R)
     if ghi:
         os.makedirs(OUT, exist_ok=True)
         json.dump(R, open(os.path.join(OUT, 'toan_canh.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
