@@ -82,11 +82,11 @@ TS = {
            'Chất lượng tài sản đang xấu đi và lợi nhuận phụ thuộc vào việc trích ít phòng hờ. Xem lại khi tiền phòng hờ về trên 70% nợ xấu.'),
     ),
     'CTR': dict(
-        A=('1,4 lần', 'tiền thu về / lợi nhuận', 'Lãi chắc, tiền về đủ', 'Lãi 4 quý gần nhất 669 tỷ, tiền thu thật từ kinh doanh 936 tỷ — lãi trên giấy đi kèm tiền thật.'),
+        A=('1,4 lần', 'tiền thu về / lợi nhuận', 'Lãi chắc, tiền về đủ', '9 tháng doanh thu 12.343 tỷ, đạt ~79% kế hoạch năm (quý 4 thường cao nhất); tiền thu thật từ kinh doanh cao hơn lãi. Số liệu khớp báo cáo tài chính.'),
         B=('Viettel', 'khách hàng chính', 'Xây và vận hành hạ tầng viễn thông', 'Công ty xây trạm phát sóng, vận hành mạng và cho thuê trạm, chủ yếu cho Viettel. Ổn định, nhưng phụ thuộc một khách hàng.'),
         C=('+9%', 'lãi 2027 dự kiến', 'Chưa có cú hích mới', 'Tăng trưởng đang chậm lại. Mốc cần xem: quý 4 (mùa cao điểm) và kế hoạch 2027.'),
-        D=('~83k', 'giá hợp lý', 'Rẻ hơn lịch sử', 'Giá đang thấp hơn hầu hết thời gian trước đây so với lợi nhuận. Giá hợp lý ~83 nghìn (+35%).'),
-        E=('~50k', 'nếu Viettel giảm đầu tư', 'Rủi ro: khách hàng lớn chậm chi', 'Nếu Viettel giãn đầu tư 5G, lãi đi ngang, giá có thể về ~50 nghìn (−18%).'),
+        D=('71–83k', 'giá hợp lý', 'Rẻ hơn lịch sử', 'Giá ~11 lần lợi nhuận, thấp hơn mức thị trường thường trả (~18 lần). Giá hợp lý 71–83 nghìn (+16% đến +36%).'),
+        E=('~54k', 'nếu lãi 2027 đi ngang (ước tính)', 'Rủi ro: khách hàng lớn chậm chi', 'Nếu Viettel giãn đầu tư 5G, lãi 2027 đi ngang, giá có thể về ~54 nghìn (−12%, ước tính).'),
         F=('Chưa mua', 'khuyến nghị hiện tại', 'Tốt nhưng thiếu động lực', 'Theo dõi. Mua khi lãi quý 4 ≥200 tỷ và kế hoạch 2027 tăng ≥15%. Xem lại 15/2/2027.'),
     ),
     'FPT': dict(

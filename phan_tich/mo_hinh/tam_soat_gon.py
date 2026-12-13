@@ -358,6 +358,8 @@ def ban_kh(R):
             co = m['noi_dung'].split('Cần lưu ý: ')[1].rstrip('.').split('; ')[0]
         if k in h:
             m = _tay(k, h[k], m)
+        if k == 'E' and 'ước tính' not in m.get('noi_dung', ''):  # giá kịch bản xấu là ước lượng, nói rõ cho KH
+            m['noi_dung'] = m['noi_dung'].rstrip() + ' (Các con số ở mục này là ước tính.)'
         ld.append(m)
     R['luan_diem'] = ld
     R['luan_diem_khung'] = 'ban_kh_v1'
