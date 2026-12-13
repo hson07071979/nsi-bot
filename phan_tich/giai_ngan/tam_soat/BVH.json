@@ -1,0 +1,100 @@
+{
+ "ma": "BVH",
+ "ten": "Tập đoàn Bảo Việt",
+ "nganh": "Bảo hiểm",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 30,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 9,
+  "dinh_gia": 9,
+  "chat_luong": 5,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 56100.0,
+ "co_so": 69500,
+ "tiem_nang": 0.23885918003565054,
+ "xau": -0.071301247771836,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 2.655 tỷ (cùng kỳ 2.096), Q3 824 (cùng kỳ 759), Q4/2025 729.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 0,98, 1,00.",
+    "CFO 4 quý / LN 4 quý = -1,71.",
+    "ROE 4 quý 12,8%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -1,71 lần LN."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "LN cổ đông (tỷ) 2.825 / 3.413 / 3.686 (2025A/2026E/2027E)",
+    "Lãi HĐ trước CPBH, QL (tỷ) 12.418 / 13.590 / 14.677",
+    "Lãi gộp (tỷ) 12.418 / 13.590 / 14.677",
+    "Biên gộp (%) 100 / 100 / 100",
+    "Bán hàng + quản lý (tỷ) 8.888 / 9.350 / 10.098",
+    "Tài chính, liên kết, khác (tỷ) 0 / 0 / 0",
+    "LNTT (tỷ) 3.530 / 4.240 / 4.580",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 11/2022 có trung vị 18,5, mức thấp 10% 15,5; nay 12,3. LN cổ đông 4 quý 3.385 tỷ, ROE 12,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Hai mảng bảo hiểm cùng tăng, đầu tư là bệ đỡ: Tổng doanh thu hợp nhất 9 tháng 47.928 tỷ (+9,1%), LNST 2.698 tỷ (+23,9%), Q3 835 tỷ. Bảo Việt Nhân thọ tổng doanh thu ~35.600 tỷ (+7%), LNST ~2.100 tỷ; Bảo hiểm Bảo Việt LNST 245 tỷ (+23%). Tiền gửi kỳ hạn tại tổ chức tín dụng hưởng lãi trên 9%/năm — lãi tiền gửi là nguồn thu lớn. Mô hình dùng \"lãi hoạt động trước chi phí bán hàng, quản lý\" thay cho doanh thu vì BCTC bảo hiểm không có doanh thu chuẩn. [VietnamFinance · An ninh Thủ đô · LSVN]",
+    "P/E 14: +23,9% so với giá: EPS 2027E 4.965 đ × P/E 14 = 69,5 nghìn. Xấu 52,1 (P/E 11); tốt 87,5 (P/E 17). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~758 tỷ (cùng kỳ 729). Lệch quá 15% thì làm lại mô hình. Tác động ±11,1 nghìn đ/cp mỗi 5% lãi hoạt động 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] Liên tục — Lãi suất tiền gửi: Lãi suất cao giúp danh mục đầu tư; hạ lãi suất sẽ giảm thu nhập đầu tư. Tác động — . Theo dõi: lợi suất danh mục.",
+    "[rui_ro] Liên tục — Phí bảo hiểm nhân thọ tăng chậm: Toàn thị trường phí bảo hiểm 9 tháng chỉ +2,4%. Tác động — . Theo dõi: phí khai thác mới.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 52,1 (−7%, hệ số 11,00) / cơ sở 69,5 (+24%, hệ số 14,00) / tốt 87,5 (+56%, hệ số 17,00)",
+    "P/E hiện 12,30, p10 15,50, trung vị 18,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±5,0 nghìn/cp.",
+    "Độ nhạy: Tỷ lệ lãi HĐ (mặc định 100%) ±1 điểm % ↔ ±2,2 nghìn/cp.",
+    "Độ nhạy: Lãi HĐ trước CPBH, QL 2027 ±5% ↔ ±11,1 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±7,7 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 52,1 nghìn (−7%).",
+    "Kỳ vọng ngầm: Ở 56,1 nghìn, P/E 12,3 lần. Giá trị cơ sở cao hơn giá 24%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~758 tỷ (cùng kỳ 729). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lãi suất tiền gửi — Lãi suất cao giúp danh mục đầu tư; hạ lãi suất sẽ giảm thu nhập đầu tư.",
+    "Rủi ro: Phí bảo hiểm nhân thọ tăng chậm — Toàn thị trường phí bảo hiểm 9 tháng chỉ +2,4%.",
+    "Xác nhận bear (làm lại / loại): LNST quý giảm so cùng kỳ hai quý liên tiếp.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -1,71.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E +21%; 2027E cơ sở +8%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 30/100 (catalyst 4, bang_chung 9, dinh_gia 9, chat_luong 5, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý chỉ -1,71 lần LN.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LNST quý giảm so cùng kỳ hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,111 @@
+{
+ "ma": "VNM",
+ "ten": "Công ty Cổ phần Sữa Việt Nam (Vinamilk)",
+ "nganh": "Thực phẩm & đồ uống",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 46,
+ "thanh_phan": {
+  "catalyst": 12,
+  "bang_chung": 12,
+  "dinh_gia": 3,
+  "chat_luong": 13,
+  "thoi_diem": 6
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 54500,
+ "co_so": 57000,
+ "tiem_nang": 0.04587155963302747,
+ "xau": -0.25321100917431194,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 8.560 tỷ (cùng kỳ 6.570), Q3 2.964 (cùng kỳ 2.527), Q4/2025 2.840.",
+    "EPS công bố / (LN/cp): 4 quý 0,90, năm 0,90, 0,90.",
+    "CFO 4 quý / LN 4 quý = 0,83.",
+    "ROE 4 quý 29,9%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 63.647 / 71.340 / 75.383 (2025A/2026E/2027E)",
+    "Biên gộp (%) 41,2 / 42,3 / 41,3 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 9.410 / 11.507 / 11.512 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 50.689 / 55.492 / 58.267",
+    "Doanh thu (tỷ) 12.958 / 15.848 / 17.116",
+    "Doanh thu (tỷ) 63.647 / 71.340 / 75.383",
+    "Lãi gộp (tỷ) 26.209 / 30.157 / 31.133",
+    "Biên gộp (%) 41,2 / 42,3 / 41,3",
+    "Bán hàng + quản lý (tỷ) 15.546 / 17.274 / 18.016",
+    "Rẻ vì lãi suất: P/E đi theo lãi tiết kiệm, không theo lịch sử: Trung vị P/E của VNM từ 2019 là 16,4 lần, mức thấp 10% là 13,4 lần; nay 10,0 lần. Cơ chế: VNM chia ~80% lợi nhuận làm cổ tức nên được định giá như một tài sản sinh lợi suất. Lãi tiết kiệm 6–12 tháng đã lên 8,3% (từ ~5,5% giữa 2025). Lợi suất lợi nhuận 10% và cổ tức 8% của VNM giờ chỉ nhỉnh hơn gửi tiết kiệm một chút. Vì vậy dùng P/E trung vị cũ (16 lần) là bẫy: con số đó hình thành khi lãi suất ~5%. Với chi phí vốn ~11,5% và tăng trưởng dài hạn ~4%, P/E hợp lý ~11,5 lần. [NSI tính từ BCTC + giá · lãi suất NHNN 10/2026 · mô hình]",
+    "Nội địa phục hồi thật, đã 3 quý — không phải nhờ nền thấp: Doanh thu trong nước Q3 14.718 tỷ (+8,8%), 9T 41.313 tỷ (+11,1%); nước ngoài 9T 12.148 tỷ (+27,9%) nhưng Q3 chỉ +8,3% — đang chậm lại. Hệ thống ~1.000 cửa hàng mục tiêu 2026 và dòng cao cấp (Green Farm) kéo nội địa. Điều kiện để mũi tên \"phục hồi → lợi nhuận\" còn đúng năm 2027: nội địa giữ ≥ +4% sau khi thuế GTGT 8% hết hạn 31/12/2026 (giá niêm yết dự kiến +1,9%). [Vinamilk 30/10 · baovanhoa, TTTC · HSC qua elibook 06/12]",
+    "Giá sữa bột ăn hết phần tăng doanh thu 2027: Sữa bột gầy trên sàn GDT tăng 57–77% từ đầu năm; VNM chốt giá nguyên liệu 3–6 tháng nên giá cao đi vào nửa đầu 2027. Mô hình cơ sở: doanh thu 2027 75.383 tỷ (+5,7%), biên gộp 41,3% (2026E 42,3%) → LN cổ đông 11.512 tỷ, gần như bằng 2026E 11.507 tỷ. Sáu CTCK dự báo 11.338–12.370 tỷ; mô hình nằm ở đầu thấp. [MBS, VCBS, Vietcap, HSC qua elibook 27/11 · mô hình]",
+    "Bẫy đỉnh: Lợi nhuận 2026 hưởng lợi giá sữa bột rẻ năm 2025 — một đỉnh nhỏ của chu kỳ nguyên liệu. Định giá dùng LN 2027 (đã trừ phần này) nên không dính bẫy. Biên gộp 42,3% vẫn thấp hơn 2018–2020 (46–47%)."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: quý đầu tiên chịu giá sữa bột mới?: Mô hình cần LN cổ đông Q4 khoảng 2.950 tỷ (cùng kỳ 2.840). VCBS cho rằng nguyên liệu đã chốt giá tới hết 2026; Vietcap cho rằng khung chốt chỉ 3–6 tháng. Biên gộp Q4 cho biết ai đúng. Tác động ±3,3 nghìn đ/cp mỗi 1 điểm % biên gộp 2027. Theo dõi: biên gộp Q4, LN Q4.",
+    "[rui_ro] Liên tục — Lãi suất huy động tiếp tục tăng: Lãi tiết kiệm 6–12 tháng 8,3% (NHNN, 10/2026), tăng đều từ giữa 2025. Đây là biến lớn nhất với định giá VNM vì cổ phiếu được trả như tài sản sinh lợi suất. Phản biện cùng trục: lãi suất cao cũng làm VNM có thêm thu nhập từ 18.458 tỷ tiền ròng. Tác động ∓8,3 nghìn đ/cp mỗi 1 điểm % chi phí vốn. Theo dõi: lãi tiết kiệm 6–12T.",
+    "[rui_ro] Nửa đầu 2027 — Giá sữa bột ở mức cao lâu hơn dự kiến: Sữa bột gầy +57–77% từ đầu năm, sữa bột 11/2026 khoảng 4.081 USD/tấn (+21%). VNM nhập ~70% nguyên liệu. Theo VNDirect, sữa bột gầy +10% làm biên gộp giảm ~0,6 điểm. Tác động −2,0 nghìn đ/cp mỗi +10% giá sữa bột gầy. Theo dõi: GDT 2 lần/tháng.",
+    "[hai_chieu] 1/1/2027 — Thuế GTGT 8% hết hạn: HSC ước giá niêm yết ngành sữa tăng ~1,9%. Doanh thu thuần của VNM không đổi nếu chuyển hết sang người mua; rủi ro là sản lượng nội địa chậm lại. Tác động ±3,2 nghìn đ/cp mỗi 5% doanh thu nội địa 2027. Theo dõi: DT nội địa Q1/27.",
+    "[hai_chieu] 4/2027 — ĐHĐCĐ: kế hoạch 2027 và cổ tức: Cổ tức 4.350 đ (~8%) là lý do chính để giữ VNM khi lãi suất cao. HSC lưu ý năm 2025 cổ tức 11.264 tỷ vượt FCF 6.906 tỷ. Kế hoạch cổ tức thấp hơn sẽ đánh vào đúng lý do đó. Tác động — dưới 3.500 đ: xem lại luận điểm. Theo dõi: nghị quyết ĐHĐCĐ.",
+    "[catalyst] 22/3, 21/6, 20/9/2027 — Các đợt còn lại vào rổ FTSE thị trường mới nổi: VNM vào rổ FTSE Russell từ 21/9/2026; ba đợt còn lại 20% / 35% / 35%. Khối ngoại mua ròng ~303 tỷ trong 10 phiên 20/11–4/12 sau khi bán ròng ~708 tỷ trong 250 phiên. Tác động — dòng tiền, không đổi giá trị. Theo dõi: khối ngoại ròng.",
+    "[rui_ro] Liên tục — Jardine (Platinum Victory) còn 52,55 triệu cổ phiếu: Khoảng 2.860 tỷ, tương đương ~23 phiên thanh khoản; quỹ này đã đăng ký bán hết hồi 3–4/2026. Nếu bán sẽ hút phần lớn lực mua của khối ngoại. Tác động — áp lực cung ngắn hạn. Theo dõi: giao dịch cổ đông lớn.",
+    "[catalyst] 2027–2028 — Tự chủ sữa tươi: nhà máy Mega 800 triệu lít, Green Farm nhân đôi đàn: Nhà máy Mega chạy dưới công suất; Green Farm Tây Ninh dự kiến từ 8.000 lên 16.000 con. VCBS kỳ vọng tự chủ sữa tươi năm 2028 — giảm phụ thuộc sữa bột nhập. Chưa có số vốn và mốc rõ nên chưa tính vào cơ sở. Tác động — chưa định lượng. Theo dõi: đàn bò, công suất.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất, không neo vào lịch sử",
+    "xấu 40,7 (−25%, hệ số 9,50) / cơ sở 57,0 (+5%, hệ số 11,50) / tốt 74,2 (+36%, hệ số 13,50)",
+    "P/E hiện 10,00, p10 11,60, trung vị 14,90.",
+    "Độ nhạy: P/E ±1 lần ↔ ±5,5 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±8,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±3,3 nghìn/cp.",
+    "Độ nhạy: DT nội địa 2027 ±5% ↔ ±3,2 nghìn/cp.",
+    "CTCK (6): 60,5–74,7 nghìn — HSC, Vietcap, MBS, VCBS, BVSC, ACBS — 11/2026 (tham khảo)."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 40,7 nghìn (−25%).",
+    "Kỳ vọng ngầm: Ở 54,5 nghìn, P/E 10 lần và cổ tức ~8%: thị trường đang trả cho VNM như một trái phiếu không tăng trưởng, trong khi lãi tiết kiệm 8,3%.",
+    "Ai đang bán: Khối ngoại bán ròng ~708 tỷ trong 250 phiên, nay quay lại mua ròng; Jardine còn 2,51% là người bán cận biên tiềm năng.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 cuối tháng 1/2027 — biên gộp có thể xuống ~41%.",
+    "Phép thử: Nếu biên Q4 ≤ 41% mà giá không thủng đáy 52,5 nghìn (25/11) trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026: quý đầu tiên chịu giá sữa bột mới? — Mô hình cần LN cổ đông Q4 khoảng 2.950 tỷ (cùng kỳ 2.840). VCBS cho rằng nguyên liệu đã chốt giá tới hết 2026; Vietcap cho rằng khung chốt chỉ 3–6 tháng. Biên gộp Q4 cho biết ai đúng.",
+    "Rủi ro: Lãi suất huy động tiếp tục tăng — Lãi tiết kiệm 6–12 tháng 8,3% (NHNN, 10/2026), tăng đều từ giữa 2025. Đây là biến lớn nhất với định giá VNM vì cổ phiếu được trả như tài sản sinh lợi suất. Phản biện cùng trục: lãi suất cao cũng làm VNM có thêm thu nhập từ 18.458 tỷ tiền ròng.",
+    "Rủi ro: Giá sữa bột ở mức cao lâu hơn dự kiến — Sữa bột gầy +57–77% từ đầu năm, sữa bột 11/2026 khoảng 4.081 USD/tấn (+21%). VNM nhập ~70% nguyên liệu. Theo VNDirect, sữa bột gầy +10% làm biên gộp giảm ~0,6 điểm.",
+    "Rủi ro: Thuế GTGT 8% hết hạn — HSC ước giá niêm yết ngành sữa tăng ~1,9%. Doanh thu thuần của VNM không đổi nếu chuyển hết sang người mua; rủi ro là sản lượng nội địa chậm lại.",
+    "Rủi ro: ĐHĐCĐ: kế hoạch 2027 và cổ tức — Cổ tức 4.350 đ (~8%) là lý do chính để giữ VNM khi lãi suất cao. HSC lưu ý năm 2025 cổ tức 11.264 tỷ vượt FCF 6.906 tỷ. Kế hoạch cổ tức thấp hơn sẽ đánh vào đúng lý do đó.",
+    "Rủi ro: Jardine (Platinum Victory) còn 52,55 triệu cổ phiếu — Khoảng 2.860 tỷ, tương đương ~23 phiên thanh khoản; quỹ này đã đăng ký bán hết hồi 3–4/2026. Nếu bán sẽ hút phần lớn lực mua của khối ngoại.",
+    "Xác nhận bear (làm lại / loại): Biên gộp dưới 40% hai quý liên tiếp. | Doanh thu nội địa Q4/26 hoặc Q1/27 tăng dưới 2%. | Cổ tức 2027 dưới 3.500 đ/cp. | Lãi tiết kiệm 6–12 tháng vượt 9%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN = 0,83; FCF 7.828 tỷ.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026 +22% nhờ sữa bột rẻ 2025; 2027 cơ sở gần 0%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: dat (Lãi suất và giá nguyên liệu thế giới — nhưng nguyên liệu tác động thẳng vào lợi nhuận.)",
+    "4ĐK — Giá đã ổn định: dat (Nền 30 phiên ~9%, khối lượng ~74% bình thường (máy NSI).)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 46/100 (catalyst 12, bang_chung 12, dinh_gia 3, chat_luong 13, thoi_diem 6).",
+    "Không giải ngân: tiềm năng cơ sở +5% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp dưới 40% hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

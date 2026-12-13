@@ -1,0 +1,105 @@
+{
+ "ma": "MSN",
+ "ten": "Công ty Cổ phần Tập đoàn Masan",
+ "nganh": "Tiêu dùng, bán lẻ, tài nguyên",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 38,
+ "thanh_phan": {
+  "catalyst": 9,
+  "bang_chung": 9,
+  "dinh_gia": 7,
+  "chat_luong": 7,
+  "thoi_diem": 6
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 67900.0,
+ "co_so": 80700,
+ "tiem_nang": 0.18851251840942562,
+ "xau": -0.4285714285714286,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 8.042 tỷ (cùng kỳ 2.635), Q3 3.671 (cùng kỳ 1.209), Q4/2025 1.474.",
+    "EPS công bố / (LN/cp): 4 quý 0,96, năm 0,98, 0,96.",
+    "CFO 4 quý / LN 4 quý = 0,13.",
+    "ROE 4 quý 19,7%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ 0,13 lần LN; kịch bản xấu −43%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 81.622 / 122.119 / 136.800 (2025A/2026E/2027E)",
+    "Biên gộp (%) 31,3 / 29,9 / 28,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 4.109 / 10.520 / 10.710 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 81.622 / 122.119 / 136.800",
+    "Lãi gộp (tỷ) 25.580 / 36.477 / 38.988",
+    "Biên gộp (%) 31,3 / 29,9 / 28,5",
+    "Bán hàng + quản lý (tỷ) 17.917 / 21.787 / 24.488",
+    "Tài chính, liên kết, khác (tỷ) 224 / 354 / 800",
+    "LNTT (tỷ) 7.887 / 15.044 / 15.300",
+    "Kim loại kéo lợi nhuận 2026 — phần khó lặp lại: Doanh thu quý 3 36.981 tỷ (+74,7%), có đóng góp lớn từ MSR nhờ giá vonfram cao. MSR giảm nợ/EBITDA còn 1,4 lần. Đây là lợi nhuận theo giá hàng hóa: mũi tên \"vonfram cao → LN MSN cao\" chỉ đúng khi giá giữ. Kịch bản xấu đặt biên gộp giảm 2 điểm. [Vietnam News · Diễn đàn Doanh nghiệp]",
+    "Mảng tiêu dùng tăng nhanh nhất 3 năm: MCH quý 3 doanh thu 8.743 tỷ (+16,3%) dù chi phí logistics lên 4% doanh thu. WinCommerce doanh thu 12.775 tỷ (+21,2%), lãi 325 tỷ (+86%), 5.486 điểm bán. Tập đoàn dự kiến nâng sở hữu MCH từ 69,4% lên 74,9% — tăng phần lợi nhuận về cổ đông MSN. [Báo Pháp Luật · CafeF]",
+    "Đòn bẩy giảm nhưng vẫn cao: Nợ vay ròng/EBITDA từ 2,4 lần (Q2) xuống 2,0 lần (Q3); EBITDA 9 tháng ~19.500 tỷ. Lãi suất tăng là chi phí trực tiếp vì tổng vay ~69.600 tỷ. Phần lãi từ Techcombank (~1.240 tỷ/quý cùng kỳ 2025) gần bù chi phí lãi vay. [LSVN · Vietnam News · BCTC]",
+    "Bẫy đỉnh: Phần MSR có bẫy đỉnh chu kỳ (vonfram kỷ lục). Mô hình cơ sở hạ biên gộp 2027 về 28,5% từ ~29,9% năm 2026."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: mùa Tết và giá vonfram: Mô hình cần LN cổ đông Q4 ~2.478 tỷ. Quý 4 có nhu cầu Tết cho MCH, WCM; MSR phụ thuộc giá vonfram. Tác động ±7,2 nghìn đ/cp mỗi 1 điểm % biên gộp 2027. Theo dõi: giá APT vonfram.",
+    "[rui_ro] Liên tục — Giá vonfram quay đầu: Lợi nhuận tăng thêm 2026 phần lớn từ MSR. Giá vonfram giảm về mức 2024–2025 sẽ kéo LN MSN về kịch bản xấu. Tác động −14,4 nghìn đ/cp biên gộp −2 điểm. Theo dõi: giá APT.",
+    "[catalyst] 2027 — Nâng sở hữu MCH lên 74,9%: Tăng phần lợi nhuận MCH về MSN thêm ~5,5 điểm %. Cần vốn hoặc hoán đổi — theo dõi cách tài trợ. Tác động — trong tỷ lệ LN cổ đông. Theo dõi: giao dịch MCH.",
+    "[catalyst] 2027 — WinCommerce mở rộng có lãi: Mở ròng 345 điểm bán trong quý 3, lãi tăng 86%. Cạnh tranh trực tiếp với Bách Hóa Xanh đang mở nhanh. Tác động ±10,3 nghìn đ/cp mỗi 5% doanh thu. Theo dõi: lãi WCM quý.",
+    "[rui_ro] Liên tục — Lãi suất và nợ vay: Tổng vay ~69.600 tỷ. Mỗi 1 điểm % lãi suất ~700 tỷ chi phí lãi/năm trước thuế. Tác động −3,7 nghìn đ/cp mỗi +1 điểm % lãi vay. Theo dõi: chi phí lãi quý.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 38,8 (−43%, hệ số 8,00) / cơ sở 80,7 (+19%, hệ số 11,00) / tốt 127,8 (+88%, hệ số 14,00)",
+    "P/E hiện 10,40, p10 14,30, trung vị 46,90.",
+    "Độ nhạy: P/E ±1 lần ↔ ±7,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±7,2 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±10,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±6,5 nghìn/cp.",
+    "CTCK (6): 98,9–136,6 nghìn — 98,9–118,1 nghìn trước Q3; HSC 136,6 nghìn sau Q3 — tham khảo."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 38,8 nghìn (−43%).",
+    "Kỳ vọng ngầm: Ở 67,9 nghìn, P/E 9,3 lần LN 2027E: giá đang trả như thể vonfram sẽ giảm mạnh.",
+    "Ai đang bán: Nhà đầu tư lo đòn bẩy và tính chu kỳ của phần lợi nhuận kim loại.",
+    "Tin xấu kế tiếp: Giá vonfram giảm khỏi vùng kỷ lục.",
+    "Phép thử: Nếu vonfram giảm 15–20% mà giá không thủng đáy 52 tuần → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026: mùa Tết và giá vonfram — Mô hình cần LN cổ đông Q4 ~2.478 tỷ. Quý 4 có nhu cầu Tết cho MCH, WCM; MSR phụ thuộc giá vonfram.",
+    "Rủi ro: Giá vonfram quay đầu — Lợi nhuận tăng thêm 2026 phần lớn từ MSR. Giá vonfram giảm về mức 2024–2025 sẽ kéo LN MSN về kịch bản xấu.",
+    "Rủi ro: Lãi suất và nợ vay — Tổng vay ~69.600 tỷ. Mỗi 1 điểm % lãi suất ~700 tỷ chi phí lãi/năm trước thuế.",
+    "Xác nhận bear (làm lại / loại): Giá vonfram giảm quá 25% so với quý 3/2026. | Doanh thu MCH tăng dưới 8%. | Nợ vay ròng/EBITDA quay lại trên 2,5 lần.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (EBITDA 9T ~19.500 tỷ; CFO hợp nhất 4 quý thấp (~1.270 tỷ) vì vốn lưu động.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2027E cơ sở +2%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Tâm lý chung + đòn bẩy riêng.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Chưa có nền rõ.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 38/100 (catalyst 9, bang_chung 9, dinh_gia 7, chat_luong 7, thoi_diem 6).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý chỉ 0,13 lần LN; kịch bản xấu −43%; máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Giá vonfram giảm quá 25% so với quý 3/2026."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

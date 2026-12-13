@@ -1,0 +1,101 @@
+{
+ "ma": "SHB",
+ "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 57,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 20,
+  "chat_luong": 10,
+  "thoi_diem": 7
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 10200.0,
+ "co_so": 18100,
+ "tiem_nang": 0.7745098039215685,
+ "xau": 0.2843137254901962,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 11.448 tỷ (cùng kỳ 9.750), Q3 4.119 (cùng kỳ 2.607), Q4/2025 2.210.",
+    "EPS công bố / (LN/cp): 4 quý 5,90, năm 1,32, 1,16.",
+    "ROE 4 quý 18,8%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 29.018 / 33.589 / 35.410 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 7.575 / 8.810 / 8.810 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 11.960 / 14.168 / 15.060 (2025A/2026E/2027E)",
+    "ROE (%) — / 18,8 / 16,8 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 20.215 / 23.251 / 25.576",
+    "Phí dịch vụ (tỷ) 3.206 / 6.644 / 7.308",
+    "Thu nhập khác (tỷ) 5.597 / 3.694 / 2.526",
+    "Tổng thu nhập HĐ (tỷ) 29.018 / 33.589 / 35.410",
+    "Chi phí hoạt động (tỷ) 6.421 / 7.070 / 7.777",
+    "CIR (%) 22,1 / 21,0 / 22,0",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 0,84, mức thấp 10% 0,70; nay 0,69. LN cổ đông 4 quý 13.658 tỷ, ROE 18,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Rẻ vì thu nhập lãi từng giảm mạnh và nợ cũ: LNTT ước 9 tháng 14.300 tỷ (+17%). Quý 1/2026 thu nhập lãi thuần −54% so cùng kỳ, LNTT vẫn tăng nhờ dự phòng giảm. Quý 2 trích 3.825 tỷ, đưa 4.164 tỷ ra xử lý. Lãi bán 50% còn lại SHBFinance cho Krungsri ghi nhận quý 4/2026 — không lặp lại. Ban lãnh đạo dự báo LNTT cả năm 17.665 tỷ. [Vietnam News · TCBS · ABS · Znews]",
+    "P/B 1,00: +77,5% so với giá: ROE 2027E 16,8%, chi phí vốn 17,0% → P/B 1,00; sổ sách/cp cuối 2027E 18.148 đ. Xấu 13,1 (P/B 0,75); tốt 23,3 (P/B 1,25). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~2.720 tỷ (cùng kỳ 2.210). Lệch quá 15% thì làm lại mô hình. Tác động ±0,8 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[catalyst] Quý 4/2026 — Lãi bán SHBFinance: Khoản lãi một lần; mô hình đặt vào Q4/2026E và không lặp lại năm 2027. Tác động — . Theo dõi: BCTC Q4.",
+    "[rui_ro] Liên tục — Chất lượng tài sản: Trích lập mạnh để xóa nợ: số dư dự phòng giảm khi nợ được xử lý. Tác động — . Theo dõi: nợ xấu, dự phòng.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 13,1 (+28%, hệ số 0,75) / cơ sở 18,1 (+77%, hệ số 1,00) / tốt 23,3 (+128%, hệ số 1,25)",
+    "P/B hiện 0,69, p10 0,70, trung vị 0,84.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,8 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±0,8 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±1,7 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 13,1 nghìn (+28%).",
+    "Kỳ vọng ngầm: Ở 10,2 nghìn, P/B 0,69 lần. Giá trị cơ sở cao hơn giá 77%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~2.720 tỷ (cùng kỳ 2.210). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Chất lượng tài sản — Trích lập mạnh để xóa nợ: số dư dự phòng giảm khi nợ được xử lý.",
+    "Xác nhận bear (làm lại / loại): Thu nhập lãi thuần quý giảm so cùng kỳ. | LNTT 2026 dưới 16.000 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E +18%; 2027E cơ sở +6%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 57/100 (catalyst 8, bang_chung 12, dinh_gia 20, chat_luong 10, thoi_diem 7).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 57 < 50.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Thu nhập lãi thuần quý giảm so cùng kỳ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/SHB.md"
+}

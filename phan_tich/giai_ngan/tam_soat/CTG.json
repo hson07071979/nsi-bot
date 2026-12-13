@@ -1,0 +1,107 @@
+{
+ "ma": "CTG",
+ "ten": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "CONFIRMED",
+ "xep_loai": "SẴN SÀNG (Tầm soát tay)",
+ "diem_may": 62,
+ "thanh_phan": {
+  "catalyst": 12,
+  "bang_chung": 12,
+  "dinh_gia": 20,
+  "chat_luong": 12,
+  "thoi_diem": 6
+ },
+ "diem_tay": 60,
+ "review_tiep": "2027-02-15",
+ "gia": 29700.0,
+ "co_so": 48000,
+ "tiem_nang": 0.6161616161616161,
+ "xau": 0.2727272727272727,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 31.492 tỷ (cùng kỳ 23.538), Q3 10.835 (cùng kỳ 8.449), Q4/2025 11.067.",
+    "ROE 4 quý 22,6%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 87.295 / 109.441 / 117.507 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 17.298 / 25.781 / 27.000 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 34.605 / 43.273 / 46.853 (2025A/2026E/2027E)",
+    "ROE (%) — / 22,6 / 19,3 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 66.454 / 84.231 / 91.812",
+    "Phí dịch vụ (tỷ) 6.329 / 9.103 / 10.195",
+    "Thu nhập khác (tỷ) 14.512 / 16.107 / 15.500",
+    "Tổng thu nhập HĐ (tỷ) 87.295 / 109.441 / 117.507",
+    "Chi phí hoạt động (tỷ) 26.553 / 29.302 / 31.646",
+    "CIR (%) 30,4 / 26,8 / 26,9",
+    "Rẻ vì lãi suất và chu kỳ nợ xấu, không vì CTG kém đi: P/B của CTG từ 2022 có trung vị 1,34 lần, mức thấp 10% là 1,13 lần; nay 1,11 lần. Cả nhóm ngân hàng cùng rơi: VCB, BID, MBB, TCB giảm 35–40% từ đỉnh. Cơ chế: lãi tiết kiệm 6–12 tháng lên 8,3% (NHNN 10/2026) làm chi phí vốn của ngân hàng tăng, và lần gần nhất lãi suất tăng mạnh (2022–23) nợ xấu toàn ngành tăng theo sau 2–3 quý. P/B thấp là bối cảnh; câu hỏi đúng là ROE 2027 giữ được bao nhiêu khi nợ xấu tăng. [NSI tính từ BCTC + vốn hóa · lãi suất NHNN 10/2026]",
+    "Lợi nhuận đến từ lõi: thu nhập lãi +27%, không phải từ cắt dự phòng: Q3: thu nhập lãi thuần 21.816 tỷ (+27%), phí 2.487 tỷ (+57%), chi phí hoạt động 7.185 tỷ (CIR 25%). Trích lập 7.780 tỷ (+33%) vẫn cao — CTG dùng lợi nhuận để nâng tỷ lệ bao phủ nợ xấu từ 134% lên 160%. NIM quý ~3,06%, cao nhất 10 quý (ACBS). Điều kiện để mũi tên \"thu nhập lãi tăng → lợi nhuận tăng\" còn đúng năm 2027: tín dụng tăng ≥ 12% trong khi LDR đã ~83%, sát trần 85%. [BCTC Q3/2026 · ACBS, MAS qua elibook 06/11]",
+    "Điểm yếu: nợ nhóm 2 tăng nhanh hơn nợ xấu — phải theo dõi quý tới: Nợ nhóm 2 lên 23.063 tỷ (1,08% dư nợ, +17,9% so với quý 2); nợ xấu 25.781 tỷ (+2,8%). Bộ đệm 160% bao phủ đủ hấp thụ khoảng 15.000 tỷ nợ nhóm 2 chuyển xấu mà không phải trích thêm. Phản biện cùng trục: nếu lãi suất tiếp tục lên, nợ nhóm 2 chuyển xấu nhanh hơn và bộ đệm chỉ mua thời gian. Kịch bản xấu đặt trích lập 2027 34.000 tỷ (+32% so với 2026E). [elibook 06/11 (tổng hợp 7 CTCK)]",
+    "Bẫy đỉnh: Q4/2025 trích lập chỉ 351 tỷ làm lợi nhuận 2025 đẹp hơn thực. Năm 2026 trích lập ~25.800 tỷ (+49%) để nâng bao phủ — tức lợi nhuận 2026 đã \"sạch\" hơn. Bẫy thật là NIM 3,06% Q3 ở đỉnh 10 quý: mô hình cơ sở cho NIM giảm."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~11.781 tỷ (cùng kỳ 11.067). Lệch quá 15% thì làm lại mô hình. Tác động ±2,3 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[rui_ro] Liên tục — Lãi suất huy động tiếp tục tăng: Lãi tiết kiệm 6–12 tháng 8,3%, tăng đều từ giữa 2025. Tác động hai lần: NIM bị ép (ACBS dự báo NIM 2027 2,90% từ 2,98%) và người vay yếu trả nợ khó hơn. Phản biện cùng trục: CTG có CASA 22,7% và nguồn vốn quốc doanh rẻ hơn nhóm tư nhân. Tác động — . Theo dõi: lãi tiết kiệm 6–12T, NIM quý.",
+    "[rui_ro] Liên tục — LDR ~83%, sát trần 85%: Tín dụng 9T chỉ +7,5% so với hệ thống +11,6% vì LDR gần trần. Muốn tăng 13–15% năm 2027 phải huy động nhanh hơn — tức trả lãi cao hơn. Tác động — . Theo dõi: tín dụng, huy động quý.",
+    "[catalyst] Đầu 2027 — Hạn mức tín dụng 2027 của NHNN: CTCK giả định tín dụng CTG 2027 +15% (ACBS). Hạn mức thấp hơn 12% làm thu nhập lãi tăng chậm hơn kịch bản cơ sở. Tác động — . Theo dõi: thông báo NHNN.",
+    "[hai_chieu] 2027 — Chia cổ tức cổ phiếu ~16.200 tỷ, vốn điều lệ vượt 100.000 tỷ: Không đổi giá trị (P/B và sổ sách/cp cùng điều chỉnh) nhưng nâng hệ số an toàn vốn để tăng tín dụng. Giá mục tiêu CTCK sẽ điều chỉnh theo — đừng nhầm là bị hạ. Tác động — . Theo dõi: ngày GDKHQ.",
+    "[catalyst] Liên tục — Thu hồi nợ đã xử lý: mục tiêu 10.000 tỷ: Thu hồi nợ ngoại bảng đi thẳng vào thu nhập khác. HSC xem đây là nguồn lợi nhuận bổ sung; mô hình cơ sở chỉ tính 15.500 tỷ thu nhập khác (2026E ~16.100). Tác động — . Theo dõi: thu nhập khác quý.",
+    "[rui_ro] Liên tục — Khối ngoại bán ròng, room còn ~5,6%: Khối ngoại bán ròng ~3.080 tỷ trong 12 tháng. Room hẹp nên quỹ ngoại khó mua thêm dù định giá rẻ — hạn chế dòng tiền, không đổi giá trị. Tác động — . Theo dõi: khối ngoại ròng.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 37,8 (+27%, hệ số 1,15) / cơ sở 48,0 (+62%, hệ số 1,40) / tốt 58,1 (+96%, hệ số 1,65)",
+    "P/B hiện 1,11, p10 1,13, trung vị 1,34.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±3,4 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±5,0 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±2,3 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±4,2 nghìn/cp.",
+    "CTCK (7): 38,8–50,2 nghìn — ACBS, MBS, Vietcap, HSC, VDSC, MAS, SSI — 8–11/2026 (tham khảo)."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 37,8 nghìn (+27%).",
+    "Kỳ vọng ngầm: Ở 29,7 nghìn, P/B 1,11 lần. Giá trị cơ sở cao hơn giá 62%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Khối ngoại bán ròng ~3.080 tỷ/12 tháng; dòng tiền rút khỏi cả nhóm ngân hàng khi lãi suất huy động tăng.",
+    "Tin xấu kế tiếp: BCTC Q4/2026 (cuối 1/2027): nợ nhóm 2 và nợ xấu của quý đầu tiên sau đợt tăng lãi suất mạnh nhất.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~11.781 tỷ (cùng kỳ 11.067). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lãi suất huy động tiếp tục tăng — Lãi tiết kiệm 6–12 tháng 8,3%, tăng đều từ giữa 2025. Tác động hai lần: NIM bị ép (ACBS dự báo NIM 2027 2,90% từ 2,98%) và người vay yếu trả nợ khó hơn. Phản biện cùng trục: CTG có CASA 22,7% và nguồn vốn quốc doanh rẻ hơn nhóm tư nhân.",
+    "Rủi ro: LDR ~83%, sát trần 85% — Tín dụng 9T chỉ +7,5% so với hệ thống +11,6% vì LDR gần trần. Muốn tăng 13–15% năm 2027 phải huy động nhanh hơn — tức trả lãi cao hơn.",
+    "Rủi ro: Chia cổ tức cổ phiếu ~16.200 tỷ, vốn điều lệ vượt 100.000 tỷ — Không đổi giá trị (P/B và sổ sách/cp cùng điều chỉnh) nhưng nâng hệ số an toàn vốn để tăng tín dụng. Giá mục tiêu CTCK sẽ điều chỉnh theo — đừng nhầm là bị hạ.",
+    "Rủi ro: Khối ngoại bán ròng, room còn ~5,6% — Khối ngoại bán ròng ~3.080 tỷ trong 12 tháng. Room hẹp nên quỹ ngoại khó mua thêm dù định giá rẻ — hạn chế dòng tiền, không đổi giá trị.",
+    "Xác nhận bear (làm lại / loại): Nợ nhóm 2 + nợ xấu vượt 2,8% dư nợ. | Tỷ lệ bao phủ nợ xấu dưới 120%. | NIM quý dưới 2,7%. | Tín dụng 2027 tăng dưới 10%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E +25%; 2027E cơ sở +8%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "SẴN SÀNG (Tầm soát tay) → CONFIRMED (tham khảo). Điểm máy 62/100 (catalyst 12, bang_chung 12, dinh_gia 20, chat_luong 12, thoi_diem 6); điểm tay 60.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Nợ nhóm 2 + nợ xấu vượt 2,8% dư nợ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/CTG.md"
+}

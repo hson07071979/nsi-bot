@@ -1,0 +1,100 @@
+{
+ "ma": "PDR",
+ "ten": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt",
+ "nganh": "Bất động sản",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 18,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 6,
+  "dinh_gia": 0,
+  "chat_luong": 2,
+  "thoi_diem": 6
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 10650.0,
+ "co_so": 8300,
+ "tiem_nang": -0.22065727699530513,
+ "xau": -0.46478873239436624,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 223 tỷ (cùng kỳ 202), Q3 10 (cùng kỳ 86), Q4/2025 314.",
+    "EPS công bố / (LN/cp): 4 quý 0,98, năm 1,18, 1,03.",
+    "CFO 4 quý / LN 4 quý = -2,45.",
+    "ROE 4 quý 4,4%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -2,45 lần LN; kịch bản xấu −46%; LN 2027 cơ sở −68%; ĐỎ: vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.7 > 6."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 1.326 / 284 / 426 (2025A/2026E/2027E)",
+    "Biên gộp (%) 54,3 / 58,8 / 58,8 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 516 / 303 / 96 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 1.326 / 284 / 426",
+    "Lãi gộp (tỷ) 720 / 167 / 251",
+    "Biên gộp (%) 54,3 / 58,8 / 58,8",
+    "Bán hàng + quản lý (tỷ) 261 / 806 / 832",
+    "Tài chính, liên kết, khác (tỷ) 192 / 1.540 / 866",
+    "LNTT (tỷ) 651 / 901 / 285",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,67, mức thấp 10% 0,89; nay 0,84. LN cổ đông 4 quý 537 tỷ, ROE 4,4%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 24 tỷ (−95%), LN cổ đông 10 tỷ (−88%). 9 tháng LN cổ đông 223 tỷ (+10%). [BCTC hợp nhất]",
+    "P/B 0,65: −22,1% so với giá: Sổ sách/cp cuối 2027E 12.824 đ × P/B 0,65. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 5,7 (P/B 0,45); tốt 11,2 (P/B 0,85). [mô hình]",
+    "Bẫy đỉnh: Không có dòng doanh thu đều; P/B là thước đo duy nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~80 tỷ (cùng kỳ 314). Lệch quá 15% thì làm lại mô hình. Tác động ±0,4 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Lãi suất cao làm chậm hấp thụ: Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại. Tác động — . Theo dõi: doanh số bán quý.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 5,7 (−46%, hệ số 0,45) / cơ sở 8,3 (−22%, hệ số 0,65) / tốt 11,2 (+5%, hệ số 0,85)",
+    "P/B hiện 0,84, p10 0,89, trung vị 1,67.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,1 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±0,4 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±1,2 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 5,7 nghìn (−46%).",
+    "Kỳ vọng ngầm: Ở 10,7 nghìn, P/B 0,84 lần. Giá trị cơ sở thấp hơn giá 22%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~80 tỷ (cùng kỳ 314). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lãi suất cao làm chậm hấp thụ — Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.",
+    "Xác nhận bear (làm lại / loại): Thêm hai quý doanh thu dưới 100 tỷ. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~97 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -2,45.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E −41%; 2027E cơ sở −68%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 18/100 (catalyst 4, bang_chung 6, dinh_gia 0, chat_luong 2, thoi_diem 6).",
+    "Không giải ngân: tiềm năng cơ sở −22% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Thêm hai quý doanh thu dưới 100 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

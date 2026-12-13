@@ -64,7 +64,7 @@ SPECS = [
              ('BBW — dòng tiền âm', 'https://bbw.vn/novaland-lai-tro-lai-dong-tien-kinh-doanh-chin-thang-van-am-hon-5300-ti-dong-61286.html')]),
  dict(ma='VCI', ten='Công ty Cổ phần Chứng khoán Vietcap', nganh='Chứng khoán', loai='dn', dg='pb', pb=(0.8, 1.05, 1.3), chia=0.3, g=(-0.2, 0.0, 0.2), db=(-5, 0, 3),
       tieu_de='ROE ~9% với P/B 1,2 — giá trị nằm ở mảng khách hàng tổ chức khi dòng vốn ngoại quay lại', cat=[CK_TT], sai=['ROE 4 quý dưới 8%.'], nguon=[]),
- dict(ma='SSB', ten='Ngân hàng TMCP Đông Nam Á (SeABank)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.10, 0.15), dp=(1.4, 1.1, 0.9),
+ dict(ma='SSB', khong_dinh_gia='Không định giá: lãi trên vốn 4 quý chỉ ~7,8%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi; NSI định giá lại khi lãi trên vốn ổn định trên 10%.', ten='Ngân hàng TMCP Đông Nam Á (SeABank)', nganh='Ngân hàng', loai='nh', g=(0.05, 0.10, 0.15), dp=(1.4, 1.1, 0.9),
       tieu_de='ROE ~8% thấp hơn nhiều chi phí vốn — P/B 1,2 khó giữ', cat=[], sai=['ROE dưới 8%.'], nguon=[]),
  dict(ma='VJC', ten='Công ty Cổ phần Hàng không Vietjet', nganh='Hàng không', loai='dn', g=(0.0, 0.07, 0.12), db=(-1, 1.5, 3), pe=(10, 14, 18), q4=dict(dt=25000, bien=0.085),
       tieu_de='Doanh thu +41% nhưng nhiên liệu ăn hết biên — lợi nhuận 2027 phụ thuộc giá dầu hạ',

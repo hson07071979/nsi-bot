@@ -1,0 +1,103 @@
+{
+ "ma": "PC1",
+ "ten": "Công ty Cổ phần Tập đoàn PC1",
+ "nganh": "Xây lắp điện, năng lượng, niken",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 37,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 12,
+  "dinh_gia": 4,
+  "chat_luong": 9,
+  "thoi_diem": 7
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 17500.0,
+ "co_so": 18700,
+ "tiem_nang": 0.0685714285714285,
+ "xau": -0.4228571428571428,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 569 tỷ (cùng kỳ 498), Q3 258 (cùng kỳ 301), Q4/2025 543.",
+    "EPS công bố / (LN/cp): 4 quý 0,99, năm 1,19, 1,01.",
+    "CFO 4 quý / LN 4 quý = 2,47.",
+    "ROE 4 quý 12,4%.",
+    "Cờ: 2026E cần Q4 ~309 tỷ = 1,6 lần bình quân 3 quý; kịch bản xấu −42%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 13.084 / 10.253 / 11.278 (2025A/2026E/2027E)",
+    "Biên gộp (%) 20,8 / 24,3 / 24,3 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 1.041 / 878 / 983 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 13.084 / 10.253 / 11.278",
+    "Lãi gộp (tỷ) 2.720 / 2.492 / 2.741",
+    "Biên gộp (%) 20,8 / 24,3 / 24,3",
+    "Bán hàng + quản lý (tỷ) 661 / 562 / 618",
+    "Tài chính, liên kết, khác (tỷ) -500 / -329 / -329",
+    "LNTT (tỷ) 1.559 / 1.601 / 1.794",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 18,9, mức thấp 10% 7,4; nay 7,4. LN cổ đông 4 quý 1.112 tỷ, ROE 12,4%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Cơ cấu lợi nhuận đã dịch sang điện và niken: Q3 doanh thu 2.619 tỷ (−20%), LNST 416 tỷ (+6%), LN cổ đông 258 tỷ (−14%); 9 tháng LN cổ đông 569 tỷ (+14%). Bán điện Q3 562 tỷ (+17,5%), ~47% lãi gộp; niken biên gộp >53%. Q3 có 120 tỷ lãi thanh lý công ty con, liên kết. Chủ tịch cũ bị khởi tố đầu năm; tiến độ ký hợp đồng xây lắp chậm. Phải thu xếp vốn mua lại lô trái phiếu 900 tỷ. [CafeF · VietnamFinance · Người Quan Sát · SHS]",
+    "P/E 9: +6,9% so với giá: EPS 2027E 2.079 đ × P/E 9 = 18,7 nghìn. Xấu 10,1 (P/E 7); tốt 27,3 (P/E 11). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~309 tỷ (cùng kỳ 543). Lệch quá 15% thì làm lại mô hình. Tác động ±1,4 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] Liên tục — Giá niken và hạn ngạch Indonesia: Indonesia chiếm ~65% sản lượng niken; chính sách hạn ngạch quyết định giá. Tác động — . Theo dõi: giá niken LME.",
+    "[catalyst] 2027 — Lưới điện, KCN: Đầu tư lưới truyền tải cần nhiều xây lắp; KCN mới cho thuê đất. Tác động — . Theo dõi: giá trị ký mới.",
+    "[rui_ro] Liên tục — Pháp lý và quản trị: Ban lãnh đạo mới; vụ án liên quan kế toán và tài sản tại doanh nghiệp. Tác động — . Theo dõi: thông tin vụ án.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 10,1 (−42%, hệ số 7,00) / cơ sở 18,7 (+7%, hệ số 9,00) / tốt 27,3 (+56%, hệ số 11,00)",
+    "P/E hiện 7,40, p10 7,40, trung vị 18,90.",
+    "Độ nhạy: P/E ±1 lần ↔ ±2,1 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,2 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,4 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 10,1 nghìn (−42%).",
+    "Kỳ vọng ngầm: Ở 17,5 nghìn, P/E 7,4 lần. Giá trị cơ sở cao hơn giá 7%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~309 tỷ (cùng kỳ 543). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá niken và hạn ngạch Indonesia — Indonesia chiếm ~65% sản lượng niken; chính sách hạn ngạch quyết định giá.",
+    "Rủi ro: Pháp lý và quản trị — Ban lãnh đạo mới; vụ án liên quan kế toán và tài sản tại doanh nghiệp.",
+    "Xác nhận bear (làm lại / loại): LN cổ đông quý dưới 120 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 2,47.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E −16%; 2027E cơ sở +12%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 37/100 (catalyst 5, bang_chung 12, dinh_gia 4, chat_luong 9, thoi_diem 7).",
+    "Không giải ngân: tiềm năng cơ sở +7% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN cổ đông quý dưới 120 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,100 @@
+{
+ "ma": "TCX",
+ "ten": "Công ty Cổ phần Chứng khoán Kỹ Thương (TCBS)",
+ "nganh": "Chứng khoán",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 35,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 1,
+  "chat_luong": 5,
+  "thoi_diem": 9
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 27400.0,
+ "co_so": 26600,
+ "tiem_nang": -0.029197080291970767,
+ "xau": -0.23722627737226276,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 4.588 tỷ (cùng kỳ 4.051), Q3 1.748 (cùng kỳ 1.620), Q4/2025 1.633.",
+    "EPS công bố / (LN/cp): 4 quý 1,24, năm 7,54, 1,59.",
+    "ROE 4 quý 13,8%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 11.217 / 13.985 / 15.384 (2025A/2026E/2027E)",
+    "Biên gộp (%) 89,2 / 88,3 / 88,3 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 5.684 / 6.498 / 7.435 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 11.217 / 13.985 / 15.384",
+    "Lãi gộp (tỷ) 10.004 / 12.349 / 13.584",
+    "Biên gộp (%) 89,2 / 88,3 / 88,3",
+    "Bán hàng + quản lý (tỷ) 660 / 698 / 767",
+    "Tài chính, liên kết, khác (tỷ) -2.236 / -3.568 / -3.568",
+    "LNTT (tỷ) 7.108 / 8.083 / 9.249",
+    "P/B trên mức thấp 10% lịch sử: P/B từ 10/2025 có trung vị 2,56, mức thấp 10% 1,92; nay 1,92. LN cổ đông 4 quý 6.221 tỷ, ROE 13,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Tăng nhờ quy mô cho vay và phát hành trái phiếu: LNTT Q3 2.152 tỷ (+6%), 9 tháng 5.708 tỷ (+13%), đạt 76% kế hoạch 7.535 tỷ. Dư nợ cho vay 54.740 tỷ (+24,8% từ đầu năm); thị phần môi giới ~10%, đứng thứ 3. Phản biện: bán 45.600 tỷ trái phiếu (×2,4) mà thu nhập chỉ +30%; phí môi giới giảm ~40%; chi phí tài chính Q3 +104%. Công ty đang giữ gần 23.000 tỷ trái phiếu. [CafeF · 24hmoney · Elibook (HSC)]",
+    "P/B 1,60: −2,9% so với giá: Sổ sách/cp cuối 2027E 16.599 đ × P/B 1,60. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 20,9 (P/B 1,30); tốt 32,2 (P/B 1,90). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~1.910 tỷ (cùng kỳ 1.633). Lệch quá 15% thì làm lại mô hình. Tác động ±2,0 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Kho trái phiếu doanh nghiệp: Gần 23.000 tỷ trái phiếu nắm giữ — rủi ro tín dụng và thanh khoản nếu thị trường trái phiếu xấu đi. Tác động — . Theo dõi: thuyết minh FVTPL/AFS.",
+    "[catalyst] Liên tục — Lãi suất hạ: NHNN hướng lãi suất xuống giúp phía cầu: margin và bán trái phiếu dễ hơn. Tác động — . Theo dõi: dư nợ margin.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 20,9 (−24%, hệ số 1,30) / cơ sở 26,6 (−3%, hệ số 1,60) / tốt 32,2 (+18%, hệ số 1,90)",
+    "P/B hiện 1,92, p10 1,92, trung vị 2,56.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,7 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±2,0 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 20,9 nghìn (−24%).",
+    "Kỳ vọng ngầm: Ở 27,4 nghìn, P/B 1,92 lần. Giá trị cơ sở thấp hơn giá 3%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~1.910 tỷ (cùng kỳ 1.633). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Kho trái phiếu doanh nghiệp — Gần 23.000 tỷ trái phiếu nắm giữ — rủi ro tín dụng và thanh khoản nếu thị trường trái phiếu xấu đi.",
+    "Xác nhận bear (làm lại / loại): LNTT quý giảm so cùng kỳ. | Nợ xấu trái phiếu phát sinh.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Công ty chứng khoán: CFO dao động theo dư nợ margin, không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +14%; 2027E cơ sở +14%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 35/100 (catalyst 8, bang_chung 12, dinh_gia 1, chat_luong 5, thoi_diem 9).",
+    "Không giải ngân: tiềm năng cơ sở −3% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LNTT quý giảm so cùng kỳ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

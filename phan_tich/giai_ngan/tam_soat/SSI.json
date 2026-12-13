@@ -1,0 +1,101 @@
+{
+ "ma": "SSI",
+ "ten": "Công ty Cổ phần Chứng khoán SSI",
+ "nganh": "Chứng khoán",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 29,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 2,
+  "chat_luong": 5,
+  "thoi_diem": 2
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 18450.0,
+ "co_so": 19000,
+ "tiem_nang": 0.02981029810298108,
+ "xau": -0.39837398373983735,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 3.634 tỷ (cùng kỳ 3.181), Q3 1.125 (cùng kỳ 1.475), Q4/2025 817.",
+    "ROE 4 quý 12,6%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 12.931 / 12.765 / 13.600 (2025A/2026E/2027E)",
+    "Biên gộp (%) 60,5 / 72,5 / 72,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 3.998 / 4.689 / 4.756 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 12.931 / 12.765 / 13.600",
+    "Lãi gộp (tỷ) 7.824 / 9.251 / 9.792",
+    "Biên gộp (%) 60,5 / 72,5 / 72,0",
+    "Bán hàng + quản lý (tỷ) 261 / 268 / 320",
+    "Tài chính, liên kết, khác (tỷ) -2.480 / -3.170 / -3.600",
+    "LNTT (tỷ) 5.083 / 5.813 / 5.872",
+    "Thanh khoản thị trường là biến số lớn nhất: Doanh thu môi giới và tư vấn quý 3 chỉ ~350 tỷ (−62%) dù SSI giữ thị phần ~11%. Thị phần không cứu được doanh thu khi cả thị trường giao dịch ít đi. Điều kiện cho mũi tên \"thị trường hồi → SSI tăng\": giá trị giao dịch bình quân quay lại mức nửa đầu 2026. [24hmoney]",
+    "Margin và danh mục thu nhập cố định là hai trụ đỡ: Doanh thu cho vay ký quỹ quý 3 1.115 tỷ (+11%). Danh mục đầu tư nghiêng về tài sản có thu nhập ổn định; lãi tự doanh quý 3 ~794 tỷ (−18%). Phản biện cùng trục: chi phí tài chính quý 3 tăng 29% lên ~901 tỷ — lãi suất tăng ép chênh lệch cho vay. [CafeF · Báo Pháp Luật]",
+    "Không rẻ: P/B ở mức thấp lịch sử nhưng ROE cũng thấp: P/B 1,41, gần mức thấp 10% lịch sử (1,44), trung vị 2,05. Nhưng ROE 4 quý chỉ 12,6% — vốn chủ tăng mạnh sau đợt phát hành 2026 chưa được dùng hết. P/E 4 quý 12,4 lần ngang các CTCK lớn khác. [NSI tính từ BCTC + vốn hóa]",
+    "Bẫy đỉnh: Lợi nhuận công ty chứng khoán theo chu kỳ thị trường. Quý 3/2025 là đỉnh (có lãi từ VPB); định giá dùng 2027 không có khoản đó."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026 và kế hoạch 2027: Mô hình cần LN cổ đông Q4 ~1.055 tỷ. Đạt kế hoạch LNTT năm cần quý 4 ~1.350 tỷ. Tác động ±1,6 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: GTGD bình quân.",
+    "[rui_ro] Liên tục — Thanh khoản thị trường thấp kéo dài: Lãi suất tiết kiệm 8,3% hút tiền khỏi cổ phiếu. Môi giới và tự doanh nhạy nhất với điều này. Tác động −1,8 nghìn đ/cp nếu biên gộp −4 điểm như kịch bản xấu. Theo dõi: GTGD HOSE.",
+    "[rui_ro] Liên tục — Chi phí vốn cho margin tăng: Chi phí tài chính quý 3 +29%. Nếu lãi vay ngân hàng tiếp tục tăng mà lãi margin không tăng theo, chênh lệch cho vay thu hẹp. Tác động — trong tài chính, khác. Theo dõi: lãi suất liên ngân hàng.",
+    "[catalyst] 2027 — Dòng vốn ngoại sau nâng hạng FTSE: Các đợt vào rổ FTSE thị trường mới nổi năm 2027 có thể kéo thanh khoản và mảng môi giới tổ chức, nơi SSI mạnh. Tác động — nằm trong kịch bản tốt. Theo dõi: khối ngoại ròng.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 11,1 (−40%, hệ số 10,00) / cơ sở 19,0 (+3%, hệ số 12,00) / tốt 30,8 (+67%, hệ số 15,00)",
+    "P/E hiện 12,40, p10 12,90, trung vị 19,20.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 11,1 nghìn (−40%).",
+    "Kỳ vọng ngầm: Ở 18,45 nghìn, P/E 11,6 lần LN 2027E cơ sở: giá đang trả cho thị trường đi ngang.",
+    "Ai đang bán: Nhà đầu tư mua theo kỳ vọng nâng hạng đã chốt; thanh khoản thị trường giảm.",
+    "Tin xấu kế tiếp: Q4/2026 nếu thanh khoản tiếp tục thấp.",
+    "Phép thử: Nếu GTGD thị trường giảm thêm mà giá không thủng đáy 52 tuần → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 và kế hoạch 2027 — Mô hình cần LN cổ đông Q4 ~1.055 tỷ. Đạt kế hoạch LNTT năm cần quý 4 ~1.350 tỷ.",
+    "Rủi ro: Thanh khoản thị trường thấp kéo dài — Lãi suất tiết kiệm 8,3% hút tiền khỏi cổ phiếu. Môi giới và tự doanh nhạy nhất với điều này.",
+    "Rủi ro: Chi phí vốn cho margin tăng — Chi phí tài chính quý 3 +29%. Nếu lãi vay ngân hàng tiếp tục tăng mà lãi margin không tăng theo, chênh lệch cho vay thu hẹp.",
+    "Xác nhận bear (làm lại / loại): GTGD bình quân HOSE quý dưới mức quý 3/2026. | Dư nợ margin giảm hai quý liên tiếp. | Lỗ tự doanh quý.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO công ty chứng khoán biến động theo dư nợ margin — không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (Quý 3 LNTT −24%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: dat (Thanh khoản toàn thị trường.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Chưa có nền rõ.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 29/100 (catalyst 8, bang_chung 12, dinh_gia 2, chat_luong 5, thoi_diem 2).",
+    "Không giải ngân: tiềm năng cơ sở +3% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: GTGD bình quân HOSE quý dưới mức quý 3/2026."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

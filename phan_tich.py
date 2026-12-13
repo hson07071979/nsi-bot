@@ -18,6 +18,24 @@ SO_MA = 150
 TICH_CUC, TIEU_CUC = 0.15, -0.05
 OUT = 'out/phan_tich'
 
+try:   # bản brief cho KH (khung Tầm soát A–F, lời dễ hiểu) — lỗi thì giữ bản gốc, không làm hỏng build
+    import sys as _sys
+    _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phan_tich', 'mo_hinh'))
+    from tam_soat_gon import ban_kh as _ban_kh
+except Exception as _e:
+    print('!! không nạp được tam_soat_gon:', _e)
+    _ban_kh = None
+
+
+def ban_kh(r):
+    if _ban_kh is None:
+        return r
+    try:
+        return _ban_kh(r)
+    except Exception as e:
+        print('!! ban_kh', r.get('ma'), e)
+        return r
+
 
 def ro_150(d, ngay_chot=None):
     """150 mã HOSE/HNX GTGD bình quân lớn nhất của THÁNG TRƯỚC tháng của phiên cuối (tháng chưa đủ thì vẫn lấy tháng trước)."""
@@ -101,6 +119,7 @@ def chay(ghi=True):
         os.makedirs(OUT, exist_ok=True)
         json.dump(idx, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         for s, r in bc.items():
+            r = ban_kh(r)   # trang KH: luận điểm bản brief dễ hiểu; bản chi tiết ở lại phan_tich/bao_cao (nội bộ)
             json.dump(r, open(f'{OUT}/{s}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'PHÂN TÍCH: rổ {len(ds)} mã (GTGD tháng {thang}) · {idx["so_bao_cao"]} mã có báo cáo'
           + (f' · báo cáo ngoài rổ: {", ".join(ngoai_ro)}' if ngoai_ro else ''), flush=True)

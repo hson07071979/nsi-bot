@@ -1,0 +1,101 @@
+{
+ "ma": "GEX",
+ "ten": "Công ty Cổ phần Tập đoàn GELEX",
+ "nganh": "Thiết bị điện, hạ tầng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 26,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 6,
+  "thoi_diem": 0
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 18500.0,
+ "co_so": 17000,
+ "tiem_nang": -0.08108108108108103,
+ "xau": -0.508108108108108,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.032 tỷ (cùng kỳ 1.513), Q3 246 (cùng kỳ 622), Q4/2025 -35.",
+    "EPS công bố / (LN/cp): 4 quý 1,23, năm 1,53, 1,45.",
+    "CFO 4 quý / LN 4 quý = 5,98.",
+    "ROE 4 quý 3,2%.",
+    "Cờ: kịch bản xấu −51%."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 39.512 / 54.310 / 60.828 (2025A/2026E/2027E)",
+    "Biên gộp (%) 21,3 / 19,8 / 19,8 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 1.478 / 1.458 / 1.711 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 39.512 / 54.310 / 60.828",
+    "Lãi gộp (tỷ) 8.417 / 10.756 / 12.046",
+    "Biên gộp (%) 21,3 / 19,8 / 19,8",
+    "Bán hàng + quản lý (tỷ) 3.496 / 3.858 / 4.321",
+    "Tài chính, liên kết, khác (tỷ) -299 / -1.389 / -1.389",
+    "LNTT (tỷ) 4.622 / 5.508 / 6.335",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 25,3, mức thấp 10% 16,7; nay 24,3. LN cổ đông 4 quý 997 tỷ, ROE 3,2%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Thiết bị điện và khu công nghiệp kéo lợi nhuận: Doanh thu 9 tháng 39.158 tỷ (+41%), LNTT 3.931 tỷ (+14%), vượt 8,8% kế hoạch năm. GELEX Electric lợi nhuận cốt lõi +32%; Hạ tầng GELEX vượt 52% kế hoạch nhờ KCN và vật liệu. Nhưng TCBS ước LN cổ đông mẹ 2026 ~1.348 tỷ (−8,8%) vì lợi ích thiểu số lớn — ROE chỉ ~7–8%. [VCCI · Diễn đàn DN · TCBS]",
+    "P/E 13: −8,1% so với giá: EPS 2027E 1.307 đ × P/E 13 = 17,0 nghìn. Xấu 9,1 (P/E 10); tốt 25,3 (P/E 16). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~426 tỷ (cùng kỳ -35). Lệch quá 15% thì làm lại mô hình. Tác động ±1,6 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Liên tục — Đầu tư lưới điện và KCN: Nhu cầu cáp điện, máy biến áp tăng cùng đầu tư truyền tải; KCN hưởng FDI. Tác động — . Theo dõi: doanh thu GEE.",
+    "[rui_ro] Liên tục — Nợ vay tăng cho dự án hạ tầng: ABS ghi nhận nợ vay tăng trở lại để tài trợ dự án mới. Tác động — . Theo dõi: nợ vay quý.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 9,1 (−51%, hệ số 10,00) / cơ sở 17,0 (−8%, hệ số 13,00) / tốt 25,3 (+37%, hệ số 16,00)",
+    "P/E hiện 24,30, p10 16,70, trung vị 25,30.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 9,1 nghìn (−51%).",
+    "Kỳ vọng ngầm: Ở 18,5 nghìn, P/E 24,3 lần. Giá trị cơ sở thấp hơn giá 8%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~426 tỷ (cùng kỳ -35). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Nợ vay tăng cho dự án hạ tầng — ABS ghi nhận nợ vay tăng trở lại để tài trợ dự án mới.",
+    "Xác nhận bear (làm lại / loại): LN cổ đông mẹ quý giảm so cùng kỳ hai quý liên tiếp. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~518 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 5,98.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E −1%; 2027E cơ sở +17%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 26/100 (catalyst 8, bang_chung 12, dinh_gia 0, chat_luong 6, thoi_diem 0).",
+    "Không giải ngân: tiềm năng cơ sở −8% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN cổ đông mẹ quý giảm so cùng kỳ hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

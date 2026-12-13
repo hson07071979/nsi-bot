@@ -31,7 +31,7 @@
    "so": "17,6",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
    "tieu_de": "P/B 1,00: −9,5% so với giá",
-   "noi_dung": "Sổ sách/cp cuối 2027E 17.595 đ × P/B 1,00. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 13,9 (P/B 0,80); tốt 21,5 (P/B 1,20).",
+   "noi_dung": "Sổ sách/cp cuối 2027E 17.556 đ × P/B 1,00. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 13,9 (P/B 0,80); tốt 21,4 (P/B 1,20).",
    "nguon": "mô hình"
   }
  ],
@@ -41,7 +41,7 @@
    "loai": "hai_chieu",
    "tieu_de": "KQKD Q4/2026",
    "noi_dung": "Mô hình cần LN cổ đông Q4 ~26 tỷ (cùng kỳ 103). Lệch quá 15% thì làm lại mô hình.",
-   "tac_dong": "±1,6 nghìn đ/cp",
+   "tac_dong": "±1,7 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 5% doanh thu 2027",
    "theo_doi": "LN Q4, biên gộp"
   },
@@ -100,17 +100,17 @@
   "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
   "xau": {
    "gia": 13900,
-   "eps": 17350,
+   "eps": 17331,
    "pe": 0.8
   },
   "co_so": {
    "gia": 17600,
-   "eps": 17595,
+   "eps": 17556,
    "pe": 1.0
   },
   "tot": {
-   "gia": 21500,
-   "eps": 17893,
+   "gia": 21400,
+   "eps": 17830,
    "pe": 1.2
   }
  },
@@ -159,9 +159,9 @@
    {
     "ten": "EPS (đ)",
     "gt": [
-     1917,
-     467,
-     611
+     1763,
+     429,
+     562
     ]
    },
    {
@@ -169,7 +169,7 @@
     "gt": [
      null,
      17106,
-     17595
+     17556
     ]
    },
    {
@@ -184,7 +184,7 @@
     "goc": "Sổ sách"
    }
   ],
-  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 180,0 triệu cổ phiếu."
+  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 180,0 triệu cổ phiếu, sau trích quỹ khen thưởng phúc lợi ~8% LN (như EPS công bố)."
  },
  "trang2": {
   "du_phong_mang": {
@@ -281,9 +281,9 @@
     {
      "ten": "Sổ sách/cp cuối 2027E (đ)",
      "gt": [
-      17350,
-      17595,
-      17893
+      17331,
+      17556,
+      17830
      ]
     },
     {
@@ -299,7 +299,7 @@
      "gt": [
       13900,
       17600,
-      21500
+      21400
      ],
      "dam": true
     }
@@ -309,19 +309,19 @@
   "do_nhay": [
    {
     "bien": "P/B ±0,1 lần",
-    "gt": 1759
+    "gt": 1756
    },
    {
     "bien": "Biên gộp 2027 ±1 điểm %",
-    "gt": 868
+    "gt": 944
    },
    {
     "bien": "Doanh thu 2027 ±5%",
-    "gt": 1568
+    "gt": 1705
    },
    {
     "bien": "Chi phí bán hàng + QL ±5%",
-    "gt": 652
+    "gt": 709
    }
   ],
   "gia_dinh": [

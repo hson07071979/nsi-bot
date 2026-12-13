@@ -1,0 +1,105 @@
+{
+ "ma": "MWG",
+ "ten": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+ "nganh": "Bán lẻ",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 45,
+ "thanh_phan": {
+  "catalyst": 9,
+  "bang_chung": 9,
+  "dinh_gia": 12,
+  "chat_luong": 9,
+  "thoi_diem": 6
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 70700.0,
+ "co_so": 95700,
+ "tiem_nang": 0.3536067892503536,
+ "xau": -0.11315417256011318,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 9.111 tỷ (cùng kỳ 4.965), Q3 3.094 (cùng kỳ 1.771), Q4/2025 2.069.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 1,01, 1,00.",
+    "CFO 4 quý / LN 4 quý = 0,22.",
+    "ROE 4 quý 26,6%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ 0,22 lần LN; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 155.929 / 202.827 / 233.000 (2025A/2026E/2027E)",
+    "Biên gộp (%) 19,9 / 21,4 / 21,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 7.034 / 11.812 / 12.835 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 155.929 / 202.827 / 233.000",
+    "Lãi gộp (tỷ) 31.002 / 43.490 / 50.095",
+    "Biên gộp (%) 19,9 / 21,4 / 21,5",
+    "Bán hàng + quản lý (tỷ) 23.927 / 30.384 / 34.950",
+    "Tài chính, liên kết, khác (tỷ) 1.558 / 2.194 / 2.200",
+    "LNTT (tỷ) 8.633 / 15.300 / 17.345",
+    "Rẻ vì thị trường sợ tăng trưởng tiêu dùng chậm lại: P/E 4 quý 9,3 lần, thấp hơn mức thấp 10% lịch sử (12,4) và xa trung vị 23,5. Elibook tính MWG giao dịch ~9,4 lần LN 2026 dự phóng, so với bình quân 13,5 lần từ 9/2023. P/E thấp là bối cảnh: câu hỏi là năm 2027 còn tăng bao nhiêu sau năm 2026 tăng ~68%. [NSI tính từ BCTC · Elibook 29/10]",
+    "Bách Hóa Xanh mở rộng nhanh mà vẫn có lãi: Doanh thu BHX quý 3 ~17.600 tỷ (+49%), mở ròng 713 cửa hàng, vẫn lãi ~563 tỷ; 9 tháng lãi ~1.470 tỷ nhưng còn lỗ lũy kế >3.500 tỷ. Cuối 10/2026 có 4.318 cửa hàng, dự báo ~7.300 vào cuối 2027. Điều kiện cho mũi tên \"mở rộng → lợi nhuận\": cửa hàng mới có EBIT dương sau 3–6 tháng. [Elibook · Mekong ASEAN · 24hmoney]",
+    "IPO Điện Máy Xanh: thêm tiền mặt, bớt phần lợi nhuận: Sau IPO tháng 5/2026, MWG chia ~14% lợi nhuận Điện Máy Xanh cho cổ đông thiểu số từ quý 3 — tỷ lệ LN cổ đông/LNTT giảm từ ~0,81 xuống ~0,73. Vốn chủ tăng từ 36.351 lên 52.395 tỷ. ĐMX quý 3 lãi ~2.825 tỷ (+105%), biên gộp toàn công ty 21,7% cao nhất mọi quý 3. [Elibook 29/10 · Vietstock]",
+    "Bẫy đỉnh: Không phải đỉnh chu kỳ hàng hóa. Bẫy là ngoại suy quý 3: một phần do chu kỳ thay máy và biên gộp kỷ lục."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: quý đầu tiên chia lợi nhuận ĐMX trọn quý: Mô hình cần LN cổ đông Q4 ~2.701 tỷ (cùng kỳ 2.069). Biên gộp và chi phí bán hàng/doanh thu cho biết chi phí mở BHX có đang ăn biên. Tác động ±12,9 nghìn đ/cp mỗi 1 điểm % biên gộp 2027. Theo dõi: biên gộp, CPBH/DT.",
+    "[catalyst] 2027 — BHX lên ~7.300 cửa hàng, ra Bắc: Nếu cửa hàng mới tiếp tục có lãi sau 3–6 tháng, lợi nhuận BHX 2027 có thể gấp đôi. Đây là phần lớn nhất của chênh lệch giữa kịch bản cơ sở và tốt. Tác động ±13,8 nghìn đ/cp mỗi 5% doanh thu. Theo dõi: số cửa hàng, DT/cửa hàng.",
+    "[rui_ro] Liên tục — Mở rộng quá nhanh làm giảm hiệu quả: 24hmoney coi đây là rủi ro lớn nhất. Phản biện cùng trục: các nhóm cửa hàng hiện đều có lợi nhuận hoạt động dương sau chi phí logistics. Tác động −9,6 nghìn đ/cp mỗi +5% chi phí bán hàng + QL. Theo dõi: EBIT cửa hàng mới.",
+    "[catalyst] 2028 — IPO Bách Hóa Xanh: Mục tiêu xóa lỗ lũy kế rồi IPO năm 2028. Định giá riêng BHX có thể làm lộ giá trị — nhưng cũng chia thêm lợi nhuận. Tác động — hai chiều, chưa trong cơ sở. Theo dõi: lỗ lũy kế BHX.",
+    "[rui_ro] Liên tục — Sức mua điện thoại, điện máy bão hòa: ĐMX tăng nhờ chu kỳ thay máy và thị phần. Khi chu kỳ thay máy qua, mảng này có thể đi ngang. Tác động — trong doanh thu. Theo dõi: DT ĐMX tháng.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 62,7 (−11%, hệ số 9,00) / cơ sở 95,7 (+35%, hệ số 11,00) / tốt 143,1 (+102%, hệ số 14,00)",
+    "P/E hiện 9,30, p10 12,40, trung vị 23,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±8,7 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±12,9 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±13,8 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±9,6 nghìn/cp.",
+    "CTCK (7): 103,1–121,0 nghìn — thấp = bình quân, cao = KBSV 3/2026; HSC 119,8 — tham khảo."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 62,7 nghìn (−11%).",
+    "Kỳ vọng ngầm: Ở 70,7 nghìn, P/E 8,1 lần LN 2027E: giá đang hàm ý tăng trưởng gần 0 sau 2026.",
+    "Ai đang bán: Nhà đầu tư lo lợi ích thiểu số sau IPO ĐMX và chi phí mở rộng BHX.",
+    "Tin xấu kế tiếp: Q4/2026 so cùng kỳ chịu đủ phần chia lợi nhuận ĐMX.",
+    "Phép thử: Nếu LN Q4 tăng chậm (<20%) mà giá giữ trên đáy 52 tuần → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026: quý đầu tiên chia lợi nhuận ĐMX trọn quý — Mô hình cần LN cổ đông Q4 ~2.701 tỷ (cùng kỳ 2.069). Biên gộp và chi phí bán hàng/doanh thu cho biết chi phí mở BHX có đang ăn biên.",
+    "Rủi ro: Mở rộng quá nhanh làm giảm hiệu quả — 24hmoney coi đây là rủi ro lớn nhất. Phản biện cùng trục: các nhóm cửa hàng hiện đều có lợi nhuận hoạt động dương sau chi phí logistics.",
+    "Rủi ro: Sức mua điện thoại, điện máy bão hòa — ĐMX tăng nhờ chu kỳ thay máy và thị phần. Khi chu kỳ thay máy qua, mảng này có thể đi ngang.",
+    "Xác nhận bear (làm lại / loại): BHX lỗ một quý. | Biên gộp dưới 20% hai quý liên tiếp. | Chi phí bán hàng/doanh thu vượt 13,5%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (LN +75% Q3 nhưng CFO 4 quý ~2.430 tỷ vì tồn kho tăng mạnh (Tết, mở cửa hàng).)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2027E cơ sở +9% sau 2026 +68%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Tâm lý thị trường chung + yếu tố riêng (chia lợi nhuận ĐMX).)",
+    "4ĐK — Giá đã ổn định: mot_phan (Chưa có nền rõ.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 45/100 (catalyst 9, bang_chung 9, dinh_gia 12, chat_luong 9, thoi_diem 6).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý chỉ 0,22 lần LN; máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: BHX lỗ một quý."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

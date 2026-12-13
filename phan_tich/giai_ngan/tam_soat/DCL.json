@@ -1,0 +1,101 @@
+{
+ "ma": "DCL",
+ "ten": "Công ty Cổ phần Dược phẩm Cửu Long",
+ "nganh": "Dược phẩm, bao bì",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 16,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 6,
+  "dinh_gia": 0,
+  "chat_luong": 2,
+  "thoi_diem": 4
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 13950.0,
+ "co_so": 12300,
+ "tiem_nang": -0.11827956989247312,
+ "xau": -0.3476702508960573,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T -18 tỷ (cùng kỳ 16), Q3 -18 (cùng kỳ -6), Q4/2025 4.",
+    "EPS công bố / (LN/cp): 4 quý 1,02, năm 1,00, 1,00.",
+    "ROE 4 quý -1,0%.",
+    "Cờ: P/B cơ sở 0,60 thấp hơn nhiều mọi mức lịch sử (p10 1,16) — nhạy chi phí vốn; ĐỎ: 2026E lỗ; ĐỎ: vướng cổng cứng máy sàng: bao phủ lãi vay 1.0 < 1,5."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 1.322 / 1.304 / 1.369 (2025A/2026E/2027E)",
+    "Biên gộp (%) 15,4 / 13,4 / 13,4 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 20 / -19 / -6 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 1.322 / 1.304 / 1.369",
+    "Lãi gộp (tỷ) 204 / 175 / 183",
+    "Biên gộp (%) 15,4 / 13,4 / 13,4",
+    "Bán hàng + quản lý (tỷ) 145 / 151 / 159",
+    "Tài chính, liên kết, khác (tỷ) -24 / -32 / -32",
+    "LNTT (tỷ) 35 / -9 / -7",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,31, mức thấp 10% 1,16; nay 0,68. LN cổ đông 4 quý -15 tỷ, ROE -1,0%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Giảm sàn chuỗi dài, bán giải chấp: Từ phiên 18/11/2026, DCL giảm sàn liên tục từ ~44.000 đ; nhiều công ty chứng khoán cắt hoặc ngừng cho vay ký quỹ mã này, dư bán sàn hàng trăm tỷ đồng. Q3/2026 lỗ ~18,5 tỷ; 9 tháng doanh thu ~950 tỷ đi ngang, lãi gộp −16%. Nợ vay ~960 tỷ, tiền mặt chỉ ~10 tỷ; có khoản hợp tác đầu tư 458 tỷ gốc với công ty liên kết Tây Đô Cửu Long. Doanh nghiệp nói sản xuất kinh doanh vẫn bình thường. [Báo Pháp Luật · VNBusiness]",
+    "P/B 0,60: −11,8% so với giá: Sổ sách/cp cuối 2027E 20.494 đ × P/B 0,60. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 9,1 (P/B 0,45); tốt 15,7 (P/B 0,75). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~-1 tỷ (cùng kỳ 4). Lệch quá 15% thì làm lại mô hình. Tác động ±1,0 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Bán giải chấp và thanh khoản: Khi margin bị cắt, cung bán ép giá bất kể giá trị — chưa có điểm dừng rõ. Tác động — . Theo dõi: dư bán sàn.",
+    "[rui_ro] Liên tục — Khoản cho bên liên quan vay: 458 tỷ hợp tác đầu tư với công ty liên kết — gần 1/3 vốn chủ. Tác động — . Theo dõi: thuyết minh BCTC.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 9,1 (−35%, hệ số 0,45) / cơ sở 12,3 (−12%, hệ số 0,60) / tốt 15,7 (+13%, hệ số 0,75)",
+    "P/B hiện 0,68, p10 1,16, trung vị 1,31.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±2,0 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,0 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 9,1 nghìn (−35%).",
+    "Kỳ vọng ngầm: Ở 13,9 nghìn, P/B 0,68 lần. Giá trị cơ sở thấp hơn giá 12%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Bán giải chấp sau khi các công ty chứng khoán cắt margin.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~-1 tỷ (cùng kỳ 4). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Bán giải chấp và thanh khoản — Khi margin bị cắt, cung bán ép giá bất kể giá trị — chưa có điểm dừng rõ.",
+    "Rủi ro: Khoản cho bên liên quan vay — 458 tỷ hợp tác đầu tư với công ty liên kết — gần 1/3 vốn chủ.",
+    "Xác nhận bear (làm lại / loại): Lỗ thêm hai quý. | Khoản hợp tác đầu tư với bên liên quan phải trích lập. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~5 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Thiếu số CFO.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E —; 2027E cơ sở —.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 16/100 (catalyst 4, bang_chung 6, dinh_gia 0, chat_luong 2, thoi_diem 4).",
+    "Không giải ngân: tiềm năng cơ sở −12% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Lỗ thêm hai quý."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

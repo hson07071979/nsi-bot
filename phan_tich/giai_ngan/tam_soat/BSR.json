@@ -1,0 +1,103 @@
+{
+ "ma": "BSR",
+ "ten": "Công ty Cổ phần Lọc hóa dầu Bình Sơn",
+ "nganh": "Lọc dầu",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 32,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 12,
+  "dinh_gia": 3,
+  "chat_luong": 11,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 22500.0,
+ "co_so": 23300,
+ "tiem_nang": 0.03555555555555556,
+ "xau": -0.5733333333333333,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 24.899 tỷ (cùng kỳ 2.153), Q3 8.968 (cùng kỳ 908), Q4/2025 3.062.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 1,61, 1,00.",
+    "CFO 4 quý / LN 4 quý = 0,70.",
+    "ROE 4 quý 39,7%.",
+    "Cờ: kịch bản xấu −57%; LN 2027 cơ sở −51%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 141.582 / 223.725 / 205.827 (2025A/2026E/2027E)",
+    "Biên gộp (%) 4,3 / 17,0 / 9,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 5.215 / 33.883 / 16.671 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 141.582 / 223.725 / 205.827",
+    "Lãi gộp (tỷ) 6.114 / 38.087 / 18.573",
+    "Biên gộp (%) 4,3 / 17,0 / 9,0",
+    "Bán hàng + quản lý (tỷ) 1.577 / 1.992 / 1.832",
+    "Tài chính, liên kết, khác (tỷ) 1.468 / 2.005 / 2.005",
+    "LNTT (tỷ) 6.005 / 38.100 / 18.746",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 8,8, mức thấp 10% 3,5; nay 4,0. LN cổ đông 4 quý 27.961 tỷ, ROE 39,7%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Crack spread và giá dầu tạo lợi nhuận kỷ lục: LNST Q3 8.969 tỷ (gần ×10), 9 tháng gần 25.000 tỷ — vượt 11,5 lần kế hoạch 2.162 tỷ. Biên gộp 9 tháng ~17% (cùng kỳ ~3%) vì crack spread +192%; Brent Q2 bình quân 104,5 USD. DSC cho rằng 2026 là đỉnh lợi nhuận: crack spread và giá sản phẩm bình thường hóa trong 2027; bảo dưỡng tổng thể lần 6 (TA6) dự kiến 2027 làm giảm sản lượng. [Znews · Vietnam News · DSC · Tạp chí Công Thương]",
+    "P/E 7: +3,6% so với giá: EPS 2027E 3.329 đ × P/E 7 = 23,3 nghìn. Xấu 9,6 (P/E 5); tốt 44,5 (P/E 9). [mô hình]",
+    "Bẫy đỉnh: Đúng bẫy đỉnh chu kỳ: P/E 4 lần trên lợi nhuận đỉnh. Mô hình hạ biên gộp 2027 ~8 điểm và P/E 7."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~8.984 tỷ (cùng kỳ 3.062). Lệch quá 15% thì làm lại mô hình. Tác động ±1,2 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] 2027 — Bảo dưỡng tổng thể TA6: Nhà máy dừng một thời gian để bảo dưỡng — sản lượng năm 2027 thấp hơn. Tác động — . Theo dõi: lịch TA6.",
+    "[rui_ro] Liên tục — Crack spread về mức thường: Biên lọc dầu thế giới giảm khi nguồn cung phục hồi. Tác động — . Theo dõi: crack spread Singapore.",
+    "[catalyst] Trung hạn — Nâng cấp mở rộng Dung Quất: Dự án đã vào thi công — động lực dài hạn, cần vốn lớn. Tác động — . Theo dõi: tiến độ dự án.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 9,6 (−57%, hệ số 5,00) / cơ sở 23,3 (+4%, hệ số 7,00) / tốt 44,5 (+98%, hệ số 9,00)",
+    "P/E hiện 4,00, p10 3,50, trung vị 8,80.",
+    "Độ nhạy: P/E ±1 lần ↔ ±3,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±2,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,2 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 9,6 nghìn (−57%).",
+    "Kỳ vọng ngầm: Ở 22,5 nghìn, P/E 4,0 lần. Giá trị cơ sở cao hơn giá 4%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~8.984 tỷ (cùng kỳ 3.062). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Bảo dưỡng tổng thể TA6 — Nhà máy dừng một thời gian để bảo dưỡng — sản lượng năm 2027 thấp hơn.",
+    "Rủi ro: Crack spread về mức thường — Biên lọc dầu thế giới giảm khi nguồn cung phục hồi.",
+    "Xác nhận bear (làm lại / loại): Biên gộp quý dưới 5%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 0,70.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +550%; 2027E cơ sở −51%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 32/100 (catalyst 5, bang_chung 12, dinh_gia 3, chat_luong 11, thoi_diem 1).",
+    "Không giải ngân: tiềm năng cơ sở +4% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp quý dưới 5%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

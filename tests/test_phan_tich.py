@@ -40,7 +40,18 @@ def main():
                 assert 0.3 < x['he_so_cp'] < 3, (x['ma'], x['he_so_cp'])      # hệ số chia tách hợp lý
                 assert x['xau'] < x['co_so'] < x['tot'], x['ma']
         print('ro', i['so_ma'], 'ma thang', i['thang_chot'], 'DAT')
+    test_ban_kh_brief(); print('ban_kh brief DAT')
     print('test_phan_tich: DAT')
+
+
+def test_ban_kh_brief():
+    """Trang KH nhận bản brief 6 câu hỏi; bản chi tiết trong bao_cao không bị sửa."""
+    for f in sorted(glob.glob('phan_tich/bao_cao/*.json')):
+        goc = json.load(open(f, encoding='utf-8'))
+        r = PT.ban_kh(goc)
+        assert [x['muc'] for x in r['luan_diem']] == list('ABCDEF'), f
+        assert all(x['noi_dung'] and 'None' not in x['noi_dung'] for x in r['luan_diem']), f
+        assert goc.get('luan_diem_khung') != 'ban_kh_v1', f   # không đè bản gốc
 
 
 if __name__ == '__main__':

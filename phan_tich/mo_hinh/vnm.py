@@ -45,7 +45,10 @@ KB = {   # 2027E: trong nước · nước ngoài · biên gộp · BH/DT · QL/
     'tot': nam(E26['tn'] * 1.07, E26['nn'] * 1.12, 0.425, 0.208, 0.028, 1400),
 }
 PE = {'xau': 9.5, 'co_so': 11.5, 'tot': 13.5}
-EPS = {k: v['lnm'] / CP * 1000 for k, v in KB.items()}          # đồng/cp
+# Quỹ khen thưởng phúc lợi trích trước khi tới cổ đông (audit 13/12/2026, BCTC Q3/2026 KPMG soát xét):
+# 9T/2026 trích 858 tỷ trên LN cổ đông 8.560 tỷ = 10,0%; EPS công bố 3.685 đ là SAU quỹ. Bản cũ chưa trừ → giá trị cao ~11%.
+QUY_KTPL = 0.10
+EPS = {k: v['lnm'] * (1 - QUY_KTPL) / CP * 1000 for k, v in KB.items()}          # đồng/cp, sau quỹ KTPL
 GT = {k: round(EPS[k] * PE[k] / 100) * 100 for k in KB}           # đồng/cp, làm tròn trăm
 TL = {k: GT[k] / GIA - 1 for k in KB}
 

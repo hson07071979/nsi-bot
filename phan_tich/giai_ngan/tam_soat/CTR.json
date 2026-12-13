@@ -1,0 +1,99 @@
+{
+ "ma": "CTR",
+ "ten": "Tổng Công ty Cổ phần Công trình Viettel",
+ "nganh": "Hạ tầng viễn thông",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 48,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 12,
+  "chat_luong": 13,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 61200.0,
+ "co_so": 82900,
+ "tiem_nang": 0.3545751633986929,
+ "xau": -0.037581699346405206,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 505 tỷ (cùng kỳ 436), Q3 183 (cùng kỳ 169), Q4/2025 164.",
+    "EPS công bố / (LN/cp): 4 quý 1,12, năm 1,12, 1,12.",
+    "CFO 4 quý / LN 4 quý = 1,40.",
+    "ROE 4 quý 30,3%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 13.939 / 16.752 / 18.762 (2025A/2026E/2027E)",
+    "Biên gộp (%) 7,1 / 6,5 / 6,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 600 / 693 / 759 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 13.939 / 16.752 / 18.762",
+    "Lãi gộp (tỷ) 983 / 1.086 / 1.216",
+    "Biên gộp (%) 7,1 / 6,5 / 6,5",
+    "Bán hàng + quản lý (tỷ) 247 / 264 / 296",
+    "Tài chính, liên kết, khác (tỷ) 9 / 43 / 26",
+    "LNTT (tỷ) 745 / 865 / 947",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 17,9, mức thấp 10% 13,8; nay 11,7. LN cổ đông 4 quý 669 tỷ, ROE 30,3%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 4.227 tỷ (+7%), LN cổ đông 183 tỷ (+8%). 9 tháng LN cổ đông 505 tỷ (+16%). [BCTC hợp nhất]",
+    "P/E 14: +35,5% so với giá: EPS 2027E 5.923 đ × P/E 14 = 82,9 nghìn. Xấu 58,9 (P/E 12); tốt 111,3 (P/E 16). [mô hình]",
+    "Bẫy đỉnh: Thu nhập tài chính, liên kết và khác 2026E (43 tỷ) cao hơn nhiều năm 2025 (9 tỷ) — có phần một lần. Mô hình chỉ giữ trung bình hai năm (26 tỷ) cho 2027."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~188 tỷ (cùng kỳ 164). Lệch quá 15% thì làm lại mô hình. Tác động ±5,3 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Liên tục — Hạ tầng cho thuê (TowerCo) và 5G: Mảng cho thuê trạm BTS mở rộng theo 5G. Tác động — . Theo dõi: số trạm cho thuê.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 58,9 (−4%, hệ số 12,00) / cơ sở 82,9 (+35%, hệ số 14,00) / tốt 111,3 (+82%, hệ số 16,00)",
+    "P/E hiện 11,70, p10 13,80, trung vị 17,90.",
+    "Độ nhạy: P/E ±1 lần ↔ ±5,9 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±16,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±5,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±1,3 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 58,9 nghìn (−4%).",
+    "Kỳ vọng ngầm: Ở 61,2 nghìn, P/E 11,7 lần. Giá trị cơ sở cao hơn giá 35%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~188 tỷ (cùng kỳ 164). Lệch quá 15% thì làm lại mô hình.",
+    "Xác nhận bear (làm lại / loại): LN quý tăng dưới 5%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 1,40.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E +16%; 2027E cơ sở +9%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 48/100 (catalyst 8, bang_chung 12, dinh_gia 12, chat_luong 13, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 48 < 50.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý tăng dưới 5%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/CTR.md"
+}

@@ -24,7 +24,7 @@ SPECS = [
  dict(ma='TCH', ten='Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy', nganh='Bất động sản', loai='dn', dg='pb', pb=(0.5, 0.75, 1.0), chia=0.0, g=(-0.4, -0.1, 0.3), db=(-3, 0, 3),
       tieu_de='Quý 3 bàn giao lớn đẩy lợi nhuận — lợi nhuận theo đợt nên định giá theo sổ sách',
       cat=[BDS_LS], bay='Q3/2026 lãi tăng vọt nhờ bàn giao một đợt lớn; không ngoại suy.', sai=['Không có đợt bàn giao mới năm 2027.'], nguon=[]),
- dict(ma='EIB', ten='Ngân hàng TMCP Xuất Nhập khẩu Việt Nam (Eximbank)', nganh='Ngân hàng', loai='nh', g=(-0.05, 0.05, 0.12), dp=(1.4, 1.0, 0.8), coe=(0.20, 0.185, 0.17),
+ dict(ma='EIB', khong_dinh_gia='Không định giá: lãi trên vốn 4 quý chỉ ~0,7%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi và thay đổi cổ đông lớn; NSI định giá lại khi lãi trên vốn ổn định trên 10%.', ten='Ngân hàng TMCP Xuất Nhập khẩu Việt Nam (Eximbank)', nganh='Ngân hàng', loai='nh', g=(-0.05, 0.05, 0.12), dp=(1.4, 1.0, 0.8), coe=(0.20, 0.185, 0.17),
       tieu_de='Lợi nhuận 9 tháng −58%, cho vay thu hẹp — ROE gần 0 mà P/B vẫn ~1,1',
       ld=[('−58%', 'LNTT 9 tháng', 'Thu nhập lãi giảm, nợ xấu tăng',
            'LNTT 9 tháng 864 tỷ (−58%), Q3 186 tỷ (−67%); thu nhập lãi thuần Q3 1.090 tỷ (−25,6%) vì chi phí lãi tăng nhanh hơn thu nhập lãi. Cho vay khách hàng giảm >32.000 tỷ. '

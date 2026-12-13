@@ -1,0 +1,102 @@
+{
+ "ma": "SJS",
+ "ten": "Công ty Cổ phần SJ Group (Sudico)",
+ "nganh": "Bất động sản",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 24,
+ "thanh_phan": {
+  "catalyst": 1,
+  "bang_chung": 9,
+  "dinh_gia": 0,
+  "chat_luong": 9,
+  "thoi_diem": 5
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 31900.0,
+ "co_so": 26200,
+ "tiem_nang": -0.17868338557993735,
+ "xau": -0.4545454545454546,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.432 tỷ (cùng kỳ 174), Q3 1.012 (cùng kỳ 3), Q4/2025 187.",
+    "EPS công bố / (LN/cp): 4 quý 1,77, năm 4,63, 1,78.",
+    "CFO 4 quý / LN 4 quý = 0,21.",
+    "ROE 4 quý 39,8%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ 0,21 lần LN; kịch bản xấu −45%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 751 / 3.778 / 3.022 (2025A/2026E/2027E)",
+    "Biên gộp (%) 70,6 / 73,3 / 73,3 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 361 / 2.129 / 1.700 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 751 / 3.778 / 3.022",
+    "Lãi gộp (tỷ) 530 / 2.770 / 2.216",
+    "Biên gộp (%) 70,6 / 73,3 / 73,3",
+    "Bán hàng + quản lý (tỷ) 79 / 91 / 72",
+    "Tài chính, liên kết, khác (tỷ) 2 / -16 / -16",
+    "LNTT (tỷ) 453 / 2.664 / 2.128",
+    "P/B trên mức thấp 10% lịch sử: P/B từ 02/2022 có trung vị 3,22, mức thấp 10% 2,04; nay 3,45. LN cổ đông 4 quý 1.619 tỷ, ROE 39,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Ghi nhận dồn từ một dự án: Q3 doanh thu 1.785 tỷ (gấp 67 lần cùng kỳ), LN cổ đông ~1.012 tỷ nhờ bàn giao Nam An Khánh; khoản khách trả trước tại dự án còn ~13 tỷ (đầu năm ~679 tỷ) — phần lớn đã ghi nhận. Hàng tồn kho 4.773 tỷ, chủ yếu Nam An Khánh (4.001 tỷ). Từng có khoản tạm ứng nhân viên lớn không thuyết minh rõ mục đích. [Thương hiệu & Công luận · Báo Pháp Luật · Stockbiz]",
+    "P/B 1,90: −17,9% so với giá: Sổ sách/cp cuối 2027E 13.787 đ × P/B 1,90. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 17,4 (P/B 1,40); tốt 37,5 (P/B 2,40). [mô hình]",
+    "Bẫy đỉnh: Q3/2026 là đỉnh ghi nhận một lần; P/E 10 là ảo. Định giá P/B."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~697 tỷ (cùng kỳ 187). Lệch quá 15% thì làm lại mô hình. Tác động ±1,4 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Lãi suất cao làm chậm hấp thụ: Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại. Tác động — . Theo dõi: doanh số bán quý.",
+    "[rui_ro] Liên tục — Quản trị và thuyết minh: Khoản tạm ứng nhân viên nhiều năm không có thuyết minh mục đích. Tác động — . Theo dõi: thuyết minh BCTC.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 17,4 (−45%, hệ số 1,40) / cơ sở 26,2 (−18%, hệ số 1,90) / tốt 37,5 (+18%, hệ số 2,40)",
+    "P/B hiện 3,45, p10 2,04, trung vị 3,22.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,4 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,4 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,0 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 17,4 nghìn (−45%).",
+    "Kỳ vọng ngầm: Ở 31,9 nghìn, P/B 3,45 lần. Giá trị cơ sở thấp hơn giá 18%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~697 tỷ (cùng kỳ 187). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lãi suất cao làm chậm hấp thụ — Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.",
+    "Rủi ro: Quản trị và thuyết minh — Khoản tạm ứng nhân viên nhiều năm không có thuyết minh mục đích.",
+    "Xác nhận bear (làm lại / loại): Không có đợt bàn giao mới năm 2027. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~667 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = 0,21.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +490%; 2027E cơ sở −20%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 24/100 (catalyst 1, bang_chung 9, dinh_gia 0, chat_luong 9, thoi_diem 5).",
+    "Không giải ngân: tiềm năng cơ sở −18% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Không có đợt bàn giao mới năm 2027."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

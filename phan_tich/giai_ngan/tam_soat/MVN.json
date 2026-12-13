@@ -1,0 +1,99 @@
+{
+ "ma": "MVN",
+ "ten": "Tổng Công ty Hàng hải Việt Nam (VIMC)",
+ "nganh": "Cảng biển, vận tải biển",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 28,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 9,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 51300.0,
+ "co_so": 43100,
+ "tiem_nang": -0.15984405458089668,
+ "xau": -0.4522417153996101,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 2.324 tỷ (cùng kỳ 1.444), Q3 686 (cùng kỳ 669), Q4/2025 504.",
+    "CFO 4 quý / LN 4 quý = 0,81.",
+    "ROE 4 quý 14,2%.",
+    "Cờ: kịch bản xấu −45%."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 19.017 / 29.071 / 31.397 (2025A/2026E/2027E)",
+    "Biên gộp (%) 18,3 / 17,6 / 16,1 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 1.948 / 3.181 / 3.048 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 19.017 / 29.071 / 31.397",
+    "Lãi gộp (tỷ) 3.475 / 5.109 / 5.046",
+    "Biên gộp (%) 18,3 / 17,6 / 16,1",
+    "Bán hàng + quản lý (tỷ) 1.609 / 1.760 / 1.901",
+    "Tài chính, liên kết, khác (tỷ) 1.373 / 1.513 / 1.513",
+    "LNTT (tỷ) 3.239 / 4.862 / 4.659",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 26,6, mức thấp 10% 10,0; nay 21,8. LN cổ đông 4 quý 2.827 tỷ, ROE 14,2%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 7.940 tỷ (+50%), LN cổ đông 686 tỷ (+3%). 9 tháng LN cổ đông 2.324 tỷ (+61%). [BCTC hợp nhất]",
+    "P/E 17: −16,0% so với giá: EPS 2027E 2.536 đ × P/E 17 = 43,1 nghìn. Xấu 28,1 (P/E 14); tốt 60,1 (P/E 20). [mô hình]",
+    "Bẫy đỉnh: Có phần đỉnh cước 2026 — hạ biên 1,5 điểm."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~857 tỷ (cùng kỳ 504). Lệch quá 15% thì làm lại mô hình. Tác động ±2,3 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Cước vận tải biển: Cước tàu bình thường hóa khi căng thẳng tuyến biển dịu. Tác động — . Theo dõi: cước container.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 28,1 (−45%, hệ số 14,00) / cơ sở 43,1 (−16%, hệ số 17,00) / tốt 60,1 (+17%, hệ số 20,00)",
+    "P/E hiện 21,80, p10 10,00, trung vị 26,60.",
+    "Độ nhạy: P/E ±1 lần ↔ ±2,5 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±2,9 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±2,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 28,1 nghìn (−45%).",
+    "Kỳ vọng ngầm: Ở 51,3 nghìn, P/E 21,8 lần. Giá trị cơ sở thấp hơn giá 16%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~857 tỷ (cùng kỳ 504). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Cước vận tải biển — Cước tàu bình thường hóa khi căng thẳng tuyến biển dịu.",
+    "Xác nhận bear (làm lại / loại): LN quý dưới 450 tỷ. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~902 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 0,81.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +63%; 2027E cơ sở −4%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 28/100 (catalyst 4, bang_chung 12, dinh_gia 0, chat_luong 9, thoi_diem 3).",
+    "Không giải ngân: tiềm năng cơ sở −16% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý dưới 450 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

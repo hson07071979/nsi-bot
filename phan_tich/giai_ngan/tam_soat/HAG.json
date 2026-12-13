@@ -1,0 +1,102 @@
+{
+ "ma": "HAG",
+ "ten": "Công ty Cổ phần Hoàng Anh Gia Lai",
+ "nganh": "Nông nghiệp",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 36,
+ "thanh_phan": {
+  "catalyst": 1,
+  "bang_chung": 12,
+  "dinh_gia": 3,
+  "chat_luong": 11,
+  "thoi_diem": 9
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 13800.0,
+ "co_so": 14500,
+ "tiem_nang": 0.050724637681159424,
+ "xau": -0.44202898550724634,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 2.432 tỷ (cùng kỳ 1.250), Q3 406 (cùng kỳ 416), Q4/2025 873.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 1,25, 1,14.",
+    "CFO 4 quý / LN 4 quý = 0,79.",
+    "ROE 4 quý 21,4%.",
+    "Cờ: kịch bản xấu −44%; LN 2027 cơ sở −44%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 7.432 / 6.711 / 7.248 (2025A/2026E/2027E)",
+    "Biên gộp (%) 36,4 / 43,4 / 43,4 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 2.123 / 3.278 / 1.836 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 7.432 / 6.711 / 7.248",
+    "Lãi gộp (tỷ) 2.705 / 2.915 / 3.148",
+    "Biên gộp (%) 36,4 / 43,4 / 43,4",
+    "Bán hàng + quản lý (tỷ) 612 / 510 / 551",
+    "Tài chính, liên kết, khác (tỷ) 109 / 1.340 / -500",
+    "LNTT (tỷ) 2.202 / 3.745 / 2.097",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 7,5, mức thấp 10% 5,9; nay 5,3. LN cổ đông 4 quý 3.305 tỷ, ROE 21,4%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Lợi nhuận 2026 phình nhờ xóa nợ lãi: Q3 doanh thu ~1.900 tỷ (đi ngang), LN ròng 406 tỷ (−2%). 9 tháng doanh thu ~4.950 tỷ (−12%), LNST >2.400 tỷ (gần ×2) — chủ yếu từ khoản lãi trái phiếu được miễn giảm (BIDV, Bộ Tài chính). Sầu riêng 9 tháng thu hoạch 7.500 tấn (×2 cả năm 2025); chi phí phát triển vườn cà phê và nợ vay dài hạn tăng. Kế hoạch niêm yết hai công ty con. [Báo Pháp Luật · VNBusiness · Người Quan Sát]",
+    "P/E 10: +5,1% so với giá: EPS 2027E 1.448 đ × P/E 10 = 14,5 nghìn. Xấu 7,7 (P/E 8); tốt 22,4 (P/E 12). [mô hình]",
+    "Bẫy đỉnh: Lợi nhuận 2026 có khoản miễn giảm lãi một lần — P/E 5 là ảo. Mô hình bỏ khoản này khỏi 2027."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~846 tỷ (cùng kỳ 873). Lệch quá 15% thì làm lại mô hình. Tác động ±1,1 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] Liên tục — Giá sầu riêng, chuối xuất khẩu Trung Quốc: Doanh thu trái cây đi theo giá và hạn ngạch nhập khẩu Trung Quốc. Tác động — . Theo dõi: giá xuất khẩu.",
+    "[rui_ro] 2027 — Không còn khoản miễn giảm lãi: Mô hình đặt thu nhập tài chính ròng 2027 âm ~500 tỷ thay vì dương như 2026. Tác động — . Theo dõi: chi phí tài chính.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 7,7 (−44%, hệ số 8,00) / cơ sở 14,5 (+5%, hệ số 10,00) / tốt 22,4 (+62%, hệ số 12,00)",
+    "P/E hiện 5,30, p10 5,90, trung vị 7,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,4 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,1 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 7,7 nghìn (−44%).",
+    "Kỳ vọng ngầm: Ở 13,8 nghìn, P/E 5,3 lần. Giá trị cơ sở cao hơn giá 5%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~846 tỷ (cùng kỳ 873). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá sầu riêng, chuối xuất khẩu Trung Quốc — Doanh thu trái cây đi theo giá và hạn ngạch nhập khẩu Trung Quốc.",
+    "Rủi ro: Không còn khoản miễn giảm lãi — Mô hình đặt thu nhập tài chính ròng 2027 âm ~500 tỷ thay vì dương như 2026.",
+    "Xác nhận bear (làm lại / loại): LN lõi quý dưới 250 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 0,79.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +54%; 2027E cơ sở −44%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 36/100 (catalyst 1, bang_chung 12, dinh_gia 3, chat_luong 11, thoi_diem 9).",
+    "Không giải ngân: tiềm năng cơ sở +5% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN lõi quý dưới 250 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,101 @@
+{
+ "ma": "GEE",
+ "ten": "Công ty Cổ phần Điện lực GELEX (GELEX Electric)",
+ "nganh": "Thiết bị điện",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 43,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 9,
+  "chat_luong": 11,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 59100.0,
+ "co_so": 72500,
+ "tiem_nang": 0.22673434856175967,
+ "xau": -0.21996615905245342,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 2.063 tỷ (cùng kỳ 2.724), Q3 774 (cùng kỳ 1.744), Q4/2025 533.",
+    "EPS công bố / (LN/cp): 4 quý 1,37, năm 2,13, 1,75.",
+    "CFO 4 quý / LN 4 quý = 0,33.",
+    "ROE 4 quý 30,6%.",
+    "Cờ: tiền từ kinh doanh 4 quý 0,33 lần LN."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 25.463 / 36.340 / 41.791 (2025A/2026E/2027E)",
+    "Biên gộp (%) 16,1 / 14,4 / 14,4 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 3.257 / 2.858 / 3.316 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 25.463 / 36.340 / 41.791",
+    "Lãi gộp (tỷ) 4.110 / 5.245 / 6.032",
+    "Biên gộp (%) 16,1 / 14,4 / 14,4",
+    "Bán hàng + quản lý (tỷ) 1.174 / 1.227 / 1.411",
+    "Tài chính, liên kết, khác (tỷ) 1.326 / -252 / -252",
+    "LNTT (tỷ) 4.262 / 3.766 / 4.368",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 11/2022 có trung vị 13,0, mức thấp 10% 8,5; nay 14,6. LN cổ đông 4 quý 2.597 tỷ, ROE 30,6%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Nhu cầu thiết bị điện, cáp điện mạnh: Q3 doanh thu 9.672 tỷ (+50%), LNTT 1.013 tỷ; 9 tháng LNTT 2.718 tỷ, đạt 100,5% kế hoạch năm, lợi nhuận cốt lõi +32%. Biên gộp nửa đầu năm giảm 15,9% → 14,3% vì giá vốn tăng nhanh hơn. Q3/2025 có khoản lãi thoái vốn lớn nên so cùng kỳ LNTT không cùng nền. Phát hành thưởng 75% đã thực hiện tháng 5/2026. [CafeF · Tạp chí Công Thương · VCCI]",
+    "P/E 14: +22,7% so với giá: EPS 2027E 5.177 đ × P/E 14 = 72,5 nghìn. Xấu 46,1 (P/E 11); tốt 105,8 (P/E 17). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~795 tỷ (cùng kỳ 533). Lệch quá 15% thì làm lại mô hình. Tác động ±5,0 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Liên tục — Đầu tư lưới điện: Quy hoạch điện VIII và cải tạo lưới kéo nhu cầu cáp, máy biến áp. Tác động — . Theo dõi: doanh thu quý.",
+    "[rui_ro] Liên tục — Giá đồng, nhôm: Giá kim loại cao làm biên gộp giảm nếu không chuyển được vào giá bán. Tác động — . Theo dõi: biên gộp.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 46,1 (−22%, hệ số 11,00) / cơ sở 72,5 (+23%, hệ số 14,00) / tốt 105,8 (+79%, hệ số 17,00)",
+    "P/E hiện 14,60, p10 8,50, trung vị 13,00.",
+    "Độ nhạy: P/E ±1 lần ↔ ±5,2 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±6,9 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±5,0 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±1,2 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 46,1 nghìn (−22%).",
+    "Kỳ vọng ngầm: Ở 59,1 nghìn, P/E 14,6 lần. Giá trị cơ sở cao hơn giá 23%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~795 tỷ (cùng kỳ 533). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá đồng, nhôm — Giá kim loại cao làm biên gộp giảm nếu không chuyển được vào giá bán.",
+    "Xác nhận bear (làm lại / loại): Doanh thu quý tăng dưới 10%. | Biên gộp dưới 12%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 0,33.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E −12%; 2027E cơ sở +16%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 43/100 (catalyst 8, bang_chung 12, dinh_gia 9, chat_luong 11, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý 0,33 lần LN.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Doanh thu quý tăng dưới 10%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/GEE.md"
+}

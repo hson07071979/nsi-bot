@@ -13,18 +13,18 @@
  "dinh_gia": {
   "phuong_phap": "P/E × LN cổ đông 2027E · P/E neo vào lãi suất, không neo vào lịch sử",
   "xau": {
-   "gia": 45200,
-   "eps": 4754.96693279999,
+   "gia": 40700,
+   "eps": 4279.47023951999,
    "pe": 9.5
   },
   "co_so": {
-   "gia": 63300,
-   "eps": 5508.299481185001,
+   "gia": 57000,
+   "eps": 4957.469533066502,
    "pe": 11.5
   },
   "tot": {
-   "gia": 82400,
-   "eps": 6107.053779288071,
+   "gia": 74200,
+   "eps": 5496.348401359264,
    "pe": 13.5
   },
   "ctck": {
@@ -35,7 +35,7 @@
   }
  },
  "tieu_de": "Rẻ nhất từ 2019 vì lãi suất, không vì doanh nghiệp yếu — nhưng năm 2027 gần như đi ngang",
- "tom_tat": "LN cổ đông 9 tháng 8.560 tỷ (+30,6%), nội địa quay lại tăng 3 quý liên tiếp. P/E 4 quý 10,0 lần — thấp nhất từ 2019 — nhưng chủ yếu vì lãi tiết kiệm đã lên 8,3% và giá sữa bột tăng khiến lợi nhuận 2027 gần như đứng yên. Định giá theo lãi suất cho giá trị cơ sở 63,3 nghìn đ/cp (+16,1%); cổ tức 4.350 đ (~8%) là phần lợi nhuận chắc hơn.",
+ "tom_tat": "LN cổ đông 9 tháng 8.560 tỷ (+30,6%), nội địa quay lại tăng 3 quý liên tiếp. P/E 4 quý 10,0 lần — thấp nhất từ 2019 — nhưng chủ yếu vì lãi tiết kiệm đã lên 8,3% và giá sữa bột tăng khiến lợi nhuận 2027 gần như đứng yên. Định giá theo lãi suất cho giá trị cơ sở 57,0 nghìn đ/cp (+4,6%); cổ tức 4.350 đ (~8%) là phần lợi nhuận chắc hơn.",
  "luan_diem": [
   {
    "so": "10,0",
@@ -59,10 +59,10 @@
    "nguon": "MBS, VCBS, Vietcap, HSC qua elibook 27/11 · mô hình"
   },
   {
-   "so": "63,3",
+   "so": "57,0",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "Định giá theo lãi suất: +16,1% so với giá, cộng ~8% cổ tức",
-   "noi_dung": "EPS 2027E cơ sở 5.508 đ × P/E 11,5 = 63,3 nghìn đ. Xấu 45,2 (biên 40,0%, lãi suất lên thêm, P/E 9,5); tốt 82,4 (biên 42,5%, lãi suất hạ, P/E 13,5). Giá mục tiêu 6 CTCK 60,5–74,7 nghìn cao hơn vì họ neo P/E lịch sử hoặc DCF với WACC 10–12,7%.",
+   "tieu_de": "Định giá theo lãi suất: +4,6% so với giá, cộng ~8% cổ tức",
+   "noi_dung": "EPS 2027E cơ sở 4.957 đ × P/E 11,5 = 57,0 nghìn đ. Xấu 40,7 (biên 40,0%, lãi suất lên thêm, P/E 9,5); tốt 74,2 (biên 42,5%, lãi suất hạ, P/E 13,5). Giá mục tiêu 6 CTCK 60,5–74,7 nghìn cao hơn vì họ neo P/E lịch sử hoặc DCF với WACC 10–12,7%.",
    "nguon": "mô hình · CTCK qua elibook"
   }
  ],
@@ -120,23 +120,23 @@
    {
     "ten": "EPS (đ)",
     "gt": [
-     4502,
-     5506,
-     5508.299481185001
+     4052,
+     4955,
+     4957.469533066502
     ]
    },
    {
     "ten": "P/E tại giá hiện tại",
     "gt": [
-     12.1,
-     9.9,
-     9.9
+     13.4,
+     11.0,
+     11.0
     ],
     "dv": "x",
     "may_tinh": true
    }
   ],
-  "ghi": "2025A: BCTC. 2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 2.090 triệu cổ phiếu."
+  "ghi": "2025A: BCTC. 2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 2.090 triệu cổ phiếu, sau trích quỹ khen thưởng phúc lợi ~10% LN (như EPS công bố)."
  },
  "so_nganh": {
   "tieu_chi": "P/E 4 quý (NSI tính từ BCTC, giá 10/12/2026)",
@@ -430,9 +430,9 @@
     {
      "ten": "EPS 2027E (đ)",
      "gt": [
-      4754.96693279999,
-      5508.299481185001,
-      6107.053779288071
+      4279.47023951999,
+      4957.469533066502,
+      5496.348401359264
      ]
     },
     {
@@ -446,9 +446,9 @@
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      45200,
-      63300,
-      82400
+      40700,
+      57000,
+      74200
      ],
      "dam": true
     }

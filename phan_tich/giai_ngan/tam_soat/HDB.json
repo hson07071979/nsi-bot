@@ -1,0 +1,102 @@
+{
+ "ma": "HDB",
+ "ten": "Ngân hàng TMCP Phát triển TP.HCM (HDBank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 26,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 9,
+  "dinh_gia": 0,
+  "chat_luong": 12,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 20650.0,
+ "co_so": 17200,
+ "tiem_nang": -0.1670702179176755,
+ "xau": -0.41888619854721554,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 14.174 tỷ (cùng kỳ 11.397), Q3 3.852 (cùng kỳ 3.647), Q4/2025 5.128.",
+    "EPS công bố / (LN/cp): 4 quý 1,30, năm 1,44, 1,41.",
+    "ROE 4 quý 23,7%.",
+    "Cờ: kịch bản xấu −42%; ĐỎ: vướng cổng cứng máy sàng: nợ xấu 3.4% > 3% và bao phủ 46% < 50%."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 42.696 / 46.276 / 51.427 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 9.749 / 9.612 / 14.418 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 16.525 / 19.074 / 18.271 (2025A/2026E/2027E)",
+    "ROE (%) — / 23,7 / 16,9 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 34.746 / 37.522 / 42.025",
+    "Phí dịch vụ (tỷ) 4.126 / 5.407 / 6.056",
+    "Thu nhập khác (tỷ) 3.824 / 3.347 / 3.347",
+    "Tổng thu nhập HĐ (tỷ) 42.696 / 46.276 / 51.427",
+    "Chi phí hoạt động (tỷ) 11.601 / 11.952 / 13.338",
+    "CIR (%) 27,2 / 25,8 / 25,9",
+    "P/B trên mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,48, mức thấp 10% 1,16; nay 1,42. LN cổ đông 4 quý 19.302 tỷ, ROE 23,7%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Nợ xấu tăng 85% từ đầu năm: Nợ xấu 24.642 tỷ (3,4%, đầu năm 2,43%), nhóm 2 +48% lên 27.821 tỷ; bao phủ từ 54,8% xuống 46%. Nợ xấu hình thành ròng Q3 tại ngân hàng mẹ ~6.200 tỷ, đỉnh lịch sử. LNTT 9 tháng 18.379 tỷ (+24%) có ~1.000 tỷ lãi đánh giá lại HDS khi hợp nhất. Muốn đạt kế hoạch 30.100 tỷ, quý 4 cần ~11.700 tỷ — gấp đôi quý 3. Vì rủi ro này, chi phí vốn mô hình cao hơn nhóm 2 điểm. [Viettimes · 24hmoney · Vietcap]",
+    "P/B 0,95: −16,7% so với giá: ROE 2027E 16,9%, chi phí vốn 17,5% → P/B 0,95; sổ sách/cp cuối 2027E 18.054 đ. Xấu 12,0 (P/B 0,70); tốt 22,3 (P/B 1,20). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~4.900 tỷ (cùng kỳ 5.128). Lệch quá 15% thì làm lại mô hình. Tác động ±0,9 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[hai_chieu] Quý 4/2026 — IPO Chứng khoán HD (HDS): HDS lãi trước thuế 9 tháng 2.241 tỷ; chuẩn bị IPO trong quý 4. Có thể ghi thêm lãi đánh giá lại. Tác động — . Theo dõi: hồ sơ UBCK.",
+    "[rui_ro] Liên tục — Cho vay bên liên quan: Ngân hàng cho nhóm công ty chịu ảnh hưởng đáng kể bởi thành viên HĐQT, BKS, BTGĐ vay 10.183 tỷ. Tác động — . Theo dõi: thuyết minh BCTC.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 12,0 (−42%, hệ số 0,70) / cơ sở 17,2 (−17%, hệ số 0,95) / tốt 22,3 (+8%, hệ số 1,20)",
+    "P/B hiện 1,42, p10 1,16, trung vị 1,48.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,8 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±1,5 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±0,9 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±1,4 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 12,0 nghìn (−42%).",
+    "Kỳ vọng ngầm: Ở 20,6 nghìn, P/B 1,42 lần. Giá trị cơ sở thấp hơn giá 17%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Nhà đầu tư lo bộ đệm dự phòng mỏng (bao phủ 46%) — bán trước khi phải trích bù.",
+    "Tin xấu kế tiếp: Nợ xấu và bao phủ trong BCTC Q4/2026; mức trích lập bù.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~4.900 tỷ (cùng kỳ 5.128). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: IPO Chứng khoán HD (HDS) — HDS lãi trước thuế 9 tháng 2.241 tỷ; chuẩn bị IPO trong quý 4. Có thể ghi thêm lãi đánh giá lại.",
+    "Rủi ro: Cho vay bên liên quan — Ngân hàng cho nhóm công ty chịu ảnh hưởng đáng kể bởi thành viên HĐQT, BKS, BTGĐ vay 10.183 tỷ.",
+    "Xác nhận bear (làm lại / loại): Nợ xấu vượt 4%. | Bao phủ nợ xấu dưới 40%. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~5.446 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +15%; 2027E cơ sở −4%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 26/100 (catalyst 4, bang_chung 9, dinh_gia 0, chat_luong 12, thoi_diem 1).",
+    "Không giải ngân: tiềm năng cơ sở −17% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Nợ xấu vượt 4%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

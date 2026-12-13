@@ -1,0 +1,101 @@
+{
+ "ma": "VPB",
+ "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 46,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 12,
+  "dinh_gia": 19,
+  "chat_luong": 10,
+  "thoi_diem": 0
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 20050.0,
+ "co_so": 31200,
+ "tiem_nang": 0.5561097256857854,
+ "xau": 0.18703241895261846,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 23.228 tỷ (cùng kỳ 16.032), Q3 8.644 (cùng kỳ 7.275), Q4/2025 7.957.",
+    "EPS công bố / (LN/cp): 4 quý 1,26, năm 1,26, 1,26.",
+    "ROE 4 quý 17,3%.",
+    "Cờ: máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 74.655 / 90.154 / 107.187 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 25.399 / 29.099 / 32.009 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 23.989 / 32.388 / 40.653 (2025A/2026E/2027E)",
+    "ROE (%) — / 17,3 / 17,7 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 58.663 / 72.795 / 87.354",
+    "Phí dịch vụ (tỷ) 7.382 / 12.372 / 14.846",
+    "Thu nhập khác (tỷ) 8.610 / 4.987 / 4.987",
+    "Tổng thu nhập HĐ (tỷ) 74.655 / 90.154 / 107.187",
+    "Chi phí hoạt động (tỷ) 18.630 / 19.347 / 22.829",
+    "CIR (%) 25,0 / 21,5 / 21,3",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,18, mức thấp 10% 1,02; nay 1,00. LN cổ đông 4 quý 31.184 tỷ, ROE 17,3%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Tín dụng kéo lợi nhuận, FE Credit hồi: LNTT 9 tháng gần 30.000 tỷ (+47%), riêng Q3 11.031 tỷ (+20%). Thu nhập lãi Q3 +20,6% nhờ tín dụng bù NIM thu hẹp; tổng tài sản >1,6 triệu tỷ (+27,8%). FE Credit dư nợ 72.112 tỷ, lãi 311 tỷ 9 tháng. Phản biện cùng trục: thu nhập ngoài lãi Q3 giảm, nợ nhóm 2 tăng mạnh. Mục tiêu NPL riêng lẻ <2,5% (đang ~2%). [VNBusiness · VPBank · Agriseco · VNBA]",
+    "P/B 1,25: +55,6% so với giá: ROE 2027E 17,7%, chi phí vốn 15,5% → P/B 1,25; sổ sách/cp cuối 2027E 24.989 đ. Xấu 23,8 (P/B 1,00); tốt 38,7 (P/B 1,50). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~9.160 tỷ (cùng kỳ 7.957). Lệch quá 15% thì làm lại mô hình. Tác động ±1,5 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[rui_ro] Liên tục — Nợ nhóm 2 tăng: Tăng trưởng tín dụng 30%+ thường kéo nợ xấu sau 2–4 quý. Tác động — . Theo dõi: nợ nhóm 2.",
+    "[catalyst] 2027 — Vốn điều lệ 100.000 tỷ, hệ sinh thái: VPBankS, FE Credit, OPES, VPLife bán chéo; GPBank (chưa hợp nhất) lãi 1.064 tỷ 9 tháng. Tác động — . Theo dõi: KQ công ty con.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 23,8 (+19%, hệ số 1,00) / cơ sở 31,2 (+56%, hệ số 1,25) / tốt 38,7 (+93%, hệ số 1,50)",
+    "P/B hiện 1,00, p10 1,02, trung vị 1,18.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±2,5 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±3,3 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±1,5 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±3,5 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 23,8 nghìn (+19%).",
+    "Kỳ vọng ngầm: Ở 20,1 nghìn, P/B 1,00 lần. Giá trị cơ sở cao hơn giá 56%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~9.160 tỷ (cùng kỳ 7.957). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Nợ nhóm 2 tăng — Tăng trưởng tín dụng 30%+ thường kéo nợ xấu sau 2–4 quý.",
+    "Xác nhận bear (làm lại / loại): NPL riêng lẻ vượt 2,5%. | NIM quý dưới 4%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +35%; 2027E cơ sở +26%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 46/100 (catalyst 5, bang_chung 12, dinh_gia 19, chat_luong 10, thoi_diem 0).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: NPL riêng lẻ vượt 2,5%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh. Bản Tầm soát tay: phan_tich/giai_ngan/VPB.md"
+}

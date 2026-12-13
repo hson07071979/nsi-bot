@@ -1,0 +1,102 @@
+{
+ "ma": "VJC",
+ "ten": "Công ty Cổ phần Hàng không Vietjet",
+ "nganh": "Hàng không",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 25,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 9,
+  "dinh_gia": 0,
+  "chat_luong": 4,
+  "thoi_diem": 8
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 132700.0,
+ "co_so": 70300,
+ "tiem_nang": -0.4702336096458176,
+ "xau": -0.908816880180859,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.694 tỷ (cùng kỳ 1.611), Q3 347 (cùng kỳ 319), Q4/2025 510.",
+    "EPS công bố / (LN/cp): 4 quý 1,25, năm 1,42, 1,35.",
+    "CFO 4 quý / LN 4 quý = 0,75.",
+    "ROE 4 quý 8,6%.",
+    "Cờ: kịch bản xấu −91%; LN 2027 cơ sở +97% — giả định tăng trưởng rất cao; ĐỎ: vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.7 > 6."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 82.092 / 99.384 / 106.341 (2025A/2026E/2027E)",
+    "Biên gộp (%) 10,3 / 8,7 / 10,2 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 2.121 / 1.966 / 3.864 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 82.092 / 99.384 / 106.341",
+    "Lãi gộp (tỷ) 8.470 / 8.694 / 10.898",
+    "Biên gộp (%) 10,3 / 8,7 / 10,2",
+    "Bán hàng + quản lý (tỷ) 4.539 / 4.021 / 4.016",
+    "Tài chính, liên kết, khác (tỷ) -1.301 / -2.384 / -2.384",
+    "LNTT (tỷ) 2.630 / 2.289 / 4.498",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 47,1, mức thấp 10% 34,6; nay 46,3. LN cổ đông 4 quý 2.204 tỷ, ROE 8,6%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Bay nhiều hơn, lãi mỏng hơn: Doanh thu 9 tháng 74.385 tỷ (+41%), Q3 22.849 tỷ (+35%), LNST Q3 348 tỷ; 9 tháng 1.720 tỷ. 223 đường bay (176 quốc tế). Nợ ròng/vốn chủ 2,4 lần. Nhiên liệu ~38% chi phí; giá nhiên liệu bay +50% vì chiến sự Trung Đông. Có dự phóng LNST 2027 phục hồi lên ~2.556 tỷ khi nhiên liệu hạ. [Báo Pháp Luật · Vietnam News · Vietstock]",
+    "P/E 14: −47,0% so với giá: EPS 2027E 5.024 đ × P/E 14 = 70,3 nghìn. Xấu 12,1 (P/E 10); tốt 135,3 (P/E 18). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~272 tỷ (cùng kỳ 510). Lệch quá 15% thì làm lại mô hình. Tác động ±8,5 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] 2027 — Giá nhiên liệu bay: Brent về ~77 USD (EIA) là biến tốt nhất cho biên 2027. Tác động — . Theo dõi: giá Jet A1.",
+    "[rui_ro] Liên tục — Đòn bẩy cao: Nợ ròng/vốn chủ 2,4 lần; lãi suất tăng làm chi phí thuê, vay đắt. Tác động — . Theo dõi: chi phí tài chính.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 12,1 (−91%, hệ số 10,00) / cơ sở 70,3 (−47%, hệ số 14,00) / tốt 135,3 (+2%, hệ số 18,00)",
+    "P/E hiện 46,30, p10 34,60, trung vị 47,10.",
+    "Độ nhạy: P/E ±1 lần ↔ ±5,0 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±16,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±8,5 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±3,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 12,1 nghìn (−91%).",
+    "Kỳ vọng ngầm: Ở 132,7 nghìn, P/E 46,3 lần. Giá trị cơ sở thấp hơn giá 47%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~272 tỷ (cùng kỳ 510). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá nhiên liệu bay — Brent về ~77 USD (EIA) là biến tốt nhất cho biên 2027.",
+    "Rủi ro: Đòn bẩy cao — Nợ ròng/vốn chủ 2,4 lần; lãi suất tăng làm chi phí thuê, vay đắt.",
+    "Xác nhận bear (làm lại / loại): Biên gộp quý âm. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~1.445 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 0,75.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E −7%; 2027E cơ sở +97%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 25/100 (catalyst 4, bang_chung 9, dinh_gia 0, chat_luong 4, thoi_diem 8).",
+    "Không giải ngân: tiềm năng cơ sở −47% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp quý âm."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

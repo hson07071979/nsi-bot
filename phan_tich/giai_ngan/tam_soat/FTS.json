@@ -1,0 +1,98 @@
+{
+ "ma": "FTS",
+ "ten": "Công ty Cổ phần Chứng khoán FPT",
+ "nganh": "Chứng khoán",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 22,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 2,
+  "thoi_diem": 4
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 17100.0,
+ "co_so": 15900,
+ "tiem_nang": -0.07017543859649122,
+ "xau": -0.26900584795321636,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 274 tỷ (cùng kỳ 269), Q3 36 (cùng kỳ 55), Q4/2025 128.",
+    "ROE 4 quý 9,2%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 1.205 / 1.307 / 1.373 (2025A/2026E/2027E)",
+    "Biên gộp (%) 48,5 / 42,1 / 42,1 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 397 / 373 / 392 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 1.205 / 1.307 / 1.373",
+    "Lãi gộp (tỷ) 585 / 551 / 578",
+    "Biên gộp (%) 48,5 / 42,1 / 42,1",
+    "Bán hàng + quản lý (tỷ) 85 / 85 / 89",
+    "Tài chính, liên kết, khác (tỷ) 11 / 7 / 7",
+    "LNTT (tỷ) 511 / 473 / 496",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 2,62, mức thấp 10% 1,49; nay 1,46. LN cổ đông 4 quý 402 tỷ, ROE 9,2%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 272 tỷ (−4%), LN cổ đông 36 tỷ (−35%). 9 tháng LN cổ đông 274 tỷ (+2%). [BCTC hợp nhất]",
+    "P/B 1,25: −7,0% so với giá: Sổ sách/cp cuối 2027E 12.710 đ × P/B 1,25. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 12,5 (P/B 1,00); tốt 19,3 (P/B 1,50). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~99 tỷ (cùng kỳ 128). Lệch quá 15% thì làm lại mô hình. Tác động ±0,9 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Thanh khoản thị trường thấp: Lãi tiết kiệm cao hút tiền khỏi cổ phiếu; môi giới và tự doanh nhạy nhất. Tác động — . Theo dõi: GTGD HOSE.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 12,5 (−27%, hệ số 1,00) / cơ sở 15,9 (−7%, hệ số 1,25) / tốt 19,3 (+13%, hệ số 1,50)",
+    "P/B hiện 1,46, p10 1,49, trung vị 2,62.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±0,9 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 12,5 nghìn (−27%).",
+    "Kỳ vọng ngầm: Ở 17,1 nghìn, P/B 1,46 lần. Giá trị cơ sở thấp hơn giá 7%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~99 tỷ (cùng kỳ 128). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Thanh khoản thị trường thấp — Lãi tiết kiệm cao hút tiền khỏi cổ phiếu; môi giới và tự doanh nhạy nhất.",
+    "Xác nhận bear (làm lại / loại): LN quý âm. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~121 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Công ty chứng khoán: CFO dao động theo dư nợ margin, không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E −6%; 2027E cơ sở +5%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 22/100 (catalyst 4, bang_chung 12, dinh_gia 0, chat_luong 2, thoi_diem 4).",
+    "Không giải ngân: tiềm năng cơ sở −7% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý âm."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

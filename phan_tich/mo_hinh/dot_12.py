@@ -43,7 +43,8 @@ SPECS = [
       sai=['Biên gộp quý dưới 17%.', 'Chiều tăng: khai trường hoạt động lại và biên gộp quý vượt 25%.'],
       nguon=[('Báo Pháp Luật — Q3, khai trường tạm dừng', 'https://doanhnhan.baophapluat.vn/hoa-chat-duc-giang-dgc-bao-lai-giam-37-khai-truong-quang-tam-dung-hoat-dong-do-dieu-tra.html'),
              ('Nhà Đầu tư — kế hoạch giảm một nửa', 'https://nhadautu.vn/dgc-dat-ke-hoach-loi-nhuan-giam-gan-mot-nua-nguon-quang-tro-thanh-bien-so-d106952.html')]),
- dict(ma='VHC', ten='Công ty Cổ phần Vĩnh Hoàn', nganh='Thủy sản (cá tra)', loai='dn', pe=(8, 10, 12), g=(-0.05, 0.05, 0.12), db=(-2, -0.5, 0.5),
+ dict(ma='VHC', quy_ktpl=0.065,  # quỹ KTPL: EPS công bố 2024–2025 ≈ 0,93 LN/cp
+      ten='Công ty Cổ phần Vĩnh Hoàn', nganh='Thủy sản (cá tra)', loai='dn', pe=(8, 10, 12), g=(-0.05, 0.05, 0.12), db=(-2, -0.5, 0.5),
       tieu_de='Lãi quý dao động 210–480 tỷ theo giá cá tra — P/E 7,7, P/B dưới 1', cat=[CA], sai=['LN quý dưới 150 tỷ.'], nguon=[]),
  dict(ma='TCM', ten='Công ty Cổ phần Dệt may – Đầu tư – Thương mại Thành Công', nganh='Dệt may', loai='dn', pe=(7, 8.5, 10), g=(-0.05, 0.05, 0.1), db=(-1, 0, 1),
       tieu_de='Lãi ~50 tỷ/quý, ROE 8% — P/E 7,8 dưới trung vị', cat=[('Liên tục', 'rui_ro', 'Thuế đối ứng Mỹ', 'Đơn hàng dệt may xuất khẩu phụ thuộc chính sách thuế Mỹ.', 'đơn hàng', 2)],

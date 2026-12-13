@@ -1,0 +1,109 @@
+{
+ "ma": "GAS",
+ "ten": "Tổng Công ty Khí Việt Nam (PV GAS)",
+ "nganh": "Dầu khí",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 46,
+ "thanh_phan": {
+  "catalyst": 12,
+  "bang_chung": 12,
+  "dinh_gia": 2,
+  "chat_luong": 13,
+  "thoi_diem": 7
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 71400,
+ "co_so": 73200,
+ "tiem_nang": 0.025210084033613356,
+ "xau": -0.3389355742296919,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 13.381 tỷ (cùng kỳ 10.054), Q3 4.576 (cùng kỳ 2.549), Q4/2025 1.361.",
+    "EPS công bố / (LN/cp): 4 quý 0,99, năm 0,96, 0,98.",
+    "CFO 4 quý / LN 4 quý = 0,85.",
+    "ROE 4 quý 20,9%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 135.128 / 162.977 / 168.000 (2025A/2026E/2027E)",
+    "Biên gộp (%) 12,6 / 14,7 / 13,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 11.415 / 16.304 / 14.720 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 135.128 / 162.977 / 168.000",
+    "Lãi gộp (tỷ) 17.051 / 23.980 / 22.680",
+    "Biên gộp (%) 12,6 / 14,7 / 13,5",
+    "Bán hàng + quản lý (tỷ) 3.927 / 4.608 / 5.300",
+    "Tài chính, khác (tỷ) 1.236 / 1.319 / 1.300",
+    "LNTT (tỷ) 14.360 / 20.691 / 18.680",
+    "Giá đã xả phần \"ăn giá dầu\" — câu hỏi là còn xả nữa không: GAS lên đỉnh khi Brent tăng vọt đầu 2026 rồi mất 45%. P/E 4 quý từ 24,7 lần (1/2026) về 11,7 lần — thấp nhất từ 2022, dưới mức thấp 10% (12,1). Nhưng P/E này tính trên lợi nhuận có hoàn nhập và giá dầu ~100: EIA dự báo Brent ~100 USD tới cuối 2026 rồi giảm dần về 77 USD vào Q4/2027. P/E thấp là bối cảnh, không phải luận điểm. [NSI tính từ BCTC + vốn hóa · EIA STEO 11/2026 qua vietstock]",
+    "Một phần tăng trưởng 2026 không lặp lại: Q2 và Q3/2026 hoàn nhập ~2.300 tỷ dự phòng nợ khó đòi từ các công ty điện; riêng Q3 ~1.800 tỷ. LN lõi Q3 ~3.000 tỷ (+18%), không phải +80%. Năm 2025 cũng có ~1.630 tỷ hoàn nhập. LN lõi 2026E ~14.487 tỷ (+43,1%) — vẫn tăng tốt nhờ sản lượng khí và LNG +24%. [24hmoney (VDSC) · BVSC qua elibook]",
+    "Biên gộp đi theo giá dầu, có độ trễ 1–2 quý: Biên gộp 2025 chỉ 12,6%, 2026E 14,7% (Q2 18,0%). LPG và condensate bán theo giá thế giới; phí vận chuyển khí ổn định. TCBS dự báo biên 2027 về 12,9%, Elibook dự báo LN −11,6% nếu Brent 78. Mô hình cơ sở: biên 13,5%, Brent bình quân ~85. Điều kiện để mũi tên \"LNG + sản lượng tăng → lợi nhuận tăng\" đúng: tăng sản lượng phải bù được biên giảm — năm 2027 chưa đủ. [BCTC · TCBS, Elibook 30/11]",
+    "Bẫy đỉnh: Đúng bẫy đỉnh chu kỳ: LN 2026 = giá dầu cao + hoàn nhập. P/E 11,7 lần trông rẻ chỉ vì mẫu số đang ở đỉnh. Định giá dùng LN 2027 đã bỏ hoàn nhập và biên về mức thường."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: biên gộp khi Brent ~100: Mô hình cần LN cổ đông Q4 ~2.923 tỷ (cùng kỳ 1.361, quý trích lập cuối năm). Biên gộp Q4 trên 15% nghĩa là giả định 2027 đang quá thận trọng. Tác động ±6,6 nghìn đ/cp mỗi 1 điểm % biên gộp 2027. Theo dõi: biên gộp Q4, chi phí QL.",
+    "[rui_ro] Cả 2027 — Brent giảm về 77 USD (EIA): EIA dự báo Brent ~100 USD tháng 11–12/2026, giảm dần về 77 USD vào Q4/2027 khi tồn kho được bổ sung. Đây là biến lớn nhất với lợi nhuận 2027. Phản biện cùng trục: giá dầu thấp làm điện khí rẻ hơn, EVN huy động nhiều hơn → sản lượng khí tăng bù một phần. Tác động ∓9,9 nghìn đ/cp Brent −10 USD ≈ biên −1,5 điểm. Theo dõi: Brent tuần.",
+    "[catalyst] Q3/2027 — Lô B – Ô Môn: dòng khí đầu tiên: Đường ống đạt ~52% tiến độ; mục tiêu khí đầu tiên Q3/2027 (~5 tỷ m³/năm khi đủ công suất). Nhưng Ô Môn I chuyển sang khí 12/2027, Ô Môn IV vận hành 12/2028 — PVN gọi mốc 2027 là \"thách thức\". Sản lượng thật từ 2028, chưa tính vào 2027. Tác động — động lực lớn nhất từ 2028, chưa định lượng, chưa trong cơ sở. Theo dõi: tiến độ đường ống, Ô Môn.",
+    "[catalyst] 2027 — LNG cho Nhơn Trạch 3 & 4: +57%: Nhu cầu LNG năm 2027 tăng mạnh nhờ hai nhà máy mới; kho Thị Vải chạy công suất cao hơn. GAS chuyển dần từ \"ăn giá dầu\" sang \"thu phí hạ tầng\". Tác động ±4,4 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: sản lượng LNG quý.",
+    "[catalyst] 1/3/2027 — Luật Dầu khí 2026 có hiệu lực: VDSC đánh giá GAS hưởng lợi gián tiếp, trung hạn (cơ chế cho dự án khí thượng nguồn). PVD, PVS hưởng lợi trực tiếp hơn. Tác động — chưa định lượng. Theo dõi: nghị định hướng dẫn.",
+    "[hai_chieu] Chưa rõ — PVN bán tối thiểu 5,76% vốn: Tăng tỷ lệ tự do chuyển nhượng (hiện ~4%), có thể nâng tỷ trọng trong các rổ chỉ số. Ngắn hạn là nguồn cung lớn: 5,76% ≈ 9.900 tỷ ở giá hiện tại. Tác động — dòng tiền, không đổi giá trị. Theo dõi: thông báo PVN.",
+    "[rui_ro] Liên tục — Phải thu EVN và khoản hoàn nhập đảo chiều: Hoàn nhập 2026 đến từ nợ khó đòi của các công ty điện. Nếu EVN chậm trả lại, GAS phải trích lập trở lại — Q4/2025 chi phí quản lý 1.763 tỷ là ví dụ. Tác động −0,8 nghìn đ/cp mỗi 200 tỷ trích lập thêm (sau thuế, P/E 12). Theo dõi: phải thu ngắn hạn.",
+    "[catalyst] 2027 — El Niño trở lại: Khô hạn làm thủy điện yếu, điện khí được huy động nhiều hơn. Một số chuyên gia dự báo LN 2027 +12% nhờ sản lượng khí, LPG và kho Thị Vải — đó là kịch bản tốt của mô hình. Tác động — nằm trong kịch bản tốt. Theo dõi: huy động điện khí.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E (đã bỏ hoàn nhập) · P/E neo vào lãi suất",
+    "xấu 47,2 (−34%, hệ số 10,00) / cơ sở 73,2 (+3%, hệ số 12,00) / tốt 101,9 (+43%, hệ số 14,00)",
+    "P/E hiện 11,70, p10 12,10, trung vị 14,80.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±11,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±6,6 nghìn/cp.",
+    "Độ nhạy: P/E ±1 lần ↔ ±6,1 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±4,4 nghìn/cp.",
+    "CTCK (4): 84,9–120,0 nghìn — BVSC, VNDirect, Vietcap, HSC — 7–11/2026 (tham khảo)."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 47,2 nghìn (−34%).",
+    "Kỳ vọng ngầm: Ở 71,4 nghìn, P/E 11,7 lần LN 2027E cơ sở: thị trường đang trả cho lợi nhuận −10% và chưa trả gì cho Lô B.",
+    "Ai đang bán: Nhà đầu tư mua theo giá dầu đầu 2026 đã thoát phần lớn (−45%). PVN là nguồn cung tiềm năng (≥5,76%).",
+    "Tin xấu kế tiếp: Brent giảm dần trong 2027 và KQKD các quý 2027 giảm so với cùng kỳ cao của 2026.",
+    "Phép thử: Nếu Brent về dưới 80 USD mà giá GAS không thủng đáy 61 nghìn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026: biên gộp khi Brent ~100 — Mô hình cần LN cổ đông Q4 ~2.923 tỷ (cùng kỳ 1.361, quý trích lập cuối năm). Biên gộp Q4 trên 15% nghĩa là giả định 2027 đang quá thận trọng.",
+    "Rủi ro: Brent giảm về 77 USD (EIA) — EIA dự báo Brent ~100 USD tháng 11–12/2026, giảm dần về 77 USD vào Q4/2027 khi tồn kho được bổ sung. Đây là biến lớn nhất với lợi nhuận 2027. Phản biện cùng trục: giá dầu thấp làm điện khí rẻ hơn, EVN huy động nhiều hơn → sản lượng khí tăng bù một phần.",
+    "Rủi ro: PVN bán tối thiểu 5,76% vốn — Tăng tỷ lệ tự do chuyển nhượng (hiện ~4%), có thể nâng tỷ trọng trong các rổ chỉ số. Ngắn hạn là nguồn cung lớn: 5,76% ≈ 9.900 tỷ ở giá hiện tại.",
+    "Rủi ro: Phải thu EVN và khoản hoàn nhập đảo chiều — Hoàn nhập 2026 đến từ nợ khó đòi của các công ty điện. Nếu EVN chậm trả lại, GAS phải trích lập trở lại — Q4/2025 chi phí quản lý 1.763 tỷ là ví dụ.",
+    "Xác nhận bear (làm lại / loại): Biên gộp dưới 12% hai quý liên tiếp. | Sản lượng khí khô 2027 giảm so với 2026. | Lô B lùi khí đầu tiên sang sau 2028. | LN lõi một quý dưới 2.500 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý 12.562 tỷ / LN 14.742 = 0,85; FCF 8.088 tỷ.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2027E cơ sở −10% (lõi +2%); biên gộp đi xuống.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: dat (Giá dầu thế giới — nhưng đi thẳng vào biên gộp.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Bật +17% từ đáy 52 tuần 61,0 nghìn; chưa có nền dài.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 46/100 (catalyst 12, bang_chung 12, dinh_gia 2, chat_luong 13, thoi_diem 7).",
+    "Không giải ngân: tiềm năng cơ sở +3% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp dưới 12% hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

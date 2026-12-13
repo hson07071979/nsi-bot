@@ -1,0 +1,102 @@
+{
+ "ma": "LPB",
+ "ten": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 29,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 1,
+  "chat_luong": 12,
+  "thoi_diem": 0
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 33400.0,
+ "co_so": 33300,
+ "tiem_nang": -0.0029940119760478723,
+ "xau": -0.20359281437125754,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 8.362 tỷ (cùng kỳ 7.692), Q3 3.562 (cùng kỳ 2.762), Q4/2025 3.731.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 0,99, 1,00.",
+    "ROE 4 quý 26,9%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 21.881 / 26.424 / 28.377 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 1.422 / 4.560 / 5.016 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 11.423 / 11.605 / 12.307 (2025A/2026E/2027E)",
+    "ROE (%) — / 26,9 / 22,0 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 16.034 / 16.134 / 17.425",
+    "Phí dịch vụ (tỷ) 3.199 / 8.274 / 8.936",
+    "Thu nhập khác (tỷ) 2.648 / 2.016 / 2.016",
+    "Tổng thu nhập HĐ (tỷ) 21.881 / 26.424 / 28.377",
+    "Chi phí hoạt động (tỷ) 6.189 / 7.402 / 8.024",
+    "CIR (%) 28,3 / 28,0 / 28,3",
+    "P/B trên mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 2,03, mức thấp 10% 1,00; nay 2,14. LN cổ đông 4 quý 12.092 tỷ, ROE 26,9%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Tăng quy mô nhưng biên lãi bị ép: Dư nợ 481.570 tỷ (+23% từ đầu năm) nhưng thu nhập lãi thuần Q3 chỉ 3.923 tỷ (−7,4%): ngân hàng huy động thêm giấy tờ có giá lãi cao, chi phí lãi 6 tháng +39,6% vượt thu nhập lãi +28%. LNTT Q3 4.448 tỷ (+29%) nhờ phí dịch vụ gần gấp 4 lần. Ngày 19/10 LPBank giảm lãi cho vay tới 2%/năm — thêm áp lực lên NIM. [TTTC · TCBS · BBW · VNBA]",
+    "P/B 1,60: −0,3% so với giá: ROE 2027E 22,0%, chi phí vốn 16,0% → P/B 1,60; sổ sách/cp cuối 2027E 20.802 đ. Xấu 26,6 (P/B 1,35); tốt 39,6 (P/B 1,85). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~3.243 tỷ (cùng kỳ 3.731). Lệch quá 15% thì làm lại mô hình. Tác động ±1,2 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[rui_ro] Liên tục — Phí dịch vụ đột biến không lặp lại: TCBS nhận định lợi nhuận quý 2 tăng nhờ khoản thu dịch vụ đột biến, không từ hoạt động lõi. Nếu phí về mức thường, LNTT quý mất phần lớn mức tăng. Tác động — . Theo dõi: thu nhập dịch vụ quý.",
+    "[hai_chieu] Liên tục — Cổ đông liên quan Vingroup: Ông Phạm Nhật Vượng và người liên quan sở hữu gần 10% vốn (8/2026). Tác động — . Theo dõi: giao dịch cổ đông lớn.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 26,6 (−20%, hệ số 1,35) / cơ sở 33,3 (−0%, hệ số 1,60) / tốt 39,6 (+19%, hệ số 1,85)",
+    "P/B hiện 2,14, p10 1,00, trung vị 2,03.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±2,1 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±3,3 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±1,2 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±2,0 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 26,6 nghìn (−20%).",
+    "Kỳ vọng ngầm: Ở 33,4 nghìn, P/B 2,14 lần. Giá trị cơ sở thấp hơn giá 0%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~3.243 tỷ (cùng kỳ 3.731). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Phí dịch vụ đột biến không lặp lại — TCBS nhận định lợi nhuận quý 2 tăng nhờ khoản thu dịch vụ đột biến, không từ hoạt động lõi. Nếu phí về mức thường, LNTT quý mất phần lớn mức tăng.",
+    "Rủi ro: Cổ đông liên quan Vingroup — Ông Phạm Nhật Vượng và người liên quan sở hữu gần 10% vốn (8/2026).",
+    "Xác nhận bear (làm lại / loại): Thu nhập lãi thuần tiếp tục giảm so với cùng kỳ hai quý nữa. | Phí dịch vụ quý dưới 1.000 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E +2%; 2027E cơ sở +6%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 29/100 (catalyst 4, bang_chung 12, dinh_gia 1, chat_luong 12, thoi_diem 0).",
+    "Không giải ngân: tiềm năng cơ sở −0% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Thu nhập lãi thuần tiếp tục giảm so với cùng kỳ hai quý nữa."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

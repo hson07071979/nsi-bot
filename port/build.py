@@ -85,6 +85,24 @@ def build(now: datetime | None = None) -> dict:
     return b
 
 
+def tham_khao_150() -> dict | None:
+    """Tầm soát máy rổ 150 + list sẵn sàng giải ngân (phan_tich/giai_ngan, 13/12/2026) — CHỈ HIỂN THỊ, tham khảo,
+    review theo quý. Không đi vào phễu, phiếu chấm hay sổ giả lập (luật vào lệnh giữ nguyên)."""
+    d = ROOT.parent / 'phan_tich' / 'giai_ngan'
+    try:
+        t = json.loads((d / 'tam_soat_150.json').read_text(encoding='utf-8'))
+    except Exception as e:  # noqa: BLE001
+        print(f'tham khảo 150: không đọc được ({e!r}) — bỏ tab')
+        return None
+    hs = {}
+    for x in t.get('ma') or []:
+        f = d / 'tam_soat' / f"{x['ma']}.json"
+        if f.exists():
+            h = json.loads(f.read_text(encoding='utf-8'))
+            hs[x['ma']] = {k: v.get('noi_dung') for k, v in (h.get('muc') or {}).items()}
+    return dict(ngay=t.get('ngay'), ghi=t.get('ghi'), review_tiep='2027-02-15', ma=t.get('ma'), ho_so=hs)
+
+
 def kv_put(b: dict) -> bool:
     """Đẩy trang /port (port/html) + dữ liệu (port/page/v4/data); xoá khoá KV của trang V3 đã gỡ."""
     acc, ns, tok = (os.environ.get(k) for k in ('CF_ACCOUNT_ID', 'CF_KV_NAMESPACE_ID', 'CF_API_TOKEN'))
@@ -97,7 +115,7 @@ def kv_put(b: dict) -> bool:
     h = {'Authorization': f'Bearer {tok}'}
     for khoa, du_lieu, loai in (
             ('port/html', TRANG_V4.read_bytes(), 'text/html'),
-            ('port/page/v4/data', json.dumps(dict(V4.goi_trang(), cap_nhat=b.get('cap_nhat'), asof=b.get('asof')),
+            ('port/page/v4/data', json.dumps(dict(V4.goi_trang(), cap_nhat=b.get('cap_nhat'), asof=b.get('asof'), tham_khao_150=tham_khao_150()),
                                              ensure_ascii=False).encode('utf-8'), 'application/json')):
         r = requests.put(goc + khoa, headers={**h, 'Content-Type': loai}, data=du_lieu, timeout=60)
         if not r.ok:
