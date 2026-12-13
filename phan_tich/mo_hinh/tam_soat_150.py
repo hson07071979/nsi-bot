@@ -199,7 +199,28 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'MVN': ('LOẠI', 'Loại — giá cao hơn giá trị'),
            'PLX': ('LOẠI', 'Loại — giá cao hơn giá trị'),
            'PVD': ('LOẠI', 'Loại — lãi giảm, giá đã phản ánh'),
-           'BID': ('LOẠI', 'Loại — giá đã phản ánh')}
+           'BID': ('LOẠI', 'Loại — giá đã phản ánh'),
+           'CDC': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'DXG': ('LOẠI', 'Loại — tiền âm, giá đã phản ánh'),
+           'EIB': ('LOẠI', 'Loại — lãi trên vốn quá thấp'),
+           'HSG': ('LOẠI', 'Loại — tiềm năng thấp, tiền về yếu'),
+           'KDH': ('LOẠI', 'Loại — lãi 2027 giảm mạnh'),
+           'MSR': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'NKG': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'SHS': ('LOẠI', 'Loại — lãi giảm, tiền âm'),
+           'SZC': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'VND': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'GEX': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'HDB': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'KBC': ('LOẠI', 'Loại — tiền âm, tiềm năng thấp'),
+           'OPC': ('LOẠI', 'Loại — giá đã phản ánh'),
+           'BVS': ('LOẠI', 'Loại — lãi giảm, giá đã phản ánh'),
+           'LGC': ('LOẠI', 'Loại — giá cao hơn giá trị nhiều'),
+           'SHI': ('LOẠI', 'Loại — giá cao hơn giá trị'),
+           'TIG': ('LOẠI', 'Loại — lãi sụp'),
+           'VFS': ('LOẠI', 'Loại — tiềm năng thấp'),
+           'VJC': ('LOẠI', 'Loại — giá cao hơn giá trị nhiều'),
+           'VTZ': ('LOẠI', 'Loại — giá cao hơn giá trị')}
 
 
 def xep(R, k, d):
