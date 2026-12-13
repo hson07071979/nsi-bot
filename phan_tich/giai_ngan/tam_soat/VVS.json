@@ -1,0 +1,99 @@
+{
+ "ma": "VVS",
+ "ten": "Công ty Cổ phần Đầu tư Phát triển Máy Việt Nam (VIMID)",
+ "nganh": "Phân phối xe tải",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 41,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 9,
+  "chat_luong": 13,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 55900.0,
+ "co_so": 69800,
+ "tiem_nang": 0.24865831842576025,
+ "xau": -0.34347048300536676,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 638 tỷ (cùng kỳ 170), Q3 226 (cùng kỳ 89), Q4/2025 151.",
+    "CFO 4 quý / LN 4 quý = 2,86.",
+    "ROE 4 quý 67,8%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 8.050 / 13.801 / 14.491 (2025A/2026E/2027E)",
+    "Biên gộp (%) 7,1 / 8,0 / 7,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 321 / 873 / 600 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 8.050 / 13.801 / 14.491",
+    "Lãi gộp (tỷ) 572 / 1.103 / 1.013",
+    "Biên gộp (%) 7,1 / 8,0 / 7,0",
+    "Bán hàng + quản lý (tỷ) 233 / 342 / 359",
+    "Tài chính, liên kết, khác (tỷ) 63 / 336 / 100",
+    "LNTT (tỷ) 402 / 1.097 / 754",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 08/2023 có trung vị 7,5, mức thấp 10% 4,5; nay 3,0. LN cổ đông 4 quý 789 tỷ, ROE 67,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Chu kỳ xe tải theo đầu tư công: Q2 LNTT 308 tỷ (×4,45), LNST 245 tỷ; 6 tháng vượt kế hoạch LNTT 460 tỷ. Q1 doanh thu >2.750 tỷ (+142%). Phải thu, tồn kho, phải trả người bán phình nhanh. Đã chào bán 21,5 triệu cổ phiếu (tỷ lệ 1:1) giá 25.000 đ để trả nợ ngân hàng — số cổ phiếu 43 triệu đã gồm đợt này. [Nhà Đầu tư · Người Quan Sát · Stockbiz]",
+    "P/E 5: +24,9% so với giá: EPS 2027E 13.954 đ × P/E 5 = 69,8 nghìn. Xấu 36,7 (P/E 4); tốt 113,8 (P/E 6). [mô hình]",
+    "Bẫy đỉnh: Đúng dạng đỉnh chu kỳ: P/E 3 trên lợi nhuận đột biến. Mô hình dùng P/E 5 và hạ biên 1 điểm. Thu nhập khác 2026 (~336 tỷ) cao gấp 5 lần 2025 — 2027 chỉ giữ ~100 tỷ."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~235 tỷ (cùng kỳ 151). Lệch quá 15% thì làm lại mô hình. Tác động ±4,7 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Chu kỳ xe thương mại: Nhu cầu xe tải đi theo giải ngân đầu tư công; đỉnh chu kỳ thường ngắn. Tác động — . Theo dõi: doanh số xe.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 36,7 (−34%, hệ số 4,00) / cơ sở 69,8 (+25%, hệ số 5,00) / tốt 113,8 (+104%, hệ số 6,00)",
+    "P/E hiện 3,00, p10 4,50, trung vị 7,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±14,0 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±13,4 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±4,7 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±1,7 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 36,7 nghìn (−34%).",
+    "Kỳ vọng ngầm: Ở 55,9 nghìn, P/E 3,0 lần. Giá trị cơ sở cao hơn giá 25%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~235 tỷ (cùng kỳ 151). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Chu kỳ xe thương mại — Nhu cầu xe tải đi theo giải ngân đầu tư công; đỉnh chu kỳ thường ngắn.",
+    "Xác nhận bear (làm lại / loại): Doanh thu quý giảm so cùng kỳ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 2,86.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +172%; 2027E cơ sở −31%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 41/100 (catalyst 4, bang_chung 12, dinh_gia 9, chat_luong 13, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 41 < 50.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Doanh thu quý giảm so cùng kỳ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

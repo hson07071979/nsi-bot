@@ -1,0 +1,102 @@
+{
+ "ma": "PNJ",
+ "ten": "Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận",
+ "nganh": "Bán lẻ trang sức",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 18,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 6,
+  "dinh_gia": 0,
+  "chat_luong": 5,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 11200.0,
+ "co_so": 8100,
+ "tiem_nang": -0.2767857142857143,
+ "xau": -0.5982142857142857,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 471 tỷ (cùng kỳ 1.611), Q3 -257 (cùng kỳ 496), Q4/2025 1.218.",
+    "EPS công bố / (LN/cp): 4 quý 1,41, năm 1,38, 1,38.",
+    "CFO 4 quý / LN 4 quý = -1,53.",
+    "ROE 4 quý 13,4%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -1,53 lần LN; P/B cơ sở 0,50 thấp hơn nhiều mọi mức lịch sử (p10 2,05) — nhạy chi phí vốn; kịch bản xấu −60%; ĐỎ: 2026E lỗ."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 34.976 / 38.704 / 40.639 (2025A/2026E/2027E)",
+    "Biên gộp (%) 22,0 / 10,0 / 14,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 2.829 / -6.266 / 1.785 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 34.976 / 38.704 / 40.639",
+    "Lãi gộp (tỷ) 7.683 / 3.863 / 5.689",
+    "Biên gộp (%) 22,0 / 10,0 / 14,0",
+    "Bán hàng + quản lý (tỷ) 4.147 / 3.608 / 3.365",
+    "Tài chính, liên kết, khác (tỷ) 11 / -7.741 / -200",
+    "LNTT (tỷ) 3.547 / -7.486 / 2.124",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 2,98, mức thấp 10% 2,05; nay 0,43. LN cổ đông 4 quý 1.690 tỷ, ROE 13,4%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Uy tín thương hiệu bị đánh vào đúng lõi: Đầu 7/2026, nguyên giám đốc P-Lab (công ty giám định 100% của PNJ) bị khởi tố trong vụ buôn lậu kim cương. Q3 doanh thu 6.995 tỷ (−14%), biên gộp 8,7% (cùng kỳ 19,8%), lỗ ~258 tỷ; >1.000 nhân sự rời, đóng >30 cửa hàng. Kế hoạch năm điều chỉnh sang lỗ 6.271 tỷ (gồm dự phòng nghĩa vụ mua lại sản phẩm); trích lập >2.200 tỷ hàng tồn kho. SSI: phục hồi sẽ kéo dài vì nghĩa vụ mua lại lớn, rủi ro pha loãng. [BBW · VnEconomy · Viettimes · Báo Pháp Luật]",
+    "P/B 0,50: −27,7% so với giá: Sổ sách/cp cuối 2027E 16.116 đ × P/B 0,50. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 4,5 (P/B 0,30); tốt 12,7 (P/B 0,75). [mô hình]",
+    "Bẫy đỉnh: Không áp dụng — doanh nghiệp đang ở đáy khủng hoảng. Định giá P/B dưới sổ sách sau lỗ."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~-6.737 tỷ (cùng kỳ 1.218). Lệch quá 15% thì làm lại mô hình. Tác động ±1,1 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Quý 4/2026 — Ghi nhận khoản lỗ lớn: Mô hình đặt Q4/2026E lỗ ~6.700 tỷ theo kế hoạch điều chỉnh — vốn chủ giảm gần một nửa. Tác động — . Theo dõi: BCTC Q4.",
+    "[hai_chieu] 2027 — Chào bán cổ phiếu: Giá chào bán tối thiểu không thấp hơn giá trị sổ sách — pha loãng nhưng bù vốn. Tác động — . Theo dõi: nghị quyết HĐQT.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 4,5 (−60%, hệ số 0,30) / cơ sở 8,1 (−28%, hệ số 0,50) / tốt 12,7 (+13%, hệ số 0,75)",
+    "P/B hiện 0,43, p10 2,05, trung vị 2,98.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,1 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 4,5 nghìn (−60%).",
+    "Kỳ vọng ngầm: Ở 11,2 nghìn, P/B 0,43 lần. Giá trị cơ sở thấp hơn giá 28%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Nhà đầu tư dài hạn và quỹ thoát vì rủi ro thương hiệu và nghĩa vụ mua lại sản phẩm chưa lượng hóa hết.",
+    "Tin xấu kế tiếp: BCTC Q4/2026 ghi nhận khoản lỗ lớn theo kế hoạch điều chỉnh; giá chào bán cổ phiếu mới.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~-6.737 tỷ (cùng kỳ 1.218). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Ghi nhận khoản lỗ lớn — Mô hình đặt Q4/2026E lỗ ~6.700 tỷ theo kế hoạch điều chỉnh — vốn chủ giảm gần một nửa.",
+    "Rủi ro: Chào bán cổ phiếu — Giá chào bán tối thiểu không thấp hơn giá trị sổ sách — pha loãng nhưng bù vốn.",
+    "Xác nhận bear (làm lại / loại): Biên gộp 2027 dưới 12%. | Nghĩa vụ mua lại vượt mức đã dự phòng. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~558 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -1,53.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E —; 2027E cơ sở —.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 18/100 (catalyst 4, bang_chung 6, dinh_gia 0, chat_luong 5, thoi_diem 3).",
+    "Không giải ngân: tiềm năng cơ sở −28% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp 2027 dưới 12%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

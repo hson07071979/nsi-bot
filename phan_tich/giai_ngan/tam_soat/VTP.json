@@ -1,0 +1,100 @@
+{
+ "ma": "VTP",
+ "ten": "Tổng Công ty Cổ phần Bưu chính Viettel",
+ "nganh": "Chuyển phát, logistics",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 21,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 9,
+  "dinh_gia": 0,
+  "chat_luong": 7,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 43150.0,
+ "co_so": 32300,
+ "tiem_nang": -0.2514484356894554,
+ "xau": -0.6199304750869061,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 217 tỷ (cùng kỳ 251), Q3 109 (cùng kỳ 85), Q4/2025 153.",
+    "EPS công bố / (LN/cp): 4 quý 1,06, năm 1,25, 1,43.",
+    "CFO 4 quý / LN 4 quý = -0,41.",
+    "ROE 4 quý 17,8%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -0,41 lần LN; kịch bản xấu −62%."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 20.574 / 22.034 / 23.797 (2025A/2026E/2027E)",
+    "Biên gộp (%) 5,5 / 5,8 / 5,8 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 404 / 296 / 310 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 20.574 / 22.034 / 23.797",
+    "Lãi gộp (tỷ) 1.137 / 1.280 / 1.382",
+    "Biên gộp (%) 5,5 / 5,8 / 5,8",
+    "Bán hàng + quản lý (tỷ) 637 / 936 / 1.011",
+    "Tài chính, liên kết, khác (tỷ) 15 / 33 / 24",
+    "LNTT (tỷ) 515 / 376 / 395",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 27,2, mức thấp 10% 13,4; nay 23,5. LN cổ đông 4 quý 370 tỷ, ROE 17,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 5.773 tỷ (+17%), LN cổ đông 109 tỷ (+28%). 9 tháng LN cổ đông 217 tỷ (−14%). [BCTC hợp nhất]",
+    "P/E 21: −25,1% so với giá: EPS 2027E 1.537 đ × P/E 21 = 32,3 nghìn. Xấu 16,4 (P/E 17); tốt 54,0 (P/E 25). [mô hình]",
+    "Bẫy đỉnh: Thu nhập tài chính, liên kết và khác 2026E (33 tỷ) cao hơn nhiều năm 2025 (15 tỷ) — có phần một lần. Mô hình chỉ giữ trung bình hai năm (24 tỷ) cho 2027."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~79 tỷ (cùng kỳ 153). Lệch quá 15% thì làm lại mô hình. Tác động ±5,7 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Cạnh tranh giá thương mại điện tử: Các hãng chuyển phát nội của sàn TMĐT ép giá. Tác động — . Theo dõi: sản lượng, giá cước.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 16,4 (−62%, hệ số 17,00) / cơ sở 32,3 (−25%, hệ số 21,00) / tốt 54,0 (+25%, hệ số 25,00)",
+    "P/E hiện 23,50, p10 13,40, trung vị 27,20.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,5 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±19,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±5,7 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±4,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 16,4 nghìn (−62%).",
+    "Kỳ vọng ngầm: Ở 43,1 nghìn, P/E 23,5 lần. Giá trị cơ sở thấp hơn giá 25%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~79 tỷ (cùng kỳ 153). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Cạnh tranh giá thương mại điện tử — Các hãng chuyển phát nội của sàn TMĐT ép giá.",
+    "Xác nhận bear (làm lại / loại): LN quý dưới 70 tỷ. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~109 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -0,41.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E −27%; 2027E cơ sở +5%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 21/100 (catalyst 4, bang_chung 9, dinh_gia 0, chat_luong 7, thoi_diem 1).",
+    "Không giải ngân: tiềm năng cơ sở −25% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý dưới 70 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,103 @@
+{
+ "ma": "MBB",
+ "ten": "Ngân hàng TMCP Quân đội (MB)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "CONDITIONAL",
+ "xep_loai": "ỨNG VIÊN",
+ "diem_may": 59,
+ "thanh_phan": {
+  "catalyst": 12,
+  "bang_chung": 12,
+  "dinh_gia": 17,
+  "chat_luong": 12,
+  "thoi_diem": 6
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 18350.0,
+ "co_so": 27400,
+ "tiem_nang": 0.4931880108991826,
+ "xau": 0.1662125340599454,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 23.784 tỷ (cùng kỳ 18.017), Q3 8.039 (cùng kỳ 5.571), Q4/2025 8.763.",
+    "ROE 4 quý 21,9%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 67.694 / 81.455 / 90.732 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 13.743 / 17.943 / 20.000 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 26.780 / 32.197 / 36.083 (2025A/2026E/2027E)",
+    "ROE (%) — / 21,9 / 18,9 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 51.610 / 68.143 / 76.320",
+    "Phí dịch vụ (tỷ) 6.579 / 7.193 / 7.912",
+    "Thu nhập khác (tỷ) 9.505 / 6.119 / 6.500",
+    "Tổng thu nhập HĐ (tỷ) 67.694 / 81.455 / 90.732",
+    "Chi phí hoạt động (tỷ) 19.680 / 22.194 / 24.413",
+    "CIR (%) 29,1 / 27,2 / 26,9",
+    "ROE cao nhất nhóm tư nhân lớn, P/B ngang nhóm: P/B từ 2019 có trung vị 1,26, mức thấp 10% 1,04; nay 1,15. Cả nhóm ngân hàng cùng rơi khi lãi tiết kiệm lên 8,3%. MBB có ROE 21,9% — thị trường chưa trả thêm cho ROE vì lo chất lượng tài sản. [NSI tính từ BCTC + vốn hóa]",
+    "Tín dụng và NIM kéo lợi nhuận: Thu nhập lãi thuần quý 3 17.836 tỷ (+37%) nhờ tín dụng tăng cao và NIM ~4%. Điều kiện để mũi tên còn đúng năm 2027: huy động theo kịp — CASA đã giảm từ ~38% xuống ~34%, ngân hàng phải dùng giấy tờ có giá và liên ngân hàng. [BCTC · Elibook 18/9 · 24hmoney]",
+    "Điểm yếu: bộ đệm mỏng khi nợ xấu tăng: Nợ xấu 1,42% cuối Q3 (+0,13 điểm so với Q2); nợ nhóm 3 tăng 2,2 lần lên 7.231 tỷ, nhóm 5 +47% lên 9.465 tỷ. Bao phủ 85%, giảm 9 điểm từ đầu năm. Cho vay kinh doanh bất động sản tăng ~59.000 tỷ. Phản biện cùng trục: nợ xấu hình thành mới quý 2 đã giảm còn 1,2%. Kịch bản xấu đặt dự phòng 2027 26.000 tỷ. [24hmoney (Yuanta) · Elibook]",
+    "Bẫy đỉnh: NIM ~4% đã hồi lên mức cao; dự phòng 2026 ~18.000 tỷ trong khi bao phủ giảm — lợi nhuận 2026 có thể cao hơn mức bền vững."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~8.413 tỷ (cùng kỳ 8.763). Lệch quá 15% thì làm lại mô hình. Tác động ±1,4 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[rui_ro] Liên tục — Tín dụng bất động sản tăng nhanh: Cho vay kinh doanh bất động sản tăng gần 59.000 tỷ. Khi lãi suất cao kéo dài, đây là nơi nợ xấu dễ phát sinh nhất. Tác động — . Theo dõi: dư nợ BĐS.",
+    "[rui_ro] Liên tục — CASA giảm, chi phí vốn tăng: CASA từ ~38% xuống ~34%. Lãi huy động tăng ép NIM 2027. Tác động — . Theo dõi: CASA, NIM quý.",
+    "[catalyst] Đầu 2027 — Hạn mức tín dụng 2027: MBB thuộc nhóm được giao hạn mức cao nhờ tham gia tái cơ cấu ngân hàng yếu. Hạn mức cao là động lực thu nhập lãi. Tác động — . Theo dõi: thông báo NHNN.",
+    "[catalyst] Liên tục — Công ty con: MBS, bảo hiểm, tài chính tiêu dùng: Thu nhập ngoài lãi từ hệ sinh thái giúp đa dạng nguồn thu. Tác động — . Theo dõi: KQ công ty con.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 21,4 (+17%, hệ số 1,10) / cơ sở 27,4 (+49%, hệ số 1,35) / tốt 33,3 (+81%, hệ số 1,60)",
+    "P/B hiện 1,15, p10 1,04, trung vị 1,26.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±2,0 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±2,9 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±1,4 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±2,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 21,4 nghìn (+17%).",
+    "Kỳ vọng ngầm: Ở 18,4 nghìn, P/B 1,15 lần. Giá trị cơ sở cao hơn giá 49%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rút khỏi nhóm ngân hàng khi lãi huy động tăng.",
+    "Tin xấu kế tiếp: Nợ xấu quý 4 (cuối 1/2027) sau quý 3 tăng nhóm 3 gấp đôi.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~8.413 tỷ (cùng kỳ 8.763). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Tín dụng bất động sản tăng nhanh — Cho vay kinh doanh bất động sản tăng gần 59.000 tỷ. Khi lãi suất cao kéo dài, đây là nơi nợ xấu dễ phát sinh nhất.",
+    "Rủi ro: CASA giảm, chi phí vốn tăng — CASA từ ~38% xuống ~34%. Lãi huy động tăng ép NIM 2027.",
+    "Xác nhận bear (làm lại / loại): Nợ xấu vượt 1,8%. | Bao phủ nợ xấu dưới 75%. | NIM quý dưới 3,6%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +20%; 2027E cơ sở +12%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "ỨNG VIÊN → CONDITIONAL (tham khảo). Điểm máy 59/100 (catalyst 12, bang_chung 12, dinh_gia 17, chat_luong 12, thoi_diem 6).",
+    "Đủ điều kiện làm Tầm soát tay: đọc BCTC gốc + thuyết minh, viết phiếu chấm V4. Chưa giải ngân trước khi có Tầm soát tay CONFIRMED.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Nợ xấu vượt 1,8%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

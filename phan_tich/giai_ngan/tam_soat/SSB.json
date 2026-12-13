@@ -1,0 +1,91 @@
+{
+ "ma": "SSB",
+ "ten": "Ngân hàng TMCP Đông Nam Á (SeABank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 22,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 5,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 14850.0,
+ "co_so": null,
+ "tiem_nang": null,
+ "xau": null,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 3.154 tỷ (cùng kỳ 5.404), Q3 1.052 (cùng kỳ 779), Q4/2025 104.",
+    "EPS công bố / (LN/cp): 4 quý 1,19, năm 1,19, 1,18.",
+    "ROE 4 quý 7,8%.",
+    "Cờ: không định giá."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 14.113 / 11.130 / 12.164 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 2.586 / 1.808 / 1.989 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 5.508 / 3.983 / 4.318 (2025A/2026E/2027E)",
+    "ROE (%) — / 7,8 / 9,3 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 9.703 / 9.571 / 10.528",
+    "Phí dịch vụ (tỷ) 725 / 769 / 846",
+    "Thu nhập khác (tỷ) 3.685 / 790 / 790",
+    "Tổng thu nhập HĐ (tỷ) 14.113 / 11.130 / 12.164",
+    "Chi phí hoạt động (tỷ) 4.660 / 4.347 / 4.782",
+    "CIR (%) 33,0 / 39,1 / 39,3",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,70, mức thấp 10% 1,21; nay 1,19. LN cổ đông 4 quý 3.258 tỷ, ROE 7,8%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 thu nhập hoạt động 2.905 tỷ (+12%), LN cổ đông 1.052 tỷ (+35%). 9 tháng LN cổ đông 3.154 tỷ (−42%). [BCTC hợp nhất]",
+    "Bẫy đỉnh: Lợi nhuận 2026 có phần nhờ trích lập giảm (dự phòng 2026E 1.808 tỷ so với 2025 2.586 tỷ). Mô hình đặt dự phòng 2027 cơ sở 1.989 tỷ — trích bù nhiều hơn là rủi ro chính."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~829 tỷ (cùng kỳ 104). Lệch quá 15% thì làm lại mô hình. Tác động ±0,3 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "Không định giá: lãi trên vốn 4 quý chỉ ~7,8%/năm, thấp hơn chi phí vốn — công thức định giá theo lãi trên vốn rơi xuống mức sàn (P/B 0,4) nên con số không có nghĩa. Giá hiện tại phản ánh kỳ vọng lợi nhuận phục hồi; NSI định giá lại khi lãi trên vốn ổn định trên 10%."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Không định giá.",
+    "Kỳ vọng ngầm: Ở 14,8 nghìn, P/B 1,19 lần. Giá trị cơ sở thấp hơn giá 62%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~829 tỷ (cùng kỳ 104). Lệch quá 15% thì làm lại mô hình.",
+    "Xác nhận bear (làm lại / loại): ROE dưới 8%. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~1.236 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: mot_phan (2026E −28%; 2027E cơ sở +8%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 22/100 (catalyst 4, bang_chung 12, dinh_gia 0, chat_luong 5, thoi_diem 1).",
+    "Không giải ngân: không định giá.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: ROE dưới 8%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

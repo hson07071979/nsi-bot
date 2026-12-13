@@ -1,0 +1,101 @@
+{
+ "ma": "NLG",
+ "ten": "Công ty Cổ phần Đầu tư Nam Long",
+ "nganh": "Bất động sản",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 27,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 6,
+  "dinh_gia": 8,
+  "chat_luong": 2,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 20350.0,
+ "co_so": 24300,
+ "tiem_nang": 0.1941031941031941,
+ "xau": -0.20884520884520885,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 128 tỷ (cùng kỳ 353), Q3 5 (cùng kỳ 146), Q4/2025 348.",
+    "EPS công bố / (LN/cp): 4 quý 0,81, năm 1,20, 0,94.",
+    "CFO 4 quý / LN 4 quý = -2,27.",
+    "ROE 4 quý 3,2%.",
+    "Cờ: ĐỎ: EPS công bố chỉ bằng 0,81 lần LN/cp (năm 1,20, 0,94) — mô hình chưa trừ phần không về cổ đông; ĐỎ: tiền từ kinh doanh 4 quý chỉ -2,27 lần LN."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 5.645 / 2.623 / 3.148 (2025A/2026E/2027E)",
+    "Biên gộp (%) 41,8 / 38,0 / 38,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 701 / 167 / 194 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 5.645 / 2.623 / 3.148",
+    "Lãi gộp (tỷ) 2.357 / 998 / 1.197",
+    "Biên gộp (%) 41,8 / 38,0 / 38,0",
+    "Bán hàng + quản lý (tỷ) 1.292 / 668 / 802",
+    "Tài chính, liên kết, khác (tỷ) 123 / 73 / 73",
+    "LNTT (tỷ) 1.188 / 403 / 469",
+    "P/B dưới mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 1,06, mức thấp 10% 0,73; nay 0,64. LN cổ đông 4 quý 476 tỷ, ROE 3,2%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Dồn cả vào quý 4: Q3 doanh thu 328 tỷ (−83%), LN cổ đông 5 tỷ (−97%), biên gộp vẫn 46%. 9 tháng LNST 181 tỷ; khách trả trước ~3.200 tỷ. Ban lãnh đạo vẫn giữ kế hoạch LN cổ đông 720 tỷ nhờ bàn giao Southgate, Sol Garden, Mizuki Park, Cần Thơ giai đoạn 3 trong Q4. [24hmoney · VietnamFinance · Agriseco]",
+    "P/B 0,75: +19,4% so với giá: Sổ sách/cp cuối 2027E 32.423 đ × P/B 0,75. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 16,1 (P/B 0,50); tốt 32,6 (P/B 1,00). [mô hình]",
+    "Bẫy đỉnh: Lợi nhuận theo đợt bàn giao — định giá P/B."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~39 tỷ (cùng kỳ 348). Lệch quá 15% thì làm lại mô hình. Tác động ±3,1 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Quý 4/2026 — Bàn giao cao điểm: Agriseco kỳ vọng LN Q4 +50–65% so cùng kỳ. Tác động — . Theo dõi: KQKD Q4.",
+    "[rui_ro] Liên tục — Lãi suất cao làm chậm hấp thụ: Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại. Tác động — . Theo dõi: doanh số bán quý.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 16,1 (−21%, hệ số 0,50) / cơ sở 24,3 (+19%, hệ số 0,75) / tốt 32,6 (+60%, hệ số 1,00)",
+    "P/B hiện 0,64, p10 0,73, trung vị 1,06.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±3,2 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±3,1 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±2,1 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 16,1 nghìn (−21%).",
+    "Kỳ vọng ngầm: Ở 20,4 nghìn, P/B 0,64 lần. Giá trị cơ sở cao hơn giá 19%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~39 tỷ (cùng kỳ 348). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lãi suất cao làm chậm hấp thụ — Lãi vay mua nhà theo lãi huy động 8%+; sức mua dự án mới chậm lại.",
+    "Xác nhận bear (làm lại / loại): Q4/2026 không đạt 500 tỷ LN cổ đông.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -2,27.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E −76%; 2027E cơ sở +16%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 27/100 (catalyst 8, bang_chung 6, dinh_gia 8, chat_luong 2, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: EPS công bố chỉ bằng 0,81 lần LN/cp (năm 1,20, 0,94) — mô hình chưa trừ phần không về cổ đông; tiền từ kinh doanh 4 quý chỉ -2,27 lần LN.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Q4/2026 không đạt 500 tỷ LN cổ đông."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,98 @@
+{
+ "ma": "VTZ",
+ "ten": "Công ty Cổ phần Sản xuất và Thương mại Nhựa Việt Thành",
+ "nganh": "Nhựa",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 25,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 1,
+  "chat_luong": 6,
+  "thoi_diem": 2
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 20300.0,
+ "co_so": 19900,
+ "tiem_nang": -0.019704433497536922,
+ "xau": -0.6108374384236452,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 58 tỷ (cùng kỳ 48), Q3 11 (cùng kỳ 10), Q4/2025 11.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 1,53, 1,00.",
+    "CFO 4 quý / LN 4 quý = 2,88.",
+    "ROE 4 quý 7,6%.",
+    "Cờ: kịch bản xấu −61%."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 4.920 / 6.090 / 6.699 (2025A/2026E/2027E)",
+    "Biên gộp (%) 4,5 / 5,4 / 5,4 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 59 / 83 / 101 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 4.920 / 6.090 / 6.699",
+    "Lãi gộp (tỷ) 220 / 331 / 364",
+    "Biên gộp (%) 4,5 / 5,4 / 5,4",
+    "Bán hàng + quản lý (tỷ) 49 / 48 / 53",
+    "Tài chính, liên kết, khác (tỷ) -92 / -156 / -156",
+    "LNTT (tỷ) 79 / 127 / 155",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 11/2022 có trung vị 20,7, mức thấp 10% 8,4; nay 22,6. LN cổ đông 4 quý 68 tỷ, ROE 7,6%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 1.519 tỷ (+27%), LN cổ đông 11 tỷ (+10%). 9 tháng LN cổ đông 58 tỷ (+21%). [BCTC hợp nhất]",
+    "P/E 15: −2,0% so với giá: EPS 2027E 1.326 đ × P/E 15 = 19,9 nghìn. Xấu 7,9 (P/E 12); tốt 33,1 (P/E 18). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~25 tỷ (cùng kỳ 11). Lệch quá 15% thì làm lại mô hình. Tác động ±2,3 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 7,9 (−61%, hệ số 12,00) / cơ sở 19,9 (−2%, hệ số 15,00) / tốt 33,1 (+63%, hệ số 18,00)",
+    "P/E hiện 22,60, p10 8,40, trung vị 20,70.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±8,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±2,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 7,9 nghìn (−61%).",
+    "Kỳ vọng ngầm: Ở 20,3 nghìn, P/E 22,6 lần. Giá trị cơ sở thấp hơn giá 2%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~25 tỷ (cùng kỳ 11). Lệch quá 15% thì làm lại mô hình.",
+    "Xác nhận bear (làm lại / loại): LN quý dưới 10 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 2,88.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +41%; 2027E cơ sở +22%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 25/100 (catalyst 4, bang_chung 12, dinh_gia 1, chat_luong 6, thoi_diem 2).",
+    "Không giải ngân: tiềm năng cơ sở −2% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý dưới 10 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

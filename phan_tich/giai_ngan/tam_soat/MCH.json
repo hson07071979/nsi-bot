@@ -1,0 +1,101 @@
+{
+ "ma": "MCH",
+ "ten": "Công ty Cổ phần Hàng tiêu dùng Masan (Masan Consumer)",
+ "nganh": "Hàng tiêu dùng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 34,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 13,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 124500.0,
+ "co_so": 116100,
+ "tiem_nang": -0.06746987951807226,
+ "xau": -0.29638554216867474,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 5.178 tỷ (cùng kỳ 4.588), Q3 1.929 (cùng kỳ 1.676), Q4/2025 2.079.",
+    "EPS công bố / (LN/cp): 4 quý 1,01, năm 1,48, 1,09.",
+    "CFO 4 quý / LN 4 quý = 0,91.",
+    "ROE 4 quý 41,0%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 30.557 / 34.064 / 38.152 (2025A/2026E/2027E)",
+    "Biên gộp (%) 45,5 / 45,6 / 45,6 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 6.667 / 7.203 / 7.987 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 30.557 / 34.064 / 38.152",
+    "Lãi gộp (tỷ) 13.907 / 15.534 / 17.398",
+    "Biên gộp (%) 45,5 / 45,6 / 45,6",
+    "Bán hàng + quản lý (tỷ) 6.770 / 7.840 / 8.781",
+    "Tài chính, liên kết, khác (tỷ) 628 / 788 / 788",
+    "LNTT (tỷ) 7.765 / 8.482 / 9.406",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 19,1, mức thấp 10% 9,1; nay 22,4. LN cổ đông 4 quý 7.257 tỷ, ROE 41,0%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Tăng tốc lại sau tái cấu trúc: Q3 doanh thu 8.743 tỷ (+16,3%, cao nhất 3 năm, Q2 +14,2%), LNST trước thiểu số 1.938 tỷ (+14,1%); 9 tháng LN >5.200 tỷ. Masan Group dự kiến nâng sở hữu từ 69,4% lên 74,9%. Cổ tức tiền mặt 20% (~2.600 tỷ). Mô hình ít cần vốn nên ROE cao. [Báo Pháp Luật · Vietbao]",
+    "P/E 19: −6,7% so với giá: EPS 2027E 6.109 đ × P/E 19 = 116,1 nghìn. Xấu 87,6 (P/E 16); tốt 142,7 (P/E 22). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~2.025 tỷ (cùng kỳ 2.079). Lệch quá 15% thì làm lại mô hình. Tác động ±10,7 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Liên tục — Cao cấp hóa và kênh WinCommerce: WinCommerce mở ròng 345 điểm trong Q3 — kênh phân phối nội bộ cho MCH. Tác động — . Theo dõi: doanh thu quý.",
+    "[rui_ro] Liên tục — Sức mua tiêu dùng: Hàng tiêu dùng thiết yếu ít nhạy, nhưng mảng cao cấp phụ thuộc thu nhập. Tác động — . Theo dõi: doanh thu theo ngành hàng.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 87,6 (−30%, hệ số 16,00) / cơ sở 116,1 (−7%, hệ số 19,00) / tốt 142,7 (+15%, hệ số 22,00)",
+    "P/E hiện 22,40, p10 9,10, trung vị 19,10.",
+    "Độ nhạy: P/E ±1 lần ↔ ±6,1 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±4,7 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±10,7 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±5,4 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 87,6 nghìn (−30%).",
+    "Kỳ vọng ngầm: Ở 124,5 nghìn, P/E 22,4 lần. Giá trị cơ sở thấp hơn giá 7%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~2.025 tỷ (cùng kỳ 2.079). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Sức mua tiêu dùng — Hàng tiêu dùng thiết yếu ít nhạy, nhưng mảng cao cấp phụ thuộc thu nhập.",
+    "Xác nhận bear (làm lại / loại): Doanh thu quý tăng dưới 8%. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~2.121 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 0,91.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +8%; 2027E cơ sở +11%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 34/100 (catalyst 8, bang_chung 12, dinh_gia 0, chat_luong 13, thoi_diem 1).",
+    "Không giải ngân: tiềm năng cơ sở −7% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Doanh thu quý tăng dưới 8%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

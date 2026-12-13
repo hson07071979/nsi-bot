@@ -1,0 +1,105 @@
+{
+ "ma": "HPG",
+ "ten": "Công ty Cổ phần Tập đoàn Hòa Phát",
+ "nganh": "Thép",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 39,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 12,
+  "dinh_gia": 7,
+  "chat_luong": 11,
+  "thoi_diem": 4
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 20200.0,
+ "co_so": 24100,
+ "tiem_nang": 0.19306930693069302,
+ "xau": -0.3910891089108911,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 23.582 tỷ (cùng kỳ 11.588), Q3 8.217 (cùng kỳ 3.988), Q4/2025 3.864.",
+    "EPS công bố / (LN/cp): 4 quý 3,34, năm 1,06, 1,08.",
+    "CFO 4 quý / LN 4 quý = 1,07.",
+    "ROE 4 quý 19,8%.",
+    "Cờ: máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 156.116 / 230.274 / 235.000 (2025A/2026E/2027E)",
+    "Biên gộp (%) 15,7 / 17,9 / 17,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 15.452 / 30.182 / 25.454 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 156.116 / 230.274 / 235.000",
+    "Lãi gộp (tỷ) 24.498 / 41.275 / 41.125",
+    "Biên gộp (%) 15,7 / 17,9 / 17,5",
+    "Bán hàng + quản lý (tỷ) 4.069 / 8.010 / 8.600",
+    "Tài chính, liên kết, khác (tỷ) -2.389 / 1.291 / -3.600",
+    "LNTT (tỷ) 18.040 / 34.556 / 28.925",
+    "Động cơ tăng trưởng 2026 đã chạy hết: Đến quý 3/2026 tổng sản lượng HRC ~5,5 triệu tấn, tương đương 90–95% công suất Dung Quất 2; tổng công suất thép 16 triệu tấn/năm. Năm 2026 sản lượng tăng mạnh nhờ lò cao mới và thuế chống bán phá giá HRC Trung Quốc. Năm 2027 không còn lò mới — tăng trưởng phải đến từ giá. [24hmoney · VNBusiness]",
+    "Biên gộp ở vùng cao của chu kỳ: Biên gộp quý 3 19,2%, cả 2025 chỉ 15,7%. Giá HRC đã lùi khỏi đỉnh quý 2 trong khi than cốc tăng. KBSV giả định biên 2027 ~16,9%. Mô hình cơ sở 17,5%; mỗi 1 điểm % biên gộp ~2,0 nghìn đ/cp. [VCCI 25/9 · KBSV · BCTC]",
+    "Một phần lợi nhuận 2026 không lặp lại: Quý 1/2026 LNTT cao hơn lãi từ bán hàng ~4.128 tỷ; các quý khác phần này âm (lãi vay ~1.000 tỷ/quý). Elibook ghi nhận lợi nhuận cốt lõi 6 tháng +52% sau khi loại khoản này. Định giá dùng LN 2027 không có khoản đó. [BCTC · Elibook]",
+    "Bẫy đỉnh: Đúng bẫy đỉnh chu kỳ: lợi nhuận 2026 = sản lượng mới + biên cao + thu nhập ngoài SX. P/E 6,2 lần trông rẻ vì mẫu số ở đỉnh. Định giá dùng LN 2027 đã bỏ các phần đó."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: biên gộp sau khi giá HRC hạ: Mô hình cần LN cổ đông Q4 ~6.600 tỷ. BSC đã nâng dự báo 2026 lên ~30.000 tỷ. Biên gộp Q4 dưới 16% là dấu hiệu chu kỳ đã quay đầu. Tác động ±2,0 nghìn đ/cp mỗi 1 điểm % biên gộp 2027. Theo dõi: biên gộp Q4.",
+    "[rui_ro] Liên tục — Giá thép Trung Quốc và thuế chống bán phá giá: Thuế chống bán phá giá HRC Trung Quốc là lớp bảo vệ chính của biên 2026. Gỡ bỏ hoặc giảm mức thuế sẽ đánh thẳng vào giá bán nội địa. Tác động −3,9 nghìn đ/cp nếu biên giảm 2 điểm. Theo dõi: quyết định của Bộ Công Thương.",
+    "[rui_ro] Liên tục — Than luyện cốc tăng giá: Than cốc tăng trong khi HRC hạ đã làm biên quý 3 chịu áp lực. Nguyên liệu mua ở giá cao còn chảy qua giá vốn 1–2 quý. Tác động — nằm trong biên gộp. Theo dõi: giá than cốc Úc.",
+    "[catalyst] 2027 — Đầu tư công và đường sắt cao tốc Bắc – Nam: Nhu cầu thép xây dựng hưởng lợi từ đầu tư công; nhà máy thép ray tại Dung Quất 2 phục vụ đường sắt cao tốc là động lực trung hạn. Tác động ±1,7 nghìn đ/cp mỗi 5% doanh thu. Theo dõi: giải ngân đầu tư công.",
+    "[rui_ro] Liên tục — Nợ vay tăng: Vay ngắn hạn tăng lên ~78.600 tỷ (Q3/2026) cùng vốn lưu động. Lãi suất tăng làm chi phí tài chính nặng hơn. Tác động — trong chi phí tài chính. Theo dõi: nợ vay quý.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 12,3 (−39%, hệ số 6,00) / cơ sở 24,1 (+19%, hệ số 8,00) / tốt 36,7 (+82%, hệ số 10,00)",
+    "P/E hiện 6,20, p10 6,20, trung vị 14,20.",
+    "Độ nhạy: P/E ±1 lần ↔ ±3,0 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±2,0 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,7 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 12,3 nghìn (−39%).",
+    "Kỳ vọng ngầm: Ở 20,2 nghìn, P/E 6,2 lần LN 4 quý và 6,7 lần LN 2027E: giá đã trả cho lợi nhuận giảm ~15%.",
+    "Ai đang bán: Dòng tiền rời nhóm chu kỳ khi giá HRC lùi khỏi đỉnh quý 2.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 và quý 1/2027 so với nền cao (quý 1/2026 có thu nhập ngoài SX).",
+    "Phép thử: Nếu LN quý 1/2027 giảm mạnh so cùng kỳ mà giá không thủng đáy 52 tuần → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026: biên gộp sau khi giá HRC hạ — Mô hình cần LN cổ đông Q4 ~6.600 tỷ. BSC đã nâng dự báo 2026 lên ~30.000 tỷ. Biên gộp Q4 dưới 16% là dấu hiệu chu kỳ đã quay đầu.",
+    "Rủi ro: Giá thép Trung Quốc và thuế chống bán phá giá — Thuế chống bán phá giá HRC Trung Quốc là lớp bảo vệ chính của biên 2026. Gỡ bỏ hoặc giảm mức thuế sẽ đánh thẳng vào giá bán nội địa.",
+    "Rủi ro: Than luyện cốc tăng giá — Than cốc tăng trong khi HRC hạ đã làm biên quý 3 chịu áp lực. Nguyên liệu mua ở giá cao còn chảy qua giá vốn 1–2 quý.",
+    "Rủi ro: Nợ vay tăng — Vay ngắn hạn tăng lên ~78.600 tỷ (Q3/2026) cùng vốn lưu động. Lãi suất tăng làm chi phí tài chính nặng hơn.",
+    "Xác nhận bear (làm lại / loại): Biên gộp dưới 15% hai quý liên tiếp. | Thuế chống bán phá giá HRC bị gỡ hoặc giảm. | Sản lượng HRC 2027 giảm so với 2026.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý ~29.500 tỷ / LN ~27.400 tỷ ≈ 1,08.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2027E cơ sở −16%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: dat (Giá thép và than thế giới.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Chưa có nền rõ.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 39/100 (catalyst 5, bang_chung 12, dinh_gia 7, chat_luong 11, thoi_diem 4).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp dưới 15% hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

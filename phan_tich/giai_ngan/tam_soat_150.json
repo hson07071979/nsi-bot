@@ -1,0 +1,3627 @@
+{
+ "ngay": "2026-12-13",
+ "ghi": "Tham khảo — không phải phiếu chấm V4, không đổi luật vào lệnh.",
+ "ma": [
+  {
+   "ma": "CTG",
+   "ten": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank)",
+   "nganh": "Ngân hàng",
+   "gia": 29700.0,
+   "co_so": 48000,
+   "tiem_nang": 0.6161616161616161,
+   "xau": 0.2727272727272727,
+   "diem_may": 62,
+   "thanh_phan": {
+    "catalyst": 12,
+    "bang_chung": 12,
+    "dinh_gia": 20,
+    "chat_luong": 12,
+    "thoi_diem": 6
+   },
+   "diem_tay": 60,
+   "xep_loai": "SẴN SÀNG (Tầm soát tay)",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "MBB",
+   "ten": "Ngân hàng TMCP Quân đội (MB)",
+   "nganh": "Ngân hàng",
+   "gia": 18350.0,
+   "co_so": 27400,
+   "tiem_nang": 0.4931880108991826,
+   "xau": 0.1662125340599454,
+   "diem_may": 59,
+   "thanh_phan": {
+    "catalyst": 12,
+    "bang_chung": 12,
+    "dinh_gia": 17,
+    "chat_luong": 12,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "ỨNG VIÊN",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "SHB",
+   "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội",
+   "nganh": "Ngân hàng",
+   "gia": 10200.0,
+   "co_so": 18100,
+   "tiem_nang": 0.7745098039215685,
+   "xau": 0.2843137254901962,
+   "diem_may": 57,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 20,
+    "chat_luong": 10,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "ỨNG VIÊN",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "TPB",
+   "ten": "Ngân hàng TMCP Tiên Phong (TPBank)",
+   "nganh": "Ngân hàng",
+   "gia": 12500.0,
+   "co_so": 22300,
+   "tiem_nang": 0.784,
+   "xau": 0.3440000000000001,
+   "diem_may": 52,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 20,
+    "chat_luong": 10,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "ỨNG VIÊN",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "CTR",
+   "ten": "Tổng Công ty Cổ phần Công trình Viettel",
+   "nganh": "Hạ tầng viễn thông",
+   "gia": 61200.0,
+   "co_so": 82900,
+   "tiem_nang": 0.3545751633986929,
+   "xau": -0.037581699346405206,
+   "diem_may": 48,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 12,
+    "chat_luong": 13,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "FPT",
+   "ten": "Công ty Cổ phần FPT",
+   "nganh": "Công nghệ thông tin",
+   "gia": 48300.0,
+   "co_so": 69100,
+   "tiem_nang": 0.43064182194616984,
+   "xau": -0.11387163561076608,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 15,
+    "chat_luong": 11,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,49 lần LN"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "IDC",
+   "ten": "Tổng Công ty IDICO",
+   "nganh": "Bất động sản khu công nghiệp",
+   "gia": 36100.0,
+   "co_so": 45000,
+   "tiem_nang": 0.24653739612188375,
+   "xau": -0.20498614958448758,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 11,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VGC",
+   "ten": "Tổng Công ty Viglacera",
+   "nganh": "Vật liệu xây dựng, KCN",
+   "gia": 39300.0,
+   "co_so": 48100,
+   "tiem_nang": 0.22391857506361323,
+   "xau": -0.19338422391857502,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 8,
+    "chat_luong": 11,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VPB",
+   "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)",
+   "nganh": "Ngân hàng",
+   "gia": 20050.0,
+   "co_so": 31200,
+   "tiem_nang": 0.5561097256857854,
+   "xau": 0.18703241895261846,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 19,
+    "chat_luong": 10,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MWG",
+   "ten": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+   "nganh": "Bán lẻ",
+   "gia": 70700.0,
+   "co_so": 95700,
+   "tiem_nang": 0.3536067892503536,
+   "xau": -0.11315417256011318,
+   "diem_may": 45,
+   "thanh_phan": {
+    "catalyst": 9,
+    "bang_chung": 9,
+    "dinh_gia": 12,
+    "chat_luong": 9,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,22 lần LN"
+   ],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "ACB",
+   "ten": "Ngân hàng TMCP Á Châu",
+   "nganh": "Ngân hàng",
+   "gia": 19900.0,
+   "co_so": 25500,
+   "tiem_nang": 0.2814070351758795,
+   "xau": -0.015075376884422065,
+   "diem_may": 43,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 10,
+    "chat_luong": 10,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "DHC",
+   "ten": "Công ty Cổ phần Đông Hải Bến Tre",
+   "nganh": "Giấy, bao bì",
+   "gia": 34650.0,
+   "co_so": 44900,
+   "tiem_nang": 0.29581529581529575,
+   "xau": -0.059163059163059195,
+   "diem_may": 43,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 11,
+    "chat_luong": 13,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "GEE",
+   "ten": "Công ty Cổ phần Điện lực GELEX (GELEX Electric)",
+   "nganh": "Thiết bị điện",
+   "gia": 59100.0,
+   "co_so": 72500,
+   "tiem_nang": 0.22673434856175967,
+   "xau": -0.21996615905245342,
+   "diem_may": 43,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,33 lần LN"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HAH",
+   "ten": "Công ty Cổ phần Vận tải và Xếp dỡ Hải An",
+   "nganh": "Vận tải container",
+   "gia": 45900.0,
+   "co_so": 54400,
+   "tiem_nang": 0.18518518518518512,
+   "xau": -0.28104575163398693,
+   "diem_may": 43,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 13,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VCP",
+   "ten": "Công ty Cổ phần Xây dựng và Năng lượng VCP",
+   "nganh": "Thủy điện",
+   "gia": 33400.0,
+   "co_so": 45300,
+   "tiem_nang": 0.3562874251497006,
+   "xau": -0.3383233532934131,
+   "diem_may": 42,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 10,
+    "chat_luong": 13,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "ACV",
+   "ten": "Tổng Công ty Cảng hàng không Việt Nam",
+   "nganh": "Hạ tầng hàng không",
+   "gia": 35300.0,
+   "co_so": 42100,
+   "tiem_nang": 0.19263456090651565,
+   "xau": -0.1586402266288952,
+   "diem_may": 41,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 9,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VCB",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+   "nganh": "Ngân hàng",
+   "gia": 48650.0,
+   "co_so": 62400,
+   "tiem_nang": 0.2826310380267214,
+   "xau": 0.054470709146968055,
+   "diem_may": 41,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 10,
+    "chat_luong": 10,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VVS",
+   "ten": "Công ty Cổ phần Đầu tư Phát triển Máy Việt Nam (VIMID)",
+   "nganh": "Phân phối xe tải",
+   "gia": 55900.0,
+   "co_so": 69800,
+   "tiem_nang": 0.24865831842576025,
+   "xau": -0.34347048300536676,
+   "diem_may": 41,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 13,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "NAB",
+   "ten": "Ngân hàng TMCP Nam Á",
+   "nganh": "Ngân hàng",
+   "gia": 12350.0,
+   "co_so": 16900,
+   "tiem_nang": 0.368421052631579,
+   "xau": 0.020242914979757165,
+   "diem_may": 40,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 13,
+    "chat_luong": 10,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "dự phòng 9T giảm −79% — lợi nhuận được đỡ"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PVT",
+   "ten": "Tổng Công ty Cổ phần Vận tải Dầu khí (PVTrans)",
+   "nganh": "Vận tải dầu khí",
+   "gia": 18400.0,
+   "co_so": 21800,
+   "tiem_nang": 0.1847826086956521,
+   "xau": -0.2880434782608695,
+   "diem_may": 40,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 9,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VIB",
+   "ten": "Ngân hàng TMCP Quốc tế Việt Nam",
+   "nganh": "Ngân hàng",
+   "gia": 12950.0,
+   "co_so": 18000,
+   "tiem_nang": 0.38996138996139007,
+   "xau": 0.03474903474903468,
+   "diem_may": 40,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 14,
+    "chat_luong": 10,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ xấu 3.2% > 3% và bao phủ 42% < 50%"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "ANV",
+   "ten": "Công ty Cổ phần Nam Việt",
+   "nganh": "Thủy sản (cá tra)",
+   "gia": 16600.0,
+   "co_so": 20200,
+   "tiem_nang": 0.2168674698795181,
+   "xau": -0.2168674698795181,
+   "diem_may": 39,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 8,
+    "chat_luong": 11,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "HPG",
+   "ten": "Công ty Cổ phần Tập đoàn Hòa Phát",
+   "nganh": "Thép",
+   "gia": 20200.0,
+   "co_so": 24100,
+   "tiem_nang": 0.19306930693069302,
+   "xau": -0.3910891089108911,
+   "diem_may": 39,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 11,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "TNG",
+   "ten": "Công ty Cổ phần Đầu tư và Thương mại TNG",
+   "nganh": "Dệt may",
+   "gia": 16000.0,
+   "co_so": 25600,
+   "tiem_nang": 0.6000000000000001,
+   "xau": -0.19999999999999996,
+   "diem_may": 39,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 14,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,14 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "VRE",
+   "ten": "Công ty Cổ phần Vincom Retail",
+   "nganh": "Bất động sản bán lẻ",
+   "gia": 23400.0,
+   "co_so": 29300,
+   "tiem_nang": 0.25213675213675213,
+   "xau": -0.1282051282051282,
+   "diem_may": 39,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 9,
+    "dinh_gia": 9,
+    "chat_luong": 7,
+    "thoi_diem": 9
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,18 lần LN"
+   ],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "BMP",
+   "ten": "Công ty Cổ phần Nhựa Bình Minh",
+   "nganh": "Nhựa xây dựng",
+   "gia": 129600.0,
+   "co_so": 155700,
+   "tiem_nang": 0.20138888888888884,
+   "xau": -0.06172839506172845,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 8,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,58 lần LN"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "CSV",
+   "ten": "Công ty Cổ phần Hóa chất Cơ bản miền Nam",
+   "nganh": "Hóa chất",
+   "gia": 21200.0,
+   "co_so": 25500,
+   "tiem_nang": 0.20283018867924518,
+   "xau": -0.2735849056603774,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 8,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "DPG",
+   "ten": "Công ty Cổ phần Tập đoàn Đạt Phương",
+   "nganh": "Xây dựng, thủy điện",
+   "gia": 29200.0,
+   "co_so": 36100,
+   "tiem_nang": 0.23630136986301364,
+   "xau": -0.23972602739726023,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 9,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~161 tỷ = 1,6 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MSN",
+   "ten": "Công ty Cổ phần Tập đoàn Masan",
+   "nganh": "Tiêu dùng, bán lẻ, tài nguyên",
+   "gia": 67900.0,
+   "co_so": 80700,
+   "tiem_nang": 0.18851251840942562,
+   "xau": -0.4285714285714286,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 9,
+    "bang_chung": 9,
+    "dinh_gia": 7,
+    "chat_luong": 7,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,13 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −43%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PVP",
+   "ten": "Công ty Cổ phần Vận tải Dầu khí Thái Bình Dương",
+   "nganh": "Vận tải dầu khí",
+   "gia": 16200.0,
+   "co_so": 20100,
+   "tiem_nang": 0.2407407407407407,
+   "xau": -0.28395061728395066,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 11,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HHV",
+   "ten": "Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả",
+   "nganh": "Hạ tầng giao thông (BOT)",
+   "gia": 8910.0,
+   "co_so": 10500,
+   "tiem_nang": 0.17845117845117842,
+   "xau": -0.16947250280583614,
+   "diem_may": 37,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 7,
+    "chat_luong": 6,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.2 > 6"
+   ],
+   "co_vang": [
+    "2026E cần Q4 ~257 tỷ = 1,5 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PAN",
+   "ten": "Công ty Cổ phần Tập đoàn PAN",
+   "nganh": "Nông nghiệp, thực phẩm",
+   "gia": 16450.0,
+   "co_so": 24100,
+   "tiem_nang": 0.4650455927051671,
+   "xau": -0.20972644376899696,
+   "diem_may": 37,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 14,
+    "chat_luong": 9,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "REE",
+   "ten": "Công ty Cổ phần Cơ Điện Lạnh",
+   "nganh": "Điện, hạ tầng, cơ điện",
+   "gia": 44250.0,
+   "co_so": 54900,
+   "tiem_nang": 0.2406779661016949,
+   "xau": -0.09152542372881356,
+   "diem_may": 37,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "POW",
+   "ten": "Tổng Công ty Điện lực Dầu khí Việt Nam (PV Power)",
+   "nganh": "Điện",
+   "gia": 12800.0,
+   "co_so": 18500,
+   "tiem_nang": 0.4453125,
+   "xau": -0.2421875,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 9,
+    "dinh_gia": 14,
+    "chat_luong": 7,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,20 lần LN"
+   ],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DPR",
+   "ten": "Công ty Cổ phần Cao su Đồng Phú",
+   "nganh": "Cao su, khu công nghiệp",
+   "gia": 17200.0,
+   "co_so": 20400,
+   "tiem_nang": 0.18604651162790709,
+   "xau": -0.2732558139534884,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "VGS",
+   "ten": "Công ty Cổ phần Ống thép Việt Đức VG PIPE",
+   "nganh": "Thép (ống thép)",
+   "gia": 19200.0,
+   "co_so": 24400,
+   "tiem_nang": 0.27083333333333326,
+   "xau": -0.38020833333333337,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 10,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,39 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "VHC",
+   "ten": "Công ty Cổ phần Vĩnh Hoàn",
+   "nganh": "Thủy sản (cá tra)",
+   "gia": 45250.0,
+   "co_so": 56400,
+   "tiem_nang": 0.24640883977900563,
+   "xau": -0.2154696132596685,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 9,
+    "chat_luong": 7,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,38 lần LN"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "CTD",
+   "ten": "Công ty Cổ phần Xây dựng Coteccons",
+   "nganh": "Xây dựng",
+   "gia": 68000.0,
+   "co_so": 80300,
+   "tiem_nang": 0.1808823529411765,
+   "xau": -0.3088235294117647,
+   "diem_may": 33,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 6,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "MZG",
+   "ten": "Công ty Cổ phần Miza",
+   "nganh": "Giấy, bao bì",
+   "gia": 9500.0,
+   "co_so": 12000,
+   "tiem_nang": 0.26315789473684204,
+   "xau": -0.4631578947368421,
+   "diem_may": 33,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 10,
+    "chat_luong": 9,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −46%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "TCM",
+   "ten": "Công ty Cổ phần Dệt may – Đầu tư – Thương mại Thành Công",
+   "nganh": "Dệt may",
+   "gia": 13550.0,
+   "co_so": 15900,
+   "tiem_nang": 0.17343173431734327,
+   "xau": -0.25461254612546125,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 7,
+    "chat_luong": 6,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "VCG",
+   "ten": "Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam (Vinaconex)",
+   "nganh": "Xây dựng",
+   "gia": 13550.0,
+   "co_so": 16200,
+   "tiem_nang": 0.1955719557195572,
+   "xau": -0.12177121771217714,
+   "diem_may": 31,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 8,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,75 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "BVH",
+   "ten": "Tập đoàn Bảo Việt",
+   "nganh": "Bảo hiểm",
+   "gia": 56100.0,
+   "co_so": 69500,
+   "tiem_nang": 0.23885918003565054,
+   "xau": -0.071301247771836,
+   "diem_may": 30,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 9,
+    "chat_luong": 5,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -1,71 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "HDG",
+   "ten": "Công ty Cổ phần Tập đoàn Hà Đô",
+   "nganh": "Năng lượng, bất động sản",
+   "gia": 16400.0,
+   "co_so": 18900,
+   "tiem_nang": 0.15243902439024382,
+   "xau": -0.1585365853658537,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 6,
+    "chat_luong": 6,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "KSB",
+   "ten": "Công ty Cổ phần Khoáng sản và Xây dựng Bình Dương",
+   "nganh": "Đá xây dựng, KCN",
+   "gia": 11450.0,
+   "co_so": 13600,
+   "tiem_nang": 0.18777292576419224,
+   "xau": -0.33624454148471616,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 7,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,31 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "NLG",
+   "ten": "Công ty Cổ phần Đầu tư Nam Long",
+   "nganh": "Bất động sản",
+   "gia": 20350.0,
+   "co_so": 24300,
+   "tiem_nang": 0.1941031941031941,
+   "xau": -0.20884520884520885,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 6,
+    "dinh_gia": 8,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "EPS công bố chỉ bằng 0,81 lần LN/cp (năm 1,20, 0,94) — mô hình chưa trừ phần không về cổ đông",
+    "tiền từ kinh doanh 4 quý chỉ -2,27 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "DXS",
+   "ten": "Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh",
+   "nganh": "Môi giới bất động sản",
+   "gia": 4130.0,
+   "co_so": 4800,
+   "tiem_nang": 0.16222760290556892,
+   "xau": -0.225181598062954,
+   "diem_may": 26,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 7,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -2,77 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "OIL",
+   "ten": "Tổng Công ty Dầu Việt Nam (PV OIL)",
+   "nganh": "Phân phối xăng dầu",
+   "gia": 11200.0,
+   "co_so": 13000,
+   "tiem_nang": 0.1607142857142858,
+   "xau": -0.3392857142857143,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 9,
+    "dinh_gia": 6,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "THEO DÕI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,64 lần LN"
+   ],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "GAS",
+   "ten": "Tổng Công ty Khí Việt Nam (PV GAS)",
+   "nganh": "Dầu khí",
+   "gia": 71400,
+   "co_so": 73200,
+   "tiem_nang": 0.025210084033613356,
+   "xau": -0.3389355742296919,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 12,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 13,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VNM",
+   "ten": "Công ty Cổ phần Sữa Việt Nam (Vinamilk)",
+   "nganh": "Thực phẩm & đồ uống",
+   "gia": 54500,
+   "co_so": 57000,
+   "tiem_nang": 0.04587155963302747,
+   "xau": -0.25321100917431194,
+   "diem_may": 46,
+   "thanh_phan": {
+    "catalyst": 12,
+    "bang_chung": 12,
+    "dinh_gia": 3,
+    "chat_luong": 13,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "SAB",
+   "ten": "Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Sài Gòn (Sabeco)",
+   "nganh": "Đồ uống",
+   "gia": 43900.0,
+   "co_so": 49600,
+   "tiem_nang": 0.1298405466970387,
+   "xau": -0.15717539863325736,
+   "diem_may": 39,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 6,
+    "chat_luong": 11,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "HVN",
+   "ten": "Tổng Công ty Hàng không Việt Nam (Vietnam Airlines)",
+   "nganh": "Hàng không",
+   "gia": 21550.0,
+   "co_so": 24200,
+   "tiem_nang": 0.12296983758700697,
+   "xau": -0.5452436194895591,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 13,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −55%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PHP",
+   "ten": "Công ty Cổ phần Cảng Hải Phòng",
+   "nganh": "Cảng biển",
+   "gia": 42700.0,
+   "co_so": 48700,
+   "tiem_nang": 0.14051522248243553,
+   "xau": -0.20374707259953162,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 6,
+    "chat_luong": 9,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,53 lần LN",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "TCB",
+   "ten": "Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank)",
+   "nganh": "Ngân hàng",
+   "gia": 21050.0,
+   "co_so": 23500,
+   "tiem_nang": 0.11638954869358664,
+   "xau": -0.17339667458432306,
+   "diem_may": 38,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 10,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "dự phòng 9T giảm −31% — lợi nhuận được đỡ"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PC1",
+   "ten": "Công ty Cổ phần Tập đoàn PC1",
+   "nganh": "Xây lắp điện, năng lượng, niken",
+   "gia": 17500.0,
+   "co_so": 18700,
+   "tiem_nang": 0.0685714285714285,
+   "xau": -0.4228571428571428,
+   "diem_may": 37,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 9,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~309 tỷ = 1,6 lần bình quân 3 quý",
+    "kịch bản xấu −42%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DCM",
+   "ten": "Công ty Cổ phần Phân bón Dầu khí Cà Mau",
+   "nganh": "Phân bón",
+   "gia": 28900.0,
+   "co_so": 29600,
+   "tiem_nang": 0.02422145328719716,
+   "xau": -0.5882352941176471,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 13,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −59%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DGW",
+   "ten": "Công ty Cổ phần Thế Giới Số (Digiworld)",
+   "nganh": "Phân phối công nghệ",
+   "gia": 38550.0,
+   "co_so": 43900,
+   "tiem_nang": 0.1387808041504539,
+   "xau": -0.4682230869001297,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 9,
+    "dinh_gia": 6,
+    "chat_luong": 9,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,15 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −47%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DRI",
+   "ten": "Công ty Cổ phần Đầu tư Cao su Đắk Lắk",
+   "nganh": "Cao su",
+   "gia": 13200.0,
+   "co_so": 14900,
+   "tiem_nang": 0.1287878787878789,
+   "xau": -0.26515151515151514,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 6,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,48 lần LN"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "HAG",
+   "ten": "Công ty Cổ phần Hoàng Anh Gia Lai",
+   "nganh": "Nông nghiệp",
+   "gia": 13800.0,
+   "co_so": 14500,
+   "tiem_nang": 0.050724637681159424,
+   "xau": -0.44202898550724634,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 3,
+    "chat_luong": 11,
+    "thoi_diem": 9
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −44%",
+    "LN 2027 cơ sở −44%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MBS",
+   "ten": "Công ty Cổ phần Chứng khoán MB",
+   "nganh": "Chứng khoán",
+   "gia": 14900.0,
+   "co_so": 15900,
+   "tiem_nang": 0.06711409395973145,
+   "xau": -0.18120805369127513,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 5,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "TV2",
+   "ten": "Công ty Cổ phần Tư vấn Xây dựng Điện 2",
+   "nganh": "Tư vấn, EPC điện",
+   "gia": 25300.0,
+   "co_so": 25400,
+   "tiem_nang": 0.0039525691699604515,
+   "xau": -0.4624505928853755,
+   "diem_may": 36,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −46%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "GVR",
+   "ten": "Tập đoàn Công nghiệp Cao su Việt Nam",
+   "nganh": "Cao su, khu công nghiệp",
+   "gia": 29350.0,
+   "co_so": 29300,
+   "tiem_nang": -0.0017035775127768327,
+   "xau": -0.43100511073253833,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 9,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −43%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PHR",
+   "ten": "Công ty Cổ phần Cao su Phước Hòa",
+   "nganh": "Cao su, khu công nghiệp",
+   "gia": 28200.0,
+   "co_so": 27500,
+   "tiem_nang": -0.024822695035460973,
+   "xau": -0.5106382978723405,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 11,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,33 lần LN",
+    "kịch bản xấu −51%",
+    "LN 2027 cơ sở −45%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "TCX",
+   "ten": "Công ty Cổ phần Chứng khoán Kỹ Thương (TCBS)",
+   "nganh": "Chứng khoán",
+   "gia": 27400.0,
+   "co_so": 26600,
+   "tiem_nang": -0.029197080291970767,
+   "xau": -0.23722627737226276,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 5,
+    "thoi_diem": 9
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VEA",
+   "ten": "Tổng Công ty Máy động lực và Máy nông nghiệp Việt Nam",
+   "nganh": "Cơ khí, liên doanh ô tô xe máy",
+   "gia": 30800.0,
+   "co_so": 35200,
+   "tiem_nang": 0.1428571428571428,
+   "xau": -0.14610389610389607,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 6,
+    "chat_luong": 9,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,01 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VHM",
+   "ten": "Công ty Cổ phần Vinhomes",
+   "nganh": "Bất động sản",
+   "gia": 55000.0,
+   "co_so": 61700,
+   "tiem_nang": 0.12181818181818183,
+   "xau": -0.21818181818181814,
+   "diem_may": 35,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 13,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~52.429 tỷ = 2,2 lần bình quân 3 quý",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MCH",
+   "ten": "Công ty Cổ phần Hàng tiêu dùng Masan (Masan Consumer)",
+   "nganh": "Hàng tiêu dùng",
+   "gia": 124500.0,
+   "co_so": 116100,
+   "tiem_nang": -0.06746987951807226,
+   "xau": -0.29638554216867474,
+   "diem_may": 34,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 13,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "NT2",
+   "ten": "Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2",
+   "nganh": "Điện khí",
+   "gia": 22900.0,
+   "co_so": 22900,
+   "tiem_nang": 0.0,
+   "xau": -0.5327510917030568,
+   "diem_may": 34,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 13,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −53%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PVS",
+   "ten": "Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam",
+   "nganh": "Dịch vụ dầu khí",
+   "gia": 27500.0,
+   "co_so": 28200,
+   "tiem_nang": 0.025454545454545396,
+   "xau": -0.44727272727272727,
+   "diem_may": 34,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −45%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "BID",
+   "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV)",
+   "nganh": "Ngân hàng",
+   "gia": 24750.0,
+   "co_so": 25300,
+   "tiem_nang": 0.022222222222222143,
+   "xau": -0.2767676767676768,
+   "diem_may": 33,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 10,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "BSR",
+   "ten": "Công ty Cổ phần Lọc hóa dầu Bình Sơn",
+   "nganh": "Lọc dầu",
+   "gia": 22500.0,
+   "co_so": 23300,
+   "tiem_nang": 0.03555555555555556,
+   "xau": -0.5733333333333333,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 3,
+    "chat_luong": 11,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −57%",
+    "LN 2027 cơ sở −51%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DBC",
+   "ten": "Công ty Cổ phần Tập đoàn Dabaco Việt Nam",
+   "nganh": "Chăn nuôi, thức ăn",
+   "gia": 15400.0,
+   "co_so": 15800,
+   "tiem_nang": 0.025974025974025983,
+   "xau": -0.48051948051948057,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 9,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −48%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DGC",
+   "ten": "Công ty Cổ phần Tập đoàn Hóa chất Đức Giang",
+   "nganh": "Hóa chất (phốt pho)",
+   "gia": 34400.0,
+   "co_so": 35200,
+   "tiem_nang": 0.023255813953488413,
+   "xau": -0.37209302325581395,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 7,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "OCB",
+   "ten": "Ngân hàng TMCP Phương Đông",
+   "nganh": "Ngân hàng",
+   "gia": 10350.0,
+   "co_so": 8500,
+   "tiem_nang": -0.17874396135265702,
+   "xau": -0.4685990338164251,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 8,
+    "thoi_diem": 8
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −47%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "VIC",
+   "ten": "Tập đoàn Vingroup",
+   "nganh": "Tập đoàn đa ngành",
+   "gia": 247500.0,
+   "co_so": 98700,
+   "tiem_nang": -0.6012121212121212,
+   "xau": -0.8315151515151515,
+   "diem_may": 32,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 13,
+    "thoi_diem": 2
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~22.397 tỷ = 1,8 lần bình quân 3 quý",
+    "kịch bản xấu −83%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "GMD",
+   "ten": "Công ty Cổ phần Gemadept",
+   "nganh": "Cảng biển",
+   "gia": 49000.0,
+   "co_so": 54400,
+   "tiem_nang": 0.11020408163265305,
+   "xau": -0.2918367346938775,
+   "diem_may": 31,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 9,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "KLB",
+   "ten": "Ngân hàng TMCP Kiên Long",
+   "nganh": "Ngân hàng",
+   "gia": 18900.0,
+   "co_so": 17700,
+   "tiem_nang": -0.06349206349206349,
+   "xau": -0.3015873015873016,
+   "diem_may": 31,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 12,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "dự phòng 9T giảm −37% — lợi nhuận được đỡ"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "VSC",
+   "ten": "Công ty Cổ phần Container Việt Nam (Viconship)",
+   "nganh": "Cảng biển",
+   "gia": 12100.0,
+   "co_so": 13200,
+   "tiem_nang": 0.09090909090909083,
+   "xau": -0.25619834710743805,
+   "diem_may": 31,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 6,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "KDC",
+   "ten": "Công ty Cổ phần Tập đoàn KIDO",
+   "nganh": "Thực phẩm (dầu ăn, kem)",
+   "gia": 50000.0,
+   "co_so": 24700,
+   "tiem_nang": -0.506,
+   "xau": -0.74,
+   "diem_may": 30,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 7,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,40 lần LN",
+    "kịch bản xấu −74%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "ABB",
+   "ten": "Ngân hàng TMCP An Bình (ABBank)",
+   "nganh": "Ngân hàng",
+   "gia": 13600.0,
+   "co_so": 12400,
+   "tiem_nang": -0.08823529411764708,
+   "xau": -0.3308823529411765,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 12,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "LPB",
+   "ten": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)",
+   "nganh": "Ngân hàng",
+   "gia": 33400.0,
+   "co_so": 33300,
+   "tiem_nang": -0.0029940119760478723,
+   "xau": -0.20359281437125754,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 12,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "NVL",
+   "ten": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va (Novaland)",
+   "nganh": "Bất động sản",
+   "gia": 10050.0,
+   "co_so": 10500,
+   "tiem_nang": 0.04477611940298498,
+   "xau": -0.42288557213930345,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 3,
+    "chat_luong": 5,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,39 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −42%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "SSI",
+   "ten": "Công ty Cổ phần Chứng khoán SSI",
+   "nganh": "Chứng khoán",
+   "gia": 18450.0,
+   "co_so": 19000,
+   "tiem_nang": 0.02981029810298108,
+   "xau": -0.39837398373983735,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 5,
+    "thoi_diem": 2
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VC3",
+   "ten": "Công ty Cổ phần Tập đoàn Nam Mê Kông",
+   "nganh": "Xây dựng, bất động sản",
+   "gia": 23200.0,
+   "co_so": 14500,
+   "tiem_nang": -0.375,
+   "xau": -0.5775862068965517,
+   "diem_may": 29,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 4,
+    "thoi_diem": 9
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,37 lần LN",
+    "P/B cơ sở 1,30 thấp hơn nhiều mọi mức lịch sử (p10 2,24) — nhạy chi phí vốn",
+    "kịch bản xấu −58%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DIG",
+   "ten": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (DIC Corp)",
+   "nganh": "Bất động sản",
+   "gia": 9180.0,
+   "co_so": 10100,
+   "tiem_nang": 0.10021786492374729,
+   "xau": -0.2592592592592593,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 6,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~122 tỷ = 1,7 lần bình quân 3 quý",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DPM",
+   "ten": "Tổng Công ty Phân bón và Hóa chất Dầu khí (Đạm Phú Mỹ)",
+   "nganh": "Phân bón",
+   "gia": 17250.0,
+   "co_so": 17700,
+   "tiem_nang": 0.026086956521739202,
+   "xau": -0.5072463768115942,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 9,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −51%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "FRT",
+   "ten": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+   "nganh": "Bán lẻ dược và thiết bị",
+   "gia": 154200.0,
+   "co_so": 173100,
+   "tiem_nang": 0.12256809338521402,
+   "xau": -0.25551232166018156,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 9,
+    "dinh_gia": 5,
+    "chat_luong": 9,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,85 lần LN"
+   ],
+   "co_vang": [
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MVN",
+   "ten": "Tổng Công ty Hàng hải Việt Nam (VIMC)",
+   "nganh": "Cảng biển, vận tải biển",
+   "gia": 51300.0,
+   "co_so": 43100,
+   "tiem_nang": -0.15984405458089668,
+   "xau": -0.4522417153996101,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 9,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −45%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "PLX",
+   "ten": "Tập đoàn Xăng dầu Việt Nam (Petrolimex)",
+   "nganh": "Phân phối xăng dầu",
+   "gia": 29950.0,
+   "co_so": 23300,
+   "tiem_nang": -0.22203672787979967,
+   "xau": -0.5358931552587647,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 7,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −54%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PVD",
+   "ten": "Tổng Công ty Cổ phần Khoan và Dịch vụ Khoan Dầu khí",
+   "nganh": "Dịch vụ dầu khí",
+   "gia": 16950.0,
+   "co_so": 16900,
+   "tiem_nang": -0.002949852507374673,
+   "xau": -0.3097345132743363,
+   "diem_may": 28,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 6,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~280 tỷ = 1,6 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "CDC",
+   "ten": "Công ty Cổ phần Chương Dương",
+   "nganh": "Xây dựng, bất động sản",
+   "gia": 21300.0,
+   "co_so": 14900,
+   "tiem_nang": -0.3004694835680751,
+   "xau": -0.539906103286385,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −54%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DXG",
+   "ten": "Công ty Cổ phần BlueMarq Group (Đất Xanh)",
+   "nganh": "Bất động sản",
+   "gia": 10200.0,
+   "co_so": 10100,
+   "tiem_nang": -0.009803921568627416,
+   "xau": -0.3431372549019608,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 1,
+    "chat_luong": 2,
+    "thoi_diem": 7
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,80 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "EIB",
+   "ten": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam (Eximbank)",
+   "nganh": "Ngân hàng",
+   "gia": 15300.0,
+   "co_so": null,
+   "tiem_nang": null,
+   "xau": null,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "không định giá"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HSG",
+   "ten": "Công ty Cổ phần Tập đoàn Hoa Sen",
+   "nganh": "Thép (tôn mạ)",
+   "gia": 10350.0,
+   "co_so": 11100,
+   "tiem_nang": 0.07246376811594213,
+   "xau": -0.2657004830917874,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 4,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,36 lần LN"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "KDH",
+   "ten": "Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền",
+   "nganh": "Bất động sản",
+   "gia": 13300.0,
+   "co_so": 14300,
+   "tiem_nang": 0.07518796992481214,
+   "xau": -0.24812030075187974,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 6,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "LN 2027 cơ sở −73%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "MSR",
+   "ten": "Công ty Cổ phần Masan High-Tech Materials",
+   "nganh": "Khai khoáng (vonfram)",
+   "gia": 56700.0,
+   "co_so": 43000,
+   "tiem_nang": -0.24162257495590833,
+   "xau": -0.8024691358024691,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 11,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "tiền từ kinh doanh 4 quý 0,41 lần LN",
+    "2026E cần Q4 ~2.380 tỷ = 1,6 lần bình quân 3 quý",
+    "kịch bản xấu −80%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "NKG",
+   "ten": "Công ty Cổ phần Thép Nam Kim",
+   "nganh": "Thép (tôn mạ)",
+   "gia": 10850.0,
+   "co_so": 11700,
+   "tiem_nang": 0.07834101382488479,
+   "xau": -0.2534562211981567,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 6,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "SHS",
+   "ten": "Công ty Cổ phần Chứng khoán Sài Gòn – Hà Nội",
+   "nganh": "Chứng khoán",
+   "gia": 12300.0,
+   "co_so": 13100,
+   "tiem_nang": 0.06504065040650397,
+   "xau": -0.2764227642276422,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~500 tỷ = 2,9 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "SZC",
+   "ten": "Công ty Cổ phần Sonadezi Châu Đức",
+   "nganh": "Bất động sản khu công nghiệp",
+   "gia": 19450.0,
+   "co_so": 17600,
+   "tiem_nang": -0.09511568123393321,
+   "xau": -0.28534704370179953,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VND",
+   "ten": "Công ty Cổ phần Chứng khoán VNDIRECT",
+   "nganh": "Chứng khoán",
+   "gia": 13500.0,
+   "co_so": 14900,
+   "tiem_nang": 0.10370370370370363,
+   "xau": -0.2148148148148148,
+   "diem_may": 27,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 5,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "GEX",
+   "ten": "Công ty Cổ phần Tập đoàn GELEX",
+   "nganh": "Thiết bị điện, hạ tầng",
+   "gia": 18500.0,
+   "co_so": 17000,
+   "tiem_nang": -0.08108108108108103,
+   "xau": -0.508108108108108,
+   "diem_may": 26,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −51%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HDB",
+   "ten": "Ngân hàng TMCP Phát triển TP.HCM (HDBank)",
+   "nganh": "Ngân hàng",
+   "gia": 20650.0,
+   "co_so": 17200,
+   "tiem_nang": -0.1670702179176755,
+   "xau": -0.41888619854721554,
+   "diem_may": 26,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 12,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ xấu 3.4% > 3% và bao phủ 46% < 50%"
+   ],
+   "co_vang": [
+    "kịch bản xấu −42%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "KBC",
+   "ten": "Tổng Công ty Phát triển Đô thị Kinh Bắc",
+   "nganh": "Bất động sản khu công nghiệp",
+   "gia": 26300.0,
+   "co_so": 27600,
+   "tiem_nang": 0.049429657794676896,
+   "xau": -0.28517110266159695,
+   "diem_may": 26,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 3,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,36 lần LN"
+   ],
+   "co_vang": [
+    "2026E cần Q4 ~574 tỷ = 1,5 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "OPC",
+   "ten": "Công ty Cổ phần Dược phẩm OPC",
+   "nganh": "Dược phẩm",
+   "gia": 18900.0,
+   "co_so": 19000,
+   "tiem_nang": 0.005291005291005346,
+   "xau": -0.2751322751322751,
+   "diem_may": 26,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 2,
+    "chat_luong": 5,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,10 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "BVS",
+   "ten": "Công ty Cổ phần Chứng khoán Bảo Việt",
+   "nganh": "Chứng khoán",
+   "gia": 25000.0,
+   "co_so": 25300,
+   "tiem_nang": 0.01200000000000001,
+   "xau": -0.248,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 2,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "LGC",
+   "ten": "Công ty Cổ phần Đầu tư Cầu đường CII",
+   "nganh": "Hạ tầng giao thông (BOT)",
+   "gia": 64800.0,
+   "co_so": 31600,
+   "tiem_nang": -0.5123456790123457,
+   "xau": -0.7885802469135803,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −79%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "SHI",
+   "ten": "Công ty Cổ phần Quốc tế Sơn Hà",
+   "nganh": "Gia dụng, inox",
+   "gia": 14100.0,
+   "co_so": 10800,
+   "tiem_nang": -0.23404255319148937,
+   "xau": -0.43971631205673756,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~29 tỷ = 4,1 lần bình quân 3 quý",
+    "kịch bản xấu −44%"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "TIG",
+   "ten": "Công ty Cổ phần Tập đoàn Đầu tư Thăng Long",
+   "nganh": "Bất động sản",
+   "gia": 2400.0,
+   "co_so": 2300,
+   "tiem_nang": -0.04166666666666663,
+   "xau": -0.29166666666666663,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "P/B cơ sở 0,20 thấp hơn nhiều mọi mức lịch sử (p10 0,53) — nhạy chi phí vốn"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "VFS",
+   "ten": "Công ty Cổ phần Chứng khoán Nhất Việt",
+   "nganh": "Chứng khoán",
+   "gia": 9000.0,
+   "co_so": 9600,
+   "tiem_nang": 0.06666666666666665,
+   "xau": -0.18888888888888888,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 4,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "2026E cần Q4 ~41 tỷ = 1,5 lần bình quân 3 quý"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "VJC",
+   "ten": "Công ty Cổ phần Hàng không Vietjet",
+   "nganh": "Hàng không",
+   "gia": 132700.0,
+   "co_so": 70300,
+   "tiem_nang": -0.4702336096458176,
+   "xau": -0.908816880180859,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 4,
+    "thoi_diem": 8
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.7 > 6"
+   ],
+   "co_vang": [
+    "kịch bản xấu −91%",
+    "LN 2027 cơ sở +97% — giả định tăng trưởng rất cao"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "VTZ",
+   "ten": "Công ty Cổ phần Sản xuất và Thương mại Nhựa Việt Thành",
+   "nganh": "Nhựa",
+   "gia": 20300.0,
+   "co_so": 19900,
+   "tiem_nang": -0.019704433497536922,
+   "xau": -0.6108374384236452,
+   "diem_may": 25,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 1,
+    "chat_luong": 6,
+    "thoi_diem": 2
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −61%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "EVF",
+   "ten": "Công ty Tài chính Cổ phần Điện lực (EVNFinance)",
+   "nganh": "Công ty tài chính",
+   "gia": 10800.0,
+   "co_so": null,
+   "tiem_nang": null,
+   "xau": null,
+   "diem_may": 24,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "dự phòng 9T giảm −32% — lợi nhuận được đỡ",
+    "không định giá"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "IJC",
+   "ten": "Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật (Becamex IJC)",
+   "nganh": "Bất động sản, hạ tầng",
+   "gia": 6520.0,
+   "co_so": 7400,
+   "tiem_nang": 0.13496932515337434,
+   "xau": -0.18711656441717794,
+   "diem_may": 24,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 6,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -2,94 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "MSB",
+   "ten": "Ngân hàng TMCP Hàng Hải Việt Nam",
+   "nganh": "Ngân hàng",
+   "gia": 15700.0,
+   "co_so": 7700,
+   "tiem_nang": -0.5095541401273885,
+   "xau": -0.6496815286624205,
+   "diem_may": 24,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 8,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −65%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "SJS",
+   "ten": "Công ty Cổ phần SJ Group (Sudico)",
+   "nganh": "Bất động sản",
+   "gia": 31900.0,
+   "co_so": 26200,
+   "tiem_nang": -0.17868338557993735,
+   "xau": -0.4545454545454546,
+   "diem_may": 24,
+   "thanh_phan": {
+    "catalyst": 1,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 9,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ 0,21 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −45%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HHS",
+   "ten": "Công ty Cổ phần Đầu tư Dịch vụ Hoàng Huy",
+   "nganh": "Đầu tư, phân phối xe tải",
+   "gia": 7980.0,
+   "co_so": 8800,
+   "tiem_nang": 0.10275689223057638,
+   "xau": -0.2606516290726817,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 5,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -11,53 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "NAF",
+   "ten": "Công ty Cổ phần Nafoods Group",
+   "nganh": "Nông sản, nước ép",
+   "gia": 52100.0,
+   "co_so": 43100,
+   "tiem_nang": -0.17274472168905952,
+   "xau": -0.42802303262955854,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 9,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -1,13 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −43%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "ORS",
+   "ten": "Công ty Cổ phần Chứng khoán Tiên Phong",
+   "nganh": "Chứng khoán",
+   "gia": 14150.0,
+   "co_so": 12800,
+   "tiem_nang": -0.09540636042402828,
+   "xau": -0.31448763250883394,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "SAM",
+   "ten": "Công ty Cổ phần SAM Holdings",
+   "nganh": "Cáp điện, đầu tư",
+   "gia": 6150.0,
+   "co_so": 6800,
+   "tiem_nang": 0.10569105691056913,
+   "xau": -0.2032520325203252,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 5,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -4,01 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "TAL",
+   "ten": "Công ty Cổ phần Đầu tư Bất động sản Taseco",
+   "nganh": "Bất động sản",
+   "gia": 23400.0,
+   "co_so": 23600,
+   "tiem_nang": 0.008547008547008517,
+   "xau": -0.2948717948717948,
+   "diem_may": 23,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 2,
+    "chat_luong": 5,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -2,90 lần LN"
+   ],
+   "co_vang": [
+    "2026E cần Q4 ~267 tỷ = 1,6 lần bình quân 3 quý"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "FTS",
+   "ten": "Công ty Cổ phần Chứng khoán FPT",
+   "nganh": "Chứng khoán",
+   "gia": 17100.0,
+   "co_so": 15900,
+   "tiem_nang": -0.07017543859649122,
+   "xau": -0.26900584795321636,
+   "diem_may": 22,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "KHG",
+   "ten": "Công ty Cổ phần Tập đoàn Khải Hoàn Land",
+   "nganh": "Bất động sản",
+   "gia": 4230.0,
+   "co_so": 4300,
+   "tiem_nang": 0.016548463356973908,
+   "xau": -0.2907801418439716,
+   "diem_may": 22,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 2,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -11,59 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "PET",
+   "ten": "Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí (Petrosetco)",
+   "nganh": "Phân phối",
+   "gia": 48000.0,
+   "co_so": 31200,
+   "tiem_nang": -0.35,
+   "xau": -0.6125,
+   "diem_may": 22,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,54 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −61%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "SSB",
+   "ten": "Ngân hàng TMCP Đông Nam Á (SeABank)",
+   "nganh": "Ngân hàng",
+   "gia": 14850.0,
+   "co_so": null,
+   "tiem_nang": null,
+   "xau": null,
+   "diem_may": 22,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "không định giá"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "STB",
+   "ten": "Ngân hàng TMCP Sài Gòn Thương Tín (Sacombank)",
+   "nganh": "Ngân hàng",
+   "gia": 70700.0,
+   "co_so": 47600,
+   "tiem_nang": -0.3267326732673267,
+   "xau": -0.5205091937765205,
+   "diem_may": 22,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ xấu 7.3% > 3% và bao phủ 35% < 50%"
+   ],
+   "co_vang": [
+    "kịch bản xấu −52%",
+    "LN 2027 cơ sở +123% — giả định tăng trưởng rất cao"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "BAF",
+   "ten": "Công ty Cổ phần Nông nghiệp BAF Việt Nam",
+   "nganh": "Chăn nuôi",
+   "gia": 30650.0,
+   "co_so": 17400,
+   "tiem_nang": -0.43230016313213704,
+   "xau": -0.6247960848287113,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 6,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 5
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,39 lần LN",
+    "vướng cổng cứng máy sàng: bao phủ lãi vay 1.2 < 1,5"
+   ],
+   "co_vang": [
+    "kịch bản xấu −62%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "BCM",
+   "ten": "Tổng Công ty Đầu tư và Phát triển Công nghiệp (Becamex IDC)",
+   "nganh": "Bất động sản khu công nghiệp",
+   "gia": 31500.0,
+   "co_so": 30600,
+   "tiem_nang": -0.02857142857142858,
+   "xau": -0.2666666666666667,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 6,
+    "dinh_gia": 1,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -1,14 lần LN",
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 6.2 > 6"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "BSI",
+   "ten": "Công ty Cổ phần Chứng khoán BIDV",
+   "nganh": "Chứng khoán",
+   "gia": 26050.0,
+   "co_so": 27600,
+   "tiem_nang": 0.05950095969289837,
+   "xau": -0.21305182341650675,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 3,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "DSE",
+   "ten": "Công ty Cổ phần Chứng khoán DNSE",
+   "nganh": "Chứng khoán",
+   "gia": 18250.0,
+   "co_so": 15500,
+   "tiem_nang": -0.15068493150684936,
+   "xau": -0.35342465753424657,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "HCM",
+   "ten": "Công ty Cổ phần Chứng khoán TP.HCM (HSC)",
+   "nganh": "Chứng khoán",
+   "gia": 22600.0,
+   "co_so": 13500,
+   "tiem_nang": -0.40265486725663713,
+   "xau": -0.5575221238938053,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −56%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HUT",
+   "ten": "Công ty Cổ phần Tasco",
+   "nganh": "Phân phối ô tô, hạ tầng",
+   "gia": 12400.0,
+   "co_so": 12000,
+   "tiem_nang": -0.032258064516129004,
+   "xau": -0.3145161290322581,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 1,
+    "chat_luong": 2,
+    "thoi_diem": 8
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -7,90 lần LN",
+    "vướng cổng cứng máy sàng: bao phủ lãi vay 1.3 < 1,5"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VTP",
+   "ten": "Tổng Công ty Cổ phần Bưu chính Viettel",
+   "nganh": "Chuyển phát, logistics",
+   "gia": 43150.0,
+   "co_so": 32300,
+   "tiem_nang": -0.2514484356894554,
+   "xau": -0.6199304750869061,
+   "diem_may": 21,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 7,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,41 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −62%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "VCI",
+   "ten": "Công ty Cổ phần Chứng khoán Vietcap",
+   "nganh": "Chứng khoán",
+   "gia": 17900.0,
+   "co_so": 16700,
+   "tiem_nang": -0.06703910614525144,
+   "xau": -0.3128491620111732,
+   "diem_may": 20,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 2
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "KOS",
+   "ten": "Công ty Cổ phần KOSY",
+   "nganh": "Bất động sản, xây dựng",
+   "gia": 2410.0,
+   "co_so": 2200,
+   "tiem_nang": -0.08713692946058094,
+   "xau": -0.46058091286307057,
+   "diem_may": 19,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 6,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 10.0 > 6; bao phủ lãi vay 1.3 < 1,5"
+   ],
+   "co_vang": [
+    "P/B cơ sở 0,20 thấp hơn nhiều mọi mức lịch sử (p10 3,19) — nhạy chi phí vốn",
+    "kịch bản xấu −46%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "SBT",
+   "ten": "Công ty Cổ phần Thành Thành Công – Biên Hòa",
+   "nganh": "Mía đường",
+   "gia": 21650.0,
+   "co_so": 14000,
+   "tiem_nang": -0.3533487297921478,
+   "xau": -0.6812933025404158,
+   "diem_may": 19,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,05 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −68%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "TCH",
+   "ten": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy",
+   "nganh": "Bất động sản",
+   "gia": 11950.0,
+   "co_so": 12400,
+   "tiem_nang": 0.03765690376569042,
+   "xau": -0.32217573221757323,
+   "diem_may": 19,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 3,
+    "chat_luong": 2,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -3,28 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "CII",
+   "ten": "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật TP.HCM",
+   "nganh": "Hạ tầng BOT",
+   "gia": 11800.0,
+   "co_so": 11900,
+   "tiem_nang": 0.008474576271186418,
+   "xau": -0.3305084745762712,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 8,
+    "bang_chung": 6,
+    "dinh_gia": 2,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -20,56 lần LN",
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 6.4 > 6; bao phủ lãi vay 1.2 < 1,5"
+   ],
+   "co_vang": [
+    "2026E cần Q4 ~21 tỷ = 1,6 lần bình quân 3 quý"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "CTS",
+   "ten": "Công ty Cổ phần Chứng khoán Ngân hàng Công Thương",
+   "nganh": "Chứng khoán",
+   "gia": 20950.0,
+   "co_so": 13100,
+   "tiem_nang": -0.3747016706443914,
+   "xau": -0.5656324582338902,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [
+    "kịch bản xấu −57%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HDC",
+   "ten": "Công ty Cổ phần Phát triển nhà Bà Rịa – Vũng Tàu",
+   "nganh": "Bất động sản",
+   "gia": 10500.0,
+   "co_so": 10900,
+   "tiem_nang": 0.03809523809523818,
+   "xau": -0.2571428571428571,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 3,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,16 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "HNG",
+   "ten": "Công ty Cổ phần Nông nghiệp Quốc tế Hoàng Anh Gia Lai",
+   "nganh": "Nông nghiệp",
+   "gia": 5200.0,
+   "co_so": null,
+   "tiem_nang": null,
+   "xau": null,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "2026E lỗ"
+   ],
+   "co_vang": [
+    "không định giá"
+   ],
+   "trong_sang": false
+  },
+  {
+   "ma": "MST",
+   "ten": "Công ty Cổ phần Đầu tư MST",
+   "nganh": "Xây dựng",
+   "gia": 8100.0,
+   "co_so": 7700,
+   "tiem_nang": -0.04938271604938271,
+   "xau": -0.33333333333333337,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -20,21 lần LN"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "NVB",
+   "ten": "Ngân hàng TMCP Quốc Dân (NCB)",
+   "nganh": "Ngân hàng",
+   "gia": 15400.0,
+   "co_so": null,
+   "tiem_nang": null,
+   "xau": null,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "vướng cổng cứng máy sàng: nợ xấu 4.9% > 3% và bao phủ 25% < 50%"
+   ],
+   "co_vang": [
+    "không định giá"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PDR",
+   "ten": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt",
+   "nganh": "Bất động sản",
+   "gia": 10650.0,
+   "co_so": 8300,
+   "tiem_nang": -0.22065727699530513,
+   "xau": -0.46478873239436624,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 6
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -2,45 lần LN",
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.7 > 6"
+   ],
+   "co_vang": [
+    "kịch bản xấu −46%",
+    "LN 2027 cơ sở −68%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "PNJ",
+   "ten": "Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận",
+   "nganh": "Bán lẻ trang sức",
+   "gia": 11200.0,
+   "co_so": 8100,
+   "tiem_nang": -0.2767857142857143,
+   "xau": -0.5982142857142857,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 0,
+    "chat_luong": 5,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -1,53 lần LN",
+    "2026E lỗ"
+   ],
+   "co_vang": [
+    "P/B cơ sở 0,50 thấp hơn nhiều mọi mức lịch sử (p10 2,05) — nhạy chi phí vốn",
+    "kịch bản xấu −60%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "VDS",
+   "ten": "Công ty Cổ phần Chứng khoán Rồng Việt",
+   "nganh": "Chứng khoán",
+   "gia": 8560.0,
+   "co_so": 7100,
+   "tiem_nang": -0.17056074766355145,
+   "xau": -0.3808411214953271,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 3
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "2026E lỗ"
+   ],
+   "co_vang": [],
+   "trong_sang": false
+  },
+  {
+   "ma": "VIX",
+   "ten": "Công ty Cổ phần Chứng khoán VIX",
+   "nganh": "Chứng khoán",
+   "gia": 11850.0,
+   "co_so": 11100,
+   "tiem_nang": -0.06329113924050633,
+   "xau": -0.3502109704641351,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 12,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VPL",
+   "ten": "Công ty Cổ phần Vinpearl",
+   "nganh": "Du lịch, khách sạn",
+   "gia": 103100.0,
+   "co_so": 29100,
+   "tiem_nang": -0.7177497575169738,
+   "xau": -0.9049466537342385,
+   "diem_may": 18,
+   "thanh_phan": {
+    "catalyst": 5,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 2
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -0,82 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −90%",
+    "máy cờ đỉnh chu kỳ lợi nhuận"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "CEO",
+   "ten": "Công ty Cổ phần Tập đoàn C.E.O",
+   "nganh": "Bất động sản",
+   "gia": 10700.0,
+   "co_so": 8700,
+   "tiem_nang": -0.1869158878504673,
+   "xau": -0.4672897196261683,
+   "diem_may": 16,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 9,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 1
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -15,43 lần LN"
+   ],
+   "co_vang": [
+    "kịch bản xấu −47%"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "DCL",
+   "ten": "Công ty Cổ phần Dược phẩm Cửu Long",
+   "nganh": "Dược phẩm, bao bì",
+   "gia": 13950.0,
+   "co_so": 12300,
+   "tiem_nang": -0.11827956989247312,
+   "xau": -0.3476702508960573,
+   "diem_may": 16,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 4
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "2026E lỗ",
+    "vướng cổng cứng máy sàng: bao phủ lãi vay 1.0 < 1,5"
+   ],
+   "co_vang": [
+    "P/B cơ sở 0,60 thấp hơn nhiều mọi mức lịch sử (p10 1,16) — nhạy chi phí vốn"
+   ],
+   "trong_sang": true
+  },
+  {
+   "ma": "HHP",
+   "ten": "Công ty Cổ phần Giấy Hoàng Hà Hải Phòng",
+   "nganh": "Giấy, bao bì",
+   "gia": 9350.0,
+   "co_so": 9900,
+   "tiem_nang": 0.05882352941176472,
+   "xau": -0.2727272727272727,
+   "diem_may": 15,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 3,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -3,21 lần LN",
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 7.1 > 6"
+   ],
+   "co_vang": [],
+   "trong_sang": true
+  },
+  {
+   "ma": "VPI",
+   "ten": "Công ty Cổ phần Đầu tư Văn Phú – Invest",
+   "nganh": "Bất động sản",
+   "gia": 59700.0,
+   "co_so": 24000,
+   "tiem_nang": -0.5979899497487438,
+   "xau": -0.7386934673366834,
+   "diem_may": 12,
+   "thanh_phan": {
+    "catalyst": 4,
+    "bang_chung": 6,
+    "dinh_gia": 0,
+    "chat_luong": 2,
+    "thoi_diem": 0
+   },
+   "diem_tay": null,
+   "xep_loai": "LOẠI",
+   "co_do": [
+    "tiền từ kinh doanh 4 quý chỉ -5,09 lần LN",
+    "vướng cổng cứng máy sàng: nợ vay ròng/EBITDA 11.7 > 6"
+   ],
+   "co_vang": [
+    "2026E cần Q4 ~130 tỷ = 2,2 lần bình quân 3 quý",
+    "P/B cơ sở 1,50 thấp hơn nhiều mọi mức lịch sử (p10 3,27) — nhạy chi phí vốn",
+    "kịch bản xấu −74%"
+   ],
+   "trong_sang": true
+  }
+ ]
+}

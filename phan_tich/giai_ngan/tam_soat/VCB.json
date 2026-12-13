@@ -1,0 +1,104 @@
+{
+ "ma": "VCB",
+ "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+ "nganh": "Ngân hàng",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 41,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 10,
+  "chat_luong": 10,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 48650.0,
+ "co_so": 62400,
+ "tiem_nang": 0.2826310380267214,
+ "xau": 0.054470709146968055,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 33.032 tỷ (cùng kỳ 26.548), Q3 9.033 (cùng kỳ 9.020), Q4/2025 8.663.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 0,92, 0,92.",
+    "ROE 4 quý 17,5%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Tổng thu nhập HĐ (tỷ) 72.514 / 98.983 / 104.837 (2025A/2026E/2027E)",
+    "Chi phí dự phòng (tỷ) 3.197 / 11.680 / 8.000 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 35.211 / 44.878 / 50.561 (2025A/2026E/2027E)",
+    "ROE (%) — / 17,5 / 17,4 (2025A/2026E/2027E)",
+    "Thu nhập lãi thuần (tỷ) 58.777 / 78.179 / 85.997",
+    "Phí dịch vụ (tỷ) 3.523 / 3.657 / 3.840",
+    "Thu nhập khác (tỷ) 10.214 / 17.147 / 15.000",
+    "Tổng thu nhập HĐ (tỷ) 72.514 / 98.983 / 104.837",
+    "Chi phí hoạt động (tỷ) 25.255 / 32.362 / 34.951",
+    "CIR (%) 34,8 / 32,7 / 33,3",
+    "Thấp nhất lịch sử, vẫn cao nhất nhóm: P/B từ 2019 có trung vị 2,81, mức thấp 10% 2,12; nay 1,60 — chưa từng thấp vậy. Nhưng vẫn cao hơn mọi ngân hàng lớn khác (1,0–1,4). Thị trường trả thêm cho chất lượng tài sản và chi phí vốn thấp nhất ngành. [NSI tính từ BCTC + vốn hóa]",
+    "Dùng lợi nhuận tăng thêm để dọn rủi ro: Trích lập 6.184 tỷ = ~35,5% lợi nhuận trước dự phòng (cùng kỳ 6,5%). Dự phòng cho trái phiếu doanh nghiệp đã ~98% dư nợ nhóm này. Điều kiện cho mũi tên \"dọn xong → dự phòng 2027 giảm\": không phát sinh rủi ro mới ngoài trái phiếu. [Mekong ASEAN · 24hmoney]",
+    "NIM hồi đầu tiên sau 3 quý — trong khi ngành giảm: NIM quý 3 2,72%, quý đầu tiên tăng lại. Tín dụng 9 tháng chỉ +8,5% (ngành +11,6%) — VCB chọn thận trọng. Thu nhập ngoài lãi quý 3 ~5.045 tỷ (+48,6%), lãi ngoại hối gấp đôi. Phản biện cùng trục: tín dụng chậm giới hạn thu nhập lãi 2027. [24hmoney · Mekong ASEAN]",
+    "Bẫy đỉnh: Quý 2/2026 có thu nhập khác đột biến (thu nhập HĐ 26.372 tỷ); mô hình 2027 hạ thu nhập khác về 15.000 tỷ từ ~17.000 tỷ năm 2026E."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~11.846 tỷ (cùng kỳ 8.663). Lệch quá 15% thì làm lại mô hình. Tác động ±2,7 nghìn đ/cp mỗi 0,1 điểm % NIM. Theo dõi: LN Q4, NIM, nợ xấu.",
+    "[hai_chieu] Liên tục — Có thể hoàn nhập dự phòng trái phiếu: Khi khoản đầu tư được thu hồi, phần dự phòng đã trích có thể hoàn nhập — lợi nhuận \"đã giấu\" ~5.000 tỷ quay lại. Tác động — . Theo dõi: thu nhập khác.",
+    "[rui_ro] Liên tục — Tín dụng tăng chậm: Tín dụng 9 tháng +8,5%. Nếu 2027 vẫn thận trọng, thu nhập lãi tăng chậm hơn kịch bản cơ sở. Tác động — . Theo dõi: tín dụng quý.",
+    "[catalyst] 2027 — Tăng vốn và thoái vốn cho nhà đầu tư chiến lược: VCB là ngân hàng có chi phí vốn thấp nhất; tăng vốn giúp tăng tín dụng nhưng pha loãng ngắn hạn. Tác động — . Theo dõi: kế hoạch ĐHĐCĐ.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · P/B neo vào ROE và chi phí vốn",
+    "xấu 51,3 (+5%, hệ số 1,40) / cơ sở 62,4 (+28%, hệ số 1,65) / tốt 73,2 (+50%, hệ số 1,90)",
+    "P/B hiện 1,60, p10 2,12, trung vị 2,81.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±3,8 nghìn/cp.",
+    "Độ nhạy: Chi phí vốn ±1 điểm % ↔ ±8,9 nghìn/cp.",
+    "Độ nhạy: NIM ±0,1 điểm % ↔ ±2,7 nghìn/cp.",
+    "Độ nhạy: Dự phòng 2026E ±20% ↔ ±2,4 nghìn/cp.",
+    "CTCK (2): 64,0–75,7 nghìn — DSC 04/12, BETA 03/11 — tham khảo."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 51,3 nghìn (+5%).",
+    "Kỳ vọng ngầm: Ở 48,6 nghìn, P/B 1,60 lần. Giá trị cơ sở cao hơn giá 28%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rút khỏi nhóm ngân hàng; VCB từ đỉnh 76,0 nghìn.",
+    "Tin xấu kế tiếp: Dự phòng quý 4 có tiếp tục cao.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~11.846 tỷ (cùng kỳ 8.663). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Có thể hoàn nhập dự phòng trái phiếu — Khi khoản đầu tư được thu hồi, phần dự phòng đã trích có thể hoàn nhập — lợi nhuận \"đã giấu\" ~5.000 tỷ quay lại.",
+    "Rủi ro: Tín dụng tăng chậm — Tín dụng 9 tháng +8,5%. Nếu 2027 vẫn thận trọng, thu nhập lãi tăng chậm hơn kịch bản cơ sở.",
+    "Xác nhận bear (làm lại / loại): Dự phòng quý trên 5.000 tỷ hai quý liên tiếp sau Q3. | NIM quý dưới 2,5%. | Tín dụng 2027 dưới 8%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (Ngân hàng: CFO không dùng làm phép thử.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +27%; 2027E cơ sở +13%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 41/100 (catalyst 8, bang_chung 12, dinh_gia 10, chat_luong 10, thoi_diem 1).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 41 < 50.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Dự phòng quý trên 5.000 tỷ hai quý liên tiếp sau Q3."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

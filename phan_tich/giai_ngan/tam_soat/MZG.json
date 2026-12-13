@@ -1,0 +1,98 @@
+{
+ "ma": "MZG",
+ "ten": "Công ty Cổ phần Miza",
+ "nganh": "Giấy, bao bì",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 33,
+ "thanh_phan": {
+  "catalyst": 1,
+  "bang_chung": 12,
+  "dinh_gia": 10,
+  "chat_luong": 9,
+  "thoi_diem": 1
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 9500.0,
+ "co_so": 12000,
+ "tiem_nang": 0.26315789473684204,
+ "xau": -0.4631578947368421,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 158 tỷ (cùng kỳ 84), Q3 75 (cùng kỳ 37), Q4/2025 34.",
+    "EPS công bố / (LN/cp): 4 quý 1,34, năm 1,49, 1,47.",
+    "CFO 4 quý / LN 4 quý = 2,09.",
+    "ROE 4 quý 12,9%.",
+    "Cờ: kịch bản xấu −46%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 4.827 / 5.144 / 5.556 (2025A/2026E/2027E)",
+    "Biên gộp (%) 8,3 / 10,3 / 10,3 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 118 / 221 / 253 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 4.827 / 5.144 / 5.556",
+    "Lãi gộp (tỷ) 400 / 531 / 573",
+    "Biên gộp (%) 8,3 / 10,3 / 10,3",
+    "Bán hàng + quản lý (tỷ) 87 / 103 / 111",
+    "Tài chính, liên kết, khác (tỷ) -187 / -195 / -195",
+    "LNTT (tỷ) 126 / 233 / 268",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 11/2024 có trung vị 11,2, mức thấp 10% 8,7; nay 7,8. LN cổ đông 4 quý 192 tỷ, ROE 12,9%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 1.393 tỷ (+14%), LN cổ đông 75 tỷ (+103%). 9 tháng LN cổ đông 158 tỷ (+88%). [BCTC hợp nhất]",
+    "P/E 7,5: +26,3% so với giá: EPS 2027E 1.601 đ × P/E 7,5 = 12,0 nghìn. Xấu 5,1 (P/E 6); tốt 20,3 (P/E 9). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~63 tỷ (cùng kỳ 34). Lệch quá 15% thì làm lại mô hình. Tác động ±1,3 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 5,1 (−46%, hệ số 6,00) / cơ sở 12,0 (+26%, hệ số 7,50) / tốt 20,3 (+114%, hệ số 9,00)",
+    "P/E hiện 7,80, p10 8,70, trung vị 11,20.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±2,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 5,1 nghìn (−46%).",
+    "Kỳ vọng ngầm: Ở 9,5 nghìn, P/E 7,8 lần. Giá trị cơ sở cao hơn giá 26%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~63 tỷ (cùng kỳ 34). Lệch quá 15% thì làm lại mô hình.",
+    "Xác nhận bear (làm lại / loại): LN quý dưới 30 tỷ.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 2,09.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +87%; 2027E cơ sở +15%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 33/100 (catalyst 1, bang_chung 12, dinh_gia 10, chat_luong 9, thoi_diem 1).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: kịch bản xấu −46%; máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN quý dưới 30 tỷ."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

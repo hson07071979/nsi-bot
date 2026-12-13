@@ -1,0 +1,100 @@
+{
+ "ma": "DGC",
+ "ten": "Công ty Cổ phần Tập đoàn Hóa chất Đức Giang",
+ "nganh": "Hóa chất (phốt pho)",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 32,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 2,
+  "chat_luong": 7,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 34400.0,
+ "co_so": 35200,
+ "tiem_nang": 0.023255813953488413,
+ "xau": -0.37209302325581395,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.267 tỷ (cùng kỳ 2.403), Q3 478 (cùng kỳ 752), Q4/2025 587.",
+    "CFO 4 quý / LN 4 quý = 0,73.",
+    "ROE 4 quý 12,6%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 11.262 / 9.371 / 9.839 (2025A/2026E/2027E)",
+    "Biên gộp (%) 31,3 / 20,7 / 19,7 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 2.990 / 1.692 / 1.670 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 11.262 / 9.371 / 9.839",
+    "Lãi gộp (tỷ) 3.523 / 1.940 / 1.939",
+    "Biên gộp (%) 31,3 / 20,7 / 19,7",
+    "Bán hàng + quản lý (tỷ) 564 / 529 / 556",
+    "Tài chính, liên kết, khác (tỷ) 608 / 697 / 697",
+    "LNTT (tỷ) 3.567 / 2.108 / 2.080",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 8,9, mức thấp 10% 4,1; nay 7,0. LN cổ đông 4 quý 1.854 tỷ, ROE 12,6%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Mất lợi thế tự chủ quặng: Q3 doanh thu 2.469 tỷ (−12%), LNST ~507 tỷ (−37%); 9 tháng doanh thu 7.009 tỷ (−18%), LNST ~1.369 tỷ. Khai trường quặng apatit tạm dừng do điều tra; cựu chủ tịch và nhiều lãnh đạo bị khởi tố, đã thay tổng giám đốc. Kế hoạch LNST 2026 1.600 tỷ (gần −50%). Tiền gửi có kỳ hạn ~10.900 tỷ; tổ hợp Nghi Sơn (12.000 tỷ) dự kiến vận hành Q4/2026. [Báo Pháp Luật · Nhà Đầu tư · Tinnhanhchungkhoan]",
+    "P/E 8: +2,3% so với giá: EPS 2027E 4.397 đ × P/E 8 = 35,2 nghìn. Xấu 21,6 (P/E 6,5); tốt 51,7 (P/E 9,5). [mô hình]",
+    "Bẫy đỉnh: Biên gộp 2024–2025 (~30%+) dựa vào quặng tự khai thác — đó mới là đỉnh, không lặp lại khi khai trường còn dừng. Mô hình dùng biên 2026 hạ 1 điểm, P/E 8 dưới trung vị 8,9; tiền gửi ~10.900 tỷ là đệm."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~425 tỷ (cùng kỳ 587). Lệch quá 15% thì làm lại mô hình. Tác động ±1,6 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Q4/2026 — Tổ hợp Nghi Sơn vận hành: Công suất mới (xút, PVC...) mở mảng tăng trưởng. Tác động — . Theo dõi: tiến độ chạy thử.",
+    "[rui_ro] Liên tục — Nguồn quặng và pháp lý: Phải mua quặng thay thế, chi phí lưu huỳnh, than cốc, điện tăng. Tác động — . Theo dõi: biên gộp.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 21,6 (−37%, hệ số 6,50) / cơ sở 35,2 (+2%, hệ số 8,00) / tốt 51,7 (+50%, hệ số 9,50)",
+    "P/E hiện 7,00, p10 4,10, trung vị 8,90.",
+    "Độ nhạy: P/E ±1 lần ↔ ±4,4 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±1,7 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,6 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,5 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 21,6 nghìn (−37%).",
+    "Kỳ vọng ngầm: Ở 34,4 nghìn, P/E 7,0 lần. Giá trị cơ sở cao hơn giá 2%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Quỹ và nhà đầu tư rời mã sau khi lãnh đạo bị khởi tố, khai trường dừng — bán vì rủi ro pháp lý hơn là vì định giá.",
+    "Tin xấu kế tiếp: Kết luận điều tra và thời điểm khai trường hoạt động lại; KQKD Q4/2026.",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~425 tỷ (cùng kỳ 587). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Nguồn quặng và pháp lý — Phải mua quặng thay thế, chi phí lưu huỳnh, than cốc, điện tăng.",
+    "Xác nhận bear (làm lại / loại): Biên gộp quý dưới 17%. | Chiều tăng: khai trường hoạt động lại và biên gộp quý vượt 25%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (CFO 4 quý / LN 4 quý = 0,73.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E −43%; 2027E cơ sở −1%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 32/100 (catalyst 8, bang_chung 12, dinh_gia 2, chat_luong 7, thoi_diem 3).",
+    "Không giải ngân: tiềm năng cơ sở +2% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Biên gộp quý dưới 17%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

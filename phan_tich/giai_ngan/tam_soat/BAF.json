@@ -1,0 +1,101 @@
+{
+ "ma": "BAF",
+ "ten": "Công ty Cổ phần Nông nghiệp BAF Việt Nam",
+ "nganh": "Chăn nuôi",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 21,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 6,
+  "dinh_gia": 0,
+  "chat_luong": 2,
+  "thoi_diem": 5
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 30650.0,
+ "co_so": 17400,
+ "tiem_nang": -0.43230016313213704,
+ "xau": -0.6247960848287113,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 329 tỷ (cùng kỳ 363), Q3 20 (cùng kỳ 21), Q4/2025 -237.",
+    "EPS công bố / (LN/cp): 4 quý 1,55, năm 2,02, 1,62.",
+    "CFO 4 quý / LN 4 quý = -5,39.",
+    "ROE 4 quý 2,1%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -5,39 lần LN; kịch bản xấu −62%; ĐỎ: vướng cổng cứng máy sàng: bao phủ lãi vay 1.2 < 1,5."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 5.038 / 8.124 / 9.343 (2025A/2026E/2027E)",
+    "Biên gộp (%) 13,5 / 19,2 / 19,2 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 126 / 459 / 597 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 5.038 / 8.124 / 9.343",
+    "Lãi gộp (tỷ) 681 / 1.561 / 1.795",
+    "Biên gộp (%) 13,5 / 19,2 / 19,2",
+    "Bán hàng + quản lý (tỷ) 326 / 563 / 648",
+    "Tài chính, liên kết, khác (tỷ) -256 / -499 / -499",
+    "LNTT (tỷ) 99 / 499 / 648",
+    "P/B trên mức thấp 10% lịch sử: P/B từ 01/2022 có trung vị 2,47, mức thấp 10% 1,65; nay 2,86. LN cổ đông 4 quý 92 tỷ, ROE 2,1%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quy mô tăng, giá heo giảm: Q3 doanh thu 2.067 tỷ (+82%), LNST 21 tỷ (−6%); 9 tháng ~331 tỷ (−9%). Giá thịt heo Q3 bình quân 56.100 đ/kg (−11% so quý trước); tháng 10 heo hơi 46–49 nghìn đ/kg, sát hòa vốn ngành. Kế hoạch 2026 tham vọng (lãi ×8); dự án trại heo tầng 12.000 tỷ vận hành từ Q3/2027. [CafeF · Người Quan Sát · Báo Pháp Luật]",
+    "P/B 1,40: −43,2% so với giá: Sổ sách/cp cuối 2027E 12.463 đ × P/B 1,40. Lợi nhuận chưa đủ ổn định để định giá bằng P/E. Xấu 11,5 (P/B 1,00); tốt 24,1 (P/B 1,80). [mô hình]",
+    "Bẫy đỉnh: Không thấy dấu hiệu đỉnh chu kỳ rõ; vẫn dùng LN 2027 thay cho 4 quý gần nhất."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~130 tỷ (cùng kỳ -237). Lệch quá 15% thì làm lại mô hình. Tác động ±2,4 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Giá heo hơi: Biên gộp đi theo giá heo; dưới 50 nghìn đ/kg là vùng hòa vốn. Tác động — . Theo dõi: giá heo hơi.",
+    "[catalyst] Q3/2027 — Trại heo tầng: 64.000 nái, 1,6 triệu heo thịt/năm — cần vốn lớn, rủi ro pha loãng. Tác động — . Theo dõi: tiến độ dự án.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+    "xấu 11,5 (−62%, hệ số 1,00) / cơ sở 17,4 (−43%, hệ số 1,40) / tốt 24,1 (−21%, hệ số 1,80)",
+    "P/B hiện 2,86, p10 1,65, trung vị 2,47.",
+    "Độ nhạy: P/B ±0,1 lần ↔ ±1,2 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±2,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±2,4 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 11,5 nghìn (−62%).",
+    "Kỳ vọng ngầm: Ở 30,6 nghìn, P/B 2,86 lần. Giá trị cơ sở thấp hơn giá 43%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~130 tỷ (cùng kỳ -237). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá heo hơi — Biên gộp đi theo giá heo; dưới 50 nghìn đ/kg là vùng hòa vốn.",
+    "Xác nhận bear (làm lại / loại): LNST quý âm. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~244 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -5,39.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +264%; 2027E cơ sở +30%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 21/100 (catalyst 8, bang_chung 6, dinh_gia 0, chat_luong 2, thoi_diem 5).",
+    "Không giải ngân: tiềm năng cơ sở −43% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LNST quý âm."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

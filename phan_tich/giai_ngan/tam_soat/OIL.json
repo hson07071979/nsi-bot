@@ -1,0 +1,100 @@
+{
+ "ma": "OIL",
+ "ten": "Tổng Công ty Dầu Việt Nam (PV OIL)",
+ "nganh": "Phân phối xăng dầu",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 23,
+ "thanh_phan": {
+  "catalyst": 1,
+  "bang_chung": 9,
+  "dinh_gia": 6,
+  "chat_luong": 2,
+  "thoi_diem": 5
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 11200.0,
+ "co_so": 13000,
+ "tiem_nang": 0.1607142857142858,
+ "xau": -0.3392857142857143,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.100 tỷ (cùng kỳ 332), Q3 716 (cùng kỳ 125), Q4/2025 103.",
+    "EPS công bố / (LN/cp): 4 quý 1,00, năm 0,80, 0,82.",
+    "CFO 4 quý / LN 4 quý = -0,64.",
+    "ROE 4 quý 9,9%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -0,64 lần LN; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 150.557 / 312.755 / 265.842 (2025A/2026E/2027E)",
+    "Biên gộp (%) 2,9 / 2,6 / 2,5 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 435 / 1.511 / 1.120 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 150.557 / 312.755 / 265.842",
+    "Lãi gộp (tỷ) 4.393 / 8.210 / 6.712",
+    "Biên gộp (%) 2,9 / 2,6 / 2,5",
+    "Bán hàng + quản lý (tỷ) 3.972 / 6.271 / 5.330",
+    "Tài chính, liên kết, khác (tỷ) 233 / 211 / 211",
+    "LNTT (tỷ) 654 / 2.149 / 1.593",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 22,5, mức thấp 10% 12,2; nay 9,6. LN cổ đông 4 quý 1.202 tỷ, ROE 9,9%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 90.407 tỷ (+176%), LN cổ đông 716 tỷ (+473%). 9 tháng LN cổ đông 1.100 tỷ (+231%). [BCTC hợp nhất]",
+    "P/E 12: +16,1% so với giá: EPS 2027E 1.082 đ × P/E 12 = 13,0 nghìn. Xấu 7,4 (P/E 10); tốt 20,7 (P/E 14). [mô hình]",
+    "Bẫy đỉnh: Lợi nhuận 2026 có quý hoàn nhập dự phòng; dùng P/E 12 dưới trung vị 22."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~411 tỷ (cùng kỳ 103). Lệch quá 15% thì làm lại mô hình. Tác động ±2,7 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] Liên tục — Giá dầu và dự phòng tồn kho: Q2 lỗ, Q3 lãi 716 tỷ theo biến động giá — không đều. Tác động — . Theo dõi: Brent.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 7,4 (−34%, hệ số 10,00) / cơ sở 13,0 (+16%, hệ số 12,00) / tốt 20,7 (+85%, hệ số 14,00)",
+    "P/E hiện 9,60, p10 12,20, trung vị 22,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±1,1 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±21,7 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±2,7 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±2,2 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 7,4 nghìn (−34%).",
+    "Kỳ vọng ngầm: Ở 11,2 nghìn, P/E 9,6 lần. Giá trị cơ sở cao hơn giá 16%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~411 tỷ (cùng kỳ 103). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá dầu và dự phòng tồn kho — Q2 lỗ, Q3 lãi 716 tỷ theo biến động giá — không đều.",
+    "Xác nhận bear (làm lại / loại): Lỗ quý.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -0,64.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +247%; 2027E cơ sở −26%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 23/100 (catalyst 1, bang_chung 9, dinh_gia 6, chat_luong 2, thoi_diem 5).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý chỉ -0,64 lần LN; máy cờ đỉnh chu kỳ lợi nhuận.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Lỗ quý."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

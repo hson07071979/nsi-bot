@@ -1,0 +1,101 @@
+{
+ "ma": "FRT",
+ "ten": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+ "nganh": "Bán lẻ dược và thiết bị",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 28,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 9,
+  "dinh_gia": 5,
+  "chat_luong": 9,
+  "thoi_diem": 0
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 154200.0,
+ "co_so": 173100,
+ "tiem_nang": 0.12256809338521402,
+ "xau": -0.25551232166018156,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 1.068 tỷ (cùng kỳ 506), Q3 440 (cùng kỳ 219), Q4/2025 290.",
+    "EPS công bố / (LN/cp): 4 quý 1,02, năm 1,03, 1,05.",
+    "CFO 4 quý / LN 4 quý = -0,85.",
+    "ROE 4 quý 26,7%.",
+    "Cờ: ĐỎ: tiền từ kinh doanh 4 quý chỉ -0,85 lần LN; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 51.083 / 66.990 / 81.727 (2025A/2026E/2027E)",
+    "Biên gộp (%) 19,6 / 20,0 / 20,0 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 796 / 1.484 / 1.821 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 51.083 / 66.990 / 81.727",
+    "Lãi gộp (tỷ) 10.010 / 13.398 / 16.346",
+    "Biên gộp (%) 19,6 / 20,0 / 20,0",
+    "Bán hàng + quản lý (tỷ) 8.696 / 10.927 / 13.331",
+    "Tài chính, liên kết, khác (tỷ) -94 / -76 / -76",
+    "LNTT (tỷ) 1.220 / 2.396 / 2.939",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 40,5, mức thấp 10% 18,5; nay 20,3. LN cổ đông 4 quý 1.359 tỷ, ROE 26,7%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Long Châu tăng trưởng, FPT Shop có lãi lại: Q3 doanh thu 17.530 tỷ (+34%), LNST 559 tỷ (+110%), LN cổ đông 440 tỷ (+101%) — vượt dự phóng VDSC (393 tỷ). 9 tháng LNTT 1.724 tỷ (+114%). Long Châu 9 tháng 33.408 tỷ (+35%), 69% doanh thu, ~85% lợi nhuận; 2.741 nhà thuốc, 244 trung tâm tiêm chủng, ~1,3 tỷ đ/nhà thuốc/tháng. FPT Shop 622 cửa hàng, có lãi lại. [24hmoney · BBW · VNReview · The Leader]",
+    "P/E 17: +12,3% so với giá: EPS 2027E 10.184 đ × P/E 17 = 173,1 nghìn. Xấu 114,8 (P/E 14); tốt 236,0 (P/E 20). [mô hình]",
+    "Bẫy đỉnh: Biên Long Châu đang ở mức cao mới sau giai đoạn mở rộng; FPT Shop hồi từ đáy. Mô hình giữ biên 2026E và dùng P/E 17 dưới trung vị 34."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~416 tỷ (cùng kỳ 290). Lệch quá 15% thì làm lại mô hình. Tác động ±48,1 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[catalyst] Quý 4/2026 — iPhone mới và mùa tiêm chủng: Q4 thường mạnh với FPT Shop; tiêm chủng là mảng biên cao. Tác động — . Theo dõi: KQKD Q4.",
+    "[rui_ro] Liên tục — Lợi nhuận chia cho cổ đông thiểu số: Long Châu có cổ đông thiểu số; LN cổ đông thấp hơn LNST hợp nhất ~20%. Tác động — . Theo dõi: LN cổ đông/LNST.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 114,8 (−26%, hệ số 14,00) / cơ sở 173,1 (+12%, hệ số 17,00) / tốt 236,0 (+53%, hệ số 20,00)",
+    "P/E hiện 20,30, p10 18,50, trung vị 40,50.",
+    "Độ nhạy: P/E ±1 lần ↔ ±10,2 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±48,1 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±48,1 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±39,3 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 114,8 nghìn (−26%).",
+    "Kỳ vọng ngầm: Ở 154,2 nghìn, P/E 20,3 lần. Giá trị cơ sở cao hơn giá 12%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~416 tỷ (cùng kỳ 290). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lợi nhuận chia cho cổ đông thiểu số — Long Châu có cổ đông thiểu số; LN cổ đông thấp hơn LNST hợp nhất ~20%.",
+    "Xác nhận bear (làm lại / loại): Doanh thu Long Châu quý tăng dưới 20%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: truot (CFO 4 quý / LN 4 quý = -0,85.)",
+    "4ĐK — Tăng trưởng không chậm lại: dat (2026E +86%; 2027E cơ sở +23%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 28/100 (catalyst 5, bang_chung 9, dinh_gia 5, chat_luong 9, thoi_diem 0).",
+    "Không giải ngân: tiềm năng cơ sở +12% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Doanh thu Long Châu quý tăng dưới 20%."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

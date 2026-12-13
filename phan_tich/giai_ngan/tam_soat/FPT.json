@@ -1,0 +1,105 @@
+{
+ "ma": "FPT",
+ "ten": "Công ty Cổ phần FPT",
+ "nganh": "Công nghệ thông tin",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 46,
+ "thanh_phan": {
+  "catalyst": 8,
+  "bang_chung": 12,
+  "dinh_gia": 15,
+  "chat_luong": 11,
+  "thoi_diem": 0
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 48300.0,
+ "co_so": 69100,
+ "tiem_nang": 0.43064182194616984,
+ "xau": -0.11387163561076608,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 7.778 tỷ (cùng kỳ 6.866), Q3 2.723 (cùng kỳ 2.435), Q4/2025 2.510.",
+    "EPS công bố / (LN/cp): 4 quý 0,99, năm 1,03, 1,05.",
+    "CFO 4 quý / LN 4 quý = 0,49.",
+    "ROE 4 quý 23,7%.",
+    "Cờ: tiền từ kinh doanh 4 quý 0,49 lần LN."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 70.113 / 57.023 / 63.900 (2025A/2026E/2027E)",
+    "Biên gộp (%) 36,9 / 31,5 / 31,8 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 9.376 / 10.780 / 11.850 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 70.113 / 57.023 / 63.900",
+    "Lãi gộp (tỷ) 25.888 / 17.974 / 20.320",
+    "Biên gộp (%) 36,9 / 31,5 / 31,8",
+    "Bán hàng + quản lý (tỷ) 14.900 / 9.689 / 10.860",
+    "Tài chính, liên kết, khác (tỷ) 2.056 / 3.870 / 3.900",
+    "LNTT (tỷ) 13.044 / 12.155 / 13.360",
+    "Rẻ nhất lịch sử vì nỗi sợ AI, không vì lợi nhuận giảm: Trung vị P/E của FPT từ 2019 là 19,2 lần, mức thấp 10% là 12,4; nay 8,9. Lợi nhuận vẫn tăng 13%. Cơ chế: nhà đầu tư toàn cầu định giá lại các công ty gia công phần mềm vì AI làm giảm nhu cầu kỹ sư; FPT bị kéo theo. P/E thấp là bối cảnh. Câu hỏi đúng: tăng trưởng 2027 còn hai chữ số không. [NSI tính từ BCTC + vốn hóa · Beacon Media]",
+    "Đầu tàu chậm lại: quý 4 là bài kiểm tra: Chuyển đổi số nước ngoài 9 tháng 14.411 tỷ (+16,3%), nửa đầu +23,8% — quy ra quý 3 chỉ +3,7%. Tỷ lệ ký mới/doanh thu riêng quý 3 ~1,02 lần, từ 1,39 lần nửa đầu năm. Mảng AI và dữ liệu vẫn +55–57%. Điều kiện để mũi tên \"đơn hàng → doanh thu 2027\" đúng: đơn ký mới phục hồi trong quý 4. [Elibook 22/10 · Báo Pháp Luật]",
+    "Đổi cấu trúc: FPT Telecom chuyển sang ghi theo tỷ lệ sở hữu: Từ 2026 FPT không hợp nhất toàn bộ FPT Telecom mà chỉ ghi phần lãi theo tỷ lệ sở hữu, nên doanh thu và vốn chủ giảm một bậc từ quý 1/2026; lợi nhuận cổ đông không đổi. Khối công nghệ chiếm 89% doanh thu nhưng chỉ ~58% LNTT 9 tháng. So sánh doanh thu 2025 trong bảng là số cũ. [CafeF 21/10 · Elibook]",
+    "Bẫy đỉnh: Không phải đỉnh chu kỳ: biên gộp ổn định 31–32%. Bẫy ở đây là mặt bằng định giá cũ (P/E 19) — không dùng."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026 và đơn ký mới: Mô hình cần LN cổ đông Q4 ~3.002 tỷ (Mirae dự báo >3.001). Con số quan trọng hơn là đơn ký mới nước ngoài: dưới 1,1 lần doanh thu là tín hiệu tăng trưởng 2027 chậm. Tác động ±5,3 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: đơn ký mới, DT nước ngoài.",
+    "[rui_ro] Liên tục — AI thay thế dịch vụ gia công phần mềm: Rủi ro định giá lớn nhất: khách hàng Nhật, Mỹ dùng AI thay cho thuê ngoài. Phản biện cùng trục: FPT đang bán chính dịch vụ AI (doanh thu AI/dữ liệu +55%), hai \"nhà máy AI\" tại Việt Nam và Nhật khai thác >90%. Tác động ±6,3 nghìn đ/cp mỗi 1 lần P/E. Theo dõi: DT AI, đơn ký mới.",
+    "[rui_ro] Liên tục — Yên Nhật yếu: Nhật Bản là thị trường nước ngoài lớn nhất. Yên giảm làm doanh thu quy đổi giảm dù hợp đồng không đổi. Tác động ±3,3 nghìn đ/cp mỗi 1 điểm % biên gộp. Theo dõi: JPY/VND.",
+    "[catalyst] 2027 — Chuyển đổi số khu vực công trong nước: Dự án chuyển đổi số cho khối Chính phủ và doanh nghiệp lớn đỡ doanh thu 9 tháng. Đầu tư công cho số hóa năm 2027 là phần tăng thêm. Tác động — nằm trong kịch bản tốt. Theo dõi: DT trong nước.",
+    "[hai_chieu] Liên tục — Giáo dục chững lại: Doanh thu giáo dục quý 3 giảm 5% vì cạnh tranh với đại học công lập. Mảng này đóng góp lợi nhuận ổn định nên chậm lại kéo biên chung. Tác động — nhỏ. Theo dõi: tuyển sinh 2027.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 42,8 (−11%, hệ số 8,00) / cơ sở 69,1 (+43%, hệ số 11,00) / tốt 97,5 (+102%, hệ số 14,00)",
+    "P/E hiện 8,90, p10 12,40, trung vị 19,20.",
+    "Độ nhạy: P/E ±1 lần ↔ ±6,3 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±3,3 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±5,3 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±2,8 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 42,8 nghìn (−11%).",
+    "Kỳ vọng ngầm: Ở 48,3 nghìn, P/E 7,7 lần LN 2027E: giá đang hàm ý tăng trưởng gần bằng 0 kéo dài.",
+    "Ai đang bán: Khối ngoại và quỹ công nghệ toàn cầu giảm tỷ trọng ngành gia công phần mềm vì AI.",
+    "Tin xấu kế tiếp: Đơn ký mới Q4/2026 (cuối 1/2027) — nếu vẫn ~1 lần doanh thu, CTCK sẽ hạ dự báo 2027.",
+    "Phép thử: Nếu đơn ký mới yếu mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 và đơn ký mới — Mô hình cần LN cổ đông Q4 ~3.002 tỷ (Mirae dự báo >3.001). Con số quan trọng hơn là đơn ký mới nước ngoài: dưới 1,1 lần doanh thu là tín hiệu tăng trưởng 2027 chậm.",
+    "Rủi ro: AI thay thế dịch vụ gia công phần mềm — Rủi ro định giá lớn nhất: khách hàng Nhật, Mỹ dùng AI thay cho thuê ngoài. Phản biện cùng trục: FPT đang bán chính dịch vụ AI (doanh thu AI/dữ liệu +55%), hai \"nhà máy AI\" tại Việt Nam và Nhật khai thác >90%.",
+    "Rủi ro: Yên Nhật yếu — Nhật Bản là thị trường nước ngoài lớn nhất. Yên giảm làm doanh thu quy đổi giảm dù hợp đồng không đổi.",
+    "Rủi ro: Giáo dục chững lại — Doanh thu giáo dục quý 3 giảm 5% vì cạnh tranh với đại học công lập. Mảng này đóng góp lợi nhuận ổn định nên chậm lại kéo biên chung.",
+    "Xác nhận bear (làm lại / loại): Đơn ký mới nước ngoài dưới 1,1 lần doanh thu hai quý liên tiếp. | LN cổ đông quý tăng dưới 5% so với cùng kỳ. | Doanh thu AI/dữ liệu tăng dưới 30%.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: mot_phan (LN +13%; CFO 4 quý ~5.060 tỷ / LN ~10.300 = 0,49 — vốn lưu động tăng.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (Quý 3 chậm lại (DT nước ngoài +3,7%).)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: dat (Định giá lại toàn ngành gia công vì AI.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Chưa có nền rõ.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 46/100 (catalyst 8, bang_chung 12, dinh_gia 15, chat_luong 11, thoi_diem 0).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: tiền từ kinh doanh 4 quý 0,49 lần LN.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Đơn ký mới nước ngoài dưới 1,1 lần doanh thu hai quý liên tiếp."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

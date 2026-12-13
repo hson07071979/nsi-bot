@@ -1,0 +1,99 @@
+{
+ "ma": "DPR",
+ "ten": "Công ty Cổ phần Cao su Đồng Phú",
+ "nganh": "Cao su, khu công nghiệp",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "INSUFFICIENT_EVIDENCE",
+ "xep_loai": "THEO DÕI",
+ "diem_may": 35,
+ "thanh_phan": {
+  "catalyst": 4,
+  "bang_chung": 12,
+  "dinh_gia": 7,
+  "chat_luong": 9,
+  "thoi_diem": 3
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 17200.0,
+ "co_so": 20400,
+ "tiem_nang": 0.18604651162790709,
+ "xau": -0.2732558139534884,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 386 tỷ (cùng kỳ 255), Q3 199 (cùng kỳ 137), Q4/2025 34.",
+    "CFO 4 quý / LN 4 quý = 1,05.",
+    "ROE 4 quý 11,9%.",
+    "Cờ: không có."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 1.189 / 1.705 / 1.756 (2025A/2026E/2027E)",
+    "Biên gộp (%) 38,9 / 40,9 / 38,4 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 289 / 529 / 418 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 1.189 / 1.705 / 1.756",
+    "Lãi gộp (tỷ) 462 / 697 / 674",
+    "Biên gộp (%) 38,9 / 40,9 / 38,4",
+    "Bán hàng + quản lý (tỷ) 190 / 265 / 272",
+    "Tài chính, liên kết, khác (tỷ) 153 / 316 / 190",
+    "LNTT (tỷ) 425 / 749 / 591",
+    "P/E dưới mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 12,0, mức thấp 10% 7,9; nay 7,1. LN cổ đông 4 quý 419 tỷ, ROE 11,9%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Quý 3 theo BCTC: Q3/2026 doanh thu 559 tỷ (+16%), LN cổ đông 199 tỷ (+45%). 9 tháng LN cổ đông 386 tỷ (+51%). [BCTC hợp nhất]",
+    "P/E 8,5: +18,6% so với giá: EPS 2027E 2.405 đ × P/E 8,5 = 20,4 nghìn. Xấu 12,5 (P/E 7); tốt 29,6 (P/E 10). [mô hình]",
+    "Bẫy đỉnh: Đỉnh giá cao su — hạ biên 2,5 điểm, lấy 60% thu nhập khác."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~143 tỷ (cùng kỳ 34). Lệch quá 15% thì làm lại mô hình. Tác động ±1,2 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[hai_chieu] Liên tục — Giá cao su và đền bù đất: Giá xuất khẩu tháng 9/2026 cao nhất 13 năm; đền bù đất chuyển KCN theo đợt. Tác động — . Theo dõi: giá SVR, tiến độ đền bù.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 12,5 (−27%, hệ số 7,00) / cơ sở 20,4 (+19%, hệ số 8,50) / tốt 29,6 (+72%, hệ số 10,00)",
+    "P/E hiện 7,10, p10 7,90, trung vị 12,00.",
+    "Độ nhạy: P/E ±1 lần ↔ ±2,4 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±0,6 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±1,2 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±0,5 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 12,5 nghìn (−27%).",
+    "Kỳ vọng ngầm: Ở 17,2 nghìn, P/E 7,1 lần. Giá trị cơ sở cao hơn giá 19%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~143 tỷ (cùng kỳ 34). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Giá cao su và đền bù đất — Giá xuất khẩu tháng 9/2026 cao nhất 13 năm; đền bù đất chuyển KCN theo đợt.",
+    "Xác nhận bear (làm lại / loại): Giá cao su xuất khẩu dưới 1.900 USD/tấn.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 1,05.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +83%; 2027E cơ sở −21%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "THEO DÕI → INSUFFICIENT_EVIDENCE (tham khảo). Điểm máy 35/100 (catalyst 4, bang_chung 12, dinh_gia 7, chat_luong 9, thoi_diem 3).",
+    "Tiềm năng đủ nhưng chưa đủ sạch để Tầm soát tay: điểm máy 35 < 50.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: Giá cao su xuất khẩu dưới 1.900 USD/tấn."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}

@@ -1,0 +1,103 @@
+{
+ "ma": "VIC",
+ "ten": "Tập đoàn Vingroup",
+ "nganh": "Tập đoàn đa ngành",
+ "ngay": "2026-12-13",
+ "loai": "may_tham_khao",
+ "ket_luan": "REJECTED",
+ "xep_loai": "LOẠI",
+ "diem_may": 32,
+ "thanh_phan": {
+  "catalyst": 5,
+  "bang_chung": 12,
+  "dinh_gia": 0,
+  "chat_luong": 13,
+  "thoi_diem": 2
+ },
+ "diem_tay": null,
+ "review_tiep": "2027-02-15",
+ "gia": 247500.0,
+ "co_so": 98700,
+ "tiem_nang": -0.6012121212121212,
+ "xau": -0.8315151515151515,
+ "muc": {
+  "audit_du_lieu": {
+   "ma_muc": "A",
+   "noi_dung": [
+    "Kỳ số liệu BCTC Q3/2026 (kho facts NSI, nguồn Vietcap — thứ cấp, chưa đọc BCTC gốc → PARTIAL).",
+    "LN cổ đông 9T 38.342 tỷ (cùng kỳ 6.678), Q3 22.354 (cùng kỳ 640), Q4/2025 4.672.",
+    "EPS công bố / (LN/cp): 4 quý 1,03, năm 0,99, 0,98.",
+    "CFO 4 quý / LN 4 quý = 3,42.",
+    "ROE 4 quý 21,6%.",
+    "Cờ: 2026E cần Q4 ~22.397 tỷ = 1,8 lần bình quân 3 quý; kịch bản xấu −83%; máy cờ đỉnh chu kỳ lợi nhuận."
+   ]
+  },
+  "kinh_doanh_tai_chinh": {
+   "ma_muc": "B",
+   "noi_dung": [
+    "Doanh thu (tỷ) 331.601 / 593.793 / 564.103 (2025A/2026E/2027E)",
+    "Biên gộp (%) 15,9 / 28,2 / 26,2 (2025A/2026E/2027E)",
+    "LN cổ đông (tỷ) 11.350 / 60.739 / 51.076 (2025A/2026E/2027E)",
+    "Doanh thu (tỷ) 331.601 / 593.793 / 564.103",
+    "Lãi gộp (tỷ) 52.726 / 167.189 / 147.547",
+    "Biên gộp (%) 15,9 / 28,2 / 26,2",
+    "Bán hàng + quản lý (tỷ) 48.074 / 68.545 / 65.118",
+    "Tài chính, liên kết, khác (tỷ) 21.785 / 3.273 / 3.273",
+    "LNTT (tỷ) 26.437 / 101.917 / 85.702",
+    "P/E trên mức thấp 10% lịch sử: P/E từ 10/2022 có trung vị 42,1, mức thấp 10% 17,6; nay 44,7. LN cổ đông 4 quý 43.014 tỷ, ROE 21,6%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%. [NSI tính từ BCTC + vốn hóa]",
+    "Lợi nhuận đến từ bất động sản, VinFast vẫn là biến số: Doanh thu 9 tháng 372.500 tỷ (×2,2), LNST 43.700 tỷ (gần ×6), đạt 125% kế hoạch năm. Phần lớn từ Vinhomes bàn giao đại dự án. VinFast bàn giao 211.242 ô tô (+91%) và >710.000 xe máy điện; doanh thu VinFast Q3 32.103 tỷ (+80%) nhưng vẫn lỗ. Nợ vay gần 390.000 tỷ, tiền và đầu tư ngắn hạn ~106.800 tỷ. [VCCI · Viettimes · VTC · Báo Pháp Luật]",
+    "P/E 15: −60,1% so với giá: EPS 2027E 6.580 đ × P/E 15 = 98,7 nghìn. Xấu 41,7 (P/E 10); tốt 189,4 (P/E 22). [mô hình]",
+    "Bẫy đỉnh: Lợi nhuận 2026 ở đỉnh chu kỳ bàn giao. Định giá theo P/E trên lợi nhuận 2027 cơ sở; phần giá trị VinFast và hạ tầng chưa có lợi nhuận nên không nằm trong mô hình."
+   ]
+  },
+  "catalyst_stress": {
+   "ma_muc": "C",
+   "noi_dung": [
+    "[hai_chieu] Cuối 1/2027 — KQKD Q4/2026: Mô hình cần LN cổ đông Q4 ~22.397 tỷ (cùng kỳ 4.672). Lệch quá 15% thì làm lại mô hình. Tác động ±8,5 nghìn đ/cp mỗi 5% doanh thu 2027. Theo dõi: LN Q4, biên gộp.",
+    "[rui_ro] Liên tục — Lợi nhuận bất động sản theo đợt bàn giao: Lợi nhuận 2026 dồn vào đợt bàn giao lớn của Vinhomes; năm 2027 phụ thuộc tiến độ dự án mới. Tác động — . Theo dõi: doanh số chưa bàn giao VHM.",
+    "[hai_chieu] Liên tục — VinFast: lỗ thu hẹp hay mở rộng: Doanh thu tăng nhanh nhưng biên âm. Mỗi quý VinFast có lãi gộp dương là bước lớn cho định giá. Tác động — . Theo dõi: BCTC VinFast (Nasdaq: VFS).",
+    "[catalyst] 2027 — Hạ tầng: VinSpeed, đường sắt tốc độ cao: Hợp đồng 10 đoàn tàu với Siemens cho tuyến Hà Nội – Quảng Ninh và Bến Thành – Cần Giờ. Cần vốn rất lớn. Tác động — . Theo dõi: tiến độ, nguồn vốn.",
+    "Nếu trễ 6–12 tháng: giá trị dựa trên LN 2027E nên catalyst trễ làm dời thời điểm, không đổi giá trị cơ sở, trừ catalyst đã tính vào LN 2027E."
+   ]
+  },
+  "dinh_gia": {
+   "ma_muc": "D",
+   "noi_dung": [
+    "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
+    "xấu 41,7 (−83%, hệ số 10,00) / cơ sở 98,7 (−60%, hệ số 15,00) / tốt 189,4 (−23%, hệ số 22,00)",
+    "P/E hiện 44,70, p10 17,60, trung vị 42,10.",
+    "Độ nhạy: P/E ±1 lần ↔ ±6,6 nghìn/cp.",
+    "Độ nhạy: Biên gộp 2027 ±1 điểm % ↔ ±6,5 nghìn/cp.",
+    "Độ nhạy: Doanh thu 2027 ±5% ↔ ±8,5 nghìn/cp.",
+    "Độ nhạy: Chi phí bán hàng + QL ±5% ↔ ±3,8 nghìn/cp."
+   ]
+  },
+  "bear_case": {
+   "ma_muc": "E",
+   "noi_dung": [
+    "Kịch bản xấu: 41,7 nghìn (−83%).",
+    "Kỳ vọng ngầm: Ở 247,5 nghìn, P/E 44,7 lần. Giá trị cơ sở thấp hơn giá 60%: thị trường đang trả cho kỳ vọng cao hơn mô hình.",
+    "Ai đang bán: Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
+    "Tin xấu kế tiếp: KQKD Q4/2026 (cuối 1/2027).",
+    "Phép thử: Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
+    "Rủi ro: KQKD Q4/2026 — Mô hình cần LN cổ đông Q4 ~22.397 tỷ (cùng kỳ 4.672). Lệch quá 15% thì làm lại mô hình.",
+    "Rủi ro: Lợi nhuận bất động sản theo đợt bàn giao — Lợi nhuận 2026 dồn vào đợt bàn giao lớn của Vinhomes; năm 2027 phụ thuộc tiến độ dự án mới.",
+    "Rủi ro: VinFast: lỗ thu hẹp hay mở rộng — Doanh thu tăng nhanh nhưng biên âm. Mỗi quý VinFast có lãi gộp dương là bước lớn cho định giá.",
+    "Xác nhận bear (làm lại / loại): LN cổ đông 2027 thấp hơn kịch bản xấu. | Nợ vay tăng nhanh hơn tổng tài sản. | Chiều ngược lại: LN cổ đông hai quý liên tiếp vượt nhịp kịch bản tốt (~16.703 tỷ/quý) thì nhãn tiêu cực sai.",
+    "4ĐK — LN lõi tăng thật, CFO xác nhận: dat (CFO 4 quý / LN 4 quý = 3,42.)",
+    "4ĐK — Tăng trưởng không chậm lại: truot (2026E +435%; 2027E cơ sở −16%.)",
+    "4ĐK — Lý do giảm nằm ngoài doanh nghiệp: mot_phan (Lãi suất chung và dòng tiền rời thị trường; xem rủi ro riêng ở bảng catalyst.)",
+    "4ĐK — Giá đã ổn định: mot_phan (Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã.)"
+   ]
+  },
+  "ket_luan": {
+   "ma_muc": "F",
+   "noi_dung": [
+    "LOẠI → REJECTED (tham khảo). Điểm máy 32/100 (catalyst 5, bang_chung 12, dinh_gia 0, chat_luong 13, thoi_diem 2).",
+    "Không giải ngân: tiềm năng cơ sở −60% < +15%.",
+    "Review quý: sau BCTC Q4/2026, chậm nhất 2027-02-15. Làm lại sớm nếu: LN cổ đông 2027 thấp hơn kịch bản xấu."
+   ]
+  }
+ },
+ "ghi": "Hồ sơ máy dựng từ báo cáo Phân tích + kho BCTC + máy sàng V4. Tham khảo — không ghi port-data, không đổi luật vào lệnh."
+}
