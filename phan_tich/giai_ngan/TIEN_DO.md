@@ -1,0 +1,9 @@
+# Tiến độ Tầm soát TAY 150 mã (đọc file này trước mỗi lượt)
+Quy trình mỗi mã (tiết kiệm token): 1) in gọn tom_tat + luan_diem tiêu đề + lnm/dp từ bao_cao & so_lieu;
+2) ≤1 nimble_search lite (không full_content) kiểm số Q3 then chốt; 3) viết giai_ngan/<MÃ>.md (A–F, ≤12 dòng);
+4) thêm TS['<MÃ>'] A–F lời dễ hiểu vào tam_soat/ts_*.py; 5) KET_TAY trong tam_soat_150.py; 6) ~5 mã/đợt → test → commit/push.
+KHÔNG sửa luật V4. Chỉ "sẵn sàng" khi Tầm soát tay CONFIRMED; tối đa 1 ngân hàng nữa ngoài CTG.
+
+Xong (6): CTG, MBB, MWG, SHB, TPB, VNM
+Hàng chờ THEO DÕI (42): CTR, FPT, IDC, VGC, VPB, ACB, DHC, GEE, HAH, VCP, ACV, VCB, VVS, NAB, PVT, VIB, ANV, HPG, TNG, VRE, BMP, CSV, DPG, MSN, PVP, HHV, PAN, REE, POW, DPR, VGS, VHC, CTD, MZG, TCM, VCG, BVH, HDG, KSB, NLG, DXS, OIL
+Hàng chờ LOẠI (102): GAS, SAB, HVN, PHP, TCB, PC1, DCM, DGW, DRI, HAG, MBS, TV2, GVR, PHR, TCX, VEA, VHM, MCH, NT2, PVS, BID, BSR, DBC, DGC, OCB, VIC, GMD, KLB, VSC, KDC, ABB, LPB, NVL, SSI, VC3, DIG, DPM, FRT, MVN, PLX, PVD, CDC, DXG, EIB, HSG, KDH, MSR, NKG, SHS, SZC, VND, GEX, HDB, KBC, OPC, BVS, LGC, SHI, TIG, VFS, VJC, VTZ, EVF, IJC, MSB, SJS, HHS, NAF, ORS, SAM, TAL, FTS, KHG, PET, SSB, STB, BAF, BCM, BSI, DSE, HCM, HUT, VTP, VCI, KOS, SBT, TCH, CII, CTS, HDC, HNG, MST, NVB, PDR, PNJ, VDS, VIX, VPL, CEO, DCL, HHP, VPI
