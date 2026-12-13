@@ -57,3 +57,8 @@ Gợi ý thứ tự Tầm soát tay: **MBB → SHB → TPB**.
 | TPB | Loại | Nợ xấu +750 tỷ Q3 nhưng dự phòng giảm → bao phủ 57% | Bao phủ >70% |
 
 → Danh sách sẵn sàng giải ngân vẫn chỉ **CTG**. Slot ngân hàng thứ 2 để trống. Đợt tiếp: 43 mã THEO DÕI ngoài ngân hàng.
+
+## Cập nhật 13/12/2026 — xong Tầm soát tay mức 1 cho cả 150 mã
+- Sẵn sàng (đã xác nhận): **CTG** — giá mua tham khảo ≤29.700đ, cắt lỗ <25.250đ.
+- Ứng viên làm sâu mức 2: VPB (NH thứ 2), ACB (dự bị), CTR, FPT, DHC, MZG.
+- Chi tiết từng mã: phan_tich/giai_ngan/<MÃ>.md · tiến độ: TIEN_DO.md.
