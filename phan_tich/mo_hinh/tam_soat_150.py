@@ -131,7 +131,17 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'ACB': ('THEO DÕI', 'Chưa đạt — dự bị NH'), 'DHC': ('THEO DÕI', 'Chưa đạt'), 'GEE': ('THEO DÕI', 'Chưa đạt'),
            'HAH': ('LOẠI', 'Loại — đỉnh chu kỳ'), 'VCP': ('LOẠI', 'Loại — đỉnh thủy văn'),
            'ACV': ('LOẠI', 'Loại — LN giảm 2 năm'), 'VCB': ('THEO DÕI', 'Chưa đạt'), 'VVS': ('LOẠI', 'Loại — đỉnh chu kỳ'),
-           'NAB': ('THEO DÕI', 'Chưa đạt'), 'PVT': ('LOẠI', 'Loại — đỉnh cước')}
+           'NAB': ('THEO DÕI', 'Chưa đạt'), 'PVT': ('LOẠI', 'Loại — đỉnh cước'),
+           'VIB': ('THEO DÕI', 'Chưa đạt'),
+           'ANV': ('LOẠI', 'Loại — LN giảm'),
+           'HPG': ('LOẠI', 'Loại — động cơ 2026 đã chạy hết'),
+           'TNG': ('THEO DÕI', 'Chưa đạt — tiền về yếu'),
+           'VRE': ('LOẠI', 'Loại — CFO âm'),
+           'BMP': ('LOẠI', 'Loại — không tăng trưởng'),
+           'CSV': ('LOẠI', 'Loại — đỉnh'),
+           'DPG': ('THEO DÕI', 'Chưa đạt'),
+           'MSN': ('THEO DÕI', 'Chưa đạt — lãi kim loại khó lặp'),
+           'PVP': ('LOẠI', 'Loại — đỉnh cước')}
 
 
 def xep(R, k, d):
