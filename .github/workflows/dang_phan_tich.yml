@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # lưu nhận định Toàn cảnh tự viết về port-data
 
 concurrency:
   group: dang-trang          # không chạy chồng với chính nó
@@ -52,11 +52,13 @@ jobs:
 
       - name: Ghép trang và đăng
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # nhận định Toàn cảnh — thiếu thì bỏ qua
           TOKEN: ${{ secrets.PAGES_TOKEN }}
           CHU:   ${{ vars.PAGES_OWNER }}
           REPO:  ${{ vars.PAGES_REPO }}
         run: |
           set -e
+          pip install -q anthropic || echo "::warning::không cài được anthropic"
           git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${CHU}/${REPO}.git" public
           python dang_phan_tich.py public
           cd public
@@ -70,3 +72,24 @@ jobs:
             git pull --rebase -q || true
             git push
           fi
+
+      - name: Lưu nhận định Toàn cảnh về port-data (bản Claude API vừa viết)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f data/toan_canh_luan_diem.json ] || exit 0
+          N=$(python -c "import json;print(json.load(open('data/toan_canh_luan_diem.json'))['ngay_so_lieu'])")
+          rm -rf _pd && git clone -q --depth 1 -b port-data "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" _pd
+          F=_pd/port/state/toan_canh
+          cmp -s data/toan_canh_luan_diem.json $F/luan_diem.json && { echo "nhận định $N đã có trên port-data"; exit 0; }
+          mkdir -p $F/lich_su
+          cp data/toan_canh_luan_diem.json $F/luan_diem.json
+          [ -f $F/lich_su/$N.json ] || cp data/toan_canh_luan_diem.json $F/lich_su/$N.json
+          cd _pd
+          git config user.name  "Bot Nguyễn Sơn Invest"
+          git config user.email "bot@users.noreply.github.com"
+          git add port/state/toan_canh
+          git commit -qm "Toàn cảnh: nhận định phiên $N (tự viết)"
+          for i in 1 2 3; do git pull --rebase -q origin port-data && git push -q origin HEAD:port-data && break; sleep 5; done
+          cd .. && rm -rf _pd

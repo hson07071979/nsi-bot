@@ -12,7 +12,10 @@ Luật an toàn (máy kiểm, không đạt thì trang chỉ hiện số + "Đ�
   · đủ mục của khung, độ dài trong giới hạn;
   · không có lời hô hào mua/bán (trang khách — chỉ nhận định có điều kiện).
 
-Dùng cho tác vụ viết:
+Tự viết trong lượt cập nhật (như watchlist): tu_viet() gọi Claude API qua toan_canh_viet.py khi có
+ANTHROPIC_API_KEY và chưa có nhận định đúng ngày; daily.yml lưu bản mới về port-data.
+
+Dùng tay:
   python toan_canh_ld.py dau_vao [toan_canh.json] [index.html]   → in gói số liệu gọn cho người viết
   python toan_canh_ld.py kiem <file.json> [toan_canh.json]       → kiểm khung; lỗi thì thoát mã 1
 """
@@ -105,10 +108,9 @@ def gan(R, path=FILE):
     return R
 
 
-def dau_vao(f_tc, f_html=None):
-    """Gói số liệu gọn cho người viết (Claude): toàn bộ số trên trang + đèn NSI 20 phiên gần nhất."""
-    T = json.load(open(f_tc, encoding='utf-8'))
-    T.pop('luan_diem', None)
+def goi(R, f_html=None):
+    """Gói số liệu gọn cho người viết: toàn bộ số trên trang (bỏ nhận định cũ) + đèn NSI 20 phiên gần nhất."""
+    T = {k: v for k, v in R.items() if k not in ('luan_diem', 'luan_diem_bo_qua')}
     den = None
     if f_html and os.path.exists(f_html):
         h = open(f_html, encoding='utf-8').read()
@@ -118,6 +120,40 @@ def dau_vao(f_tc, f_html=None):
             den = [{k: x.get(k) for k in ('date', 'light', 'vni', 'vma50', 'g1', 'g1ma', 'dd', 'br50', 'ftd') if k in x}
                    for x in (D.get('regime') or [])[-20:]]
     return dict(ngay=T.get('ngay'), den_20_phien=den, toan_canh=T)
+
+
+def dau_vao(f_tc, f_html=None):
+    return goi(json.load(open(f_tc, encoding='utf-8')), f_html)
+
+
+# trang đã dựng có khối DATA (đèn NSI): lượt hằng ngày → site/index.html; đăng dự phòng → public/index.html
+HTML = [os.path.join(HERE, 'site', 'index.html'), os.path.join(HERE, 'public', 'index.html')]
+
+
+def tu_viet(R, path=FILE, viet=None):
+    """Như watchlist: mỗi lượt cập nhật, nếu chưa có nhận định ĐẠT cho đúng ngày số liệu thì gọi Claude API viết
+    (1 lần/phiên — đã có thì không gọi lại, không tốn token). Không có ANTHROPIC_API_KEY → bỏ qua im lặng."""
+    ngay = R.get('ngay')
+    if not ngay or not os.environ.get('ANTHROPIC_API_KEY'):
+        return False
+    try:
+        cu = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        cu = None
+    if isinstance(cu, dict) and cu.get('ngay_so_lieu') == ngay and not kiem(cu, ngay):
+        return False
+    try:
+        if viet is None:
+            from toan_canh_viet import viet
+        L = viet(R, next((f for f in HTML if os.path.exists(f)), None), cu)
+    except Exception as e:  # mạng/API/thiếu thư viện → trang vẫn dựng như cũ
+        print('::warning::TOÀN CẢNH: không viết được nhận định —', type(e).__name__, str(e)[:200])
+        return False
+    if not L:
+        return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(L, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return True
 
 
 if __name__ == '__main__':

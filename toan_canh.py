@@ -216,6 +216,8 @@ def chay(ghi=True):
              doc_nhanh=doc_nhanh(D, B, M, K))
     # 13/12/2026: nhận định Claude viết mỗi ngày (toan_canh_ld.py) — chỉ gắn khi đúng ngày số liệu và đạt khung
     import toan_canh_ld
+    if ghi:
+        toan_canh_ld.tu_viet(R)   # như watchlist: chưa có nhận định đúng ngày → Claude API viết (1 lần/phiên)
     toan_canh_ld.gan(R)
     if ghi:
         os.makedirs(OUT, exist_ok=True)
