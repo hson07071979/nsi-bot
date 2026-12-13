@@ -141,7 +141,17 @@ KET_TAY = {'MBB': ('THEO DÕI', 'Chưa đạt'), 'SHB': ('THEO DÕI', 'Chưa đ�
            'CSV': ('LOẠI', 'Loại — đỉnh'),
            'DPG': ('THEO DÕI', 'Chưa đạt'),
            'MSN': ('THEO DÕI', 'Chưa đạt — lãi kim loại khó lặp'),
-           'PVP': ('LOẠI', 'Loại — đỉnh cước')}
+           'PVP': ('LOẠI', 'Loại — đỉnh cước'),
+           'HHV': ('THEO DÕI', 'Chưa đạt'),
+           'PAN': ('LOẠI', 'Loại — lãi 2026 phồng do thoái vốn'),
+           'REE': ('THEO DÕI', 'Chưa đạt'),
+           'POW': ('LOẠI', 'Loại — lãi 2026 có khoản một lần'),
+           'DPR': ('LOẠI', 'Loại — đỉnh giá cao su'),
+           'VGS': ('LOẠI', 'Loại — tiền về âm, LN 2027 giảm'),
+           'VHC': ('LOẠI', 'Loại — LN giảm, tiền về yếu'),
+           'CTD': ('THEO DÕI', 'Chưa đạt'),
+           'MZG': ('THEO DÕI', 'Chưa đạt — ứng viên mức 2'),
+           'TCM': ('LOẠI', 'Loại — LN giảm')}
 
 
 def xep(R, k, d):
