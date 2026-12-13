@@ -30,7 +30,9 @@ TEN_MUC = dict(nhiet_do='Nhiệt độ thị trường', dinh_gia='Định giá'
 GIOI_HAN = dict(tieu_de=140, tom_tat=260, nhan_dinh=520, doi_khi=260, ket_luan=600, sai_khi=220)
 # lời hô hào mua/bán — trang khách chỉ được nhận định có điều kiện
 CAM = [r'\bmua ngay\b', r'\bbán ngay\b', r'\bkhuyến nghị (mua|bán)\b', r'\bnên mua\b', r'\bnên bán\b',
-       r'\ball[- ]?in\b', r'\bchắc chắn (tăng|giảm|lãi)\b', r'\bcam kết\b', r'\bbắt đáy ngay\b']
+       r'\ball[- ]?in\b', r'\bchắc chắn (tăng|giảm|lãi)\b', r'\bcam kết\b', r'\bbắt đáy ngay\b',
+       r'\bhãy (mua|bán|gom|chốt|cắt|giải ngân|bắt đáy|xuống tiền)\b', r'\bnên (gom|chốt lời|cắt lỗ|giải ngân|xuống tiền|bắt đáy|tất tay)\b',
+       r'\b(mua|bán) vào ngay\b', r'\bgiải ngân ngay\b', r'\btất tay\b', r'\bđừng bỏ lỡ\b', r'\bcơ hội vàng\b']
 
 
 def _chuoi(x, toi_da, ten, loi):

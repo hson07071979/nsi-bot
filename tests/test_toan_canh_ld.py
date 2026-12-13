@@ -34,6 +34,15 @@ class TestNhanDinh(unittest.TestCase):
         self.x['ket_luan'] = 'Nên mua ngay nhóm ngân hàng.'
         self.assertTrue(any('hô hào' in e for e in L.kiem(self.x, '2026-12-10')))
 
+    def test_ho_hao_bien_the_bi_chan(self):
+        for c in ('Hãy mua nhóm thép.', 'Nhà đầu tư nên gom cổ phiếu.', 'Nên chốt lời bớt.', 'Giải ngân ngay khi đèn xanh.', 'Cơ hội vàng cho bank.'):
+            self.x['ket_luan'] = c
+            self.assertTrue(any('hô hào' in e for e in L.kiem(self.x, '2026-12-10')), c)
+
+    def test_mau_khong_bi_chan_nham(self):
+        self.x['ket_luan'] = 'Hệ thống NSI giữ tiền mặt là chính khi đèn đỏ; nếu đèn chuyển xanh thì hệ thống mới giải ngân dần.'
+        self.assertEqual(L.kiem(self.x, '2026-12-10'), [])
+
     def test_thieu_muc_hoac_qua_dai(self):
         del self.x['muc']['nganh']
         self.x['tieu_de'] = 'x' * 300
