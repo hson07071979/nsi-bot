@@ -1,0 +1,295 @@
+{
+ "ma": "CTR",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi đều khoảng 180 tỷ/quý, ROE khoảng 30%, hợp đồng xây dựng mới +76% — P/E 11,7 dưới cả đáy lịch sử",
+ "mot_cau": "Viettel Construction xây dựng, vận hành hạ tầng viễn thông và làm giải pháp kỹ thuật cho hệ sinh thái Viettel, lợi nhuận tăng đều và hiệu quả trên vốn cao. Giá cổ phiếu đã giảm mạnh từ đầu năm khiến P/E thấp hơn cả mức thấp lịch sử; NSI thấy dư địa khoảng 35%.",
+ "muc": {
+  "A": {
+   "so": "183 tỷ",
+   "nhan": "lãi cổ đông quý 3 (+9%)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — tăng đều, 10 tháng đạt 91% kế hoạch",
+   "noi_dung": "Quý 3 doanh thu 4.227 tỷ (+7%), lãi trước thuế 228 tỷ (+9%), lãi sau thuế 183 tỷ (+9%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu khoảng 12.186–12.343 tỷ (+23%), lãi sau thuế 505 tỷ (+16%). 10 tháng doanh thu 13.759 tỷ (+22%), lãi trước thuế 704,4 tỷ (+16%), đạt 88% kế hoạch doanh thu và 91% kế hoạch lợi nhuận năm. Công ty nắm hơn 4.200 tỷ tiền và tiền gửi; tiền kinh doanh 4 quý dương khoảng 936 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · CafeF"
+  },
+  "B": {
+   "so": "+76%",
+   "nhan": "giá trị hợp đồng xây dựng ký mới",
+   "tone": "tot",
+   "tieu_de": "Hạ tầng viễn thông của Viettel, chuyển sang xây lắp và giải pháp",
+   "noi_dung": "CTR có bốn mảng: xây dựng (khoảng 35% doanh thu quý 3, +38%), vận hành khai thác, giải pháp tích hợp — dịch vụ kỹ thuật (+28% quý 3, +51% 9 tháng) và hạ tầng cho thuê (trạm BTS). Giá trị hợp đồng xây dựng ký mới tăng 76%, cho thấy động lực đang dịch sang xây lắp và giải pháp, trong khi mảng cho thuê hạ tầng tăng chậm lại. Công ty có kế hoạch mở thêm kinh doanh kim loại và hệ thống lưu trữ năng lượng (BESS). Cổ tức tiền mặt năm 2024 là 21,5%.",
+   "nguon": "24hmoney · Tinnhanhchungkhoan"
+  },
+  "C": {
+   "so": "~188 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "tot",
+   "tieu_de": "Mốc gần: quý 4 và biên mảng xây dựng",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 188 tỷ (cùng kỳ 164 tỷ), tức cả năm khoảng 693 tỷ — phù hợp với tiến độ 10 tháng. Năm 2027 mô hình cơ sở cho doanh thu +12%, biên gộp 6,5% — lãi cổ đông khoảng 759 tỷ (+10%). Điểm cần theo dõi là lãi từ hoạt động kinh doanh quý 3 chỉ tăng khoảng 1%; phần còn lại đến từ lãi tiền gửi (doanh thu tài chính 77 tỷ, gấp 3 lần) trong khi chi phí lãi vay gần gấp đôi lên 46 tỷ. Biên mảng xây dựng thấp hơn mảng cho thuê.",
+   "nguon": "Mô hình NSI · Vietbao · 24hmoney"
+  },
+  "D": {
+   "so": "+35%",
+   "nhan": "giá trị hợp lý 82,9 nghìn",
+   "tone": "tot",
+   "tieu_de": "P/E 11,7 — dưới mức thấp 10% lịch sử (13,8)",
+   "noi_dung": "Ở giá tham chiếu 61.200đ (11/12), CTR khoảng 11,7 lần lãi 4 quý (P/E) và 3,5 lần sổ sách, thấp hơn mức thấp 10% lịch sử (13,8) và trung vị 17,9. NSI định giá trên lãi 2027 cơ sở khoảng 5.923đ/cp nhân P/E 14 — vẫn gần đáy lịch sử để phản ánh tăng trưởng chậm lại: giá trị 82,9 nghìn, cao hơn giá khoảng 35%. Ngay cả kịch bản xấu (P/E 12, lãi 629 tỷ) cũng chỉ thấp hơn giá khoảng 4%, nên rủi ro giảm giá hạn chế.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "58,9 nghìn",
+   "nhan": "giá trị nếu biên co lại (−4%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: phụ thuộc Viettel, biên xây dựng, phải thu",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 chỉ +5%, biên gộp 6,0% — lãi cổ đông khoảng 629 tỷ; với P/E 12, giá trị khoảng 58,9 nghìn (−4%). Phần lớn doanh thu gắn với Tập đoàn Viettel, nên tiến độ đầu tư 5G và hạ tầng của Viettel quyết định đầu việc. Mảng xây dựng tăng nhanh nhưng biên thấp và kéo công nợ phải thu tăng mạnh; vay ngắn hạn đã lên khoảng 2.282 tỷ. Dấu hiệu cần lo: lãi quý dưới 150 tỷ hoặc tiền kinh doanh âm hai quý liền.",
+   "nguon": "Mô hình NSI · Vietbao"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Doanh nghiệp chất lượng cao ở giá thấp nhất nhiều năm",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 35%, kịch bản tốt khoảng 111,3 nghìn (+82%), kịch bản xấu khoảng 58,9 nghìn (−4%). Tỷ lệ lợi nhuận/rủi ro tốt nhờ ROE khoảng 30%, tiền mặt dồi dào và lịch sử cổ tức ổn định. Luận điểm này sai nếu lãi cổ đông 2027 dưới 650 tỷ hoặc biên gộp xuống dưới 6% hai quý liền — khi đó tăng trưởng không còn đủ để trả P/E 14. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "4.227 tỷ",
+     "ngoai": "4.227 tỷ (+6,6%)",
+     "khop": "khop",
+     "nguon": "Vietbao"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "228 tỷ",
+     "ngoai": "228 tỷ (+9%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "6,3%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "2.649 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "183 tỷ",
+     "ngoai": "LNST 183 tỷ (+8,6%)",
+     "khop": "khop",
+     "nguon": "Vietbao"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "505 tỷ",
+     "ngoai": "9 tháng LNST 505 tỷ (+16%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "936 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "2.255 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "10 tháng 2026",
+     "nsi": "—",
+     "ngoai": "DT 13.759 tỷ, LNTT 704,4 tỷ (91% KH)",
+     "khop": "chu_y",
+     "nguon": "CafeF"
+    },
+    {
+     "chi_tieu": "Hợp đồng xây dựng ký mới",
+     "nsi": "—",
+     "ngoai": "+76%",
+     "khop": "chu_y",
+     "nguon": "24hmoney"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi +9%.",
+     "10 tháng 91% kế hoạch.",
+     "Tiền >4.200 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Mảng",
+    "y": [
+     "Xây dựng +38%.",
+     "Giải pháp +51% (9T).",
+     "Hạ tầng cho thuê chậm."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/E ~11,7.",
+     "ROE ~30%.",
+     "Cổ tức 21,5%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 188 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±5,9 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Biên gộp",
+    "dieu_kien": "6,0–7,0%",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Dưới 6%: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "629",
+      "759",
+      "891"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "4.907",
+      "5.923",
+      "6.955"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "12,0",
+      "14,0",
+      "16,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "58.900",
+      "82.900",
+      "111.300"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 11,7 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "69.300",
+    "so_gia": "+13%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 12,0",
+    "gia_tri": "58.900",
+    "so_gia": "−4%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (11,40)",
+    "gia_tri": "55.900",
+    "so_gia": "−9%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 16,0",
+    "gia_tri": "111.300",
+    "so_gia": "+82%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±5,9 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±16,4 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±5,3 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±1,3 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu +5%; biên 6,0%; P/E 12.",
+   "ung_ho": "Phụ thuộc Viettel; biên xây dựng; phải thu.",
+   "phan_bac": "ROE ~30%; tiền nhiều; cổ tức đều.",
+   "tac_dong": "Lãi 2027 ~629 tỷ, giá trị ~58,9 nghìn (−4%).",
+   "xac_nhan": "Lãi quý < 150 tỷ.",
+   "bac_bo": "Lãi 2027 > 890 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 dưới 650 tỷ.",
+   "Biên gộp dưới 6% hai quý liền."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "CafeF — Viettel Construction 10 tháng thu gần 14.000 tỷ",
+    "url": "https://cafef.vn/mot-doanh-nghiep-ho-viettel-thu-gan-14000-ty-dong-sau-10-thang-188261117105301505.chn"
+   },
+   {
+    "ten": "24hmoney — CTR quý 3/2026 phân hóa giữa các mảng",
+    "url": "https://24hmoney.vn/posts/-c55a2852652.html"
+   },
+   {
+    "ten": "Vietbao — Viettel Construction nắm hơn 4.200 tỷ tiền và tiền gửi",
+    "url": "https://vietbao.vn/viettel-construction-nam-hon-4200-ty-dong-tien-va-tien-gui-cong-no-tang-manh-613277.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 128.14,
+  "ln": [
+   304,
+   1366,
+   759
+  ],
+  "buoc_ln": 10,
+  "he": [
+   8,
+   22,
+   14
+  ],
+  "buoc_he": 0.5
+ }
+}

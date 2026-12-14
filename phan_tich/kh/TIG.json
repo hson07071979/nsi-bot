@@ -1,0 +1,282 @@
+{
+ "ma": "TIG",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi 9 tháng giảm 87% còn gần 0, cổ phiếu bị cảnh báo và giảm sàn liên tiếp — P/B 0,21 phản ánh đúng rủi ro",
+ "mot_cau": "Thăng Long Invest là doanh nghiệp bất động sản ở Hà Nội với quỹ đất lớn nhưng gần như không tạo ra lợi nhuận. Cổ phiếu đã mất hơn một nửa giá trị trong vài tháng; giá hiện tại gần bằng giá trị hợp lý trên sổ sách, nên NSI giữ nhãn quan sát với cảnh báo rủi ro cao.",
+ "muc": {
+  "A": {
+   "so": "~1 tỷ",
+   "nhan": "lãi cổ đông quý 3",
+   "tone": "xau",
+   "tieu_de": "Số liệu khớp — doanh thu giảm, lãi gần 0",
+   "noi_dung": "Quý 3 doanh thu khoảng 106 tỷ (−38%), lãi trước thuế 7 tỷ, lãi cổ đông khoảng 1 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi cổ đông chỉ khoảng 5 tỷ, giảm khoảng 87% so với cùng kỳ; 6 tháng lãi sau thuế 5,77 tỷ. Chi phí lãi vay quý 2 tăng hơn 121%, dư nợ vay khoảng 933–1.059 tỷ so với vốn chủ 2.175 tỷ. Tiền kinh doanh quý 3 dương khoảng 188 tỷ, giúp tiền mặt tăng lên 237 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · DNSE · Báo Pháp luật"
+  },
+  "B": {
+   "so": "1.936 tỷ",
+   "nhan": "vốn điều lệ",
+   "tone": "chu_y",
+   "tieu_de": "Bất động sản Hà Nội, cổ phiếu bị cảnh báo",
+   "noi_dung": "TIG (tiền thân là Văn hóa Thông tin Thăng Long, thành lập 2001) phát triển và hợp tác nhiều dự án bất động sản ở Hà Nội và các tỉnh, với quỹ đất hàng trăm héc-ta, cùng mảng kinh doanh khách sạn, dịch vụ. Cổ phiếu niêm yết HNX và đang thuộc diện cảnh báo — kiểm soát. Từ 6/11/2026, TIG có 6 phiên giảm sàn liên tiếp, mất gần 44% giá trị; ban lãnh đạo giải trình là không có rủi ro nội tại. Giá từ khoảng 5.900đ (8/2026) xuống còn 2.400đ.",
+   "nguon": "Simplize · Báo Pháp luật · DNSE"
+  },
+  "C": {
+   "so": "~2 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "xau",
+   "tieu_de": "Mốc gần: quý 4 và trạng thái cảnh báo",
+   "noi_dung": "Mô hình cho lãi cổ đông quý 4 chỉ khoảng 2 tỷ (cùng kỳ 28 tỷ), cả năm 2026 khoảng 7 tỷ. Năm 2027 mô hình cơ sở cho doanh thu đi ngang khoảng 522 tỷ, biên gộp 23,3% — lãi cổ đông chỉ khoảng 5 tỷ, ROE gần 0. Giá trị chủ yếu nằm ở quỹ đất và dự án dở dang trên sổ sách, nên NSI định giá theo P/B. Việc cổ phiếu ra khỏi diện cảnh báo — kiểm soát là điều kiện để thanh khoản và cho vay ký quỹ trở lại.",
+   "nguon": "Mô hình NSI"
+  },
+  "D": {
+   "so": "−4%",
+   "nhan": "giá trị hợp lý 2,3 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,21 — thấp hơn nhiều so với lịch sử",
+   "noi_dung": "Ở giá tham chiếu 2.400đ (11/12), TIG chỉ khoảng 0,21 lần sổ sách (P/B), thấp hơn nhiều mức thấp 10% lịch sử (0,53) và trung vị 0,78. NSI định giá theo P/B 0,20 — rất thấp vì ROE gần 0 và chất lượng tài sản chưa được kiểm chứng — nhân sổ sách cuối 2027 khoảng 11.272đ/cp: giá trị khoảng 2,25–2,3 nghìn (làm tròn 2,3 nghìn), thấp hơn giá khoảng 4–6% — sát ngưỡng nhãn tiêu cực. Thị trường đang chiết khấu khoảng 80% so với sổ sách, cho thấy niềm tin vào giá trị dự án rất thấp.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "1,7 nghìn",
+   "nhan": "giá trị nếu phải trích lập dự án (−29%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: thanh khoản, dự án, lãi vay",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 20,3% — lãi chỉ khoảng 1 tỷ; với P/B 0,15, giá trị khoảng 1,7 nghìn (−29%). Cổ phiếu thuộc diện cảnh báo — kiểm soát nên thanh khoản và ký quỹ bị hạn chế, dễ có chuỗi giảm sàn khi bị bán giải chấp. Chi phí lãi vay tăng mạnh trong khi doanh thu giảm. Dấu hiệu cần lo: lỗ quý, hoặc bị chuyển sang diện hạn chế giao dịch.",
+   "nguon": "Mô hình NSI · Báo Pháp luật"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "không bắt đáy",
+   "tone": "chu_y",
+   "tieu_de": "Rẻ trên sổ sách nhưng chưa có lý do để giá trị được ghi nhận",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần bằng giá (−4%), kịch bản tốt khoảng 2,8 nghìn (+17%), kịch bản xấu khoảng 1,7 nghìn (−29%). Đây là cổ phiếu rủi ro cao: lợi nhuận gần 0, cổ phiếu bị cảnh báo và biến động cực mạnh; chỉ phù hợp tỷ trọng rất nhỏ nếu có. Luận điểm này sai nếu TIG có lãi trên 50 tỷ/năm từ bàn giao dự án, hoặc ra khỏi diện cảnh báo với thanh khoản phục hồi. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "106 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "7 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "37,7%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "933 tỷ",
+     "ngoai": "Dư nợ vay 1.058,55 tỷ (30/6)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "1 tỷ",
+     "ngoai": "6 tháng LNST 5,77 tỷ",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "5 tỷ",
+     "ngoai": "9 tháng −87%",
+     "khop": "khop",
+     "nguon": "Báo Pháp luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "396 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "2.175 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Diện cổ phiếu",
+     "nsi": "—",
+     "ngoai": "Cảnh báo — kiểm soát",
+     "khop": "chu_y",
+     "nguon": "Simplize"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "9 tháng lãi −87%.",
+     "Doanh thu quý 3 −38%.",
+     "Lãi vay +121%."
+    ]
+   },
+   {
+    "tieu_de": "Cổ phiếu",
+    "y": [
+     "Diện cảnh báo.",
+     "6 phiên giảm sàn.",
+     "Giá ~2.400đ."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B ~0,21.",
+     "ROE ~0.",
+     "Quỹ đất Hà Nội."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 2 tỷ",
+    "tac_dong": "P/B ±0,05 ↔ ±0,6 nghìn/cp",
+    "neu_tre": "Lỗ: kịch bản xấu."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Trạng thái cổ phiếu",
+    "dieu_kien": "Ra khỏi cảnh báo",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Hạn chế giao dịch: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "1",
+      "5",
+      "12"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "11.250",
+      "11.272",
+      "11.307"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,15",
+      "0,20",
+      "0,25"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "1.700",
+      "2.300",
+      "2.800"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,21 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "2.400",
+    "so_gia": "−1%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,15",
+    "gia_tri": "1.700",
+    "so_gia": "−29%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,25",
+    "gia_tri": "2.800",
+    "so_gia": "+17%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,1 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,6 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,7 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −30%; biên 20,3%; P/B 0,15.",
+   "ung_ho": "Thanh khoản; dự án; lãi vay.",
+   "phan_bac": "Quỹ đất; P/B rất thấp; tiền quý 3 dương.",
+   "tac_dong": "Lãi 2027 ~1 tỷ, giá trị ~1,7 nghìn (−29%).",
+   "xac_nhan": "Lỗ quý.",
+   "bac_bo": "Lãi > 50 tỷ/năm."
+  },
+  "sai_khi": [
+   "Lãi cổ đông trên 50 tỷ/năm từ bàn giao dự án.",
+   "Ra khỏi diện cảnh báo và thanh khoản phục hồi."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp luật — TIG giải trình chuỗi giảm sàn, lãi 9 tháng −87%",
+    "url": "https://doanhnhan.baophapluat.vn/tap-doan-dau-tu-thang-long-tig-giai-trinh-chuoi-giam-san-lien-tiep-loi-nhuan-9-thang-boc-hoi-87.html"
+   },
+   {
+    "ten": "DNSE — BCTC quý 2/2026 TIG",
+    "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-tig-q1-bu-dap-q2-luy-ke-loi-nhuan-sau-thue-cong-ty-me-dat-577-ty-dong-35260046"
+   },
+   {
+    "ten": "Simplize — Hồ sơ TIG",
+    "url": "https://simplize.vn/co-phieu/TIG"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 193.6,
+  "bv": 11272,
+  "he": [
+   0.2,
+   0.7,
+   0.2
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1005,
+   5
+  ],
+  "buoc_ln": 25
+ }
+}

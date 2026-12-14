@@ -91,7 +91,8 @@ def test_kh_chuan():
             v = t['bv'] * t['he'][2]
         else:
             v = t['bv'] * (t['roe'][2] - t['g']) / (t['coe'][2] - t['g'])
-        assert abs(v / dg['co_so']['gia'] - 1) < 0.01, (ma, 'thanh trượt lệch giá trị cơ sở', v)
+        # giá trị cơ sở làm tròn 100đ: với mã giá thấp (vd TIG ~2.300đ) sai số làm tròn tới 50đ vượt 1%
+        assert abs(v - dg['co_so']['gia']) <= max(0.01 * dg['co_so']['gia'], 50), (ma, 'thanh trượt lệch giá trị cơ sở', v)
         if k.get('trang_thai') == 'da_xac_nhan':
             assert k.get('gia_mua') and k.get('cat_lo'), ma
         print('kh', ma, 'DAT')
