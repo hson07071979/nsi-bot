@@ -1,0 +1,280 @@
+{
+ "ma": "TCM",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Doanh thu tăng khoảng 10% nhưng lãi quý 3 giảm 24%, mới đạt hơn nửa kế hoạch — P/E 7,8, P/B 0,65 dưới đáy lịch sử",
+ "mot_cau": "Dệt may Thành Công là doanh nghiệp sợi – dệt – may khép kín do E-Land (Hàn Quốc) chi phối, xuất khẩu chủ yếu sang Hàn Quốc, Mỹ, Nhật. Lợi nhuận đang giảm dù doanh thu tăng, nhưng giá cổ phiếu đã rất thấp so với sổ sách; NSI thấy dư địa khoảng 17%.",
+ "muc": {
+  "A": {
+   "so": "48 tỷ",
+   "nhan": "lãi cổ đông quý 3 (−24%)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — doanh thu tăng, biên giảm",
+   "noi_dung": "Quý 3 doanh thu khoảng 991 tỷ (+10%), lãi gộp 136 tỷ (biên khoảng 13,7%), lãi trước thuế 61 tỷ và lãi cổ đông 48 tỷ (−24%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi cổ đông khoảng 159 tỷ, mới đạt khoảng 54% kế hoạch kỷ lục 293 tỷ; 5 tháng đầu năm lãi công ty mẹ đã giảm 32%. Quý 2 doanh thu 968 tỷ (+11%) nhưng giá vốn tăng nhanh hơn. Tiền mặt khoảng 766 tỷ gần bằng nợ vay khoảng 887 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Stockbiz · Báo Pháp luật"
+  },
+  "B": {
+   "so": "26,2%",
+   "nhan": "tỷ trọng thị trường Hàn Quốc",
+   "tone": "trung",
+   "tieu_de": "Sợi – dệt – may khép kín, cổ đông E-Land",
+   "noi_dung": "TCM sản xuất sợi, vải và hàng may mặc, trong đó may mặc chiếm khoảng 71% doanh thu, vải 20%, sợi 8%. Thị trường chính là Hàn Quốc (26,2%), Mỹ (13,9%) và Nhật Bản (12,2%); công ty không cạnh tranh giá rẻ với Bangladesh mà nhắm đơn hàng giá trị cao cạnh tranh với Trung Quốc. Ngoài dệt may, TCM có dự án bất động sản TC Tower trên đất nhà máy cũ, kỳ vọng mang lại lợi nhuận lớn khi hoàn tất pháp lý. Cổ tức duy trì khoảng 15%.",
+   "nguon": "Nhà Đầu tư · VCCI · Báo Pháp luật"
+  },
+  "C": {
+   "so": "~51 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: đơn hàng quý 4 và TC Tower",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 51 tỷ (cùng kỳ 46 tỷ), tức cả năm khoảng 210 tỷ — thấp hơn kế hoạch 293 tỷ khá xa. Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp 14,1% — lãi cổ đông khoảng 220 tỷ, chưa tính lãi từ TC Tower. Nếu dự án bất động sản được ghi nhận, lợi nhuận có thể tăng đột biến một lần. Ban lãnh đạo dùng AI để giảm chi phí và chuyển trọng tâm sang Nhật, Hàn.",
+   "nguon": "Mô hình NSI · Báo Pháp luật"
+  },
+  "D": {
+   "so": "+17%",
+   "nhan": "giá trị hợp lý 15,9 nghìn",
+   "tone": "tot",
+   "tieu_de": "P/E 7,8 và P/B 0,65 — dưới đáy lịch sử",
+   "noi_dung": "Ở giá tham chiếu 13.550đ (11/12), TCM khoảng 7,8 lần lãi 4 quý (P/E) và 0,65 lần sổ sách, thấp hơn mức thấp 10% lịch sử về cả P/E (9,2) và P/B (0,96). NSI định giá trên lãi 2027 cơ sở khoảng 1.875đ/cp nhân P/E 8,5 — thấp hơn đáy lịch sử để tính rủi ro ngành: giá trị 15,9 nghìn, cao hơn giá khoảng 17%. Giá trị dự án TC Tower là phần thưởng chưa tính vào mô hình.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "10,1 nghìn",
+   "nhan": "giá trị nếu đơn hàng giảm (−25%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: đơn hàng, thuế Mỹ, quản trị",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 13,1% — lãi cổ đông khoảng 170 tỷ; với P/E 7, giá trị khoảng 10,1 nghìn (−25%). Thuế quan Mỹ và sức mua yếu có thể làm khách hàng giảm đơn. Cổ phiếu từng giảm hơn 40% trong một năm và một thành viên HĐQT bị công ty chứng khoán bán giải chấp cổ phiếu tháng 7/2026. Dấu hiệu cần lo: lãi quý dưới 35 tỷ hoặc biên gộp dưới 12%.",
+   "nguon": "Mô hình NSI · Tinnhanhchungkhoan · Stockbiz"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua thăm dò",
+   "tone": "tot",
+   "tieu_de": "Rẻ trên mọi thước đo, cần lợi nhuận ổn định lại",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 17%, kịch bản tốt khoảng 22,6 nghìn (+67%), kịch bản xấu khoảng 10,1 nghìn (−25%). Giá đã phản ánh lợi nhuận giảm; nền tài chính lành mạnh với tiền mặt gần bằng nợ vay. Luận điểm này sai nếu lãi cổ đông 2027 dưới 175 tỷ hoặc biên gộp dưới 12% hai quý liền. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4 năm 2026.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "991 tỷ",
+     "ngoai": "Quý 2 968,1 tỷ (+11%)",
+     "khop": "khop",
+     "nguon": "Stockbiz"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "61 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "13,7%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "887 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "48 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "159 tỷ",
+     "ngoai": "5 tháng LNST −32%",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "502 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "2.465 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Kế hoạch 2026",
+     "nsi": "—",
+     "ngoai": "DT 4.385,7 tỷ, LN 293 tỷ",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi −24%.",
+     "Doanh thu +10%.",
+     "~54% kế hoạch."
+    ]
+   },
+   {
+    "tieu_de": "Mô hình",
+    "y": [
+     "Sợi – dệt – may.",
+     "Hàn, Mỹ, Nhật.",
+     "TC Tower."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/E ~7,8.",
+     "P/B ~0,65.",
+     "Cổ tức ~15%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 51 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±1,9 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Pháp lý TC Tower",
+    "dieu_kien": "Được duyệt",
+    "tac_dong": "Lãi một lần lớn",
+    "neu_tre": "Kéo dài: giữ cơ sở."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "170",
+      "220",
+      "265"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "1.443",
+      "1.875",
+      "2.256"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "7,0",
+      "8,5",
+      "10,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "10.100",
+      "15.900",
+      "22.600"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 7,8 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "14.600",
+    "so_gia": "+8%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 7,0",
+    "gia_tri": "10.100",
+    "so_gia": "−25%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 10,0",
+    "gia_tri": "22.600",
+    "so_gia": "+67%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±1,9 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±2,4 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,7 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −5%; biên 13,1%; P/E 7.",
+   "ung_ho": "Đơn hàng; thuế Mỹ; quản trị.",
+   "phan_bac": "Khép kín; tiền nhiều; TC Tower.",
+   "tac_dong": "Lãi 2027 ~170 tỷ, giá trị ~10,1 nghìn (−25%).",
+   "xac_nhan": "Lãi quý < 35 tỷ.",
+   "bac_bo": "Lãi 2027 > 265 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 dưới 175 tỷ.",
+   "Biên gộp dưới 12% hai quý liền."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp luật — ĐHĐCĐ 2026 TCM: mục tiêu lợi nhuận kỷ lục",
+    "url": "https://doanhnhan.baophapluat.vn/dhdcd-2026-det-may-thanh-cong-tcm-muc-tieu-loi-nhuan-ky-luc-293-ty-dong-du-kien-thu-lai-1-100-ty-tu-du-an-tc-tower.html"
+   },
+   {
+    "ten": "Nhà Đầu tư — Dệt may Thành Công không cạnh tranh giá rẻ với Bangladesh",
+    "url": "https://nhadautu.vn/det-may-thanh-cong-khong-canh-tranh-gia-re-voi-bangladesh-d104374.html"
+   },
+   {
+    "ten": "Stockbiz — Lợi nhuận TCM quý 2 giảm 44%",
+    "url": "https://stockbiz.vn/tin-tuc/tcm-gia-von-tang-nhanh-hon-doanh-thu-loi-nhuan-tcm-quy-2-giam-444/41218822"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 117.33,
+  "ln": [
+   88,
+   396,
+   220
+  ],
+  "buoc_ln": 10,
+  "he": [
+   3,
+   16.5,
+   8.5
+  ],
+  "buoc_he": 0.5
+ }
+}
