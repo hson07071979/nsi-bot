@@ -1,0 +1,289 @@
+{
+ "ma": "VDS",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Quý 3 lỗ khoảng 104 tỷ vì tự doanh, danh mục cổ phiếu thấp hơn giá vốn khoảng 442 tỷ — ROE âm, P/B 0,9",
+ "mot_cau": "Chứng khoán Rồng Việt có mảng tự doanh cổ phiếu lớn, từng lãi kỷ lục năm 2025 nhưng nay danh mục đang lỗ nặng. Với lợi nhuận âm và vốn chủ bị bào mòn, NSI thấy giá cao hơn giá trị hợp lý khoảng 17%.",
+ "muc": {
+  "A": {
+   "so": "−104 tỷ",
+   "nhan": "lãi cổ đông quý 3 (lỗ)",
+   "tone": "xau",
+   "tieu_de": "Số liệu khớp — tự doanh kéo lỗ",
+   "noi_dung": "Quý 3 doanh thu khoảng 192 tỷ, lỗ trước thuế khoảng 134 tỷ hợp nhất (105,1 tỷ trên báo cáo riêng) và lỗ cổ đông khoảng 104 tỷ, so với lãi 261 tỷ cùng kỳ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Nguyên nhân chính là lỗ chưa thực hiện hơn 133 tỷ từ đánh giá lại danh mục tự doanh; cuối tháng 9 danh mục cổ phiếu thấp hơn giá vốn khoảng 442 tỷ, có mã giảm tới 55%. Quý 1 cũng lỗ khoảng 29,5 tỷ. Vay ngắn hạn tăng gấp ba lên khoảng 2.968 tỷ so với vốn chủ 2.812 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance · Báo Pháp luật"
+  },
+  "B": {
+   "so": "442 tỷ",
+   "nhan": "lỗ chưa thực hiện của danh mục cổ phiếu",
+   "tone": "xau",
+   "tieu_de": "Công ty chứng khoán tầm trung, thiên về tự doanh",
+   "noi_dung": "VDS thành lập năm 2006, có mảng môi giới, cho vay ký quỹ và tự doanh; năm 2025 lãi kỷ lục nhờ danh mục cổ phiếu như KBC, MWG, KDH khi thị trường tăng. Năm 2026 công ty \"ôm\" nhiều cổ phiếu khi thị trường điều chỉnh nên danh mục giảm giá liên tục qua từng quý. Kế hoạch 2026 là lãi 510 tỷ và phát hành tối đa 178 triệu cổ phiếu. Vợ Chủ tịch HĐQT đã mua thêm 4 triệu cổ phiếu, trong khi một thành viên HĐQT từ nhiệm.",
+   "nguon": "Nhà Đầu tư · 24hmoney · Stockbiz"
+  },
+  "C": {
+   "so": "~−30 tỷ",
+   "nhan": "lãi cổ đông mô hình ở quý 4",
+   "tone": "xau",
+   "tieu_de": "Mốc gần: danh mục tự doanh cuối năm",
+   "noi_dung": "Mô hình cho quý 4 lỗ thêm khoảng 30 tỷ (cùng kỳ lãi 14 tỷ), cả năm 2026 lỗ khoảng 126 tỷ — rất xa kế hoạch 510 tỷ. Mô hình 2027 rất thận trọng: biên gộp chỉ khoảng 7,5% vì giả định tự doanh chưa hồi, nên vẫn lỗ khoảng 136 tỷ. Thực tế, nếu thị trường hồi phục, khoản lỗ chưa thực hiện 442 tỷ có thể đảo chiều nhanh và lãi tăng mạnh — đây là cược vào thị trường hơn là vào kinh doanh cốt lõi. Mảng cho vay ký quỹ là trụ đỡ.",
+   "nguon": "Mô hình NSI · 24hmoney"
+  },
+  "D": {
+   "so": "−17%",
+   "nhan": "giá trị hợp lý 7,1 nghìn",
+   "tone": "xau",
+   "tieu_de": "P/B 0,91 cho ROE âm vẫn chưa rẻ",
+   "noi_dung": "Ở giá tham chiếu 8.560đ (11/12), VDS khoảng 0,91 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,98) và trung vị 1,53; không có P/E vì lỗ. NSI định giá theo P/B 0,8 — thấp vì ROE âm và danh mục rủi ro — nhân sổ sách cuối 2027 khoảng 8.842đ/cp: giá trị 7,1 nghìn, thấp hơn giá khoảng 17%. Sổ sách này đã trừ khoản lỗ dự kiến, nên nếu thị trường hồi, giá trị thực có thể cao hơn.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "5,3 nghìn",
+   "nhan": "giá trị nếu thị trường giảm tiếp (−38%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: tự doanh, đòn bẩy, pha loãng",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, tự doanh tiếp tục lỗ — lỗ khoảng 154 tỷ; với P/B 0,6, giá trị khoảng 5,3 nghìn (−38%). Danh mục cổ phiếu lớn so với vốn chủ khiến mỗi 10% thị trường giảm có thể bào mòn đáng kể sổ sách. Vay ngắn hạn tăng nhanh và kế hoạch phát hành tới 178 triệu cổ phiếu có thể pha loãng. Dấu hiệu cần lo: lỗ quý 4 lớn hơn 50 tỷ hoặc phát hành dưới mệnh giá sổ sách.",
+   "nguon": "Mô hình NSI · Tinnhanhchungkhoan"
+  },
+  "F": {
+   "so": "Tiêu cực",
+   "nhan": "chưa mua",
+   "tone": "xau",
+   "tieu_de": "Cược vào thị trường hồi, chưa phải cược vào doanh nghiệp",
+   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 17%, kịch bản tốt khoảng 8,9 nghìn (+4%), kịch bản xấu khoảng 5,3 nghìn (−38%). Lợi nhuận của VDS phụ thuộc gần hoàn toàn vào danh mục tự doanh, nên cổ phiếu biến động theo thị trường nhiều hơn theo kinh doanh. Luận điểm này sai nếu VDS có lãi trở lại hai quý liền với danh mục đã thu hẹp lỗ, hoặc ROE 2027 vượt 8%. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "192 tỷ",
+     "ngoai": "Quý 2 262,15 tỷ (+44,8%)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "-134 tỷ",
+     "ngoai": "Riêng: lỗ 105,1 tỷ",
+     "khop": "khop",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "-35,4%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "2.968 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "-104 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "-96 tỷ",
+     "ngoai": "Quý 1 lỗ ~29,5 tỷ",
+     "khop": "khop",
+     "nguon": "Báo Pháp luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "224 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "2.812 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Danh mục cổ phiếu so với giá vốn (30/9)",
+     "nsi": "—",
+     "ngoai": "−442 tỷ",
+     "khop": "chu_y",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Kế hoạch 2026",
+     "nsi": "—",
+     "ngoai": "LN 510 tỷ; phát hành ≤178 triệu cp",
+     "khop": "chu_y",
+     "nguon": "Tinnhanhchungkhoan"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lỗ ~104 tỷ.",
+     "Quý 1 lỗ.",
+     "Lỗ chưa thực hiện 133 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Tự doanh",
+    "y": [
+     "Danh mục −442 tỷ.",
+     "Một mã −55%.",
+     "Ôm nhiều cổ phiếu."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B ~0,91.",
+     "ROE âm.",
+     "Vay tăng gấp ba."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "Lỗ ≤ 30 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±0,9 nghìn/cp",
+    "neu_tre": "Lỗ lớn: kịch bản xấu."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Danh mục tự doanh",
+    "dieu_kien": "Thu hẹp lỗ",
+    "tac_dong": "Xem lại nhãn",
+    "neu_tre": "Lỗ tiếp: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "-154",
+      "-136",
+      "-122"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "8.783",
+      "8.842",
+      "8.889"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,60",
+      "0,80",
+      "1,00"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "5.300",
+      "7.100",
+      "8.900"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,91 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "8.000",
+    "so_gia": "−6%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,60",
+    "gia_tri": "5.300",
+    "so_gia": "−38%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,00",
+    "gia_tri": "8.900",
+    "so_gia": "+4%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±0,9 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,2 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,1 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −15%; tự doanh lỗ; P/B 0,6.",
+   "ung_ho": "Tự doanh; đòn bẩy; pha loãng.",
+   "phan_bac": "P/B dưới đáy; lãnh đạo mua; ký quỹ.",
+   "tac_dong": "Lỗ 2027 ~154 tỷ, giá trị ~5,3 nghìn (−38%).",
+   "xac_nhan": "Lỗ quý 4 > 50 tỷ.",
+   "bac_bo": "Lãi hai quý liền."
+  },
+  "sai_khi": [
+   "Có lãi trở lại hai quý liền với danh mục thu hẹp lỗ.",
+   "ROE 2027 vượt 8%."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "VietnamFinance — Chứng khoán Rồng Việt lỗ, danh mục thấp hơn giá vốn 442 tỷ",
+    "url": "https://vietnamfinance.vn/chung-khoan-rong-viet-lo-hon-83-ty-dong-danh-muc-co-phieu-thap-hon-gia-von-442-ty-d152174.html"
+   },
+   {
+    "ten": "24hmoney — VDS quý III/2026 sụt giảm vì ôm quá nhiều cổ phiếu",
+    "url": "https://24hmoney.vn/news/vds-quy-iii-2026-sut-giam-manh-vi-om-qua-nhieu-co-phieu-c30a2847703.html"
+   },
+   {
+    "ten": "Báo Pháp luật — VDS tất toán trái phiếu, quý I lỗ ròng",
+    "url": "https://doanhnhan.baophapluat.vn/chung-khoan-rong-viet-vds-tat-toan-hon-660-ty-dong-trai-phieu-quy-i-2026-bao-lo-rong.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 299.2,
+  "bv": 8842,
+  "he": [
+   0.32,
+   1.9,
+   0.8
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   -41,
+   864,
+   -136
+  ],
+  "buoc_ln": 25
+ }
+}
