@@ -1,0 +1,295 @@
+{
+ "ma": "NLG",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Quý 3 lãi 5 tỷ nhưng có khoảng 13.000 tỷ hàng đã bán chờ bàn giao — P/B 0,64 thấp hơn mức thấp lịch sử",
+ "mot_cau": "Nam Long là chủ đầu tư nhà ở có kỷ luật tài chính tốt, lợi nhuận dồn theo đợt bàn giao nên quý 3 rất thấp. Với lượng hàng đã bán lớn và giá dưới sổ sách, NSI thấy cổ phiếu rẻ khoảng 20%.",
+ "muc": {
+  "A": {
+   "so": "5 tỷ",
+   "nhan": "lãi cổ đông quý 3 (−97%)",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — quý thấp vì chưa bàn giao, tiền khách trả trước lớn",
+   "noi_dung": "Quý 3 doanh thu 328 tỷ (−83%), lãi gộp 151 tỷ (biên 46,1%), lãi thuộc cổ đông chỉ 5 tỷ (−97%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 2.022 tỷ, lãi sau thuế 181 tỷ; quý 4 được kỳ vọng đóng góp khoảng 70% doanh thu kế hoạch năm. Tiền người mua trả trước khoảng 3.192 tỷ và giá trị hàng đã bán chưa ghi nhận khoảng 13.000 tỷ (Southgate khoảng 60%). Tiền kinh doanh âm 3 quý do xây dựng dự án; nợ vay khoảng 5.050 tỷ so với vốn chủ 15.500 tỷ và tiền mặt khoảng 3.800 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · VietnamFinance"
+  },
+  "B": {
+   "so": ">681 ha",
+   "nhan": "quỹ đất ở vệ tinh TP.HCM",
+   "tone": "tot",
+   "tieu_de": "Nhà phát triển nhà ở vừa túi tiền hàng đầu phía Nam",
+   "noi_dung": "Nam Long phát triển các khu đô thị Southgate (Long An cũ), Izumi City và Elyse Island (Đồng Nai), Nam Long II Central Lake (Cần Thơ), Mizuki, Akari (TP.HCM), thường hợp tác với đối tác Nhật như Hankyu, Nishi Nippon, Tokyu. Doanh số bán năm 2025 đạt kỷ lục khoảng 11.850 tỷ; 9 tháng 2026 vượt 5.700 tỷ (+14%), nhưng quý 3 chỉ 647 tỷ. Công ty thường bán bớt cổ phần dự án cho đối tác để có lãi và chia sẻ rủi ro (như 15% Izumi City năm 2025).",
+   "nguon": "Shinhan · Stockbiz · ABS · VnEconomy"
+  },
+  "C": {
+   "so": "~13.000 tỷ",
+   "nhan": "hàng đã bán chưa ghi nhận doanh thu",
+   "tone": "tot",
+   "tieu_de": "Mốc gần: bàn giao quý 4 và doanh số mới",
+   "noi_dung": "Quý 4 dự kiến bàn giao lớn ở Southgate, Central Lake Cần Thơ giai đoạn 3 và có thể ghi nhận chuyển nhượng trường học tại Izumi City. Mô hình NSI thận trọng chỉ cần lãi cổ đông quý 4 khoảng 39 tỷ; năm 2027 mô hình cơ sở cho doanh thu +20%, biên gộp 38% — lãi cổ đông khoảng 194 tỷ, thấp hơn nhiều so với dự báo của CTCK (BSC kỳ vọng tăng trưởng lợi nhuận khoảng 47%/năm 2026–2028). Rủi ro chính là doanh số bán mới quý 3 giảm mạnh — nếu kéo dài, lợi nhuận 2028 trở đi chịu áp lực.",
+   "nguon": "Mô hình NSI · 24hmoney (VDSC) · BSC"
+  },
+  "D": {
+   "so": "+19%",
+   "nhan": "giá trị hợp lý 24,3 nghìn",
+   "tone": "tot",
+   "tieu_de": "Dưới sổ sách, dưới mức thấp lịch sử",
+   "noi_dung": "Ở giá tham chiếu 20.350đ (10/12), NLG bằng khoảng 0,64 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,73). Vì lợi nhuận dồn theo đợt bàn giao, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 32.423đ/cp × 0,75 = 24,3 nghìn, cao hơn giá khoảng 19%. Mô hình đã dùng lợi nhuận thấp hơn nhiều so với hàng đã bán, nên phần tăng thêm nếu bàn giao đúng hẹn là đáng kể. BSC đặt mục tiêu 33.400đ.",
+   "nguon": "Mô hình NSI · BSC"
+  },
+  "E": {
+   "so": "16,1 nghìn",
+   "nhan": "giá trị nếu bàn giao chậm (−21%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: tiến độ bàn giao và sức mua",
+   "noi_dung": "Kịch bản xấu: bàn giao chậm và doanh số bán mới yếu, doanh thu 2027 giảm 20%, biên gộp 35% — lãi khoảng 107 tỷ; với P/B 0,5, giá trị khoảng 16,1 nghìn (−21%). Thị trường bất động sản vệ tinh (Long An, Đồng Nai) nhạy với lãi suất và hạ tầng kết nối. Tiền kinh doanh âm kéo dài nếu xây dựng nhanh hơn tốc độ thu tiền. Dấu hiệu cần lo: quý 4 bàn giao thấp hơn kế hoạch hoặc doanh số bán mới dưới 1.000 tỷ/quý hai quý liền.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Hàng đã bán lớn, nợ thấp, giá dưới sổ sách",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 32,6 nghìn (+60%), kịch bản xấu khoảng 16,1 nghìn (−21%). Mô hình NSI đã thận trọng về lợi nhuận, nên phần lớn rủi ro nằm ở tiến độ chứ không ở chất lượng tài sản. Luận điểm sai nếu quý 4/2026 không bàn giao được phần lớn Southgate hoặc doanh số bán mới năm 2027 dưới 5.000 tỷ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "328 tỷ",
+     "ngoai": "328 tỷ (−83%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "38 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "46,0%",
+     "ngoai": "46,1%",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "5.052 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "5 tỷ",
+     "ngoai": "5 tỷ (−97%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "128 tỷ",
+     "ngoai": "9 tháng DT 2.022 tỷ; LNST 181 tỷ",
+     "khop": "khop",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-1.079 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "15.495 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Người mua trả trước",
+     "nsi": "—",
+     "ngoai": "~3.192 tỷ",
+     "khop": "chu_y",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Hàng đã bán chưa ghi nhận",
+     "nsi": "—",
+     "ngoai": "~13.000 tỷ (Southgate ~60%)",
+     "khop": "chu_y",
+     "nguon": "24hmoney (VDSC)"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Dự án",
+    "y": [
+     "Southgate, Izumi City, Elyse Island.",
+     "Central Lake Cần Thơ.",
+     "Mizuki, Akari."
+    ]
+   },
+   {
+    "tieu_de": "Bán hàng",
+    "y": [
+     "9 tháng >5.700 tỷ (+14%).",
+     "Quý 3 chỉ 647 tỷ.",
+     "Hàng đã bán ~13.000 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Nợ vay ~5.050 tỷ.",
+     "Tiền mặt ~3.800 tỷ.",
+     "Đối tác Nhật."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "Bàn giao Southgate lớn",
+    "tac_dong": "P/B ±0,1 ↔ ±3,2 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Doanh số bán mới",
+    "dieu_kien": "≥ 1.500 tỷ/quý",
+    "tac_dong": "Giữ tăng trưởng",
+    "neu_tre": "Thấp: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "107",
+      "194",
+      "304"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "32.244",
+      "32.423",
+      "32.649"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,50",
+      "0,75",
+      "1,00"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "16.100",
+      "24.300",
+      "32.600"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,64 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "20.800",
+    "so_gia": "+2%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,50",
+    "gia_tri": "16.100",
+    "so_gia": "−21%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,00",
+    "gia_tri": "32.600",
+    "so_gia": "+60%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±3,2 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±1,6 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±3,1 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±2,1 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": [
+    {
+     "ten": "BSC",
+     "gia": "33.400"
+    }
+   ]
+  },
+  "bear": {
+   "gia_dinh": "Bàn giao chậm; doanh thu −20%; biên 35%; P/B 0,5.",
+   "ung_ho": "Doanh số quý 3 giảm; tiền âm.",
+   "phan_bac": "Hàng đã bán lớn; nợ thấp; đối tác Nhật.",
+   "tac_dong": "Lãi 2027 ~107 tỷ, giá trị ~16,1 nghìn (−21%).",
+   "xac_nhan": "Quý 4 bàn giao thấp.",
+   "bac_bo": "Doanh số 2027 > 15.000 tỷ."
+  },
+  "sai_khi": [
+   "Quý 4/2026 không bàn giao được phần lớn Southgate.",
+   "Doanh số bán mới 2027 dưới 5.000 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "24hmoney — NLG quý 3/2026",
+    "url": "https://24hmoney.vn/posts/-c55a2854046.html"
+   },
+   {
+    "ten": "VietnamFinance — Nam Long lãi 181 tỷ, gần 3.200 tỷ tiền người mua trả trước",
+    "url": "https://vietnamfinance.vn/nam-long-lai-sau-thue-dat-181-ty-co-gan-3200-ty-tien-nguoi-mua-tra-truoc-d153048.html"
+   },
+   {
+    "ten": "24hmoney — VDSC: NLG lợi nhuận quý 4 có thể bứt phá",
+    "url": "https://24hmoney.vn/posts/-c55a2854121.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 485.1,
+  "bv": 32423,
+  "he": [
+   0.3,
+   1.8,
+   0.75
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1194,
+   194
+  ],
+  "buoc_ln": 25
+ }
+}

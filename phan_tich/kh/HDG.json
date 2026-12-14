@@ -1,0 +1,284 @@
+{
+ "ma": "HDG",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Thủy điện và điện mặt trời cho nền lãi, bất động sản theo đợt — ROE khoảng 10%, giá dưới sổ sách",
+ "mot_cau": "Hà Đô có dòng tiền ổn định từ các nhà máy điện và quỹ đất bất động sản ở Hà Nội, TP.HCM. Lãi năm nay giảm vì thủy văn và trích lập, nhưng giá cổ phiếu thấp hơn sổ sách — NSI thấy dư địa khoảng 15%.",
+ "muc": {
+  "A": {
+   "so": "228 tỷ",
+   "nhan": "lãi sau thuế quý 3 (−32%)",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — thủy văn kém, trích lập phải thu tăng",
+   "noi_dung": "Quý 3 doanh thu 597,5 tỷ (−16,1%), biên gộp giảm từ 69,5% xuống 60,3%, lãi sau thuế hợp nhất khoảng 228 tỷ (−32,3%), lãi thuộc cổ đông khoảng 163 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Sau 9 tháng công ty đạt khoảng 53% kế hoạch lãi năm 1.151 tỷ. Dự phòng phải thu khó đòi tăng thêm hơn 352 tỷ trong 9 tháng, lên gần 940 tỷ, gồm khoản liên quan nhà máy điện mặt trời Infra 1. Tiền kinh doanh dương đều các quý; nợ vay giảm dần, còn khoảng 4.200 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · vnbusiness · Stockbiz"
+  },
+  "B": {
+   "so": "22 MW",
+   "nhan": "thủy điện La Trọng vận hành 2026",
+   "tone": "trung",
+   "tieu_de": "Năng lượng là nền, bất động sản là phần tăng thêm",
+   "noi_dung": "Hà Đô vận hành nhiều nhà máy thủy điện và điện mặt trời, tạo phần lớn lợi nhuận với biên gộp rất cao. Thủy điện La Trọng (22 MW) bổ sung khoảng 130 tỷ doanh thu mỗi năm; thủy điện Sơn Nham và điện gió Phước Hữu (50 MW) dự kiến vận hành năm 2027. Mảng bất động sản có Charm Villas 3, Green Lane, 62 Phan Đình Giót, Linh Trung nhưng tiến độ bán hàng chậm (Charm Villas 3 có thể chỉ 10–15 căn năm 2026). Công ty vừa bị phạt và truy thu thuế hơn 3 tỷ.",
+   "nguon": "Elibook · FPTS · vnbusiness"
+  },
+  "C": {
+   "so": "~195 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: thủy văn 2027 và nhà máy mới",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 195 tỷ (cùng kỳ 349 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp 71,3% — lãi cổ đông khoảng 701 tỷ. VNDS từng dự báo lãi 2027 tăng mạnh nhờ bàn giao Charm Villas 3, nhưng tiến độ bán chậm khiến NSI thận trọng hơn. Nhà máy điện mới vào vận hành bổ sung nền lãi ổn định, bù một phần cho rủi ro thủy văn và giúp lợi nhuận ít dao động hơn.",
+   "nguon": "Mô hình NSI · VNDS"
+  },
+  "D": {
+   "so": "+15%",
+   "nhan": "giá trị hợp lý 18,9 nghìn",
+   "tone": "tot",
+   "tieu_de": "P/B 0,76 — dưới mức thấp lịch sử",
+   "noi_dung": "Ở giá tham chiếu 16.400đ (10/12), HDG bằng khoảng 0,76 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,02), và 8,2 lần lãi 4 quý. Vì lợi nhuận bất động sản theo đợt, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 23.649đ/cp × 0,8 = 18,9 nghìn, cao hơn giá khoảng 15%. P/B 0,8 đã chiết khấu cho rủi ro trích lập và chậm bán hàng, trong khi nền lãi từ điện vẫn được duy trì.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "13,8 nghìn",
+   "nhan": "giá trị nếu thủy văn kém và trích lập thêm (−16%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: thủy văn, trích lập và pháp lý",
+   "noi_dung": "Kịch bản xấu: thủy văn kém, doanh thu 2027 giảm 15%, biên gộp 68,3% — lãi khoảng 455 tỷ; với P/B 0,6, giá trị khoảng 13,8 nghìn (−16%). Khoản phải thu khó đòi gần 940 tỷ có thể tiếp tục tăng trích lập. Một số dự án điện mặt trời và bất động sản còn vướng pháp lý về giá điện và thủ tục. Dấu hiệu cần lo: trích lập thêm trên 200 tỷ hoặc sản lượng thủy điện giảm mạnh.",
+   "nguon": "Mô hình NSI · FPTS"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Nền lãi điện ổn định với giá dưới sổ sách",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 15%, kịch bản tốt khoảng 24,1 nghìn (+47%), kịch bản xấu khoảng 13,8 nghìn (−16%). Lợi thế là dòng tiền điện đều và nợ vay đang giảm. Luận điểm sai nếu lãi cổ đông 2027 dưới 500 tỷ hoặc trích lập phải thu vượt 1.200 tỷ — khi đó P/B 0,6 mới phù hợp. Cổ đông đang nắm giữ nên theo dõi sản lượng điện và tiến độ nhà máy mới mỗi quý. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "598 tỷ",
+     "ngoai": "597,5 tỷ (−16,1%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "258 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "60,4%",
+     "ngoai": "60,3% (cùng kỳ 69,5%)",
+     "khop": "khop",
+     "nguon": "Stockbiz"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "4.227 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "163 tỷ",
+     "ngoai": "LNST hợp nhất ~228 tỷ (−32,3%)",
+     "khop": "chu_y",
+     "nguon": "Stockbiz",
+     "ghi": "Kho NSI là lãi cổ đông mẹ ~163 tỷ."
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "464 tỷ",
+     "ngoai": "9 tháng 53,4% kế hoạch LNST 1.151 tỷ",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "1.164 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "8.729 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Dự phòng phải thu khó đòi",
+     "nsi": "—",
+     "ngoai": "Gần 940 tỷ (+352 tỷ trong 9 tháng)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Năng lượng",
+    "y": [
+     "Thủy điện, điện mặt trời.",
+     "La Trọng 22 MW.",
+     "Sơn Nham, gió Phước Hữu 2027."
+    ]
+   },
+   {
+    "tieu_de": "Bất động sản",
+    "y": [
+     "Charm Villas 3.",
+     "Green Lane, Linh Trung.",
+     "Bán hàng chậm."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Nợ vay ~4.200 tỷ (giảm).",
+     "Dự phòng ~940 tỷ.",
+     "ROE ~10%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 195 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±2,4 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Nhà máy mới + thủy văn",
+    "dieu_kien": "Vận hành đúng hẹn",
+    "tac_dong": "Gần kịch bản tốt",
+    "neu_tre": "Chậm: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "455",
+      "701",
+      "885"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "23.045",
+      "23.649",
+      "24.101"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,60",
+      "0,80",
+      "1,00"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "13.800",
+      "18.900",
+      "24.100"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,76 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "18.000",
+    "so_gia": "+10%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,60",
+    "gia_tri": "13.800",
+    "so_gia": "−16%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,00",
+    "gia_tri": "24.100",
+    "so_gia": "+47%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±2,4 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,5 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,7 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,5 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Thủy văn kém; doanh thu −15%; biên 68,3%; P/B 0,6.",
+   "ung_ho": "Trích lập; bán hàng chậm; pháp lý.",
+   "phan_bac": "Điện ổn định; nợ giảm; nhà máy mới.",
+   "tac_dong": "Lãi 2027 ~455 tỷ, giá trị ~13,8 nghìn (−16%).",
+   "xac_nhan": "Trích lập > 200 tỷ.",
+   "bac_bo": "Lãi 2027 > 900 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 dưới 500 tỷ.",
+   "Trích lập phải thu vượt 1.200 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp Luật — Hà Đô lợi nhuận quý III giảm hơn 32%",
+    "url": "https://doanhnhan.baophapluat.vn/ha-do-hdg-loi-nhuan-quy-iii-giam-hon-32-du-phong-phai-thu-kho-doi-tang-len-gan-940-ty-dong.html"
+   },
+   {
+    "ten": "vnbusiness — Hà Đô đối mặt áp lực kép",
+    "url": "https://vnbusiness.vn/ha-do-doi-mat-ap-luc-kep-loi-nhuan-giam-du-phong-no-kho-doi-gan-940-ty-dong.html"
+   },
+   {
+    "ten": "Elibook — HDG giãn tiến độ Charm Villas 3",
+    "url": "https://elibook.vn/2026/05/27/hdg-kha-nang-gian-tien-do-ban-hang-o-hado-charm-villas-3-xuong-con-10-15-can-nam-2026/"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 407.0,
+  "bv": 23649,
+  "he": [
+   0.32,
+   1.9,
+   0.8
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1701,
+   701
+  ],
+  "buoc_ln": 25
+ }
+}

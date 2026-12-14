@@ -1,0 +1,290 @@
+{
+ "ma": "VNM",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Nội địa đã tăng trưởng lại ba quý liền, giá rẻ nhất nhiều năm — nhưng giá sữa bột tăng sẽ ăn phần lớn tăng trưởng năm 2027",
+ "mot_cau": "Vinamilk không còn là câu chuyện \"mất thị phần\": doanh thu trong nước đã tăng lại và lãi 9 tháng +31%. Giá hiện tại phản ánh lãi suất cao hơn là doanh nghiệp yếu, nhưng năm 2027 lợi nhuận gần như đi ngang nên phần tăng giá chủ yếu đến từ cổ tức.",
+ "muc": {
+  "A": {
+   "so": "+31%",
+   "nhan": "lãi 9 tháng so cùng kỳ",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp, chất lượng lãi tốt — chỉ có tốc độ đang chậm lại",
+   "noi_dung": "Quý 3 doanh thu 18.465 tỷ (+8,7%), lãi sau thuế 2.962 tỷ (+18%); 9 tháng doanh thu 53.461 tỷ (+14,5%), lãi sau thuế 8.605 tỷ (+30,6%), phần thuộc cổ đông 8.560 tỷ — khớp giữa kho dữ liệu NSI và báo cáo đã soát xét. Lãi có tiền thật đi kèm: tiền thu thật từ kinh doanh quý 3 là 4.272 tỷ, và công ty gần như không vay dài hạn. Điểm cần nói rõ là đà tăng đang chậm lại: quý 3 doanh thu và lãi tăng 8,7% và 18%, so với 17,8% và 38,4% trong nửa đầu năm. Biên lãi gộp quý 3 là 41,4%, thấp hơn mức 42,5% của 9 tháng vì giá nguyên liệu bắt đầu tăng.",
+   "nguon": "BCTC hợp nhất Q3/2026 (kho NSI) · Người Quan Sát 26/11/2026 · Thị trường Tài chính Tiền tệ 9/11/2026"
+  },
+  "B": {
+   "so": "~77%",
+   "nhan": "doanh thu từ thị trường trong nước",
+   "tone": "tot",
+   "tieu_de": "Thương hiệu sữa số một, tái định vị thành công, thêm động lực từ nước ngoài",
+   "noi_dung": "Vinamilk bán sữa nước, sữa chua, sữa bột trẻ em và sữa đặc; khoảng 3/4 doanh thu đến từ trong nước. Doanh thu nội địa quý 3 đạt 14.718 tỷ (+8,8%), 9 tháng 41.313 tỷ (+11,1%), nhờ giá bán bình quân cao hơn, đẩy dòng sản phẩm cao cấp và hiệu ứng từ việc làm mới thương hiệu. Thị trường nước ngoài 9 tháng tăng 27,9% lên 12.148 tỷ (Campuchia, Philippines, Trung Đông), dù quý 3 chỉ còn +8,3%. Mỗi 100 đồng vốn cổ đông làm ra khoảng 30 đồng lãi mỗi năm (ROE) và công ty chia phần lớn lãi thành cổ tức tiền mặt.",
+   "nguon": "Văn Hóa · vnbusiness · Người Quan Sát (ACBS)"
+  },
+  "C": {
+   "so": "~2.950 tỷ",
+   "nhan": "lãi cổ đông cần có ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần dễ đạt; năm 2027 là bài toán giá sữa bột",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.950 tỷ (cùng kỳ 2.840 tỷ) — mức tăng nhẹ, khả thi khi 9 tháng đã hoàn thành gần 88% kế hoạch lãi năm. ACBS dự báo lãi 2026 khoảng 11.400 tỷ, rất gần mô hình NSI. Sang 2027, mô hình cơ sở cho lãi 11.512 tỷ, gần như đi ngang: doanh thu trong nước +5% nhưng giá sữa bột gầy đã tăng 57–77% và thuế giá trị gia tăng quay về 10% từ 1/2027 sẽ đè biên lãi. Công ty chưa công bố kế hoạch 2027 — đây là mốc cần theo dõi vào đầu năm.",
+   "nguon": "Mô hình NSI · Người Quan Sát 26/11/2026 · 24hmoney (họp cổ đông)"
+  },
+  "D": {
+   "so": "+5%",
+   "nhan": "giá trị hợp lý 57,0 nghìn (+ ~8% cổ tức)",
+   "tone": "trung",
+   "tieu_de": "Rẻ so với lịch sử, nhưng đúng giá so với lãi suất hiện nay",
+   "noi_dung": "Ở giá tham chiếu 54.500đ (10/12), VNM khoảng 10 lần lãi 4 quý (P/E — giá chia cho lãi mỗi cổ phiếu), dưới cả mức thấp 10% lịch sử 11,6 và xa trung vị 14,9. NSI không neo vào lịch sử vì lãi suất tiết kiệm đã lên khoảng 8%: một cổ phiếu tăng trưởng chậm phải trả cổ tức cạnh tranh được với tiền gửi. Với P/E 11,5 trên lãi 2027 khoảng 4.957đ/cp, giá trị hợp lý 57,0 nghìn, chỉ cao hơn giá khoảng 5%; cộng cổ tức tiền mặt khoảng 8%/năm thì tổng lợi nhuận kỳ vọng khoảng 13%. Đây là mức của một khoản tiết kiệm tốt, chưa phải cơ hội lớn.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "40,7 nghìn",
+   "nhan": "giá trị nếu biên lãi giảm mạnh (−25%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: chi phí nguyên liệu và thuế đến cùng lúc",
+   "noi_dung": "Kịch bản xấu: giá sữa bột tiếp tục tăng, biên lãi gộp 2027 về 40% trong khi doanh thu trong nước chỉ +2% vì sức mua yếu và thuế giá trị gia tăng lên lại 10%. Lãi 2027 khi đó khoảng 9.938 tỷ (−14%), và nếu thị trường chỉ trả 9,5 lần lợi nhuận thì giá trị khoảng 40,7 nghìn (−25%). Rủi ro thứ hai là lãi suất: nếu lãi tiết kiệm tiếp tục lên, nhà đầu tư sẽ đòi cổ tức cao hơn và P/E còn bị ép thấp nữa. Dấu hiệu cần lo: biên lãi gộp quý dưới 40% hoặc doanh thu trong nước quay về tăng dưới 3%.",
+   "nguon": "Mô hình NSI · ACBS (áp lực giá nguyên liệu)"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "giữ để nhận cổ tức",
+   "tone": "trung",
+   "tieu_de": "Doanh nghiệp tốt ở giá hợp lý — hợp để giữ lấy cổ tức, chưa hợp để mua đuổi",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá khoảng 5%, nhưng phần lớn lợi nhuận cho người nắm giữ là cổ tức khoảng 8%/năm và rủi ro doanh nghiệp thấp. Mua hợp lý hơn khi giá về khoảng 49.500đ (đủ 15% biên an toàn) hoặc khi kế hoạch 2027 cho thấy lãi tăng trở lại. Luận điểm sai nếu doanh thu trong nước hai quý liền tăng dưới 3% hoặc biên gộp dưới 40%. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "18.465 tỷ",
+     "ngoai": "18.465 tỷ (+8,7%)",
+     "khop": "khop",
+     "nguon": "Báo Pháp Luật, Thị trường Tài chính Tiền tệ"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "41,4%",
+     "ngoai": "41,4%",
+     "khop": "khop",
+     "nguon": "Người Quan Sát"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "8.482 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y",
+     "ghi": "Chủ yếu vay ngắn hạn tài trợ vốn lưu động."
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "2.964 tỷ",
+     "ngoai": "LNST hợp nhất 2.962 tỷ (+18%)",
+     "khop": "khop",
+     "nguon": "Thị trường Tài chính Tiền tệ",
+     "ghi": "Kho NSI 2.964 tỷ là phần cổ đông; chênh 2 tỷ do lợi ích thiểu số."
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "8.560 tỷ",
+     "ngoai": "8.560 tỷ (LNST 8.605 tỷ, +30,6%)",
+     "khop": "khop",
+     "nguon": "Vietbao, Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "9.484 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "38.264 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Doanh thu trong nước Q3 / 9 tháng",
+     "nsi": "—",
+     "ngoai": "14.718 tỷ (+8,8%) / 41.313 tỷ (+11,1%)",
+     "khop": "chu_y",
+     "nguon": "Văn Hóa"
+    },
+    {
+     "chi_tieu": "Doanh thu nước ngoài Q3 / 9 tháng",
+     "nsi": "—",
+     "ngoai": "3.747 tỷ (+8,3%) / 12.148 tỷ (+27,9%)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Trong nước",
+    "y": [
+     "Quý 3 +8,8%, 9 tháng +11,1% — ba quý liền tăng trưởng.",
+     "Động lực: giá bán bình quân, sản phẩm cao cấp, thương hiệu mới.",
+     "Ưu tiên của ban lãnh đạo: giữ thị phần."
+    ]
+   },
+   {
+    "tieu_de": "Nước ngoài",
+    "y": [
+     "9 tháng 12.148 tỷ (+27,9%); quý 3 chậm lại còn +8,3%.",
+     "Campuchia (Angkormilk) tăng mạnh.",
+     "Rủi ro vận chuyển sang Trung Đông."
+    ]
+   },
+   {
+    "tieu_de": "Chi phí",
+    "y": [
+     "Biên gộp quý 3 41,4% (9 tháng 42,5%).",
+     "Giá sữa bột gầy +57–77%.",
+     "Thuế giá trị gia tăng về 10% từ 1/2027."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "KQKD quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 2.950 tỷ; biên gộp ≥ 40,5%",
+    "tac_dong": "Biên gộp ±1 điểm ↔ giá trị thay đổi đáng kể (xem độ nhạy)",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "Quý 1/2027",
+    "su_kien": "Kế hoạch kinh doanh 2027",
+    "dieu_kien": "Lãi kế hoạch tăng ≥ 5%",
+    "tac_dong": "Củng cố giả định cơ sở",
+    "neu_tre": "Kế hoạch đi ngang hoặc giảm: hạ về kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "9.938",
+      "11.512",
+      "12.763"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "4.279",
+      "4.957",
+      "5.496"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "9,5",
+      "11,5",
+      "13,5"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "40.700",
+      "57.000",
+      "74.200"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": "Không cộng riêng tiền ròng vì lãi tiền gửi đã nằm trong lợi nhuận."
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 10,0 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "49.600",
+    "so_gia": "−9%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 9,5",
+    "gia_tri": "40.700",
+    "so_gia": "−25%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 13,5",
+    "gia_tri": "74.200",
+    "so_gia": "+36%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±5,5 nghìn/cp",
+   "Chi phí vốn ±1 điểm % ↔ ±8,3 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±3,3 nghìn/cp",
+   "DT nội địa 2027 ±5% ↔ ±3,2 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Chưa tìm được giá mục tiêu công khai cập nhật sau quý 3/2026; ACBS (26/11/2026) dự báo lãi 2026 khoảng 11.400 tỷ.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Giá sữa bột tiếp tục tăng, thuế giá trị gia tăng về 10%, sức mua chững; biên gộp 2027 về 40%, doanh thu trong nước +2%; thị trường trả 9,5 lần lợi nhuận.",
+   "ung_ho": "Đà tăng quý 3 chậm lại rõ; biên gộp quý 3 giảm so với nửa đầu năm; lãi tiết kiệm đã lên ~8%.",
+   "phan_bac": "Nội địa tăng ba quý liền nhờ giá bán và sản phẩm cao cấp; không nợ dài hạn; cổ tức cao giúp giá có sàn.",
+   "tac_dong": "Lãi 2027 ~9.938 tỷ, giá trị ~40,7 nghìn (−25%).",
+   "xac_nhan": "Biên gộp quý < 40% hoặc doanh thu trong nước tăng < 3%.",
+   "bac_bo": "Kế hoạch 2027 tăng lãi và biên gộp quý 4 ≥ 41%."
+  },
+  "sai_khi": [
+   "Doanh thu trong nước hai quý liền tăng dưới 3%.",
+   "Biên lãi gộp quý dưới 40%.",
+   "Cắt cổ tức tiền mặt."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Người Quan Sát — Vinamilk vẫn được dự báo lãi 11.400 tỷ (26/11/2026)",
+    "url": "https://nguoiquansat.vn/truoc-ap-luc-gia-nguyen-lieu-vinamilk-vnm-van-duoc-du-bao-lai-11-400-ty-dong-330295.html"
+   },
+   {
+    "ten": "Thị trường Tài chính Tiền tệ — Vinamilk quý III/2026",
+    "url": "https://thitruongtaichinhtiente.vn/vinamilk-tiep-tuc-tang-truong-doanh-thu-va-dat-nhieu-vinh-danh-trong-nuoc-lan-quoc-te-86898.html"
+   },
+   {
+    "ten": "Văn Hóa — Vinamilk đạt doanh thu 18.465 tỷ quý 3",
+    "url": "https://baovanhoa.vn/vinamilk-dat-doanh-thu-18-465-ti-dong-quy-3-cung-cac-vinh-danh-trong-va-ngoai-nuoc.html"
+   },
+   {
+    "ten": "Báo Pháp Luật — Vinamilk lãi ròng quý III tăng 17%",
+    "url": "https://doanhnhan.baophapluat.vn/sua-viet-nam-vinamilk-lai-rong-quy-iii-tang-17-hoan-thanh-gan-88-ke-hoach-loi-nhuan-nam.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 2322.15,
+  "ln": [
+   4605,
+   20722,
+   11512
+  ],
+  "buoc_ln": 100,
+  "he": [
+   5.5,
+   19.5,
+   11.5
+  ],
+  "buoc_he": 0.5
+ }
+}

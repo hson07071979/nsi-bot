@@ -1,0 +1,298 @@
+{
+ "ma": "KBC",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Quý 3 lãi 911 tỷ nhờ bàn giao 55 ha đất — nhưng tiền lãi vay trả trong quý gần gấp đôi lợi nhuận",
+ "mot_cau": "Kinh Bắc có quỹ đất khu công nghiệp lớn nhất phía Bắc và vừa có quý bàn giao tốt. Nhưng nợ vay lớn và dòng tiền âm kéo dài khiến lợi nhuận kế toán chưa đủ trấn an; giá cổ phiếu gần giá trị hợp lý.",
+ "muc": {
+  "A": {
+   "so": "55 ha",
+   "nhan": "đất khu công nghiệp bàn giao quý 3 (×3,3)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — quý 3 tốt, cả năm vẫn khó đạt kế hoạch",
+   "noi_dung": "Quý 3 doanh thu 3.187 tỷ, lãi thuộc cổ đông 911 tỷ (gấp khoảng 3 lần cùng kỳ) nhờ bàn giao khoảng 55 ha đất khu công nghiệp — trong khi cả 6 tháng đầu năm chỉ khoảng 21 ha — khớp giữa kho dữ liệu NSI và báo cáo công ty. Mảng nhà ở (nhà ở xã hội Nếnh, Tràng Duệ) đóng góp gần 500 tỷ doanh thu (+74%). Nhưng 9 tháng lãi vẫn giảm 23,4% và để đạt kế hoạch năm, quý 4 cần khoảng 1.860 tỷ — gấp đôi quý 3. Tiền lãi vay thực trả trong quý 3 khoảng 1.724 tỷ (gồm phần vốn hóa vào dự án), gần gấp đôi lợi nhuận; tiền kinh doanh âm 6 quý liền và tiền mặt giảm từ hơn 18.000 xuống khoảng 5.100 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Thời báo Tài chính · 24hmoney · Elibook"
+  },
+  "B": {
+   "so": ">4.500 ha",
+   "nhan": "quỹ đất khu công nghiệp",
+   "tone": "tot",
+   "tieu_de": "Chủ đầu tư khu công nghiệp lớn nhất phía Bắc",
+   "noi_dung": "Kinh Bắc sở hữu quỹ đất khu công nghiệp hơn 4.500 ha, gồm các dự án mới Tràng Duệ 3 (653 ha), Tân Tập (654 ha), Phú Bình (675 ha) và Sông Hậu 2 (khoảng 380 ha) dự kiến bàn giao từ 2027, cùng khu đô thị Tràng Cát (Hải Phòng). Dòng vốn FDI kỷ lục vào miền Bắc là lực đỡ chính; tỷ lệ lấp đầy khu công nghiệp phía Bắc khoảng 85%. Lợi nhuận đến theo từng đợt bàn giao lớn nên dao động mạnh giữa các quý. Công ty còn mở rộng sang điện gió.",
+   "nguon": "24hmoney · Báo Pháp Luật · ACBS"
+  },
+  "C": {
+   "so": "~170 ha",
+   "nhan": "backlog đất chưa bàn giao (giữa năm)",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: quý 4 và Tràng Cát",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 574 tỷ (cùng kỳ 608 tỷ) — thận trọng hơn nhiều so với mức 1.860 tỷ mà kế hoạch đòi hỏi; backlog còn khá lớn được kỳ vọng giúp bàn giao thêm trên 30 ha trong quý 4. Năm 2027 mô hình cơ sở cho doanh thu +20%, biên gộp 50,3% — lãi cổ đông khoảng 2.108 tỷ. Mốc quan trọng là việc ghi nhận khu đô thị Tràng Cát (đã bị lùi) và bàn giao đầu tiên ở Tràng Duệ 3.",
+   "nguon": "Mô hình NSI · 24hmoney · Elibook"
+  },
+  "D": {
+   "so": "+5%",
+   "nhan": "giá trị hợp lý 27,6 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,89 — đúng với ROE khoảng 6%",
+   "noi_dung": "Ở giá tham chiếu 26.300đ (10/12), KBC bằng khoảng 0,89 lần sổ sách (P/B), ngay mức thấp 10% lịch sử, và 14 lần lãi 4 quý. NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 32.496đ/cp × 0,85 = 27,6 nghìn, cao hơn giá khoảng 5%. P/B dưới 1 phản ánh ROE khoảng 6% và chi phí vốn cao do nợ vay lớn; ACBS (3/2026) từng đặt mục tiêu 40.200đ với giả định bàn giao nhanh hơn.",
+   "nguon": "Mô hình NSI · ACBS"
+  },
+  "E": {
+   "so": "18,8 nghìn",
+   "nhan": "giá trị nếu bàn giao chậm (−29%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: nợ vay và tiến độ pháp lý",
+   "noi_dung": "Kịch bản xấu: bàn giao chậm, doanh thu 2027 giảm 30%, biên gộp 47,3% — lãi khoảng 978 tỷ; với P/B 0,6, giá trị khoảng 18,8 nghìn (−29%). Nợ vay khoảng 33.800 tỷ (tăng từ khoảng 26.000 tỷ trong 15 tháng), nên mỗi quý bàn giao chậm đồng nghĩa với chi phí lãi tiếp tục cộng dồn. Pháp lý dự án mới và Tràng Cát là điểm nghẽn từng nhiều lần làm lùi kế hoạch. Dấu hiệu cần lo: quý 4 bàn giao dưới 20 ha hoặc nợ vay vượt 36.000 tỷ.",
+   "nguon": "Mô hình NSI · Elibook"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Quỹ đất tốt nhất, nhưng tiền thật chưa theo kịp lợi nhuận",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 5%, kịch bản tốt khoảng 37,0 nghìn (+41%), kịch bản xấu khoảng 18,8 nghìn (−29%). Mua hợp lý hơn khi giá về khoảng 24.000đ (đủ 15% biên an toàn) hoặc khi tiền kinh doanh dương trở lại. Luận điểm (thận trọng) sai nếu năm 2027 bàn giao trên 200 ha và lãi vượt 3.000 tỷ — khi đó P/B 1,1 trở lên là hợp lý. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "3.187 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "1.221 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "54,1%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "33.823 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "911 tỷ",
+     "ngoai": "~937 tỷ (×3)",
+     "khop": "chu_y",
+     "nguon": "Thời báo Tài chính",
+     "ghi": "Số ngoài là LNST hợp nhất; kho NSI là phần cổ đông mẹ 911 tỷ."
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "1.142 tỷ",
+     "ngoai": "9 tháng −23,4%",
+     "khop": "chu_y",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-9.394 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "27.923 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Diện tích bàn giao quý 3",
+     "nsi": "—",
+     "ngoai": "~55 ha (×3,3); 6 tháng đầu năm ~21 ha",
+     "khop": "chu_y",
+     "nguon": "Thời báo Tài chính"
+    },
+    {
+     "chi_tieu": "Tiền lãi vay trả quý 3",
+     "nsi": "—",
+     "ngoai": "~1.724 tỷ",
+     "khop": "chu_y",
+     "nguon": "Elibook"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Khu công nghiệp",
+    "y": [
+     "Quỹ đất >4.500 ha.",
+     "Tràng Duệ 3, Tân Tập, Phú Bình, Sông Hậu 2 từ 2027.",
+     "FDI kỷ lục vào miền Bắc."
+    ]
+   },
+   {
+    "tieu_de": "Nhà ở",
+    "y": [
+     "NOXH Nếnh, Tràng Duệ.",
+     "Khu đô thị Tràng Cát (lùi ghi nhận).",
+     "Doanh thu nhà ở quý 3 ~500 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Nợ vay ~33.800 tỷ.",
+     "Tiền mặt ~5.100 tỷ (từ >18.000).",
+     "Tiền kinh doanh âm 6 quý."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "Bàn giao ≥ 30 ha; LN ≈ 574 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±3,2 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Tràng Cát + Tràng Duệ 3",
+    "dieu_kien": "Ghi nhận đúng hẹn",
+    "tac_dong": "Lãi gần kịch bản tốt",
+    "neu_tre": "Lùi tiếp: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "978",
+      "2.108",
+      "3.149"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "31.297",
+      "32.496",
+      "33.602"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,60",
+      "0,85",
+      "1,10"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "18.800",
+      "27.600",
+      "37.000"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,89 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "28.900",
+    "so_gia": "+10%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,60",
+    "gia_tri": "18.800",
+    "so_gia": "−29%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,10",
+    "gia_tri": "37.000",
+    "so_gia": "+41%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±3,2 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,8 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,9 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": [
+    {
+     "ten": "ACBS (3/2026)",
+     "gia": "40.200"
+    }
+   ]
+  },
+  "bear": {
+   "gia_dinh": "Bàn giao chậm; doanh thu −30%; biên gộp 47,3%; P/B 0,6.",
+   "ung_ho": "Nợ tăng; tiền âm; lãi vay trả lớn hơn lợi nhuận.",
+   "phan_bac": "Quỹ đất lớn nhất; FDI mạnh; quý 3 bàn giao tốt.",
+   "tac_dong": "Lãi 2027 ~978 tỷ, giá trị ~18,8 nghìn (−29%).",
+   "xac_nhan": "Quý 4 bàn giao < 20 ha.",
+   "bac_bo": "Tiền kinh doanh dương."
+  },
+  "sai_khi": [
+   "Năm 2027 bàn giao trên 200 ha và lãi vượt 3.000 tỷ.",
+   "Nợ vay giảm dưới 28.000 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Thời báo Tài chính — Kinh Bắc lãi hơn 937 tỷ trong quý III/2026",
+    "url": "https://thoibaotaichinhvietnam.vn/kinh-bac-lai-hon-937-ty-dong-trong-quy-iii-2026-gap-3-lan-cung-ky-205326.html"
+   },
+   {
+    "ten": "24hmoney — KBC thắng lớn quý III, nợ vay vẫn phình to",
+    "url": "https://24hmoney.vn/news/kbc-thang-lon-quy-iii-no-vay-van-phinh-to-c1a2843634.html"
+   },
+   {
+    "ten": "Elibook — KBC lãi 911 tỷ, trả 1.724 tỷ tiền lãi cùng quý",
+    "url": "https://elibook.vn/2026/10/21/kbc-lai-911-ty-trong-quy-3-tra-1724-ty-tien-lai-cung-quy/"
+   },
+   {
+    "ten": "24hmoney — Thách thức lợi nhuận của Kinh Bắc (quỹ đất)",
+    "url": "https://24hmoney.vn/news/thach-thuc-loi-nhuan-cua-kinh-bac-c1a2821318.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 941.8,
+  "bv": 32496,
+  "he": [
+   0.34,
+   2.0,
+   0.85
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   4216,
+   2108
+  ],
+  "buoc_ln": 25
+ }
+}

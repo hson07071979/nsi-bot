@@ -1,0 +1,294 @@
+{
+ "ma": "PC1",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Xây lắp giảm mạnh, điện và niken gánh khoảng 70% lãi gộp — biến cố lãnh đạo làm chậm hợp đồng mới",
+ "mot_cau": "PC1 có ba mảng: xây lắp điện, phát điện và khai thác niken. Năm 2026 xây lắp đi xuống và có biến cố ở cấp lãnh đạo, nhưng điện và niken vẫn giữ lợi nhuận; NSI thấy giá gần đúng giá trị.",
+ "muc": {
+  "A": {
+   "so": "258 tỷ",
+   "nhan": "lãi cổ đông quý 3 (−14,3%)",
+   "tone": "chu_y",
+   "tieu_de": "Số liệu khớp — doanh thu giảm, lãi hợp nhất vẫn tăng nhẹ",
+   "noi_dung": "Quý 3 doanh thu 2.619 tỷ (−20,1%), lãi trước thuế 474,7 tỷ (+6,5%), lãi sau thuế 416,4 tỷ (+5,6%), nhưng lãi thuộc cổ đông chỉ khoảng 258 tỷ (−14,3%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Xây lắp chỉ còn khoảng 1.077 tỷ doanh thu (−38%), lãi gộp giảm từ 160 xuống 74,5 tỷ. Lãi có đóng góp khoảng 120 tỷ từ thanh lý khoản đầu tư công ty con, liên kết. Tiền kinh doanh quý 3 khoảng 1.289 tỷ; tổng nợ vay khoảng 10.880 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance · DSC · Người Quan Sát"
+  },
+  "B": {
+   "so": "~70%",
+   "nhan": "lãi gộp đến từ điện và niken",
+   "tone": "trung",
+   "tieu_de": "Xây lắp điện, năng lượng, niken và khu công nghiệp",
+   "noi_dung": "Mảng bán điện (thủy điện, điện gió) doanh thu quý 3 khoảng 562 tỷ (+17,5%), lãi gộp khoảng 342 tỷ — gần 47% lãi gộp hợp nhất. Mỏ niken doanh thu khoảng 377 tỷ (−15%) nhưng lãi gộp khoảng 200 tỷ (biên trên 53%) nhờ giá niken thuận lợi, có đối tác bao tiêu toàn bộ sản lượng xuất khẩu. Công ty đầu tư thủy điện Bảo Lạc A và Khu công nghiệp Nhật Bản – Hải Phòng giai đoạn 2. Năm 2026, Chủ tịch Trịnh Văn Tuấn bị khởi tố; bà Trịnh Khánh Linh (sinh năm 1999) giữ chức Chủ tịch từ 24/7/2026.",
+   "nguon": "VietnamFinance · 24hmoney · Người Quan Sát · CafeF"
+  },
+  "C": {
+   "so": "~310 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: hợp đồng mới và trái phiếu",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 309 tỷ (cùng kỳ 543 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 24,3% — lãi cổ đông khoảng 983 tỷ. Xây lắp cần ký mới hợp đồng lưới điện để phục hồi; tiến độ ký mới chậm hơn kỳ vọng trong bối cảnh thay đổi lãnh đạo. Công ty phải thu xếp vốn cho việc mua lại lô trái phiếu khoảng 900 tỷ, tạo thêm áp lực dòng tiền ngắn hạn.",
+   "nguon": "Mô hình NSI · SHS"
+  },
+  "D": {
+   "so": "+7%",
+   "nhan": "giá trị hợp lý 18,7 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/E 7 thấp nhất lịch sử — đúng với rủi ro hiện tại",
+   "noi_dung": "Ở giá tham chiếu 17.500đ (10/12), PC1 khoảng 7,4 lần lãi 4 quý (P/E) và 0,87 lần sổ sách — cả hai ở mức thấp 10% lịch sử. NSI định giá trên lãi 2027 cơ sở khoảng 2.079đ/cp nhân P/E 9: giá trị 18,7 nghìn, cao hơn giá khoảng 7%. DSC đưa giá hợp lý 17.700đ — gần với NSI. Mức P/E thấp phản ánh rủi ro quản trị sau biến cố lãnh đạo và sự sụt giảm của mảng xây lắp, không chỉ là định giá rẻ.",
+   "nguon": "Mô hình NSI · DSC"
+  },
+  "E": {
+   "so": "10,1 nghìn",
+   "nhan": "giá trị nếu niken giảm và xây lắp đứng (−42%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: quản trị, giá niken và nợ vay",
+   "noi_dung": "Kịch bản xấu: giá niken giảm, xây lắp không ký được hợp đồng mới, doanh thu 2027 giảm 5%, biên gộp 22,3% — lãi khoảng 682 tỷ; với P/E 7, giá trị khoảng 10,1 nghìn (−42%). Biến cố pháp lý ở cấp lãnh đạo có thể ảnh hưởng uy tín đấu thầu và khả năng huy động vốn. Nợ vay khoảng 10.880 tỷ cần dòng tiền ổn định từ điện và niken. Dấu hiệu cần lo: giá niken giảm trên 20% hoặc chậm trả trái phiếu.",
+   "nguon": "Mô hình NSI · Người Quan Sát"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Tài sản điện, niken tốt — chờ ổn định lãnh đạo",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 27,3 nghìn (+56%), kịch bản xấu khoảng 10,1 nghìn (−42%). Mua hợp lý hơn khi giá về khoảng 16.000đ hoặc khi xây lắp ký lại hợp đồng lớn và bộ máy lãnh đạo mới ổn định. Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 1.200 tỷ — khi đó P/E 11 là hợp lý. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "2.619 tỷ",
+     "ngoai": "2.619 tỷ (−20,1%)",
+     "khop": "khop",
+     "nguon": "DSC"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "475 tỷ",
+     "ngoai": "475 tỷ (+6,5%)",
+     "khop": "khop",
+     "nguon": "DSC"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "27,6%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "10.880 tỷ",
+     "ngoai": "~10.880 tỷ",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "258 tỷ",
+     "ngoai": "LNST cổ đông mẹ 258 tỷ (−14,3%)",
+     "khop": "khop",
+     "nguon": "DSC"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "569 tỷ",
+     "ngoai": "9 tháng LN +27%",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "2.749 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "9.540 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi gộp quý 3 theo mảng",
+     "nsi": "—",
+     "ngoai": "Điện ~342 tỷ; niken ~200 tỷ; xây lắp 74,5 tỷ",
+     "khop": "chu_y",
+     "nguon": "24hmoney, Người Quan Sát, VietnamFinance"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Điện",
+    "y": [
+     "Thủy điện, điện gió.",
+     "Lãi gộp ~47%.",
+     "Bảo Lạc A đang xây."
+    ]
+   },
+   {
+    "tieu_de": "Niken, KCN",
+    "y": [
+     "Niken biên >53%.",
+     "Bao tiêu xuất khẩu.",
+     "KCN Nhật Bản – Hải Phòng."
+    ]
+   },
+   {
+    "tieu_de": "Quản trị, nợ",
+    "y": [
+     "Chủ tịch mới từ 24/7/2026.",
+     "Nợ vay ~10.880 tỷ.",
+     "Trái phiếu ~900 tỷ."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 310 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±2,1 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Hợp đồng xây lắp mới",
+    "dieu_kien": "Ký lại gói lớn",
+    "tac_dong": "Phục hồi",
+    "neu_tre": "Không: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "682",
+      "983",
+      "1.175"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "1.442",
+      "2.079",
+      "2.484"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "7,0",
+      "9,0",
+      "11,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "10.100",
+      "18.700",
+      "27.300"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 7,4 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "15.400",
+    "so_gia": "−12%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 7,0",
+    "gia_tri": "10.100",
+    "so_gia": "−42%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (6,80)",
+    "gia_tri": "9.800",
+    "so_gia": "−44%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 11,0",
+    "gia_tri": "27.300",
+    "so_gia": "+56%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±2,1 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±1,2 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,4 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": [
+    {
+     "ten": "DSC (11/2026)",
+     "gia": "17.700"
+    }
+   ]
+  },
+  "bear": {
+   "gia_dinh": "Niken giảm; xây lắp đứng; doanh thu −5%; biên 22,3%; P/E 7.",
+   "ung_ho": "Biến cố lãnh đạo; nợ lớn; trái phiếu.",
+   "phan_bac": "Điện, niken lãi tốt; P/E thấp.",
+   "tac_dong": "Lãi 2027 ~682 tỷ, giá trị ~10,1 nghìn (−42%).",
+   "xac_nhan": "Niken −20%.",
+   "bac_bo": "Lãi 2027 > 1.200 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 vượt 1.200 tỷ.",
+   "Xây lắp ký lại hợp đồng lớn trong nửa đầu 2027."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "VietnamFinance — Doanh thu quý III giảm gần 660 tỷ, PC1 vẫn báo lãi tăng",
+    "url": "https://vietnamfinance.vn/doanh-thu-quy-iii-boc-hoi-gan-660-ty-dong-pc1-van-bao-lai-tang-d152923.html"
+   },
+   {
+    "ten": "Người Quan Sát — Những biến số trước thềm năm 2027 của PC1",
+    "url": "https://nguoiquansat.vn/nhung-bien-so-truoc-them-nam-2027-cua-pc1-330958.html"
+   },
+   {
+    "ten": "DSC — PC1 (Q3/2026): Chờ tín hiệu từ mảng điện và bộ máy lãnh đạo mới",
+    "url": "https://www.dsc.com.vn/bao-cao-phan-tich/pc1_capnhat26q3"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 472.82,
+  "ln": [
+   393,
+   1769,
+   983
+  ],
+  "buoc_ln": 10,
+  "he": [
+   3,
+   17,
+   9
+  ],
+  "buoc_he": 0.5
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "ma": "KOS",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Giảm sàn gần 30 phiên vì bán giải chấp, mất khoảng 94% thị giá — lãi gần bằng 0, ROE dưới 1%",
+ "mot_cau": "Cổ phiếu Kosy sụp từ khoảng 38.000đ xuống khoảng 2.400đ do lãnh đạo và các bên liên quan bị bán giải chấp hàng loạt. Kể cả ở giá này, lợi nhuận quá thấp để có cơ sở định giá cao hơn giá hiện tại.",
+ "muc": {
+  "A": {
+   "so": "~0 tỷ",
+   "nhan": "lãi cổ đông quý 3 (kho NSI)",
+   "tone": "xau",
+   "tieu_de": "Số liệu khớp — doanh thu giảm mạnh, lãi gần bằng 0",
+   "noi_dung": "Quý 3 doanh thu khoảng 106 tỷ (cùng kỳ khoảng 352 tỷ), lãi trước thuế khoảng 1 tỷ, lãi thuộc cổ đông gần bằng 0 — khớp giữa kho dữ liệu NSI và báo cáo công ty. Lãi 4 quý gần nhất chỉ khoảng 17 tỷ trên vốn chủ khoảng 2.350 tỷ, tức ROE dưới 1%. Nợ vay khoảng 1.960 tỷ, gần bằng vốn chủ, trong khi tiền mặt chỉ khoảng 5 tỷ. Tồn kho bất động sản lớn và nợ vay là áp lực chính theo báo chí.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness"
+  },
+  "B": {
+   "so": "~94%",
+   "nhan": "mức giảm thị giá từ đỉnh",
+   "tone": "xau",
+   "tieu_de": "Chuỗi giảm sàn kỷ lục do bán giải chấp",
+   "noi_dung": "Từ phiên 21/9/2026, cổ phiếu KOS giảm sàn liên tục (khoảng 29 phiên), từ khoảng 38.000đ xuống khoảng 2.400đ, vốn hóa bốc hơi hàng nghìn tỷ đồng. Nguyên nhân là các công ty chứng khoán hạ tỷ lệ cho vay ký quỹ và bán giải chấp cổ phiếu của Chủ tịch Nguyễn Việt Cường (nắm khoảng 33% vốn), người thân và các công ty liên quan; nhiều phiên trắng bên mua nên lệnh giải chấp không khớp được. Người nhà Chủ tịch từng đăng ký mua 8 triệu cổ phiếu. Kosy hoạt động trong bất động sản và xây dựng, chủ yếu ở các tỉnh phía Bắc.",
+   "nguon": "Viettimes · Báo Pháp Luật · Stockbiz · Tuổi Trẻ"
+  },
+  "C": {
+   "so": "~5 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "xau",
+   "tieu_de": "Mốc gần: dừng giải chấp và cơ cấu sở hữu",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 5 tỷ (cùng kỳ 1 tỷ). Năm 2027 mô hình cơ sở cho doanh thu đi ngang, biên gộp 15,2% — lãi cổ đông chỉ khoảng 21 tỷ. Câu hỏi lớn hơn là cơ cấu sở hữu sau giải chấp: nếu Chủ tịch mất phần lớn cổ phần, quản trị và khả năng vay vốn của công ty có thể thay đổi. Doanh nghiệp cũng phải cân đối dòng tiền cho nợ vay khi bán hàng chậm.",
+   "nguon": "Mô hình NSI · vnbusiness"
+  },
+  "D": {
+   "so": "−9%",
+   "nhan": "giá trị hợp lý 2,2 nghìn",
+   "tone": "xau",
+   "tieu_de": "P/B 0,2 vẫn chưa rẻ với ROE dưới 1%",
+   "noi_dung": "Ở giá tham chiếu 2.410đ (10/12), KOS bằng khoảng 0,22 lần sổ sách (P/B). NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 10.989đ/cp × 0,2 = 2,2 nghìn, thấp hơn giá khoảng 9%. Sổ sách chủ yếu là tồn kho và dự án bất động sản chưa chắc chuyển thành tiền đúng giá trị ghi sổ; với ROE dưới 1% và nợ gần bằng vốn chủ, mức 0,2 lần là phù hợp. P/B lịch sử (khoảng 3,2–3,6) không còn ý nghĩa sau biến cố.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "1,3 nghìn",
+   "nhan": "giá trị nếu lỗ và tài sản bị giảm giá (−46%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: thanh khoản, nợ vay và quản trị",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, lỗ khoảng 31 tỷ; với P/B 0,12, giá trị khoảng 1,3 nghìn (−46%). Thanh khoản cổ phiếu có thể biến mất trong các phiên trắng bên mua, khiến nhà đầu tư không bán được. Nợ vay lớn so với tiền mặt gần như bằng 0 là rủi ro thanh toán. Dấu hiệu cần lo: chậm trả nợ, kiểm toán ngoại trừ hoặc thay đổi lớn về cổ đông kiểm soát.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Tiêu cực",
+   "nhan": "tránh",
+   "tone": "xau",
+   "tieu_de": "Rủi ro rất cao — giá thấp không có nghĩa là rẻ",
+   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 9%, kịch bản tốt khoảng 3,2 nghìn (+33%), kịch bản xấu khoảng 1,3 nghìn (−46%). Cổ phiếu đang chịu tác động của bán giải chấp chứ không phải của kết quả kinh doanh; người mua đang đặt cược vào việc dừng bán tháo. Luận điểm sai nếu doanh nghiệp công bố tái cấu trúc nợ rõ ràng và lãi năm 2027 vượt 150 tỷ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "106 tỷ",
+     "ngoai": "105,67 tỷ (quý 3)",
+     "khop": "khop",
+     "nguon": "Investing"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "1 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "28,3%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "1.962 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "0 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "16 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "66 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "2.353 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Chuỗi giảm sàn",
+     "nsi": "—",
+     "ngoai": "22 phiên đến 20/10; giá ~6.250đ, sau đó tiếp tục giảm",
+     "khop": "chu_y",
+     "nguon": "Viettimes"
+    },
+    {
+     "chi_tieu": "Sở hữu Chủ tịch",
+     "nsi": "—",
+     "ngoai": "~33% vốn (trước giải chấp)",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Hoạt động",
+    "y": [
+     "Bất động sản, xây dựng.",
+     "Các tỉnh phía Bắc.",
+     "Tồn kho lớn."
+    ]
+   },
+   {
+    "tieu_de": "Biến cố",
+    "y": [
+     "Giảm sàn ~29 phiên.",
+     "Bán giải chấp lãnh đạo.",
+     "Nhiều phiên trắng bên mua."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Nợ vay ~1.960 tỷ.",
+     "Tiền mặt ~5 tỷ.",
+     "ROE < 1%."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "Không lỗ; cơ cấu nợ rõ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,1 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Cổ đông kiểm soát",
+    "dieu_kien": "Ổn định",
+    "tac_dong": "Giảm rủi ro",
+    "neu_tre": "Thay đổi lớn: thận trọng."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "-31",
+      "21",
+      "80"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "10.748",
+      "10.989",
+      "11.261"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,12",
+      "0,20",
+      "0,28"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "1.300",
+      "2.200",
+      "3.200"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,22 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "2.400",
+    "so_gia": "0%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,12",
+    "gia_tri": "1.300",
+    "so_gia": "−46%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,28",
+    "gia_tri": "3.200",
+    "so_gia": "+33%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,1 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,7 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,6 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −30%; lỗ; P/B 0,12.",
+   "ung_ho": "Giải chấp; thanh khoản; nợ vay.",
+   "phan_bac": "Giá đã giảm sâu; người nhà mua vào.",
+   "tac_dong": "Lỗ 2027 ~31 tỷ, giá trị ~1,3 nghìn (−46%).",
+   "xac_nhan": "Chậm trả nợ.",
+   "bac_bo": "Lãi 2027 > 150 tỷ."
+  },
+  "sai_khi": [
+   "Tái cấu trúc nợ rõ ràng và lãi 2027 vượt 150 tỷ.",
+   "Cổ đông kiểm soát ổn định trở lại."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Viettimes — Bao giờ chuỗi ngày lau sàn của cổ phiếu Kosy đến hồi kết?",
+    "url": "https://viettimes.vn/bao-gio-chuoi-ngay-lau-san-cua-co-phieu-kosy-den-hoi-ket-post207270.html"
+   },
+   {
+    "ten": "vnbusiness — KOS chưa thoát vòng xoáy giảm sàn",
+    "url": "https://vnbusiness.vn/kos-chua-thoat-vong-xoay-giam-san-ap-luc-giai-chap-gia-tang.html"
+   },
+   {
+    "ten": "Báo Pháp Luật — Doanh nghiệp liên quan Chủ tịch Kosy bị bán giải chấp",
+    "url": "https://doanhnhan.baophapluat.vn/co-phieu-kosy-kos-lao-doc-hang-loat-doanh-nghiep-lien-quan-chu-tich-nguyen-viet-cuong-bi-ban-giai-chap.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 216.5,
+  "bv": 10989,
+  "he": [
+   0.2,
+   0.7,
+   0.2
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1021,
+   21
+  ],
+  "buoc_ln": 25
+ }
+}

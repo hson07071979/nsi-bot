@@ -1,0 +1,303 @@
+{
+ "ma": "TCB",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi quý kỷ lục, ROE 16% — P/B 1,13 chỉ còn dư địa vừa phải khi CASA giảm và nợ xấu nhích lên",
+ "mot_cau": "Techcombank là một trong những ngân hàng chất lượng nhất, lãi quý 3 cao nhất lịch sử. Giá hiện tại phản ánh khá đủ điều đó, nên dư địa tăng chỉ vừa phải.",
+ "muc": {
+  "A": {
+   "so": "10.375 tỷ",
+   "nhan": "lãi trước thuế quý 3 (+25,8%)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — lợi nhuận đa dạng, chất lượng tốt",
+   "noi_dung": "Quý 3 lãi trước thuế 10.375 tỷ (+25,8%), cao nhất theo quý từ trước đến nay; 9 tháng 28.915 tỷ (+23,7%), lãi sau thuế 23.014 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng. Thu nhập lãi thuần quý 3 khoảng 11.700 tỷ (+17,9%), biên lãi (NIM) hồi lên 3,5% từ 3,4% quý 2. Nợ xấu (tính cả tác động CIC) nhích lên 1,36% từ 1,15%, nhưng bao phủ vẫn 107% — bộ đệm dày. Đạt khoảng 77% kế hoạch lãi trước thuế 37.500 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Đại biểu Nhân dân · Báo Pháp Luật"
+  },
+  "B": {
+   "so": "1,32 triệu tỷ",
+   "nhan": "tổng tài sản",
+   "tone": "tot",
+   "tieu_de": "Ngân hàng tư nhân hàng đầu: bán lẻ cao cấp, tiền gửi không kỳ hạn, chứng khoán",
+   "noi_dung": "Techcombank nổi bật với tỷ lệ tiền gửi không kỳ hạn (CASA) cao, khách hàng thu nhập cao và mảng chứng khoán TCBS (quý 3 lãi trước thuế kỷ lục 2.152 tỷ). Thu phí thẻ 9 tháng 1.500 tỷ (+29%), ngoại hối và phái sinh 1.100 tỷ (+27%). Tín dụng tăng nhanh nhờ cho vay dự án hạ tầng. Điểm yếu đi gần đây là CASA thấp hơn nền cuối năm trước, khiến chi phí vốn tăng — ngân hàng bù bằng cách chuyển sang tài sản có lợi suất cao hơn.",
+   "nguon": "Đại biểu Nhân dân · Báo Pháp Luật · Báo Mới"
+  },
+  "C": {
+   "so": "~7.750 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: quý 4 và mức tăng vốn",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 7.752 tỷ (cùng kỳ 6.676 tỷ), thấp hơn quý 3 (7.943 tỷ) — khá an toàn. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +12% và dự phòng khoảng 4.500 tỷ, lãi cổ đông khoảng 33.272 tỷ. Báo chí ghi nhận Techcombank có kế hoạch tăng vốn lớn để mở rộng dư địa tăng trưởng — điều này tốt cho an toàn nhưng có thể làm ROE giảm nhẹ ngắn hạn. Kế hoạch lãi trước thuế 2026 là 37.500 tỷ (kịch bản cơ sở), cần quý 4 khoảng 8.600 tỷ.",
+   "nguon": "Mô hình NSI · Báo Mới · Báo Đầu tư"
+  },
+  "D": {
+   "so": "+12%",
+   "nhan": "giá trị hợp lý 23,5 nghìn",
+   "tone": "trung",
+   "tieu_de": "Hợp lý — có dư địa nhưng chưa nhiều",
+   "noi_dung": "Ở giá tham chiếu 21.050đ (10/12), TCB bằng khoảng 1,13 lần sổ sách (P/B) và 7,8 lần lãi 4 quý (P/E), gần trung vị lịch sử của P/B (1,21). NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 14,5% (thấp hơn nhóm vì chất lượng tài sản tốt) cho P/B 1,05, nhân sổ sách cuối 2027 khoảng 22.424đ/cp = 23,5 nghìn, cao hơn giá khoảng 12%. Mức này chưa đủ 15% biên an toàn mà NSI yêu cầu để gắn nhãn tích cực.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "17,4 nghìn",
+   "nhan": "giá trị nếu nợ xấu tăng mạnh (−17%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: cho vay bất động sản và hạ tầng tập trung",
+   "noi_dung": "Kịch bản xấu: dự phòng 2027 tăng lên khoảng 9.000 tỷ (gấp đôi cơ sở) vì các khoản vay bất động sản và hạ tầng gặp khó, thu nhập lãi chỉ +6% — lãi khoảng 26.409 tỷ; với P/B 0,8, giá trị khoảng 17,4 nghìn (−17%). Techcombank có tỷ trọng cho vay bất động sản cao trong ngành, nên chu kỳ bất động sản là rủi ro lớn nhất. Rủi ro thứ hai là CASA tiếp tục giảm làm biên lãi bị ép. Dấu hiệu cần lo: nợ xấu vượt 2% hoặc NIM quay lại dưới 3,3%.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ giá tốt hơn",
+   "tone": "trung",
+   "tieu_de": "Ngân hàng tốt, giá hợp lý — thiếu biên an toàn",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 29,5 nghìn (+40%), kịch bản xấu khoảng 17,4 nghìn (−17%). Mua hợp lý hơn khi giá về khoảng 20.400đ (đủ 15% biên an toàn). Luận điểm (thận trọng) sai nếu ROE 2027 vượt 18% nhờ TCBS và phí, khi đó P/B cao hơn là xứng đáng và giá trị có thể lên khoảng 28.000đ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "10.375 tỷ",
+     "ngoai": "Quý 3 10.375 tỷ (+25,8%); 9 tháng 28.915 tỷ (+23,7%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Thu nhập lãi thuần Q3",
+     "nsi": "11.700 tỷ",
+     "ngoai": "Quý 3 11,7 nghìn tỷ (+17,9%)",
+     "khop": "khop",
+     "nguon": "Đại biểu Nhân dân"
+    },
+    {
+     "chi_tieu": "Lãi từ dịch vụ Q3",
+     "nsi": "3.615 tỷ",
+     "ngoai": "Phí thẻ 9 tháng 1,5 nghìn tỷ (+29%)",
+     "khop": "chu_y",
+     "nguon": "Đại biểu Nhân dân"
+    },
+    {
+     "chi_tieu": "Chi phí dự phòng Q3",
+     "nsi": "917 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "7.943 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "21.964 tỷ",
+     "ngoai": "LNST 9 tháng 23.014 tỷ (+21,3%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "197.325 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ xấu / bao phủ",
+     "nsi": "—",
+     "ngoai": "1,36% (Q2: 1,15%) / 107%",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "LNTT quý 3 kỷ lục 10.375 tỷ.",
+     "NIM 3,4% → 3,5%.",
+     "ROE 12 tháng 16,3%."
+    ]
+   },
+   {
+    "tieu_de": "Nguồn thu",
+    "y": [
+     "Phí thẻ +29%; ngoại hối, phái sinh +27%.",
+     "TCBS quý 3 lãi trước thuế 2.152 tỷ (kỷ lục).",
+     "Cho vay hạ tầng tăng mạnh."
+    ]
+   },
+   {
+    "tieu_de": "Rủi ro",
+    "y": [
+     "CASA thấp hơn nền cuối năm trước.",
+     "Nợ xấu 1,15% → 1,36%.",
+     "Tỷ trọng bất động sản cao."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 7.750 tỷ; NIM ≥ 3,4%",
+    "tac_dong": "P/B ±0,1 ↔ ±2,2 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Kế hoạch tăng vốn",
+    "dieu_kien": "Hoàn tất, ROE ≥ 15%",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "ROE giảm: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "26.409",
+      "33.272",
+      "36.515"
+     ]
+    },
+    {
+     "ten": "ROE 2027 (%)",
+     "gt": [
+      "12,1%",
+      "15,0%",
+      "16,3%"
+     ]
+    },
+    {
+     "ten": "Chi phí vốn (%)",
+     "gt": [
+      "16,0%",
+      "14,5%",
+      "13,0%"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "21.778",
+      "22.424",
+      "22.729"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,80",
+      "1,05",
+      "1,30"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "17.400",
+      "23.500",
+      "29.500"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 7,5 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 1,13 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "25.300",
+    "so_gia": "+20%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,80",
+    "gia_tri": "17.400",
+    "so_gia": "−17%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/B thấp nhất từ 2022 (0,77)",
+    "gia_tri": "16.800",
+    "so_gia": "−20%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,30",
+    "gia_tri": "29.500",
+    "so_gia": "+40%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±2,2 nghìn/cp",
+   "Chi phí vốn ±1 điểm % ↔ ±2,8 nghìn/cp",
+   "NIM ±0,1 điểm % ↔ ±0,8 nghìn/cp",
+   "Dự phòng 2026E ±20% ↔ ±0,4 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Dự phòng ~9.000 tỷ; thu nhập lãi +6%; P/B 0,8.",
+   "ung_ho": "Tập trung bất động sản; CASA giảm; nợ xấu nhích lên.",
+   "phan_bac": "Bao phủ 107%; NIM hồi; TCBS kỷ lục; đa dạng phí.",
+   "tac_dong": "Lãi 2027 ~26.409 tỷ, giá trị ~17,4 nghìn (−17%).",
+   "xac_nhan": "Nợ xấu > 2% hoặc NIM < 3,3%.",
+   "bac_bo": "ROE 2027 > 18%."
+  },
+  "sai_khi": [
+   "ROE 2027 vượt 18%.",
+   "Lãi trước thuế 2026 vượt 39.000 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "24hmoney — TCB báo lãi gần 29.000 tỷ sau 9 tháng",
+    "url": "https://24hmoney.vn/news/tcb-bao-lai-gan-29-000-ty-sau-9-thang-lap-ky-luc-moi-c1a2847799.html"
+   },
+   {
+    "ten": "Đại biểu Nhân dân — Techcombank 9 tháng tiến sát 29.000 tỷ",
+    "url": "https://daibieunhandan.vn/loi-nhuan-9-thang-tien-sat-29-000-ty-dong-techcombank-tiep-tuc-but-pha-10434999.html"
+   },
+   {
+    "ten": "Báo Pháp Luật — Techcombank lập kỷ lục lợi nhuận theo quý",
+    "url": "https://doanhnhan.baophapluat.vn/techcombank-tcb-lap-ky-luc-loi-nhuan-theo-quy-giai-ngan-manh-tay-cho-cac-du-an-ha-tang.html"
+   },
+   {
+    "ten": "Báo Mới — Techcombank: tăng tốc trong bài toán chi phí vốn",
+    "url": "https://baomoi.com/techcombank-tang-toc-trong-bai-toan-chi-phi-von-c55718921.epi"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 10629.4,
+  "bv": 22424,
+  "he": [
+   0.42,
+   2.4,
+   1.05
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   66544,
+   33272
+  ],
+  "buoc_ln": 500
+ }
+}

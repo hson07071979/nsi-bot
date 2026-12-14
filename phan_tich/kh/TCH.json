@@ -1,0 +1,297 @@
+{
+ "ma": "TCH",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026 (quý 2 năm tài chính 2026)",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Bắt đầu bàn giao đại dự án ở Hải Phòng, lãi quý gấp 13 lần — lợi nhuận đến theo đợt nên định giá theo sổ sách",
+ "mot_cau": "Hoàng Huy vừa bước vào giai đoạn ghi nhận các dự án lớn ở Hải Phòng sau nhiều năm chờ, với hơn 6.000 tỷ tiền khách trả trước. Giá hiện dưới sổ sách nhưng chỉ cao hơn giá trị hợp lý của NSI một chút, vì lợi nhuận bất động sản lên xuống theo đợt.",
+ "muc": {
+  "A": {
+   "so": "48,8%",
+   "nhan": "biên lãi gộp quý 3 (cao nhất 3 năm)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — lãi đến từ đợt bàn giao đầu tiên của New City II",
+   "noi_dung": "Quý 3 năm 2026 (quý 2 theo năm tài chính của công ty, từ 1/4) doanh thu 1.958 tỷ (gấp 5,7 lần cùng kỳ), lãi trước thuế 929 tỷ, lãi thuộc cổ đông 538 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Gần như toàn bộ doanh thu (khoảng 1.954 tỷ) đến từ bàn giao nhà thấp tầng ở dự án Hoàng Huy New City II, biên lãi gộp 48,8% là cao nhất 3 năm. Phần lãi thuộc cổ đông thiểu số lớn vì dự án nằm ở công ty con không sở hữu 100%. Tiền thu thật từ kinh doanh vẫn âm (quý 3: −1.483 tỷ) do công ty đang dồn tiền xây dựng các dự án tiếp theo.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Mekong ASEAN"
+  },
+  "B": {
+   "so": ">6.100 tỷ",
+   "nhan": "tiền khách trả trước (31/3/2026)",
+   "tone": "tot",
+   "tieu_de": "Chủ đầu tư bất động sản Hải Phòng, không vay nợ",
+   "noi_dung": "Hoàng Huy phát triển nhà ở và căn hộ tại Hải Phòng (New City I–II, Green River, Hoàng Huy Commerce H1–H2, Grand Tower) và có mảng phân phối ô tô, linh kiện. Lãi bất động sản chỉ ghi nhận khi bàn giao, nên giai đoạn 2024–2025 lợi nhuận thấp vì dự án cũ đã giao hết, dự án mới chưa xong. Tiền khách trả trước hơn 6.100 tỷ (cuối 3/2026) cho thấy hàng đã bán thật, chủ yếu ở New City II, Green River và tòa H2. Công ty gần như không vay nợ, vốn chủ khoảng 15.300 tỷ — điểm khác biệt lớn so với nhiều doanh nghiệp bất động sản khác.",
+   "nguon": "SHS (5/2026) · ABS · kho NSI"
+  },
+  "C": {
+   "so": "~320 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: tiếp tục bàn giao New City II và Green River",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 317 tỷ, thấp hơn quý 3 vì giả định tốc độ bàn giao chậm lại; nếu New City II và Green River tiếp tục bàn giao như quý 3 thì con số có thể cao hơn. Dự án Green River đang có chi phí dở dang khoảng 2.558 tỷ và tòa H2 khoảng 556 tỷ — đây là nguồn ghi nhận cho 2027. Mô hình cơ sở cho lãi 2027 khoảng 933 tỷ. Công ty cũng đang rót khoảng 3.000 tỷ vào hai dự án mới, cho thấy quỹ dự án được bổ sung tiếp.",
+   "nguon": "Mô hình NSI · Mekong ASEAN"
+  },
+  "D": {
+   "so": "+4%",
+   "nhan": "giá trị hợp lý 12,4 nghìn",
+   "tone": "trung",
+   "tieu_de": "Dưới sổ sách — nhưng lãi trên vốn còn thấp",
+   "noi_dung": "Ở giá tham chiếu 11.950đ (10/12), TCH bằng khoảng 0,78 lần giá trị sổ sách (P/B), gần trung vị lịch sử 0,83. Vì lãi đến theo đợt, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 16.476đ/cp × 0,75 = 12,4 nghìn, chỉ cao hơn giá khoảng 4%. P/B dưới 1 phản ánh lãi trên vốn bình quân thấp (ROE 4 quý khoảng 5%), vì vốn chủ lớn nhưng lợi nhuận chỉ bùng lên khi có đợt bàn giao.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "8,1 nghìn",
+   "nhan": "giá trị nếu bán hàng chậm (−32%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: phụ thuộc một thị trường và tiến độ bàn giao",
+   "noi_dung": "Kịch bản xấu: bàn giao 2027 chậm, doanh thu giảm 40%, biên gộp về 40,5% và thị trường chỉ trả 0,5 lần sổ sách — giá trị khoảng 8,1 nghìn (−32%). Toàn bộ dự án tập trung ở Hải Phòng, nên thị trường địa phương chững lại là rủi ro trực tiếp. Ngoài ra, công ty đang dùng nhiều tiền cho dự án mới; nếu tiền khách trả trước giảm mà vẫn phải đầu tư tiếp, dòng tiền sẽ chịu áp lực dù hiện không vay. Dấu hiệu cần lo: tiền khách trả trước giảm hai quý liền.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chưa đủ biên an toàn",
+   "tone": "trung",
+   "tieu_de": "Giai đoạn ghi nhận đã bắt đầu, nhưng giá đã phản ánh phần lớn",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá khoảng 4%, kịch bản tốt cao hơn khoảng 42%. Mua hợp lý hơn khi giá về khoảng 10.800đ (đủ 15% biên an toàn) hoặc khi lãi trên vốn bền vững trên 8% cho thấy P/B cao hơn là xứng đáng. Luận điểm sai nếu tiền khách trả trước giảm mạnh hoặc New City II chậm bàn giao — vì đó là nguồn lãi chính của 2026–2027. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "1.958 tỷ",
+     "ngoai": "1.958 tỷ (×5,7)",
+     "khop": "khop",
+     "nguon": "Mekong ASEAN"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "929 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "48,8%",
+     "ngoai": "48,8%",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "0 tỷ",
+     "ngoai": "Gần như không vay",
+     "khop": "khop",
+     "nguon": "kho NSI"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "538 tỷ",
+     "ngoai": "~538 tỷ (+1.237%)",
+     "khop": "khop",
+     "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "744 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y",
+     "ghi": "Năm tài chính của TCH bắt đầu 1/4; số 9 tháng dương lịch không phải kỳ báo cáo của công ty."
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-2.608 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "15.280 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền khách trả trước 31/3/2026",
+     "nsi": "—",
+     "ngoai": ">6.100 tỷ",
+     "khop": "chu_y",
+     "nguon": "SHS (5/2026)"
+    },
+    {
+     "chi_tieu": "Dở dang Green River / H2",
+     "nsi": "—",
+     "ngoai": "2.558 tỷ / 555,5 tỷ",
+     "khop": "chu_y",
+     "nguon": "Mekong ASEAN"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Dự án",
+    "y": [
+     "New City II: bắt đầu bàn giao thấp tầng quý 3 (~1.954 tỷ doanh thu).",
+     "Green River, Commerce H2: nguồn ghi nhận tiếp theo.",
+     "Rót ~3.000 tỷ vào hai dự án mới."
+    ]
+   },
+   {
+    "tieu_de": "Tài chính",
+    "y": [
+     "Gần như không vay; vốn chủ ~15.300 tỷ.",
+     "Tiền khách trả trước >6.100 tỷ.",
+     "Tiền kinh doanh âm do đầu tư xây dựng."
+    ]
+   },
+   {
+    "tieu_de": "Khác",
+    "y": [
+     "Mảng ô tô, linh kiện.",
+     "Năm tài chính từ 1/4.",
+     "Toàn bộ dự án ở Hải Phòng."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "KQKD quý 4/2026",
+    "dieu_kien": "LN cổ đông ≈ 320 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,6 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Bàn giao Green River, H2",
+    "dieu_kien": "Đúng tiến độ",
+    "tac_dong": "Lãi 2027 gần kịch bản tốt",
+    "neu_tre": "Trễ: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "591",
+      "933",
+      "1.412"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "16.135",
+      "16.476",
+      "16.953"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,50",
+      "0,75",
+      "1,00"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "8.100",
+      "12.400",
+      "17.000"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,78 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "12.900",
+    "so_gia": "+8%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,50",
+    "gia_tri": "8.100",
+    "so_gia": "−32%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/B thấp nhất từ 2022 (0,38)",
+    "gia_tri": "6.100",
+    "so_gia": "−49%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,00",
+    "gia_tri": "17.000",
+    "so_gia": "+42%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,6 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,3 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,6 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Bàn giao 2027 chậm; doanh thu −40%; biên gộp 40,5%; P/B 0,5.",
+   "ung_ho": "Lãi tập trung một thị trường; tiền kinh doanh âm; ROE thấp.",
+   "phan_bac": "Tiền khách trả trước lớn; không nợ vay; biên gộp cao.",
+   "tac_dong": "Giá trị ~8,1 nghìn (−32%).",
+   "xac_nhan": "Tiền khách trả trước giảm hai quý liền.",
+   "bac_bo": "Bàn giao Green River đúng hẹn."
+  },
+  "sai_khi": [
+   "Tiền khách trả trước giảm hai quý liền.",
+   "New City II chậm bàn giao."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "24hmoney — TCH quý III/2026: bắt đầu hạch toán đại dự án",
+    "url": "https://24hmoney.vn/news/tch-quy-iii-2026-bat-dau-hach-toan-dai-du-an-c30a2856170.html"
+   },
+   {
+    "ten": "Mekong ASEAN — Hoàng Huy báo lãi tăng 13 lần, rót 3.000 tỷ vào hai dự án mới",
+    "url": "https://mekongasean.vn/hoang-huy-bao-lai-tang-13-lan-rot-3000-ty-dong-vao-hai-du-an-moi-61282.html"
+   },
+   {
+    "ten": "SHS — Báo cáo cập nhật TCH (5/2026)",
+    "url": "https://s3-storage.shs.com.vn/shs-website/Bao_cao_Cap_nhat_TCH_T5_2026_31fe03518e.pdf"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 1003.3,
+  "bv": 16476,
+  "he": [
+   0.3,
+   1.8,
+   0.75
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1933,
+   933
+  ],
+  "buoc_ln": 25
+ }
+}
