@@ -1,0 +1,305 @@
+{
+ "ma": "KLB",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "ROE khoảng 22% nhưng lãi quý 3 −13%, hơn một nửa dư nợ là xây dựng — P/B 1,45 đã cao hơn hẳn lịch sử",
+ "mot_cau": "KienlongBank là ngân hàng nhỏ có lợi nhuận tăng mạnh hai năm qua, nhưng quý 3 lãi giảm, nợ xấu tăng và dư nợ tập trung vào ngành xây dựng. Giá cổ phiếu đã gấp khoảng 1,5 lần sổ sách; NSI thấy giá cao hơn giá trị hợp lý khoảng 6%.",
+ "muc": {
+  "A": {
+   "so": "537 tỷ",
+   "nhan": "lãi trước thuế quý 3 (−13%)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — 9 tháng tăng, quý 3 giảm",
+   "noi_dung": "Quý 3 lãi trước thuế 537 tỷ (−12,7%; −17,9% so với quý 2), lãi sau thuế 429 tỷ — khớp giữa kho dữ liệu NSI và báo cáo ngân hàng. 9 tháng lãi trước thuế khoảng 1.712 tỷ (+11,5%), tổng thu nhập 3.669 tỷ (chỉ +3,4%) trong khi chi phí hoạt động +14,2%. Thu nhập lãi thuần quý 3 giảm còn 874 tỷ khi chi phí vốn tăng. Nợ xấu nhóm 3–5 tăng 16,7% lên khoảng 1.557 tỷ (tỷ lệ dưới 2%, bao phủ khoảng 81%).",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Mekong ASEAN · vnbusiness"
+  },
+  "B": {
+   "so": "52,4%",
+   "nhan": "tỷ trọng dư nợ ngành xây dựng",
+   "tone": "chu_y",
+   "tieu_de": "Ngân hàng nhỏ, tín dụng tập trung",
+   "noi_dung": "KienlongBank có tổng tài sản khoảng 115.968 tỷ (+18,7% so với cùng kỳ), dư nợ cho vay 78.465 tỷ (+9,6%). Đáng chú ý, cho vay ngành xây dựng tăng gần 25% lên khoảng 41.093 tỷ, chiếm 52,4% tổng dư nợ — mức tập trung cao. Thu ngoài lãi 9 tháng tăng 62% lên 543 tỷ. Báo cáo soát xét bán niên có ý kiến ngoại trừ về khoản phải thu hơn 343 tỷ từ giao dịch chờ xử lý; ngân hàng cho biết đã trích lập đủ. Quý 3 ngân hàng giảm 1.078 nhân sự.",
+   "nguon": "VietnamFinance · vnbusiness · Mekong ASEAN"
+  },
+  "C": {
+   "so": "~401 tỷ",
+   "nhan": "lãi mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: chi phí vốn và nợ xấu cuối năm",
+   "noi_dung": "Mô hình cần lãi quý 4 khoảng 401 tỷ (cùng kỳ 628 tỷ), tức cả năm khoảng 1.770 tỷ. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +12%, dự phòng khoảng 613 tỷ — lãi khoảng 1.929 tỷ, ROE khoảng 17–18%. Với chi phí vốn khoảng 16,5%, P/B tương xứng là khoảng 1,1. Biến số chính là chi phí huy động (đang tăng nhanh hơn lãi cho vay) và chất lượng nhóm khách hàng xây dựng.",
+   "nguon": "Mô hình NSI"
+  },
+  "D": {
+   "so": "−6%",
+   "nhan": "giá trị hợp lý 17,7 nghìn",
+   "tone": "xau",
+   "tieu_de": "P/B 1,45 — cao hơn trung vị lịch sử (0,92) khoảng 60%",
+   "noi_dung": "Ở giá tham chiếu 18.900đ (11/12), KLB khoảng 1,45 lần sổ sách (P/B) và 7,1 lần lãi 4 quý, cao hơn nhiều trung vị lịch sử về P/B (0,92). NSI định giá ngân hàng theo P/B tương xứng giữa ROE và chi phí vốn: ROE 2027 khoảng 17–18% so với chi phí vốn khoảng 16,5% cho ra P/B 1,1. Nhân với sổ sách cuối 2027 khoảng 16.105đ/cp, giá trị là 17,7 nghìn, thấp hơn giá khoảng 6%. Thị trường đã trả đủ cho giai đoạn lợi nhuận tăng mạnh.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "13,2 nghìn",
+   "nhan": "giá trị nếu nợ xây dựng xấu đi (−30%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: tập trung xây dựng, chi phí vốn, kiểm toán",
+   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +5%, dự phòng khoảng 836 tỷ và chi phí vốn 18% — lãi khoảng 1.524 tỷ, P/B 0,85, giá trị khoảng 13,2 nghìn (−30%). Hơn một nửa dư nợ vào xây dựng khiến ngân hàng nhạy với chu kỳ đầu tư công và bất động sản. Khoản phải thu 343 tỷ bị kiểm toán ngoại trừ cho thấy rủi ro kiểm soát nội bộ. Dấu hiệu cần lo: nợ xấu vượt 2,5% hoặc lãi quý dưới 400 tỷ.",
+   "nguon": "Mô hình NSI · vnbusiness"
+  },
+  "F": {
+   "so": "Tiêu cực",
+   "nhan": "chưa mua",
+   "tone": "xau",
+   "tieu_de": "Ngân hàng sinh lời tốt, nhưng giá đã đi trước và rủi ro tập trung cao",
+   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 6%, kịch bản tốt khoảng 22,2 nghìn (+17%), kịch bản xấu khoảng 13,2 nghìn (−30%). KLB có ROE cao, nhưng mức tăng trưởng đã chậm lại và rủi ro tập trung tín dụng làm phần thưởng không tương xứng ở P/B 1,45. Luận điểm này sai nếu ROE 2027 giữ trên 20% với nợ xấu dưới 1,5%, hoặc giá về dưới khoảng 16 nghìn. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "537 tỷ",
+     "ngoai": "Quý 3 537 tỷ (−12,7%); 9 tháng 1.712 tỷ (+11,5%)",
+     "khop": "khop",
+     "nguon": "Mekong ASEAN · VietnamFinance"
+    },
+    {
+     "chi_tieu": "Thu nhập lãi thuần Q3",
+     "nsi": "874 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi từ dịch vụ Q3",
+     "nsi": "134 tỷ",
+     "ngoai": "Thu ngoài lãi 9 tháng 543 tỷ (+62%)",
+     "khop": "chu_y",
+     "nguon": "VNBA"
+    },
+    {
+     "chi_tieu": "Chi phí dự phòng Q3",
+     "nsi": "67 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "429 tỷ",
+     "ngoai": "LNST quý 3 429 tỷ (−12,8%)",
+     "khop": "khop",
+     "nguon": "Mekong ASEAN"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "1.369 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "9.733 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ xấu nhóm 3–5",
+     "nsi": "—",
+     "ngoai": "1.557,5 tỷ (+16,7%)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness"
+    },
+    {
+     "chi_tieu": "Dư nợ xây dựng",
+     "nsi": "—",
+     "ngoai": "41.093 tỷ (52,4%)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi −13%.",
+     "9 tháng +11,5%.",
+     "Chi phí +14%."
+    ]
+   },
+   {
+    "tieu_de": "Rủi ro",
+    "y": [
+     "Xây dựng 52% dư nợ.",
+     "Nợ xấu +16,7%.",
+     "Ngoại trừ 343 tỷ."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B ~1,45.",
+     "ROE ~22%.",
+     "P/E ~7."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 401 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,6 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Nợ xấu",
+    "dieu_kien": "< 2%",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Trên 2,5%: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "1.524",
+      "1.929",
+      "2.156"
+     ]
+    },
+    {
+     "ten": "ROE 2027 (%)",
+     "gt": [
+      "14,0%",
+      "17,4%",
+      "19,2%"
+     ]
+    },
+    {
+     "ten": "Chi phí vốn (%)",
+     "gt": [
+      "18,0%",
+      "16,5%",
+      "15,0%"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "15.565",
+      "16.105",
+      "16.409"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,85",
+      "1,10",
+      "1,35"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "13.200",
+      "17.700",
+      "22.200"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,9 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 1,45 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "23.400",
+    "so_gia": "+24%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,85",
+    "gia_tri": "13.200",
+    "so_gia": "−30%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/B thấp nhất từ 2022 (0,64)",
+    "gia_tri": "10.000",
+    "so_gia": "−47%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 1,35",
+    "gia_tri": "22.200",
+    "so_gia": "+17%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,6 nghìn/cp",
+   "Chi phí vốn ±1 điểm % ↔ ±1,7 nghìn/cp",
+   "NIM ±0,1 điểm % ↔ ±0,9 nghìn/cp",
+   "Dự phòng 2026E ±20% ↔ ±0,8 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Thu nhập lãi +5%; dự phòng ~836 tỷ; chi phí vốn 18%; P/B 0,85.",
+   "ung_ho": "Tập trung xây dựng; chi phí vốn; kiểm toán.",
+   "phan_bac": "ROE cao; thu ngoài lãi tăng; nợ xấu thấp.",
+   "tac_dong": "Lãi 2027 ~1.524 tỷ, giá trị ~13,2 nghìn (−30%).",
+   "xac_nhan": "Nợ xấu > 2,5%.",
+   "bac_bo": "ROE > 20%."
+  },
+  "sai_khi": [
+   "ROE 2027 giữ trên 20% với nợ xấu dưới 1,5%.",
+   "Giá về dưới khoảng 16 nghìn (nâng lên quan sát)."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "VietnamFinance — KienlongBank lãi hơn 1.712 tỷ sau 9 tháng",
+    "url": "https://vietnamfinance.vn/kienlongbank-bao-lai-hon-1712-ty-sau-9-thang-tang-115-d152664.html"
+   },
+   {
+    "ten": "vnbusiness — Nợ xấu KienlongBank tăng 16,7%, dư nợ xây dựng vượt 41.000 tỷ",
+    "url": "https://vnbusiness.vn/no-xau-kienlongbank-tang-167-du-no-xay-dung-vuot-41000-ty-dong.html"
+   },
+   {
+    "ten": "Mekong ASEAN — KienlongBank giảm hơn 1.000 nhân sự quý 3",
+    "url": "https://mekongasean.vn/kienlongbank-giam-hon-1000-nhan-su-trong-quy-3-thu-nhap-binh-quan-tang-61137.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 749.0,
+  "bv": 16105,
+  "he": [
+   0.44,
+   2.5,
+   1.1
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   3858,
+   1929
+  ],
+  "buoc_ln": 25
+ }
+}

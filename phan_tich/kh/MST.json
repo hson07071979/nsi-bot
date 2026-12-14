@@ -1,0 +1,281 @@
+{
+ "ma": "MST",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Doanh thu xây lắp +38% nhưng biên gộp chỉ khoảng 3–4%, lãi khoảng 10 tỷ/quý — tiền kinh doanh âm liên tục, P/B 0,77",
+ "mot_cau": "Đầu tư MST là nhà thầu xây lắp điện và hạ tầng nhỏ, vừa trúng đấu giá một dự án đất và đang huy động trái phiếu. Lợi nhuận rất mỏng so với vốn và dòng tiền âm; giá cổ phiếu gần bằng giá trị hợp lý trên sổ sách, nên NSI giữ nhãn quan sát.",
+ "muc": {
+  "A": {
+   "so": "11 tỷ",
+   "nhan": "lãi cổ đông quý 3 (+120%)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — doanh thu tăng, biên rất mỏng",
+   "noi_dung": "Quý 3 doanh thu khoảng 528 tỷ (+38%), lãi gộp chỉ 19 tỷ (biên khoảng 3,6%), lãi trước thuế 13 tỷ và lãi cổ đông 11 tỷ (+120% từ nền thấp) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi cổ đông khoảng 28 tỷ. Tiền kinh doanh âm bốn quý liền, tổng khoảng 687 tỷ, và tiền mặt chỉ còn khoảng 5 tỷ. Vay khoảng 594 tỷ so với vốn chủ 1.198 tỷ (đã tăng khoảng 306 tỷ cuối 2025 sau đợt phát hành).",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp luật"
+  },
+  "B": {
+   "so": "Dự án nghìn tỷ",
+   "nhan": "vừa trúng đấu giá đất",
+   "tone": "chu_y",
+   "tieu_de": "Nhà thầu xây lắp nhỏ chuyển sang làm dự án",
+   "noi_dung": "MST làm xây lắp hệ thống điện, chiếu sáng và hạ tầng giao thông, thường nhận thầu phụ với biên lợi nhuận thấp và thanh quyết toán chậm. Công ty vừa trúng đấu giá đất một dự án quy mô nghìn tỷ và lên phương án phát hành trái phiếu, cùng đại hội cổ đông bất thường năm 2026. Việc chuyển sang làm chủ đầu tư cần vốn lớn so với quy mô hiện tại. Chỉ số Altman Z khoảng 1,34 cho thấy sức khỏe tài chính ở vùng rủi ro.",
+   "nguon": "Báo Pháp luật · Simplize · Stockanalysis"
+  },
+  "C": {
+   "so": "~10 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: huy động vốn cho dự án",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 10 tỷ (cùng kỳ 7 tỷ), tức cả năm khoảng 38 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp chỉ 2,1% và thu nhập khác khoảng 15 tỷ — lãi cổ đông khoảng 39 tỷ, ROE khoảng 3%. Dự án đất mới chưa được đưa vào mô hình vì chưa có kế hoạch triển khai và nguồn vốn rõ ràng. Vì lợi nhuận quá mỏng, NSI định giá theo sổ sách.",
+   "nguon": "Mô hình NSI"
+  },
+  "D": {
+   "so": "−5%",
+   "nhan": "giá trị hợp lý 7,7 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,77 — cao hơn trung vị lịch sử (0,59)",
+   "noi_dung": "Ở giá tham chiếu 8.100đ (11/12), MST khoảng 0,77 lần sổ sách (P/B) và 27 lần lãi 4 quý (P/E), cao hơn trung vị lịch sử về P/B (0,59). NSI định giá theo P/B 0,7 nhân sổ sách cuối 2027 khoảng 10.978đ/cp: giá trị 7,7 nghìn, thấp hơn giá khoảng 5% — ngay sát ngưỡng nhãn tiêu cực. Giá hiện tại đang phản ánh một phần kỳ vọng vào dự án đất mới trúng đấu giá.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "5,4 nghìn",
+   "nhan": "giá trị nếu dòng tiền xấu thêm (−33%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: dòng tiền, thanh quyết toán, đòn bẩy",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 10%, biên gộp 1,6% — lãi khoảng 25 tỷ; với P/B 0,5, giá trị khoảng 5,4 nghìn (−33%). Tiền kinh doanh âm liên tục cho thấy công ty đang ứng vốn cho công trình mà chưa thu được tiền; nếu chủ đầu tư chậm thanh toán, áp lực vay tăng nhanh. Dự án đất mới và trái phiếu làm đòn bẩy tăng. Dấu hiệu cần lo: lỗ quý hoặc vay vượt 1.000 tỷ.",
+   "nguon": "Mô hình NSI · Stockanalysis"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chưa mua",
+   "tone": "trung",
+   "tieu_de": "Giá gần giá trị, nhưng chất lượng lợi nhuận thấp",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở thấp hơn giá khoảng 5%, kịch bản tốt khoảng 10,0 nghìn (+23%), kịch bản xấu khoảng 5,4 nghìn (−33%). MST là cổ phiếu nhỏ, biên mỏng, dòng tiền âm, và câu chuyện dự án mới còn sơ khai. Luận điểm này sai nếu dự án đất đưa lãi cổ đông 2027 vượt 100 tỷ, hoặc tiền kinh doanh dương trở lại hai quý liền. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "528 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "13 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "3,6%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "594 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "11 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "28 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-687 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "1.198 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Altman Z-Score",
+     "nsi": "—",
+     "ngoai": "1,34",
+     "khop": "chu_y",
+     "nguon": "Stockanalysis"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi 11 tỷ.",
+     "Biên ~3,6%.",
+     "Tiền 4 quý âm."
+    ]
+   },
+   {
+    "tieu_de": "Dự án",
+    "y": [
+     "Trúng đấu giá đất.",
+     "Phát hành trái phiếu.",
+     "ĐHĐCĐ bất thường."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B ~0,77.",
+     "ROE ~3%.",
+     "Tiền ~5 tỷ."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 10 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,1 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Tiền kinh doanh",
+    "dieu_kien": "Dương",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Âm tiếp: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "25",
+      "39",
+      "52"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "10.858",
+      "10.978",
+      "11.095"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,50",
+      "0,70",
+      "0,90"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "5.400",
+      "7.700",
+      "10.000"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,77 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "8.500",
+    "so_gia": "+4%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,50",
+    "gia_tri": "5.400",
+    "so_gia": "−33%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/B thấp nhất từ 2022 (0,32)",
+    "gia_tri": "3.500",
+    "so_gia": "−57%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,90",
+    "gia_tri": "10.000",
+    "so_gia": "+23%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,1 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±3,4 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,4 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −10%; biên 1,6%; P/B 0,5.",
+   "ung_ho": "Dòng tiền; thanh quyết toán; đòn bẩy.",
+   "phan_bac": "Dự án đất; doanh thu tăng; vốn mới.",
+   "tac_dong": "Lãi 2027 ~25 tỷ, giá trị ~5,4 nghìn (−33%).",
+   "xac_nhan": "Lỗ quý.",
+   "bac_bo": "Lãi 2027 > 100 tỷ."
+  },
+  "sai_khi": [
+   "Dự án đất đưa lãi cổ đông 2027 vượt 100 tỷ.",
+   "Tiền kinh doanh dương hai quý liền."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp luật — MST trúng đấu giá dự án nghìn tỷ",
+    "url": "https://doanhnhan.baophapluat.vn/dau-tu-mst-mst-trung-dau-gia-du-an-nghin-ty-chot-lich-hop-dai-hoi-co-dong-bat-thuong.html"
+   },
+   {
+    "ten": "Stockanalysis — Chỉ số MST",
+    "url": "https://stockanalysis.com/quote/hnx/MST/statistics"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 113.6,
+  "bv": 10978,
+  "he": [
+   0.28,
+   1.7,
+   0.7
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1039,
+   39
+  ],
+  "buoc_ln": 25
+ }
+}

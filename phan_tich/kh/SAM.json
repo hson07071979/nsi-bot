@@ -1,0 +1,277 @@
+{
+ "ma": "SAM",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Doanh thu cáp điện tăng nhanh nhưng biên gộp chỉ khoảng 4–7%, ROE khoảng 3% — P/B 0,51 bằng đáy lịch sử",
+ "mot_cau": "SAM Holdings sở hữu Dây và Cáp Sacom (khoảng 30% thị phần cáp quang) cùng các khoản đầu tư bất động sản, du lịch. Doanh thu tăng mạnh nhưng lãi mỏng; giá cổ phiếu chỉ khoảng nửa sổ sách và cao hơn giá trị hợp lý khoảng 11% về phía tích cực, nên NSI giữ nhãn quan sát.",
+ "muc": {
+  "A": {
+   "so": "41 tỷ",
+   "nhan": "lãi cổ đông quý 3 (gấp ~3,4 lần)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — biên cải thiện từ nền thấp",
+   "noi_dung": "Quý 3 doanh thu khoảng 1.633 tỷ (+6%), lãi gộp 116 tỷ (biên khoảng 7,1%, tăng mạnh từ 3–4% các quý trước), lãi trước thuế 61 tỷ và lãi cổ đông khoảng 41 tỷ, gấp khoảng 3,4 lần cùng kỳ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi cổ đông khoảng 93 tỷ. Vay ngắn hạn khoảng 1.644 tỷ so với vốn chủ 4.834 tỷ; công ty mẹ bảo lãnh cho Sacom vay vốn lưu động tại nhiều ngân hàng. Tiền kinh doanh 4 quý âm khoảng 570 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · Stockbiz"
+  },
+  "B": {
+   "so": "~30%",
+   "nhan": "thị phần cáp quang cả nước",
+   "tone": "trung",
+   "tieu_de": "Cáp điện, cáp quang và đầu tư đa ngành",
+   "noi_dung": "Mảng cốt lõi của SAM là Dây và Cáp Sacom (sở hữu 99,92%), chiếm khoảng 30% thị phần cáp quang với khách hàng như Viettel, FPT, VNPT, SCTV và xuất khẩu tới hơn 11 nước. Ngoài ra công ty đầu tư bất động sản du lịch (Capella Quảng Nam), nhà ở (Địa ốc Sacom – SLD) và nông lâm nghiệp. Tháng 6/2026, SAM hoàn tất chào bán quyền mua tỷ lệ 10000:3645 giá 10.000đ, nâng vốn điều lệ lên khoảng 4.027,5 tỷ. Phần lớn doanh thu là dây cáp điện thương mại biên thấp.",
+   "nguon": "Vietstock · Simplize · Stockbiz"
+  },
+  "C": {
+   "so": "~36 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: giữ được biên quý 3",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 36 tỷ (cùng kỳ 50 tỷ), tức cả năm khoảng 129 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 4,3% — lãi cổ đông khoảng 139 tỷ, ROE chỉ khoảng 2,9%. Nếu biên quý 3 (khoảng 7%) giữ được, lãi có thể cao hơn mô hình đáng kể. Các khoản đầu tư bất động sản du lịch chưa tạo dòng tiền ổn định. Vì lợi nhuận mỏng so với vốn, NSI định giá theo sổ sách.",
+   "nguon": "Mô hình NSI"
+  },
+  "D": {
+   "so": "+11%",
+   "nhan": "giá trị hợp lý 6,8 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,51 — bằng đáy lịch sử",
+   "noi_dung": "Ở giá tham chiếu 6.150đ (11/12), SAM khoảng 0,51 lần sổ sách (P/B) và 17,4 lần lãi 4 quý, bằng mức thấp 10% lịch sử (0,50) và sát trung vị (0,55). NSI định giá theo P/B 0,55 nhân sổ sách cuối 2027 khoảng 12.436đ/cp: giá trị 6,8 nghìn, cao hơn giá khoảng 11%. Thị trường định giá SAM thấp suốt nhiều năm vì ROE thấp và cấu trúc tập đoàn đa ngành khó đánh giá.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "4,9 nghìn",
+   "nhan": "giá trị nếu biên về lại 3–4% (−20%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: giá đồng, vốn lưu động, đầu tư ngoài ngành",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 3,8% — lãi cổ đông khoảng 97 tỷ; với P/B 0,4, giá trị khoảng 4,9 nghìn (−20%). Biên mảng dây cáp phụ thuộc giá đồng, nhôm; doanh thu tăng nhanh kéo vốn lưu động và vay ngắn hạn tăng theo. Các dự án bất động sản du lịch ngốn vốn nhưng chưa sinh lời. Dấu hiệu cần lo: biên gộp quý dưới 4% hoặc vay ngắn hạn vượt 2.000 tỷ.",
+   "nguon": "Mô hình NSI · Báo Pháp luật"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ biên ổn định",
+   "tone": "trung",
+   "tieu_de": "Rẻ trên sổ sách, nhưng ROE thấp kéo dài",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 11%, kịch bản tốt khoảng 8,8 nghìn (+43%), kịch bản xấu khoảng 4,9 nghìn (−20%). Quý 3 là tín hiệu biên cải thiện rõ (khoảng 7,1% so với 3–4% trước đó), nhưng một quý chưa đủ để kết luận. Luận điểm này sai nếu biên gộp giữ trên 6% ba quý liền (lãi 2027 có thể vượt 180 tỷ), hoặc lãi 2027 dưới 90 tỷ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "1.633 tỷ",
+     "ngoai": "Quý 1 ~1.775,4 tỷ (+52,6%)",
+     "khop": "khop",
+     "nguon": "Stockbiz"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "61 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "7,1%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "1.851 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "41 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "93 tỷ",
+     "ngoai": "Quý 1 LNST ~15,3 tỷ (gấp 2,7) — gồm cổ đông thiểu số",
+     "khop": "chu_y",
+     "nguon": "Stockbiz"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "-570 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "4.834 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn điều lệ sau chào bán (6/2026)",
+     "nsi": "—",
+     "ngoai": "~4.027,5 tỷ",
+     "khop": "chu_y",
+     "nguon": "Vietstock"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi ~41 tỷ.",
+     "Biên ~7,1%.",
+     "Tiền 4 quý âm."
+    ]
+   },
+   {
+    "tieu_de": "Mảng",
+    "y": [
+     "Cáp quang ~30%.",
+     "Dây cáp điện.",
+     "BĐS du lịch."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/B ~0,51.",
+     "ROE ~3%.",
+     "Vốn mới 6/2026."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 36 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,2 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Biên gộp",
+    "dieu_kien": "≥ 5%",
+    "tac_dong": "Xem lại nhãn",
+    "neu_tre": "Dưới 4%: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "97",
+      "139",
+      "178"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "12.332",
+      "12.436",
+      "12.533"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,40",
+      "0,55",
+      "0,70"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "4.900",
+      "6.800",
+      "8.800"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,51 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "6.300",
+    "so_gia": "+3%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,40",
+    "gia_tri": "4.900",
+    "so_gia": "−20%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,70",
+    "gia_tri": "8.800",
+    "so_gia": "+43%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,2 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±2,7 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,6 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −5%; biên 3,8%; P/B 0,4.",
+   "ung_ho": "Giá đồng; vốn lưu động; đầu tư ngoài ngành.",
+   "phan_bac": "Cáp quang dẫn đầu; P/B đáy; vốn mới.",
+   "tac_dong": "Lãi 2027 ~97 tỷ, giá trị ~4,9 nghìn (−20%).",
+   "xac_nhan": "Biên < 4%.",
+   "bac_bo": "Lãi 2027 > 180 tỷ."
+  },
+  "sai_khi": [
+   "Biên gộp giữ trên 6% ba quý liền.",
+   "Lãi cổ đông 2027 dưới 90 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Vietstock — Hồ sơ SAM Holdings",
+    "url": "https://finance.vietstock.vn/SAM/ho-so-doanh-nghiep.htm"
+   },
+   {
+    "ten": "Stockbiz — SAM bảo lãnh cho công ty con vay vốn",
+    "url": "https://stockbiz.vn/tin-tuc/sam-sam-holdings-bao-lanh-cho-cong-ty-con-vay-von-tai-ngan-hang/40257910"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 402.8,
+  "bv": 12436,
+  "he": [
+   0.22,
+   1.4,
+   0.55
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1139,
+   139
+  ],
+  "buoc_ln": 25
+ }
+}

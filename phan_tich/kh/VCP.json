@@ -1,0 +1,282 @@
+{
+ "ma": "VCP",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi quý 3 gần gấp đôi lên khoảng 245 tỷ nhờ năm nước tốt, ROE khoảng 25%, P/E 4 — đổi lại nợ tăng vì mua thêm thủy điện",
+ "mot_cau": "VCP là doanh nghiệp thủy điện (tiền thân Thủy điện Cửa Đạt) đang mở rộng bằng mua lại nhà máy. Năm 2026 thủy văn thuận lợi đẩy lãi lên cao kỷ lục; mô hình NSI đã giả định năm 2027 kém nước hơn và vẫn thấy dư địa khoảng 36%.",
+ "muc": {
+  "A": {
+   "so": "245 tỷ",
+   "nhan": "lãi cổ đông quý 3 (+96%)",
+   "tone": "tot",
+   "tieu_de": "Số liệu khớp — năm nước tốt, lãi kỷ lục",
+   "noi_dung": "Quý 3 doanh thu khoảng 826 tỷ (+31%), lãi gộp 348 tỷ (biên khoảng 42%), lãi trước thuế 288 tỷ và lãi cổ đông 245 tỷ (+96%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Quý 2 lãi cổ đông 177,7 tỷ (+72%); 9 tháng khoảng 563 tỷ. Tiền kinh doanh quý 3 dương khoảng 764 tỷ. Nhưng vay dài hạn tăng từ 2.749 lên 3.603 tỷ trong quý 3 để mua dự án mới; tổng nợ phải trả chiếm khoảng 61% nguồn vốn.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · DNSE · VCCI"
+  },
+  "B": {
+   "so": "51%",
+   "nhan": "Thủy điện Linh Linh (Nậm Khóa 3) mua bằng trái phiếu",
+   "tone": "trung",
+   "tieu_de": "Thủy điện mở rộng bằng M&A",
+   "noi_dung": "VCP vận hành các nhà máy thủy điện như Cửa Đạt (Thanh Hóa) và Đăk Robaye (vận hành từ 1/2025), cùng mảng xử lý chất thải. Công ty phát hành lô trái phiếu 500 tỷ lãi suất 10–10,2%/năm để mua 51% Thủy điện Linh Linh (Nậm Khóa 3, 28 MW, Lào Cai) và vay ngân hàng cho cụm thủy điện Đăk Lô 1–3. Phần lớn dự án mới chưa tạo dòng tiền ngay. Lãi vay bình quân 7,5–10,2%/năm tạo áp lực khi thủy văn kém.",
+   "nguon": "VCCI · FPTS"
+  },
+  "C": {
+   "so": "~229 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "tot",
+   "tieu_de": "Mốc gần: quý 4 và thủy văn 2027",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 229 tỷ (cùng kỳ 138 tỷ), tức cả năm 2026 khoảng 792 tỷ. Năm 2027 mô hình cơ sở thận trọng: doanh thu giảm 15% khi thủy văn trở lại bình thường hoặc kém (El Nino), biên gộp 37,3% — lãi cổ đông khoảng 585 tỷ, giảm khoảng 26%. Đây là giả định quan trọng: thủy điện có năm nước tốt, năm nước xấu, nên định giá dựa trên năm bình thường. Chi phí lãi vay tăng theo nợ mới.",
+   "nguon": "Mô hình NSI · VCCI"
+  },
+  "D": {
+   "so": "+36%",
+   "nhan": "giá trị hợp lý 45,3 nghìn",
+   "tone": "tot",
+   "tieu_de": "P/E 4,0 — sát đáy lịch sử (3,9)",
+   "noi_dung": "Ở giá tham chiếu 33.400đ (11/12), VCP khoảng 4,0 lần lãi 4 quý (P/E) và 0,86 lần sổ sách, sát mức thấp 10% lịch sử (3,9) và dưới trung vị 6,6. NSI định giá trên lãi 2027 cơ sở khoảng 6.977đ/cp — đã giảm khoảng 26% so với 2026 — nhân P/E 6,5: giá trị 45,3 nghìn, cao hơn giá khoảng 36%. Ngay cả khi lãi giảm về mức năm nước xấu, P/E hiện tại vẫn thấp so với ngành điện.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "22,1 nghìn",
+   "nhan": "giá trị nếu thủy văn rất kém (−34%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: thủy văn, nợ M&A, giá điện",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 34,3% — lãi cổ đông khoảng 370 tỷ; với P/E 5, giá trị khoảng 22,1 nghìn (−34%). Thủy văn là biến số không kiểm soát được, và chu kỳ El Nino có thể làm sản lượng giảm mạnh. Nợ vay khoảng 4.282 tỷ với lãi suất tới 10%/năm, trong khi các nhà máy mới chưa có dòng tiền. Dấu hiệu cần lo: sản lượng quý giảm trên 25% hoặc nợ vay vượt 5.000 tỷ.",
+   "nguon": "Mô hình NSI · VCCI"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Rẻ ngay cả khi tính năm nước bình thường",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 36%, kịch bản tốt khoảng 77,1 nghìn (+131%), kịch bản xấu khoảng 22,1 nghìn (−34%). Mô hình đã trừ phần lãi do năm nước tốt, nên mức rẻ không dựa vào thủy văn thuận lợi tiếp diễn. Luận điểm này sai nếu lãi cổ đông 2027 dưới 400 tỷ, hoặc các thương vụ M&A làm nợ vay vượt 5.000 tỷ mà không tăng sản lượng tương ứng. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "826 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "288 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "42,1%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "4.282 tỷ",
+     "ngoai": "Dư vay 3.436,86 tỷ (30/6)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "245 tỷ",
+     "ngoai": "Quý 2 LNST 177,7 tỷ (+72%)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "563 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "1.151 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "3.270 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Trái phiếu M&A",
+     "nsi": "—",
+     "ngoai": "500 tỷ, lãi 10–10,2%",
+     "khop": "chu_y",
+     "nguon": "VCCI"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi +96%.",
+     "Năm nước tốt.",
+     "Tiền quý 3 dương."
+    ]
+   },
+   {
+    "tieu_de": "Mở rộng",
+    "y": [
+     "Nậm Khóa 3.",
+     "Đăk Lô 1–3.",
+     "Đăk Robaye."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/E ~4.",
+     "ROE ~25%.",
+     "Nợ ~4.282 tỷ."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 229 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±7,0 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Thủy văn",
+    "dieu_kien": "Bình thường",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "El Nino mạnh: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "370",
+      "585",
+      "807"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "4.417",
+      "6.977",
+      "9.634"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "5,0",
+      "6,5",
+      "8,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "22.100",
+      "45.300",
+      "77.100"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 4,0 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "27.900",
+    "so_gia": "−16%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 5,0",
+    "gia_tri": "22.100",
+    "so_gia": "−34%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (3,20)",
+    "gia_tri": "14.100",
+    "so_gia": "−58%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 8,0",
+    "gia_tri": "77.100",
+    "so_gia": "+131%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±7,0 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±1,7 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±3,2 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −30%; biên 34,3%; P/E 5.",
+   "ung_ho": "Thủy văn; nợ M&A; giá điện.",
+   "phan_bac": "ROE cao; nhà máy mới; P/E đáy.",
+   "tac_dong": "Lãi 2027 ~370 tỷ, giá trị ~22,1 nghìn (−34%).",
+   "xac_nhan": "Sản lượng −25%.",
+   "bac_bo": "Lãi 2027 > 800 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 dưới 400 tỷ.",
+   "Nợ vay vượt 5.000 tỷ mà sản lượng không tăng tương ứng."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "VCCI — VCP Holding và bài toán vốn cho tham vọng M&A",
+    "url": "https://vcci.com.vn/en/news/vcp-holding-va-bai-toan-von-cho-tham-vong-ma"
+   },
+   {
+    "ten": "DNSE — BCTC quý 2/2026 VCP",
+    "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-vcp-loi-nhuan-sau-thue-cong-ty-me-q22026-tang-7201-so-voi-cung-ky-dat-1777-ty-dong-35256294"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 83.85,
+  "ln": [
+   234,
+   1053,
+   585
+  ],
+  "buoc_ln": 10,
+  "he": [
+   3,
+   14.5,
+   6.5
+  ],
+  "buoc_he": 0.5
+ }
+}

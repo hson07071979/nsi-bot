@@ -1,0 +1,289 @@
+{
+ "ma": "VFS",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi quý 3 giảm 37%, sắp chào bán 139,9 triệu cổ phiếu giá 10.000đ — cao hơn giá thị trường, pha loãng sổ sách",
+ "mot_cau": "Chứng khoán Nhất Việt sống chủ yếu nhờ tự doanh và cho vay ký quỹ, lãi 9 tháng mới đạt khoảng nửa kế hoạch. Công ty đang chào bán gần gấp đôi số cổ phiếu ở giá 10.000đ để tăng vốn; P/B 0,77 trông rẻ nhưng sổ sách mỗi cổ phiếu sẽ giảm sau đợt phát hành, nên NSI giữ nhãn quan sát.",
+ "muc": {
+  "A": {
+   "so": "25 tỷ",
+   "nhan": "lãi cổ đông quý 3 (−37%)",
+   "tone": "xau",
+   "tieu_de": "Số liệu khớp — lãi giảm ba quý liền",
+   "noi_dung": "Quý 3 doanh thu khoảng 157 tỷ (+11%) nhưng lãi trước thuế 31 tỷ và lãi cổ đông 25 tỷ (−37%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Quý 1 lãi 25,5 tỷ (−19,5%), 6 tháng 56 tỷ (−16%); 9 tháng khoảng 81 tỷ, mới đạt khoảng 49% kế hoạch lãi sau thuế 163,8 tỷ. Vay ngắn hạn tăng lại lên khoảng 4.029 tỷ, gấp khoảng 2,2 lần vốn chủ 1.800 tỷ. Tiền kinh doanh quý 3 âm khoảng 1.518 tỷ khi công ty mở rộng cho vay và danh mục tài sản tài chính.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · DNSE · Báo Pháp luật"
+  },
+  "B": {
+   "so": "52,5%",
+   "nhan": "tỷ trọng doanh thu tự doanh (2025)",
+   "tone": "chu_y",
+   "tieu_de": "Công ty chứng khoán nhỏ, phụ thuộc tự doanh",
+   "noi_dung": "VFS là công ty chứng khoán quy mô nhỏ niêm yết HNX, năm 2025 doanh thu tự doanh chiếm khoảng 52,5%, dịch vụ tài chính (cho vay ký quỹ) khoảng 30%, môi giới khoảng 14%. Mô hình dựa vào tự doanh khiến lợi nhuận dao động theo thị trường. Công ty vừa tăng vốn lên 1.500 tỷ qua trả cổ tức cổ phiếu và có kế hoạch triển khai phái sinh. Trước đây VFS từng bị xử phạt vì cho người nội bộ vay sai quy định và cho khách rút tiền vượt sức mua.",
+   "nguon": "Báo Đầu tư · Tinnhanhchungkhoan · Stockbiz"
+  },
+  "C": {
+   "so": "139,9 triệu cp",
+   "nhan": "chào bán giá 10.000đ (chốt quyền 7/12)",
+   "tone": "chu_y",
+   "tieu_de": "Mốc gần: kết quả đợt chào bán",
+   "noi_dung": "VFS chốt quyền ngày 7/12/2026 để chào bán 139,9 triệu cổ phiếu giá 10.000đ, dự kiến thu khoảng 1.399 tỷ cho tự doanh và cho vay ký quỹ. Giá thị trường khoảng 9.000đ thấp hơn giá chào bán, nên cổ đông ít có động lực mua — rủi ro đợt phát hành không bán hết. Nếu thành công, vốn chủ tăng lên khoảng 3.200 tỷ nhưng sổ sách mỗi cổ phiếu giảm từ khoảng 12.000đ xuống khoảng 11.000đ. Mô hình cơ sở cần lãi quý 4 khoảng 41 tỷ và lãi 2027 khoảng 136 tỷ.",
+   "nguon": "Báo Pháp luật · Mô hình NSI"
+  },
+  "D": {
+   "so": "+7%",
+   "nhan": "giá trị hợp lý 9,6 nghìn",
+   "tone": "trung",
+   "tieu_de": "P/B 0,77 — rẻ, nhưng sẽ pha loãng",
+   "noi_dung": "Ở giá tham chiếu 9.000đ (11/12), VFS khoảng 0,77 lần sổ sách (P/B) và 11,2 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử (0,91). NSI định giá theo P/B 0,75 — tương xứng ROE khoảng 7% — nhân sổ sách cuối 2027 khoảng 12.838đ/cp: giá trị 9,6 nghìn, cao hơn giá khoảng 7%. Nếu tính đủ pha loãng của đợt chào bán, sổ sách mỗi cổ phiếu chỉ khoảng 11.000đ và giá trị ở P/B 0,75 vào khoảng 8,3 nghìn, thấp hơn giá khoảng 8%.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "7,3 nghìn",
+   "nhan": "giá trị nếu tự doanh lỗ (−19%)",
+   "tone": "xau",
+   "tieu_de": "Rủi ro: tự doanh, đòn bẩy, phát hành",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 59,8% và chi phí tài chính khoảng 234 tỷ — lãi chỉ khoảng 27 tỷ; với P/B 0,60, giá trị khoảng 7,3 nghìn (−19%). Tự doanh chiếm hơn nửa doanh thu nên một quý thị trường giảm mạnh có thể làm lỗ. Đòn bẩy vay gấp hơn 2 lần vốn chủ, trong khi lịch sử tuân thủ từng có sai phạm. Dấu hiệu cần lo: đợt chào bán bán được dưới một nửa, hoặc lãi quý dưới 15 tỷ.",
+   "nguon": "Mô hình NSI · Báo Đầu tư"
+  },
+  "F": {
+   "so": "Quan sát",
+   "nhan": "chờ kết quả phát hành",
+   "tone": "chu_y",
+   "tieu_de": "Rẻ trên sổ sách hiện tại, đắt hơn trên sổ sách sau pha loãng",
+   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 12,0 nghìn (+33%), kịch bản xấu khoảng 7,3 nghìn (−19%). Đợt chào bán sẽ quyết định: thành công thì vốn lớn hơn nhưng ROE và sổ sách mỗi cổ phiếu đều giảm trong ngắn hạn; thất bại thì kế hoạch tăng trưởng chậm lại. Luận điểm này sai nếu ROE sau tăng vốn vượt 10% trong năm 2027, hoặc lãi 2027 dưới 60 tỷ. Xem lại chậm nhất 15/2/2027.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "157 tỷ",
+     "ngoai": "Quý 1 130,16 tỷ (+39,6%)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "31 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "71,3%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "4.029 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "25 tỷ",
+     "ngoai": "Quý 3 giảm hơn 37%",
+     "khop": "khop",
+     "nguon": "Báo Pháp luật"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "81 tỷ",
+     "ngoai": "6 tháng 56,01 tỷ (−16%)",
+     "khop": "khop",
+     "nguon": "DNSE"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "752 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "1.800 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Chào bán (chốt 7/12/2026)",
+     "nsi": "—",
+     "ngoai": "139,9 triệu cp × 10.000đ",
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật"
+    },
+    {
+     "chi_tieu": "Kế hoạch 2026",
+     "nsi": "—",
+     "ngoai": "DT 609 tỷ, LNST 163,8 tỷ",
+     "khop": "chu_y",
+     "nguon": "Báo Đầu tư"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi −37%.",
+     "9 tháng ~49% kế hoạch.",
+     "Tiền quý 3 âm."
+    ]
+   },
+   {
+    "tieu_de": "Mô hình",
+    "y": [
+     "Tự doanh ~52,5%.",
+     "Cho vay ký quỹ ~30%.",
+     "Môi giới ~14%."
+    ]
+   },
+   {
+    "tieu_de": "Vốn",
+    "y": [
+     "Chào bán 139,9 triệu cp.",
+     "Giá 10.000đ.",
+     "Vay ~2,2 lần vốn chủ."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Đầu 2027",
+    "su_kien": "Kết quả chào bán",
+    "dieu_kien": "Bán hết",
+    "tac_dong": "Sổ sách/cp ~11.000đ",
+    "neu_tre": "Dưới một nửa: xem lại."
+   },
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 41 tỷ",
+    "tac_dong": "P/B ±0,1 ↔ ±1,3 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "27",
+      "136",
+      "212"
+     ]
+    },
+    {
+     "ten": "Sổ sách/cp cuối 2027 (đ)",
+     "gt": [
+      "12.132",
+      "12.838",
+      "13.331"
+     ]
+    },
+    {
+     "ten": "P/B",
+     "gt": [
+      "0,60",
+      "0,75",
+      "0,90"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "7.300",
+      "9.600",
+      "12.000"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/B 0,77 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "9.900",
+    "so_gia": "+10%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/B 0,60",
+    "gia_tri": "7.300",
+    "so_gia": "−19%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/B 0,90",
+    "gia_tri": "12.000",
+    "so_gia": "+33%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/B ±0,1 lần ↔ ±1,3 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±0,4 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,2 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −15%; biên 59,8%; P/B 0,60.",
+   "ung_ho": "Tự doanh; đòn bẩy; pha loãng.",
+   "phan_bac": "P/B thấp; vốn mới; phái sinh.",
+   "tac_dong": "Lãi 2027 ~27 tỷ, giá trị ~7,3 nghìn (−19%).",
+   "xac_nhan": "Lãi quý < 15 tỷ.",
+   "bac_bo": "ROE > 10%."
+  },
+  "sai_khi": [
+   "ROE sau tăng vốn vượt 10% trong năm 2027.",
+   "Lãi cổ đông 2027 dưới 60 tỷ."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "Báo Pháp luật — VFS chốt quyền chào bán 139,9 triệu cổ phiếu",
+    "url": "https://doanhnhan.baophapluat.vn/chung-khoan-nhat-viet-vfs-chot-quyen-chao-ban-139-9-trieu-co-phieu-tang-von-vuot-2-938-ty-dong-lai-quy-iii-giam-hon-37.html"
+   },
+   {
+    "ten": "Báo Đầu tư — ĐHĐCĐ Chứng khoán Nhất Việt 2026",
+    "url": "https://baodautu.vn/dhdcd-chung-khoan-nhat-viet-tiep-tuc-ke-hoach-tang-von-chuan-bi-buoc-vao-mang-phai-sinh-d570669.html"
+   },
+   {
+    "ten": "DNSE — BCTC quý 2/2026 VFS",
+    "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-vfs-giai-doan-kho-khan-6-thang-dau-nam-loi-nhuan-giam-1599-so-voi-cung-ky-35249316"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pb",
+  "cp": 154.0,
+  "bv": 12838,
+  "he": [
+   0.3,
+   1.8,
+   0.75
+  ],
+  "buoc_he": 0.05,
+  "ln": [
+   0,
+   1136,
+   136
+  ],
+  "buoc_ln": 25
+ }
+}

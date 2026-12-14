@@ -1,0 +1,286 @@
+{
+ "ma": "ANV",
+ "cap_nhat": "2026-12-14",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "tieu_de": "Lãi quý 3 giảm 27% về khoảng 207 tỷ khi giá cá tra hạ nhiệt — P/E 5,6, rẻ so với chuỗi khép kín",
+ "mot_cau": "Nam Việt là doanh nghiệp cá tra có chuỗi khép kín từ giống, thức ăn tới chế biến xuất khẩu. Lợi nhuận đã giảm từ đỉnh khoảng 330 tỷ/quý khi biên co lại, nhưng giá cổ phiếu chỉ khoảng 5,6 lần lãi; NSI thấy dư địa khoảng 22%.",
+ "muc": {
+  "A": {
+   "so": "207 tỷ",
+   "nhan": "lãi cổ đông quý 3 (−27%)",
+   "tone": "trung",
+   "tieu_de": "Số liệu khớp — doanh thu nhích, biên co lại",
+   "noi_dung": "Quý 3 doanh thu 2.071 tỷ (+4%), lãi trước thuế 243 tỷ (−29%), lãi sau thuế khoảng 206 tỷ (−27%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Biên gộp quý 3 khoảng 19,6%, giảm từ khoảng 24,4% cùng kỳ. 9 tháng lãi cổ đông khoảng 537 tỷ, mới đạt khoảng một nửa kế hoạch lãi sau thuế 1.070 tỷ. Tiền gửi có kỳ hạn tăng lên gần 974 tỷ, nhưng vay ngắn hạn cũng tăng lên khoảng 1.962 tỷ.",
+   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance"
+  },
+  "B": {
+   "so": "7.700 tỷ",
+   "nhan": "kế hoạch doanh thu 2026",
+   "tone": "trung",
+   "tieu_de": "Chuỗi cá tra khép kín, xuất khẩu đa thị trường",
+   "noi_dung": "Navico (ANV) tự chủ con giống, thức ăn và vùng nuôi, nên kiểm soát giá vốn tốt hơn các doanh nghiệp mua cá ngoài. Sản phẩm xuất khẩu chủ yếu sang Trung Quốc, châu Âu, Trung Đông, Mỹ Latinh, ít phụ thuộc Mỹ hơn một số đối thủ. Công ty còn có mảng collagen, gelatin và dầu cá từ phụ phẩm. Lợi nhuận gắn chặt với giá cá tra xuất khẩu: giá cao năm 2025 đẩy lãi lên đỉnh, nay giá hạ nhiệt kéo biên xuống.",
+   "nguon": "VietnamFinance · ANV"
+  },
+  "C": {
+   "so": "~214 tỷ",
+   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "tone": "trung",
+   "tieu_de": "Mốc gần: giá cá tra mùa cuối năm",
+   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 214 tỷ (cùng kỳ 252 tỷ), tức cả năm khoảng 750 tỷ — thấp hơn kế hoạch khá xa. Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp 16,8% (thấp hơn 17,8% năm 2026) — lãi cổ đông khoảng 718 tỷ. Như vậy mô hình đã giả định biên tiếp tục giảm nhẹ. Chi phí hoa hồng quý 3 giảm 80% còn 4 tỷ giúp đỡ lợi nhuận, khó lặp lại mãi.",
+   "nguon": "Mô hình NSI · VietnamFinance"
+  },
+  "D": {
+   "so": "+22%",
+   "nhan": "giá trị hợp lý 20,2 nghìn",
+   "tone": "tot",
+   "tieu_de": "P/E 5,6 — gần mức thấp 10% lịch sử (5,3)",
+   "noi_dung": "Ở giá tham chiếu 16.600đ (11/12), ANV khoảng 5,6 lần lãi 4 quý (P/E) và 1,1 lần sổ sách, gần mức thấp 10% lịch sử (5,3) và dưới trung vị 10,3. NSI định giá trên lãi 2027 cơ sở khoảng 2.695đ/cp nhân P/E 7,5 — vẫn thấp hơn trung vị vì ngành chu kỳ: giá trị 20,2 nghìn, cao hơn giá khoảng 22%. ROE khoảng 21% cho thấy doanh nghiệp vẫn sinh lời tốt dù đang ở pha biên giảm.",
+   "nguon": "Mô hình NSI"
+  },
+  "E": {
+   "so": "13,0 nghìn",
+   "nhan": "giá trị nếu giá cá tra giảm sâu (−22%)",
+   "tone": "chu_y",
+   "tieu_de": "Rủi ro: giá cá tra, thuế xuất khẩu, vốn lưu động",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 15,8% — lãi cổ đông khoảng 579 tỷ; với P/E 6, giá trị khoảng 13,0 nghìn (−22%). Giá cá tra xuất khẩu dao động theo cung nuôi trong nước và cầu Trung Quốc; thuế chống bán phá giá ở Mỹ là rủi ro thường trực. Vay ngắn hạn tăng đều theo tồn kho cá nuôi. Dấu hiệu cần lo: biên gộp quý dưới 16% hoặc lãi quý dưới 150 tỷ.",
+   "nguon": "Mô hình NSI"
+  },
+  "F": {
+   "so": "Tích cực",
+   "nhan": "mua dần",
+   "tone": "tot",
+   "tieu_de": "Chuỗi khép kín ở giá thấp, chấp nhận chu kỳ giá cá",
+   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 22%, kịch bản tốt khoảng 28,6 nghìn (+72%), kịch bản xấu khoảng 13,0 nghìn (−22%). Lợi nhuận đã giảm từ đỉnh nhưng vẫn cao hơn nhiều so với chu kỳ trước, và mô hình đã giả định biên tiếp tục giảm. Luận điểm này sai nếu lãi cổ đông 2027 dưới 600 tỷ hoặc biên gộp dưới 15,5% hai quý liên tiếp. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "NSI"
+  }
+ },
+ "ct": {
+  "doi_chieu": {
+   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "dong": [
+    {
+     "chi_tieu": "Doanh thu Q3/2026",
+     "nsi": "2.071 tỷ",
+     "ngoai": "2.071 tỷ (+4%)",
+     "khop": "khop",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "nsi": "243 tỷ",
+     "ngoai": "243 tỷ (−29%)",
+     "khop": "khop",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Biên lãi gộp Q3",
+     "nsi": "19,6%",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Nợ vay 30/9/2026",
+     "nsi": "2.001 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "LN cổ đông Q3/2026",
+     "nsi": "207 tỷ",
+     "ngoai": "LNST ~206 tỷ (−27%)",
+     "khop": "khop",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "nsi": "537 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "nsi": "502 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
+     "nsi": "4.063 tỷ",
+     "ngoai": "—",
+     "khop": "chu_y"
+    },
+    {
+     "chi_tieu": "Tiền gửi có kỳ hạn 30/9",
+     "nsi": "—",
+     "ngoai": "~974 tỷ (+371 tỷ)",
+     "khop": "chu_y",
+     "nguon": "VietnamFinance"
+    },
+    {
+     "chi_tieu": "Kế hoạch 2026",
+     "nsi": "—",
+     "ngoai": "DT 7.700 tỷ, LNST 1.070 tỷ",
+     "khop": "chu_y",
+     "nguon": "VietnamFinance"
+    }
+   ]
+  },
+  "kinh_doanh": [
+   {
+    "tieu_de": "Kết quả",
+    "y": [
+     "Quý 3 lãi −27%.",
+     "Biên ~19,6%.",
+     "9 tháng ~50% KH."
+    ]
+   },
+   {
+    "tieu_de": "Chuỗi",
+    "y": [
+     "Giống, thức ăn, nuôi.",
+     "Chế biến xuất khẩu.",
+     "Collagen, gelatin."
+    ]
+   },
+   {
+    "tieu_de": "Định giá",
+    "y": [
+     "P/E ~5,6.",
+     "ROE ~21%.",
+     "Vay ngắn tăng."
+    ]
+   }
+  ],
+  "moc": [
+   {
+    "khi": "Cuối 1/2027",
+    "su_kien": "BCTC quý 4/2026",
+    "dieu_kien": "LN ≈ 214 tỷ",
+    "tac_dong": "P/E ±1 ↔ ±2,7 nghìn/cp",
+    "neu_tre": "Không trễ được."
+   },
+   {
+    "khi": "2027",
+    "su_kien": "Biên gộp",
+    "dieu_kien": "16–18%",
+    "tac_dong": "Giữ cơ sở",
+    "neu_tre": "Dưới 15,5%: kịch bản xấu."
+   }
+  ],
+  "kich_ban": {
+   "cot": [
+    "Xấu",
+    "Cơ sở",
+    "Tốt"
+   ],
+   "dong": [
+    {
+     "ten": "LN cổ đông 2027 (tỷ)",
+     "gt": [
+      "579",
+      "718",
+      "845"
+     ]
+    },
+    {
+     "ten": "EPS 2027 (đ)",
+     "gt": [
+      "2.173",
+      "2.695",
+      "3.174"
+     ]
+    },
+    {
+     "ten": "P/E",
+     "gt": [
+      "6,0",
+      "7,5",
+      "9,0"
+     ]
+    },
+    {
+     "ten": "Giá trị mỗi cổ phiếu (đ)",
+     "gt": [
+      "13.000",
+      "20.200",
+      "28.600"
+     ],
+     "dam": true
+    }
+   ],
+   "ghi": ""
+  },
+  "stress": [
+   {
+    "tinh_huong": "Thị trường giữ P/E 5,6 như hôm nay, trên số cơ sở 2027",
+    "gia_tri": "15.100",
+    "so_gia": "−9%",
+    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+   },
+   {
+    "tinh_huong": "Kịch bản xấu: P/E 6,0",
+    "gia_tri": "13.000",
+    "so_gia": "−22%",
+    "ghi": ""
+   },
+   {
+    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (4,30)",
+    "gia_tri": "9.300",
+    "so_gia": "−44%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+   },
+   {
+    "tinh_huong": "Kịch bản tốt: P/E 9,0",
+    "gia_tri": "28.600",
+    "so_gia": "+72%",
+    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+   }
+  ],
+  "do_nhay": [
+   "P/E ±1 lần ↔ ±2,7 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±2,0 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±1,7 nghìn/cp",
+   "Chi phí bán hàng + QL ±5% ↔ ±0,7 nghìn/cp"
+  ],
+  "ctck": {
+   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ds": []
+  },
+  "bear": {
+   "gia_dinh": "Doanh thu −5%; biên 15,8%; P/E 6.",
+   "ung_ho": "Giá cá tra; thuế Mỹ; vốn lưu động.",
+   "phan_bac": "Chuỗi khép kín; ROE cao; đa thị trường.",
+   "tac_dong": "Lãi 2027 ~579 tỷ, giá trị ~13,0 nghìn (−22%).",
+   "xac_nhan": "Lãi quý < 150 tỷ.",
+   "bac_bo": "Lãi 2027 > 845 tỷ."
+  },
+  "sai_khi": [
+   "Lãi cổ đông 2027 dưới 600 tỷ.",
+   "Biên gộp dưới 15,5% hai quý liên tiếp."
+  ],
+  "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
+  "nguon": [
+   {
+    "ten": "VietnamFinance — Nam Việt lợi nhuận quý III hụt hơi",
+    "url": "https://vietnamfinance.vn/nam-viet-loi-nhuan-quy-iii-hut-hoi-tien-gui-ngan-hang-tang-vot-d152519.html"
+   }
+  ]
+ },
+ "truot": {
+  "loai": "pe",
+  "cp": 266.42,
+  "ln": [
+   287,
+   1292,
+   718
+  ],
+  "buoc_ln": 10,
+  "he": [
+   3,
+   15.5,
+   7.5
+  ],
+  "buoc_he": 0.5
+ }
+}
