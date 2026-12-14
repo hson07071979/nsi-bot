@@ -185,10 +185,21 @@ if __name__=='__main__':
                  'KHONG ghi de data/fireant_daily.json. Chay lai khi FireAnt song lai.')
     res={}; bad=[]; fetched=set(); n_noi=[0,0,0]   # noi duoc / phai cao lai / giu ma chet
 
+    # LOI 14/12/2026 (build do: "bo loc co 114 ma, phai la 120"): ma 'chet' (khong con niem yet
+    # HOSE/HNX hom nay) bi GIU NGUYEN trong luot noi tiep. Nhung ABB ACV MVN VCP VGI VGR van giao
+    # dich tren UPCOM, bi suy_ra_san gan nhan HOSE/HNX nen van nam trong TOP 120 theo GTGD cu —
+    # dong bang thi khong co gia phien moi -> screener.py bo qua -> thieu 6 ma.
+    # Nay: ma chet con phien trong CON_SONG_NGAY ngay gan day thi cao noi tiep nhu ma song,
+    # giu nhan san cu (cu_ex). Chi ma that su dung giao dich moi dong bang. Hanh vi tro lai
+    # dung nhu luot cao toan bo (truoc 12/12) — khong doi luat loc.
+    CON_SONG_NGAY = 30
+    moc_song = (_dt.date.fromisoformat(hom_nay)-_dt.timedelta(days=CON_SONG_NGAY)).isoformat()
     def job(s):
         chet = ex.get(s)=='?'
         if not day_du and chet and (s in cu_data or s in cu_bo):
-            return s, cu_data.get(s), None, 'giu'
+            c0 = cu_data.get(s)
+            if not (c0 and c0['d'] and c0['d'][-1] >= moc_song):
+                return s, c0, None, 'giu'
         if not day_du and s in cu_data:
             c0=cu_data[s]
             bd=(_dt.date.fromisoformat(c0['d'][-1])-_dt.timedelta(days=CUA_SO_NGAY)).isoformat()
@@ -216,7 +227,7 @@ if __name__=='__main__':
             if c and len(c['d'])>=250:
                 res[s]=c
                 if san: ex[s]=san; n_suy+=1
-                elif cach=='giu' and cu_ex.get(s): ex[s]=cu_ex[s]
+                elif ex.get(s)=='?' and cu_ex.get(s): ex[s]=cu_ex[s]   # ma chet giu/noi tiep: giu nhan san cu
             else:
                 bad.append(s); ex.pop(s, None)
                 if cach!='hong': bo_mai.add(s)
