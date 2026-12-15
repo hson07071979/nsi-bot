@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-14",
- "site_asof": "2026-12-11",
+ "ngay": "2026-12-15",
+ "site_asof": "2026-12-14",
  "ro": {
   "phien_ban": 2,
   "so_ma": 150,
@@ -19,7 +19,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-14T08:30:34+07:00",
+   "luc": "2026-12-15T08:01:20+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -35,8 +35,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "thiếu giá": 1,
-   "giá điều chỉnh (port_gia.npz)": 149
+   "giá điều chỉnh (port_gia.npz)": 149,
+   "thiếu giá": 1
   }
  },
  "dinh_gia": {
@@ -56,21 +56,35 @@
    "READY": 1
   },
   "vi_the": {
-   "NO_POSITION": 150
+   "NO_POSITION": 149,
+   "HOLDING": 1
   }
  },
  "mau_thuan": [],
  "so_v4": {
   "co_du_lieu": true,
   "mo_ngay": "2026-11-22",
-  "den": "2026-12-11",
-  "nav": 1000000000,
-  "lai_pct": 0.0,
-  "sut_giam_lon_nhat": 0.0,
-  "tien_mat_pct": 100.0,
-  "da_giai_ngan_pct": 0.0,
-  "so_lenh": 0,
-  "vi_the": [],
+  "den": "2026-12-14",
+  "nav": 999880728,
+  "lai_pct": -0.01,
+  "sut_giam_lon_nhat": -0.01,
+  "tien_mat_pct": 92.0,
+  "da_giai_ngan_pct": 8.0,
+  "so_lenh": 1,
+  "vi_the": [
+   {
+    "ma": "CTG",
+    "cp": 2700,
+    "gia_von": 29.49,
+    "gia": 29.45,
+    "gia_tri": 79515000,
+    "ty_trong": 8.0,
+    "lai_pct": -0.15,
+    "ngay_mo": "2026-12-14",
+    "ty_trong_muc_tieu": 8.0,
+    "diem": 60.0
+   }
+  ],
   "co_mo": [],
   "da_dong": [],
   "ready_khong_mua": [],
@@ -88,7 +102,18 @@
    "toi_da_ma": 10,
    "vao_mot_lan": true
   },
-  "lenh_gan": []
+  "lenh_gan": [
+   {
+    "ngay": "2026-12-14",
+    "ma": "CTG",
+    "loai": "MUA",
+    "cp": 2700,
+    "gia": 29.45,
+    "tien": 79515000,
+    "phi": 119272,
+    "ly_do": "READY, điểm 60.0 → 8% NAV, vào đủ một lần"
+   }
+  ]
  },
  "pheu": {
   "ky_chot": "2026Q4",
@@ -101,17 +126,17 @@
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 18,
-  "hang_cho": 68,
+  "hang_cho": 69,
   "da_cham": 18,
   "doi_chieu_pt": 0
  },
  "phan_tich": {
-  "ngay": "2026-12-11",
+  "ngay": "2026-12-14",
   "co_bao_cao": 149,
   "nhan": {
-   "TICH_CUC": 49,
-   "QUAN_SAT": 57,
-   "TIEU_CUC": 38,
+   "TICH_CUC": 48,
+   "QUAN_SAT": 61,
+   "TIEU_CUC": 35,
    "KHONG_DG": 5
   }
  }

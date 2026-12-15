@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-14",
+ "ngay": "2026-12-15",
  "nguon": {
   "vi_the": "state/v4/so_gia_lap_v4.json",
   "dau_tu": "state/v4/tam_soat (Tầm soát V4)",
@@ -19,7 +19,8 @@
    "READY": 1
   },
   "vi_the": {
-   "NO_POSITION": 150
+   "NO_POSITION": 149,
+   "HOLDING": 1
   }
  },
  "mau_thuan": [],
@@ -288,7 +289,11 @@
    "doi_chieu": 4,
    "dau_tu": "READY",
    "vi_the": {
-    "trang_thai": "NO_POSITION"
+    "trang_thai": "HOLDING",
+    "ngay_mo": "2026-12-14",
+    "cp": 2700,
+    "von": 79634272.5,
+    "ty_trong_muc_tieu": 8.0
    },
    "trong_ro": true,
    "tam_soat": "CONFIRMED",
