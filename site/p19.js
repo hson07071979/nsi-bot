@@ -34,7 +34,7 @@ function obsPathCard(sym, entry, ten) {
   const c9 = p.cond9_confirmed == null ? '—' : (p.cond9_confirmed ? 'ĐÃ XÁC NHẬN' : '<span style="color:var(--critical)">TRƯỢT</span>');
   const lb = p.diagnostic_label;
   const o = (k, v, cls) => `<div style="display:flex;justify-content:space-between;gap:10px"><span class="muted">${k}</span><b class="${cls || ''}">${v}</b></div>`;
-  return `<div class="card" style="min-width:250px;flex:1 1 260px">
+  return `<div class="card" style="min-width:250px;flex:1 1 260px;max-width:560px">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
       <b style="font-size:16px">${esc(sym)}</b>${ten ? `<span class="muted" style="font-size:12px">${esc(ten)}</span>` : ''}
       <span class="vclpill" style="color:var(${obsMau[lb] || '--text-muted'});border-color:color-mix(in srgb,var(${obsMau[lb] || '--text-muted'}) 45%,transparent)"
@@ -101,7 +101,7 @@ function obsWatch78Section() {
   const n7 = near.filter(r => r.passed === 7), n6 = near.filter(r => r.passed === 6);
   const den = (D.regime[D.regime.length - 1] || {}).light;
   const card = (r, warn) => { const miss = r.gates.filter(x => !x.ok).map(obsGateText);
-    return `<div class="card" style="flex:1 1 280px;min-width:260px;border-style:dashed;cursor:pointer" onclick="openChart('${r.symbol}')" title="Bấm để xem đủ 8 cổng">
+    return `<div class="card" style="flex:1 1 280px;min-width:260px;max-width:560px;border-style:dashed;cursor:pointer" onclick="openChart('${r.symbol}')" title="Bấm để xem đủ 8 cổng">
       <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:17px">${esc(r.symbol)}</b>
         <span class="muted" style="font-weight:700">${r.passed}/${r.total} CỔNG</span></div>
       <div style="font-size:13px;line-height:1.6;margin-top:4px">

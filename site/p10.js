@@ -526,9 +526,9 @@ function pageNotebook(root){
       : (x.miss && x.miss.length ? `<span class="lkmiss">còn thiếu: ${x.miss.join(' · ')}</span>` : ''));
 
     out.innerHTML =
-      `<span class="nm">${esc(x.sym)}</span><span>— ${esc(x.name)} (${esc(x.exch)})</span>
+      `<span class="nm">${esc(x.sym)}</span><span class="lkten">— ${esc(x.name)} (${esc(x.exch)})</span>
        <span class="lkbadge ${x.state}">${esc(x.label)}</span> ${tim} ${need}
-       ${sub ? `<div style="flex-basis:100%;margin-top:-4px">${sub}</div>` : ''}`;
+       ${sub ? `<div class="lksub" style="flex-basis:100%;margin-top:-4px">${sub}</div>` : ''}`;
     try { localStorage.setItem('nsi_lk', sym); } catch(e){}
     // Trang Chi tiết mã phải đi theo. Xem chú thích ở nsiChonMa trong p16.js.
     if (typeof nsiChonMa === 'function') nsiChonMa(sym, 'thanh');

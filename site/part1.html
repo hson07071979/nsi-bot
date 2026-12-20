@@ -27,6 +27,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="NS Invest">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <!-- 20/12/2026 (audit UI): tải webfont Inter (đủ dấu tiếng Việt) để Windows/macOS/iOS/Android
+       hiện CÙNG một kiểu chữ. Mất mạng/mở file:// thì rơi về phông hệ thống như cũ. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 :root{
   color-scheme: dark;
@@ -614,6 +619,72 @@ details.dt>summary:hover{background:var(--surface-2);border-radius:12px}
   header.top{padding-top:env(safe-area-inset-top)}
 }
 #liveToast .tco{font-size:13px;margin-top:2px;color:var(--text-primary)}
+
+/* ==========================================================================
+   LỚP CHUẨN HOÁ GIAO DIỆN — audit UI/UX trước khi mở public (20/12/2026)
+   Chỉ đổi cách HIỆN: chữ, khoảng cách, bố cục theo màn hình. Không đụng dữ liệu, công thức, anchor.
+   Màu nhấn giữ XANH DƯƠNG (anh Sơn mệnh Thuỷ) — đỏ chỉ dùng cho nghĩa giảm/lỗ/đèn đỏ.
+   ========================================================================== */
+:root{
+  --fs-h1:clamp(25px,1.5vw + 17px,38px);
+  --fs-h2:clamp(19px,.5vw + 15.5px,23px);
+  --fs-body:15px; --fs-small:13px; --fs-label:11.5px;
+}
+body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-variant-numeric:tabular-nums;text-rendering:optimizeLegibility;-webkit-text-size-adjust:100%}
+h1{font-size:var(--fs-h1)} h2{font-size:var(--fs-h2)}
+input,select,button,textarea{font-family:inherit}
+svg text{font-family:inherit;font-variant-numeric:tabular-nums}
+.kpi .lab,th{letter-spacing:.05em}
+th:hover{color:var(--text-primary)}
+nav.tabs button:focus-visible,.seg button:focus-visible,.themebtn:focus-visible,.btn:focus-visible,
+summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.tabs button,.seg button,.themebtn{transition:background .12s,color .12s}
+
+/* ---- đầu trang 701–1279px (laptop nhỏ, tablet ngang): trước đây menu xuống 2–3 hàng,
+   đầu trang dính cao ~200px ở 768px. Giờ: MỘT hàng, menu cuộn ngang, mép mờ báo còn mục. ---- */
+@media (min-width:701px){
+  header.top .topin{height:62px;flex-wrap:nowrap;gap:12px}
+  .brand{white-space:nowrap;flex:0 0 auto}
+  nav.tabs>button:first-child{margin-left:auto}
+  nav.tabs{flex:1 1 auto;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  nav.tabs::-webkit-scrollbar{display:none}
+}
+@media (min-width:701px) and (max-width:1279px){
+  header.top .topin{padding:0 20px}
+  nav.tabs{padding:0 14px;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 22px),transparent);
+            mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 22px),transparent)}
+  nav.tabs button{padding:8px 11px;font-size:13.5px}
+  .mkt .msau{display:none}
+}
+@media (min-width:1280px) and (max-width:1599px){
+  nav.tabs button{padding:8px 10px}
+  .mkt .msau{display:none}
+}
+@media (min-width:1280px) and (max-width:1365px){.mkt .mclk{display:none}}
+@media (min-width:701px) and (max-width:1023px){
+  .brand{font-size:0;gap:0}.mkt .mclk{display:none}
+}
+/* ---- thanh tra mã: trên điện thoại từng chiếm ~230px đầu MỌI trang. Gọn lại còn 2 dòng ---- */
+@media (max-width:820px){
+  .lookin{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 10px;padding-top:8px;padding-bottom:8px}
+  .lkwrap{flex:0 0 118px}
+  .lkinput{padding:7px 10px;font-size:14px}
+  .lkout{gap:4px 8px;font-size:13px;flex:1 1 0}
+  .lkout .lkten{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
+  .lkout .need{flex-basis:100%;font-size:12.5px;white-space:normal}
+  .lkbadge{padding:3px 8px;font-size:11px}
+}
+@media (max-width:700px){
+  .lksub{display:none}
+  .lksug{right:auto;width:calc(100vw - 28px)}
+  .livebar{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;font-size:12.5px}
+  .livebar>*{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .kpi .val{font-variant-numeric:tabular-nums}
+}
+/* ---- màn rộng: đoạn văn không kéo dài hết 1.800px (khó đọc) ---- */
+.note,.card>p,section.page>p{max-width:110ch}
 </style>
 </head>
 <body>

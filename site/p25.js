@@ -165,7 +165,7 @@ function pageToanCanh(root) {
     const muc = (so, ten, mo, noi, k) => `<div class="ptband"><b>${so} · ${ten}</b><span>${mo}</span></div>${nd(k)}${noi}`;
     const ldTop = LD ? `<div class="card tcld" style="margin-bottom:10px"><div class="pth">Nhận định hôm nay</div>
         <div style="font-size:18px;font-weight:700;line-height:1.35;margin:2px 0 8px">${esc(LD.tieu_de)}</div>
-        <ul style="margin:0;padding-left:18px;line-height:1.7;font-size:14px">${(LD.tom_tat || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+        <ol class="tcdn">${(LD.tom_tat || []).map(x => `<li>${typeof ptDam === 'function' ? ptDam(esc(x)) : esc(x)}</li>`).join('')}</ol></div>` : '';
     const ldEnd = LD ? `<div class="card tcld" style="margin-top:14px"><div class="pth">Kết luận</div>
         <div style="font-size:14px;line-height:1.65">${esc(LD.ket_luan)}</div>
         <div class="muted" style="font-size:13px;margin-top:8px"><b>Nhận định này sai khi:</b></div>
@@ -176,7 +176,7 @@ function pageToanCanh(root) {
         <a href="#" id="tcpt">Xem phân tích 150 mã →</a></div>
       ${ldTop}
       <div class="card" style="margin-bottom:6px"><div class="pth">Đọc nhanh${LD ? ' — số liệu' : ''}</div>
-        <ul style="margin:0;padding-left:18px;line-height:1.7;font-size:14px">${doc.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+        <ol class="tcdn">${doc.map(x => `<li>${typeof ptDam === 'function' ? ptDam(esc(x)) : esc(x)}</li>`).join('')}</ol></div>
       ${muc(1, 'Nhiệt độ thị trường', 'đèn NSI · VN-Index', tcDen(), 'nhiet_do')}
       ${muc(2, 'Định giá', 'rổ 150 mã thanh khoản lớn nhất', tcDinhGia(T.dinh_gia), 'dinh_gia')}
       ${muc(3, 'Lãi suất và vĩ mô', 'Việt Nam · quốc tế', tcViMo(T.vi_mo), 'vi_mo')}
