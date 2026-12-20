@@ -1,8 +1,8 @@
 {
- "ngay": "2026-12-19",
- "luc": "2026-12-19T12:35+07:00",
+ "ngay": "2026-12-20",
+ "luc": "2026-12-20T12:23+07:00",
  "so_bien": 31,
- "lay_duoc": 19,
+ "lay_duoc": 20,
  "bien": {
   "us10y": {
    "ten": "Lợi suất trái phiếu Mỹ 10 năm",
@@ -28,15 +28,29 @@
    "ten": "Lợi suất trái phiếu Mỹ 2 năm",
    "dv": "%",
    "kieu": "ngay",
-   "gia_tri": null,
-   "loi": "mọi nguồn đều hỏng"
+   "gia_tri": 4.81,
+   "ngay_so": "2026-12-17",
+   "nguon": "fred:DGS2",
+   "thay_doi": 0.01,
+   "do": "diem",
+   "cua_so": 20,
+   "z": 0.04,
+   "xu_huong": "ngang",
+   "thay_doi_5": 0.03
   },
   "fed": {
    "ten": "Lãi suất qua đêm Fed (hiệu dụng)",
    "dv": "%",
    "kieu": "ngay",
-   "gia_tri": null,
-   "loi": "mọi nguồn đều hỏng"
+   "gia_tri": 4.14,
+   "ngay_so": "2026-12-17",
+   "nguon": "fred:DFF",
+   "thay_doi": 0.26,
+   "do": "diem",
+   "cua_so": 20,
+   "z": 1.51,
+   "xu_huong": "tang",
+   "thay_doi_5": 0.0
   },
   "dxy": {
    "ten": "Chỉ số đô la Mỹ (DXY)",
@@ -63,15 +77,15 @@
    "ten": "Tỷ giá USD/VND",
    "dv": "đồng",
    "kieu": "ngay",
-   "gia_tri": 26115.0,
-   "ngay_so": "2026-12-18",
+   "gia_tri": 26045.0,
+   "ngay_so": "2026-12-19",
    "nguon": "yahoo:VND=X",
-   "thay_doi": 1.437,
+   "thay_doi": 1.016,
    "do": "pct",
    "cua_so": 20,
-   "z": 1.31,
+   "z": 0.9,
    "xu_huong": "tang",
-   "thay_doi_5": 0.531
+   "thay_doi_5": -0.153
   },
   "usdcny": {
    "ten": "Tỷ giá USD/CNY",
@@ -125,29 +139,29 @@
    "ten": "Dầu Brent",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 90.02,
+   "gia_tri": 87.8,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:BZ=F",
-   "thay_doi": -2.131,
+   "thay_doi": -4.544,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.2,
+   "z": -0.43,
    "xu_huong": "ngang",
-   "thay_doi_5": 6.193
+   "thay_doi_5": 3.574
   },
   "wti": {
    "ten": "Dầu WTI",
    "dv": "USD/thùng",
    "kieu": "ngay",
-   "gia_tri": 81.25,
+   "gia_tri": 80.69,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:CL=F",
-   "thay_doi": -2.355,
+   "thay_doi": -3.028,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.21,
+   "z": -0.27,
    "xu_huong": "ngang",
-   "thay_doi_5": 5.246
+   "thay_doi_5": 4.521
   },
   "khi_hh": {
    "ten": "Khí tự nhiên Henry Hub",
@@ -181,29 +195,29 @@
    "ten": "Đồng (COMEX)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 5.383,
+   "gia_tri": 5.45,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:HG=F",
-   "thay_doi": -4.302,
+   "thay_doi": -3.111,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.62,
-   "xu_huong": "giam",
-   "thay_doi_5": -0.111
+   "z": -0.44,
+   "xu_huong": "ngang",
+   "thay_doi_5": 1.132
   },
   "hrc_my": {
    "ten": "Thép cuộn cán nóng HRC (Mỹ)",
    "dv": "USD/tấn",
    "kieu": "ngay",
-   "gia_tri": 1414.0,
+   "gia_tri": 1470.0,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:HRC=F",
-   "thay_doi": 4.586,
+   "thay_doi": 8.728,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.42,
-   "xu_huong": "ngang",
-   "thay_doi_5": -0.282
+   "z": 0.8,
+   "xu_huong": "tang",
+   "thay_doi_5": 3.667
   },
   "quang_sat_ngay": {
    "ten": "Quặng sắt (SGX)",
@@ -223,29 +237,29 @@
    "ten": "Đường thô",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 17.75,
+   "gia_tri": 17.76,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:SB=F",
-   "thay_doi": 3.438,
+   "thay_doi": 3.497,
    "do": "pct",
    "cua_so": 20,
    "z": 0.41,
    "xu_huong": "ngang",
-   "thay_doi_5": 1.024
+   "thay_doi_5": 1.081
   },
   "bong": {
    "ten": "Bông",
    "dv": "US cent/lb",
    "kieu": "ngay",
-   "gia_tri": 91.82,
+   "gia_tri": 91.81,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:CT=F",
-   "thay_doi": 20.895,
+   "thay_doi": 20.882,
    "do": "pct",
    "cua_so": 20,
    "z": 2.64,
    "xu_huong": "tang",
-   "thay_doi_5": -0.617
+   "thay_doi_5": -0.628
   },
   "ngo": {
    "ten": "Ngô (CBOT)",
@@ -265,29 +279,29 @@
    "ten": "Khô đậu tương (CBOT)",
    "dv": "USD/short ton",
    "kieu": "ngay",
-   "gia_tri": 337.3,
+   "gia_tri": 341.0,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:ZM=F",
-   "thay_doi": 1.505,
+   "thay_doi": 2.618,
    "do": "pct",
    "cua_so": 20,
-   "z": 0.22,
+   "z": 0.38,
    "xu_huong": "ngang",
-   "thay_doi_5": -3.985
+   "thay_doi_5": -2.932
   },
   "sua_bot": {
    "ten": "Sữa bột gầy (CME)",
    "dv": "USD/lb",
    "kieu": "ngay",
-   "gia_tri": 199.75,
+   "gia_tri": 184.0,
    "ngay_so": "2026-12-18",
    "nguon": "yahoo:GNF=F",
-   "thay_doi": -3.152,
+   "thay_doi": -10.788,
    "do": "pct",
    "cua_so": 20,
-   "z": -0.48,
-   "xu_huong": "ngang",
-   "thay_doi_5": -0.225
+   "z": -1.64,
+   "xu_huong": "giam",
+   "thay_doi_5": -8.092
   },
   "quang_sat": {
    "ten": "Quặng sắt (IMF, tháng)",
@@ -356,15 +370,8 @@
    "ten": "Lạm phát Mỹ (CPI, tháng)",
    "dv": "chỉ số",
    "kieu": "thang",
-   "gia_tri": 337.196,
-   "ngay_so": "2026-11-01",
-   "nguon": "fred:CPIAUCSL",
-   "thay_doi": 0.917,
-   "do": "pct",
-   "cua_so": 3,
-   "z": 1.43,
-   "xu_huong": "tang",
-   "thay_doi_5": null
+   "gia_tri": null,
+   "loi": "mọi nguồn đều hỏng"
   }
  },
  "lech_nguon": {
@@ -376,17 +383,12 @@
   }
  },
  "loi_nguon": [
-  "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DGS2'}: HTTP 403",
-  "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DFF'}: HTTP 403",
-  "https://stooq.com/q/d/l/ {'s': 'dx.f', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=dx.f&i=d (Caused by ConnectTim",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DTWEXBGS'}: HTTP 403",
-  "https://stooq.com/q/d/l/ {'s': 'usdvnd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=usdvnd&i=d (Caused by ConnectT",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DEXCHUS'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'SP500'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DCOILBRENTEU'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DCOILWTICO'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DHHNGSP'}: HTTP 403",
-  "https://stooq.com/q/d/l/ {'s': 'xauusd', 'i': 'd'}: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=xauusd&i=d (Caused by ConnectT",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PIORECRUSDM'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PCOALAUUSDM'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PNGASJPUSDM'}: HTTP 403",
@@ -395,6 +397,7 @@
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PRICENPQUSDM'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PSHRIUSDM'}: HTTP 403",
   "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PCOFFROBUSDM'}: HTTP 403",
-  "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PPOILUSDM'}: HTTP 403"
+  "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'PPOILUSDM'}: HTTP 403",
+  "https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'CPIAUCSL'}: HTTP 403"
  ]
 }
