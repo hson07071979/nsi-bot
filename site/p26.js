@@ -109,7 +109,7 @@ ol.tcdn li.go:hover{background:var(--surface-2)}ol.tcdn li.go:hover::after{opaci
     if (!ioDem) return;
     let g = $('#tc-2', root); while (g && !(g.classList && g.classList.contains('ptgrid'))) g = g.nextElementSibling;
     if (!g) return;
-    $$('.ptkv b', g).forEach(b => { if (b.dataset.nsi) return; b.dataset.nsi = 1; ioDem.observe(b); });
+    $$('.tckpi .v, .ptkv b', g).forEach(b => { if (b.dataset.nsi) return; b.dataset.nsi = 1; ioDem.observe(b); });
   }
 
   // bảng lọc toàn bộ báo cáo
