@@ -25,11 +25,11 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-20T21:08:21+07:00",
+   "luc": "2026-12-20T21:09:56+07:00",
    "can_lay": 30,
    "da_lay": 30,
    "loi": [],
-   "so_sua": 0,
+   "so_sua": 39,
    "ky_moi": {},
    "con_lai": 0
   },
@@ -41,8 +41,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "giá điều chỉnh (port_gia.npz)": 149,
-   "thiếu giá": 1
+   "thiếu giá": 1,
+   "giá điều chỉnh (port_gia.npz)": 149
   }
  },
  "dinh_gia": {
