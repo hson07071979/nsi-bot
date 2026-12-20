@@ -36,7 +36,7 @@ ol.tcdn li.go:hover{background:var(--surface-2)}ol.tcdn li.go:hover::after{opaci
 .ptm[open] .bd{animation:nsiMo .25s ease-out}@keyframes nsiMo{from{opacity:0;transform:translateY(-6px)}}
 .ptaf button{transition:background .15s,transform .15s,border-color .15s}
 .ptaf button.dang{background:color-mix(in srgb,var(--c) 12%,var(--surface-1));border-color:var(--c)}
-.nsiTog{all:unset;cursor:pointer;font-size:12.5px;color:var(--text-muted);padding:3px 8px;border-radius:7px;float:right;margin-top:-2px}
+.nsiTog{all:unset;box-sizing:border-box;display:block;width:max-content;cursor:pointer;font-size:12.5px;color:var(--text-muted);padding:3px 8px;border-radius:7px;margin:2px 0 2px auto}
 .nsiTog:hover{background:var(--surface-2);color:var(--accent)}
 .tcl-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 10px}
 .tcl-chip{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface-1);
@@ -62,12 +62,42 @@ nav.tabs button.on{color:var(--accent)!important;background:color-mix(in srgb,va
 .pgnote button{all:unset;cursor:pointer;margin-left:auto;color:var(--text-muted);font-size:18px;line-height:1;padding:0 4px}
 .pgnote button:hover{color:var(--text-primary)}
 section.page>h2,section.page>div>h2:not(.ptk h2){position:relative;padding-left:18px}
+#pg-chuong h2{padding-left:0!important}#pg-chuong h2::before{display:none!important}
 section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';position:absolute;left:0;top:.42em;width:10px;height:10px;border-radius:2px;background:var(--accent)}
 .lkinput{padding-left:34px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a7973' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:11px 50%;background-size:16px}
 .tcsk{display:grid;gap:12px}.tcsk div{height:16px;border-radius:8px;background:linear-gradient(90deg,var(--surface-2),color-mix(in srgb,var(--surface-2) 40%,var(--surface-1)),var(--surface-2));background-size:200% 100%;animation:tcsk 1.2s linear infinite}
 @keyframes tcsk{to{background-position:-200% 0}}
 @media (min-width:701px){#nsiTop{bottom:74px}}
+/* ---- 6. điện thoại (20/12/2026): bảng gọn, danh sách dài thu lại ---- */
+@media (max-width:700px){
+  .tblwrap td.nw,.ptt td.nw{white-space:nowrap}
+  .tblwrap td.cut{white-space:nowrap;max-width:128px;overflow:hidden;text-overflow:ellipsis}
+  table.thugon tbody tr:nth-child(n+16){display:none}
+  table.thugon6 tbody tr:nth-child(n+7){display:none!important}
+  table.thugon tbody tr:nth-child(n+16){display:none!important}
+  /* bảng-thẻ Toàn cảnh: tên một dòng, các số nối nhau trên 1–2 dòng (nhãn nhỏ đứng trước số) — thẻ thấp còn ~một nửa */
+  table.tcthe tr{display:flex!important;flex-wrap:wrap;align-items:baseline;gap:3px 14px;padding:10px 0!important}
+  table.tcthe td{display:inline-flex!important;align-items:baseline;gap:5px;width:auto;flex:0 1 auto;text-align:left!important}
+  table.tcthe td::before{font-size:10px!important}
+  table.tcthe td>span{text-align:left!important}
+  table.tcthe td:first-child{flex:1 1 100%;font-weight:650;color:var(--text-primary);display:block!important}
+  table.tcthe td[data-l^="Nguồn"]{flex:1 1 100%;font-size:11.5px;color:var(--text-muted)}
+  table.tcthe td[data-l^="Mã"]{flex:1 1 100%}
+  .xemthem{all:unset;box-sizing:border-box;display:block;width:100%;text-align:center;cursor:pointer;margin:8px 0 4px;padding:11px;border-radius:12px;
+    border:1px solid var(--accent);color:var(--accent);font-weight:650;font-size:14px}
+  .xemthem:active{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+  section.page h1{margin-bottom:10px}
+  .ptm .so b{font-size:15px!important}
+  .ptm .q{font-size:10.5px}
+  .ctchips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  .ctchips::-webkit-scrollbar{display:none}
+  .ctchips>*{flex:0 0 auto}
+  .pgnote{font-size:13.5px;padding:9px 12px;margin-bottom:14px}
+  .kpi .lab{font-size:10.5px;letter-spacing:.04em}
+  .tcseg button{padding:6px 11px}
+  select,input[type=text],input:not([type]){font-size:16px}
+}
 @media (prefers-reduced-motion:reduce){.tcsk div{animation:none}#nsiProg,#nsiTop,#nsiToast,.card,.kpi,.ptaf button,.tcl-bar{transition:none!important}.nsiNhay,.ptm[open] .bd{animation:none!important}button:active{transform:none}}`;
   document.head.appendChild(st);
 
@@ -232,11 +262,38 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
     $$('#pg-hieusuat .kpi .val').forEach(v => { if (v.dataset.nsi) return; v.dataset.nsi = 1; ioDem.observe(v); });
   }
 
+  /* ---------- 6. điện thoại: ô ngắn không xuống dòng, bảng dài thu lại 15 dòng ---------- */
+  const hep = () => window.matchMedia && matchMedia('(max-width:700px)').matches;
+  function ganBangDT(m) {
+    if (!hep()) return;
+    $$('section.page.on table', m).forEach(tb => {
+      const rows = tb.tBodies[0] ? tb.tBodies[0].rows : [];
+      // đánh dấu từng ô một lần (bảng vẽ lại thì ô mới chưa có dấu)
+      [...rows].forEach(tr => [...tr.cells].forEach(td => {
+        if (td.dataset.nw) return; td.dataset.nw = 1;
+        if (td.querySelector('table,ul,ol,div.card')) return;
+        const t = td.textContent.trim();
+        if (t.length <= 14) td.classList.add('nw');
+        else if (t.length <= 34 && !/\d/.test(t)) { td.classList.add('cut'); if (!td.title) td.title = t; }
+      }));
+      const the = tb.classList.contains('tcthe'), gh = the ? 6 : 15, lop = the ? 'thugon6' : 'thugon';
+      if (tb._b) { const n = rows.length; tb._b.style.display = n > gh ? '' : 'none'; if (tb.classList.contains(lop)) tb._b.textContent = `Xem thêm ${n - gh} dòng ▾`; return; }
+      if (tb.closest('#tcAll')) return;
+      if (rows.length <= (the ? 8 : 25)) return;
+      tb.dataset.nsiTg = 1; tb.classList.add(lop);
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'xemthem';
+      const dat = () => { b.textContent = tb.classList.contains(lop) ? `Xem thêm ${tb.tBodies[0].rows.length - gh} dòng ▾` : 'Thu gọn ▴'; };
+      b.onclick = () => { tb.classList.toggle(lop); dat(); if (tb.classList.contains(lop)) tb.scrollIntoView({block: 'nearest'}); };
+      const sau = tb.closest('.tblwrap') || tb.parentElement;
+      sau.insertAdjacentElement('afterend', b); tb._b = b; dat();
+    });
+  }
+
   /* ---------- theo dõi các trang vẽ ra ---------- */
   let hen = 0;
   const quet = () => { hen = 0; const m = $('#main'); if (!m) return;
     const tc = $('#pg-toancanh', m); if (tc) { ganDocNhanh(tc); ganDem(tc); ganBang($('#tcAll', tc)); }
-    ganAF(m); ganMenu(); ganGioiThieu(); ganDemKpi(); };
+    ganAF(m); ganMenu(); ganGioiThieu(); ganDemKpi(); ganBangDT(m); };
   const main = $('#main');
   if (main && 'MutationObserver' in window) new MutationObserver(() => { if (!hen) hen = setTimeout(quet, 60); }).observe(main, {childList: true, subtree: true});
   setTimeout(quet, 300);
