@@ -79,6 +79,29 @@ jobs:
             --permission-mode default
             --allowedTools "Read,Write,Edit,Bash(python toan_canh_ld.py kiem ld_moi.json toan_canh.json)"
 
+      # 20/12/2026: action giấu toàn bộ output (kể cả chế độ debug) nên 30+ lượt đỏ từ 13/12 không
+      # biết vì sao. Bước này chỉ in câu lỗi cuối cùng của Claude (trường "result"), không in số liệu.
+      - name: In câu lỗi của Claude (nếu có)
+        if: always() && steps.kiem.outputs.chay == '1'
+        run: |
+          F=/home/runner/work/_temp/claude-execution-output.json
+          [ -f "$F" ] || { echo "không có $F"; exit 0; }
+          python - "$F" <<'EOF'
+          import json, sys
+          raw = open(sys.argv[1], encoding='utf-8').read()
+          try:
+              data = json.loads(raw)
+          except Exception:
+              data = [json.loads(l) for l in raw.splitlines() if l.strip().startswith('{')]
+          items = data if isinstance(data, list) else [data]
+          for m in items:
+              if isinstance(m, dict) and m.get('type') == 'result':
+                  print('is_error =', m.get('is_error'), '| subtype =', m.get('subtype'))
+                  print('CÂU LỖI:', str(m.get('result') or m.get('error') or m.get('errors'))[:600])
+                  if m.get('is_error'):
+                      print('::error::Claude: ' + str(m.get('result') or m.get('errors'))[:300].replace('\n', ' '))
+          EOF
+
       - name: Máy kiểm lại và lưu về port-data
         id: luu
         if: steps.kiem.outputs.chay == '1'
