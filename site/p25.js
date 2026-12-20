@@ -136,7 +136,8 @@ function tcBucTranh(B) {
   return `<div style="display:flex;border-radius:8px;overflow:hidden;margin-bottom:10px">${thanh}</div>
     <div class="ptnote" style="margin-bottom:12px">${tong} báo cáo · tiềm năng trung vị ${ptPc(B.tiem_nang_tv, 0)} so với giá trị cơ sở 12 tháng. Nhãn tính lại mỗi ngày theo giá đóng cửa.</div>
     <div class="ptgrid" style="grid-template-columns:minmax(0,1fr) 380px"><div><div class="pth">Theo ngành (xếp theo vốn hóa)</div>${ng}</div>
-      <div style="display:grid;gap:12px">${top(B.tich_cuc_nhat, 'Tiềm năng cao nhất (thanh khoản ≥ 50 tỷ/phiên)')}${top(B.tieu_cuc_nhat, 'Giá đang cao nhất so với giá trị')}</div></div>`;
+      <div style="display:grid;gap:12px">${top(B.tich_cuc_nhat, 'Tiềm năng cao nhất (thanh khoản ≥ 50 tỷ/phiên)')}${top(B.tieu_cuc_nhat, 'Giá đang cao nhất so với giá trị')}</div></div>
+    <div class="card" id="tcAll" style="margin-top:14px"></div>`;
 }
 
 function tcHangHoa(M) {
@@ -162,7 +163,7 @@ function pageToanCanh(root) {
     const LD = T.luan_diem || null, LM = (LD && LD.muc) || {};
     const nd = k => { const m = LM[k]; return m ? `<div class="tcnd"><div><b>Nhận định:</b> ${esc(m.nhan_dinh)}</div>
       <div class="muted" style="margin-top:4px"><b>Điều làm thay đổi:</b> ${esc(m.doi_khi)}</div></div>` : ''; };
-    const muc = (so, ten, mo, noi, k) => `<div class="ptband"><b>${so} · ${ten}</b><span>${mo}</span></div>${nd(k)}${noi}`;
+    const muc = (so, ten, mo, noi, k) => `<div class="ptband" id="tc-${so}"><b>${so} · ${ten}</b><span>${mo}</span></div>${nd(k)}${noi}`;
     const ldTop = LD ? `<div class="card tcld" style="margin-bottom:10px"><div class="pth">Nhận định hôm nay</div>
         <div style="font-size:18px;font-weight:700;line-height:1.35;margin:2px 0 8px">${esc(LD.tieu_de)}</div>
         <ol class="tcdn">${(LD.tom_tat || []).map(x => `<li>${typeof ptDam === 'function' ? ptDam(esc(x)) : esc(x)}</li>`).join('')}</ol></div>` : '';
