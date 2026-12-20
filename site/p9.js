@@ -502,8 +502,8 @@ function dongTrangThaiMa(sym) {
   if (!x) return '';
   return `<div class="ctstate ${x.state}"><b>${esc(x.label)}</b>` +
     (x.state === 'cho' ? (() => { const ng = nguongPhien(sym) || x; const hn = rtPhienMoi();
-        return ` <span class="muted">— đóng cửa ${hn ? 'hôm nay' : 'phiên tới'} ≥ <b style="color:var(--text-primary)">${ng.need_px}</b> · KL ≥ <b style="color:var(--text-primary)">${(x.need_vol/1e6).toFixed(2)} triệu cp</b>${
-          ng.doi ? ` · <span style="color:var(--warn)">tham chiếu hôm nay ${ng.ref} (khác giá đóng cửa ${x.price} — ngày giao dịch không hưởng quyền)</span>` : ''}</span>`; })()
+        return ` <span class="muted">— đóng cửa ${hn ? 'hôm nay' : 'phiên tới'} ≥ <b style="color:var(--text-primary)">${dec(ng.need_px, 2)}</b> · KL ≥ <b style="color:var(--text-primary)">${dec(x.need_vol/1e6, 2)} triệu cp</b>${
+          ng.doi ? ` · <span style="color:var(--warn)">tham chiếu hôm nay ${dec(ng.ref, 2)} (khác giá đóng cửa ${dec(x.price, 2)} — ngày giao dịch không hưởng quyền)</span>` : ''}</span>`; })()
      : (x.miss && x.miss.length ? ` <span class="muted">— còn thiếu: ${x.miss.join(' · ')}</span>` : '')) + `</div>`;
 }
 
@@ -542,16 +542,16 @@ function benPhai(sym, bars) {
     ['TB GTGD 20 phiên', (() => {
       if (bars && bars.length >= 20 && !Array.isArray(bars[0])) {
         let t = 0; for (let i = bars.length - 20; i < bars.length; i++) t += (bars[i].value || 0) * bars[i].close;
-        return `${(t * 1000 / 20 / 1e9).toFixed(1)} tỷ`;
+        return `${dec(t * 1000 / 20 / 1e9, 1)} tỷ`;
       }
-      return x ? `${x.gtgd} tỷ` : '—';
+      return x ? `${dec(x.gtgd, 1)} tỷ` : '—';
     })()],
     // P/E, P/B của nguồn tính theo giá đóng cửa ngày dựng trang (x.price). Giá
     // real-time chạy thì nhân theo tỷ lệ giá, để không đứng cạnh giá "trực tiếp"
     // mà vẫn là số của phiên trước (05/10/2026).
-    ['P/E', F && cuoi(F.pe) != null ? (cuoi(F.pe) * tlGia).toFixed(2) : '—'],
-    ['P/B', F && cuoi(F.pb) != null ? (cuoi(F.pb) * tlGia).toFixed(2) : '—'],
-    ['ROE', F && cuoi(F.roe) != null ? cuoi(F.roe).toFixed(1) + '%' : '—'],
+    ['P/E', F && cuoi(F.pe) != null ? dec(cuoi(F.pe) * tlGia, 2) : '—'],
+    ['P/B', F && cuoi(F.pb) != null ? dec(cuoi(F.pb) * tlGia, 2) : '—'],
+    ['ROE', F && cuoi(F.roe) != null ? dec(cuoi(F.roe), 1) + '%' : '—'],
     ['RS (sức mạnh giá)', x && x.rs != null ? x.rs : '—'],
     ['RSI(14)', bars ? (rsi14(bars) ?? '—') : '—'],
     // Thang diem THAT la 100, khong phai 105. Cong lai: C1 15 + C2 15 + C3 5 +
@@ -560,15 +560,15 @@ function benPhai(sym, bars) {
     // 105 vi tuong Mom toi da 10. Diem cao nhat thuc te trong 1.213 ma la 89,2.
     ['Điểm CANSLIM', x ? `${x.score}/100` : '—'],
     ['Nền 30 phiên', x && x.base != null ? x.base + '%' : '—'],
-    ['+/− Doanh thu (cùng kỳ)', F && cuoi(F.ry) != null ? `<span class="${cls(cuoi(F.ry))}">${cuoi(F.ry) >= 0 ? '+' : ''}${cuoi(F.ry).toFixed(1)}%</span>` : '—'],
-    ['+/− LNST (cùng kỳ)', F && cuoi(F.ny) != null ? `<span class="${cls(cuoi(F.ny))}">${cuoi(F.ny) >= 0 ? '+' : ''}${cuoi(F.ny).toFixed(1)}%</span>` : '—'],
+    ['+/− Doanh thu (cùng kỳ)', F && cuoi(F.ry) != null ? `<span class="${cls(cuoi(F.ry))}">${cuoi(F.ry) >= 0 ? '+' : ''}${dec(cuoi(F.ry), 1)}%</span>` : '—'],
+    ['+/− LNST (cùng kỳ)', F && cuoi(F.ny) != null ? `<span class="${cls(cuoi(F.ny))}">${cuoi(F.ny) >= 0 ? '+' : ''}${dec(cuoi(F.ny), 1)}%</span>` : '—'],
   ];
   return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
       <span style="display:flex;align-items:center;gap:10px;min-width:0">${logoMa(sym, 36)}
         <span style="min-width:0"><b style="font-size:17px">${sym}</b>${x && x.name ? `<div class="muted" style="font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(x.name)}</div>` : ''}</span></span>
       <span class="muted" style="font-size:12px">${x ? x.exch : ''}</span></div>
-    <div style="font-size:34px;font-weight:750;line-height:1.15;margin-top:6px">${gia != null ? (+gia).toFixed(2) : '—'}
-      ${pc0 != null ? `<span style="font-size:17px" class="${pc0 >= 0 ? 'pos' : 'neg'}">${pc0 >= 0 ? '+' : ''}${pc0.toFixed(2)}%</span>` : ''}</div>
+    <div style="font-size:34px;font-weight:750;line-height:1.15;margin-top:6px">${gia != null ? dec(+gia, 2) : '—'}
+      ${pc0 != null ? `<span style="font-size:17px" class="${pc0 >= 0 ? 'pos' : 'neg'}">${pc0 >= 0 ? '+' : ''}${dec(pc0, 2)}%</span>` : ''}</div>
     <div class="muted" style="font-size:12.5px;margin-bottom:12px">${
       (NSI.rt || {})[sym] ? (typeof phienMo === 'function' && !phienMo() ? 'giá khớp cuối · phiên đã đóng' : 'real-time') : 'giá đóng cửa gần nhất'}</div>
     <div class="muted" style="font-size:12px;letter-spacing:.06em;font-weight:700;margin-bottom:6px">CHỈ SỐ CƠ BẢN</div>
@@ -774,7 +774,7 @@ function nenVe(cv) {
       const pc0 = i > 0 ? (b[4] / view[i - 1][4] - 1) * 100 : 0;
       tip.innerHTML = `<b>${b[0]}</b> · M ${b[1].toFixed(2)} · C ${b[2].toFixed(2)}
         · T ${b[3].toFixed(2)} · Đ <b style="color:var(--text-primary)">${b[4].toFixed(2)}</b>
-        <span class="${pc0 >= 0 ? 'pos' : 'neg'}">${pc0 >= 0 ? '+' : ''}${pc0.toFixed(2)}%</span>
+        <span class="${pc0 >= 0 ? 'pos' : 'neg'}">${pc0 >= 0 ? '+' : ''}${dec(pc0, 2)}%</span>
         · KL ${(b[5] / 1e6).toFixed(2)} triệu`;
     }
   } else if (tip) {
@@ -1169,7 +1169,7 @@ function dungKhung(hop, M) {
     },
     localization: {
       locale: 'vi-VN',
-      priceFormatter: p => p.toFixed(2),
+      priceFormatter: p => dec(p, 2),
       timeFormatter: t => t,
     },
     // kéo thả có quán tính (thả tay vẫn trôi tiếp rồi chậm dần) — cảm giác "mượt"
@@ -1223,20 +1223,20 @@ function veDauCT(time) {
   const m = (i > 0 ? b.close >= bars[i - 1].close : b.close >= b.open) ? 'var(--good)' : 'var(--critical)';
   const tb = maTai(bars, i, 20, 'value');
   const tl = tb ? b.value / tb * 100 : null;
-  const tr = v => v >= 1e6 ? (v / 1e6).toFixed(2) + ' tr' : (v / 1e3).toFixed(1) + ' k';
+  const tr = v => v >= 1e6 ? dec(v / 1e6, 2) + ' tr' : dec(v / 1e3, 1) + ' k';
   // GTGD ước tính = KL × giá đóng cửa (giá theo nghìn đồng) — gần đúng, nên ghi "≈"
   const gt = b.value * b.close * 1000 / 1e9;
   dau.innerHTML = `<b class="ohsym">${CT.sym}</b>
-    <span class="ohk">M</span><span style="color:${m}">${b.open.toFixed(2)}</span>
-    <span class="ohk">C</span><span style="color:${m}">${b.high.toFixed(2)}</span>
-    <span class="ohk">T</span><span style="color:${m}">${b.low.toFixed(2)}</span>
-    <span class="ohk">Đ</span><b style="color:${m}">${b.close.toFixed(2)}</b>
-    ${p == null ? '' : `<span style="color:${m}">${p >= 0 ? '+' : ''}${p.toFixed(2)}%</span>`}
+    <span class="ohk">M</span><span style="color:${m}">${dec(b.open, 2)}</span>
+    <span class="ohk">C</span><span style="color:${m}">${dec(b.high, 2)}</span>
+    <span class="ohk">T</span><span style="color:${m}">${dec(b.low, 2)}</span>
+    <span class="ohk">Đ</span><b style="color:${m}">${dec(b.close, 2)}</b>
+    ${p == null ? '' : `<span style="color:${m}">${p >= 0 ? '+' : ''}${dec(p, 2)}%</span>`}
     <span class="ohd">${b.time.split('-').reverse().join('/')}</span>
     <span class="ohvol"><span class="ohk">KL</span><span>${tr(b.value)}</span>
     <span class="ohk" style="color:${CT.M ? CT.M.s4 : ''}">TB KL 20</span><span>${tb ? tr(tb) : '—'}</span>
     ${tl == null ? '' : `<span class="${tl >= 100 ? 'pos' : 'muted'}">${tl.toFixed(0)}%</span>`}
-    <span class="ohk">GTGD≈</span><span>${gt >= 1 ? gt.toFixed(1) : gt.toFixed(2)} tỷ</span></span>`;
+    <span class="ohk">GTGD≈</span><span>${gt >= 1 ? dec(gt, 1) : dec(gt, 2)} tỷ</span></span>`;
 }
 
 async function moBieuDo(sym, ngam = false) {

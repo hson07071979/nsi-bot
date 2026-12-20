@@ -109,7 +109,9 @@ const LIGHTNAME = {XANH:'Xanh', VANG:'Vàng', CAM:'Cam', DO:'Đỏ'};
 
 /* ---------- line chart with crosshair ---------- */
 function lineChart(host, opt){
-  const W=1000, H=opt.h||300, P={t:14,r:16,b:26,l:56};
+  // 20/12/2026 (audit UI): viewBox cố định 1000 + preserveAspectRatio none làm CHỮ trục bị kéo giãn
+  // ngang trên màn rộng (1920px chữ phình gần gấp đôi). Lấy đúng bề ngang khung lúc vẽ -> chữ không méo.
+  const W=Math.max(320, Math.round(host.clientWidth||0)||1000), H=opt.h||300, P={t:14,r:16,b:26,l:56};
   const box=el('div','chartbox'); host.appendChild(box);
   const tip=el('div','tip'); box.appendChild(tip);
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
@@ -130,7 +132,7 @@ function lineChart(host, opt){
     const y=lo+(hi-lo)*k/ticks;
     svg.appendChild(mk('line',{x1:P.l,x2:W-P.r,y1:Y(y),y2:Y(y),stroke:CV('--line'),'stroke-width':1,'vector-effect':'non-scaling-stroke'}));
     const t=mk('text',{x:P.l-8,y:Y(y)+4,'text-anchor':'end',fill:CV('--text-muted'),'font-size':11});
-    t.textContent=opt.fmtY?opt.fmtY(y):y.toFixed(2); svg.appendChild(t);
+    t.textContent=opt.fmtY?opt.fmtY(y):dec(y,2); svg.appendChild(t);
   }
   // x labels
   (opt.xticks||[]).forEach(([i,lab])=>{
@@ -160,7 +162,7 @@ function lineChart(host, opt){
       const y=s.v[i];
       dots[k].setAttribute('opacity', y==null?0:1);
       if(y!=null){ dots[k].setAttribute('cx',X(i)); dots[k].setAttribute('cy',Y(y)); }
-      html+=`<div style="display:flex;gap:8px;align-items:center;margin-top:3px"><span style="width:9px;height:9px;border-radius:3px;background:${CV(s.color)};display:inline-block"></span>${s.name}: <b>${y==null?'—':(opt.fmtV?opt.fmtV(y):y.toFixed(2))}</b></div>`;
+      html+=`<div style="display:flex;gap:8px;align-items:center;margin-top:3px"><span style="width:9px;height:9px;border-radius:3px;background:${CV(s.color)};display:inline-block"></span>${s.name}: <b>${y==null?'—':(opt.fmtV?opt.fmtV(y):dec(y,2))}</b></div>`;
     });
     tip.innerHTML=html; tip.style.opacity=1;
     const tw=tip.offsetWidth, left=Math.min(Math.max(0,ev.clientX-r.left-tw/2), r.width-tw);

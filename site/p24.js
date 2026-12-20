@@ -55,7 +55,13 @@ function ptCss() {
 .ptpill.big{font-size:13px;padding:4px 12px}
 .pthead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
 .pthead .sym{font-size:24px;font-weight:800;letter-spacing:-.01em}
-.ptband{background:var(--accent);color:#fff;border-radius:10px;padding:8px 14px;font-size:12.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 0}
+/* 20/12/2026: đầu mục kiểu "■ TIÊU ĐỀ + gạch chân" thay dải xanh đặc — nhẹ mắt, số liệu bên dưới nổi hơn */
+.ptband{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin:30px 0 12px;padding:0 0 7px;border-bottom:2px solid var(--accent);font-size:12.5px;color:var(--text-muted)}
+.ptband b{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--text-primary)}
+.ptband b::before{content:'';width:10px;height:10px;border-radius:2px;background:var(--accent);flex:0 0 10px}
+ol.tcdn{list-style:none;counter-reset:tc;margin:4px 0 0;padding:0;display:grid;gap:8px}
+ol.tcdn li{counter-increment:tc;position:relative;padding-left:34px;font-size:14.5px;line-height:1.6;max-width:110ch}
+ol.tcdn li::before{content:counter(tc);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;line-height:24px;text-align:center;font-variant-numeric:tabular-nums}
 .ptgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
 .ptgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .ptgrid>*,.ptgrid2>*{min-width:0}
@@ -180,6 +186,16 @@ function ptGl(t) {             // escape trước, rồi gắn tooltip cho lần
   });
   return s;
 }
+/* 20/12/2026 (audit UI): in đậm con số có đơn vị trong đoạn luận điểm để mắt quét được dẫn chứng.
+   Chỉ đổi cách hiện, không đổi chữ. Bỏ qua phần nằm trong thẻ (tooltip thuật ngữ). */
+const PT_SO_RE = /([~≈≤≥+−]?\d[\d.,]*\s?(?:%|tỷ|nghìn tỷ|nghìn|triệu|lần|đồng|điểm|đ(?=[\s.,;:)]|$)))/g;
+function ptDam(h) {
+  return String(h).split(/(<[^>]+>)/).map((x, i, a) => {
+    if (i % 2) return x;
+    const mo = a.slice(0, i).filter((t, k) => k % 2 && /^<abbr/.test(t)).length, dong = a.slice(0, i).filter((t, k) => k % 2 && /^<\/abbr/.test(t)).length;
+    return mo > dong ? x : x.replace(PT_SO_RE, '<b class="ptso">$1</b>');
+  }).join('');
+}
 const PT_TONE = {tot: 'var(--good)', trung: 'var(--accent)', chu_y: 'var(--warn)', xau: 'var(--critical)'};
 const PT_HOI = {A: 'Số liệu có đáng tin không?', B: 'Công ty kiếm tiền thế nào?', C: 'Điều gì có thể đẩy giá lên, khi nào?',
   D: 'Giá đang đắt hay rẻ?', E: 'Nếu mọi chuyện xấu đi?', F: 'Tóm lại'};
@@ -279,7 +295,27 @@ abbr.ptg:hover::after,abbr.ptg:focus::after{content:attr(data-g);position:absolu
   .ptsum{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-size:12.5px;margin:0 4px 4px}.ptsum b{display:block;font-size:14px}
   .ptgg .mk .l{font-size:10.5px}.ptgg .mk.ctx{display:none}
   .ptbear td:first-child{width:110px}
-}`;
+}
+/* ---- 20/12/2026 audit UI: luận điểm gọn, hết mảng trắng ----
+   Màn rộng: A–F xếp hai cột (mỗi thẻ ~70 ký tự/dòng, vừa mắt); hàng cuối E Rủi ro đứng cạnh F Tóm lại.
+   Tiêu đề mục kiểu "■ + gạch chân", câu luận điểm chính đóng khung nhấn trái (màu nhấn xanh). */
+.ptk>h2{padding-bottom:8px;border-bottom:2px solid var(--accent);gap:10px}
+.ptk>h2::before{content:'';width:10px;height:10px;background:var(--accent);border-radius:2px;flex:0 0 10px}
+.ptk .td{font-size:clamp(18px,1.1vw + 12px,22px);max-width:62ch}
+.ptk .mc{max-width:none;background:color-mix(in srgb,var(--accent) 7%,var(--surface-1));border:1px solid color-mix(in srgb,var(--accent) 22%,var(--line));border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:12px 16px;color:var(--text-primary)}
+.ptk .mc .mcl{display:block;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.ptm .bd p{max-width:75ch}
+b.ptso{color:var(--text-primary);font-weight:680;white-space:nowrap}
+.ptm .h{font-size:15.5px}
+.ptm .so b{font-size:20px}
+@media (min-width:1200px){
+  .ptmlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin:10px 0}
+  .ptmlist .ptm{margin:0}
+  .ptm .bd{padding:0 16px 16px 60px}
+}
+#ptm-F{border-color:color-mix(in srgb,var(--c) 45%,var(--line));background:color-mix(in srgb,var(--c) 6%,var(--surface-1))}
+#ptm-F .h{font-size:16.5px}
+@media (max-width:600px){.ptk .mc{padding:10px 12px}.ptk>h2 .meta{flex-basis:100%;margin-left:20px}}`;
   document.head.appendChild(st);
 }
 
@@ -348,14 +384,14 @@ function ptVeKhoi(r, m, idx) {
     return `<details class="ptm" id="ptm-${k}" style="--c:${PT_TONE[x.tone]}" open>
       <summary><span class="lt">${k}</span><span><span class="q">${esc(PT_HOI[k])}</span><div class="h">${esc(x.tieu_de)}</div></span>
         <span class="so"><b>${esc(x.so)}</b><span>${esc(x.nhan)}</span><span class="chev">▾</span></span></summary>
-      <div class="bd"><p>${ptGl(x.noi_dung)}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');
+      <div class="bd"><p>${ptDam(ptGl(x.noi_dung))}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');
   return `
   <div class="meta">Cập nhật ${ptNgay(K.cap_nhat)} · số liệu ${esc(K.ky_so_lieu)} · giá ${ptNgay(G.ngay)}${G.hs !== 1 ? ' · giá trị đã chia theo số cổ phiếu mới' : ''}</div>
   <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-top:6px">
     <div class="td" style="flex:1 1 420px">${esc(K.tieu_de)}</div>
     <div class="hr">${ptPill(nh, true)}<div class="meta" style="margin-top:4px">Giá ${ptNg(gia)}${kdg ? '' : ` · Giá trị hợp lý ${ptNg(G.cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b>`}</div></div>
   </div>
-  <p class="mc">${ptGl(K.mot_cau)}</p>
+  <p class="mc"><span class="mcl">Luận điểm chính</span>${ptGl(K.mot_cau)}</p>
   ${xn}
   ${kdg ? ptKdg(kdg) : `
   <div class="card" style="padding:14px 16px 12px">
@@ -366,7 +402,7 @@ function ptVeKhoi(r, m, idx) {
     ${ptTruotHtml(K.truot)}
   </div>`}
   <div class="ptaf" id="ptaf">${af}</div>
-  ${muc}
+  <div class="ptmlist">${muc}</div>
   <button class="ptmo" id="ptmo" aria-expanded="false">Xem phân tích chi tiết <span>▾</span></button>
   <div class="ptct" id="ptct" hidden></div>
   <p class="ptnote" style="margin-top:14px">Phân tích của Nguyễn Sơn Invest dựa trên báo cáo tài chính, công bố của doanh nghiệp, tin tức và báo cáo công ty chứng khoán (chỉ để tham khảo). Nhãn tính lại mỗi ngày theo giá: TÍCH CỰC khi giá trị hợp lý cao hơn giá từ 15%, TIÊU CỰC khi thấp hơn giá trên 5%. Đây không phải lời mời mua bán.</p>`;

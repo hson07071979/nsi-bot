@@ -243,3 +243,19 @@
       ''), 2500);
   }
 })();
+
+/* 20/12/2026 (audit UI): ở 701–1279px menu trên là MỘT hàng cuộn ngang — tab đang mở phải luôn lộ ra,
+   kể cả khi vào thẳng bằng #toancanh hay bấm nút back. Chỉ cuộn thanh menu, không cuộn trang. */
+(function () {
+  const nav = document.getElementById('tabs');
+  if (!nav) return;
+  const hien = () => {
+    const b = nav.querySelector('button.on');
+    if (!b || nav.scrollWidth <= nav.clientWidth) return;
+    nav.scrollTo({ left: b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
+  };
+  window.addEventListener('hashchange', () => setTimeout(hien, 30));
+  window.addEventListener('resize', hien);
+  setTimeout(hien, 60); window.addEventListener('load', () => setTimeout(hien, 300));
+  nav.addEventListener('click', () => setTimeout(hien, 30));
+})();
