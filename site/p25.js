@@ -271,7 +271,7 @@ function tcGan(root) {
 
 function pageToanCanh(root) {
   ptCss(); tcCss();
-  root.innerHTML = '<div class="muted">Đang tải toàn cảnh…</div>';
+  root.innerHTML = '<div class="tcsk" aria-label="Đang tải toàn cảnh"><div style="width:40%;height:28px"></div><div style="height:150px"></div><div style="width:70%"></div><div style="height:240px"></div></div>';
   Promise.all([ptLay('phan_tich/toan_canh.json'), ptLay('phan_tich/index.json')]).then(([T, I]) => {
     _ptIdx = I;
     const R = (typeof D !== 'undefined' && D.regime) || [], L = R[R.length - 1];

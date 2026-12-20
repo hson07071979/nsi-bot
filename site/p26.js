@@ -49,7 +49,26 @@ ol.tcdn li.go:hover{background:var(--surface-2)}ol.tcdn li.go:hover::after{opaci
 .tcl-more{all:unset;cursor:pointer;padding:8px 16px;border-radius:10px;border:1px solid var(--accent);color:var(--accent);font-weight:650;font-size:13.5px}
 .tcl-more:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
 @media (max-width:600px){.tcl-an{display:none}.tcl-tools select,.tcl-tools input{flex:1 1 140px}}
-@media (prefers-reduced-motion:reduce){#nsiProg,#nsiTop,#nsiToast,.card,.kpi,.ptaf button,.tcl-bar{transition:none!important}.nsiNhay,.ptm[open] .bd{animation:none!important}button:active{transform:none}}`;
+/* ---- 5. menu có biểu tượng + lời giới thiệu đầu mỗi trang (20/12/2026) ---- */
+nav.tabs button .ti{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-2.5px;opacity:.75}
+nav.tabs button .ti svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs button.on .ti{opacity:1;color:var(--accent)}
+nav.tabs button.on{color:var(--accent)!important;background:color-mix(in srgb,var(--accent) 10%,var(--surface-1))!important}
+@media (max-width:1599px){nav.tabs button .ti{display:none}}
+.pgnote{display:flex;gap:10px;align-items:flex-start;max-width:900px;margin:-4px 0 18px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 6%,var(--surface-1));
+  border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));font-size:14px;line-height:1.55;color:var(--text-secondary)}
+.pgnote .ic{flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.pgnote b{color:var(--text-primary)}
+.pgnote button{all:unset;cursor:pointer;margin-left:auto;color:var(--text-muted);font-size:18px;line-height:1;padding:0 4px}
+.pgnote button:hover{color:var(--text-primary)}
+section.page>h2,section.page>div>h2:not(.ptk h2){position:relative;padding-left:18px}
+section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';position:absolute;left:0;top:.42em;width:10px;height:10px;border-radius:2px;background:var(--accent)}
+.lkinput{padding-left:34px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a7973' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:11px 50%;background-size:16px}
+.tcsk{display:grid;gap:12px}.tcsk div{height:16px;border-radius:8px;background:linear-gradient(90deg,var(--surface-2),color-mix(in srgb,var(--surface-2) 40%,var(--surface-1)),var(--surface-2));background-size:200% 100%;animation:tcsk 1.2s linear infinite}
+@keyframes tcsk{to{background-position:-200% 0}}
+@media (min-width:701px){#nsiTop{bottom:74px}}
+@media (prefers-reduced-motion:reduce){.tcsk div{animation:none}#nsiProg,#nsiTop,#nsiToast,.card,.kpi,.ptaf button,.tcl-bar{transition:none!important}.nsiNhay,.ptm[open] .bd{animation:none!important}button:active{transform:none}}`;
   document.head.appendChild(st);
 
   /* ---------- 1. tiến độ đọc, nút lên đầu, toast ---------- */
@@ -166,11 +185,58 @@ ol.tcdn li.go:hover{background:var(--surface-2)}ol.tcdn li.go:hover::after{opaci
     ml.parentNode.insertBefore(b, ml); dat(); khiCuon();
   }
 
+  /* ---------- 5. menu có biểu tượng, lời giới thiệu đầu trang ---------- */
+  const IC = {
+    hieusuat: '<path d="M3 3v18h18"/><path d="m7 14 3.5-4 3 2.5L20 6"/>',
+    chuong: '<path d="M18 8A6 6 0 1 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
+    danhmuc: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>',
+    watchlist: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="2.6"/>',
+    boloc: '<path d="M3 5h18l-7 8v6l-4 2v-8Z"/>',
+    bieudo: '<path d="M7 4v16M17 4v16"/><rect x="4.5" y="8" width="5" height="8" rx="1"/><rect x="14.5" y="6" width="5" height="7" rx="1"/>',
+    nganh: '<circle cx="7" cy="16" r="2.2"/><circle cx="12" cy="9" r="2.2"/><circle cx="18" cy="13" r="2.2"/><path d="M3 21h18"/>',
+    toancanh: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+  };
+  const GT = {
+    chuong: 'Tín hiệu <b>mua / bán của hệ thống trong phiên</b>, cập nhật trực tiếp. Bật chuông để được báo ngay khi có lệnh.',
+    danhmuc: 'Những mã <b>hệ thống đang nắm giữ</b>: giá vốn, lãi / lỗ hiện tại và việc cần làm với từng mã.',
+    watchlist: 'Các mã <b>đủ chuẩn đang chờ điểm mua</b>. Hệ thống chỉ mua khi có phiên bùng nổ đúng điều kiện ghi ở từng dòng.',
+    boloc: 'Chấm toàn bộ mã theo <b>từng điều kiện của hệ thống</b>: mã nào đã đủ, mã nào còn thiếu điều kiện gì.',
+    bieudo: 'Gõ một mã để xem <b>biểu đồ giá, chỉ số cơ bản, số liệu 12 quý và phân tích chuyên sâu</b> của mã đó.',
+    nganh: 'Đặt các mã <b>cùng ngành cạnh nhau</b> theo hiệu quả sinh lời và định giá — mã nào rẻ mà vẫn lãi tốt nằm ở góc trên bên trái.',
+    toancanh: '<b>Bức tranh chung thị trường</b> sau mỗi phiên: nhiệt độ, định giá, lãi suất, dòng tiền khối ngoại và 147 báo cáo phân tích.',
+  };
+  const TIP = {hieusuat: 'Kết quả thật của hệ thống', chuong: 'Lệnh mua / bán hôm nay', danhmuc: 'Mã đang nắm giữ', watchlist: 'Mã chờ điểm mua',
+    boloc: 'Lọc mã theo điều kiện', bieudo: 'Biểu đồ và phân tích từng mã', nganh: 'So sánh mã cùng ngành', toancanh: 'Bức tranh thị trường hôm nay'};
+  function ganMenu() {
+    $$('#tabs button').forEach(b => {
+      const id = b.dataset.id; if (b.dataset.nsi || !IC[id]) return; b.dataset.nsi = 1;
+      b.insertAdjacentHTML('afterbegin', `<span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[id]}</svg></span>`);
+      if (TIP[id]) b.title = TIP[id];
+    });
+  }
+  let anGT = {}; try { anGT = JSON.parse(localStorage.getItem('nsi_an_gt') || '{}'); } catch (e) {}
+  function ganGioiThieu() {
+    Object.keys(GT).forEach(id => {
+      const sec = document.getElementById('pg-' + id); if (!sec || !sec.firstElementChild || $('.pgnote', sec) || anGT[id]) return;
+      const h1 = $(':scope > h1, :scope > div > h1', sec), pt = $(':scope .pthead', sec);
+      const moc = id === 'toancanh' ? pt : h1; if (id !== 'bieudo' && !moc) return;
+      const el = document.createElement('div'); el.className = 'pgnote';
+      el.innerHTML = `<span class="ic">i</span><span>${GT[id]}</span><button type="button" aria-label="Ẩn lời giới thiệu" title="Ẩn">×</button>`;
+      $('button', el).onclick = () => { el.remove(); anGT[id] = 1; try { localStorage.setItem('nsi_an_gt', JSON.stringify(anGT)); } catch (e) {} };
+      if (moc) moc.insertAdjacentElement('afterend', el); else sec.insertAdjacentElement('afterbegin', el);
+    });
+  }
+  // số KPI trang Hiệu suất đếm lên lần đầu nhìn thấy
+  function ganDemKpi() {
+    if (!ioDem) return;
+    $$('#pg-hieusuat .kpi .val').forEach(v => { if (v.dataset.nsi) return; v.dataset.nsi = 1; ioDem.observe(v); });
+  }
+
   /* ---------- theo dõi các trang vẽ ra ---------- */
   let hen = 0;
   const quet = () => { hen = 0; const m = $('#main'); if (!m) return;
     const tc = $('#pg-toancanh', m); if (tc) { ganDocNhanh(tc); ganDem(tc); ganBang($('#tcAll', tc)); }
-    ganAF(m); };
+    ganAF(m); ganMenu(); ganGioiThieu(); ganDemKpi(); };
   const main = $('#main');
   if (main && 'MutationObserver' in window) new MutationObserver(() => { if (!hen) hen = setTimeout(quet, 60); }).observe(main, {childList: true, subtree: true});
   setTimeout(quet, 300);
