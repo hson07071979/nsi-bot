@@ -56,7 +56,7 @@ function ptCss() {
 .pthead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
 .pthead .sym{font-size:24px;font-weight:800;letter-spacing:-.01em}
 /* 20/12/2026: đầu mục kiểu "■ TIÊU ĐỀ + gạch chân" thay dải xanh đặc — nhẹ mắt, số liệu bên dưới nổi hơn */
-.ptband{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin:30px 0 12px;padding:0 0 7px;border-bottom:2px solid var(--accent);font-size:12.5px;color:var(--text-muted)}
+.ptband{scroll-margin-top:170px;display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin:30px 0 12px;padding:0 0 7px;border-bottom:2px solid var(--accent);font-size:12.5px;color:var(--text-muted)}
 .ptband b{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--text-primary)}
 .ptband b::before{content:'';width:10px;height:10px;border-radius:2px;background:var(--accent);flex:0 0 10px}
 ol.tcdn{list-style:none;counter-reset:tc;margin:4px 0 0;padding:0;display:grid;gap:8px}
@@ -154,6 +154,8 @@ function moPhanTich(ma) {
 function pagePhanTich(root) { root.innerHTML = ''; moPhanTich(_ptMa); }
 
 const PT_GL = [   // [chữ hiện trên trang, giải nghĩa ngắn]
+  ['E/P', 'Lợi suất lợi nhuận = 1 ÷ P/E: coi như "lãi suất" nhận được khi mua cổ phiếu ở giá hôm nay, nếu lợi nhuận giữ nguyên.'],
+  ['phân phối', 'Phiên chỉ số giảm với khối lượng lớn hơn phiên trước — dấu hiệu tổ chức đang bán ra.'],
   ['P/E', 'Giá cổ phiếu chia cho lãi mỗi cổ phiếu: trả bao nhiêu đồng cho 1 đồng lãi mỗi năm. Thấp = rẻ, nhưng phải xem lãi đó có bền không.'],
   ['P/B', 'Giá cổ phiếu chia cho giá trị sổ sách (tài sản trừ nợ) mỗi cổ phiếu. Dưới 1 = thị trường trả thấp hơn sổ sách.'],
   ['ROE', 'Lãi trên vốn chủ sở hữu: mỗi 100 đồng vốn của cổ đông làm ra bao nhiêu đồng lãi mỗi năm.'],

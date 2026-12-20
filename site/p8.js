@@ -161,7 +161,7 @@ function pageScreener(root){
     stb.innerHTML=R.slice(0,400).map(r=>`<tr>
       <td class="sym">${esc(r.sym)}${wl.has(r.sym)?' <span class="pill XANH" style="font-size:10px">WL</span>':''}</td>
       <td>${esc(r.sector)}</td><td style="text-align:right">${vn(r.price)}</td>
-      <td style="text-align:right">${r.mktcap? num(r.mktcap)+' tỷ':'—'}</td>
+      <td style="text-align:right">${r.mktcap? num(r.mktcap > 1e8 ? r.mktcap / 1e9 : r.mktcap)+' tỷ':'—'}</td>
       <td style="text-align:right;font-weight:650;color:var(--text-primary)">${vn(r.score)}</td>
       <td style="text-align:right">${vn(r.fund)}</td><td style="text-align:right">${vn(r.tech)}</td>
       <td style="text-align:right">${r.roe==null?'—':vn(r.roe)+'%'}</td>
