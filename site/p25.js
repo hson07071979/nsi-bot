@@ -303,7 +303,7 @@ function pageToanCanh(root) {
       ${muc(5, 'Bức tranh 150 báo cáo phân tích', 'bấm vào mã để xem báo cáo', tcBucTranh(T.buc_tranh))}
       ${muc(6, 'Hàng hóa và ngành', 'giá thế giới tác động tới mã nào', tcHangHoa(T.vi_mo), 'nganh')}
       ${ldEnd}
-      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do bộ máy NSI tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" do AI (Claude) viết mỗi ngày theo khung cố định của NSI từ chính số liệu trên trang${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
+      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do bộ máy NSI tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" ${LD.tac_gia === 'nguyen-son' ? 'do Nguyễn Sơn viết từ số liệu trên trang, có AI hỗ trợ tổng hợp' : 'do AI (Claude) viết theo khung cố định của NSI từ chính số liệu trên trang'}${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
     tcGan(root);
     const a = document.getElementById('tcpt'); if (a) a.onclick = e => { e.preventDefault(); moPhanTich(null); };
   }).catch(e => {

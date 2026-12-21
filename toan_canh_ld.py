@@ -101,7 +101,7 @@ def gan(R, path=FILE):
         R['luan_diem_bo_qua'] = '; '.join(loi[:3])
         print('TOÀN CẢNH: bỏ nhận định —', R['luan_diem_bo_qua'])
         return R
-    giu = ['ngay_so_lieu', 'viet_luc', 'tieu_de', 'tom_tat', 'muc', 'ket_luan', 'sai_khi', 'nguon']
+    giu = ['ngay_so_lieu', 'viet_luc', 'tieu_de', 'tom_tat', 'muc', 'ket_luan', 'sai_khi', 'nguon', 'tac_gia']
     R['luan_diem'] = {k: L.get(k) for k in giu if k in L}
     R['luan_diem']['muc'] = {k: {'nhan_dinh': L['muc'][k]['nhan_dinh'], 'doi_khi': L['muc'][k]['doi_khi']} for k in MUC}
     R.pop('luan_diem_bo_qua', None)

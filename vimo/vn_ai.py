@@ -128,14 +128,15 @@ def _thong_bao(r) -> str:
         return (getattr(r, 'text', '') or '')[:160]
 
 
-def hoi(key: str, prompt: str, post=None, tim: bool = True, models: list[str] | None = None) -> tuple[dict | None, dict]:
+def hoi(key: str, prompt: str, post=None, tim: bool = True, models: list[str] | None = None,
+        he_thong: str | None = None) -> tuple[dict | None, dict]:
     """Gọi Gemini. tim=True: bật Google Search và BẮT BUỘC có groundingMetadata. tim=False: chỉ đọc văn bản trong prompt
     (dùng cho đường dự phòng tin RSS). → (json, meta: model, so_tim_kiem, loi{model: lý do})."""
     post = post or requests.post
     meta = dict(model=None, so_tim_kiem=0, nguon_web=[], loi={}, cach='google_search' if tim else 'rss')
     for model in models or _models(key):
         gen = dict(temperature=0.1, maxOutputTokens=8192)
-        body = dict(systemInstruction=dict(parts=[dict(text=HE_THONG if tim else HE_THONG_RSS)]),
+        body = dict(systemInstruction=dict(parts=[dict(text=he_thong or (HE_THONG if tim else HE_THONG_RSS))]),
                     contents=[dict(role='user', parts=[dict(text=prompt)])], generationConfig=gen)
         if tim:
             body['tools'] = [dict(google_search={})]
