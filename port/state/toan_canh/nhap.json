@@ -42,96 +42,95 @@
    "Ngành còn nhiều tiềm năng nhất (trung vị, từ 5 mã): Ngân hàng +29% (17 mã), Điện, nước & xăng dầu khí đốt +23% (5 mã), Xây dựng và Vật liệu +19% (13 mã)",
    "Ngành ít tiềm năng nhất: Dịch vụ tài chính −2% (15 mã), Dầu khí +4% (5 mã), Hóa chất +4% (9 mã)",
    "Hàng hóa dưới đây: (+) = mã hưởng lợi khi giá TĂNG, (−) = mã bị thiệt khi giá TĂNG; giá giảm thì ngược lại",
-   "Sữa bột gầy (CME): 184 USD/lb, thay đổi −10,8% → VNM (−)",
-   "Khí tự nhiên Henry Hub: 3,57 USD/MMBtu, thay đổi +9,3% → DCM (−), DPM (−), POW (−), NT2 (−)",
-   "Thép cuộn cán nóng HRC (Mỹ): 1.470 USD/tấn, thay đổi +8,7% → HPG (+), HSG (+), NKG (+)",
-   "Dầu Brent: 87,8 USD/thùng, thay đổi −4,5% → GAS (+), PVS (+), PVD (+), BSR (+), PLX (±)",
-   "Đường thô: 17,76 US cent/lb, thay đổi +3,5% → SBT (+)"
+   "Sữa bột gầy (CME): 184 USD/lb, 20 phiên −10,8% → VNM (−)",
+   "Khí tự nhiên Henry Hub: 3,57 USD/MMBtu, 20 phiên +9,3% → DCM (−), DPM (−), POW (−), NT2 (−)",
+   "Thép cuộn cán nóng HRC (Mỹ): 1.470 USD/tấn, 20 phiên +8,7% → HPG (+), HSG (+), NKG (+)",
+   "Dầu Brent: 87,8 USD/thùng, 20 phiên −4,5% → GAS (+), PVS (+), PVD (+), BSR (+), PLX (±)",
+   "Đường thô: 17,76 US cent/lb, 20 phiên +3,5% → SBT (+)"
   ]
  },
  "luu_y": [
-  "Lãi suất huy động VN (12 tháng) 5,5%/năm lấy từ tiêu đề báo: Lãi suất Vietcombank cao nhất 5,5%/năm theo tin mới nhất.",
-  "Lãi suất cho vay VN 10,35%/năm lấy từ tiêu đề báo: Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm.",
-  "Lãi suất liên ngân hàng qua đêm VN 4%/năm lấy từ tiêu đề báo: Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên hút ròng.",
-  "Tăng trưởng tín dụng VN 14,4% từ đầu năm lấy từ tiêu đề báo: Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng.",
-  "Giải ngân đầu tư công VN 85% kế hoạch năm lấy từ tiêu đề báo: Giải ngân đầu tư công cả nước đạt 85% kế hoạch theo báo cáo mới nhất.",
-  "Tăng trưởng GDP VN 9,2% so cùng kỳ lấy từ tiêu đề báo: World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%.",
-  "Dòng vốn ngoại vào chứng khoán VN −2,3nghìn tỷ đồng (+ mua ròng, − bán ròng) lấy từ tiêu đề báo: Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng."
+  "Lãi suất huy động VN (12 tháng) 5,5 %/năm lấy từ tiêu đề báo: Lãi suất Vietcombank cao nhất 5,5%/năm theo tin mới nhất.",
+  "Lãi suất cho vay VN 10,35 %/năm lấy từ tiêu đề báo: Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm.",
+  "Lãi suất liên ngân hàng qua đêm VN 4 %/năm lấy từ tiêu đề báo: Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên hút ròng.",
+  "Tăng trưởng tín dụng VN 14,4 % từ đầu năm lấy từ tiêu đề báo: Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng.",
+  "Giải ngân đầu tư công VN 85 % kế hoạch năm lấy từ tiêu đề báo: Giải ngân đầu tư công cả nước đạt 85% kế hoạch theo báo cáo mới nhất.",
+  "Tăng trưởng GDP VN 9,2 % so cùng kỳ lấy từ tiêu đề báo: World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%.",
+  "Dòng vốn ngoại vào chứng khoán VN −2,3 nghìn tỷ đồng (+ mua ròng, − bán ròng) lấy từ tiêu đề báo: Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng."
  ],
  "y": {
   "dieu_chinh": [
-   "Thị trường duy trì đèn Đỏ đã ít nhất 20 phiên liên tiếp khi VN-Index ở mức 1.643,33, trong khi khối ngoại tiếp tục xu hướng bán ròng 12.100 tỷ trong 20 phiên dù phiên 18/12/2026 mua ròng 118 tỷ.",
-   "Mặt bằng định giá có P/E cả rổ 10,5 lần và lợi suất lợi nhuận E/P đạt 9,6% so với lãi tiết kiệm 12 tháng 5,5% tạo khoảng cách chênh +4,1 điểm trong bối cảnh tăng trưởng GDP VN đạt 9,2% so cùng kỳ."
+   "Thị trường 20 phiên Đèn Đỏ cùng áp lực bán ròng 12.100 tỷ từ khối ngoại cho thấy dòng tiền lớn đang rút, nhà đầu tư nên ưu tiên quản trị rủi ro thay vì bắt đáy.",
+   "Dù định giá P/E 10,5 lần hấp dẫn hơn trung vị lịch sử 15,6 lần, nhưng chừng nào khối ngoại chưa dừng bán ròng thì đà giảm của VN-Index vẫn khó bị chặn đứng."
   ],
   "hinh": [
-   "Biểu đồ so sánh VN-Index 1.643,33 với đường trung bình 50 phiên 1.702,2 để thấy mức chênh −3,5%.",
-   "Biểu đồ luỹ kế dòng tiền khối ngoại 20 phiên bán ròng 12.100 tỷ đối chiếu với phiên mua ròng 118 tỷ ngày 18/12/2026.",
-   "Biểu đồ so sánh định giá P/E cả rổ 10,5 lần với P/E trung vị lịch sử 15,6 lần."
+   "Vẽ biểu đồ đường VN-Index so với đường trung bình 50 phiên 1.702,2 để thấy khoảng cách rủi ro.",
+   "Vẽ biểu đồ cột so sánh lãi suất tiết kiệm 5,5% và lợi suất E/P 9,6% để thấy sự hấp dẫn của chứng khoán.",
+   "Vẽ biểu đồ cột khối ngoại bán ròng 20 phiên với các mã VIC, HDB để thấy áp lực cung."
   ],
   "muc": {
    "nhiet_do": {
     "y_chinh": [
-     "VN-Index ghi nhận 1.643,33 (−0,32% so phiên trước; −1,01% so 5 phiên trước) và nằm dưới đường trung bình 50 phiên (1.702,2) là −3,5%.",
-     "Chỉ số đều trọng số 4.300 so đường 200 phiên 4.592 đang ở mức −6,4%, phản ánh diện rộng yếu với 23% số mã nằm trên đường 50 phiên và có 7 phiên bán tháo trong 25 phiên."
+     "VN-Index giảm 1,01% so 5 phiên trước cho thấy xu hướng yếu, nếu chỉ 23% mã nằm trên đường 50 phiên thì khả năng hồi phục diện rộng là rất thấp.",
+     "Chỉ số đều trọng số 4.300 thấp hơn đường 200 phiên 4.592 xác nhận thị trường đang trong pha điều chỉnh dài hạn, nhà đầu tư cần tránh các mã gãy xu hướng."
     ],
     "mat_trai": [
-     "Trạng thái đèn Đỏ đã kéo dài ít nhất 20 phiên liên tiếp cho thấy áp lực bán vẫn bao trùm toàn thị trường."
+     "Chỉ số sợ hãi VIX giảm 20,38 điểm có thể là tín hiệu tâm lý đã bớt hoảng loạn, mở ra cơ hội cho các nhịp hồi kỹ thuật ngắn hạn."
     ],
     "theo_doi": [
-     "Cần theo dõi liệu số phiên bán tháo có dừng lại hay không để thay đổi góc nhìn về dòng tiền."
+     "Số mã nằm trên đường 50 phiên vượt ngưỡng 50%."
     ]
    },
    "dinh_gia": {
     "y_chinh": [
-     "P/E cả rổ 10,5 lần thấp hơn đáng kể so với P/E trung vị lịch sử 15,6 lần (P/E trung vị hiện tại là 10,4 lần).",
-     "Lợi suất lợi nhuận E/P đạt 9,6% trong khi lãi tiết kiệm 12 tháng ở mức 5,5%, tạo ra mức chênh +4,1 điểm."
+     "Lợi suất E/P 9,6% cao hơn lãi tiết kiệm 5,5% tạo ra chênh lệch 4,1 điểm, đây là lớp đệm an toàn nếu doanh nghiệp duy trì được ROE 16,5%.",
+     "P/E 10,5 lần thấp hơn nhiều so với trung vị lịch sử 15,6 lần, cho thấy cổ phiếu đang rẻ nhưng cần dòng tiền quay lại để kích hoạt định giá lại."
     ],
     "mat_trai": [
-     "P/B đang ở mức 1,73 lần đi kèm với ROE 16,5% cho thấy mức định giá thấp phản ánh rủi ro ngắn hạn của doanh nghiệp."
+     "Định giá rẻ không có nghĩa là tăng ngay, nếu tăng trưởng lợi nhuận doanh nghiệp chậm lại thì P/E thấp sẽ trở thành cái bẫy giá trị."
     ],
-    "theo_doi": [
-     "Theo dõi biến động của P/E rổ so với trung vị lịch sử."
-    ]
+    "theo_doi": []
    },
    "vi_mo": {
     "y_chinh": [
-     "Lãi suất huy động VN (12 tháng) đi ngang ở mức 5,5%/năm trong khi tăng trưởng tín dụng VN đạt 14,4% từ đầu năm và giải ngân đầu tư công VN đạt 85% kế hoạch năm.",
-     "Tăng trưởng GDP VN đạt 9,2% so cùng kỳ và lạm phát VN (CPI) ở mức 3,14% so cùng kỳ, giúp duy trì nền tảng vĩ mô ổn định."
+     "GDP tăng 9,2% và tín dụng tăng 14,4% cho thấy nền kinh tế vẫn có sức bật, nếu giải ngân đầu tư công đạt 85% kế hoạch thì đây là động lực hỗ trợ thị trường.",
+     "Tỷ giá 26.045 đồng tăng gây áp lực lên dòng vốn ngoại, chừng nào DXY 106,29 điểm chưa hạ nhiệt thì áp lực bán ròng sẽ còn tiếp diễn."
     ],
     "mat_trai": [
-     "Tỷ giá USD/VND ở mức 26.045 đồng và chỉ số đô la Mỹ (DXY) ở mức 106,29 điểm tiếp tục tăng gây áp lực tỷ giá."
+     "Lạm phát 3,14% đang giảm là điểm sáng, giúp Ngân hàng Nhà nước có dư địa duy trì lãi suất thấp để hỗ trợ doanh nghiệp."
     ],
-    "theo_doi": [
-     "Theo dõi sát diễn biến tỷ giá USD/VND và DXY."
-    ]
+    "theo_doi": []
    },
    "khoi_ngoai": {
     "y_chinh": [
-     "Khối ngoại mua ròng 118 tỷ trong phiên 18/12/2026 nhưng tính trong 20 phiên lại bán ròng 12.100 tỷ và 60 phiên bán ròng 38.389 tỷ.",
-     "Trong 20 phiên, khối này mua ròng nhiều nhất vào FPT 1.203 tỷ, POW 303 tỷ, VNM 296 tỷ, HPG 290 tỷ, TCB 176 tỷ."
+     "Khối ngoại bán ròng 12.100 tỷ trong 20 phiên cho thấy xu hướng rút vốn mạnh, dù phiên 18/12 mua ròng 118 tỷ nhưng chưa đủ để đảo chiều xu hướng.",
+     "Việc bán ròng tập trung vào các mã lớn như VIC 5.491 tỷ gây áp lực nặng lên chỉ số, nhà đầu tư nên tránh các mã đang bị khối ngoại xả mạnh."
     ],
     "mat_trai": [
-     "Áp lực rút vốn vẫn lớn với các mã bị bán ròng mạnh trong 20 phiên gồm VIC 5.491 tỷ, HDB 2.839 tỷ, MCH 2.060 tỷ, STB 555 tỷ, VCB 480 tỷ."
+     "Việc mua ròng FPT 1.203 tỷ cho thấy khối ngoại vẫn chọn lọc cổ phiếu có tăng trưởng tốt để tích lũy thay vì rút toàn bộ vốn."
     ],
     "theo_doi": [
-     "Theo dõi xem quy mô mua ròng ngày 18/12/2026 có duy trì được sang các phiên tới hay chỉ là sự hồi phục kỹ thuật."
+     "Khối ngoại mua ròng liên tục trên 5 phiên."
     ]
    },
    "nganh": {
     "y_chinh": [
-     "Tổng hợp từ 147 báo cáo có 46 tích cực, 61 quan sát và 35 tiêu cực.",
-     "Ngành còn nhiều tiềm năng nhất gồm Ngân hàng +29% (17 mã), Điện, nước & xăng dầu khí đốt +23% (5 mã), Xây dựng và Vật liệu +19% (13 mã)."
+     "Ngành Ngân hàng tiềm năng +29% là nhóm dẫn dắt, nếu dòng tiền quay lại thì đây là nhóm đầu tiên hồi phục nhờ định giá và tăng trưởng tín dụng.",
+     "Giá HRC 1.470 USD/tấn tăng 8,7% hỗ trợ nhóm thép, nhà đầu tư có thể quan sát HPG nếu giá hàng hóa tiếp tục duy trì đà tăng."
     ],
     "mat_trai": [
-     "Ngành ít tiềm năng nhất là Dịch vụ tài chính −2% (15 mã), Dầu khí +4% (5 mã), Hóa chất +4% (9 mã)."
+     "Ngành Dịch vụ tài chính -2% cho thấy rủi ro từ thị trường chung, nếu thanh khoản không cải thiện thì nhóm này sẽ tiếp tục bị thiệt hại."
     ],
     "theo_doi": [
-     "Theo dõi biến động giá các loại hàng hóa như Thép HRC 1.470 USD/tấn tăng +8,7% tác động đến HPG (+), HSG (+), NKG (+)."
+     "Giá dầu Brent thủng mốc 85 USD/thùng."
     ]
    }
   }
  },
- "model": "gemini-3.5-flash-lite",
- "bo": [],
- "lap_luc": "2026-12-21T17:17+07:00"
+ "model": "gemini-3.1-flash-lite",
+ "bo": [
+  "Lãi suất huy động 12 tháng vượt ngưỡng 6%. [số lạ: 6]",
+  "Tỷ giá USD/VND vượt mốc 26.500 đồng. [số lạ: 26.500]"
+ ],
+ "lap_luc": "2026-12-21T17:19+07:00"
 }
