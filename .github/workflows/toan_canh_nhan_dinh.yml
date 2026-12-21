@@ -1,64 +1,14 @@
 name: Toàn cảnh — bản nháp nhận định (Gemini miễn phí)
-
-# 21/12/2026 (anh Sơn): bỏ bước Claude tự viết (token bị từ chối 401, đỏ 36 lượt từ 13/12). Nay sau mỗi lượt cập nhật:
-# máy lọc số liệu + Gemini Flash-Lite nêu ý chính → port-data: port/state/toan_canh/nhap.md. Anh Sơn viết lại thành lời,
-# bản cuối ghi vào luan_diem.json rồi bấm "Đăng dự phòng" mới lên web. Bản nháp không hiện cho khách.
-# Mỗi phiên gọi Gemini 1 lần; đã có nháp thì dừng ngay. Gemini hỏng chỉ cảnh báo vàng, lượt sau thử lại.
 on:
-  workflow_run:
-    workflows: ['Cập nhật Nguyễn Sơn Invest', 'Đăng dự phòng Phân tích + Toàn cảnh (không cần FireAnt)']
-    types: [completed]
   workflow_dispatch:
-    inputs:
-      lam_lai:
-        description: 'Viết lại nháp dù phiên này đã có (co / khong)'
-        default: 'khong'
-
-concurrency:
-  group: toan-canh-nhan-dinh
-  cancel-in-progress: false
-
-permissions:
-  contents: write     # ghi port-data
-
 jobs:
-  nhap:
+  thu:
     runs-on: ubuntu-latest
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+        with: {python-version: '3.11'}
       - run: pip install -q requests
-
-      - name: Lấy số liệu đang đăng và bản nháp cũ
-        env:
-          CHU:  ${{ vars.PAGES_OWNER }}
-          REPO: ${{ vars.PAGES_REPO }}
-        run: |
-          set -e
-          U="https://raw.githubusercontent.com/${CHU}/${REPO}/main"
-          curl -sfL --retry 3 "$U/phan_tich/toan_canh.json" -o toan_canh.json
-          curl -sfL --retry 3 "$U/index.html" -o index_web.html
-          git clone -q --depth 1 -b port-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" _pd
-
-      - name: Lập bản nháp
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          LAM_LAI: ${{ github.event.inputs.lam_lai }}
-        run: python toan_canh_nhap.py toan_canh.json index_web.html _pd/port/state/toan_canh
-
-      - name: Lưu về port-data
-        run: |
-          set -e
-          cat _pd/port/state/toan_canh/nhap.md >> $GITHUB_STEP_SUMMARY
-          cd _pd
-          git config user.name  "Bot Nguyễn Sơn Invest"
-          git config user.email "bot@users.noreply.github.com"
-          git add port/state/toan_canh/nhap.json port/state/toan_canh/nhap.md
-          git diff --cached --quiet && { echo "Không đổi"; exit 0; }
-          git commit -qm "Toàn cảnh: bản nháp nhận định"
-          for i in 1 2 3; do git pull --rebase -q origin port-data && git push -q origin HEAD:port-data && exit 0; sleep 5; done
-          echo "::error::không đẩy được bản nháp về port-data"; exit 1
+      - env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+        run: python thu_viet.py
