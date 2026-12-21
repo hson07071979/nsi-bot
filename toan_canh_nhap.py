@@ -67,7 +67,7 @@ def so_lieu(goi):
     if g.get('pe'):
         S['dinh_gia'].append(f'P/E cả rổ {so(g["pe"], 1)} lần; P/B {so(g["pb"], 2)} lần; ROE {so(g["roe"] * 100, 1)}%')
     if g.get('pe_trung_vi_nay') and g.get('pe_trung_vi_ls'):
-        S['dinh_gia'].append(f'P/E trung vị {so(g["pe_trung_vi_nay"], 1)} lần, trung vị lịch sử {so(g["pe_trung_vi_ls"], 1)} lần')
+        S['dinh_gia'].append(f'P/E trung vị (số để so với lịch sử) {so(g["pe_trung_vi_nay"], 1)} lần, trung vị lịch sử {so(g["pe_trung_vi_ls"], 1)} lần')
     if g.get('ep') and g.get('ls_tiet_kiem'):
         S['dinh_gia'].append(f'Lợi suất lợi nhuận (E/P) {so(g["ep"] * 100, 1)}%, lãi tiết kiệm 12 tháng {so(g["ls_tiet_kiem"], 1)}%, '
                              f'chênh {so(g["ep"] * 100 - g["ls_tiet_kiem"], 1, True)} điểm')
@@ -75,9 +75,9 @@ def so_lieu(goi):
     for x in (v.get('vn') or []) + (v.get('quoc_te') or []):
         if x.get('gt') is None:
             continue
-        t = f'{x["ten"]}: {gon(x["gt"])} {x.get("dv") or ""}'.replace(' %', '%').strip()
+        t = f'{x["ten"]}: đang ở mức {gon(x["gt"])} {x.get("dv") or ""}'.replace(' %', '%').strip()
         if x.get('xu') in XU:
-            t += f', {XU[x["xu"]]}'
+            t += f', xu hướng {XU[x["xu"]]}'
         if x.get('ngay'):
             t += f' (nguồn {ngay_vn(x["ngay"])})'
             if 'tin RSS' in str(x.get('nguon')):
@@ -128,7 +128,7 @@ def loc(ds, cho_phep, bo):
         if not isinstance(x, str) or not x.strip():
             continue
         la = _cac_so(x) - cho_phep
-        ho = next((p for p in L.CAM if re.search(p, x, re.I)), None)
+        ho = 'khuyên' if re.search(r'nhà đầu tư (nên|cần|hãy)', x, re.I) else next((p for p in L.CAM if re.search(p, x, re.I)), None)
         nhieu = len(_SO.findall(re.sub(r'\d{1,2}/\d{1,2}/\d{4}|\b\d+ (?:phiên|tháng|năm|mã)\b', '', x))) > 4
         if la or ho or nhieu:
             bo.append(f'{x.strip()[:160]} [{"số lạ: " + ", ".join(sorted(la)) if la else "hô hào" if ho else "chỉ liệt kê số"}]')
@@ -163,6 +163,8 @@ Luật viết ý (bắt buộc):
 - Anh ấy ĐÃ thấy bảng số liệu ở trên, nên ý chỉ liệt kê lại số là vô dụng. Mỗi ý tối đa 35 chữ và tối đa 2 con số.
 - Mỗi ý phải có đủ: dấu hiệu → vì sao (cơ chế) → hệ quả cho nhà đầu tư, và có điều kiện ("nếu… thì…", "chừng nào…").
 - Ví dụ DỞ: "P/E 9 lần, thấp hơn lịch sử 14 lần." Ví dụ TỐT (chỉ là mẫu, không dùng số này): "Định giá thấp là lớp đệm chứ không phải lý do tăng: chừng nào khối ngoại còn bán ròng thì P/E khó giãn ra."
+- Không viết "nhà đầu tư nên/cần…", không khuyên tránh hay chọn mã; chỉ nói điều gì sẽ xảy ra trong điều kiện nào.
+- So với lịch sử chỉ dùng P/E trung vị, không dùng P/E cả rổ. "Đang ở mức X" là mức hiện tại, không phải mức tăng hay giảm X.
 - mat_trai phải NGƯỢC chiều với y_chinh của chính mục đó. theo_doi phải là mốc kiểm được, không phải "theo dõi diễn biến".
 - Số trong phần LƯU Ý CHẤT LƯỢNG SỐ là số yếu (chỉ của một ngân hàng hoặc từ tiêu đề báo): không dựng ý chính chỉ trên các số đó."""
 
