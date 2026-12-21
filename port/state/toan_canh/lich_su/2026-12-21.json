@@ -1,0 +1,39 @@
+{
+ "ngay_so_lieu": "2026-12-21",
+ "tieu_de": "Định giá rẻ với P/E trung vị 10,4 lần nhưng áp lực từ khối ngoại và tỷ giá khiến đèn NSI vẫn ĐỎ phiên thứ 22",
+ "tom_tat": [
+  "VN-Index giảm về 1.618,66 điểm, thấp hơn 4,8% so với đường trung bình 50 phiên.",
+  "Khối ngoại tiếp tục bán ròng 12.006 tỷ trong 20 phiên, gây sức ép lớn lên thị trường.",
+  "Lợi suất lợi nhuận cổ phiếu 9,7% chỉ hơn lãi tiết kiệm 4,0 điểm, phần thưởng rủi ro vẫn ở mức thấp.",
+  "Đèn NSI giữ ĐỎ liên tiếp 22 phiên: hệ thống ưu tiên giữ tiền mặt, chưa có tín hiệu đảo chiều."
+ ],
+ "muc": {
+  "nhiet_do": {
+   "nhan_dinh": "VN-Index ở mức 1.618,66 điểm, nằm dưới đường trung bình 50 phiên (1.699,9). Với 8 phiên bán tháo trong 25 phiên và chỉ 21% số mã nằm trên đường 50 phiên, thị trường đang trong trạng thái yếu. Đèn Đỏ đã duy trì 22 phiên, cho thấy xu hướng giảm vẫn chiếm ưu thế.",
+   "doi_khi": "Đèn chuyển khi VN-Index vượt lại đường trung bình 50 phiên và số phiên bán tháo giảm xuống."
+  },
+  "dinh_gia": {
+   "nhan_dinh": "P/E trung vị 10,4 lần, thấp hơn nhiều so với trung vị lịch sử 15,6 lần. Lợi suất lợi nhuận 9,7% so với lãi tiết kiệm 5,4% - 5,7% cho thấy cổ phiếu đang rẻ, nhưng dòng tiền chưa mặn mà do rủi ro thị trường còn cao.",
+   "doi_khi": "Định giá trở thành điểm tựa khi lãi suất tiết kiệm giảm thêm hoặc lợi nhuận doanh nghiệp tăng trưởng trở lại."
+  },
+  "vi_mo": {
+   "nhan_dinh": "Tỷ giá USD/VND ở mức 26.115 đồng và DXY ở mức 106,29 điểm, cả hai đều đang trong xu hướng tăng. Lãi suất qua đêm Fed 4,14% và lợi suất trái phiếu Mỹ 10 năm 4,99% tạo áp lực lên dòng vốn. Tăng trưởng tín dụng 14,4% là điểm sáng nhưng chưa đủ bù đắp áp lực tỷ giá.",
+   "doi_khi": "Bức tranh vĩ mô cải thiện nếu DXY hạ nhiệt và tỷ giá USD/VND đi ngang hoặc giảm."
+  },
+  "khoi_ngoai": {
+   "nhan_dinh": "Khối ngoại bán ròng 778 tỷ trong phiên 21/12 và 38.957 tỷ trong 60 phiên. Việc bán ròng kéo dài ở các mã lớn như VIC, HDB, MCH cho thấy dòng vốn ngoại vẫn đang rút mạnh khỏi thị trường Việt Nam.",
+   "doi_khi": "Đáng chú ý nếu khối ngoại dừng bán ròng và bắt đầu mua ròng trở lại trong ít nhất 5 phiên."
+  },
+  "nganh": {
+   "nhan_dinh": "Ngân hàng (+32%), Điện, nước & xăng dầu khí đốt (+25%) và Xây dựng & Vật liệu (+21%) là các ngành có tiềm năng cao nhất. Ngược lại, Dịch vụ tài chính (+1%) ít tiềm năng nhất. Giá khí tăng 9,3% trong 20 phiên gây áp lực lên nhóm đạm và điện khí.",
+   "doi_khi": "Cần xem lại nếu giá hàng hóa biến động mạnh làm thay đổi chi phí đầu vào của các nhóm ngành hưởng lợi."
+  }
+ },
+ "ket_luan": "Thị trường đang ở vùng định giá thấp nhưng chưa an toàn do áp lực từ tỷ giá và dòng vốn ngoại rút ròng. Với đèn NSI ĐỎ, hệ thống ưu tiên giữ tiền mặt và quan sát. Mức P/E trung vị 10,4 lần là cơ hội cho dài hạn, nhưng cần chờ đợi các tín hiệu xác nhận từ dòng tiền và sự ổn định của tỷ giá trước khi xu hướng rõ ràng.",
+ "sai_khi": [
+  "VN-Index lấy lại đường trung bình 50 phiên trong khi tỷ giá vẫn tăng.",
+  "Khối ngoại quay lại mua ròng mạnh mẽ bất chấp áp lực từ DXY."
+ ],
+ "viet_luc": "2026-12-21T22:33+07:00",
+ "tac_gia": "gemini:gemini-3.5-flash-lite"
+}

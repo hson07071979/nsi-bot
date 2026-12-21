@@ -1,39 +1,39 @@
 {
- "ngay_so_lieu": "2026-12-10",
- "viet_luc": "2026-12-13T16:45+07:00",
- "tieu_de": "Cổ phiếu đang rẻ so với lịch sử, nhưng lãi suất tăng và khối ngoại bán ròng khiến đèn NSI vẫn ĐỎ",
+ "ngay_so_lieu": "2026-12-21",
+ "tieu_de": "Định giá rẻ với P/E trung vị 10,4 lần nhưng áp lực từ khối ngoại và tỷ giá khiến đèn NSI vẫn ĐỎ phiên thứ 22",
  "tom_tat": [
-  "P/E trung vị rổ 150 mã 10,4 lần, ngang mức thấp nhất 10% lịch sử và thấp hơn hẳn trung vị 15,8 lần.",
-  "Nhưng lãi tiết kiệm 12 tháng đã lên 8,6%, nên lợi suất lợi nhuận của cổ phiếu (9,4%) chỉ hơn gửi tiết kiệm 0,8 điểm — phần thưởng cho việc chịu rủi ro rất mỏng.",
-  "Khối ngoại bán ròng 12.699 tỷ trong 20 phiên, USD/VND tăng 1,3% — sức ép từ bên ngoài chưa giảm.",
-  "Đèn NSI ĐỎ liên tục trong tháng 12: hệ thống giữ tiền mặt là chính, chờ tín hiệu đảo chiều rõ ràng."
+  "VN-Index giảm về 1.618,66 điểm, thấp hơn 4,8% so với đường trung bình 50 phiên.",
+  "Khối ngoại tiếp tục bán ròng 12.006 tỷ trong 20 phiên, gây sức ép lớn lên thị trường.",
+  "Lợi suất lợi nhuận cổ phiếu 9,7% chỉ hơn lãi tiết kiệm 4,0 điểm, phần thưởng rủi ro vẫn ở mức thấp.",
+  "Đèn NSI giữ ĐỎ liên tiếp 22 phiên: hệ thống ưu tiên giữ tiền mặt, chưa có tín hiệu đảo chiều."
  ],
  "muc": {
   "nhiet_do": {
-   "nhan_dinh": "VN-Index đóng cửa 1.672 điểm, dưới đường trung bình 50 phiên (1.713) và có 6 phiên bán tháo trong 25 phiên gần nhất. Chỉ khoảng 23% cổ phiếu nằm trên đường trung bình 50 phiên — nhịp hồi 9–10/12 mới kéo được chỉ số, chưa kéo được số đông cổ phiếu. Đèn giữ ĐỎ suốt từ đầu tháng 12, chưa xuất hiện phiên xác nhận xu hướng tăng.",
-   "doi_khi": "Đèn chuyển khi VN-Index lấy lại đường trung bình 50 phiên, số phiên bán tháo giảm dưới 4 và có phiên xác nhận xu hướng tăng (FTD)."
+   "nhan_dinh": "VN-Index ở mức 1.618,66 điểm, nằm dưới đường trung bình 50 phiên (1.699,9). Với 8 phiên bán tháo trong 25 phiên và chỉ 21% số mã nằm trên đường 50 phiên, thị trường đang trong trạng thái yếu. Đèn Đỏ đã duy trì 22 phiên, cho thấy xu hướng giảm vẫn chiếm ưu thế.",
+   "doi_khi": "Đèn chuyển khi VN-Index vượt lại đường trung bình 50 phiên và số phiên bán tháo giảm xuống."
   },
   "dinh_gia": {
-   "nhan_dinh": "Cả rổ đang giao dịch ở P/E 10,6 lần và P/B 1,76 lần với ROE 16,5% — rẻ so với chính lịch sử của thị trường. Tuy vậy, rẻ chưa phải lý do đủ: lãi suất tăng làm chi phí vốn tăng, nên P/E thấp hiện nay một phần là phản ánh đúng mặt bằng lãi suất mới, không hẳn là bán quá đà.",
-   "doi_khi": "Định giá trở thành lợi thế thật khi lãi tiết kiệm 12 tháng quay đầu giảm trong lúc lợi nhuận 4 quý của rổ vẫn giữ hoặc tăng."
+   "nhan_dinh": "P/E trung vị 10,4 lần, thấp hơn nhiều so với trung vị lịch sử 15,6 lần. Lợi suất lợi nhuận 9,7% so với lãi tiết kiệm 5,4% - 5,7% cho thấy cổ phiếu đang rẻ, nhưng dòng tiền chưa mặn mà do rủi ro thị trường còn cao.",
+   "doi_khi": "Định giá trở thành điểm tựa khi lãi suất tiết kiệm giảm thêm hoặc lợi nhuận doanh nghiệp tăng trưởng trở lại."
   },
   "vi_mo": {
-   "nhan_dinh": "Lãi huy động 12 tháng 8,6% và đang tăng; lãi liên ngân hàng qua đêm neo 4%. Ở Mỹ, lợi suất trái phiếu 10 năm 5,0%, chỉ số đô la DXY tăng 2,5% trong 20 phiên — tiền có xu hướng chảy về tài sản bằng USD, gây sức ép lên tỷ giá (USD/VND 25.977, +1,3%). Cơ chế: lãi suất trong nước tăng → chi phí vốn của doanh nghiệp và nhà đầu tư tăng → thị trường chấp nhận P/E thấp hơn.",
-   "doi_khi": "Bức tranh đổi chiều nếu DXY giảm trở lại, lợi suất Mỹ 10 năm về dưới 4,5% và các ngân hàng lớn bắt đầu hạ lãi huy động."
+   "nhan_dinh": "Tỷ giá USD/VND ở mức 26.115 đồng và DXY ở mức 106,29 điểm, cả hai đều đang trong xu hướng tăng. Lãi suất qua đêm Fed 4,14% và lợi suất trái phiếu Mỹ 10 năm 4,99% tạo áp lực lên dòng vốn. Tăng trưởng tín dụng 14,4% là điểm sáng nhưng chưa đủ bù đắp áp lực tỷ giá.",
+   "doi_khi": "Bức tranh vĩ mô cải thiện nếu DXY hạ nhiệt và tỷ giá USD/VND đi ngang hoặc giảm."
   },
   "khoi_ngoai": {
-   "nhan_dinh": "Khối ngoại bán ròng khoảng 12.700 tỷ trong 20 phiên và 37.400 tỷ trong 60 phiên — chiều bán kéo dài, trùng với giai đoạn đô la mạnh lên. Chừng nào chênh lệch lãi suất và tỷ giá còn bất lợi, dòng vốn ngoại khó quay lại mua ròng mạnh.",
-   "doi_khi": "Đáng chú ý nếu khối ngoại mua ròng liên tiếp từ 5 phiên trở lên cùng lúc USD/VND đi ngang hoặc giảm."
+   "nhan_dinh": "Khối ngoại bán ròng 778 tỷ trong phiên 21/12 và 38.957 tỷ trong 60 phiên. Việc bán ròng kéo dài ở các mã lớn như VIC, HDB, MCH cho thấy dòng vốn ngoại vẫn đang rút mạnh khỏi thị trường Việt Nam.",
+   "doi_khi": "Đáng chú ý nếu khối ngoại dừng bán ròng và bắt đầu mua ròng trở lại trong ít nhất 5 phiên."
   },
   "nganh": {
-   "nhan_dinh": "Ngân hàng có nhiều mã tích cực nhất trong rổ (9/21 mã, như TPB, SHB, CTG, VPB) vì P/B thấp so với ROE, nhưng cũng 9 mã tiêu cực — phân hóa mạnh theo chất lượng tài sản. Giá thép cán nóng tăng 7,4% trong 20 phiên hỗ trợ nhóm thép; giá khí tăng 23,6% là chi phí cho đạm và điện khí; đồng giảm 11,6% có lợi cho nhà sản xuất dây cáp.",
-   "doi_khi": "Cần xem lại nếu giá thép quay đầu giảm, hoặc nợ xấu quý IV của nhóm ngân hàng tăng nhanh hơn dự phòng."
+   "nhan_dinh": "Ngân hàng (+32%), Điện, nước & xăng dầu khí đốt (+25%) và Xây dựng & Vật liệu (+21%) là các ngành có tiềm năng cao nhất. Ngược lại, Dịch vụ tài chính (+1%) ít tiềm năng nhất. Giá khí tăng 9,3% trong 20 phiên gây áp lực lên nhóm đạm và điện khí.",
+   "doi_khi": "Cần xem lại nếu giá hàng hóa biến động mạnh làm thay đổi chi phí đầu vào của các nhóm ngành hưởng lợi."
   }
  },
- "ket_luan": "Thị trường đang ở trạng thái 'rẻ nhưng chưa an toàn': định giá thấp so với lịch sử, song lãi suất trong nước tăng, đô la mạnh và khối ngoại bán ròng vẫn đè lên. Chừng nào đèn NSI còn ĐỎ, hệ thống ưu tiên giữ tiền mặt; nếu lãi suất ngừng tăng và đèn chuyển VÀNG, mức định giá hiện tại sẽ trở thành điểm tựa tốt cho giai đoạn 1–3 tháng tới. Nhà đầu tư dài hạn có thể dùng trang Phân tích để chuẩn bị danh sách theo dõi, không cần vội.",
+ "ket_luan": "Thị trường đang ở vùng định giá thấp nhưng chưa an toàn do áp lực từ tỷ giá và dòng vốn ngoại rút ròng. Với đèn NSI ĐỎ, hệ thống ưu tiên giữ tiền mặt và quan sát. Mức P/E trung vị 10,4 lần là cơ hội cho dài hạn, nhưng cần chờ đợi các tín hiệu xác nhận từ dòng tiền và sự ổn định của tỷ giá trước khi xu hướng rõ ràng.",
  "sai_khi": [
-  "VN-Index vượt lại đường trung bình 50 phiên với phiên xác nhận xu hướng tăng trong khi lãi suất vẫn tăng — thị trường mạnh hơn nhận định.",
-  "Lãi huy động 12 tháng vượt 9% hoặc lợi nhuận quý IV của rổ giảm — mức P/E 10 lần chưa phải là đáy."
+  "VN-Index lấy lại đường trung bình 50 phiên trong khi tỷ giá vẫn tăng.",
+  "Khối ngoại quay lại mua ròng mạnh mẽ bất chấp áp lực từ DXY."
  ],
- "nguon": []
+ "viet_luc": "2026-12-21T22:33+07:00",
+ "tac_gia": "gemini:gemini-3.5-flash-lite"
 }
