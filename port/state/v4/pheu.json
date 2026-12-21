@@ -113,15 +113,17 @@
    "ngay": "2026-11-22"
   },
   "HAG": {
-   "diem": 39.0,
+   "diem": 37.0,
    "thanh_phan": {
     "catalyst": 7.0,
     "bang_chung": 9.0,
     "dinh_gia": 9.0,
     "chat_luong": 6.0,
-    "thoi_diem": 8.0
+    "thoi_diem": 6.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 8 vượt thế nền máy đo 6 (khối lượng 110% mức thường — không xiết −4) → 6"
+   ],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -193,7 +195,9 @@
     "chat_luong": 0.0,
     "thoi_diem": 0.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 7 vượt thế nền máy đo 5 (nền 17% gần lỏng −5) → 5"
+   ],
    "du_pitch": false,
    "cu": false,
    "ky": "2026Q4",
@@ -212,7 +216,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 148% mức thường — không xiết −4; ĐÔNG NGƯỜI: GTGD TB20 333 tỷ, hạng 11/150 −4) → 0"
+    "thời điểm 7 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 151% mức thường — không xiết −4; ĐÔNG NGƯỜI: GTGD TB20 341 tỷ, hạng 11/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -259,17 +263,15 @@
    "ngay": "2026-11-22"
   },
   "SAB": {
-   "diem": 46.0,
+   "diem": 47.0,
    "thanh_phan": {
     "catalyst": 6.0,
     "bang_chung": 12.0,
     "dinh_gia": 10.0,
     "chat_luong": 12.0,
-    "thoi_diem": 6.0
+    "thoi_diem": 7.0
    },
-   "ha": [
-    "thời điểm 7 vượt thế nền máy đo 6 (nền giữa biên 52 tuần (36%) −2; khối lượng 98% — gần mức thường −2) → 6"
-   ],
+   "ha": [],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -324,7 +326,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền giữa biên 52 tuần (35%) −2; nền lỏng/thiếu −6; khối lượng 83% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 446 tỷ, hạng 7/150 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 82% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 442 tỷ, hạng 7/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -353,15 +355,17 @@
    "ngay": "2026-12-13"
   },
   "VRE": {
-   "diem": 47.0,
+   "diem": 46.0,
    "thanh_phan": {
     "catalyst": 8.0,
     "bang_chung": 10.0,
     "dinh_gia": 13.0,
     "chat_luong": 7.0,
-    "thoi_diem": 9.0
+    "thoi_diem": 8.0
    },
-   "ha": [],
+   "ha": [
+    "thời điểm 9 vượt thế nền máy đo 8 (nền 11% −1; khối lượng 74% — chưa cạn hẳn −1) → 8"
+   ],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -396,72 +400,67 @@
   "VHC",
   "VGC",
   "PHR",
+  "NT2",
+  "DCM",
   "ORS",
+  "DRI",
   "DSE",
+  "IDC",
+  "TV2",
   "PVP",
   "PHP",
   "KSB",
   "DGW",
-  "TV2",
-  "NT2",
   "KHG",
-  "DCM",
-  "DRI",
-  "PLX",
   "DPR",
   "TNG",
-  "IDC",
-  "MWG",
   "POW",
-  "ACV",
+  "MWG",
   "IJC",
+  "DPM",
   "SAM",
-  "TCB",
   "MZG",
+  "TCM",
   "SHB",
   "HDG",
-  "VCG",
   "OIL",
   "PVD",
   "BVS",
-  "DPM",
-  "VSC",
-  "DXG",
   "TAL",
-  "DBC",
   "HCM",
   "SJS",
-  "VND",
+  "PLX",
+  "ACV",
   "KBC",
   "CTR",
   "REE",
-  "TCM",
+  "DHC",
+  "CTD",
+  "GEE",
   "PVS",
   "BID",
-  "HVN",
   "SHS",
+  "HVN",
   "HSG",
+  "DBC",
+  "VGS",
   "EVF",
   "VTP",
-  "CEO",
   "EIB",
-  "VPB",
+  "TCB",
+  "VND",
   "SSI",
-  "VCI",
-  "CTD",
   "VCB",
   "PAN",
-  "GEE",
   "CSV",
-  "TCH",
-  "DGC",
-  "VGS",
   "SZC",
+  "DGC",
   "SSB",
+  "VPB",
   "FPT",
   "LPB",
-  "GMD",
-  "VIX"
+  "VIX",
+  "GMD"
  ],
  "vuong_cong": {
   "BAF": [
