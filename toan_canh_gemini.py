@@ -51,7 +51,7 @@ def so_lieu(goi):
             if x['light'] != a['light']:
                 break
             n += 1
-        S['nhiet_do'].append(f'Đèn {DEN.get(a["light"], a["light"])}, đã {"ít nhất " if n == len(den) else ""}{n} phiên liên tiếp')
+        S['nhiet_do'].append(f'Đèn {DEN.get(a["light"], a["light"])}, đã {goi.get("den_lien_tiep") or n} phiên liên tiếp')
         if a.get('vni') and len(den) > 1:
             b, c = den[-2]['vni'], den[-6]['vni'] if len(den) > 5 else None
             t = f'VN-Index {so(a["vni"], 2)} ({so((a["vni"] / b - 1) * 100, 2, True)}% so phiên trước'
@@ -248,6 +248,7 @@ def viet(goi, truoc=None, hoi=None, nghi=time.sleep):
                 break
             nghi(180)                       # quá tải thường qua sau vài phút
             continue
+        x = json.loads(json.dumps(x, ensure_ascii=False).replace('mua rồng', 'mua ròng').replace('bán rồng', 'bán ròng'))
         x['ngay_so_lieu'] = ngay
         loi = soat(x, S, ngay)
         tot = (x, meta.get('model'))
