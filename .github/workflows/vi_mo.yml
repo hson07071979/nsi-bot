@@ -49,6 +49,10 @@ jobs:
       - name: Cào
         if: steps.kiem.outputs.chay == '1'
         run: python vimo/cao.py _data/port/state/vi_mo
+      - name: Lãi tiết kiệm 12 tháng (bảng niêm yết ngân hàng, không AI)
+        if: steps.kiem.outputs.chay == '1'
+        continue-on-error: true
+        run: python vimo/lai_suat.py _data/port/state/vi_mo
       - name: Vĩ mô Việt Nam (Cục Thống kê + tin RSS, Gemini miễn phí; thứ Hai, ngày 1–10 hoặc cách lần trước ≥ 7 ngày)
         if: steps.kiem.outputs.chay == '1'
         continue-on-error: true
