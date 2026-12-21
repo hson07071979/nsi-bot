@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-14",
- "luc": "2026-12-14T00:48+07:00",
+ "ngay": "2026-12-21",
+ "luc": "2026-12-21T12:57+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -8,9 +8,12 @@
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {},
  "loai": {
-  "ls_cho_vay_vn": "18.0 ngoài khoảng hợp lý 4–16",
+  "ls_huy_dong_vn": "thiếu",
+  "ls_cho_vay_vn": "thiếu",
+  "ls_lien_nh_vn": "thiếu",
   "tin_dung_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu"
+  "tpcp_10y_vn": "thiếu",
+  "von_ngoai_vn": "thiếu"
  },
  "bien": {
   "ls_huy_dong_vn": {
@@ -22,7 +25,8 @@
    "xu_huong": "ngang",
    "xu_huong_tu": "model",
    "ly_do": "Lãi suất Vietcombank cao nhất 5,5%/năm theo tin mới nhất. — tin: \"Lãi suất Vietcombank cao nhất 5,5%/năm, gửi 550 triệu đồng nhận lãi 132 triệu đồng - Laodong.vn\"",
-   "nguon": "Laodong.vn 2026-12-13 (tin RSS)"
+   "nguon": "Laodong.vn 2026-12-13 (tin RSS)",
+   "loi": "2026-12-21: thiếu — giữ số cũ"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
@@ -34,7 +38,7 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm. — tin: \"Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm - Báo Thanh Niên\"",
    "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)",
-   "loi": "2026-12-14: 18.0 ngoài khoảng hợp lý 4–16 — giữ số cũ"
+   "loi": "2026-12-21: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
@@ -45,7 +49,8 @@
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên hút ròng. — tin: \"Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF\"",
-   "nguon": "MoneyF 2026-12-10 (tin RSS)"
+   "nguon": "MoneyF 2026-12-10 (tin RSS)",
+   "loi": "2026-12-21: thiếu — giữ số cũ"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -57,18 +62,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
    "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
-   "loi": "2026-12-14: thiếu — giữ số cũ"
+   "loi": "2026-12-21: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 85.0,
-   "ky": "12/2026",
-   "ngay": "2026-12-13",
+   "gia_tri": 86.9,
+   "ky": "2026",
+   "ngay": "2026-12-18",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Giải ngân đầu tư công cả nước đạt 85% kế hoạch theo báo cáo mới nhất. — tin: \"Giải ngân đầu tư công cả nước đạt 85% kế hoạch, áp lực tăng tốc cuối năm - Báo Thanh Hóa\"",
-   "nguon": "Báo Thanh Hóa 2026-12-13 (tin RSS)"
+   "ly_do": "Giải ngân vốn đầu tư công cả nước đạt 86,9% kế hoạch năm — tin: \"Infographics: Giải ngân vốn đầu tư công cả nước đạt 86,9% kế hoạch năm - Thời báo Tài chính Việt Nam\"",
+   "nguon": "Thời báo Tài chính Việt Nam 2026-12-18 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -78,7 +83,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Chỉ số giá tiêu dùng tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -89,7 +94,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ năm trước.",
+   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -111,7 +116,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -122,19 +127,19 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng 13,6% so với cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng 13,6% so với cùng kỳ.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
    "ten": "Tăng trưởng GDP VN",
    "dv": "% so cùng kỳ",
-   "gia_tri": 9.2,
+   "gia_tri": 9.95,
    "ky": "Q3/2026",
-   "ngay": "2026-12-09",
+   "ngay": "2026-12-16",
    "xu_huong": "tang",
-   "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%. — tin: \"World Bank cảnh báo những điểm nghẽn của kinh tế Việt Nam sau tăng trưởng 9,2%. - Cộng đồng Kinh doanh Việt Nam\"",
-   "nguon": "Cộng đồng Kinh doanh Việt Nam 2026-12-09 (tin RSS)"
+   "xu_huong_tu": "model",
+   "ly_do": "GDP Việt Nam tăng 9,95% trong quý III — tin: \"GDP Việt Nam tăng 9,95% trong quý III: Giám đốc Quốc gia ADB tại Việt Nam chỉ rõ động lực khó lặp lại năm 2027 - Người Quan Sát\"",
+   "nguon": "Người Quan Sát 2026-12-16 (tin RSS)"
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -145,7 +150,8 @@
    "xu_huong": "giam",
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng. — tin: \"[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử\"",
-   "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)"
+   "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)",
+   "loi": "2026-12-21: thiếu — giữ số cũ"
   }
  }
 }
