@@ -1,9 +1,9 @@
-name: Toàn cảnh — bản nháp nhận định (Gemini miễn phí)
+name: Toàn cảnh — nhận định Gemini tự đăng (miễn phí)
 
-# 21/12/2026 (anh Sơn): bỏ bước Claude tự viết (token bị từ chối 401, đỏ 36 lượt từ 13/12). Nay sau mỗi lượt cập nhật:
-# máy lọc số liệu + Gemini Flash-Lite nêu ý chính → port-data: port/state/toan_canh/nhap.md. Anh Sơn viết lại thành lời,
-# bản cuối ghi vào luan_diem.json rồi bấm "Đăng dự phòng" mới lên web. Bản nháp không hiện cho khách.
-# Mỗi phiên gọi Gemini 1 lần; đã có nháp thì dừng ngay. Gemini hỏng chỉ cảnh báo vàng, lượt sau thử lại.
+# 21/12/2026 (anh Sơn chốt): mỗi lần web cập nhật xong, Gemini viết nhận định cho đúng ngày số liệu đang đăng, máy soát từng câu,
+# đạt thì lưu port-data rồi bấm "Đăng dự phòng" để web hiện ngay. Đã có bản cho phiên đó thì dừng luôn.
+# Bản anh Sơn sửa (tac_gia = "nguyen-son" trong port/state/toan_canh/luan_diem.json) không bao giờ bị ghi đè.
+# Gemini quá tải: tự thử lại trong lượt; vẫn hỏng thì cảnh báo vàng, sáng hôm sau còn 4 lượt.
 on:
   workflow_run:
     workflows: ['Cập nhật Nguyễn Sơn Invest', 'Đăng dự phòng Phân tích + Toàn cảnh (không cần FireAnt)']
@@ -11,7 +11,10 @@ on:
   workflow_dispatch:
     inputs:
       lam_lai:
-        description: 'Viết lại nháp dù phiên này đã có (co / khong)'
+        description: 'Viết lại dù phiên này đã có bản Gemini (co / khong)'
+        default: 'khong'
+      thu:
+        description: 'Chỉ viết thử, in ra log, không lưu không đăng (co / khong)'
         default: 'khong'
 
 concurrency:
@@ -20,12 +23,13 @@ concurrency:
 
 permissions:
   contents: write     # ghi port-data
+  actions: write      # bấm workflow đăng dự phòng
 
 jobs:
-  nhap:
+  viet:
     runs-on: ubuntu-latest
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +37,7 @@ jobs:
           python-version: '3.11'
       - run: pip install -q requests
 
-      - name: Lấy số liệu đang đăng và bản nháp cũ
+      - name: Lấy số liệu đang đăng và nhận định đã có
         env:
           CHU:  ${{ vars.PAGES_OWNER }}
           REPO: ${{ vars.PAGES_REPO }}
@@ -44,21 +48,29 @@ jobs:
           curl -sfL --retry 3 "$U/index.html" -o index_web.html
           git clone -q --depth 1 -b port-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" _pd
 
-      - name: Lập bản nháp
+      - name: Gemini viết, máy soát
+        id: viet
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LAM_LAI: ${{ github.event.inputs.lam_lai }}
-        run: python toan_canh_nhap.py toan_canh.json index_web.html _pd/port/state/toan_canh
+        run: python toan_canh_gemini.py toan_canh.json index_web.html _pd/port/state/toan_canh
 
       - name: Lưu về port-data
+        if: github.event.inputs.thu != 'co'
         run: |
           set -e
-          cat _pd/port/state/toan_canh/nhap.md >> $GITHUB_STEP_SUMMARY
           cd _pd
           git config user.name  "Bot Nguyễn Sơn Invest"
           git config user.email "bot@users.noreply.github.com"
-          git add port/state/toan_canh/nhap.json port/state/toan_canh/nhap.md
+          git rm -q --ignore-unmatch port/state/toan_canh/nhap.json port/state/toan_canh/nhap.md
+          git add port/state/toan_canh
           git diff --cached --quiet && { echo "Không đổi"; exit 0; }
-          git commit -qm "Toàn cảnh: bản nháp nhận định"
+          git commit -qm "Toàn cảnh: nhận định tự động"
           for i in 1 2 3; do git pull --rebase -q origin port-data && git push -q origin HEAD:port-data && exit 0; sleep 5; done
-          echo "::error::không đẩy được bản nháp về port-data"; exit 1
+          echo "::error::không đẩy được nhận định về port-data"; exit 1
+
+      - name: Đăng lại để web hiện nhận định
+        if: steps.viet.outputs.da_viet == '1' && github.event.inputs.thu != 'co'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dang_phan_tich.yml --ref main

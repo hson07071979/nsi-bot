@@ -47,7 +47,10 @@ jobs:
           git fetch --depth=1 origin port-data
           git show FETCH_HEAD:port/state/vi_mo/moi_nhat.json > data/vi_mo_moi_nhat.json
           git show FETCH_HEAD:port/state/vi_mo/vn_ai.json > data/vi_mo_vn.json
-          # nhận định Toàn cảnh Claude viết mỗi ngày (toan_canh_ld.py) — chưa có thì bỏ qua
+          git show FETCH_HEAD:port/state/vi_mo/lai_suat.json > data/vi_mo_lai_suat.json || rm -f data/vi_mo_lai_suat.json
+          # lượt cào sáng chưa có lãi suất (vd ngày đầu) → tự lấy ngay tại đây, không cần ai bấm
+          [ -f data/vi_mo_lai_suat.json ] || { python vimo/lai_suat.py _ls && cp _ls/lai_suat.json data/vi_mo_lai_suat.json; } || true
+          # nhận định Toàn cảnh viết mỗi ngày (toan_canh_gemini.py, hoặc bản anh Sơn sửa đè) — chưa có thì bỏ qua
           git show FETCH_HEAD:port/state/toan_canh/luan_diem.json > data/toan_canh_luan_diem.json || rm -f data/toan_canh_luan_diem.json
 
       - name: Ghép trang và đăng

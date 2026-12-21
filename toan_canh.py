@@ -61,7 +61,7 @@ def _r(x, n=2):
     return None if x is None else round(float(x), n)
 
 
-def dinh_gia(ds, ls12):
+def dinh_gia(ds, ls12, ls_tn=None):
     """P/E, P/B, ROE cả rổ theo vốn hóa hiện tại; P/E trung vị theo tháng từ lịch sử từng mã."""
     vh_pe = ln = vh_pb = vc = 0.0
     so_ma = 0
@@ -96,7 +96,8 @@ def dinh_gia(ds, ls12):
     nay = chuoi_pe[-1][1] if chuoi_pe else None
     ep = (1 / pe) if pe else None
     return dict(so_ma=so_ma, pe=_r(pe), pb=_r(pb), roe=_r(roe, 4), ep=_r(ep, 4),
-                ls_tiet_kiem=ls12, chenh_ep_ls=_r(ep - ls12 / 100, 4) if (ep and ls12) else None,
+                ls_tiet_kiem=ls12, ls_tu_nhan=ls_tn,
+                chenh_ep_ls=_r(ep - max(ls12, ls_tn or 0) / 100, 4) if (ep and ls12) else None,   # so với mức gửi CAO hơn (thận trọng)
                 pe_trung_vi_nay=nay, pe_trung_vi_ls=_r(tv), pe_p10_ls=_r(p10),
                 chuoi_pe=chuoi_pe, chuoi_pb=chuoi_pb,
                 ghi='P/E, P/B cả rổ = tổng vốn hóa ÷ tổng LN 4 quý (bỏ mã lỗ) hoặc tổng vốn chủ. '
@@ -145,6 +146,13 @@ def vi_mo():
             vn.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv=b.get('dv'), ky=b.get('ky'), ngay=b.get('ngay'),
                            xu=b.get('xu_huong'), nguon=b.get('nguon'), ly_do=b.get('ly_do'),
                            cu=bool(b.get('loi'))))      # 'loi' = lần cào gần nhất không lấy được, đang giữ số cũ
+    LS = _doc(os.path.join(HERE, 'data', 'vi_mo_lai_suat.json'))
+    if LS and LS.get('quoc_doanh') and LS.get('tu_nhan'):       # 21/12/2026: hai số từ bảng niêm yết, thay số lấy ở tiêu đề báo
+        b = lambda k, ten, f, n: dict(k=k, ten=ten, gt=LS[f], dv='%/năm', ky=LS['ngay'][5:7] + '/' + LS['ngay'][:4], ngay=LS['ngay'], xu=LS.get('xu_' + f),
+                                      nguon=f'Niêm yết tại quầy, trung vị {n} ngân hàng', cu=False,
+                                      ly_do=', '.join(f'{t} {v:g}%'.replace('.', ',') for t, v in LS['chi_tiet'][f].items()))
+        vn = [b('ls_huy_dong_vn', 'Lãi tiết kiệm 12 tháng, ngân hàng quốc doanh', 'quoc_doanh', 4),
+              b('ls_tu_nhan_vn', 'Lãi tiết kiệm 12 tháng, ngân hàng tư nhân', 'tu_nhan', len(LS['chi_tiet']['tu_nhan']))] + [x for x in vn if x['k'] != 'ls_huy_dong_vn']
     hh = []
     for k, mo_ta, ma in HANG_HOA:
         b = (Q.get('bien') or {}).get(k)
@@ -184,16 +192,17 @@ def doc_nhanh(D, B, M, K):
                  + (' — đang rẻ hơn lịch sử.' if nay < tv * 0.95 else (' — đắt hơn lịch sử.' if nay > tv * 1.05 else ' — quanh mức lịch sử.')))
     if D.get('chenh_ep_ls') is not None:
         ch = D['chenh_ep_ls'] * 100
-        c.append(f'Lợi suất lợi nhuận cả rổ (E/P) {D["ep"] * 100:.1f}% so với lãi tiết kiệm 12 tháng {D["ls_tiet_kiem"]:.1f}%'.replace('.', ',')
+        lai = f'{D["ls_tiet_kiem"]:.1f}%' + (f' (quốc doanh) và {D["ls_tu_nhan"]:.1f}% (tư nhân)' if D.get('ls_tu_nhan') else '')
+        c.append(f'Lợi suất lợi nhuận cả rổ (E/P) {D["ep"] * 100:.1f}% so với lãi tiết kiệm 12 tháng {lai}'.replace('.', ',')
                  + (f' — cổ phiếu chỉ nhỉnh hơn gửi tiết kiệm {ch:.1f} điểm, phần bù rủi ro mỏng.' if 0 <= ch < 2 else
-                    (f' — cổ phiếu thua gửi tiết kiệm {abs(ch):.1f} điểm.' if ch < 0 else f' — cổ phiếu cao hơn gửi tiết kiệm {ch:.1f} điểm.')).replace('.', ',', 1))
+                    (f' — cổ phiếu thua gửi tiết kiệm {abs(ch):.1f} điểm.' if ch < 0 else f' — cổ phiếu cao hơn gửi tiết kiệm ít nhất {ch:.1f} điểm.')).replace('.', ',', 1))
     if B.get('dem'):
         dm = B['dem']
         c.append(f'Trong {B["so_bao_cao"]} báo cáo: {dm.get("TICH_CUC", 0)} tích cực, {dm.get("QUAN_SAT", 0)} quan sát, {dm.get("TIEU_CUC", 0)} tiêu cực; '
                  f'tiềm năng trung vị {B["tiem_nang_tv"] * 100:+.0f}% so với giá trị cơ sở.'.replace('+', '+').replace('-', '−'))
     ls = next((x for x in M.get('vn', []) if x['k'] == 'ls_huy_dong_vn'), None)
     if ls:
-        c.append(f'Lãi huy động 12 tháng {ls["gt"]:.1f}%/năm'.replace('.', ',') + {'tang': ', đang tăng — bất lợi cho định giá cổ phiếu.',
+        c.append(f'Lãi tiết kiệm 12 tháng của ngân hàng quốc doanh {ls["gt"]:.1f}%/năm'.replace('.', ',') + {'tang': ', đang tăng — bất lợi cho định giá cổ phiếu.',
                  'giam': ', đang giảm — hỗ trợ định giá cổ phiếu.'}.get(ls.get('xu'), ', đi ngang.'))
     if K:
         r = K['rong20']
@@ -209,12 +218,12 @@ def chay(ghi=True):
     ds = I['ds']
     M = vi_mo()
     ls12 = next((x['gt'] for x in M['vn'] if x['k'] == 'ls_huy_dong_vn'), None)
-    D = dinh_gia(ds, ls12)
+    D = dinh_gia(ds, ls12, next((x['gt'] for x in M['vn'] if x['k'] == 'ls_tu_nhan_vn'), None))
     B = buc_tranh(ds)
     K = khoi_ngoai([x['ma'] for x in ds])
     R = dict(ngay=I.get('ngay'), cap_nhat=I.get('ngay'), dinh_gia=D, buc_tranh=B, vi_mo=M, khoi_ngoai=K,
              doc_nhanh=doc_nhanh(D, B, M, K))
-    # 13/12/2026: nhận định Claude viết mỗi ngày (toan_canh_ld.py) — chỉ gắn khi đúng ngày số liệu và đạt khung
+    # 13/12/2026: nhận định viết mỗi ngày (toan_canh_gemini.py) — chỉ gắn khi đúng ngày số liệu và đạt khung
     import toan_canh_ld
     if ghi:
         toan_canh_ld.tu_viet(R)   # như watchlist: chưa có nhận định đúng ngày → Claude API viết (1 lần/phiên)

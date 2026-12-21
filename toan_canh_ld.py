@@ -111,15 +111,17 @@ def gan(R, path=FILE):
 def goi(R, f_html=None):
     """Gói số liệu gọn cho người viết: toàn bộ số trên trang (bỏ nhận định cũ) + đèn NSI 20 phiên gần nhất."""
     T = {k: v for k, v in R.items() if k not in ('luan_diem', 'luan_diem_bo_qua')}
-    den = None
+    den = lien = None
     if f_html and os.path.exists(f_html):
         h = open(f_html, encoding='utf-8').read()
         m = re.search(r'<script id="DATA" type="application/json">(.*?)</script>', h, re.S)
         if m:
             D = json.loads(m.group(1))
+            rg = D.get('regime') or []
+            lien = next((i for i, x in enumerate(reversed(rg)) if x.get('light') != rg[-1].get('light')), len(rg)) if rg else None
             den = [{k: x.get(k) for k in ('date', 'light', 'vni', 'vma50', 'g1', 'g1ma', 'dd', 'br50', 'ftd') if k in x}
                    for x in (D.get('regime') or [])[-20:]]
-    return dict(ngay=T.get('ngay'), den_20_phien=den, toan_canh=T)
+    return dict(ngay=T.get('ngay'), den_20_phien=den, den_lien_tiep=lien, toan_canh=T)
 
 
 def dau_vao(f_tc, f_html=None):

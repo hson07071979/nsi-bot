@@ -49,7 +49,7 @@ function tcDinhGia(G) {
       ${the(ptGl('P/B') + ' cả rổ', ptF1(G.pb, 2) + ' lần')}
       ${the(ptGl('ROE') + ' cả rổ', ptF1(G.roe * 100, 1) + '%', '4 quý gần nhất')}
       ${the(ptGl('E/P') + ' cả rổ', ptF1(G.ep * 100, 1) + '%', '= 1 ÷ P/E')}
-      ${the('Lãi tiết kiệm 12 tháng', G.ls_tiet_kiem != null ? ptF1(G.ls_tiet_kiem, 1) + '%' : '—')}
+      ${the('Lãi tiết kiệm 12 tháng', G.ls_tiet_kiem != null ? ptF1(G.ls_tiet_kiem, 1) + (G.ls_tu_nhan ? '–' + ptF1(G.ls_tu_nhan, 1) : '') + '%' : '—', G.ls_tu_nhan ? `quốc doanh ${ptF1(G.ls_tiet_kiem, 1)}% · tư nhân ${ptF1(G.ls_tu_nhan, 1)}%` : '')}
       ${the('Phần bù so với tiết kiệm', ch == null ? '—' : (ch >= 0 ? '+' : '−') + ptF1(Math.abs(ch) * 100, 1) + ' điểm', ch == null ? '' : ch < 0.02 ? 'mỏng — kém hấp dẫn' : 'cổ phiếu hấp dẫn hơn gửi tiết kiệm', ch == null ? '' : ch < 0.02 ? 'neg' : 'pos')}
       </div>
       <div class="ptnote">Mua cả rổ ở giá hôm nay giống như nhận "lãi" bằng lợi nhuận doanh nghiệp ${ptF1(G.ep * 100, 1)}%/năm, đổi lại chịu biến động giá. Phần bù càng mỏng, cổ phiếu càng kém hấp dẫn so với gửi tiết kiệm.</div></div>
@@ -118,7 +118,7 @@ function tcViMo(M) {
   const qt = M.quoc_te.length ? tcBang(M.quoc_te, [
     ['Quốc tế', x => esc(x.ten)], ['Mới nhất', so], ['20 phiên', x => x.thay_doi == null ? '—' : (x.do === 'diem' ? (x.thay_doi >= 0 ? '+' : '−') + ptF1(Math.abs(x.thay_doi), 2) + ' điểm' : ptPc(x.thay_doi / 100))],
     ['Xu hướng', xu]], true) : '';
-  return `<div class="ptgrid2"><div>${vn}<div class="ptnote">Lãi suất tiết kiệm, cho vay, tín dụng: NSI đọc từ báo cáo Cục Thống kê và tin tức trong ngày (cập nhật ${esc((M.ngay_vn || '').split('-').reverse().join('/'))}). Mỗi chỉ tiêu giữ số của tin gần nhất cho tới khi có số mới. Rê chuột vào nguồn để xem câu gốc.</div></div>
+  return `<div class="ptgrid2"><div>${vn}<div class="ptnote">Lãi tiết kiệm: trung vị bảng niêm yết tại quầy. Cho vay, tín dụng và các chỉ tiêu còn lại: NSI đọc từ báo cáo Cục Thống kê và tin tức (cập nhật ${esc((M.ngay_vn || '').split('-').reverse().join('/'))}). Mỗi chỉ tiêu giữ số của tin gần nhất cho tới khi có số mới. Rê chuột vào nguồn để xem câu gốc.</div></div>
     <div>${qt}<div class="ptnote">FRED, Yahoo Finance · cập nhật ${esc((M.ngay_qt || '').split('-').reverse().join('/'))}. Lãi suất Mỹ và đồng đô la mạnh lên thường kéo khối ngoại rút khỏi thị trường mới nổi.</div></div></div>`;
 }
 
@@ -303,7 +303,7 @@ function pageToanCanh(root) {
       ${muc(5, 'Bức tranh 150 báo cáo phân tích', 'bấm vào mã để xem báo cáo', tcBucTranh(T.buc_tranh))}
       ${muc(6, 'Hàng hóa và ngành', 'giá thế giới tác động tới mã nào', tcHangHoa(T.vi_mo), 'nganh')}
       ${ldEnd}
-      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do bộ máy NSI tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" ${LD.tac_gia === 'nguyen-son' ? 'do Nguyễn Sơn viết từ số liệu trên trang, có AI hỗ trợ tổng hợp' : 'do AI (Claude) viết theo khung cố định của NSI từ chính số liệu trên trang'}${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
+      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do bộ máy NSI tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" ${LD.tac_gia === 'nguyen-son' ? 'do Nguyễn Sơn viết từ số liệu trên trang, có AI hỗ trợ tổng hợp' : 'do AI viết tự động theo khung cố định của NSI từ chính số liệu trên trang, máy đối chiếu lại từng con số'}${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
     tcGan(root);
     const a = document.getElementById('tcpt'); if (a) a.onclick = e => { e.preventDefault(); moPhanTich(null); };
   }).catch(e => {

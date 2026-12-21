@@ -488,6 +488,12 @@ def main(argv: list[str]) -> int:
         meta['model'] = meta['model'] or m['model']
         meta['cach'].append('cuc_thong_ke')
         meta['nso_url'] = bai['url']
+    try:                                          # 21/12/2026: lãi tiết kiệm lấy từ bảng niêm yết (lai_suat.py), không từ tiêu đề báo
+        ls = json.loads((state / 'lai_suat.json').read_text(encoding='utf-8'))
+        moi['ls_huy_dong_vn'] = dict(gia_tri=ls['quoc_doanh'], ky=ngay[5:7] + '/' + ngay[:4], ngay_cong_bo=ls['ngay'], xu_huong=ls['xu_quoc_doanh'],
+                                     ly_do=f'Trung vị niêm yết tại quầy của 4 ngân hàng quốc doanh {ls["quoc_doanh"]}%.', nguon='Bảng niêm yết các ngân hàng')
+    except (OSError, ValueError, KeyError):
+        pass
     con = [k for k in BIEN if k not in moi]
     if con:
         tin = {k: tin_rss(k, ngay) for k in con}
