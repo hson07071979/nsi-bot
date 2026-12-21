@@ -81,7 +81,7 @@ def so_lieu(goi):
         if x.get('ngay'):
             t += f' (nguồn {ngay_vn(x["ngay"])})'
             if 'tin RSS' in str(x.get('nguon')):
-                luu_y.append(f'{x["ten"]} {gon(x["gt"])}{x.get("dv") or ""} lấy từ tiêu đề báo: {str(x.get("ly_do") or "").split(" — tin:")[0]}')
+                luu_y.append(f'{x["ten"]} {gon(x["gt"])} {x.get("dv") or ""} lấy từ tiêu đề báo: {str(x.get("ly_do") or "").split(" — tin:")[0]}')
         S['vi_mo'].append(t)
     k = T.get('khoi_ngoai') or {}
     if k.get('rong20') is not None:
@@ -110,7 +110,7 @@ def so_lieu(goi):
         S['nganh'].append('Hàng hóa dưới đây: (+) = mã hưởng lợi khi giá TĂNG, (−) = mã bị thiệt khi giá TĂNG; giá giảm thì ngược lại')
     for x in hh[:5]:
         ma = ', '.join(f'{m["ma"]} ({m["chieu"]})' for m in (x.get('ma') or [])[:5])
-        S['nganh'].append(f'{x["ten"]}: {gon(x["gt"])} {x.get("dv") or ""}, thay đổi {so(x["thay_doi"], 1, True)}%' + (f' → {ma}' if ma else ''))
+        S['nganh'].append(f'{x["ten"]}: {gon(x["gt"])} {x.get("dv") or ""}, 20 phiên {so(x["thay_doi"], 1, True)}%' + (f' → {ma}' if ma else ''))
     return S, luu_y
 
 
@@ -129,8 +129,9 @@ def loc(ds, cho_phep, bo):
             continue
         la = _cac_so(x) - cho_phep
         ho = next((p for p in L.CAM if re.search(p, x, re.I)), None)
-        if la or ho:
-            bo.append(f'{x.strip()[:160]} [{"số lạ: " + ", ".join(sorted(la)) if la else "hô hào"}]')
+        nhieu = len(_SO.findall(re.sub(r'\d{1,2}/\d{1,2}/\d{4}|\b\d+ (?:phiên|tháng|năm|mã)\b', '', x))) > 4
+        if la or ho or nhieu:
+            bo.append(f'{x.strip()[:160]} [{"số lạ: " + ", ".join(sorted(la)) if la else "hô hào" if ho else "chỉ liệt kê số"}]')
         else:
             ra.append(x.strip())
     return ra
@@ -158,7 +159,12 @@ Trả về JSON đúng dạng:
  "muc": {{"nhiet_do": {{"y_chinh": ["2–3 ý: con số nói lên điều gì, qua cơ chế nào"], "mat_trai": "1 ý ngược lại đáng cân nhắc", "theo_doi": "1 sự kiện sẽ làm đổi ý"}},
          "dinh_gia": {{...}}, "vi_mo": {{...}}, "khoi_ngoai": {{...}}, "nganh": {{...}}}},
  "hinh": ["2–3 gợi ý hình: vẽ số nào, để khách thấy điều gì"]}}
-Đừng chỉ chép lại số liệu; mỗi ý phải nói số đó có nghĩa gì."""
+Luật viết ý (bắt buộc):
+- Anh ấy ĐÃ thấy bảng số liệu ở trên, nên ý chỉ liệt kê lại số là vô dụng. Mỗi ý tối đa 35 chữ và tối đa 2 con số.
+- Mỗi ý phải có đủ: dấu hiệu → vì sao (cơ chế) → hệ quả cho nhà đầu tư, và có điều kiện ("nếu… thì…", "chừng nào…").
+- Ví dụ DỞ: "P/E 9 lần, thấp hơn lịch sử 14 lần." Ví dụ TỐT (chỉ là mẫu, không dùng số này): "Định giá thấp là lớp đệm chứ không phải lý do tăng: chừng nào khối ngoại còn bán ròng thì P/E khó giãn ra."
+- mat_trai phải NGƯỢC chiều với y_chinh của chính mục đó. theo_doi phải là mốc kiểm được, không phải "theo dõi diễn biến".
+- Số trong phần LƯU Ý CHẤT LƯỢNG SỐ là số yếu (chỉ của một ngân hàng hoặc từ tiêu đề báo): không dựng ý chính chỉ trên các số đó."""
 
 
 def dung(goi, truoc=None, hoi=None):
@@ -214,7 +220,7 @@ def main(a):
         cu = json.load(open(f, encoding='utf-8'))
     except Exception:
         cu = None
-    if xong(cu, goi['ngay']):
+    if xong(cu, goi['ngay']) and os.environ.get('LAM_LAI') != 'co':
         print('đã có bản nháp phiên', goi['ngay'])
         return 0
     truoc = cu if cu and cu.get('ngay') != goi['ngay'] else (cu or {}).get('truoc')

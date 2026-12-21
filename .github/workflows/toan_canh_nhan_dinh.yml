@@ -9,6 +9,10 @@ on:
     workflows: ['Cập nhật Nguyễn Sơn Invest', 'Đăng dự phòng Phân tích + Toàn cảnh (không cần FireAnt)']
     types: [completed]
   workflow_dispatch:
+    inputs:
+      lam_lai:
+        description: 'Viết lại nháp dù phiên này đã có (co / khong)'
+        default: 'khong'
 
 concurrency:
   group: toan-canh-nhan-dinh
@@ -43,6 +47,7 @@ jobs:
       - name: Lập bản nháp
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LAM_LAI: ${{ github.event.inputs.lam_lai }}
         run: python toan_canh_nhap.py toan_canh.json index_web.html _pd/port/state/toan_canh
 
       - name: Lưu về port-data
