@@ -73,7 +73,34 @@ def listing_vci():
         except Exception as e:
             print(f'  VCI loi lan {attempt+1}: {type(e).__name__}: {e}')
             time.sleep(5 * (attempt + 1))
-    raise SystemExit('KHỞI TẠO HỎNG: không lấy được danh sách mã từ Vietcap (VCI)')
+    # 21/12/2026: Vietcap trả 400 lúc 21h (đã hỏng y vậy 15/12) làm cả bản dựng tối dừng ở bước đầu.
+    # Danh sách mã đổi rất chậm → dùng bản của lượt thành công gần nhất (cache, xem daily.yml).
+    ex = listing_cu()
+    if ex is None:
+        raise SystemExit('KHỞI TẠO HỎNG: không lấy được danh sách mã từ Vietcap (VCI), cũng không có bản lượt trước')
+    print(f'::warning::Vietcap (VCI) hỏng — dùng danh sách mã của lượt trước ({len(ex)} dòng)')
+    return ex
+
+
+FILE_CU = 'data/ds_ma_truoc/by_exchange.csv'
+
+
+def listing_cu(path=FILE_CU):
+    import pandas as pd
+    try:
+        # keep_default_na=False: tránh mã trùng chữ "NA"/"NAN" bị đọc thành ô trống
+        ex = pd.read_csv(path, dtype={'symbol': str}, keep_default_na=False)
+        n = int(((ex.type == 'STOCK') & ex.exchange.isin(['HSX', 'HNX'])).sum())
+        return ex if n >= 300 else None
+    except Exception as e:
+        print(f'  không đọc được danh sách mã lượt trước: {type(e).__name__}')
+        return None
+
+
+def cat_ban_cu():
+    import shutil
+    os.makedirs(os.path.dirname(FILE_CU), exist_ok=True)
+    shutil.copy('data/by_exchange.csv', FILE_CU)
 
 
 def step_listing():
@@ -158,4 +185,5 @@ if __name__ == '__main__':
     step_sector(ind)
     step_universe(ex)
     step_vnindex()
+    cat_ban_cu()
     print('KHỞI TẠO XONG')

@@ -35,6 +35,8 @@ jobs:
         run: python tests/test_phan_tich.py
       - name: Toàn cảnh — khung nhận định + Gemini viết + lãi suất
         run: python tests/test_toan_canh_ld.py && python tests/test_toan_canh_gemini.py
+      - name: Vietcap hỏng thì dùng danh sách mã lượt trước
+        run: python tests/test_bootstrap_du_phong.py
       - name: Test lớp quan sát R27A (đường đi sau breakout + gần đạt 7/8 — chỉ hiển thị)
         run: python tests/test_observability.py
       - name: Khoá cổng CFO (nút nghiên cứu không lọt vào PROD)
