@@ -1,0 +1,39 @@
+{
+ "ngay_so_lieu": "2026-12-22",
+ "tieu_de": "Thị trường vẫn Đèn Đỏ phiên thứ 23, dù khối ngoại đã quay lại mua ròng 367 tỷ",
+ "tom_tat": [
+  "VN-Index 1.619,59 điểm, vẫn nằm dưới đường trung bình 50 phiên 1.697,8.",
+  "P/E trung vị 10,4 lần, thấp hơn nhiều so với trung vị lịch sử 15,6 lần.",
+  "Khối ngoại mua ròng 367 tỷ sau chuỗi bán ròng dài, nhưng áp lực từ tỷ giá USD/VND 26.045 đồng vẫn còn.",
+  "Hệ thống NSI giữ tiền mặt là chính khi thị trường chưa thoát khỏi xu hướng giảm."
+ ],
+ "muc": {
+  "nhiet_do": {
+   "nhan_dinh": "Thị trường duy trì Đèn Đỏ 23 phiên liên tiếp. Chỉ 20% số mã nằm trên đường trung bình 50 phiên, cho thấy dòng tiền chưa lan tỏa rộng. VN-Index tăng nhẹ 0,06% so với phiên trước, nhưng vẫn thấp hơn 4,6% so với đường trung bình 50 phiên.",
+   "doi_khi": "Đèn chuyển khi VN-Index vượt lên trên đường trung bình 50 phiên và số mã nằm trên đường này tăng lên."
+  },
+  "dinh_gia": {
+   "nhan_dinh": "P/E trung vị 10,4 lần đang thấp hơn nhiều so với mức 15,6 lần trong lịch sử. Lợi suất lợi nhuận 9,7% cao hơn lãi tiết kiệm 12 tháng 5,4% ở ngân hàng quốc doanh, tạo ra mức chênh lệch 4,0 điểm.",
+   "doi_khi": "Định giá hấp dẫn hơn khi lãi tiết kiệm giảm hoặc lợi nhuận doanh nghiệp tăng trưởng bền vững."
+  },
+  "vi_mo": {
+   "nhan_dinh": "Tỷ giá USD/VND 26.045 đồng và chỉ số DXY 106,16 điểm đều đang trong xu hướng tăng, gây áp lực lên dòng vốn. Lạm phát 3,14% và tăng trưởng tín dụng 14,4% cho thấy nền kinh tế vẫn đang vận hành trong môi trường lãi suất ổn định.",
+   "doi_khi": "Bức tranh vĩ mô cải thiện nếu tỷ giá hạ nhiệt và DXY quay đầu giảm."
+  },
+  "khoi_ngoai": {
+   "nhan_dinh": "Khối ngoại mua ròng 367 tỷ trong phiên, nhưng 60 phiên gần nhất vẫn bán ròng 38.360 tỷ. FPT và VNM là những mã được mua ròng nhiều nhất trong 20 phiên qua.",
+   "doi_khi": "Dòng vốn ngoại đảo chiều khi khối ngoại mua ròng liên tục trong nhiều phiên."
+  },
+  "nganh": {
+   "nhan_dinh": "Ngành Ngân hàng có tiềm năng nhất với mức +32%, trong khi Dịch vụ tài chính ít tiềm năng nhất với -2%. Giá thép HRC tăng 4,6% trong 20 phiên hỗ trợ nhóm HPG, HSG, NKG.",
+   "doi_khi": "Cần theo dõi sát biến động giá hàng hóa vì ảnh hưởng trực tiếp đến biên lợi nhuận doanh nghiệp."
+  }
+ },
+ "ket_luan": "Thị trường vẫn trong trạng thái thận trọng với Đèn Đỏ kéo dài 23 phiên. Dù định giá P/E 10,4 lần đang ở mức thấp so với lịch sử và khối ngoại bắt đầu mua ròng trở lại, nhưng áp lực từ tỷ giá và xu hướng giảm của chỉ số chung vẫn là rào cản lớn. Hệ thống NSI ưu tiên giữ tiền mặt trong giai đoạn này khi VN-Index còn nằm dưới đường trung bình 50 phiên 1.697,8.",
+ "sai_khi": [
+  "VN-Index vượt đường trung bình 50 phiên 1.697,8 trong khi số phiên bán tháo vẫn duy trì cao.",
+  "Tỷ giá USD/VND giảm mạnh và khối ngoại mua ròng liên tục trên 10 phiên."
+ ],
+ "viet_luc": "2026-12-22T21:33+07:00",
+ "tac_gia": "gemini:gemini-3.5-flash-lite"
+}
