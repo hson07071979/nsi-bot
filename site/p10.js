@@ -503,6 +503,8 @@ function pageNotebook(root){
   const sug = document.getElementById('lkSug');
   const out = document.getElementById('lkOut');
   if (!inp) return;
+  const thanh = inp.closest('.lookbar') || document.body;
+  const hep = () => !!(window.matchMedia && matchMedia('(max-width:700px)').matches);
 
   // bỏ dấu tiếng Việt để tìm theo tên công ty cho dễ
   const nodau = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
@@ -512,7 +514,9 @@ function pageNotebook(root){
 
   function show(sym){
     const x = L[sym];
-    if (!x){ out.innerHTML=''; return; }
+    if (!x){ out.innerHTML=''; thanh.classList.remove('coma'); return; }
+    thanh.classList.add('coma');
+    if (typeof nhoMaVuaXem === 'function') nhoMaVuaXem(sym);
     const need = x.state === 'chan'
       ? `<span class="lkmiss">${x.block}</span>`
       : (() => { const ng = (typeof nguongPhien === 'function' && nguongPhien(sym)) || x;
@@ -539,19 +543,33 @@ function pageNotebook(root){
   let cur = -1, list = [];
   function search(q){
     const t = q.trim().toLowerCase(), tn = nodau(q.trim());
-    if (!t){ sug.classList.remove('on'); return; }
+    if (!t){ goiY(); return; }
     list = IDX.filter(o => o.s.startsWith(t) || o.n.includes(tn))
               .sort((a,b) => (a.s.startsWith(t)?0:1) - (b.s.startsWith(t)?0:1) || a.s.localeCompare(b.s))
               .slice(0,12);
-    if (!list.length){ sug.innerHTML='<div class="lkmiss">Không tìm thấy mã nào</div>'; sug.classList.add('on'); return; }
-    cur = -1;
-    sug.innerHTML = list.map((o,i)=>`<div data-i="${i}"><b>${o.k}</b> — ${L[o.k].name}</div>`).join('');
-    sug.classList.add('on');
+    if (!list.length){ sug.innerHTML='<div class="lkmiss">Không có mã hay công ty nào khớp. Thử gõ mã 3 chữ, ví dụ FPT.</div>'; sug.classList.add('on'); return; }
+    veGoiY(list.map((o,i) => dongGoiY(o.k, i)).join(''));
+  }
+  const dongGoiY = (k, i) => { const x = L[k], g = (typeof giaMoiNhat === 'function' && giaMoiNhat(k)) || x.price;
+    return `<div data-i="${i}" role="option"><b>${esc(k)}</b><span>${esc(x.name)}</span><i>${g ? dec(g) : ''}</i></div>`; };
+  function veGoiY(h){
+    cur = -1; sug.innerHTML = h; sug.classList.add('on');
     sug.querySelectorAll('[data-i]').forEach(el2 => el2.onclick = () => pick(+el2.dataset.i));
   }
+  // ô trống: gợi ý mã đánh dấu, mã vừa xem, mã đang chờ điểm mua — đỡ phải nhớ mã mà gõ
+  function goiY(){
+    const nhom = (typeof nhomGoiY === 'function' ? nhomGoiY() : []).map(([t, ds]) => [t, ds.filter(k => L[k])]).filter(([, ds]) => ds.length);
+    list = nhom.flatMap(([, ds]) => ds.map(k => ({k})));
+    if (!list.length){ sug.classList.remove('on'); return; }
+    let i = 0;
+    veGoiY(nhom.map(([t, ds]) => `<p class="lknhom">${t}</p>` + ds.map(k => dongGoiY(k, i++)).join('')).join(''));
+  }
+  inp.addEventListener('focus', () => { inp.select(); goiY(); });
   function pick(i){
     if (!list[i]) return;
-    inp.value = list[i].k; sug.classList.remove('on'); show(list[i].k);
+    const k = list[i].k; inp.value = k; sug.classList.remove('on'); show(k);
+    // điện thoại: thanh trên đầu không đủ chỗ ghi điều kiện mua -> mở thẻ xem nhanh (đang ở Chi tiết mã thì trang tự đổi mã)
+    if (hep()) { inp.blur(); if (document.body.dataset.trang !== 'bieudo' && typeof xemNhanh === 'function') xemNhanh(k); }
   }
   inp.addEventListener('input', e => search(e.target.value));
   inp.addEventListener('keydown', e => {
@@ -561,13 +579,13 @@ function pageNotebook(root){
       cur = Math.max(0, Math.min(list.length-1, cur + (e.key==='ArrowDown'?1:-1)));
       sug.querySelectorAll('[data-i]').forEach((el2,i)=>el2.classList.toggle('sel', i===cur));
     } else if (e.key === 'Enter'){ e.preventDefault(); pick(cur < 0 ? 0 : cur); }
-    else if (e.key === 'Escape'){ sug.classList.remove('on'); }
+    else if (e.key === 'Escape'){ sug.classList.remove('on'); inp.blur(); }
   });
   document.addEventListener('click', e => { if (!sug.contains(e.target) && e.target !== inp) sug.classList.remove('on'); });
 
-  // mở lại mã đã xem lần trước, không thì lấy mã đầu tiên đang CHỜ ĐIỂM MUA
+  // mở lại mã đã xem lần trước; khách mới thì để trống + dải mã bấm nhanh (24/12/2026: trước đây tự hiện BID, một mã khách không hỏi)
   let init = null;
   try { init = localStorage.getItem('nsi_lk'); } catch(e){}
-  if (!init || !L[init]) init = KEYS.find(k => L[k].state === 'cho') || KEYS[0];
-  inp.value = init; show(init);
+  if (init && L[init] && !hep()) { inp.value = init; show(init); }
+  inp.addEventListener('input', () => { if (!inp.value.trim()) { out.innerHTML = ''; thanh.classList.remove('coma'); } });
 })();

@@ -41,6 +41,8 @@ def ghep(data):
         # p26 = lớp tương tác (20/12/2026): bảng lọc 147 báo cáo, Đọc nhanh bấm được, đếm số, theo dõi mục A–F,
         #       thanh tiến độ + nút lên đầu trang. Chỉ THÊM giao diện, đọc DOM đã vẽ — đặt trước p7.
         'p26.js',
+        # p27 = xem nhanh một mã, đánh dấu mã, biểu đồ vốn tương tác, kéo để đóng (24/12/2026). Đặt trước p7.
+        'p27.js',
         'p7.js',
         # p17 = lop dien thoai + cai thanh app (service worker, thanh dieu huong duoi).
         #       Day la file DUY NHAT duoc nam SAU p7.js: no DOC `secs` va `go` ma p7

@@ -42,7 +42,10 @@ function ptGanBam() {
   const st = document.createElement('style'); st.textContent = '.sym.ptlink{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}';
   document.head.appendChild(st);
   document.addEventListener('mouseover', ev => { const k = ptMaTu(ev.target); if (k && !k[0].classList.contains('ptlink')) { k[0].classList.add('ptlink'); k[0].title = 'Xem phân tích ' + k[1]; } });
-  document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('a,button,input,select,[onclick]')) return; const k = ptMaTu(ev.target); if (k) { ev.preventDefault(); moPhanTich(k[1]); } });
+  document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('a,button,input,select,[onclick]')) return;
+    // điện thoại: chạm vào mã trong bảng mở thẻ xem nhanh (p17/p27), không nhảy thẳng sang trang phân tích
+    const _m = ev.target.closest && ev.target.closest('[data-ma]'); if (_m && _m.dataset.ma !== '-' && matchMedia('(max-width:700px)').matches) return;
+    const k = ptMaTu(ev.target); if (k) { ev.preventDefault(); moPhanTich(k[1]); } });
 }
 if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ptGanBam); else ptGanBam(); }
 

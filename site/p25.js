@@ -294,8 +294,10 @@ function pageToanCanh(root) {
         <div class="muted" style="font-size:12px">NGUYỄN SƠN INVEST · cập nhật ${esc((T.ngay || '').split('-').reverse().join('/'))} · số liệu sau phiên</div></div>
         <a href="#" id="tcpt">Xem phân tích 150 mã →</a></div>
       ${ldTop}
-      <div class="card" style="margin-bottom:6px"><div class="pth">Đọc nhanh${LD ? ' — số liệu' : ''}</div>
-        <ol class="tcdn">${doc.map(x => `<li>${ptDam(ptGl(x))}</li>`).join('')}</ol></div>
+      ${LD ? `<details class="card gap"><summary>Xem ${doc.length} con số đằng sau nhận định</summary>` : '<div class="card" style="margin-bottom:6px"><div class="pth">Đọc nhanh</div>'}
+        <ol class="tcdn">${doc.map(x => `<li>${ptDam(ptGl(x))}</li>`).join('')}</ol>${LD ? '</details>' : '</div>'}
+      <nav class="nhay" id="tcNhay" aria-label="Các mục trên trang">${[['Nhiệt độ', 1], ['Định giá', 2], ['Lãi suất', 3], ['Khối ngoại', 4], ['150 báo cáo', 5], ['Hàng hoá', 6]]
+        .map(([t, k]) => `<button type="button" data-muc="tc-${k}">${t}</button>`).join('')}</nav>
       ${muc(1, 'Nhiệt độ thị trường', 'đèn NSI · VN-Index', tcDen(), 'nhiet_do')}
       ${muc(2, 'Định giá', 'rổ 150 mã thanh khoản lớn nhất', tcDinhGia(T.dinh_gia), 'dinh_gia')}
       ${muc(3, 'Lãi suất và vĩ mô', 'Việt Nam · quốc tế', tcViMo(T.vi_mo), 'vi_mo')}

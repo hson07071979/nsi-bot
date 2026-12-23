@@ -39,7 +39,7 @@ const DICH = [
   [/Momentum 3 tháng/g, 'Đà tăng 3 tháng'], [/Momentum/g, 'Đà tăng'], [/momentum/g, 'đà tăng'],
   // ---- diem CANSLIM ----
   [/CHẤM ĐIỂM CANSLIM/g, 'CHẤM ĐIỂM CHẤT LƯỢNG'], [/Điểm CANSLIM tổng/g, 'Điểm chất lượng tổng'],
-  [/Điểm CANSLIM/g, 'Điểm chất lượng'], [/CANSLIM đạt sàn/g, 'Điểm chất lượng đạt mức tối thiểu'],
+  [/Điểm CANSLIM/g, 'Điểm chất lượng'], [/điểm CANSLIM/g, 'điểm chất lượng'], [/CANSLIM đạt sàn/g, 'Điểm chất lượng đạt mức tối thiểu'],
   [/CANSLIM/g, 'Điểm chất lượng'],
   [/dòng "C — LNST quý YoY"/g, 'dòng "Lợi nhuận quý so cùng kỳ"'],
   [/^C — LNST quý YoY/g, 'Lợi nhuận quý so cùng kỳ'], [/^C — Doanh thu quý YoY/g, 'Doanh thu quý so cùng kỳ'],

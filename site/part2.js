@@ -112,7 +112,7 @@ function lineChart(host, opt){
   // 20/12/2026 (audit UI): viewBox cố định 1000 + preserveAspectRatio none làm CHỮ trục bị kéo giãn
   // ngang trên màn rộng (1920px chữ phình gần gấp đôi). Lấy đúng bề ngang khung lúc vẽ -> chữ không méo.
   const W=Math.max(320, Math.round(host.clientWidth||0)||1000), H=opt.h||300, P={t:14,r:16,b:26,l:56};
-  const box=el('div','chartbox'); host.appendChild(box);
+  const box=el('div','chartbox cham'); host.appendChild(box);
   const tip=el('div','tip'); box.appendChild(tip);
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio','none');

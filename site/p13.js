@@ -395,8 +395,16 @@ function bangDieuKhienChuong() {
                 && LIVE.server.telegram_cai === false && !LIVE.server.ntfy_cai)
     ? `<div class="card" style="border-color:var(--critical);margin-bottom:10px"><b style="color:var(--critical)">⚠ Chuông điện thoại (ntfy) chưa cài</b>
        <div class="muted" style="font-size:12.5px">Repo nguyensoninvest → Settings → Secrets and variables → Actions → <code>NTFY_TOPIC</code></div></div>` : '';
+  const _mo = !!bangDieuKhienChuong._mo;      // trang vẽ lại mỗi 2 phút: nhớ đang mở hay đóng
   return `${_tg}
-  <div class="card rtbox">
+  <div class="card rtbox${_mo ? ' mo' : ''}">
+    <div class="rtdau">
+      <div class="rttt"><b>${RTV.bat ? 'Chuông đang bật' : 'Chuông đang tắt'}</b>
+        <span class="muted">${RTV.amthanh ? 'có âm thanh' : 'không âm thanh'} · thông báo trên máy ${cho === 'granted' && RTV.thongbao ? 'đã bật' : cho === 'denied' ? 'đang bị trình duyệt chặn' : 'chưa bật'}</span></div>
+      ${cho !== 'granted' && cho !== 'denied' && cho !== 'khong-ho-tro' ? '<button class="btn" onclick="xinQuyenThongBao()">Bật thông báo</button>' : ''}
+      <button class="btn ghost" aria-expanded="${_mo}" onclick="const o=this.closest('.rtbox').classList.toggle('mo');bangDieuKhienChuong._mo=o;this.setAttribute('aria-expanded',o);this.textContent=o?'Thu gọn':'Cài đặt'">${_mo ? 'Thu gọn' : 'Cài đặt'}</button>
+    </div>
+    <div class="rttrong"><div>
     <div class="rtrow">
       <div>
         <div style="font-weight:660;color:var(--text-primary)">Chuông báo real-time</div>
@@ -441,6 +449,7 @@ function bangDieuKhienChuong() {
           ([v, l]) => `<option value="${v}"${RTV.nhip === v ? ' selected' : ''}>${l}</option>`).join('')}
       </select>
     </div>
+    </div></div>
   </div>`;
 }
 
