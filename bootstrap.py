@@ -79,10 +79,35 @@ def listing_vci():
     if ex is None:
         raise SystemExit('KHỞI TẠO HỎNG: không lấy được danh sách mã từ Vietcap (VCI), cũng không có bản lượt trước')
     print(f'::warning::Vietcap (VCI) hỏng — dùng danh sách mã của lượt trước ({len(ex)} dòng)')
+    return cap_nhat_san(ex)
+
+
+def cap_nhat_san(ex):
+    """24/12/2026: bản lượt trước không biết mã mới lên sàn / chuyển sàn. Đối chiếu với danh sách VNDIRECT (đang niêm yết),
+    chỉ khi nguồn đó đầy đủ. Không xoá mã nào: mã đã huỷ niêm yết vẫn cần cho backtest."""
+    import pandas as pd
+    from nguon.chung import goi
+    j = goi('https://api-finfo.vndirect.com.vn/v4/stocks', params={'q': 'type:STOCK~status:LISTED', 'size': 3000}, ten='vndirect')
+    ds = {x['code']: {'HOSE': 'HSX'}.get(x['floor'], x['floor']) for x in (j or {}).get('data') or [] if x.get('floor') in ('HOSE', 'HNX', 'UPCOM')}
+    if sum(1 for v in ds.values() if v != 'UPCOM') < 300:
+        print('  VNDIRECT không trả đủ danh sách — giữ nguyên bản lượt trước')
+        return ex
+    co = ex.type == 'STOCK'
+    moi = ex.symbol.map(ds).where(co)
+    doi = moi.notna() & (moi != ex.exchange)
+    if int(doi.sum()) > 60:
+        print(f'  VNDIRECT lệch sàn {int(doi.sum())} mã — nghi khác định nghĩa, giữ nguyên bản lượt trước')
+        return ex
+    ex.loc[doi, 'exchange'] = moi[doi]
+    them = sorted(set(ds) - set(ex.symbol))
+    if them:
+        ex = pd.concat([ex, pd.DataFrame([{'symbol': s, 'exchange': ds[s], 'type': 'STOCK'} for s in them])], ignore_index=True)
+    print(f'  đối chiếu VNDIRECT: {int(doi.sum())} mã đổi sàn, {len(them)} mã mới {them[:10]}')
     return ex
 
 
 FILE_CU = 'data/ds_ma_truoc/by_exchange.csv'
+VNI_CU = 'data/ds_ma_truoc/VNINDEX.json'
 
 
 def listing_cu(path=FILE_CU):
@@ -101,6 +126,7 @@ def cat_ban_cu():
     import shutil
     os.makedirs(os.path.dirname(FILE_CU), exist_ok=True)
     shutil.copy('data/by_exchange.csv', FILE_CU)
+    shutil.copy('data/VNINDEX.json', VNI_CU)
 
 
 def step_listing():
@@ -152,27 +178,62 @@ def step_universe(ex):
     print(f'  data/universe.json — {len(syms)} mã HOSE + HNX')
 
 
+def _cuoi(x):
+    return dt.datetime.utcfromtimestamp(x['t'][-1]).date().isoformat()
+
+
 def step_vnindex():
+    """DNSE (chính). DNSE hỏng, hoặc chậm hơn nguồn khác một phiên -> nối phiên thiếu bằng nguon/vnindex.py (24/12/2026)."""
     import requests
     to = int(time.time())
     url = ('https://api.dnse.com.vn/chart-api/v2/ohlcs/index'
            f'?symbol=VNINDEX&resolution=1D&from=1483228800&to={to}')
+    out = None
     for attempt in range(4):
         try:
             r = requests.get(url, timeout=45)
             r.raise_for_status()
             j = r.json()
-            out = {k: j[k] for k in ('t', 'o', 'h', 'l', 'c', 'v') if k in j}
-            if not out.get('t'):
-                raise ValueError('DNSE trả về rỗng')
-            json.dump(out, open('data/VNINDEX.json', 'w'))
-            last = dt.date.fromtimestamp(out['t'][-1]).isoformat()
-            print(f"  data/VNINDEX.json — {len(out['t'])} phiên, gần nhất {last}")
-            return
+            x = {k: j[k] for k in ('t', 'o', 'h', 'l', 'c', 'v') if k in j}
+            if len(x.get('t') or []) < 1000:
+                raise ValueError(f"DNSE trả về {len(x.get('t') or [])} phiên")
+            out = x
+            break
         except Exception as e:
             print(f'  DNSE lỗi lần {attempt+1}: {e}')
             time.sleep(5 * (attempt + 1))
-    raise SystemExit('KHỞI TẠO HỎNG: không lấy được VN-Index từ DNSE')
+    from nguon import vnindex as N
+    nguon = 'DNSE'
+    cu = out
+    if cu is None:
+        # bản lượt trước (cache) mới hơn bản trong repo thì dùng bản đó
+        for f in (VNI_CU, 'data/VNINDEX.json'):
+            try:
+                x = json.load(open(f))
+                if len(x['t']) >= 1000 and (cu is None or x['t'][-1] > cu['t'][-1]):
+                    cu = x
+            except Exception:
+                pass
+        if cu is None:
+            raise SystemExit('KHỞI TẠO HỎNG: DNSE không trả VN-Index và không có bản lượt trước')
+    gio = dt.datetime.utcnow() + dt.timedelta(hours=7)
+    hom = gio.date().isoformat()
+    can_bu = out is None or (gio.weekday() < 5 and gio.hour >= 16 and _cuoi(cu) < hom)
+    if can_bu:
+        kq = N.bu(cu)
+        if kq is None and out is None:
+            raise SystemExit('KHỞI TẠO HỎNG: DNSE hỏng và cả bốn nguồn VN-Index dự phòng đều không dùng được')
+        if kq and (kq[2] or out is None):
+            out, nguon = kq[0], (f'DNSE + {kq[1]}' if out is not None else f'{kq[1]} (dự phòng, DNSE hỏng)')
+            print(f'::warning::VN-Index: nối phiên {kq[2] or "không thiếu"} từ {kq[1]}')
+    out = out or cu
+    json.dump(out, open('data/VNINDEX.json', 'w'))
+    try:
+        import data_health as DH
+        DH.put('vnindex', dict(source=nguon, status='OK', freshness=_cuoi(out)))
+    except Exception as e:
+        print('  data_health:', e)
+    print(f"  data/VNINDEX.json — {len(out['t'])} phiên, gần nhất {_cuoi(out)} · nguồn {nguon}")
 
 
 if __name__ == '__main__':

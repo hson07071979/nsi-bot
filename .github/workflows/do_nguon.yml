@@ -2,14 +2,34 @@ name: Đo nguồn dữ liệu (nhánh thử)
 on:
   push:
     branches: ['claude/du-lieu-du-phong-2412']
-    paths: ['nguon_thu/**', '.github/workflows/do_nguon.yml']
+    paths: ['nguon_thu/**', 'nguon/**', 'gia_du_phong.py', '.github/workflows/do_nguon.yml']
 permissions: {contents: read}
 jobs:
   do:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: pip install requests && python nguon_thu/do_nguon.py
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with: {path: data/ds_ma_truoc, key: ds-ma-x, restore-keys: ds-ma-}
+      - uses: actions/cache/restore@v4
+        with: {path: data/fireant_daily.json, key: fireant-daily-x, restore-keys: fireant-daily-}
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/funda_raw2.json
+            data/funda_age.json
+            data/ngay_cong_bo.json
+          key: bctc-x
+          restore-keys: bctc-
+      - run: ls -la data/ds_ma_truoc data/*.json || true
+      - run: python bootstrap.py
+      - name: BCTC
+        if: always()
+        run: python nguon_thu/thu_bctc.py
+      - name: Giá
+        if: always()
+        run: python gia_du_phong.py --dien-tap
