@@ -28,7 +28,7 @@ function dongKeHoach() {
   const F = (typeof pfData === 'function') ? pfData() : null;
   const vonSo = {}; ((F && F.open) || []).forEach(p => { if (p.cost_px) vonSo[p.sym] = p.cost_px / 1000; });
   (((typeof LIVE !== 'undefined' && LIVE.server) || {}).exits || []).forEach(x => {
-    if (coMa.has(x.sym)) return;
+    if (coMa.has(x.sym) || daChotSo(x.sym)) return;
     const coNg = x.nguong != null && x.sellable !== false;
     out.push({ sym: x.sym, nguon: 'so', server: x, gia_von: x.cost_px || vonSo[x.sym] || null,
                viec: coNg ? 'NGUONG' : (x.exit_reason ? 'BAN' : 'GIU'), sh: x.sh,
@@ -93,17 +93,17 @@ function bangLenhBan() {
     return a.join(' · ');
   };
   return `<h2>🔻 Lệnh bán — phiên ${ddmm(phien)}</h2>
-    <div class="card tblwrap lban"><table><thead><tr>
+    <div class="card tblwrap lban"><table class="the"><thead><tr>
       <th>Mã</th><th class="r">Giá vốn</th><th class="r">Giá hiện tại</th><th class="r" title="Tiền thực nhận nếu bán ở giá hiện tại: đã trừ phí mua, phí bán và thuế">Lãi thực nhận</th>
       <th class="r" title="Lãi cao nhất theo giá đóng cửa, theo công thức của luật khoá lãi (chưa trừ phí bán)">Đỉnh lãi (theo luật)</th><th class="r">Ngưỡng bán</th><th>Việc hôm nay</th></tr></thead><tbody>
       ${rows.map(x => `<tr class="${x.duoi ? 'lbdo' : ''}">
         <td class="sym">${esc(x.k.sym)}<div class="lbn ${x.k.nguon}">${nhan[x.k.nguon] || ''}</div></td>
-        <td class="r">${so(x.k.gia_von)}</td>
-        <td class="r"><b>${so(x.p)}</b></td>
-        <td class="r ${x.lai == null ? '' : x.lai >= 0 ? 'pos' : 'neg'}">${pc(x.lai)}</td>
-        <td class="r">${x.k.peak != null ? pc(x.k.peak) : '—'}</td>
-        <td class="r"><b>${x.k.nguong != null ? '≤ ' + so(x.k.nguong) : (x.k.viec === 'BAN' ? 'mọi giá' : '—')}</b></td>
-        <td style="white-space:normal;min-width:280px"><div style="color:var(${x.mau});font-weight:650">${esc(x.viec)}</div>
+        <td class="r" data-l="Giá vốn">${so(x.k.gia_von)}</td>
+        <td class="r" data-l="Giá hiện tại"><b>${so(x.p)}</b></td>
+        <td class="r o-chinh ${x.lai == null ? '' : x.lai >= 0 ? 'pos' : 'neg'}">${pc(x.lai)}</td>
+        <td class="r" data-l="Đỉnh lãi">${x.k.peak != null ? pc(x.k.peak) : '—'}</td>
+        <td class="r" data-l="Ngưỡng bán"><b>${x.k.nguong != null ? '≤ ' + so(x.k.nguong) : (x.k.viec === 'BAN' ? 'mọi giá' : '—')}</b></td>
+        <td class="o-dai" style="white-space:normal;min-width:280px"><div style="color:var(${x.mau});font-weight:650">${esc(x.viec)}</div>
           ${x.k.moc && moc(x.k.moc) ? `<div class="muted" style="font-size:12px">${moc(x.k.moc)}</div>` : ''}</td></tr>`).join('')}
     </tbody></table></div>`;
 }

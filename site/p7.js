@@ -178,12 +178,15 @@ function pageEvidence(root){
 /* ---------- router ---------- */
 const main=document.getElementById('main'), tabs=document.getElementById('tabs');
 const secs={};
+main.textContent='';   // bỏ khung chờ (part1.html) ngay trước khi dựng trang thật
 PAGES.forEach(([id,label,fn,hidden],i)=>{
   if(!hidden || (hidden==='qt' && laQuanTri())){ const b=el('button',i===0?'on':'',label); b.dataset.id=id; b.onclick=()=>go(id); tabs.appendChild(b); }
   const s=el('section','page'+(i===0?' on':'')); s.id='pg-'+id; main.appendChild(s);
   secs[id]={fn,rendered:false,node:s,hidden:!!hidden,label};
 });
-function go(id){
+let _trang=null; const _cuonNho={};
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+function go(id, quayLai){
   // 03/10/2026: tab Lich su lenh da gop vao trang Hieu suat -> #lenh mo Hieu suat, cuon toi bang
   // 10/12/2026: #phantich-VNM mo thang trang phan tich cua ma
   // 13/12/2026 (anh Sơn): bỏ tab Phân tích — #phantich / #phantich-VNM mở Chi tiết mã của mã đó, cuộn tới khối Phân tích
@@ -193,27 +196,33 @@ function go(id){
   // 13/11/2026 (anh Sơn): trang ẨN (kiểm định, backtest, tổng quan… có số từ 2019) chỉ mở được ở trang quản trị.
   // Khách gõ thẳng #backtest vào thanh địa chỉ -> về trang chủ.
   if(secs[id].hidden && !(typeof laQuanTri==='function' && laQuanTri())) id=HOME;
-  tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+  if(_trang && _trang!==id) _cuonNho[_trang]=window.scrollY;
+  tabs.querySelectorAll('button').forEach(b=>{const o=b.dataset.id===id; b.classList.toggle('on',o); if(o) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
+  document.body.dataset.trang=id;
   document.body.classList.toggle('inpriv', !!secs[id].hidden);
   Object.entries(secs).forEach(([k,v])=>v.node.classList.toggle('on',k===id));
   const s=secs[id]; if(!s.rendered){s.fn(s.node);s.rendered=true;}
-  window.scrollTo({top:0,behavior:'instant'}); location.hash=id;
+  window.scrollTo({top:quayLai?(_cuonNho[id]||0):0,behavior:'instant'}); _trang=id; if(location.hash.slice(1)!==id) location.hash=id;
+  if(typeof sauDoiTrang==='function') sauDoiTrang(id);
 }
 // 14/10/2026 (anh Son): giao dien SANG la mac dinh; nut ghi chu tieng Viet (Sang/Toi) thay icon.
 // Nut ghi giao dien SE CHUYEN SANG khi bam. Lua chon duoc nho tren may nguoi xem (localStorage, loi thi bo qua).
 const themeBtn=document.getElementById('themebtn');
-const datTheme=t=>{document.documentElement.setAttribute('data-theme',t);themeBtn.textContent=t==='dark'?'Sáng':'Tối';};
+const datTheme=t=>{document.documentElement.setAttribute('data-theme',t);themeBtn.innerHTML=(t==='dark'?'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5Z"/></svg>')+'<span>'+(t==='dark'?'Sáng':'Tối')+'</span>'; themeBtn.setAttribute('aria-label',t==='dark'?'Chuyển sang nền sáng':'Chuyển sang nền tối');};
 try{const t0=localStorage.getItem('nsi-theme'); datTheme(t0==='dark'?'dark':'light');}catch(e){datTheme('light');}
 themeBtn.onclick=()=>{
   const cur=document.documentElement.getAttribute('data-theme');
-  const moi=cur==='dark'?'light':'dark'; datTheme(moi);
+  const moi=cur==='dark'?'light':'dark', y=window.scrollY;
+  const doi=()=>{ datTheme(moi);
   try{localStorage.setItem('nsi-theme',moi);}catch(e){}
   Object.values(secs).forEach(v=>{if(v.rendered){v.node.innerHTML='';v.rendered=false;}});
   const a=(location.hash?location.hash.slice(1):HOME); const t=secs[a]?a:HOME;
-  secs[t].fn(secs[t].node); secs[t].rendered=true;
+  secs[t].fn(secs[t].node); secs[t].rendered=true; window.scrollTo({top:y,behavior:'instant'}); };
+  const it=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(document.startViewTransition&&!it) document.startViewTransition(doi); else doi();
 };
 go(location.hash?location.hash.slice(1):HOME);
 // cho phep dieu huong bang thanh dia chi / nut back cua trinh duyet
-window.addEventListener('hashchange',()=>{const id=location.hash.slice(1)||HOME; if(secs[id]||id==='lenh'||id.startsWith('phantich-'))go(id);});
+window.addEventListener('hashchange',()=>{const id=location.hash.slice(1)||HOME; if(id===_trang) return; /* chính go() vừa đổi hash */ if(id==='lenh'||id.startsWith('phantich-')){go(id);return;} if(secs[id])go(id,true);});
 // lop truc tiep: doc live.json va tu cap nhat
 if (typeof batDauLive === 'function') batDauLive();

@@ -112,7 +112,7 @@ function lineChart(host, opt){
   // 20/12/2026 (audit UI): viewBox cố định 1000 + preserveAspectRatio none làm CHỮ trục bị kéo giãn
   // ngang trên màn rộng (1920px chữ phình gần gấp đôi). Lấy đúng bề ngang khung lúc vẽ -> chữ không méo.
   const W=Math.max(320, Math.round(host.clientWidth||0)||1000), H=opt.h||300, P={t:14,r:16,b:26,l:56};
-  const box=el('div','chartbox'); host.appendChild(box);
+  const box=el('div','chartbox cham'); host.appendChild(box);
   const tip=el('div','tip'); box.appendChild(tip);
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio','none');
@@ -135,7 +135,8 @@ function lineChart(host, opt){
     t.textContent=opt.fmtY?opt.fmtY(y):dec(y,2); svg.appendChild(t);
   }
   // x labels
-  (opt.xticks||[]).forEach(([i,lab])=>{
+  // hai nhãn sát nhau hơn 34px thì bỏ nhãn trước (chuỗi mở đầu bằng 1 phiên cuối 2022 -> "2022" đè "2023")
+  (opt.xticks||[]).filter(([i],k,a)=>!(a[k+1] && X(a[k+1][0])-X(i)<34)).forEach(([i,lab])=>{
     const t=mk('text',{x:X(i),y:H-6,'text-anchor':'middle',fill:CV('--text-muted'),'font-size':11});
     t.textContent=lab; svg.appendChild(t);
   });

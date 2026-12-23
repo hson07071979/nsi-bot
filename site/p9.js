@@ -43,33 +43,39 @@ function chiSoKhung(K){
 
 /* 03/10/2026 (anh Sơn): bỏ bảng "Lợi suất theo tháng"; "Top tín hiệu 6 tháng" thay bằng
    LỊCH SỬ LỆNH đầy đủ (lọc + sắp xếp + KPI chạy theo bộ lọc); tab Lịch sử lệnh bỏ khỏi menu. */
+/* 23/12/2026 (audit UX): nói rõ số lớn đầu trang là chạy lại, và chỉ đường tới sổ lệnh thật */
+function soThatTu(){
+  const F = typeof pfData === 'function' ? pfData() : null;
+  const d = [...((F && F.closed) || []), ...((F && F.open) || [])].map(t => t.entry).filter(Boolean).sort()[0];
+  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, <a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>.` : '';
+}
 function pageHome(root){
   const K = khungHieuSuat(), C = chiSoKhung(K);
-  const xt = (() => { const o = []; let l = ''; C.dates.forEach((d, i) => { if (d.slice(0,4) !== l) { o.push([i, d.slice(0,4)]); l = d.slice(0,4); } }); return o; })();
   root.innerHTML = `
   ${typeof bangSoLieuCu === 'function' ? bangSoLieuCu() : ''}
   <div class="hero">
     <div class="badge">Dữ liệu real-time · nguồn FireAnt · chỉ giao dịch TOP ${cpTop()} mã thanh khoản nhất</div>
-    <h1>Hiệu suất thật,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
+    <h1>Kết quả chạy lại hệ thống,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
+    <p class="lead hslead">Đây là backtest: áp luật đang dùng lên dữ liệu đã qua, đã trừ phí mua 0,15% và bán 0,25%.${soThatTu()}</p>
   </div>
   <div class="grid kpis" id="hkpi"></div>
+  <dl class="kphu" id="hkpi2"></dl>
 
-  <h2>Đường vốn — Hệ thống so với VN-Index</h2>
-  <div class="card"><div class="legend">
-    <span><i style="background:var(--s1)"></i>Hệ thống Nguyễn Sơn</span>
-    <span><i style="background:var(--s2)"></i>VN-Index</span></div><div id="heq"></div></div>
+  <h2>Hệ thống so với VN‑Index</h2>
+  <div class="card" id="heq"></div>
 
   <h2 id="lichsulenh">Lịch sử lệnh</h2>
   <div class="lslloc">
-    <input type="search" id="lq" placeholder="Tìm mã, ngành…">
-    <select id="lky"></select>
-    <select id="lr"><option value="">Mọi lý do bán</option></select>
-    <select id="lw"><option value="">Thắng &amp; thua</option><option value="w">Chỉ thắng</option><option value="l">Chỉ thua</option></select>
-    <select id="ll"><option value="">Mọi đèn</option><option value="XANH">Đèn Xanh</option><option value="VANG">Đèn Vàng</option><option value="CAM">Đèn Cam</option><option value="DO">Đèn Đỏ</option></select>
+    <input type="search" id="lq" placeholder="Tìm mã, ngành…" aria-label="Tìm mã hoặc ngành trong lịch sử lệnh">
+    <select id="lky" aria-label="Khoảng thời gian"></select>
+    <select id="lr" aria-label="Lý do bán"><option value="">Mọi lý do bán</option></select>
+    <select id="lw" aria-label="Thắng hay thua"><option value="">Thắng &amp; thua</option><option value="w">Chỉ thắng</option><option value="l">Chỉ thua</option></select>
+    <select id="ll" aria-label="Đèn thị trường lúc mua"><option value="">Mọi đèn</option><option value="XANH">Đèn Xanh</option><option value="VANG">Đèn Vàng</option><option value="CAM">Đèn Cam</option><option value="DO">Đèn Đỏ</option></select>
+    <select id="lsx" class="chidt" aria-label="Sắp xếp"><option value="entry,-1">Mới nhất</option><option value="pnl_pct,-1">Lãi nhiều nhất</option><option value="pnl_pct,1">Lỗ nhiều nhất</option><option value="held,-1">Giữ lâu nhất</option></select>
     <button class="mini" id="lxoa">Xoá lọc</button>
   </div>
-  <div class="grid kpis" id="lkpi" style="margin-bottom:14px"></div>
-  <div class="card tblwrap"><table id="ltab" class="lsl"><thead><tr>
+  <dl class="kphu" id="lkpi" style="margin:0 0 14px"></dl>
+  <div class="card tblwrap"><table id="ltab" class="lsl the"><thead><tr>
     <th data-k="sym">Mã</th><th data-k="sector">Ngành</th>
     <th data-k="entry">Ngày mua</th><th data-k="exit">Ngày bán</th>
     <th data-k="held" class="r">Giữ</th><th data-k="gm" class="r">Giá mua</th><th data-k="gb" class="r">Giá bán</th>
@@ -88,34 +94,26 @@ function pageHome(root){
   <div class="card" id="hopen"></div>
   `;
 
-  document.getElementById('hkpi').innerHTML = K.full ? (
-      kpi('Tổng lợi nhuận', sg(M.total_return), `${dec(dates.length/250,1)} năm · VN-Index ${sg(BM.total)}`, cls(M.total_return))
-    + kpi('Lợi nhuận mỗi năm', sg(M.cagr), `VN-Index ${sg(BM.cagr)}`, cls(M.cagr))
-    + kpi('Sụt giảm tối đa', '−'+(M.maxdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(BM.mdd)}`, 'neg')
-    + kpi('Profit Factor', dec(M.pf), 'lãi gộp / lỗ gộp')
-    + kpi('Số deal', (P.deal_metrics||{}).deals ?? M.trades, (P.deal_metrics||{}).deals
-        ? `${dec((P.deal_metrics||{}).deals/(dates.length/250),1)} deal mỗi năm`
-        : `${M.per_year} lệnh mỗi năm`)
-    + kpi('Tỷ lệ thắng', pct((P.deal_metrics||{}).winrate ?? M.winrate), `lãi TB +${dec((P.deal_metrics||{}).avg_win ?? M.avg_win)}% · lỗ TB ${dec((P.deal_metrics||{}).avg_loss ?? M.avg_loss)}%`)
-    + kpi('Lãi / Lỗ', dec((P.deal_metrics||{}).rr ?? M.rr), 'mỗi đồng rủi ro đổi lấy')
-    + kpi('Sharpe', dec(M.sharpe), 'trên chuỗi NAV ngày')
-  ) : (
-      kpi('Tổng lợi nhuận', sg(C.tong), `từ ${K.tu.slice(0,4)} · VN-Index ${sg(C.vni)}`, cls(C.tong))
-    + kpi('Lợi nhuận mỗi năm', sg(C.cagr), `VN-Index ${sg(C.vcagr)}`, cls(C.cagr))
-    + kpi('Sụt giảm tối đa', '−'+(C.mdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(C.vmdd)}`, 'neg')
-    + kpi('Profit Factor', dec(C.pf), 'lãi gộp / lỗ gộp')
-    + kpi('Số deal', C.deals, `${dec(C.deals / C.nam, 1)} deal mỗi năm`)
-    + kpi('Tỷ lệ thắng', pct(C.winrate), `lãi TB +${dec(C.avg_win)}% · lỗ TB ${dec(C.avg_loss)}%`)
-    + kpi('Lãi / Lỗ', dec(C.rr), 'mỗi đồng rủi ro đổi lấy')
-    + kpi('Sharpe', dec(C.sharpe), 'trên chuỗi NAV ngày')
-  );
+  // 4 số chính là thẻ lớn, 4 số phụ là một dải gọn: trước đây 8 thẻ bằng nhau, điện thoại phải cuộn hết mới tới biểu đồ
+  const dm = P.deal_metrics || {};
+  const X = K.full ? { tong: M.total_return, vni: BM.total, cagr: M.cagr, vcagr: BM.cagr, mdd: M.maxdd, vmdd: BM.mdd, pf: M.pf,
+      deals: dm.deals ?? M.trades, moiNam: dm.deals ? `${dec(dm.deals/(dates.length/250),1)} deal mỗi năm` : `${M.per_year} lệnh mỗi năm`,
+      winrate: dm.winrate ?? M.winrate, avg_win: dm.avg_win ?? M.avg_win, avg_loss: dm.avg_loss ?? M.avg_loss, rr: dm.rr ?? M.rr, sharpe: M.sharpe }
+    : Object.assign({}, C, { moiNam: `${dec(C.deals / C.nam, 1)} deal mỗi năm` });
+  document.getElementById('hkpi').innerHTML =
+      kpi('Tổng lợi nhuận', sg(X.tong), `${K.full ? dec(dates.length/250,1) + ' năm' : 'từ ' + K.tu.slice(0,4)} · VN-Index ${sg(X.vni)}`, cls(X.tong))
+    + kpi('Lợi nhuận mỗi năm', sg(X.cagr), `VN-Index ${sg(X.vcagr)}`, cls(X.cagr))
+    + kpi('Sụt giảm tối đa', '−'+(X.mdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(X.vmdd)}`, 'neg')
+    + kpi('Tỷ lệ thắng', pct(X.winrate), `lãi TB +${dec(X.avg_win)}% · lỗ TB ${dec(X.avg_loss).replace('-','−')}%`);
+  const phu = (t, v, g) => `<div><dt>${t}</dt><dd><b>${v}</b> <span>${g}</span></dd></div>`;
+  document.getElementById('hkpi2').innerHTML =
+      phu('Số deal', X.deals, X.moiNam) + phu('Lãi / Lỗ', dec(X.rr), 'mỗi đồng rủi ro đổi lấy')
+    + phu('Profit Factor', dec(X.pf), 'lãi gộp / lỗ gộp') + phu('Sharpe', dec(X.sharpe), 'trên chuỗi NAV ngày');
 
   document.getElementById('hopen').innerHTML = bangDanhMucNgan();
 
-  lineChart(document.getElementById('heq'), {h:330, series:[
-    {name:'Hệ thống Nguyễn Sơn', color:'--s1', v:K.full ? botCurve : C.bot, fill:true},
-    {name:'VN-Index',       color:'--s2', v:K.full ? benchCurve : C.bench}],
-    labels:K.full ? dates : C.dates, xticks:K.full ? xticks : xt, fmtY:v=>v.toFixed(2), fmtV:v=>v.toFixed(3)+'×'});
+  bieuDoVon(document.getElementById('heq'), {ngay:K.full ? dates : C.dates, bot:K.full ? botCurve : C.bot, vni:K.full ? benchCurve : C.bench,
+    lenh:(P.trades || []).filter(t => t.entry >= K.tu)});
 
   lichSuLenh(K.tu);
   lenhThat();
@@ -131,20 +129,20 @@ function lenhThat(){
   const p2 = x => x == null ? '—' : (+x).toFixed(2).replace('.', ',');
   const pc = x => x == null ? '—' : (x >= 0 ? '+' : '') + (+x).toFixed(2).replace('.', ',') + '%';
   const ngay = d => d ? d.split('-').reverse().join('/') : '—';
-  el.innerHTML = `<table class="lsl"><thead><tr><th>Mã</th><th>Ngành</th><th>Ngày mua</th><th>Ngày bán</th>
+  el.innerHTML = `<table class="lsl the"><thead><tr><th>Mã</th><th>Ngành</th><th>Ngày mua</th><th>Ngày bán</th>
     <th class="r">Giữ</th><th class="r">Giá mua</th><th class="r">Giá bán</th><th class="r">Lãi/lỗ</th>
     <th class="r">% tài khoản</th><th>Lý do bán</th><th>Hệ thống</th><th></th></tr></thead><tbody>${R.map(t => {
       const e = ht.find(x => x.sym === t.sym && x.entry === t.entry);
       const so = !e ? '<span class="pill CAM" title="Hệ thống chạy lại theo số cuối ngày không vào lệnh này">Không có</span>'
         : (e.exit === t.exit && Math.abs((e.pnl_pct || 0) - (t.pnl || 0)) < 0.05) ? '<span class="muted">Trùng</span>'
         : `<span class="muted" title="${esc(e.reason || '')}">Bán ${ngay(e.exit)} · ${pc(e.pnl_pct)}</span>`;
-      return `<tr><td class="sym">${esc(t.sym)}</td><td class="muted lsn">${esc(t.sector || '')}</td>
-        <td>${ngay(t.entry)}</td><td>${ngay(t.exit)}</td><td class="r">${t.held != null ? t.held + ' phiên' : '—'}</td>
-        <td class="r">${p2(t.entry_px)}</td><td class="r">${p2(t.exit_px)}</td>
-        <td class="r ${cls(t.pnl)}" style="font-weight:660">${pc(t.pnl)}</td>
-        <td class="r ${t.pct_nav == null ? '' : cls(t.pnl)}">${t.pct_nav != null && t.pnl != null ? pc(t.pnl * t.pct_nav / 100) : '—'}</td>
-        <td class="muted" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(t.reason || '')}</td>
-        <td>${so}</td><td><button class="mini" onclick="openChart('${esc(t.sym)}')">Nến</button></td></tr>`; }).join('')}</tbody></table>`;
+      return `<tr><td class="sym">${esc(t.sym)}</td><td class="muted lsn o-an">${esc(t.sector || '')}</td>
+        <td data-l="Mua">${ngay(t.entry)}<span class="chidt"> giá ${p2(t.entry_px)}</span></td><td data-l="Bán">${ngay(t.exit)}<span class="chidt"> giá ${p2(t.exit_px)}</span></td><td class="r" data-l="Giữ">${t.held != null ? t.held + ' phiên' : '—'}</td>
+        <td class="r o-an">${p2(t.entry_px)}</td><td class="r o-an">${p2(t.exit_px)}</td>
+        <td class="r o-chinh ${cls(t.pnl)}" style="font-weight:660">${pc(t.pnl)}</td>
+        <td class="r o-an ${t.pct_nav == null ? '' : cls(t.pnl)}">${t.pct_nav != null && t.pnl != null ? pc(t.pnl * t.pct_nav / 100) : '—'}</td>
+        <td class="muted o-dai" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(t.reason || '')}</td>
+        <td data-l="Hệ thống">${so}</td><td class="o-an"><button class="mini" onclick="openChart('${esc(t.sym)}')">Nến</button></td></tr>`; }).join('')}</tbody></table>`;
 }
 
 /* ---------- LỊCH SỬ LỆNH (trên trang Hiệu suất) ---------- */
@@ -215,15 +213,15 @@ function lichSuLenh(tu0){
       return c || (a.entry < b.entry ? 1 : a.entry > b.entry ? -1 : 0);
     });
     $('lbody').innerHTML = rows.length ? rows.map(t => `<tr>
-      <td class="sym">${esc(t.sym)}</td><td class="muted lsn">${esc(t.sector||'')}</td>
-      <td>${ngay(t.entry)}</td><td>${ngay(t.exit)}</td>
-      <td class="r">${t.held} phiên</td><td class="r">${p2(t.gm)}</td><td class="r">${p2(t.gb)}</td>
-      <td class="r ${cls(t.pnl_pct)}" style="font-weight:660">${pc(t.pnl_pct, 2)}</td>
-      <td class="r ${t.tk==null?'':cls(t.tk)}">${pc(t.tk, 2)}</td>
-      <td class="r">${t.peak ? '+' + String(t.peak).replace('.', ',') + '%' : '—'}</td>
-      <td class="muted" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(t.reason)}${t.frac && t.frac < 1 ? ' (bán 1 phần)' : ''}</td>
-      <td><span class="pill ${t.light}">${LIGHTNAME[t.light] || t.light || ''}</span></td>
-      <td><button class="mini" onclick="openChart('${esc(t.sym)}')">Nến</button></td></tr>`).join('')
+      <td class="sym">${esc(t.sym)}</td><td class="muted lsn o-an">${esc(t.sector||'')}</td>
+      <td data-l="Mua">${ngay(t.entry)}<span class="chidt"> giá ${p2(t.gm)}</span></td><td data-l="Bán">${ngay(t.exit)}<span class="chidt"> giá ${p2(t.gb)}</span></td>
+      <td class="r" data-l="Giữ">${t.held} phiên</td><td class="r o-an">${p2(t.gm)}</td><td class="r o-an">${p2(t.gb)}</td>
+      <td class="r o-chinh ${cls(t.pnl_pct)}" style="font-weight:660">${pc(t.pnl_pct, 2)}</td>
+      <td class="r o-an ${t.tk==null?'':cls(t.tk)}">${pc(t.tk, 2)}</td>
+      <td class="r o-an">${t.peak ? '+' + String(t.peak).replace('.', ',') + '%' : '—'}</td>
+      <td class="muted o-dai" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(t.reason)}${t.frac && t.frac < 1 ? ' (bán 1 phần)' : ''}</td>
+      <td class="o-an"><span class="pill ${t.light}">${LIGHTNAME[t.light] || t.light || ''}</span></td>
+      <td class="o-an"><button class="mini" onclick="openChart('${esc(t.sym)}')">Nến</button></td></tr>`).join('')
       : '<tr><td colspan="13" class="muted">Không có lệnh nào khớp bộ lọc.</td></tr>';
 
     // KPI — dem theo DEAL (gop cac lan ban tung phan cung ma + ngay mua)
@@ -240,13 +238,14 @@ function lichSuLenh(tu0){
     const dongGop = rows.reduce((s, t) => s + (t.tk || 0), 0);
     const tenKy = ky === '' ? 'từ ' + tu0.slice(0,4) : ky[0] === 'm' ? ky.slice(1) + ' tháng gần nhất' : 'năm ' + ky;
     const tb = a => a.length ? a.reduce((s, d) => s + d.pnl, 0) / a.length : null;
+    const o = (t, v, g, c) => `<div><dt>${t}</dt><dd><b class="${c || ''}">${v}</b> <span>${g || ''}</span></dd></div>`;
     $('lkpi').innerHTML =
-        kpi('Số giao dịch', deals.length, `${thang.length} thắng · ${thua.length} thua`)
-      + kpi('Tỷ lệ thắng', deals.length ? pct(thang.length / deals.length, 0) : '—', tenKy)
-      + kpi('Giá trị tài khoản', tk == null ? '—' : sg(tk), (vni == null ? '' : `VN-Index ${sg(vni)} cùng kỳ`)
+        o('Số giao dịch', deals.length, `${thang.length} thắng · ${thua.length} thua`)
+      + o('Tỷ lệ thắng', deals.length ? pct(thang.length / deals.length, 0) : '—', tenKy)
+      + o('Giá trị tài khoản', tk == null ? '—' : sg(tk), (vni == null ? '' : `VN-Index ${sg(vni)} cùng kỳ`)
             + (locThem ? `<br>các lệnh đang lọc: ${pc(dongGop, 1)} tài khoản` : ''), tk == null ? '' : cls(tk))
-      + kpi('Deal tốt nhất', tot ? `${esc(tot.sym)} ${pc(tot.pnl)}` : '—', tot ? ngay(tot.entry) : '')
-      + kpi('Lãi TB · lỗ TB', `<span class="pos">${pc(tb(thang))}</span> · <span class="neg">${pc(tb(thua))}</span>`, 'mỗi lệnh thắng · thua');
+      + o('Deal tốt nhất', tot ? `${esc(tot.sym)} ${pc(tot.pnl)}` : '—', tot ? ngay(tot.entry) : '')
+      + o('Lãi TB · lỗ TB', `<span class="pos">${pc(tb(thang))}</span> · <span class="neg">${pc(tb(thua))}</span>`, 'mỗi lệnh thắng · thua');
     $('ldem').textContent = `${rows.length} / ${R.length} lệnh`;
     document.querySelectorAll('#ltab thead th[data-k]').forEach(th => {
       th.classList.toggle('sorted', th.dataset.k === sk);
@@ -259,7 +258,8 @@ function lichSuLenh(tu0){
     render();
   });
   ['lq', 'lky', 'lr', 'lw', 'll'].forEach(id => { $(id).oninput = render; $(id).onchange = render; });
-  $('lxoa').onclick = () => { ['lq', 'lky', 'lr', 'lw', 'll'].forEach(id => $(id).value = ''); sk = 'entry'; sd = -1; render(); };
+  $('lsx').onchange = e => { const [k, d] = e.target.value.split(','); sk = k; sd = +d; render(); };
+  $('lxoa').onclick = () => { $('lsx').value = 'entry,-1'; ['lq', 'lky', 'lr', 'lw', 'll'].forEach(id => $(id).value = ''); sk = 'entry'; sd = -1; render(); };
   render();
 }
 
@@ -293,7 +293,7 @@ function pageChart(root){
     <div id="ctChips" class="ctchips"></div>
   </div>
   <div class="ctbar">
-    <input id="ctIn" list="ctList" class="fin" placeholder="Nhập mã rồi Enter…" maxlength="8" style="width:210px">
+    <input id="ctIn" list="ctList" class="fin antren" placeholder="Nhập mã rồi Enter…" aria-label="Nhập mã để mở biểu đồ" maxlength="8" style="width:210px">
     <datalist id="ctList">${Object.keys(L).map(x => `<option value="${x}">`).join('')}</datalist>
     <div id="ctTen"></div>
     <div id="ctPool" style="margin-left:auto"></div>

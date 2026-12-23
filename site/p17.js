@@ -118,6 +118,8 @@
     if (ev.target.closest('a, button, input, select')) return;   // đừng cướp nút sẵn có
     ev.preventDefault();
     const sym = o.dataset.ma;
+    // điện thoại: mở thẻ xem nhanh trước, không rời trang đang đọc (24/12/2026)
+    if (typeof xemNhanh === 'function' && matchMedia('(max-width:700px)').matches && !o.closest('#theMa')) { xemNhanh(sym); return; }
     try { openChart(sym); } catch (e) { return; }
     // Đồng bộ luôn thanh tra cứu trên đỉnh, để hai chỗ không nói hai mã khác nhau.
     try { if (typeof nsiChonMa === 'function') nsiChonMa(sym, 'trang'); } catch (e) {}
@@ -185,7 +187,9 @@
   const idThem = new Set(them.map(x => x[0]));
   function toSang(id) {
     nav.querySelectorAll('button').forEach(b => {
-      b.classList.toggle('on', b.dataset.di === id || (b.dataset.them && idThem.has(id)));
+      const dang = b.dataset.di === id || !!(b.dataset.them && idThem.has(id));   // phải là true/false: undefined làm toggle tự đảo
+      b.classList.toggle('on', dang);
+      if (dang) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
   }
 
@@ -198,6 +202,8 @@
 
   // Bấm nút Back của trình duyệt cũng phải tô lại cho đúng.
   window.addEventListener('hashchange', () => toSang((location.hash || '').slice(1)));
+  if (typeof keoDong === 'function') keoDong(ngan.querySelector('.dngan-hop'), () => moNgan(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && ngan.classList.contains('on')) moNgan(false); });
   toSang((location.hash || '').slice(1) || (typeof HOME !== 'undefined' ? HOME : 'hieusuat'));
 
   /* ---------- 3. mời cài app ---------- */

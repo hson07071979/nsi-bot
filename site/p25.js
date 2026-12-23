@@ -91,7 +91,7 @@ abbr.ptg{text-decoration:underline dotted;text-underline-offset:3px;cursor:help;
 abbr.ptg:hover::after,abbr.ptg:focus::after{content:attr(data-g);position:absolute;z-index:20;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:min(260px,70vw);background:var(--text-primary);color:var(--bg);font-size:12px;line-height:1.45;padding:8px 10px;border-radius:8px;white-space:normal}
 .tckpi abbr.ptg:hover::after,.tckpi abbr.ptg:focus::after{left:0;transform:none}
 .tckpi abbr.ptg::after,abbr.ptg::after{text-transform:none;letter-spacing:normal;font-weight:400}
-.tcnd{background:var(--card,#fff);border-left:3px solid var(--accent,#2b6cb0);padding:10px 12px;margin:8px 0 10px;font-size:13.5px;line-height:1.6;border-radius:4px}
+.tcnd{background:var(--surface-1);border-left:3px solid var(--accent,#2b6cb0);padding:10px 12px;margin:8px 0 10px;font-size:13.5px;line-height:1.6;border-radius:4px}
 @media (max-width:600px){
   table.tcthe thead{display:none}
   table.tcthe tr{display:block;padding:10px 0;border-bottom:1px solid var(--line,#e5e5e5)}
@@ -139,7 +139,7 @@ function tcBucTranh(B) {
   if (!B) return '';
   const d = B.dem || {}, tong = B.so_bao_cao || 1;
   const thanh = ['TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'KHONG_DG'].filter(k => d[k]).map(k =>
-    `<div title="${PT_NHAN[k][0]}: ${d[k]} mã" style="flex:${d[k]};background:${PT_NHAN[k][1]};color:#fff;font-size:12px;font-weight:700;padding:6px 8px;white-space:nowrap;overflow:hidden">${PT_NHAN[k][0]} ${d[k]}</div>`).join('');
+    `<div title="${PT_NHAN[k][0]}: ${d[k]} mã" style="flex:${d[k]};background:${PT_NHAN[k][1]};color:var(--tren-mau);font-size:12px;font-weight:700;padding:6px 8px;white-space:nowrap;overflow:hidden">${PT_NHAN[k][0]} ${d[k]}</div>`).join('');
   const ng = tcBang(B.theo_nganh, [
     ['Ngành', x => esc(x.nganh)], ['Số mã', x => x.so_ma], ['Tiềm năng trung vị', x => `<b class="${x.tiem_nang_tv >= 0 ? 'pos' : 'neg'}">${ptPc(x.tiem_nang_tv, 0)}</b>`],
     ['Tích cực / tiêu cực', x => `<span class="pos">${x.tich_cuc}</span> / <span class="neg">${x.tieu_cuc}</span>`],
@@ -290,12 +290,14 @@ function pageToanCanh(root) {
         <div class="muted" style="font-size:13px;margin-top:8px"><b>Nhận định này sai khi:</b></div>
         <ul style="margin:2px 0 0;padding-left:18px;font-size:13px;line-height:1.6">${(LD.sai_khi || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
     root.innerHTML = `
-      <div class="pthead"><div><span class="sym" style="text-decoration:none;cursor:default">Toàn cảnh thị trường</span>
+      <div class="pthead"><div><span class="sym" role="heading" aria-level="1" style="text-decoration:none;cursor:default">Toàn cảnh thị trường</span>
         <div class="muted" style="font-size:12px">NGUYỄN SƠN INVEST · cập nhật ${esc((T.ngay || '').split('-').reverse().join('/'))} · số liệu sau phiên</div></div>
         <a href="#" id="tcpt">Xem phân tích 150 mã →</a></div>
       ${ldTop}
-      <div class="card" style="margin-bottom:6px"><div class="pth">Đọc nhanh${LD ? ' — số liệu' : ''}</div>
-        <ol class="tcdn">${doc.map(x => `<li>${ptDam(ptGl(x))}</li>`).join('')}</ol></div>
+      ${LD ? `<details class="card gap"><summary>Xem ${doc.length} con số đằng sau nhận định</summary>` : '<div class="card" style="margin-bottom:6px"><div class="pth">Đọc nhanh</div>'}
+        <ol class="tcdn">${doc.map(x => `<li>${ptDam(ptGl(x))}</li>`).join('')}</ol>${LD ? '</details>' : '</div>'}
+      <nav class="nhay" id="tcNhay" aria-label="Các mục trên trang">${[['Nhiệt độ', 1], ['Định giá', 2], ['Lãi suất', 3], ['Khối ngoại', 4], ['150 báo cáo', 5], ['Hàng hoá', 6]]
+        .map(([t, k]) => `<button type="button" data-muc="tc-${k}">${t}</button>`).join('')}</nav>
       ${muc(1, 'Nhiệt độ thị trường', 'đèn NSI · VN-Index', tcDen(), 'nhiet_do')}
       ${muc(2, 'Định giá', 'rổ 150 mã thanh khoản lớn nhất', tcDinhGia(T.dinh_gia), 'dinh_gia')}
       ${muc(3, 'Lãi suất và vĩ mô', 'Việt Nam · quốc tế', tcViMo(T.vi_mo), 'vi_mo')}

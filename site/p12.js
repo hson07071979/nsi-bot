@@ -93,6 +93,16 @@ function cauHinhCu(o) {
 function pfData() {
   return NSI.pf || D.portfolio || null;
 }
+/* 23/12/2026 (audit UX): sổ tối chốt phiên XONG và đã bán hẳn mã này, nhưng live.json là bản quét chạy
+   TRƯỚC khi sổ chốt (20:45 so với 21:31) nên vẫn ghi "phải BÁN 100%" tới lần quét đầu phiên sau.
+   Chỉ đúng khi sổ đã chốt tới (hoặc qua) phiên của bản quét, mã không còn trong open và có dòng bán.
+   Trong phiên thì live.session > session_done -> luôn false, nên chuông bán trong phiên không đổi. */
+function daChotSo(sym) {
+  const F = pfData(), S = (typeof LIVE !== 'undefined' && LIVE.server) || null;
+  if (!F || !S || !F.session_done || !S.session || F.session_done < S.session) return false;
+  if ((F.open || []).some(p => p.sym === sym)) return false;
+  return (F.closed || []).some(t => t.sym === sym && t.exit && t.exit >= S.session);
+}
 function manualData() {
   // Bản ĐÃ ĐĂNG — thứ khách hàng đọc được. Nháp trong máy anh Sơn không tính ở đây.
   const pick = o => o && typeof o === 'object'
@@ -439,7 +449,7 @@ function pageSoLenh(root) {
   const bangMo = !dm.length
     ? `<div class="card"><p style="margin:0">Hệ thống đang giữ tiền mặt, không cầm mã nào.
        ${LIVEOK() ? '' : '<span class="muted">(Trang đang mở từ file trên máy nên chỉ thấy ảnh chụp tối qua.)</span>'}</p></div>`
-    : `<div class="card tblwrap"><table><thead><tr>
+    : `<div class="card tblwrap"><table class="the"><thead><tr>
         <th>Mã</th><th>Doanh nghiệp</th><th>Ngày mua</th><th style="text-align:right">Giá vốn</th>
         <th style="text-align:right">Hiện tại</th><th style="text-align:right">Số cổ</th>
         <th style="text-align:right">Giá trị</th><th style="text-align:right">% tài khoản</th>
@@ -451,42 +461,42 @@ function pageSoLenh(root) {
         ${dm.map(p => `<tr>
           <td class="sym">${esc(p.sym)}${p.hard ? ' ' + nhanHard(p.hard) : ''}${((D.lookup||{})[p.sym]||{}).tim
             ? ` <span title="Đèn tím — ${((D.lookup||{})[p.sym]||{}).tim_vi||''}" style="color:var(--s7)">●</span>` : ''}</td>
-          <td class="muted" style="font-size:13px">${(p.name || '').slice(0, 30)}</td>
-          <td>${ddmm(p.entry)}</td>
-          <td style="text-align:right">${dec(+p.entry_px)}${(p.entry_goc && Math.abs(p.entry_goc / p.entry_px - 1) > 0.01) ? `<div class="muted" style="font-size:11.5px" title="Giá khớp lúc mua ${dec(+p.entry_goc)}; mã đã chia cổ tức / phát hành thêm nên giá vốn được điều chỉnh cùng thang với giá hiện tại">gốc ${dec(+p.entry_goc)} · đã điều chỉnh quyền</div>` : ''}</td>
-          <td style="text-align:right">${p.last != null ? dec(+p.last) : '—'}</td>
-          <td style="text-align:right" class="muted">${p.sh ? num(p.sh) : '—'}</td>
-          <td style="text-align:right;font-weight:640">${p.tien ? vnd(p.tien) : '—'}</td>
-          <td style="text-align:right" class="muted" title="${
+          <td class="muted o-an" style="font-size:13px">${(p.name || '').slice(0, 30)}</td>
+          <td data-l="Mua">${ddmm(p.entry)}</td>
+          <td style="text-align:right" data-l="Giá vốn">${dec(+p.entry_px)}${(p.entry_goc && Math.abs(p.entry_goc / p.entry_px - 1) > 0.01) ? `<div class="muted" style="font-size:11.5px" title="Giá khớp lúc mua ${dec(+p.entry_goc)}; mã đã chia cổ tức / phát hành thêm nên giá vốn được điều chỉnh cùng thang với giá hiện tại">gốc ${dec(+p.entry_goc)} · đã điều chỉnh quyền</div>` : ''}</td>
+          <td style="text-align:right" data-l="Hiện tại">${p.last != null ? dec(+p.last) : '—'}</td>
+          <td style="text-align:right" class="muted" data-l="Số cổ">${p.sh ? num(p.sh) : '—'}</td>
+          <td class="o-an" style="text-align:right;font-weight:640">${p.tien ? vnd(p.tien) : '—'}</td>
+          <td style="text-align:right" class="muted" data-l="Tỷ trọng" title="${
             p.navGoc ? escA('Tính trên NAV của sổ sinh ra vị thế này: ' + tyd(p.navGoc)) : ''}">${
             (p.tien && p.navGoc) ? Math.round(100 * p.tien / p.navGoc) + '%' : '—'}${tyTrongVao(p)}</td>
-          <td style="text-align:right;font-weight:660" class="${p.pnl == null ? '' : cls(p.pnl)}">${
+          <td style="text-align:right;font-weight:660" class="o-chinh ${p.pnl == null ? '' : cls(p.pnl)}">${
             p.pnl == null ? '—' : (p.pnl >= 0 ? '+' : '') + dec(p.pnl) + '%'}</td>
-          <td>${oDK9(p)}</td>
+          <td class="o-dai" data-l="Lệnh mua so lệnh bán">${oDK9(p)}</td>
           ${(() => { const v = vieccanlam(p);
-            return `<td><span class="vclpill" style="color:var(${VCLMAU[v.m]});border-color:color-mix(in srgb,var(${VCLMAU[v.m]}) 45%,transparent)"
-              title="${escA(v.ly)}">${v.v}</span></td><td>${oBanBaoNhieu(p, v)}</td>`; })()}
-          <td>${nhanNguon(p.nguon)}</td></tr>`).join('')}
+            return `<td class="o-dai"><span class="vclpill" style="color:var(${VCLMAU[v.m]});border-color:color-mix(in srgb,var(${VCLMAU[v.m]}) 45%,transparent)"
+              title="${escA(v.ly)}">${v.v}</span></td><td class="o-dai">${oBanBaoNhieu(p, v)}</td>`; })()}
+          <td class="o-an">${nhanNguon(p.nguon)}</td></tr>`).join('')}
       </tbody></table></div>
       `;
 
   const bangDong = !ls.length ? '' : `
     <h2>Vừa đóng</h2>
     
-    <div class="card tblwrap"><table><thead><tr>
+    <div class="card tblwrap"><table class="the"><thead><tr>
       <th>Mã</th><th>Mua</th><th>Bán</th><th style="text-align:right">Giá vốn</th>
       <th style="text-align:right">Giá bán</th><th style="text-align:right">Lãi/lỗ</th>
       <th style="text-align:right">Giữ</th><th>Phần bán</th><th>Lý do bán</th><th>Nguồn</th></tr></thead><tbody>
       ${ls.map(c => `<tr>
-        <td class="sym">${esc(c.sym)}</td><td>${ddmm(c.entry)}</td><td>${ddmm(c.exit)}</td>
-        <td style="text-align:right">${dec(+c.entry_px)}</td>
-        <td style="text-align:right">${dec(+c.exit_px)}</td>
-        <td style="text-align:right;font-weight:660" class="${cls(c.pnl)}">${c.pnl >= 0 ? '+' : ''}${dec(c.pnl)}%</td>
-        <td style="text-align:right" class="muted">${c.held == null ? '—' : c.held + ' phiên'}</td>
-        <td style="font-size:12.5px">${c.phan == null ? '—' : (c.phan < 1 ? '<b style="color:var(--serious)">1/3</b>' : '100%')}${
+        <td class="sym">${esc(c.sym)}</td><td data-l="Mua">${ddmm(c.entry)}<span class="chidt"> giá ${dec(+c.entry_px)}</span></td><td data-l="Bán">${ddmm(c.exit)}<span class="chidt"> giá ${dec(+c.exit_px)}</span></td>
+        <td class="o-an" style="text-align:right">${dec(+c.entry_px)}</td>
+        <td class="o-an" style="text-align:right">${dec(+c.exit_px)}</td>
+        <td style="text-align:right;font-weight:660" class="o-chinh ${cls(c.pnl)}">${c.pnl >= 0 ? '+' : ''}${dec(c.pnl)}%</td>
+        <td style="text-align:right" class="muted" data-l="Giữ">${c.held == null ? '—' : c.held + ' phiên'}</td>
+        <td class="o-an" style="font-size:12.5px">${c.phan == null ? '—' : (c.phan < 1 ? '<b style="color:var(--serious)">1/3</b>' : '100%')}${
           c.sh ? `<div class="muted" style="font-size:11px">${num(c.sh)} cp${c.pct_nav != null ? ' ≈ ' + dec(c.pct_nav, 1) + '% NAV' : ''}</div>` : ''}</td>
-        <td class="muted" style="font-size:12.5px">${c.hard ? nhanHard(c.hard) + ' ' : ''}${esc(c.reason)}</td>
-        <td>${nhanNguon(c.nguon)}</td></tr>`).join('')}
+        <td class="muted o-dai" style="font-size:12.5px">${c.hard ? nhanHard(c.hard) + ' ' : ''}${esc(c.reason)}</td>
+        <td class="o-an">${nhanNguon(c.nguon)}</td></tr>`).join('')}
     </tbody></table></div>`;
 
   // 03/10/2026 (anh Sơn): nhật ký chỉ còn dòng MUA / BÁN, mỗi dòng một câu ngắn.

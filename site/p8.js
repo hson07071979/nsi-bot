@@ -18,9 +18,11 @@ function pageWatchlist(root){
     ${kpi('Chưa đạt cơ bản', fa.length, 'để riêng, không vào danh sách mua', fa.length?'warn':'')}
   </div>
 
+  <div id="danhDau">${typeof khoiDanhDau === 'function' ? khoiDanhDau() : ''}</div>
+
   <h2>Danh sách mua (${fit.length})</h2>
   
-  <div class="tblwrap full"><table id="wt"><thead><tr>
+  <div class="tblwrap full wtbang"><table id="wt" class="the"><thead><tr>
     <th data-k="sym">Mã</th><th data-k="sector">Ngành</th><th data-k="price" style="text-align:right">Giá</th>
     <th data-k="score" style="text-align:right">Điểm</th><th data-k="fund" style="text-align:right">Cơ bản</th>
     <th data-k="tech" style="text-align:right">Kỹ thuật</th><th data-k="base" style="text-align:right">Nền %</th>
@@ -96,16 +98,16 @@ function pageWatchlist(root){
     const _tim = s2 => { const x=(D.lookup||{})[s2];
       return x && x.tim ? ` <span title="Đèn tím — ${esc(x.tim_vi) || ''}" style="color:var(--s7)">●</span>` : ''; };
     document.getElementById('wtb').innerHTML=rows.map(m=>`<tr>
-      <td class="sym">${esc(m.sym)}${_tim(m.sym)}</td><td>${esc(m.sector) || ''}</td><td style="text-align:right">${vn(m.price)}</td>
-      <td style="text-align:right;font-weight:650;color:var(--text-primary)">${vn(m.score)}</td>
-      <td style="text-align:right">${vn(m.fund)}<span class="muted">/55</span></td>
-      <td style="text-align:right">${vn(m.tech)}<span class="muted">/50</span></td>
-      <td style="text-align:right">${vn(m.base)}</td><td style="text-align:right">${vn(m.rs)}</td>
-      <td style="text-align:right">${vn(m.gtgd20)}</td>
-      <td style="text-align:right;font-weight:600" class="${(m.ordimb20||0)>=cpV('ordimb_min',1.4)?'pos':''}">${vn(m.ordimb20)}</td>
-      <td style="text-align:right">${vn(m.roe)}%</td>
-      <td style="text-align:right" class="${cls(m.rev_yoy||0)}">${m.rev_yoy==null?'—':(m.rev_yoy>=0?'+':'')+vn(m.rev_yoy)+'%'}</td>
-      <td style="text-align:right" class="${cls(m.npat_yoy||0)}">${m.npat_yoy==null?'—':(m.npat_yoy>=0?'+':'')+vn(m.npat_yoy)+'%'}</td>
+      <td class="sym">${esc(m.sym)}${_tim(m.sym)}</td><td class="o-mo">${esc(m.sector) || ''}</td><td class="o-chinh" style="text-align:right">${vn(m.price)}</td>
+      <td data-l="Điểm" style="text-align:right;font-weight:650;color:var(--text-primary)">${vn(m.score)}</td>
+      <td class="o-an" style="text-align:right">${vn(m.fund)}<span class="muted">/55</span></td>
+      <td class="o-an" style="text-align:right">${vn(m.tech)}<span class="muted">/50</span></td>
+      <td class="o-an" style="text-align:right">${vn(m.base)}</td><td data-l="Sức mạnh giá" style="text-align:right">${vn(m.rs)}</td>
+      <td class="o-an" style="text-align:right">${vn(m.gtgd20)}</td>
+      <td style="text-align:right;font-weight:600" class="o-an ${(m.ordimb20||0)>=cpV('ordimb_min',1.4)?'pos':''}">${vn(m.ordimb20)}</td>
+      <td data-l="ROE" style="text-align:right">${vn(m.roe)}%</td>
+      <td style="text-align:right" class="o-an ${cls(m.rev_yoy||0)}">${m.rev_yoy==null?'—':(m.rev_yoy>=0?'+':'')+vn(m.rev_yoy)+'%'}</td>
+      <td data-l="Lợi nhuận quý" style="text-align:right" class="${cls(m.npat_yoy||0)}">${m.npat_yoy==null?'—':(m.npat_yoy>=0?'+':'')+vn(m.npat_yoy)+'%'}</td>
       <td><span class="pill ${m.grade_score==='Cao'?'XANH':m.grade_score==='Khá'?'VANG':'CAM'}">${m.grade_score}</span>
           <span class="muted" style="font-size:11.5px">${m.grade_base}</span></td></tr>`).join('');
   }
@@ -125,11 +127,11 @@ function pageScreener(root){
   
   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px">
     <input type="search" id="sq" placeholder="Tìm mã hoặc ngành…" style="min-width:220px">
-    <select id="sf"><option value="">Mọi ngành</option></select>
-    <select id="sg"><option value="">Mọi hạng điểm</option><option>Cao</option><option>Khá</option><option>Vừa</option><option>Thấp</option></select>
-    <select id="sb"><option value="">Mọi loại nền</option><option>Chặt</option><option>Khá chặt</option><option>Okay</option><option>Rộng</option></select>
-    <select id="sr"><option value="">Cả bị chặn &amp; không</option><option value="ok">Chỉ mã qua cổng rủi ro</option><option value="no">Chỉ mã bị chặn</option></select>
-    <select id="sw"><option value="">Tất cả</option><option value="wl">Chỉ mã trong watchlist</option></select>
+    <select id="sf" aria-label="Ngành"><option value="">Mọi ngành</option></select>
+    <select id="sg" aria-label="Hạng điểm"><option value="">Mọi hạng điểm</option><option>Cao</option><option>Khá</option><option>Vừa</option><option>Thấp</option></select>
+    <select id="sb" aria-label="Loại nền"><option value="">Mọi loại nền</option><option>Chặt</option><option>Khá chặt</option><option>Okay</option><option>Rộng</option></select>
+    <select id="sr" aria-label="Cổng rủi ro"><option value="">Cả bị chặn &amp; không</option><option value="ok">Chỉ mã qua cổng rủi ro</option><option value="no">Chỉ mã bị chặn</option></select>
+    <select id="sw" aria-label="Danh sách theo dõi"><option value="">Tất cả</option><option value="wl">Chỉ mã trong watchlist</option></select>
   </div>
   <div class="grid kpis" id="skpi" style="margin-bottom:14px"></div>
   <div class="tblwrap"><table id="st"><thead><tr>

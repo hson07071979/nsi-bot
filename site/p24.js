@@ -19,7 +19,7 @@ const ptNhan = (tn, kdg) => kdg ? 'KHONG_DG' : tn == null ? null : (tn >= 0.15 ?
 function ptPill(n, big) {
   if (!n) return `<span class="ptpill" style="background:var(--surface-2);color:var(--text-muted)">chưa có luận điểm</span>`;
   const [t, c] = PT_NHAN[n];
-  return `<span class="ptpill${big ? ' big' : ''}" style="background:${c};color:#fff">${t}</span>`;
+  return `<span class="ptpill${big ? ' big' : ''}" style="background:${c};color:var(--tren-mau)">${t}</span>`;
 }
 async function ptLay(url) {
   if (_ptCache[url]) return _ptCache[url];
@@ -42,7 +42,10 @@ function ptGanBam() {
   const st = document.createElement('style'); st.textContent = '.sym.ptlink{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}';
   document.head.appendChild(st);
   document.addEventListener('mouseover', ev => { const k = ptMaTu(ev.target); if (k && !k[0].classList.contains('ptlink')) { k[0].classList.add('ptlink'); k[0].title = 'Xem phân tích ' + k[1]; } });
-  document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('a,button,input,select,[onclick]')) return; const k = ptMaTu(ev.target); if (k) { ev.preventDefault(); moPhanTich(k[1]); } });
+  document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('a,button,input,select,[onclick]')) return;
+    // điện thoại: chạm vào mã trong bảng mở thẻ xem nhanh (p17/p27), không nhảy thẳng sang trang phân tích
+    const _m = ev.target.closest && ev.target.closest('[data-ma]'); if (_m && _m.dataset.ma !== '-' && matchMedia('(max-width:700px)').matches) return;
+    const k = ptMaTu(ev.target); if (k) { ev.preventDefault(); moPhanTich(k[1]); } });
 }
 if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ptGanBam); else ptGanBam(); }
 
@@ -61,11 +64,11 @@ function ptCss() {
 .ptband b::before{content:'';width:10px;height:10px;border-radius:2px;background:var(--accent);flex:0 0 10px}
 ol.tcdn{list-style:none;counter-reset:tc;margin:4px 0 0;padding:0;display:grid;gap:8px}
 ol.tcdn li{counter-increment:tc;position:relative;padding-left:34px;font-size:14.5px;line-height:1.6;max-width:110ch}
-ol.tcdn li::before{content:counter(tc);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;line-height:24px;text-align:center;font-variant-numeric:tabular-nums}
+ol.tcdn li::before{content:counter(tc);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--tren-mau);font-size:12px;font-weight:800;line-height:24px;text-align:center;font-variant-numeric:tabular-nums}
 .ptgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
 .ptgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .ptgrid>*,.ptgrid2>*{min-width:0}
-.ptrec{border-radius:12px;padding:14px 16px;color:#fff}
+.ptrec{border-radius:12px;padding:14px 16px;color:var(--tren-mau)}
 .ptrec .t{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
 .ptrec .v{font-size:28px;font-weight:800;letter-spacing:-.01em;margin:2px 0}
 .ptld{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
@@ -250,7 +253,7 @@ function ptCss2() {
 .ptm{border:1px solid var(--line);border-radius:12px;background:var(--surface-1);margin:10px 0;overflow:hidden;scroll-margin-top:var(--ptoff,140px)}
 .ptm>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
 .ptm>summary::-webkit-details-marker{display:none}
-.ptm .lt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--c)}
+.ptm .lt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--tren-mau);background:var(--c)}
 .ptm .q{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
 .ptm .h{font-size:15px;font-weight:700;line-height:1.35}
 .ptm .so{text-align:right;white-space:nowrap}
@@ -328,7 +331,7 @@ function ptPool(el, chon) {
     _ptIdx = idx; _ptRo = new Set(idx.ds.map(x => x.ma));
     const co = idx.ds.filter(x => x.kh);
     el.innerHTML = `<span class="ptpool">
-      <input id="ptPoolIn" list="ptPoolList" placeholder="Tìm trong rổ phân tích…" maxlength="8">
+      <input id="ptPoolIn" list="ptPoolList" placeholder="Tìm mã có bài" aria-label="Tìm mã đã có phân tích chuyên sâu" maxlength="8">
       <datalist id="ptPoolList">${idx.ds.map(x => `<option value="${escA(x.ma)}">${esc(x.nganh || '')}${x.kh ? '' : ' · đang cập nhật'}</option>`).join('')}</datalist>
       <span>${co.length}/${idx.ds.length} mã đã có phân tích chuyên sâu</span></span>`;
     const inp = el.querySelector('#ptPoolIn');
