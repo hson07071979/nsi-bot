@@ -22,8 +22,8 @@ class T(unittest.TestCase):
         os.chdir(self.cwd)
         self.d.cleanup()
 
-    def goi(self):
-        with mock.patch('requests.get', side_effect=OSError('400')), mock.patch('time.sleep'):
+    def goi(self, vnd=None):          # không gọi mạng thật: `vnd` là câu trả lời giả của VNDIRECT
+        with mock.patch('requests.get', side_effect=OSError('400')), mock.patch('nguon_dp.chung.goi', return_value=vnd), mock.patch('time.sleep'):
             return B.listing_vci()
 
     def test_hong_thi_dung_ban_truoc(self):
@@ -33,6 +33,10 @@ class T(unittest.TestCase):
         ex = self.goi()
         self.assertEqual((len(ex), ex.symbol[0]), (n, 'NA'))
         B.step_universe(ex)
+        # VNDIRECT còn sống: thêm mã mới lên sàn, đổi sàn, không xoá mã nào
+        vnd = dict(data=[dict(code=f'M{i:03d}', floor='HOSE') for i in range(1, n - 1)] + [dict(code='M000', floor='HNX'), dict(code='MOI', floor='HOSE')])
+        ex = self.goi(vnd).set_index('symbol').exchange
+        self.assertEqual((len(ex), ex['M000'], ex['MOI'], ex['NA']), (n + 1, 'HNX', 'HSX', 'HSX'))
 
     def test_khong_co_hoac_ban_truoc_hong_thi_dung(self):
         self.assertRaises(SystemExit, self.goi)
