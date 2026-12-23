@@ -43,8 +43,8 @@ jobs:
         id: live
         continue-on-error: true
         run: |
-          git clone -q --depth 1 https://github.com/hson07071979/nguyensoninvest.git /tmp/web
-          [ -f /tmp/web/nguon_live.py ] || git clone -q --depth 1 -b claude/du-lieu-live-2412 https://github.com/hson07071979/nguyensoninvest.git /tmp/web2 && [ -d /tmp/web2 ] && rm -rf /tmp/web && mv /tmp/web2 /tmp/web || true
+          git clone -q --filter=blob:none https://github.com/hson07071979/nguyensoninvest.git /tmp/web
+          [ -f /tmp/web/nguon_live.py ] || git clone -q --filter=blob:none -b claude/du-lieu-live-2412 https://github.com/hson07071979/nguyensoninvest.git /tmp/web2 && [ -d /tmp/web2 ] && rm -rf /tmp/web && mv /tmp/web2 /tmp/web || true
           python dien_tap_live.py /tmp/web
       - name: BCTC khi Vietcap chết (giấu quý mới nhất của 90 mã)
         if: github.event_name != 'push'

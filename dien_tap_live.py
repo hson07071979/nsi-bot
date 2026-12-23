@@ -28,29 +28,45 @@ for k in range(0, len(ma), 100):
         y = NL.dong_vps(x, 'x')
         if y:
             vps[y[0]] = y[1]
+# KL/GTGD: bảng giá không gồm thoả thuận còn FireAnt có, nên chỉ in để biết (thiếu thì chỉ báo ít đi, không báo thừa)
 for ten, B in (('Vietcap', bang), ('VPS', vps)):
-    for c, ng in (('PriceClose', .98), ('PriceBasic', .98), ('PriceHigh', .97), ('PriceLow', .97), ('Volume', .9), ('TotalValue', .9), ('MarketCap', 0)):
+    for c, ng in (('PriceClose', .98), ('PriceBasic', .98), ('PriceHigh', .97), ('PriceLow', .97), ('Volume', 0), ('TotalValue', 0), ('MarketCap', 0)):
         e = [(abs(B[s][c] / float(fa[s][c]) - 1), s) for s in B if s in fa and (ten == 'VPS' or str(fa[s].get('Date'))[:10] == B[s]['Date'][:10]) and fa[s].get(c) and B[s].get(c)]
         if not e:
             print(f'  {ten} {c}: không so được'); continue
         ok = sum(1 for x, _ in e if x < .005)
         print(f'  {ten} {c}: {ok}/{len(e)} khớp · lệch nhất {[(s, f"{x:.2%}") for x, s in sorted(e, reverse=True)[:4] if x > .005]}')
         hong |= ok < ng * len(e)
-xs = list(T['spec_u']['xs'])
-vang = [s for s in xs if not NL.dong(s)]
-ses = max(r['Date'][:10] for r in bang.values())
-NL._S.update(chet=False)
-with ThreadPoolExecutor(8) as ex:
-    kq = list(zip(vang, ex.map(lambda s: LS.phien_row(s, ses), vang)))
-print('mã cắt ngang không có trên bảng dự phòng:', len(vang), '/', len(xs), '· FireAnt: không dòng', sum(r is None for _, r in kq), '· không rõ', sum(r is LS.KHONG_RO for _, r in kq))
-co = [(s, r) for s, r in kq if isinstance(r, dict)]
-print('  FireAnt có dòng', len(co), [(s, r.get('PriceClose'), r.get('PriceBasic'), r.get('Volume'), r.get('AdjClose'), r.get('TotalValue')) for s, r in co[:12]], '· KL > 0:', [s for s, r in co if r.get('Volume')][:30])
-R0 = requests.post('https://trading.vietcap.com.vn/api/price/symbols/getList', json={'symbols': vang[:50]}, headers=NL.VC, timeout=20).json()
-print('  Vietcap trả', len(R0), 'trên', len(vang[:50]), [((x.get('listingInfo') or {}).get('symbol'), (x.get('listingInfo') or {}).get('tradingDate'), (x.get('listingInfo') or {}).get('refPrice'), (x.get('matchPrice') or {}).get('accumulatedVolume'), (x.get('matchPrice') or {}).get('matchPrice')) for x in R0[:8]])
 R = T['regime_live']['state']
 b = LS.vni_dnse()
 d, c, v = b[-1]
 x = NL.vni(d, b[-2][0], b[-2][2])
 print('VN-Index', d, 'DNSE', c, f'{v:,.0f}', '· dự phòng', x)
 hong |= not x or abs(x[0] / c - 1) > .001
+
+# ---- PHÁT LẠI cả bộ quét cho phiên gần nhất, bằng bản trang của đêm trước phiên đó: FireAnt sống vs FireAnt chết ----
+import subprocess  # noqa: E402
+ses = max(r['Date'][:10] for r in bang.values())
+goc = os.getcwd()
+for h in subprocess.run(['git', 'log', '--format=%H', '-60', '--', 'thresholds.json'], capture_output=True, text=True).stdout.split():
+    if json.loads(subprocess.run(['git', 'show', h + ':thresholds.json'], capture_output=True, text=True).stdout)['asof'] < ses:
+        break
+print('phát lại phiên', ses, 'với bản trang', h[:8])
+kq = {}
+MA = "import nguon_live as N, sys\nif sys.argv[1]=='chet': N._S.update(chet=True)\nimport live_scan as L\nL.main()"
+for che in ('song', 'chet'):
+    d = f'/tmp/lai_{che}'
+    subprocess.run(['git', 'worktree', 'add', '-f', '--detach', d, h], check=True, capture_output=True)
+    for f in ('live_scan.py', 'nguon_live.py'):
+        open(f'{d}/{f}', 'w').write(open(f'{goc}/{f}').read())
+    r = subprocess.run([sys.executable, '-c', MA, che], cwd=d, capture_output=True, text=True, env={k: v for k, v in os.environ.items() if k not in ('NTFY_TOPIC', 'TELEGRAM_TOKEN')})
+    print(f'--- {che}: mã thoát {r.returncode}\n' + '\n'.join(r.stdout.splitlines()[-14:]) + r.stderr[-900:])
+    x = kq[che] = json.load(open(f'{d}/live.json'))
+    H = x['source_health']
+    print(che, x['status'], x['session'], 'đèn', x.get('light'), x.get('light_live') or x.get('den'), '· phủ', H.get('coverage'), '· cắt ngang', {k: v for k, v in (H.get('xsec') or {}).items() if k != 'unknown_syms'})
+    print('   ', [(y['sym'], y['level'], y.get('reason'), y.get('score')) for y in x['hits']])
+A, B = ({y['sym']: y['level'] for y in kq[c]['hits']} for c in ('song', 'chet'))
+lech = {s: (A.get(s), B.get(s)) for s in set(A) | set(B) if A.get(s) != B.get(s)}
+print('khác mức giữa hai lượt:', lech or 'không')
+hong |= kq['chet']['status'] != kq['song']['status'] or len(lech) > 3 or any(b == 'MUA' and a != 'MUA' for a, b in lech.values())
 sys.exit(1 if hong else 0)
