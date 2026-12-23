@@ -17,7 +17,7 @@
   const st = document.createElement('style');
   st.textContent = `
 #nsiProg{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:60;transition:width .1s;pointer-events:none}
-#nsiTop{position:fixed;right:18px;bottom:22px;z-index:70;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:18px;cursor:pointer;
+#nsiTop{position:fixed;right:18px;bottom:22px;z-index:70;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:var(--tren-mau);font-size:18px;cursor:pointer;
   box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
 #nsiTop.on{opacity:1;transform:none;pointer-events:auto}
 #nsiToast{position:fixed;left:50%;bottom:26px;z-index:80;transform:translate(-50%,16px);background:var(--text-primary);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:13.5px;
@@ -41,7 +41,7 @@ ol.tcdn li.go:hover{background:var(--surface-2)}ol.tcdn li.go:hover::after{opaci
 .tcl-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 10px}
 .tcl-chip{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface-1);
   font-size:13px;font-weight:600;color:var(--text-secondary);transition:background .15s,border-color .15s,color .15s}
-.tcl-chip:hover{border-color:var(--c)}.tcl-chip.on{background:var(--c);border-color:var(--c);color:#fff}.tcl-chip span{font-size:11.5px;opacity:.8}
+.tcl-chip:hover{border-color:var(--c)}.tcl-chip.on{background:var(--c);border-color:var(--c);color:var(--tren-mau)}.tcl-chip span{font-size:11.5px;opacity:.8}
 .tcl-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tcl-tools select,.tcl-tools input{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface-1);color:var(--text-primary)}
 #tcAll th{cursor:pointer}#tcAll th.on{color:var(--accent)}#tcAll tbody tr{cursor:pointer}#tcAll tbody tr:hover td{background:var(--surface-2)}
@@ -57,7 +57,7 @@ nav.tabs button.on{color:var(--accent)!important;background:color-mix(in srgb,va
 @media (max-width:1599px){nav.tabs button .ti{display:none}}
 .pgnote{display:flex;gap:10px;align-items:flex-start;max-width:900px;margin:-4px 0 18px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 6%,var(--surface-1));
   border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));font-size:14px;line-height:1.55;color:var(--text-secondary)}
-.pgnote .ic{flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.pgnote .ic{flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent);color:var(--tren-mau);font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:1px}
 .pgnote b{color:var(--text-primary)}
 .pgnote button{all:unset;cursor:pointer;margin-left:auto;color:var(--text-muted);font-size:18px;line-height:1;padding:0 4px}
 .pgnote button:hover{color:var(--text-primary)}
@@ -188,7 +188,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
           return `<tr data-m="${esc(x.ma)}"><td data-pt="1"><b>${esc(x.ma)}</b></td><td class="tcl-an muted">${esc(x.nganh || '')}</td>
             <td style="text-align:right">${ptNg(x.gia)}</td><td style="text-align:right">${x.co_so ? ptNg(x.co_so) : '—'}</td>
             <td style="text-align:right;white-space:nowrap"><b class="${tn >= 0 ? 'pos' : 'neg'}">${tn == null ? '—' : ptPc(tn, 0)}</b><span class="tcl-bar tcl-an" style="width:${tn == null ? 0 : Math.abs(tn) / mx * 64}px;background:${tn >= 0 ? 'var(--good)' : 'var(--critical)'}"></span></td>
-            <td><span class="ptpill" style="background:${nh[1]};color:#fff">${nh[0]}</span></td></tr>`; }).join('')
+            <td><span class="ptpill" style="background:${nh[1]};color:var(--tren-mau)">${nh[0]}</span></td></tr>`; }).join('')
           || '<tr><td colspan="6" class="muted">Không có mã nào khớp bộ lọc.</td></tr>';
         $('#tclN', box).textContent = `Đang hiện ${Math.min(S.n, r.length)}/${r.length} mã`;
         $('#tclMore', box).style.display = r.length > S.n ? '' : 'none';
@@ -235,7 +235,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
     nganh: 'Đặt các mã <b>cùng ngành cạnh nhau</b> theo hiệu quả sinh lời và định giá — mã nào rẻ mà vẫn lãi tốt nằm ở góc trên bên trái.',
     toancanh: '<b>Bức tranh chung thị trường</b> sau mỗi phiên: nhiệt độ, định giá, lãi suất, dòng tiền khối ngoại và 147 báo cáo phân tích.',
   };
-  const TIP = {hieusuat: 'Kết quả thật của hệ thống', chuong: 'Lệnh mua / bán hôm nay', danhmuc: 'Mã đang nắm giữ', watchlist: 'Mã chờ điểm mua',
+  const TIP = {hieusuat: 'Kết quả chạy lại và lệnh đã vào thật', chuong: 'Lệnh mua / bán hôm nay', danhmuc: 'Mã đang nắm giữ', watchlist: 'Mã chờ điểm mua',
     boloc: 'Lọc mã theo điều kiện', bieudo: 'Biểu đồ và phân tích từng mã', nganh: 'So sánh mã cùng ngành', toancanh: 'Bức tranh thị trường hôm nay'};
   function ganMenu() {
     $$('#tabs button').forEach(b => {

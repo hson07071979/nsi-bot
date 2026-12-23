@@ -10,7 +10,7 @@
   <meta property="og:locale" content="vi_VN">
   <meta property="og:url" content="https://xn--nguynsnfinance-btd1740j.com.vn/">
   <meta property="og:title" content="Nguyễn Sơn Invest — Hệ thống giao dịch &amp; Backtest">
-  <meta property="og:description" content="Hiệu suất thật từ 2023 đến nay. Backtest chạy lại từng phiên, đã trừ phí mua 0,15% và bán 0,25%, không dùng thông tin của tương lai.">
+  <meta property="og:description" content="Kết quả từ 2023 đến nay. Backtest chạy lại từng phiên, đã trừ phí mua 0,15% và bán 0,25%, không dùng thông tin của tương lai.">
   <meta property="og:image" content="https://xn--nguynsnfinance-btd1740j.com.vn/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -36,19 +36,22 @@
 :root{
   color-scheme: dark;
   --bg:#111110; --surface-1:#1a1a19; --surface-2:#232322; --line:#33322f;
-  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#8b8a80;
+  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#9b9a90;
   --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767;
-  --good:#199e70; --warn:#c98500; --serious:#d95926; --critical:#e66767;
-  --accent:#3987e5;
+  /* 23/12/2026 (audit UX): sáng hơn để chữ đạt 4,5:1; chữ nằm TRÊN mảng màu dùng --tren-mau */
+  --good:#2fbd89; --warn:#dfa02a; --serious:#f4875a; --critical:#f29292;
+  --accent:#6aa8f5; --tren-mau:#0b1118;
   --radius:14px;
 }
 :root[data-theme="light"]{
   color-scheme: light;
   --bg:#f7f7f5; --surface-1:#ffffff; --surface-2:#f2f1ee; --line:#e2e1dc;
-  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#7a7973;
+  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#66655f;
   --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948;
-  --good:#1baf7a; --warn:#eda100; --serious:#eb6834; --critical:#e34948;
-  --accent:#2a78d6;
+  /* 23/12/2026 (audit UX): màu CHỮ đậm hơn để đạt 4,5:1 — cũ: xanh 2,8 · vàng 2,2 · cam 3,0 · đỏ 4,0 · xám 4,1.
+     Màu biểu đồ --s1…--s8 giữ nguyên. */
+  --good:#0a6e48; --warn:#825400; --serious:#a83c0c; --critical:#b92c2b;
+  --accent:#1c62b9; --tren-mau:#fff;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text-primary);
@@ -137,7 +140,7 @@ svg{display:block;width:100%;overflow:visible}
 .gate p{margin:0;font-size:14px}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:5px;margin-left:7px;vertical-align:1px}
 .tag.A{background:color-mix(in srgb,var(--good) 20%,transparent);color:var(--good)}
-.tag.B{background:color-mix(in srgb,var(--s1) 20%,transparent);color:var(--s1)}
+.tag.B{background:color-mix(in srgb,var(--s1) 16%,transparent);color:var(--accent)}
 .tag.C{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
 .note{border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 9%,transparent);
   padding:13px 16px;border-radius:0 10px 10px 0;font-size:14px;color:var(--text-secondary);max-width:74ch}
@@ -207,7 +210,7 @@ button.mini:hover{color:var(--text-primary);border-color:var(--accent)}
 /* ---------- che do noi bo (trang an) ---------- */
 body.inpriv main.wrap::before{content:'Trang nội bộ — không hiển thị trong menu khách hàng';
   display:block;margin:14px 0 -4px;padding:8px 13px;border-radius:9px;font-size:12.5px;font-weight:600;
-  background:color-mix(in srgb,var(--s4) 16%,transparent);color:var(--s4);
+  background:color-mix(in srgb,var(--s4) 16%,transparent);color:var(--warn);
   border:1px solid color-mix(in srgb,var(--s4) 34%,transparent)}
 
 /* ---------- thanh tra cuu ma ---------- */
@@ -229,7 +232,7 @@ body.inpriv main.wrap::before{content:'Trang nội bộ — không hiển thị 
 .lkout .nm{font-weight:600;color:var(--text-primary)}
 .lkout .need{margin-left:auto;font-size:13.5px;white-space:nowrap}
 .lkbadge{font-size:11.5px;font-weight:750;letter-spacing:.04em;padding:4px 10px;border-radius:7px;white-space:nowrap}
-.lkbadge.cho{background:color-mix(in srgb,var(--s4) 20%,transparent);color:var(--s4);border:1px solid color-mix(in srgb,var(--s4) 40%,transparent)}
+.lkbadge.cho{background:color-mix(in srgb,var(--s4) 20%,transparent);color:var(--warn);border:1px solid color-mix(in srgb,var(--s4) 40%,transparent)}
 .lkbadge.du{background:color-mix(in srgb,var(--good) 20%,transparent);color:var(--good);border:1px solid color-mix(in srgb,var(--good) 40%,transparent)}
 .lkbadge.khongdat{background:var(--surface-2);color:var(--text-muted);border:1px solid var(--line)}
 .lkbadge.chan{background:color-mix(in srgb,var(--critical) 18%,transparent);color:var(--critical);border:1px solid color-mix(in srgb,var(--critical) 38%,transparent)}
@@ -274,7 +277,7 @@ body.inpriv main.wrap::before{content:'Trang nội bộ — không hiển thị 
 .fin:focus{outline:none;border-color:var(--accent)}
 .flab{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--text-muted);
   text-transform:uppercase;letter-spacing:.05em;font-weight:600}
-.btn{background:var(--accent);border:0;color:#fff;border-radius:8px;padding:8px 15px;
+.btn{background:var(--accent);border:0;color:var(--tren-mau);border-radius:8px;padding:8px 15px;
   font:inherit;font-size:14px;font-weight:620;cursor:pointer}
 .btn:hover{filter:brightness(1.1)}
 .btn.ghost{background:var(--surface-2);color:var(--text-secondary);border:1px solid var(--line)}
@@ -322,14 +325,14 @@ body.inpriv main.wrap::before{content:'Trang nội bộ — không hiển thị 
 .lslloc select,.lslloc input{max-width:100%}
 table.lsl td.r,table.lsl th.r{text-align:right}
 table.lsl th[data-k]{cursor:pointer;user-select:none;white-space:nowrap}
-table.lsl th[data-k]:hover{color:var(--text)}
-table.lsl th.sorted{color:var(--s1)}
+table.lsl th[data-k]:hover{color:var(--text-primary)}
+table.lsl th.sorted{color:var(--accent)}
 table.lsl th[data-k]::after{content:attr(data-dir);margin-left:4px;font-size:10px}
 table.lsl td{white-space:nowrap}
 table.lsl td.lsn{max-width:170px;overflow:hidden;text-overflow:ellipsis}
 .nk .nkd{padding:7px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .nk .nkd:last-child{border-bottom:0}
-.nk .nkm{color:var(--s1);font-weight:700}.nk .nkb{color:var(--critical);font-weight:700}
+.nk .nkm{color:var(--accent);font-weight:700}.nk .nkb{color:var(--critical);font-weight:700}
 .ngsc .ngpt{transition:opacity .12s}
 .ngsc:hover .ngpt{opacity:.28}.ngsc .ngpt:hover{opacity:1}
 .ngsc .ngpt:hover circle{r:7.5}.ngsc .ngpt:hover text{font-size:15px}
@@ -345,7 +348,7 @@ table.lsl td.lsn{max-width:170px;overflow:hidden;text-overflow:ellipsis}
 .cbph:hover{text-decoration:underline}
 .cbrole{color:var(--text-secondary)}
 .cbacts{margin-left:auto;display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
-.cbcta{display:inline-flex;align-items:center;gap:6px;background:var(--good);color:#fff;
+.cbcta{display:inline-flex;align-items:center;gap:6px;background:var(--good);color:var(--tren-mau);
   border-radius:9px;padding:6px 14px;font-weight:640;font-size:13.5px;white-space:nowrap}
 .cbcta:hover{filter:brightness(1.08)}
 .cbcta.ghost{background:transparent;color:var(--good);
@@ -687,6 +690,38 @@ nav.tabs button,.seg button,.themebtn{transition:background .12s,color .12s}
 .note,.card>p,section.page>p{max-width:110ch}
 .ftnote{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:10px;border-left:3px solid var(--accent);background:var(--surface-1);color:var(--text-secondary)}
 .ftnote b{color:var(--text-primary)}
+
+/* ==== 23/12/2026 — audit UX ==== */
+.hslead{max-width:72ch;margin-top:10px}
+.hslead a{text-decoration:underline;text-underline-offset:3px}
+.kphu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0 0;padding:14px 20px;gap:12px 24px;
+  background:var(--surface-1);border:1px solid var(--line);border-radius:var(--radius)}
+.kphu div{min-width:0}.kphu dt{font-size:13px;color:var(--text-secondary)}
+.kphu dd{margin:2px 0 0;font-size:13px;color:var(--text-muted)}
+.kphu b{font-size:17px;font-weight:700;color:var(--text-primary);font-variant-numeric:tabular-nums;margin-right:4px}
+/* cột "Còn thiếu" ở Chuông báo: xuống dòng thay vì bị cắt ở mép phải */
+#pg-chuong td.thieu{white-space:normal;min-width:250px}
+@media (min-width:1100px){#pg-chuong .card>table{min-width:0}#pg-chuong td.thieu{min-width:300px}}
+/* mép phải tối nhẹ khi bảng còn cột phía sau */
+.tblwrap{background:linear-gradient(90deg,var(--surface-1) 30%,transparent) 0 0/36px 100% no-repeat local,
+  linear-gradient(270deg,var(--surface-1) 30%,transparent) 100% 0/36px 100% no-repeat local,
+  linear-gradient(90deg,rgba(0,0,0,.13),transparent) 0 0/12px 100% no-repeat scroll,
+  linear-gradient(270deg,rgba(0,0,0,.13),transparent) 100% 0/12px 100% no-repeat scroll,var(--surface-1)}
+#pg-chuong .card+.card{margin-top:16px}
+@media (max-width:900px){.kphu{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){
+  /* việc phải làm trước ATC không được cắt "…" */
+  .livebar.alert,.livebar.heads{flex-wrap:wrap;white-space:normal;gap:4px 8px;font-size:13.5px;line-height:1.45;padding:10px 14px}
+  .livebar.alert>*,.livebar.heads>*{overflow:visible}
+  .livebar.alert>span:not(.ldot):not(.lmuted),.livebar.heads>span:not(.ldot):not(.lmuted){flex:1 1 100%}
+  .livebar .mini{min-height:44px;margin:0 0 0 auto;padding:0 14px}
+  .livebar.alert>.lmuted,.livebar.heads>.lmuted{flex:1 1 0;min-width:0}
+  .mini,.ctchip,.tcl-chip,.themebtn{min-height:40px}
+  .seg button,section.page .tcseg button{display:inline-flex;align-items:center;min-height:40px;padding-left:14px!important;padding-right:14px!important}
+  section.page .pgnote button{flex:0 0 44px;box-sizing:border-box;width:44px;height:44px;margin:-10px -12px -10px auto;padding:0;text-align:center;display:grid;place-items:center}
+  .dnav button{font-size:11px;min-height:52px}
+  .kphu{padding:12px 16px;gap:10px 16px}
+}
 </style>
 </head>
 <body>
@@ -713,7 +748,7 @@ nav.tabs button,.seg button,.themebtn{transition:background .12s,color .12s}
 <div class="livetoast" id="liveToast"></div>
 <div class="lookbar"><div class="wrap lookin">
   <div class="lkwrap">
-    <input id="lkIn" class="lkinput" placeholder="Nhập mã hoặc tên công ty…" autocomplete="off" spellcheck="false">
+    <input id="lkIn" class="lkinput" placeholder="Nhập mã hoặc tên công ty…" aria-label="Tìm mã hoặc tên công ty" autocomplete="off" spellcheck="false">
     <div id="lkSug" class="lksug"></div>
   </div>
   <div id="lkOut" class="lkout"></div>

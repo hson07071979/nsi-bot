@@ -285,7 +285,7 @@ function renderLiveBar() {
   const sap = L.hits.filter(h => h.level === 'SAP_DU');
 
   // LUẬT THOÁT HÔM NAY (29/09/2026) — ưu tiên cao nhất: bán là việc phải làm trước ATC.
-  const ban = (LIVE.ban || []).filter(() => !LIVE.stale);
+  const ban = (LIVE.ban || []).filter(x => !LIVE.stale && !daChotSo(x.sym));
   if (ban.length) {
     el2.className = 'livebar alert';
     el2.innerHTML = `<span class="ldot"></span>
@@ -521,6 +521,10 @@ async function napSo() {
   // Lãi/lỗ. Thiếu dòng này thì nó giữ nguyên giá của ảnh chụp tối qua trong khi
   // trang Danh mục đã nhảy theo giá real-time — hai trang hiện hai con số khác nhau.
   veLaiTrang('hieusuat');
+  // live.json và portfolio.json tải song song: bản quét có thể vẽ trước khi sổ mới về -> vẽ lại thanh trên đỉnh
+  // và trang Chuông, để mã sổ đã bán xong không còn hiện "phải BÁN" (daChotSo).
+  const kySo = pf ? pf.session_done + '|' + pf.updated : '';
+  if (kySo && kySo !== NSI._kySo) { NSI._kySo = kySo; renderLiveBar(); veLaiTrang('chuong'); }
 }
 
 /* ---------- CHUÔNG BÁN (29/09/2026) ----------
@@ -752,8 +756,11 @@ function svHitsMap() {
   return m;
 }
 function apCoMayChu(h, sv, t) {
-  const cam = !!((sv && sv.dang_cam) || (t && t.dang_cam));
+  const cam = !!((sv && sv.dang_cam && !daChotSo(h.sym)) || (t && t.dang_cam));
   h.dang_cam = cam;
+  // bản ghi đã bị đổi thành DANG_CAM ở lần vẽ trước, nay sổ báo đã bán xong -> trả lại mức gốc
+  if (!cam && h.level === 'DANG_CAM' && h._mucGoc) h.level = h._mucGoc;
+  if (cam && h.level !== 'DANG_CAM') h._mucGoc = h.level;
   h.mua_do = !!(sv && sv.mua_do && !cam);
   h.truot9 = !!(sv && sv.truot9 && !cam);
   // luật tối đa 1 lệnh mua thử treo — máy chủ quyết, trình duyệt chỉ chép cờ (22/10/2026)
@@ -888,7 +895,7 @@ function batDauLive() {
 function bangThoat() {
   const sv = LIVE.server || {};
   if (LIVE.stale) return '';
-  const ex = sv.exits || [];
+  const ex = (sv.exits || []).filter(x => !daChotSo(x.sym));
   const ss = sv.session ? ddmm(sv.session) : '';
   if (!ex.length) return `<h2>🔻 Luật thoát hôm nay</h2><p class="muted" style="margin-top:0">Sổ ghi tiến không cầm mã nào — không có lệnh bán.</p>`;
   const ban = ex.filter(x => x.exit_reason && x.sellable !== false);
@@ -980,22 +987,22 @@ function pageLiveTrucTiep(root, L) {
       ${list.map(h => `<tr>
         <td class="sym">${esc(h.sym)}${h.khong_mua ? (h.khong_mua === 'max_unconf' ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : '<div style="font-size:11px;font-weight:700" class="muted">ĐỦ ĐIỂM · KHÔNG VÀO</div>') : h.level === 'MUA_DO' ? (h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
         <td class="muted" style="font-size:13px">${(h.name || '').slice(0, 34)}</td>
-        <td style="text-align:right">${h.price}</td>
-        <td style="text-align:right;font-weight:660" class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</td>
-        <td style="text-align:right" class="muted">≥ ${h.need_px}</td>
-        <td style="text-align:right">${h.volr}×${(() => { /* 27/11/2026 (GAS): mã DỰ PHÒNG hiện đúng số dự phóng mà LUẬT dùng (volr_proj_curve,
+        <td style="text-align:right">${vn(h.price)}</td>
+        <td style="text-align:right;font-weight:660" class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${vn(h.pct)}%</td>
+        <td style="text-align:right" class="muted">≥ ${vn(h.need_px)}</td>
+        <td style="text-align:right">${vn(h.volr)}×${(() => { /* 27/11/2026 (GAS): mã DỰ PHÒNG hiện đúng số dự phóng mà LUẬT dùng (volr_proj_curve,
           = KL ÷ phần phiên đã qua — live_scan.du_phong_ok), không phải số theo đường KL trong ngày — trước đây trang ghi 1,68× mà chuông vẫn báo mua (luật thấy 1,82×) */
           const vp = (h.mua_do_du_phong && h.volr_proj_curve != null) ? h.volr_proj_curve : h.volr_proj;
-          return L.open && vp !== h.volr ? ` <span class="muted" title="${h.mua_do_du_phong ? 'Dự phóng theo luật mua dự phòng ATC (cần ≥ 1,8×)' : 'Dự phóng KL cả phiên'}">→${vp}×</span>` : ''; })()}</td>
-        <td style="text-align:right">${h.gtgd} tỷ</td>
-        <td style="text-align:right;color:var(--text-primary);font-weight:640">${h.score}</td>
+          return L.open && vp !== h.volr ? ` <span class="muted" title="${h.mua_do_du_phong ? 'Dự phóng theo luật mua dự phòng ATC (cần ≥ 1,8×)' : 'Dự phóng KL cả phiên'}">→${vn(vp)}×</span>` : ''; })()}</td>
+        <td style="text-align:right">${vn(h.gtgd)} tỷ</td>
+        <td style="text-align:right;color:var(--text-primary);font-weight:640">${vn(h.score)}</td>
         <td style="text-align:center;white-space:nowrap">${
           h.uu_tien ? (h.khong_mua
             ? `<span class="muted" style="font-weight:700">#${h.uu_tien}/${h.n_ung_vien}</span><div class="muted" style="font-size:11px">${h.khong_mua === 'max_unconf' ? 'hết lượt' : esc(lyDoKV(h))}</div>`
             : `<span style="font-size:17px;font-weight:780;color:var(--critical)">#${h.uu_tien}</span><span class="muted">/${h.n_ung_vien}</span>${h.uu_tien === 1 ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA TRƯỚC</div>' : ''}`)
           : h.uu_tien_du_kien ? `<span style="font-weight:700">#${h.uu_tien_du_kien}</span><span class="muted">/${h.n_du_kien}</span><div class="muted" style="font-size:11px">dự kiến</div>${h.so_voi_giu ? `<div style="font-size:11px;font-weight:650${h.so_voi_giu.truoc ? ';color:var(--critical)' : ''}" class="${h.so_voi_giu.truoc ? '' : 'muted'}">nếu đủ: ${h.so_voi_giu.truoc ? 'vượt ' + esc(h.so_voi_giu.sym) : 'sau ' + esc(h.so_voi_giu.sym)}</div>` : ''}`
           : '<span class="muted">—</span>'}</td>
-        <td class="muted" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${h.ordimb.toFixed(2)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
+        <td class="muted thieu" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${dec(h.ordimb)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
           h.khong_mua && h.khong_mua !== 'max_unconf' ? `<b>Đủ điểm mua — bộ máy không vào (${esc(lyDoKV(h))}).</b> Bộ máy bỏ qua mã này, mã kế tiếp giữ lượt; sổ hệ thống không ghi, không có nhắc bán. Cỡ PROD tham khảo ${coMuaDoTxt(h.sym)} nếu tài khoản bạn còn chỗ.`
           : h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
           : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`

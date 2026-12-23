@@ -185,7 +185,9 @@
   const idThem = new Set(them.map(x => x[0]));
   function toSang(id) {
     nav.querySelectorAll('button').forEach(b => {
-      b.classList.toggle('on', b.dataset.di === id || (b.dataset.them && idThem.has(id)));
+      const dang = b.dataset.di === id || !!(b.dataset.them && idThem.has(id));   // phải là true/false: undefined làm toggle tự đảo
+      b.classList.toggle('on', dang);
+      if (dang) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
   }
 

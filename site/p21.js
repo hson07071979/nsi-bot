@@ -28,7 +28,7 @@ function dongKeHoach() {
   const F = (typeof pfData === 'function') ? pfData() : null;
   const vonSo = {}; ((F && F.open) || []).forEach(p => { if (p.cost_px) vonSo[p.sym] = p.cost_px / 1000; });
   (((typeof LIVE !== 'undefined' && LIVE.server) || {}).exits || []).forEach(x => {
-    if (coMa.has(x.sym)) return;
+    if (coMa.has(x.sym) || daChotSo(x.sym)) return;
     const coNg = x.nguong != null && x.sellable !== false;
     out.push({ sym: x.sym, nguon: 'so', server: x, gia_von: x.cost_px || vonSo[x.sym] || null,
                viec: coNg ? 'NGUONG' : (x.exit_reason ? 'BAN' : 'GIU'), sh: x.sh,

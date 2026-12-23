@@ -93,6 +93,16 @@ function cauHinhCu(o) {
 function pfData() {
   return NSI.pf || D.portfolio || null;
 }
+/* 23/12/2026 (audit UX): sổ tối chốt phiên XONG và đã bán hẳn mã này, nhưng live.json là bản quét chạy
+   TRƯỚC khi sổ chốt (20:45 so với 21:31) nên vẫn ghi "phải BÁN 100%" tới lần quét đầu phiên sau.
+   Chỉ đúng khi sổ đã chốt tới (hoặc qua) phiên của bản quét, mã không còn trong open và có dòng bán.
+   Trong phiên thì live.session > session_done -> luôn false, nên chuông bán trong phiên không đổi. */
+function daChotSo(sym) {
+  const F = pfData(), S = (typeof LIVE !== 'undefined' && LIVE.server) || null;
+  if (!F || !S || !F.session_done || !S.session || F.session_done < S.session) return false;
+  if ((F.open || []).some(p => p.sym === sym)) return false;
+  return (F.closed || []).some(t => t.sym === sym && t.exit && t.exit >= S.session);
+}
 function manualData() {
   // Bản ĐÃ ĐĂNG — thứ khách hàng đọc được. Nháp trong máy anh Sơn không tính ở đây.
   const pick = o => o && typeof o === 'object'

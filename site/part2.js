@@ -135,7 +135,8 @@ function lineChart(host, opt){
     t.textContent=opt.fmtY?opt.fmtY(y):dec(y,2); svg.appendChild(t);
   }
   // x labels
-  (opt.xticks||[]).forEach(([i,lab])=>{
+  // hai nhãn sát nhau hơn 34px thì bỏ nhãn trước (chuỗi mở đầu bằng 1 phiên cuối 2022 -> "2022" đè "2023")
+  (opt.xticks||[]).filter(([i],k,a)=>!(a[k+1] && X(a[k+1][0])-X(i)<34)).forEach(([i,lab])=>{
     const t=mk('text',{x:X(i),y:H-6,'text-anchor':'middle',fill:CV('--text-muted'),'font-size':11});
     t.textContent=lab; svg.appendChild(t);
   });

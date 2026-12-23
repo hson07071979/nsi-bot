@@ -125,11 +125,11 @@ function pageScreener(root){
   
   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px">
     <input type="search" id="sq" placeholder="Tìm mã hoặc ngành…" style="min-width:220px">
-    <select id="sf"><option value="">Mọi ngành</option></select>
-    <select id="sg"><option value="">Mọi hạng điểm</option><option>Cao</option><option>Khá</option><option>Vừa</option><option>Thấp</option></select>
-    <select id="sb"><option value="">Mọi loại nền</option><option>Chặt</option><option>Khá chặt</option><option>Okay</option><option>Rộng</option></select>
-    <select id="sr"><option value="">Cả bị chặn &amp; không</option><option value="ok">Chỉ mã qua cổng rủi ro</option><option value="no">Chỉ mã bị chặn</option></select>
-    <select id="sw"><option value="">Tất cả</option><option value="wl">Chỉ mã trong watchlist</option></select>
+    <select id="sf" aria-label="Ngành"><option value="">Mọi ngành</option></select>
+    <select id="sg" aria-label="Hạng điểm"><option value="">Mọi hạng điểm</option><option>Cao</option><option>Khá</option><option>Vừa</option><option>Thấp</option></select>
+    <select id="sb" aria-label="Loại nền"><option value="">Mọi loại nền</option><option>Chặt</option><option>Khá chặt</option><option>Okay</option><option>Rộng</option></select>
+    <select id="sr" aria-label="Cổng rủi ro"><option value="">Cả bị chặn &amp; không</option><option value="ok">Chỉ mã qua cổng rủi ro</option><option value="no">Chỉ mã bị chặn</option></select>
+    <select id="sw" aria-label="Danh sách theo dõi"><option value="">Tất cả</option><option value="wl">Chỉ mã trong watchlist</option></select>
   </div>
   <div class="grid kpis" id="skpi" style="margin-bottom:14px"></div>
   <div class="tblwrap"><table id="st"><thead><tr>

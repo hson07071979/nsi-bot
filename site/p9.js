@@ -43,6 +43,12 @@ function chiSoKhung(K){
 
 /* 03/10/2026 (anh Sơn): bỏ bảng "Lợi suất theo tháng"; "Top tín hiệu 6 tháng" thay bằng
    LỊCH SỬ LỆNH đầy đủ (lọc + sắp xếp + KPI chạy theo bộ lọc); tab Lịch sử lệnh bỏ khỏi menu. */
+/* 23/12/2026 (audit UX): nói rõ số lớn đầu trang là chạy lại, và chỉ đường tới sổ lệnh thật */
+function soThatTu(){
+  const F = typeof pfData === 'function' ? pfData() : null;
+  const d = [...((F && F.closed) || []), ...((F && F.open) || [])].map(t => t.entry).filter(Boolean).sort()[0];
+  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, <a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>.` : '';
+}
 function pageHome(root){
   const K = khungHieuSuat(), C = chiSoKhung(K);
   const xt = (() => { const o = []; let l = ''; C.dates.forEach((d, i) => { if (d.slice(0,4) !== l) { o.push([i, d.slice(0,4)]); l = d.slice(0,4); } }); return o; })();
@@ -50,9 +56,11 @@ function pageHome(root){
   ${typeof bangSoLieuCu === 'function' ? bangSoLieuCu() : ''}
   <div class="hero">
     <div class="badge">Dữ liệu real-time · nguồn FireAnt · chỉ giao dịch TOP ${cpTop()} mã thanh khoản nhất</div>
-    <h1>Hiệu suất thật,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
+    <h1>Kết quả chạy lại hệ thống,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
+    <p class="lead hslead">Đây là backtest: áp luật đang dùng lên dữ liệu đã qua, đã trừ phí mua 0,15% và bán 0,25%.${soThatTu()}</p>
   </div>
   <div class="grid kpis" id="hkpi"></div>
+  <dl class="kphu" id="hkpi2"></dl>
 
   <h2>Đường vốn — Hệ thống so với VN-Index</h2>
   <div class="card"><div class="legend">
@@ -61,11 +69,11 @@ function pageHome(root){
 
   <h2 id="lichsulenh">Lịch sử lệnh</h2>
   <div class="lslloc">
-    <input type="search" id="lq" placeholder="Tìm mã, ngành…">
-    <select id="lky"></select>
-    <select id="lr"><option value="">Mọi lý do bán</option></select>
-    <select id="lw"><option value="">Thắng &amp; thua</option><option value="w">Chỉ thắng</option><option value="l">Chỉ thua</option></select>
-    <select id="ll"><option value="">Mọi đèn</option><option value="XANH">Đèn Xanh</option><option value="VANG">Đèn Vàng</option><option value="CAM">Đèn Cam</option><option value="DO">Đèn Đỏ</option></select>
+    <input type="search" id="lq" placeholder="Tìm mã, ngành…" aria-label="Tìm mã hoặc ngành trong lịch sử lệnh">
+    <select id="lky" aria-label="Khoảng thời gian"></select>
+    <select id="lr" aria-label="Lý do bán"><option value="">Mọi lý do bán</option></select>
+    <select id="lw" aria-label="Thắng hay thua"><option value="">Thắng &amp; thua</option><option value="w">Chỉ thắng</option><option value="l">Chỉ thua</option></select>
+    <select id="ll" aria-label="Đèn thị trường lúc mua"><option value="">Mọi đèn</option><option value="XANH">Đèn Xanh</option><option value="VANG">Đèn Vàng</option><option value="CAM">Đèn Cam</option><option value="DO">Đèn Đỏ</option></select>
     <button class="mini" id="lxoa">Xoá lọc</button>
   </div>
   <div class="grid kpis" id="lkpi" style="margin-bottom:14px"></div>
@@ -88,34 +96,28 @@ function pageHome(root){
   <div class="card" id="hopen"></div>
   `;
 
-  document.getElementById('hkpi').innerHTML = K.full ? (
-      kpi('Tổng lợi nhuận', sg(M.total_return), `${dec(dates.length/250,1)} năm · VN-Index ${sg(BM.total)}`, cls(M.total_return))
-    + kpi('Lợi nhuận mỗi năm', sg(M.cagr), `VN-Index ${sg(BM.cagr)}`, cls(M.cagr))
-    + kpi('Sụt giảm tối đa', '−'+(M.maxdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(BM.mdd)}`, 'neg')
-    + kpi('Profit Factor', dec(M.pf), 'lãi gộp / lỗ gộp')
-    + kpi('Số deal', (P.deal_metrics||{}).deals ?? M.trades, (P.deal_metrics||{}).deals
-        ? `${dec((P.deal_metrics||{}).deals/(dates.length/250),1)} deal mỗi năm`
-        : `${M.per_year} lệnh mỗi năm`)
-    + kpi('Tỷ lệ thắng', pct((P.deal_metrics||{}).winrate ?? M.winrate), `lãi TB +${dec((P.deal_metrics||{}).avg_win ?? M.avg_win)}% · lỗ TB ${dec((P.deal_metrics||{}).avg_loss ?? M.avg_loss)}%`)
-    + kpi('Lãi / Lỗ', dec((P.deal_metrics||{}).rr ?? M.rr), 'mỗi đồng rủi ro đổi lấy')
-    + kpi('Sharpe', dec(M.sharpe), 'trên chuỗi NAV ngày')
-  ) : (
-      kpi('Tổng lợi nhuận', sg(C.tong), `từ ${K.tu.slice(0,4)} · VN-Index ${sg(C.vni)}`, cls(C.tong))
-    + kpi('Lợi nhuận mỗi năm', sg(C.cagr), `VN-Index ${sg(C.vcagr)}`, cls(C.cagr))
-    + kpi('Sụt giảm tối đa', '−'+(C.mdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(C.vmdd)}`, 'neg')
-    + kpi('Profit Factor', dec(C.pf), 'lãi gộp / lỗ gộp')
-    + kpi('Số deal', C.deals, `${dec(C.deals / C.nam, 1)} deal mỗi năm`)
-    + kpi('Tỷ lệ thắng', pct(C.winrate), `lãi TB +${dec(C.avg_win)}% · lỗ TB ${dec(C.avg_loss)}%`)
-    + kpi('Lãi / Lỗ', dec(C.rr), 'mỗi đồng rủi ro đổi lấy')
-    + kpi('Sharpe', dec(C.sharpe), 'trên chuỗi NAV ngày')
-  );
+  // 4 số chính là thẻ lớn, 4 số phụ là một dải gọn: trước đây 8 thẻ bằng nhau, điện thoại phải cuộn hết mới tới biểu đồ
+  const dm = P.deal_metrics || {};
+  const X = K.full ? { tong: M.total_return, vni: BM.total, cagr: M.cagr, vcagr: BM.cagr, mdd: M.maxdd, vmdd: BM.mdd, pf: M.pf,
+      deals: dm.deals ?? M.trades, moiNam: dm.deals ? `${dec(dm.deals/(dates.length/250),1)} deal mỗi năm` : `${M.per_year} lệnh mỗi năm`,
+      winrate: dm.winrate ?? M.winrate, avg_win: dm.avg_win ?? M.avg_win, avg_loss: dm.avg_loss ?? M.avg_loss, rr: dm.rr ?? M.rr, sharpe: M.sharpe }
+    : Object.assign({}, C, { moiNam: `${dec(C.deals / C.nam, 1)} deal mỗi năm` });
+  document.getElementById('hkpi').innerHTML =
+      kpi('Tổng lợi nhuận', sg(X.tong), `${K.full ? dec(dates.length/250,1) + ' năm' : 'từ ' + K.tu.slice(0,4)} · VN-Index ${sg(X.vni)}`, cls(X.tong))
+    + kpi('Lợi nhuận mỗi năm', sg(X.cagr), `VN-Index ${sg(X.vcagr)}`, cls(X.cagr))
+    + kpi('Sụt giảm tối đa', '−'+(X.mdd*100).toFixed(2).replace('.',',')+'%', `VN-Index −${pct(X.vmdd)}`, 'neg')
+    + kpi('Tỷ lệ thắng', pct(X.winrate), `lãi TB +${dec(X.avg_win)}% · lỗ TB ${dec(X.avg_loss).replace('-','−')}%`);
+  const phu = (t, v, g) => `<div><dt>${t}</dt><dd><b>${v}</b> <span>${g}</span></dd></div>`;
+  document.getElementById('hkpi2').innerHTML =
+      phu('Số deal', X.deals, X.moiNam) + phu('Lãi / Lỗ', dec(X.rr), 'mỗi đồng rủi ro đổi lấy')
+    + phu('Profit Factor', dec(X.pf), 'lãi gộp / lỗ gộp') + phu('Sharpe', dec(X.sharpe), 'trên chuỗi NAV ngày');
 
   document.getElementById('hopen').innerHTML = bangDanhMucNgan();
 
   lineChart(document.getElementById('heq'), {h:330, series:[
     {name:'Hệ thống Nguyễn Sơn', color:'--s1', v:K.full ? botCurve : C.bot, fill:true},
     {name:'VN-Index',       color:'--s2', v:K.full ? benchCurve : C.bench}],
-    labels:K.full ? dates : C.dates, xticks:K.full ? xticks : xt, fmtY:v=>v.toFixed(2), fmtV:v=>v.toFixed(3)+'×'});
+    labels:K.full ? dates : C.dates, xticks:K.full ? xticks : xt, fmtY:v=>dec(v,1)+' lần', fmtV:v=>dec(v,2)+' lần'});
 
   lichSuLenh(K.tu);
   lenhThat();
@@ -293,7 +295,7 @@ function pageChart(root){
     <div id="ctChips" class="ctchips"></div>
   </div>
   <div class="ctbar">
-    <input id="ctIn" list="ctList" class="fin" placeholder="Nhập mã rồi Enter…" maxlength="8" style="width:210px">
+    <input id="ctIn" list="ctList" class="fin" placeholder="Nhập mã rồi Enter…" aria-label="Nhập mã để mở biểu đồ" maxlength="8" style="width:210px">
     <datalist id="ctList">${Object.keys(L).map(x => `<option value="${x}">`).join('')}</datalist>
     <div id="ctTen"></div>
     <div id="ctPool" style="margin-left:auto"></div>
