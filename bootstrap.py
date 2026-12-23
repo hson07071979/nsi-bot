@@ -125,8 +125,9 @@ def listing_cu(path=FILE_CU):
 def cat_ban_cu():
     import shutil
     os.makedirs(os.path.dirname(FILE_CU), exist_ok=True)
-    shutil.copy('data/by_exchange.csv', FILE_CU)
-    shutil.copy('data/VNINDEX.json', VNI_CU)
+    for tu, den in (('data/by_exchange.csv', FILE_CU), ('data/VNINDEX.json', VNI_CU)):
+        if os.path.exists(tu):
+            shutil.copy(tu, den)
 
 
 def step_listing():

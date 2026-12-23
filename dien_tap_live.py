@@ -12,7 +12,11 @@ import live_scan as LS  # noqa: E402
 T = json.load(open('thresholds.json', encoding='utf-8'))
 ma = list(T['syms'])
 print('FireAnt đang', 'CHẾT' if NL.fireant_chet() else 'sống')
-fa = LS.quotes_snapshot(ma)
+from concurrent.futures import ThreadPoolExecutor  # noqa: E402
+import datetime as dt  # noqa: E402
+fr = (dt.date.today() - dt.timedelta(days=21)).isoformat()
+with ThreadPoolExecutor(8) as ex:        # đúng đường bộ quét đi: HistoricalQuotes từng mã
+    fa = {s: r for s, r in zip(ma, ex.map(lambda s: LS.latest_row(s, fr, '9999-12-31'), ma)) if r}
 NL._S.update(chet=True)
 bang = {s: r for s in ma for r in [NL.dong(s)] if r}
 hong = len(bang) < 0.95 * len(ma)
@@ -32,6 +36,17 @@ for ten, B in (('Vietcap', bang), ('VPS', vps)):
         ok = sum(1 for x, _ in e if x < .005)
         print(f'  {ten} {c}: {ok}/{len(e)} khớp · lệch nhất {[(s, f"{x:.2%}") for x, s in sorted(e, reverse=True)[:4] if x > .005]}')
         hong |= ok < ng * len(e)
+xs = list(T['spec_u']['xs'])
+vang = [s for s in xs if not NL.dong(s)]
+ses = max(r['Date'][:10] for r in bang.values())
+NL._S.update(chet=False)
+with ThreadPoolExecutor(8) as ex:
+    kq = list(zip(vang, ex.map(lambda s: LS.phien_row(s, ses), vang)))
+print('mã cắt ngang không có trên bảng dự phòng:', len(vang), '/', len(xs), '· FireAnt: không dòng', sum(r is None for _, r in kq), '· không rõ', sum(r is LS.KHONG_RO for _, r in kq))
+co = [(s, r) for s, r in kq if isinstance(r, dict)]
+print('  FireAnt có dòng', len(co), [(s, r.get('PriceClose'), r.get('PriceBasic'), r.get('Volume'), r.get('AdjClose'), r.get('TotalValue')) for s, r in co[:12]], '· KL > 0:', [s for s, r in co if r.get('Volume')][:30])
+R0 = requests.post('https://trading.vietcap.com.vn/api/price/symbols/getList', json={'symbols': vang[:50]}, headers=NL.VC, timeout=20).json()
+print('  Vietcap trả', len(R0), 'trên', len(vang[:50]), [((x.get('listingInfo') or {}).get('symbol'), (x.get('listingInfo') or {}).get('tradingDate'), (x.get('listingInfo') or {}).get('refPrice'), (x.get('matchPrice') or {}).get('accumulatedVolume'), (x.get('matchPrice') or {}).get('matchPrice')) for x in R0[:8]])
 R = T['regime_live']['state']
 b = LS.vni_dnse()
 d, c, v = b[-1]
