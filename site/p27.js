@@ -12,14 +12,18 @@ const _luu = { doc(k) { try { const v = JSON.parse(localStorage.getItem(k) || '[
                ghi(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* chế độ riêng tư */ } } };
 const maDanhDau = () => _luu.doc('nsi_sao').filter(s => /^[A-Z0-9]{3,4}$/.test(s));
 function nhoMaVuaXem(sym) { _luu.ghi('nsi_gan', [sym, ..._luu.doc('nsi_gan').filter(x => x !== sym)].slice(0, 6)); }
-function maChoMua() {     // sắp đủ trong phiên trước, rồi tới danh sách theo dõi xếp theo điểm
+const MA_QUEN = ['VNM', 'FPT', 'HPG', 'VCB', 'MWG', 'VIC', 'MBB', 'SSI'];      // khách chưa đăng nhập: gợi ý mã quen thuộc, không lộ mã đang chờ mua
+const _khachXem = () => typeof laKhach === 'function' && typeof KHOA_KHACH !== 'undefined' && KHOA_KHACH && laKhach();
+function maChoMua() {
+  if (_khachXem()) return MA_QUEN;
+  // sắp đủ trong phiên trước, rồi tới danh sách theo dõi xếp theo điểm
   const hit = ((typeof LIVE !== 'undefined' && LIVE.data && LIVE.data.hits) || []).filter(h => ['MUA', 'MUA_DO', 'SAP_DU'].includes(h.level) && !h.khong_mua).map(h => h.sym);
   const wl = ((D.watchlist || {}).members || []).filter(m => m.status === 'đạt').sort((a, b) => b.score - a.score).map(m => m.sym);
   return [...new Set([...hit, ...wl])];
 }
 function nhomGoiY() {
   const a = maDanhDau(), b = _luu.doc('nsi_gan').filter(x => !a.includes(x)), c = maChoMua().filter(x => !a.includes(x) && !b.includes(x));
-  return [['Bạn đánh dấu', a.slice(0, 8)], ['Vừa xem', b.slice(0, 4)], ['Đang chờ điểm mua', c.slice(0, 5)]];
+  return [['Bạn đánh dấu', a.slice(0, 8)], ['Vừa xem', b.slice(0, 4)], [_khachXem() ? 'Mã quen thuộc' : 'Đang chờ điểm mua', c.slice(0, 5)]];
 }
 /* Nến nhúng trong trang là giá CHƯA điều chỉnh: ngày chia cổ tức / phát hành thêm giá tụt quá biên độ sàn.
    Gặp bước nhảy như vậy thì kéo phần trước về cùng thang, để đường nhỏ không vẽ ra một cú rơi không có thật. */

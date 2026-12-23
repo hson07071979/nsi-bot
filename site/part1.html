@@ -847,6 +847,28 @@ details.gap>summary::after{content:'';float:right;width:8px;height:8px;margin-to
   #pg-chuong td.thieu{min-width:0}
 }
 @media (prefers-reduced-motion:reduce){section.page.on,.khung i,.sao.co,.lksug.on{animation:none}.vachon,.xn-hop,.xn-nen,.tnoi,.rttrong,.ddo,.dngan-hop,.lkwrap{transition:none!important}}
+
+/* ---- 24/12/2026: trang Bắt đầu + lời mời đăng ký (p28.js) ---- */
+.bddau{padding:22px 0 6px;max-width:760px}.bddau h1{font-size:clamp(27px,4.4vw,40px);line-height:1.22;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}.bddau .lead{font-size:17px;margin:0 0 18px}
+@media(min-width:1000px){.bdtren.hai{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:40px;align-items:center}.bdtren.hai .bdnay{grid-template-columns:minmax(0,1fr);gap:0}.bdtren.hai .bdnay>div{padding:12px 0}.bdtren.hai .bdnay>div+div{border-top:1px solid var(--line)}}
+.bdhang{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}.bdnut{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;font-size:16px;font-weight:600;border-radius:12px}
+.bdnho{font-size:14px;color:var(--text-muted);margin:6px 0 18px}
+.bdnay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:14px}.bdnay span,.bdnay small{display:block;color:var(--text-secondary);font-size:14px}.bdnay b{display:block;font-size:26px;line-height:1.3}
+.bdba{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.bdsp{display:flex;flex-direction:column;align-items:flex-start}.bdsp svg{width:28px;height:28px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bdsp h3{font-size:18px;margin:10px 0 4px}.bdsp p{margin:0 0 8px;color:var(--text-secondary)}.bdsp .bdco{color:var(--text-primary)}.bdsp .btn{margin-top:auto}
+.bdso{table-layout:fixed;width:100%;min-width:0!important}.bdso td,.bdso th{white-space:normal!important;overflow-wrap:break-word}.bdso th:first-child{width:42%}
+.bdbuoc{padding-left:40px}.bdbuoc li{padding:7px 0}.bdbuoc li::marker{font-weight:700;color:var(--accent)}
+.bdhoi{margin-bottom:8px}.bdhoi summary{cursor:pointer;font-weight:600;min-height:28px}.bdhoi p{margin:8px 0 2px;color:var(--text-secondary);max-width:68ch}
+.bdviec{list-style:none;padding:6px}.bdviec button{display:flex;gap:14px;align-items:center;width:100%;min-height:62px;padding:10px 12px;background:none;border:0;border-radius:10px;color:inherit;font:inherit;text-align:left;cursor:pointer}.bdviec button:hover{background:var(--surface-2)}
+.bdviec i{flex:0 0 26px;height:26px;border:2px solid var(--line);border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700}.bdviec .xong i{background:var(--good);border-color:var(--good);color:var(--tren-mau)}.bdviec small{display:block;color:var(--text-secondary);font-size:14px}
+.bdmoi{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;margin:12px 0 18px;border-color:var(--accent)}.bdmoi div{flex:1 1 240px}.bdmoi b{display:block;font-size:17px}.bdmoi span{color:var(--text-secondary)}
+.khach #pg-chuong tbody td:nth-child(-n+2),.khach #pg-watchlist tbody tr:nth-child(n+4) td:nth-child(-n+2),.khach #pg-watchlist .two td:nth-child(-n+2){filter:blur(7px);user-select:none;pointer-events:none}
+.khach #pg-chuong tbody tr:nth-child(n+7),.khach #pg-watchlist tbody tr:nth-child(n+11){display:none}
+.khach #pg-watchlist .kpis .card:nth-child(n+2) .sub{filter:blur(6px);user-select:none}
+.bdhet{max-height:340px;overflow:hidden;pointer-events:none;user-select:none;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+/* nhãn "Khách · Đăng nhập" do cổng chèn ở góc phải dưới: trên điện thoại nó đè lên thanh menu → nâng lên, đưa sang trái */
+@media(max-width:760px){body>div[style*="right:12px;bottom:12px"]{bottom:calc(76px + env(safe-area-inset-bottom))!important;right:auto!important;left:12px}}
+@media(max-width:760px){.bdba,.bdnay{grid-template-columns:minmax(0,1fr)}.bdnay>div+div{border-top:1px solid var(--line);padding-top:12px}.bdhang .bdnut,.bdsp .btn,.bdmoi .bdnut{width:100%}}
 </style>
 </head>
 <body>

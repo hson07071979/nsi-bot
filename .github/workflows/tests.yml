@@ -35,6 +35,8 @@ jobs:
         run: python tests/test_phan_tich.py
       - name: Toàn cảnh — khung nhận định + Gemini viết + lãi suất
         run: python tests/test_toan_canh_ld.py && python tests/test_toan_canh_gemini.py
+      - name: Trang Bắt đầu và phần che với khách (chỉ hiển thị)
+        run: node tests/test_trang_khach.mjs
       - name: Nguồn dữ liệu dự phòng (Toàn cảnh, VN-Index, thứ tự dây chuyền tối)
         run: python tests/test_nguon_du_phong.py
       - name: Vietcap hỏng thì dùng danh sách mã lượt trước

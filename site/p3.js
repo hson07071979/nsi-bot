@@ -91,6 +91,8 @@ const PAGES = [
  // 10/12/2026 (anh Sơn): Phân tích chuyên sâu rổ 150 mã — tạm chỉ trang quản trị tới khi anh duyệt format, rồi mở cho khách
  // 11/12/2026 (anh Sơn): Toàn cảnh thị trường cho khách — đèn NSI, định giá rổ 150, lãi suất, khối ngoại, hàng hóa
  ['toancanh','Toàn cảnh', pageToanCanh],
+ // 24/12/2026: trang cho người mới — web này là gì, đăng ký được thêm gì (p28.js)
+ ['batdau','Bắt đầu', pageBatDau],
  // 13/12/2026 (anh Sơn): gộp vào Chi tiết mã (dưới bảng số liệu quý) — giữ id ẩn để liên kết cũ #phantich vẫn chạy
  ['phantich','Phân tích', pagePhanTich, true],
  // ba trang thử nghiệm của bản 17 — giữ lại, ẩn khỏi menu
