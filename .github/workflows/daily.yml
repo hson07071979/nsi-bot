@@ -86,17 +86,24 @@ jobs:
               except Exception as e:
                   print(f'  hoi {sym} khong duoc: {e}')
 
-          # 24/12/2026: hoi them VNDIRECT (nen VN-Index). FireAnt chet hoac ra cham thi van biet da co phien moi
+          # 24/12/2026: hoi them nen VN-Index cua VNDIRECT / VPS. FireAnt chet hoac ra cham thi van biet da co phien moi
           # -> van dung trang, buoc "Bù giá" noi phien thieu. Truoc day FireAnt cham = tuong la "trang da moi roi".
           try:
               import time
-              j = get(f'https://dchart-api.vndirect.com.vn/dchart/history?resolution=D&symbol=VNINDEX&from={int(time.time()) - 12 * 86400}&to={int(time.time())}')
-              vnd = dt.datetime.utcfromtimestamp(j['t'][-1]).date().isoformat() if j.get('t') else ''
+              vnd = ''
+              for u in ('https://dchart-api.vndirect.com.vn/dchart/history?resolution=D', 'https://histdatafeed.vps.com.vn/tradingview/history?resolution=1D'):
+                  try:
+                      j = get(f'{u}&symbol=VNINDEX&from={int(time.time()) - 12 * 86400}&to={int(time.time())}')
+                      if j.get('t'):
+                          vnd = dt.datetime.utcfromtimestamp(j['t'][-1]).date().isoformat()
+                          break
+                  except Exception as e:
+                      print(f'  {u.split("/")[2]}: {type(e).__name__}')
               if vnd > phien and vnd <= to:
-                  print(f'  FireAnt: {phien or "khong tra loi"} · VNDIRECT da co {vnd} -> lay {vnd}')
+                  print(f'  FireAnt: {phien or "khong tra loi"} · nguon VN-Index da co {vnd} -> lay {vnd}')
                   phien = vnd
           except Exception as e:
-              print(f'  hoi VNDIRECT khong duoc: {e}')
+              print(f'  hoi nen VN-Index khong duoc: {e}')
 
           # 2. Trang dang dang phien nao, va ban do co day du khong
           asof, cover, t = '', None, {}

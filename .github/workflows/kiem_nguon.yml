@@ -5,8 +5,6 @@ on:
   schedule:
     - cron: '37 2 * * 6'         # 9h37 thứ Bảy giờ VN
   workflow_dispatch:
-  push:
-    branches: ['claude/du-lieu-du-phong-2412']
 permissions: {contents: read}
 jobs:
   do:
@@ -30,12 +28,10 @@ jobs:
           key: bctc-x
           restore-keys: bctc-
       - name: Danh sách mã, VN-Index
-        if: github.event_name != 'push'
         id: khoi
         continue-on-error: true
         run: python bootstrap.py
       - name: Giá ngày khi FireAnt chết
-        if: github.event_name != 'push'
         id: gia
         continue-on-error: true
         run: python gia_du_phong.py --dien-tap
@@ -44,15 +40,13 @@ jobs:
         continue-on-error: true
         run: |
           git clone -q --filter=blob:none https://github.com/hson07071979/nguyensoninvest.git /tmp/web
-          [ -f /tmp/web/nguon_live.py ] || git clone -q --filter=blob:none -b claude/du-lieu-live-2412 https://github.com/hson07071979/nguyensoninvest.git /tmp/web2 && [ -d /tmp/web2 ] && rm -rf /tmp/web && mv /tmp/web2 /tmp/web || true
+          [ -f /tmp/web/nguon_live.py ] || { echo 'web chưa có nguon_live.py'; exit 1; }
           python dien_tap_live.py /tmp/web
       - name: BCTC khi Vietcap chết (giấu quý mới nhất của 90 mã)
-        if: github.event_name != 'push'
         id: bctc
         continue-on-error: true
         run: python dien_tap_bctc.py
       - name: Toàn cảnh (quốc tế, lãi tiết kiệm, liên ngân hàng, trái phiếu)
-        if: github.event_name != 'push'
         id: vimo
         continue-on-error: true
         run: python vimo/dien_tap.py
@@ -63,5 +57,5 @@ jobs:
         run: |
           echo "$KQ" | tee -a $GITHUB_STEP_SUMMARY
           case "$KQ" in *failure*)
-            [ "${{ github.event_name }}" = push ] || [ -z "$NTFY_TOPIC" ] || curl -s -H "Title: Nguon du phong co van de" -d "Web vẫn chạy bình thường bằng nguồn chính, nhưng diễn tập nguồn dự phòng có phần trượt: $KQ" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || true
+            [ -z "$NTFY_TOPIC" ] || curl -s -H "Title: Nguon du phong co van de" -d "Web vẫn chạy bình thường bằng nguồn chính, nhưng diễn tập nguồn dự phòng có phần trượt: $KQ" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || true
             echo "::warning::$KQ";; esac
