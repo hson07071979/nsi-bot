@@ -43,14 +43,14 @@
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 4.0,
-   "ky": "12/2026",
-   "ngay": "2026-12-10",
+   "gia_tri": 2.79,
+   "ky": "22/12/2026",
+   "ngay": "2026-12-22",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên hút ròng. — tin: \"Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF\"",
-   "nguon": "MoneyF 2026-12-10 (tin RSS)",
-   "loi": "2026-12-21: thiếu — giữ số cũ"
+   "ly_do": "Ngân hàng Nhà nước, số ngày 22/12/2026.",
+   "nguon": "Ngân hàng Nhà nước",
+   "truc_tiep": true
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -152,6 +152,17 @@
    "ly_do": "Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng. — tin: \"[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử\"",
    "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)",
    "loi": "2026-12-21: thiếu — giữ số cũ"
+  },
+  "tpcp_10y_vn": {
+   "ten": "Lợi suất trái phiếu Chính phủ VN 10 năm",
+   "dv": "%/năm",
+   "gia_tri": 4.39,
+   "ky": "23/12/2026",
+   "ngay": "2026-12-23",
+   "xu_huong": "ngang",
+   "nguon": "VIRA, bản tin hằng ngày",
+   "ly_do": "VIRA, bản tin hằng ngày, số ngày 23/12/2026.",
+   "truc_tiep": true
   }
  }
 }
