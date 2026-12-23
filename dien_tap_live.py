@@ -6,6 +6,7 @@ import sys
 
 os.chdir(sys.argv[1])
 sys.path.insert(0, '.')
+import requests  # noqa: E402
 import nguon_live as NL  # noqa: E402
 import live_scan as LS  # noqa: E402
 
@@ -20,6 +21,14 @@ with ThreadPoolExecutor(8) as ex:        # đúng đường bộ quét đi: Hist
 NL._S.update(chet=True)
 bang = {s: r for s in ma for r in [NL.dong(s)] if r}
 hong = len(bang) < 0.95 * len(ma)
+if hong:
+    r0 = requests.post('https://trading.vietcap.com.vn/api/price/symbols/getList', json={'symbols': ['HPG', 'FPT']}, headers=NL.VC, timeout=20)
+    print('Vietcap thô:', r0.status_code, r0.text[:1500])
+    for u in ('https://dchart-api.vndirect.com.vn/dchart/history?resolution=D', 'https://histdatafeed.vps.com.vn/tradingview/history?resolution=1D'):
+        try:
+            r0 = requests.get(f'{u}&symbol=VNINDEX&from={int(__import__("time").time()) - 9 * 86400}&to={int(__import__("time").time())}', headers=NL.UA, timeout=15); print(u[:40], r0.status_code, r0.text[:300])
+        except Exception as e:
+            print(u[:40], type(e).__name__)
 print(f'phủ {len(bang)}/{len(ma)} · {NL.mo_ta()} · thiếu {[s for s in ma if s not in bang][:15]}')
 vps = {}
 import requests  # noqa: E402
