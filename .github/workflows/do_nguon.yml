@@ -13,26 +13,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install -r requirements.txt
-      - uses: actions/cache/restore@v4
-        with: {path: data/ds_ma_truoc, key: ds-ma-x, restore-keys: ds-ma-}
-      - uses: actions/cache/restore@v4
-        with: {path: data/fireant_daily.json, key: fireant-daily-x, restore-keys: fireant-daily-}
-      - uses: actions/cache/restore@v4
-        with:
-          path: |
-            data/funda_raw2.json
-            data/funda_age.json
-            data/ngay_cong_bo.json
-          key: bctc-x
-          restore-keys: bctc-
-      - run: ls -la data/ds_ma_truoc data/*.json || true
-      - run: python bootstrap.py
-      - name: Công thức chỉ số
-        continue-on-error: true
-        run: python nguon_thu/thu_ratio.py
-      - name: Giá
-        continue-on-error: true
-        run: python gia_du_phong.py --dien-tap
-      - name: BCTC khi Vietcap chết (giấu quý 3 của 120 mã)
-        continue-on-error: true
-        run: python nguon_thu/thu_dem_hong.py
+      - continue-on-error: true
+        run: python nguon_thu/thu_vimo.py
