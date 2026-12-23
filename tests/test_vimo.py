@@ -50,7 +50,7 @@ def test_chup_khong_nhin_truoc_va_du_phong(tmp_path, monkeypatch):
         goi.append(('yahoo', sym))
         return s
     monkeypatch.setattr(C, 'BIEN', {k: C.BIEN[k] for k in ('us10y', 'brent', 'quang_sat')})
-    anh, chuoi = C.chup('2026-06-01', dict(fred=fred, yahoo=yahoo, stooq=lambda x: [], vcb=lambda x=None: []))
+    anh, chuoi = C.chup('2026-06-01', dict(kho_bac_my=lambda x: [], ny_fed=lambda x: [], fred=fred, yahoo=yahoo, stooq=lambda x: [], vcb=lambda x=None: []))
     assert anh['us10y']['nguon'] == 'yahoo:^TNX' and anh['us10y']['ngay_so'] == '2026-05-31'   # chỉ số trước ngày chạy
     assert anh['brent']['doi_chieu']['nguon'] == 'fred:DCOILBRENTEU'
     assert all(x[0] < '2026-06-01' for x in chuoi['brent'])
