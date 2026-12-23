@@ -7,4 +7,6 @@ assert(/\['batdau','Bắt đầu', pageBatDau\]/.test(p('p3.js')) && /const HOME
 const g = readFileSync(new URL('../site_ghep.py', import.meta.url), 'utf8');
 assert(g.indexOf("'p28.js'") > g.indexOf("'p27.js'") && g.indexOf("'p28.js'") < g.indexOf("'p7.js'"), 'p28 phải nạp trước p7');
 assert(/_khachXem\(\)\) return MA_QUEN/.test(p('p27.js')), 'dải mã cạnh ô tìm không lộ mã đang chờ mua cho khách');
+assert(/KHOA_KHACH = false/.test(s), 'web đang mở free: không che gì với khách');
+assert(/laKhach\(\) \|\| document/.test(s) && /sdt: +'0559 562 157'/.test(p('part2.js')) && !/\.cbar\{display:none\} /.test(p('part1.html').split('@media')[0]), 'thanh liên hệ phải hiện');
 console.log('OK trang khách');

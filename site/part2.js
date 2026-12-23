@@ -59,7 +59,7 @@ const LIENHE = {
   role.style.display = LIENHE.chuc ? '' : 'none';
   const sep = role.previousElementSibling;
   if (sep && sep.classList.contains('cbsep')) sep.style.display = LIENHE.chuc ? '' : 'none';
-  const ph = q('cbPh'); ph.textContent = LIENHE.sdt; ph.href = url;
+  const ph = q('cbPh'); ph.textContent = LIENHE.sdt; ph.href = 'tel:' + LIENHE.zalo; ph.removeAttribute('target');
   q('cbCta').href = url;
   if (LIENHE.nhom) {
     const a = document.createElement('a');
