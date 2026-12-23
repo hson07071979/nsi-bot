@@ -1,0 +1,15 @@
+name: Đo nguồn dữ liệu (nhánh thử)
+on:
+  push:
+    branches: ['claude/du-lieu-du-phong-2412']
+    paths: ['nguon_thu/**', '.github/workflows/do_nguon.yml']
+permissions: {contents: read}
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install requests && python nguon_thu/do_nguon.py
