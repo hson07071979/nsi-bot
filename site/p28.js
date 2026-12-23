@@ -5,12 +5,12 @@
      2. khách chưa đăng nhập: Chuông và Theo dõi vẫn hiện số thật, nhưng che tên mã; bài phân tích đọc trọn 3 mã
      3. khách đã đăng nhập: trang Bắt đầu đổi thành 3 việc làm trong ngày đầu
    Che ở đây là để mời đăng ký, KHÔNG phải bảo mật (người rành máy tính vẫn đọc được mã nguồn).
-   Tắt hết phần che: đổi KHOA_KHACH thành false.
+   24/12/2026: anh Sơn đang MỞ FREE cho mọi người, nên KHOA_KHACH = false, không che gì. Đóng/mở cả web vẫn là nút ở trang quản trị.
    Biết ai là khách: cổng đăng nhập chèn link /mo-tai-khoan cho người chưa đăng nhập; trang quản trị không có link này.
    ========================================================================== */
-const KHOA_KHACH = true, SO_BAI_THU = 3, HANG_THU = 3;
+const KHOA_KHACH = false, SO_BAI_THU = 3, HANG_THU = 3;
 const laKhach = () => !!document.querySelector('a[href="/mo-tai-khoan"]:not([data-bd])');
-const nutDK = (chu, phu) => `<a class="btn bdnut${phu ? ' ghost' : ''}" data-bd="1" href="/mo-tai-khoan">${chu || 'Đăng ký miễn phí'}</a>`;
+const nutDK = (chu, phu) => `<a class="btn bdnut${phu ? ' ghost' : ''}" data-bd="1" href="/mo-tai-khoan">${chu || 'Mở tài khoản miễn phí'}</a>`;
 const _hitKhach = lv => ((typeof LIVE !== 'undefined' && LIVE.data && LIVE.data.hits) || []).filter(h => lv.includes(h.level)).length;
 const DEN_DE = {
   XANH: ['Thuận lợi', 'Hệ thống được mua bình thường.'],
@@ -36,7 +36,7 @@ function pageBatDau(root) {
     <h1>${khach ? 'Hôm nay nên để ý mã nào, và khi nào thì nên thoát?' : 'Chào bạn. Làm 3 việc này là dùng được ngay.'}</h1>
     <p class="lead">${khach ? 'Máy quét 180 cổ phiếu mỗi phiên theo một bộ luật cố định rồi báo cho bạn. Bạn không cần biết phân tích, chỉ cần đọc.' : 'Mỗi việc khoảng một phút.'}</p>
     ${khach ? `<div class="bdhang">${nutDK()}<button type="button" class="btn ghost bdnut" data-di="hieusuat">Xem kết quả trước</button></div>
-    <p class="bdnho">Chỉ cần tên và số điện thoại. Đã có tài khoản? <a data-bd="1" href="/dang-nhap">Đăng nhập</a></p>` : ''}
+    <p class="bdnho">Web đang mở miễn phí, xem hết không cần tài khoản. Đã có tài khoản? <a data-bd="1" href="/dang-nhap">Đăng nhập</a></p>` : ''}
   </div>
   ${khach ? '' : `<ol class="card bdviec">
     ${viec('chuong', 'Bật chuông', 'Có mã đủ điều kiện là máy bạn kêu.', 'chuong')}
@@ -44,8 +44,8 @@ function pageBatDau(root) {
     ${viec('canh', 'Đọc Toàn cảnh hôm nay', 'Biết thị trường đang thuận hay xấu trước khi quyết định.', 'toancanh')}</ol>`}
   <div class="card bdnay">
     ${den ? `<div><span>Thị trường hôm nay</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small></div>` : ''}
-    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>${khach ? 'Đăng ký để biết khi có mã và xem tên mã.' : 'Xem ở Chuông báo.'}</small></div>
-    <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>${khach ? `Xem trước ${HANG_THU} mã ở trang Theo dõi.` : 'Xem ở trang Theo dõi.'}</small></div>
+    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>${khach && KHOA_KHACH ? 'Mở tài khoản để xem tên mã.' : 'Xem ở Chuông báo.'}</small></div>
+    <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>${khach && KHOA_KHACH ? `Xem trước ${HANG_THU} mã ở trang Theo dõi.` : 'Xem ở trang Theo dõi.'}</small></div>
   </div>
   </div>
 
@@ -56,18 +56,19 @@ function pageBatDau(root) {
     ${sp('canh', 'Toàn cảnh thị trường', 'Dùng khi bạn muốn biết hôm nay nên mạnh tay hay đứng ngoài.', 'Một đèn màu cho cả thị trường, kèm lý do ngắn.', 'Xem hôm nay', 'toancanh')}
   </div>
 
-  ${khach ? `<h2>Đăng ký rồi được thêm gì?</h2>
+  ${khach && KHOA_KHACH ? `<h2>Đăng ký rồi được thêm gì?</h2>
   <div class="card tblwrap"><table class="bdso"><thead><tr><th></th><th>Chưa đăng ký</th><th>Đã đăng ký</th></tr></thead><tbody>
     <tr><td>Kết quả và lịch sử lệnh, cả lãi lẫn lỗ</td><td>Xem hết</td><td>Xem hết</td></tr>
     <tr><td>Toàn cảnh thị trường</td><td>Xem hết</td><td>Xem hết</td></tr>
     <tr><td>Mã đang có tín hiệu hôm nay</td><td>Che tên mã</td><td><b>Thấy tên mã</b></td></tr>
     <tr><td>Danh sách mã chờ điểm mua</td><td>${HANG_THU} mã đầu</td><td><b>Đủ ${wl} mã</b></td></tr>
-    <tr><td>Bài phân tích từng mã</td><td>${SO_BAI_THU} mã</td><td><b>Tất cả</b></td></tr></tbody></table></div>
-  <h2>Đăng ký thế nào?</h2>
+    <tr><td>Bài phân tích từng mã</td><td>${SO_BAI_THU} mã</td><td><b>Tất cả</b></td></tr></tbody></table></div>` : ''}
+  ${khach ? `<h2>Mở tài khoản thế nào?</h2>
+  <p class="bdnho">Mở sẵn một tài khoản để khi web chỉ còn dành cho thành viên, bạn vẫn vào được.</p>
   <ol class="card bdbuoc"><li><b>Điền tên và số điện thoại.</b> Đặt một mật khẩu bạn nhớ được.</li>
     <li><b>Chờ Nguyễn Sơn duyệt.</b> Muốn nhanh thì bấm nút nhắn Zalo hiện ra sau khi gửi.</li>
     <li><b>Đăng nhập bằng số điện thoại.</b> Web sẽ chỉ bạn 3 việc đầu tiên.</li></ol>
-  <div class="bdhang">${nutDK('Đăng ký miễn phí')}</div>` : ''}
+  <div class="bdhang">${nutDK()}</div>` : ''}
 
   <h2>Câu hỏi hay gặp</h2>
   ${hoi('Có mất tiền không?', 'Hiện tại không. Web không yêu cầu bạn chuyển tiền hay cho mật khẩu tài khoản chứng khoán. Ai nhân danh web hỏi những thứ đó là lừa đảo.')}
@@ -87,14 +88,23 @@ function bdThang() {      // lấy đúng số đang hiện ở trang Hiệu su�
 /* ---------- che cho khách ---------- */
 function bdMoi(id) {
   const sap = _hitKhach(['MUA', 'MUA_DO', 'SAP_DU']);
-  const c = { chuong: [sap ? `Đang có ${sap} mã sắp đủ hoặc đủ điều kiện mua` : 'Hôm nay chưa có mã nào đủ điều kiện mua', sap ? 'Đăng ký miễn phí để xem tên mã và bật chuông.' : 'Đăng ký miễn phí để máy bạn kêu ngay khi có mã.'],
-              watchlist: ['Bạn đang xem 3 mã đầu', 'Đăng ký miễn phí để xem đủ danh sách mã chờ điểm mua.'],
-              bieudo: [`Bạn đã đọc hết ${SO_BAI_THU} bài phân tích thử`, 'Đăng ký miễn phí để đọc tất cả các mã.'] }[id];
+  const c = { chuong: [sap ? `Đang có ${sap} mã sắp đủ hoặc đủ điều kiện mua` : 'Hôm nay chưa có mã nào đủ điều kiện mua', sap ? 'Mở tài khoản miễn phí để xem tên mã và bật chuông.' : 'Mở tài khoản miễn phí để máy bạn kêu ngay khi có mã.'],
+              watchlist: ['Bạn đang xem 3 mã đầu', 'Mở tài khoản miễn phí để xem đủ danh sách mã chờ điểm mua.'],
+              bieudo: [`Bạn đã đọc hết ${SO_BAI_THU} bài phân tích thử`, 'Mở tài khoản miễn phí để đọc tất cả các mã.'] }[id];
   const e = document.createElement('div'); e.className = 'card bdmoi'; e.dataset.moi = id;
   e.innerHTML = `<div><b>${c[0]}</b><span>${c[1]}</span></div>${nutDK()}<a data-bd="1" href="/dang-nhap">Đã có tài khoản</a>`;
   return e;
 }
+/* nút Mở tài khoản: máy tính nằm trên đầu trang, điện thoại nằm trong thanh liên hệ ở đáy. Chỉ hiện với người chưa đăng nhập. */
+function thanhLienHe() {
+  if (!laKhach() || document.querySelector('.mtk')) return;
+  document.body.classList.add('chuadn');
+  const nut = l => { const a = document.createElement('a'); a.className = l; a.href = '/mo-tai-khoan'; a.dataset.bd = 1; a.textContent = 'Mở tài khoản'; return a; };
+  document.getElementById('themebtn').before(nut('btn mtk'));
+  document.getElementById('cbActs').append(nut('cbcta cbmo'));
+}
 function bdChe() {
+  thanhLienHe();
   if (!KHOA_KHACH || typeof laQuanTri === 'function' && laQuanTri() || !laKhach()) return;
   document.body.classList.add('khach');
   for (const id of ['chuong', 'watchlist']) {
