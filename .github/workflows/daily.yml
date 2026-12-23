@@ -86,6 +86,25 @@ jobs:
               except Exception as e:
                   print(f'  hoi {sym} khong duoc: {e}')
 
+          # 24/12/2026: hoi them nen VN-Index cua VNDIRECT / VPS. FireAnt chet hoac ra cham thi van biet da co phien moi
+          # -> van dung trang, buoc "Bù giá" noi phien thieu. Truoc day FireAnt cham = tuong la "trang da moi roi".
+          try:
+              import time
+              vnd = ''
+              for u in ('https://dchart-api.vndirect.com.vn/dchart/history?resolution=D', 'https://histdatafeed.vps.com.vn/tradingview/history?resolution=1D'):
+                  try:
+                      j = get(f'{u}&symbol=VNINDEX&from={int(time.time()) - 12 * 86400}&to={int(time.time())}')
+                      if j.get('t'):
+                          vnd = dt.datetime.utcfromtimestamp(j['t'][-1]).date().isoformat()
+                          break
+                  except Exception as e:
+                      print(f'  {u.split("/")[2]}: {type(e).__name__}')
+              if vnd > phien and vnd <= to:
+                  print(f'  FireAnt: {phien or "khong tra loi"} · nguon VN-Index da co {vnd} -> lay {vnd}')
+                  phien = vnd
+          except Exception as e:
+              print(f'  hoi nen VN-Index khong duoc: {e}')
+
           # 2. Trang dang dang phien nao, va ban do co day du khong
           asof, cover, t = '', None, {}
           try:
@@ -173,7 +192,7 @@ jobs:
     # goi deu dung lai 14 phut du 19:30 da dang xong. Nay chi BAM TAY moi ep chay.
     if: (github.event_name == 'workflow_dispatch' && (github.event.inputs.nguon || 'tay') == 'tay') || needs.kiem.outputs.bo_qua != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
 
     steps:
       - name: Lấy mã nguồn
@@ -218,9 +237,20 @@ jobs:
           key: fireant-daily-${{ github.run_id }}
           restore-keys: fireant-daily-
 
+      # 24/12/2026: FireAnt hỏng KHÔNG còn dừng cả bản dựng — bước sau nối phiên thiếu bằng VNDIRECT / Vietstock / CafeF.
+      # fireant.py chỉ ghi file khi đủ độ phủ, nên hỏng giữa chừng thì bản cache lượt trước còn nguyên.
       - name: Cào giá và dòng tiền (FireAnt)
-        timeout-minutes: 60
+        id: fireant
+        continue-on-error: true
+        timeout-minutes: 40
         run: python fireant.py
+
+      - name: Bù giá bằng nguồn dự phòng nếu FireAnt hỏng, chậm hoặc thiếu mã
+        timeout-minutes: 20
+        env:
+          FIREANT_KQ: ${{ steps.fireant.outcome }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python gia_du_phong.py || [ "$FIREANT_KQ" = success ]      # nguồn chính tốt thì lỗi ở bước dự phòng không được làm hỏng bản dựng
 
       # Cất ngay sau khi cào xong (trước các bước kiểm tra) — lượt bị chặn đăng vẫn giữ được dữ liệu.
       - name: Cất bản FireAnt
@@ -278,6 +308,9 @@ jobs:
           restore-keys: bctc-
 
       - name: Cào báo cáo tài chính (Vietcap IQ)
+        id: vietcap
+        continue-on-error: true      # 24/12/2026: hỏng thì bước "BCTC dự phòng" bên dưới quyết định có đi tiếp được không
+        timeout-minutes: 40
         run: python fetch_funda.py
 
       # Bien the C (anh Son chot 09/10/2026): ngay ban DAU cua BCTC quy tu Vietstock +
@@ -288,6 +321,13 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         run: python fetch_ngay_cong_bo.py
+
+      - name: BCTC dự phòng (Vietcap hỏng, thiếu mã, hoặc ra quý mới chậm)
+        timeout-minutes: 25
+        env:
+          VIETCAP_KQ: ${{ steps.vietcap.outcome }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python bctc_du_phong.py || [ "$VIETCAP_KQ" = success ]      # nguồn chính tốt thì lỗi ở bước dự phòng không được làm hỏng bản dựng
 
       - name: Cất BCTC đêm nay cho đêm sau
         uses: actions/cache/save@v4

@@ -46,6 +46,19 @@ HANG_HOA = [
 ]
 
 
+# mỗi chỉ tiêu VN được phép cũ bao nhiêu ngày (theo nhịp công bố thật) trước khi trang ghi "số cũ"
+HAN_NGAY = dict(ls_huy_dong_vn=10, ls_tu_nhan_vn=10, ls_lien_nh_vn=7, tpcp_10y_vn=7, ls_cho_vay_vn=45, tin_dung_vn=45, cpi_vn=45, dau_tu_cong_vn=45,
+                gdp_vn=120, von_ngoai_vn=5)
+
+
+def tuoi(ngay, hom=None):
+    import datetime as dt
+    try:
+        return ((hom or (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=7)).date()) - dt.date.fromisoformat(str(ngay)[:10])).days
+    except Exception:
+        return None
+
+
 def _doc(p):
     try:
         return json.load(open(p, encoding='utf-8'))
@@ -138,18 +151,18 @@ def vi_mo():
         b = (Q.get('bien') or {}).get(k)
         if b and b.get('gia_tri') is not None:
             qt.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv=b.get('dv'), xu=b.get('xu_huong'), z=b.get('z'),
-                           thay_doi=b.get('thay_doi'), do=b.get('do') or ('diem' if b.get('dv') == '%' else 'pct'), nguon=b.get('nguon')))
+                           thay_doi=b.get('thay_doi'), do=b.get('do') or ('diem' if b.get('dv') == '%' else 'pct'), nguon=b.get('nguon'), ngay=b.get('ngay_so'), cu=bool(b.get('giu'))))
     vn = []
     for k in VN:
         b = (V.get('bien') or {}).get(k)
         if b and b.get('gia_tri') is not None:
             vn.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv=b.get('dv'), ky=b.get('ky'), ngay=b.get('ngay'),
                            xu=b.get('xu_huong'), nguon=b.get('nguon'), ly_do=b.get('ly_do'),
-                           cu=bool(b.get('loi'))))      # 'loi' = lần cào gần nhất không lấy được, đang giữ số cũ
+                           cu=(tuoi(b.get('ngay')) or 0) > HAN_NGAY.get(k, 45)))      # 24/12/2026: 'cũ' = quá nhịp công bố, không phải "lần cào vừa rồi không thấy tin mới"
     LS = _doc(os.path.join(HERE, 'data', 'vi_mo_lai_suat.json'))
     if LS and LS.get('quoc_doanh') and LS.get('tu_nhan'):       # 21/12/2026: hai số từ bảng niêm yết, thay số lấy ở tiêu đề báo
         b = lambda k, ten, f, n: dict(k=k, ten=ten, gt=LS[f], dv='%/năm', ky=LS['ngay'][5:7] + '/' + LS['ngay'][:4], ngay=LS['ngay'], xu=LS.get('xu_' + f),
-                                      nguon=f'Niêm yết tại quầy, trung vị {n} ngân hàng', cu=False,
+                                      nguon=f'Niêm yết tại quầy, trung vị {n} ngân hàng', cu=(tuoi(LS['ngay']) or 0) > HAN_NGAY[k],
                                       ly_do=', '.join(f'{t} {v:g}%'.replace('.', ',') for t, v in LS['chi_tiet'][f].items()))
         vn = [b('ls_huy_dong_vn', 'Lãi tiết kiệm 12 tháng, ngân hàng quốc doanh', 'quoc_doanh', 4),
               b('ls_tu_nhan_vn', 'Lãi tiết kiệm 12 tháng, ngân hàng tư nhân', 'tu_nhan', len(LS['chi_tiet']['tu_nhan']))] + [x for x in vn if x['k'] != 'ls_huy_dong_vn']
@@ -158,7 +171,7 @@ def vi_mo():
         b = (Q.get('bien') or {}).get(k)
         if b and b.get('gia_tri') is not None:
             hh.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv=b.get('dv'), xu=b.get('xu_huong'), z=b.get('z'),
-                           thay_doi=b.get('thay_doi'), mo_ta=mo_ta, ma=[dict(ma=m, chieu=c) for m, c in ma]))
+                           thay_doi=b.get('thay_doi'), mo_ta=mo_ta, ngay=b.get('ngay_so'), cu=bool(b.get('giu')), ma=[dict(ma=m, chieu=c) for m, c in ma]))
     return dict(ngay_qt=Q.get('ngay'), ngay_vn=V.get('ngay'), quoc_te=qt, vn=vn, hang_hoa=hh)
 
 
@@ -181,6 +194,18 @@ def khoi_ngoai(ro):
     return dict(chuoi=chuoi, rong20=round(sum(v for _, v in chuoi[-20:]), 1), rong60=round(sum(v for _, v in chuoi), 1),
                 mua_rong=top(True), ban_rong=top(False),
                 ghi='Giá trị ròng ≈ (khối lượng mua − bán của nhà đầu tư nước ngoài) × giá đóng cửa, toàn sàn HOSE + HNX.')
+
+
+def von_ngoai(M, K):
+    """Khối ngoại từ đầu tháng: cộng từ dữ liệu giao dịch của chính NSI, thay số lấy ở tiêu đề báo (24/12/2026)."""
+    if not K or not K.get('chuoi'):
+        return
+    d = K['chuoi'][-1][0]
+    thang = [v for x, v in K['chuoi'] if x[:7] == d[:7]]
+    v = round(sum(thang) / 1000, 2)
+    r = dict(k='von_ngoai_vn', ten='Khối ngoại mua/bán ròng từ đầu tháng', gt=v, dv='nghìn tỷ đồng', ky=f'{d[8:10]}/{d[5:7]}/{d[:4]}', ngay=d,
+             xu='tang' if v > 0 else 'giam', nguon='NSI tính từ dữ liệu giao dịch', ly_do=f'Cộng {len(thang)} phiên của tháng, HOSE + HNX.', cu=False)
+    M['vn'] = [x for x in M['vn'] if x['k'] != 'von_ngoai_vn'] + [r]
 
 
 def doc_nhanh(D, B, M, K):
@@ -221,6 +246,10 @@ def chay(ghi=True):
     D = dinh_gia(ds, ls12, next((x['gt'] for x in M['vn'] if x['k'] == 'ls_tu_nhan_vn'), None))
     B = buc_tranh(ds)
     K = khoi_ngoai([x['ma'] for x in ds])
+    von_ngoai(M, K)
+    cu = [x['ten'] for x in M['vn'] + M['quoc_te'] + M['hang_hoa'] if x.get('cu')]
+    if cu:
+        print('::warning::Toàn cảnh: số quá hạn công bố:', '; '.join(cu))
     R = dict(ngay=I.get('ngay'), cap_nhat=I.get('ngay'), dinh_gia=D, buc_tranh=B, vi_mo=M, khoi_ngoai=K,
              doc_nhanh=doc_nhanh(D, B, M, K))
     # 13/12/2026: nhận định viết mỗi ngày (toan_canh_gemini.py) — chỉ gắn khi đúng ngày số liệu và đạt khung

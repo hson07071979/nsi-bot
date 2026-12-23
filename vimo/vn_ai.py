@@ -494,6 +494,11 @@ def main(argv: list[str]) -> int:
                                      ly_do=f'Trung vị niêm yết tại quầy của 4 ngân hàng quốc doanh {ls["quoc_doanh"]}%.', nguon='Bảng niêm yết các ngân hàng')
     except (OSError, ValueError, KeyError):
         pass
+    # 24/12/2026: hai biến này đã có nguồn gốc mỗi ngày (vn_ngay.py) — còn mới thì không để tiêu đề báo ghi đè
+    for k in ('ls_lien_nh_vn', 'tpcp_10y_vn'):
+        c = cu.get(k) or {}
+        if c.get('truc_tiep') and (date.fromisoformat(ngay) - date.fromisoformat(str(c['ngay'])[:10])).days <= 10:
+            moi[k] = dict(gia_tri=c['gia_tri'], ky=c['ky'], ngay_cong_bo=c['ngay'], xu_huong=c['xu_huong'], ly_do=c.get('ly_do'), nguon=c['nguon'])
     con = [k for k in BIEN if k not in moi]
     if con:
         tin = {k: tin_rss(k, ngay) for k in con}

@@ -8,6 +8,11 @@ on:
     - cron: '23 0 * * *'         # 07h23 giờ VN, mọi ngày (hàng hoá thế giới giao dịch cả khi VN nghỉ)
     - cron: '47 1 * * *'         # 08h47 lưới dự phòng
     - cron: '13 3 * * *'         # 10h13 lưới dự phòng thứ hai (bước kiểm tra bỏ qua nếu sáng đã cào)
+  # 24/12/2026: lịch của GitHub thực tế nổ lúc 12h–14h, có hôm 2h sáng. Lượt "Cập nhật" lại được đồng hồ ảo gọi đúng 7h30 →
+  # bám theo nó: xong lượt đó là cào vĩ mô ngay. Bước kiểm tra bên dưới bỏ qua nếu sáng nay đã cào.
+  workflow_run:
+    workflows: ['Cập nhật Nguyễn Sơn Invest']
+    types: [completed]
   workflow_dispatch:
     inputs:
       ep_vn:
@@ -43,7 +48,7 @@ jobs:
         id: kiem
         run: |
           H=$(TZ=Asia/Ho_Chi_Minh date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"ngay\": \"$H\"" _data/port/state/vi_mo/moi_nhat.json 2>/dev/null; then
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && grep -q "\"ngay\": \"$H\"" _data/port/state/vi_mo/moi_nhat.json 2>/dev/null; then
             echo "Hôm nay đã cào rồi"; echo "chay=0" >> $GITHUB_OUTPUT
           else echo "chay=1" >> $GITHUB_OUTPUT; fi
       - name: Cào
@@ -59,6 +64,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python vimo/vn_ai.py _data/port/state/vi_mo ${{ github.event.inputs.ep_vn == 'co' && '--ep' || '' }}
+      - name: Liên ngân hàng (NHNN) và trái phiếu 10 năm (VIRA) — nguồn gốc, không AI
+        if: steps.kiem.outputs.chay == '1'
+        continue-on-error: true
+        run: python vimo/vn_ngay.py _data/port/state/vi_mo
       - name: Ghi về port-data
         if: steps.kiem.outputs.chay == '1'
         run: |

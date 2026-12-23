@@ -113,12 +113,12 @@ function tcViMo(M) {
   const so = x => `${ptF1(x.gt, x.dv === 'đồng' ? 0 : (Math.abs(x.gt) >= 100 ? 1 : 2))} <span class="muted">${esc(x.dv || '')}</span>`;
   const vn = M.vn.length ? tcBang(M.vn, [
     ['Việt Nam', x => esc(x.ten)],
-    ['Mới nhất', so], ['Kỳ', x => esc(x.ky || '')], ['Xu hướng', xu],
+    ['Mới nhất', so], ['Kỳ', x => esc(x.ky || '') + (x.cu ? ` <span class="pill VANG" title="Quá nhịp công bố thông thường, chưa có số mới hơn">số cũ</span>` : '')], ['Xu hướng', xu],
     ['Nguồn', x => `<span class="muted" title="${esc(x.ly_do || '')}">${esc((x.nguon || '').replace(/\s*\(tin RSS\)/, ''))}</span>`]], true) : '';
   const qt = M.quoc_te.length ? tcBang(M.quoc_te, [
-    ['Quốc tế', x => esc(x.ten)], ['Mới nhất', so], ['20 phiên', x => x.thay_doi == null ? '—' : (x.do === 'diem' ? (x.thay_doi >= 0 ? '+' : '−') + ptF1(Math.abs(x.thay_doi), 2) + ' điểm' : ptPc(x.thay_doi / 100))],
+    ['Quốc tế', x => esc(x.ten) + (x.cu ? ` <span class="pill VANG" title="Nguồn hỏng hôm nay, đang giữ số ngày ${esc(x.ngay || '')}">số cũ</span>` : '')], ['Mới nhất', so], ['20 phiên', x => x.thay_doi == null ? '—' : (x.do === 'diem' ? (x.thay_doi >= 0 ? '+' : '−') + ptF1(Math.abs(x.thay_doi), 2) + ' điểm' : ptPc(x.thay_doi / 100))],
     ['Xu hướng', xu]], true) : '';
-  return `<div class="ptgrid2"><div>${vn}<div class="ptnote">Lãi tiết kiệm: trung vị bảng niêm yết tại quầy. Cho vay, tín dụng và các chỉ tiêu còn lại: NSI đọc từ báo cáo Cục Thống kê và tin tức (cập nhật ${esc((M.ngay_vn || '').split('-').reverse().join('/'))}). Mỗi chỉ tiêu giữ số của tin gần nhất cho tới khi có số mới. Rê chuột vào nguồn để xem câu gốc.</div></div>
+  return `<div class="ptgrid2"><div>${vn}<div class="ptnote">Cập nhật hằng ngày: lãi tiết kiệm (bảng niêm yết ngân hàng), liên ngân hàng (Ngân hàng Nhà nước), trái phiếu 10 năm (VIRA), khối ngoại (NSI tính). CPI, GDP theo kỳ công bố của Cục Thống kê; lãi cho vay, tín dụng, đầu tư công đọc từ tin tức, giữ tới khi có số mới. Rê chuột vào nguồn để xem câu gốc.</div></div>
     <div>${qt}<div class="ptnote">FRED, Yahoo Finance · cập nhật ${esc((M.ngay_qt || '').split('-').reverse().join('/'))}. Lãi suất Mỹ và đồng đô la mạnh lên thường kéo khối ngoại rút khỏi thị trường mới nổi.</div></div></div>`;
 }
 

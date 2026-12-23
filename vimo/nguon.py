@@ -119,4 +119,27 @@ def vcb_usd() -> list[tuple[str, float]]:
     return doc_xml_vcb(r.text) if r is not None else []
 
 
-NGUON = dict(fred=fred, yahoo=yahoo, stooq=stooq, vcb=lambda _=None: vcb_usd())
+def kho_bac_my(cot: str) -> list[tuple[str, float]]:
+    """Bộ Tài chính Mỹ — đường cong lợi suất ngày (nguồn gốc của DGS2/DGS10 trên FRED)."""
+    out = []
+    nam = datetime.now(VN).year
+    for y in (nam - 1, nam):
+        r = _get(f'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all',
+                 {'type': 'daily_treasury_yield_curve', 'field_tdr_date_value': y, 'page': '', '_format': 'csv'}, tries=2)
+        for d in csv.DictReader(io.StringIO(r.text)) if r is not None else []:
+            m, v = re.match(r'(\d{2})/(\d{2})/(\d{4})', d.get('Date') or ''), _so(d.get(cot))
+            if m and v is not None:
+                out.append((f'{m.group(3)}-{m.group(1)}-{m.group(2)}', v))
+    return sorted(out)
+
+
+def ny_fed(loai: str) -> list[tuple[str, float]]:
+    """Fed New York — lãi suất qua đêm hiệu dụng (nguồn gốc của DFF)."""
+    r = _get(f'https://markets.newyorkfed.org/api/rates/unsecured/{loai}/last/400.json', tries=2)
+    try:
+        return sorted((x['effectiveDate'], float(x['percentRate'])) for x in r.json()['refRates']) if r is not None else []
+    except (ValueError, KeyError, TypeError):
+        return []
+
+
+NGUON = dict(kho_bac_my=kho_bac_my, ny_fed=ny_fed, fred=fred, yahoo=yahoo, stooq=stooq, vcb=lambda _=None: vcb_usd())

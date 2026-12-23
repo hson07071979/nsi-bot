@@ -32,9 +32,9 @@ NGUONG_Z = 0.5
 # ten, don vi, kieu ('ngay' | 'thang'), cach do thay doi ('pct' | 'diem'), nguon theo thu tu uu tien
 BIEN = {
     # ---- quốc tế: lãi suất, đô la, rủi ro
-    'us10y': dict(ten='Lợi suất trái phiếu Mỹ 10 năm', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DGS10'), ('yahoo', '^TNX')]),
-    'us2y': dict(ten='Lợi suất trái phiếu Mỹ 2 năm', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DGS2')]),
-    'fed': dict(ten='Lãi suất qua đêm Fed (hiệu dụng)', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DFF')]),
+    'us10y': dict(ten='Lợi suất trái phiếu Mỹ 10 năm', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DGS10'), ('kho_bac_my', '10 Yr'), ('yahoo', '^TNX')]),
+    'us2y': dict(ten='Lợi suất trái phiếu Mỹ 2 năm', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DGS2'), ('kho_bac_my', '2 Yr')]),
+    'fed': dict(ten='Lãi suất qua đêm Fed (hiệu dụng)', dv='%', kieu='ngay', do='diem', nguon=[('fred', 'DFF'), ('ny_fed', 'effr')]),
     'dxy': dict(ten='Chỉ số đô la Mỹ (DXY)', dv='điểm', kieu='ngay', do='pct', nguon=[('yahoo', 'DX-Y.NYB'), ('stooq', 'dx.f')]),
     'usd_rong': dict(ten='Đô la Mỹ so với rổ rộng (Fed)', dv='điểm', kieu='ngay', do='pct', nguon=[('fred', 'DTWEXBGS')]),
     'usdvnd': dict(ten='Tỷ giá USD/VND', dv='đồng', kieu='ngay', do='pct', nguon=[('yahoo', 'VND=X'), ('stooq', 'usdvnd'), ('vcb', '')]),
@@ -136,6 +136,23 @@ def chup(ngay: str, lay=None) -> tuple[dict, dict]:
 COT = ['ngay'] + [f'{k}{h}' for k in BIEN for h in ('', '_tdoi', '_z')]
 
 
+def giu_cu(state: Path, ngay: str, anh: dict) -> list[str]:
+    """24/12/2026: biến mà mọi nguồn sáng nay đều hỏng thì giữ số của lượt trước (đúng ngày số liệu cũ), đánh dấu `giu`.
+    Trước đây biến đó biến mất khỏi trang. Quá hạn (gấp đôi CU_QUA) thì thôi, để trống."""
+    try:
+        cu = json.loads((state / 'moi_nhat.json').read_text(encoding='utf-8')).get('bien') or {}
+    except (OSError, json.JSONDecodeError):
+        return []
+    ds = []
+    for k, r in anh.items():
+        c = cu.get(k) or {}
+        if r.get('gia_tri') is None and c.get('gia_tri') is not None and c.get('ngay_so') and \
+           (datetime.fromisoformat(ngay) - datetime.fromisoformat(c['ngay_so'])).days <= 2 * CU_QUA[BIEN[k]['kieu']]:
+            anh[k] = dict(c, giu=c.get('giu') or ngay)
+            ds.append(k)
+    return ds
+
+
 def ghi(state: Path, ngay: str, anh: dict, chuoi: dict) -> None:
     state.mkdir(parents=True, exist_ok=True)
     p = state / 'so_vi_mo.csv'
@@ -171,6 +188,9 @@ def main(argv: list[str]) -> int:
     state = Path(argv[1] if len(argv) > 1 else 'port/state/vi_mo')
     ngay = argv[argv.index('--ngay') + 1] if '--ngay' in argv else datetime.now(NG.VN).date().isoformat()
     anh, chuoi = chup(ngay)
+    giu = giu_cu(state, ngay, anh)
+    if giu:
+        print(f'::warning::Vĩ mô quốc tế: mọi nguồn hỏng, giữ số lượt trước cho {" ".join(giu)}')
     ghi(state, ngay, anh, chuoi)
     ok = [k for k, r in anh.items() if r.get('gia_tri') is not None]
     print(f'vĩ mô {ngay}: lấy được {len(ok)}/{len(anh)} biến')
