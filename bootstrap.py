@@ -86,7 +86,7 @@ def cap_nhat_san(ex):
     """24/12/2026: bản lượt trước không biết mã mới lên sàn / chuyển sàn. Đối chiếu với danh sách VNDIRECT (đang niêm yết),
     chỉ khi nguồn đó đầy đủ. Không xoá mã nào: mã đã huỷ niêm yết vẫn cần cho backtest."""
     import pandas as pd
-    from nguon.chung import goi
+    from nguon_dp.chung import goi
     j = goi('https://api-finfo.vndirect.com.vn/v4/stocks', params={'q': 'type:STOCK~status:LISTED', 'size': 3000}, ten='vndirect')
     ds = {x['code']: {'HOSE': 'HSX'}.get(x['floor'], x['floor']) for x in (j or {}).get('data') or [] if x.get('floor') in ('HOSE', 'HNX', 'UPCOM')}
     if sum(1 for v in ds.values() if v != 'UPCOM') < 300:
@@ -183,7 +183,7 @@ def _cuoi(x):
 
 
 def step_vnindex():
-    """DNSE (chính). DNSE hỏng, hoặc chậm hơn nguồn khác một phiên -> nối phiên thiếu bằng nguon/vnindex.py (24/12/2026)."""
+    """DNSE (chính). DNSE hỏng, hoặc chậm hơn nguồn khác một phiên -> nối phiên thiếu bằng nguon_dp/vnindex.py (24/12/2026)."""
     import requests
     to = int(time.time())
     url = ('https://api.dnse.com.vn/chart-api/v2/ohlcs/index'
@@ -202,7 +202,7 @@ def step_vnindex():
         except Exception as e:
             print(f'  DNSE lỗi lần {attempt+1}: {e}')
             time.sleep(5 * (attempt + 1))
-    from nguon import vnindex as N
+    from nguon_dp import vnindex as N
     nguon = 'DNSE'
     cu = out
     if cu is None:

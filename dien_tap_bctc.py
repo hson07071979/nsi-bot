@@ -1,7 +1,8 @@
-# giả lập đêm Vietcap chết giữa mùa BCTC: 120 mã bị giấu quý mới nhất; chạy đúng bctc_du_phong.py rồi so với số thật
+"""DIỄN TẬP: đêm Vietcap chết giữa mùa BCTC. Giấu quý mới nhất của 90 mã (tạm), chạy đúng bctc_du_phong.py rồi so với số thật.
+Ghi đè data/funda_raw2.json và data/universe.json tại chỗ → CHỈ chạy trong kiem_nguon.yml, không chạy trong dây chuyền tối."""
 import json, os, sys, random, copy, subprocess
 sys.path.insert(0, '.')
-from nguon import bctc as B
+from nguon_dp import bctc as B
 import prep
 raw = json.load(open('data/funda_raw2.json')); uni = json.load(open('data/universe.json')); that = copy.deepcopy(raw)
 random.seed(7); lk = 'FPT HPG VCB BID SSI VND BVH VHM VIC MWG GAS STB TCB VCI HAG KDH PVT CTD DGW PNJ MSN VNM SAB GMD SHS PVS NVL DXG'.split()
@@ -27,3 +28,4 @@ for s in giau:
     if not ok: xau.append((s, A[k].get(f), C[k].get(f), A[k].get('isa22'), C[k].get('isa22')))
 print(f'90 mã bị giấu quý: dựng đúng {dung}, sai {sai}, chưa dựng được {thieu}', xau[:6]); print('30 mã không giấu: đổi số', sum(1 for s in giu if m[s]['is'] != that[s]['is']))
 P = prep.parse_funda('data/funda_raw2.json'); print('prep đọc được', len(P), 'mã; FPT quý cuối', {k: P['FPT'][-1].get(k) for k in ('y', 'q', 'rev', 'npat', 'cfo', 'avail', 'thieu_phan')})
+sys.exit(1 if sai > 3 or dung < 75 else 0)

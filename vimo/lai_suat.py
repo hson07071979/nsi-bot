@@ -4,6 +4,8 @@
 Trước đây lấy từ tiêu đề báo nên nhảy 10 → 9,1 → 8,6 → 5,5% tuỳ bài nói về ngân hàng nào, có cộng ưu đãi hay không.
 Nay đọc bảng "tại quầy" (lãi thường, không tính bậc tiền gửi lớn) của trang so sánh, lấy TRUNG VỊ từng nhóm.
 Không dùng AI. Bảng thiếu ngân hàng, số vô lý, hoặc lệch quá xa bản trước → không ghi, giữ số cũ.
+24/12/2026: ba nguồn (Cake, trang dữ liệu CafeF, file dữ liệu của CafeF). Hai nguồn đầu cùng đọc được mà lệch nhau > 0,3 điểm
+→ không ghi, chờ người xem. (24hMoney, Techcombank niêm yết lãi TRỰC TUYẾN, cao hơn tại quầy ~0,5 điểm: không dùng lẫn.)
 
 Dùng:  python vimo/lai_suat.py <thư mục state>   → <state>/lai_suat.json
 """
@@ -18,7 +20,9 @@ from pathlib import Path
 import requests
 
 URL = 'https://cake.vn/tin-tuc/tai-chinh/lai-suat-gui-tiet-kiem-ngan-hang-nao-cao-nhat'
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; nsi-vimo/1.0)'}
+CAFEF = 'https://cafef.vn/du-lieu/lai-suat-ngan-hang.chn'
+CAFEF_JSON = 'https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/Liveboard/all_banks_interest_rates.json'
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/128.0 Safari/537.36'}
 QUOC_DOANH = {'agribank': 'Agribank', 'bidv': 'BIDV', 'vietcombank': 'Vietcombank', 'vietinbank': 'VietinBank'}
 # ngân hàng tư nhân lớn trong nước; không gồm ngân hàng nước ngoài, ngân hàng đang tái cơ cấu
 TU_NHAN = {'acb': 'ACB', 'mbbank': 'MB', 'mb': 'MB', 'techcombank': 'Techcombank', 'vpbank': 'VPBank', 'sacombank': 'Sacombank', 'shb': 'SHB',
@@ -51,6 +55,53 @@ def bang(trang):
     return {}
 
 
+def bang_json(j):
+    """File dữ liệu CafeF: {Data: [{name, interestRates: [{deposit: 12, value}]}]} → {tên chuẩn hoá: lãi 12 tháng}."""
+    ra = {}
+    for x in (j or {}).get('Data') or []:
+        v = next((r.get('value') for r in x.get('interestRates') or [] if r.get('deposit') == 12), None)
+        if v and 1 <= float(v) <= 15:
+            ra[re.sub(r'[^a-z0-9]', '', str(x.get('name')).lower())] = float(v)
+    return ra
+
+
+def lay():
+    """[(tên nguồn, url, bảng)] của mọi nguồn đọc được."""
+    ra = []
+    for ten, url, doc in (('Cake', URL, lambda r: bang(r.text)), ('CafeF', CAFEF, lambda r: bang(r.text)), ('CafeF dữ liệu', CAFEF_JSON, lambda r: bang_json(r.json()))):
+        try:
+            h = requests.get(url, headers=UA, timeout=40)
+            h.raise_for_status()
+            h.encoding = 'utf-8'
+            b = doc(h)
+            if tinh(b)[0]:
+                ra.append((ten, url, b))
+            else:
+                print(f'  {ten}: {tinh(b)[1]}')
+        except Exception as e:
+            print(f'  {ten}: {type(e).__name__}: {str(e)[:100]}')
+        if len(ra) == 2:
+            break
+    return ra
+
+
+def chon(ds, cu=None):
+    """→ (bản ghi | None, lý do). Nguồn đầu đọc được, đối chứng bằng nguồn thứ hai nếu có."""
+    if not ds:
+        return None, 'cả ba nguồn đều không đọc được'
+    ten, url, b = ds[0]
+    r, ly = tinh(b, cu)
+    if not r:
+        return None, ly
+    if len(ds) > 1:
+        r2 = tinh(ds[1][2])[0]
+        if any(abs(r[k] - r2[k]) > 0.3 for k in ('quoc_doanh', 'tu_nhan')):
+            return None, f'{ten} {r["quoc_doanh"]}/{r["tu_nhan"]} lệch {ds[1][0]} {r2["quoc_doanh"]}/{r2["tu_nhan"]}'
+        r['doi_chung'] = ds[1][0]
+    r['nguon'] = url
+    return r, None
+
+
 def tinh(b, cu=None):
     """→ (bản ghi | None, lý do bỏ)."""
     q = {QUOC_DOANH[k]: v for k, v in b.items() if k in QUOC_DOANH}
@@ -71,10 +122,7 @@ def main(a):
     except Exception:
         cu = None
     try:
-        h = requests.get(URL, headers=UA, timeout=40)
-        h.raise_for_status()
-        h.encoding = 'utf-8'
-        r, ly = tinh(bang(h.text), cu)
+        r, ly = chon(lay(), cu)
     except Exception as e:
         r, ly = None, f'{type(e).__name__}: {str(e)[:120]}'
     if not r:

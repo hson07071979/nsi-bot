@@ -86,7 +86,7 @@ def thanh_khoan(data, ma):
 
 def doi_chung(rows, data, ngay, n=30):
     """So giá đóng cửa + khối lượng khớp với một nguồn KHÁC cho n mã thanh khoản nhất. -> (đạt?, mô tả)"""
-    from nguon import gia
+    from nguon_dp import gia
     ma = [s for s in thanh_khoan(data, [s for s in rows if s in data]) if rows[s].get('_khop')][:n]
     with ThreadPoolExecutor(4) as p:
         kq = [(s, x) for s, x in zip(ma, p.map(lambda s: gia.dong_cua(s, ngay), ma)) if x]
@@ -98,7 +98,7 @@ def doi_chung(rows, data, ngay, n=30):
 
 def lay_phien(ngay, data, song, nho):
     """Dòng của mọi mã cho phiên `ngay`: thử lần lượt từng nguồn tới khi ĐỦ PHỦ và KHỚP đối chứng. -> (rows, nguồn, mô tả) hoặc None"""
-    from nguon import gia
+    from nguon_dp import gia
     can = sorted(song)
     tung_ma = lambda fn: (lambda: {s: r for s, r in nho_lay(fn, can, ngay, nho).items()})
     for ten, fn in (('VNDIRECT', lambda: gia.vndirect(ngay)), ('Vietstock', tung_ma(gia.vietstock)), ('CafeF', tung_ma(gia.cafef))):
@@ -172,7 +172,7 @@ def bu(raw, ngay_can, san):
 
 def bu_so_lenh(data, san, tu_ngay):
     """Số lệnh đặt mua/bán (Điều kiện 9) cho mã thanh khoản ở các phiên >= tu_ngay còn trống. Không có thì để trống, không điền 0."""
-    from nguon import gia
+    from nguon_dp import gia
     viec = []
     for s in thanh_khoan(data, dang_song(data, max(c['d'][-1] for c in data.values() if c['d']))):
         c = data[s]
@@ -196,7 +196,7 @@ def bu_so_lenh(data, san, tu_ngay):
 
 def va_lo(raw, san):
     """FireAnt sống nhưng vài mã thanh khoản thiếu phiên cuối: vá riêng từng mã từ VNDIRECT (nguồn này cũng phải có giao dịch thật)."""
-    from nguon import gia
+    from nguon_dp import gia
     data = raw['data']; cuoi = max(c['d'][-1] for c in data.values() if c['d'])
     thieu = [s for s in dang_song(data, cuoi) if data[s]['d'][-1] < cuoi and statistics.median([x or 0 for x in data[s]['TotalValue'][-20:]]) >= THANH_KHOAN]
     if not thieu or len(thieu) > 60:
@@ -243,7 +243,7 @@ def main():
     if len(can) > 15:
         sys.exit(f'HỎNG: thiếu {len(can)} phiên — quá dài để nối bằng nguồn dự phòng, cần xem lại tay.')
     bc = bu(raw, can, san)
-    from nguon.chung import LOI, bao
+    from nguon_dp.chung import LOI, bao
     if bc is None:
         suc_khoe(source='FireAnt + VNDIRECT + Vietstock + CafeF', status='FAIL', latest_session=cuoi, last_error='không nguồn nào đạt: ' + '; '.join(f'{k} ×{v}' for k, v in LOI.most_common(4)))
         bao('Giá ngày: cả bốn nguồn hỏng', f'Không lấy được phiên {can[0]} từ FireAnt, VNDIRECT, Vietstock, CafeF. Web giữ bản phiên {cuoi}.')
@@ -298,13 +298,14 @@ def dien_tap(n=2):
             xau = sorted(((abs(thu['data'][s][k][-1] / that[s][k][-1] - 1), s, san.get(s), that[s][k][-1], thu['data'][s][k][-1]) for s in L if that[s][k][-1] and thu['data'][s][k][-1]), reverse=True)[:7]
             if xau and xau[0][0] > 0.005: print('     lệch nhất:', [(s, x, f'{e:.2%}', a, b) for e, s, x, a, b in xau if e > 0.005])
             print(f'  {k:20s} {tot}/{len(e)} mã lệch < 0,5% · lệch lớn nhất {max(e):.2%}' if e else f'  {k}: không có')
-            if k in ('PriceClose', 'PriceBasic', 'Volume', 'TotalValue') and e and tot < 0.97 * len(e): hong = True
+            # thoả thuận HNX mỗi nguồn tính một kiểu nên KL/GTGD được phép lệch ở vài mã; giá thì không
+            if e and tot < (0.99 if k in ('PriceClose', 'PriceBasic', 'AdjClose') else 0.94 if k in ('Volume', 'TotalValue') else 0) * len(e): hong = True
         e = [(abs(a / b - 1), s) for s in L for a, b in zip(thu['data'][s]['AdjClose'][-len(that[s]['d']) - 30:-len(that[s]['d'])], that[s]['truoc']) if a and b]
         xau = sorted({s for x, s in e if x > 0.005})
         print(f'  lịch sử điều chỉnh 30 phiên trước: {len(xau)} mã lệch > 0,5% {xau[:12]} · quyền trong kỳ {bc["dieu_chinh"][:8]}')
         if not bat:
             nt, nl = bu_so_lenh(thu['data'], san, bo[0])
-            so = [(s, i) for s in L for i, d in enumerate(that[s]['d']) if (that[s]['BuyCount'][i] or 0) > 0]
+            so = [(s, i) for s in L for i, d in enumerate(that[s]['d']) if (that[s]['BuyCount'][i] or 0) > 0 and (that[s]['TotalValue'][i] or 0) >= THANH_KHOAN]
             ok = sum(1 for s, i in so if all(thu['data'][s][k][i - len(that[s]['d'])] and abs(thu['data'][s][k][i - len(that[s]['d'])] / that[s][k][i] - 1) < 0.01 for k in LENH))
             print('     lệch:', [(s, san.get(s), that[s]['d'][i], [that[s][k][i] for k in LENH], [thu['data'][s][k][i - len(that[s]['d'])] for k in LENH]) for s, i in so if not all(thu['data'][s][k][i - len(that[s]['d'])] and abs(thu['data'][s][k][i - len(that[s]['d'])] / that[s][k][i] - 1) < 0.01 for k in LENH)][:8])
             print(f'  số lệnh đặt mua/bán: trống {nt}, lấp {nl} · {ok}/{len(so)} ô khớp FireAnt')

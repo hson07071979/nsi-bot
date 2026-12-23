@@ -7,13 +7,13 @@ Ba tình huống:
   B. Vietcap sống, thiếu vài mã -> chỉ hỏi các mã đang phải mượn số đêm trước.
   C. Vietcap ra CHẬM trong mùa báo cáo: Vietstock/CafeF đã đăng BCTC quý mới >= CHAM_NGAY ngày mà Vietcap chưa có -> dựng từ nguồn dự phòng.
 
-Quý dựng từ nguồn dự phòng chỉ được nhận khi (1) ánh xạ chỉ tiêu tự học khớp số Vietcap ở >= 4 quý trước (nguon/bctc.py) và
+Quý dựng từ nguồn dự phòng chỉ được nhận khi (1) ánh xạ chỉ tiêu tự học khớp số Vietcap ở >= 4 quý trước (nguon_dp/bctc.py) và
 (2) lợi nhuận quý mới khớp với một nguồn THỨ HAI. Lệch nhau -> không nhận, ghi vào danh sách cần xem tay.
 Vietcap có quý đó rồi thì đêm sau số Vietcap tự thay (fetch_funda.py cào mới hoàn toàn).
 """
 import datetime as dt, json, os, sys
 from concurrent.futures import ThreadPoolExecutor
-from nguon import bctc as B
+from nguon_dp import bctc as B
 
 F, AGE = 'data/funda_raw2.json', 'data/funda_age.json'
 CHAM_NGAY = 2
@@ -134,7 +134,7 @@ def chay(hom=None):
     print(f'dựng quý mới: {len(moi)} mã {dict(list(moi.items())[:12])}\nxác nhận chưa có quý mới: {sum(1 for r in kq.values() if r["kq"] == "khong_co")}'
           f'\nchưa rõ: {len(chua)} (quá {MAX_DEM_CHUA_RO} đêm: {len(qua)}) · hai nguồn lệch nhau: {lech[:10]}')
     for s in chua[:15]: print('   ', s, kq[s].get('ly'))
-    from nguon.chung import LOI, bao
+    from nguon_dp.chung import LOI, bao
     import data_health as DH
     if vc_hong:
         dat = len(qua) <= MAX_CHUA_RO * len(ma)

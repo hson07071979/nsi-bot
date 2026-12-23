@@ -25,6 +25,7 @@ KHONG NHIN TRUOC: chi lay quy co ngay cong bo <= phien du lieu gan nhat.
 """
 import datetime as dt
 import json
+import os
 import sys
 
 from prep import parse_funda
@@ -119,7 +120,6 @@ if __name__ == '__main__':
     r = build()
     json.dump(r, open('data/funda_series.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
-    import os
     n_tim = sum(1 for v in r.values() if v['tim'] and v['tim'][-1])
     print(f"{len(r)} ma | {os.path.getsize('data/funda_series.json')/1e6:.2f} MB "
           f"| {n_tim} ma dang bat den tim o quy moi nhat")
