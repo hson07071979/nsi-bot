@@ -1,0 +1,37 @@
+name: Đo đường đi bình thường (tạm)
+on: {push: {branches: ['claude/thu-tam-2412']}}
+permissions: {contents: read}
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: port-data, path: _data}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with: {path: data/ds_ma_truoc, key: ds-ma-x, restore-keys: ds-ma-}
+      - uses: actions/cache/restore@v4
+        with: {path: data/fireant_daily.json, key: fireant-daily-x, restore-keys: fireant-daily-}
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/funda_raw2.json
+            data/funda_age.json
+            data/ngay_cong_bo.json
+          key: bctc-x
+          restore-keys: bctc-
+      - run: python bootstrap.py && md5sum data/fireant_daily.json data/funda_raw2.json
+      - name: Giá, FireAnt tốt
+        continue-on-error: true
+        run: time FIREANT_KQ=success python gia_du_phong.py; md5sum data/fireant_daily.json
+      - name: BCTC, Vietcap tốt
+        continue-on-error: true
+        run: time VIETCAP_KQ=success python bctc_du_phong.py; md5sum data/funda_raw2.json
+      - name: Vĩ mô thật
+        continue-on-error: true
+        run: |
+          S=_data/port/state/vi_mo; time python vimo/cao.py $S | tail -8; python vimo/lai_suat.py $S; python vimo/vn_ngay.py $S; cd _data && git diff --stat | tail -12; git diff port/state/vi_mo/vn_ai.json | head -60
