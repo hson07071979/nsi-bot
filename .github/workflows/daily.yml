@@ -250,7 +250,7 @@ jobs:
         env:
           FIREANT_KQ: ${{ steps.fireant.outcome }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python gia_du_phong.py
+        run: python gia_du_phong.py || [ "$FIREANT_KQ" = success ]      # nguồn chính tốt thì lỗi ở bước dự phòng không được làm hỏng bản dựng
 
       # Cất ngay sau khi cào xong (trước các bước kiểm tra) — lượt bị chặn đăng vẫn giữ được dữ liệu.
       - name: Cất bản FireAnt
@@ -327,7 +327,7 @@ jobs:
         env:
           VIETCAP_KQ: ${{ steps.vietcap.outcome }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python bctc_du_phong.py
+        run: python bctc_du_phong.py || [ "$VIETCAP_KQ" = success ]      # nguồn chính tốt thì lỗi ở bước dự phòng không được làm hỏng bản dựng
 
       - name: Cất BCTC đêm nay cho đêm sau
         uses: actions/cache/save@v4
