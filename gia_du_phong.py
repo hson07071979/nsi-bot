@@ -62,9 +62,9 @@ def them_dong(c, r, san):
     mc = c['MarketCap'][-1] if c['d'] else None
     dong = {k: r.get(k) for k in c if k != 'd'}
     dong.update(AdjRatio=1.0, AdjOpen=r['PriceOpen'], AdjHigh=r['PriceHigh'], AdjLow=r['PriceLow'], AdjClose=r['PriceClose'])
-    if not dong.get('MarketCap') and mc:
+    if mc:      # luôn đi tiếp từ số FireAnt: số cổ phiếu của mỗi nguồn chốt khác ngày, đổi thang giữa chừng sẽ nhảy vốn hoá
         dong['MarketCap'] = mc * r['PriceClose'] / r['PriceBasic']      # vốn hoá đi theo lãi/lỗ trong phiên, đúng cả khi chia tách
-    if not dong.get('Shares') and dong.get('MarketCap'):
+    if dong.get('MarketCap'):
         dong['Shares'] = dong['MarketCap'] / r['PriceClose']
     c['d'].append(r['Date'])
     for k in c:
@@ -295,6 +295,8 @@ def dien_tap(n=2):
         for k in ('PriceClose', 'PriceBasic', 'PriceOpen', 'PriceHigh', 'PriceLow', 'Volume', 'TotalValue', 'MarketCap', 'BuyForeignQuantity', 'AdjClose'):
             e = [abs(thu['data'][s][k][-1] / that[s][k][-1] - 1) for s in L if that[s][k][-1] and thu['data'][s][k][-1]]
             tot = sum(1 for x in e if x < 0.005)
+            xau = sorted(((abs(thu['data'][s][k][-1] / that[s][k][-1] - 1), s, san.get(s), that[s][k][-1], thu['data'][s][k][-1]) for s in L if that[s][k][-1] and thu['data'][s][k][-1]), reverse=True)[:7]
+            if xau and xau[0][0] > 0.005: print('     lệch nhất:', [(s, x, f'{e:.2%}', a, b) for e, s, x, a, b in xau if e > 0.005])
             print(f'  {k:20s} {tot}/{len(e)} mã lệch < 0,5% · lệch lớn nhất {max(e):.2%}' if e else f'  {k}: không có')
             if k in ('PriceClose', 'PriceBasic', 'Volume', 'TotalValue') and e and tot < 0.97 * len(e): hong = True
         e = [(abs(a / b - 1), s) for s in L for a, b in zip(thu['data'][s]['AdjClose'][-len(that[s]['d']) - 30:-len(that[s]['d'])], that[s]['truoc']) if a and b]
@@ -304,6 +306,7 @@ def dien_tap(n=2):
             nt, nl = bu_so_lenh(thu['data'], san, bo[0])
             so = [(s, i) for s in L for i, d in enumerate(that[s]['d']) if (that[s]['BuyCount'][i] or 0) > 0]
             ok = sum(1 for s, i in so if all(thu['data'][s][k][i - len(that[s]['d'])] and abs(thu['data'][s][k][i - len(that[s]['d'])] / that[s][k][i] - 1) < 0.01 for k in LENH))
+            print('     lệch:', [(s, san.get(s), that[s]['d'][i], [that[s][k][i] for k in LENH], [thu['data'][s][k][i - len(that[s]['d'])] for k in LENH]) for s, i in so if not all(thu['data'][s][k][i - len(that[s]['d'])] and abs(thu['data'][s][k][i - len(that[s]['d'])] / that[s][k][i] - 1) < 0.01 for k in LENH)][:8])
             print(f'  số lệnh đặt mua/bán: trống {nt}, lấp {nl} · {ok}/{len(so)} ô khớp FireAnt')
             if so and ok < 0.9 * len(so): hong = True
     sys.exit(1 if hong else 0)
