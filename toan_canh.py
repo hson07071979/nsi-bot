@@ -170,7 +170,7 @@ def vi_mo():
     for k, mo_ta, ma in HANG_HOA:
         b = (Q.get('bien') or {}).get(k)
         if b and b.get('gia_tri') is not None:
-            hh.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv=b.get('dv'), xu=b.get('xu_huong'), z=b.get('z'),
+            hh.append(dict(k=k, ten=b['ten'], gt=b['gia_tri'], dv='US cent/lb' if k == 'sua_bot' and b['gia_tri'] > 20 else b.get('dv'), xu=b.get('xu_huong'), z=b.get('z'),
                            thay_doi=b.get('thay_doi'), mo_ta=mo_ta, ngay=b.get('ngay_so'), cu=bool(b.get('giu')), ma=[dict(ma=m, chieu=c) for m, c in ma]))
     return dict(ngay_qt=Q.get('ngay'), ngay_vn=V.get('ngay'), quoc_te=qt, vn=vn, hang_hoa=hh)
 

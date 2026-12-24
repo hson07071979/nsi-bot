@@ -47,7 +47,7 @@ function chiSoKhung(K){
 function soThatTu(){
   const F = typeof pfData === 'function' ? pfData() : null;
   const d = [...((F && F.closed) || []), ...((F && F.open) || [])].map(t => t.entry).filter(Boolean).sort()[0];
-  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, ${GON ? `<a href="#danhmuc">xem các lệnh đã vào thật</a>` : `<a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>`}.` : '';
+  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, ${GON ? `<a href="#danhmuc">xem các mã vừa bán</a>` : `<a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>`}.` : '';
 }
 function pageHome(root){
   const K = khungHieuSuat(), C = chiSoKhung(K);
@@ -221,7 +221,7 @@ function lichSuLenh(tu0){
       <td class="r o-chinh ${cls(t.pnl_pct)}" style="font-weight:660">${pc(t.pnl_pct, 2)}</td>
       <td class="r o-an ${t.tk==null?'':cls(t.tk)}">${pc(t.tk, 2)}</td>
       <td class="r o-an">${t.peak ? '+' + String(t.peak).replace('.', ',') + '%' : '—'}</td>
-      <td class="muted o-dai" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(t.reason)}${t.frac && t.frac < 1 ? ' (bán 1 phần)' : ''}</td>
+      <td class="muted o-dai" style="font-size:13px">${t.hard ? nhanHard(t.hard) + ' ' : ''}${esc(lyDoKhach(t.reason))}${t.frac && t.frac < 1 ? ' (bán 1 phần)' : ''}</td>
       <td class="o-an"><span class="pill ${t.light}">${LIGHTNAME[t.light] || t.light || ''}</span></td>
       <td class="o-an"><button class="mini" onclick="openChart('${esc(t.sym)}')">Nến</button></td></tr>`).join('')
       : '<tr><td colspan="13" class="muted">Không có lệnh nào khớp bộ lọc.</td></tr>';
@@ -487,7 +487,7 @@ function dongQuyBCTC(tt) {
   const ng = d => d ? String(d).slice(0, 10).split('-').reverse().join('/') : '—';
   const ten = { is: 'kết quả kinh doanh', cf: 'lưu chuyển tiền tệ', ratio: 'bảng chỉ số (ROE, D/E, EBIT)' };
   const ds = a => (a || []).map(k => ten[k] || k).join(', ');
-  let h = `Bot đang dùng báo cáo <b style="color:var(--text-primary)">${esc(tt.dung)}</b>`;
+  let h = `${GON ? 'Đang dùng' : 'Bot đang dùng'} báo cáo <b style="color:var(--text-primary)">${esc(tt.dung)}</b>`;
   if (tt.moi) {
     h += ` · <b style="color:var(--text-primary)">${esc(tt.moi.q)}</b> ${tt.moi.cong_bo ? 'đã công bố ' + ng(tt.moi.cong_bo) : 'đã có trên nguồn'}, bot dùng từ <b style="color:var(--text-primary)">${ng(tt.moi.dung_tu)}</b>`;
     if (tt.moi.thieu && tt.moi.thieu.length) h += ` <span style="color:var(--warn)">(đang chờ đủ phần: thiếu ${ds(tt.moi.thieu)})</span>`;
