@@ -586,6 +586,8 @@ function pageNotebook(root){
   // mở lại mã đã xem lần trước; khách mới thì để trống + dải mã bấm nhanh (24/12/2026: trước đây tự hiện BID, một mã khách không hỏi)
   let init = null;
   try { init = localStorage.getItem('nsi_lk'); } catch(e){}
-  if (init && L[init] && !hep()) { inp.value = init; show(init); }
+  // PHẢI đợi cả script nạp xong: show() gọi nhoMaVuaXem/nsiChonMa ở p16, p27 nạp sau. Gọi ngay tại đây là đụng biến chưa khởi tạo,
+  // cả trang chết với MỌI khách quay lại trên máy tính (lỗi 24/12/2026).
+  if (init && L[init] && !hep()) setTimeout(() => { if (inp.value.trim()) return; inp.value = init; show(init); }, 0);
   inp.addEventListener('input', () => { if (!inp.value.trim()) { out.innerHTML = ''; thanh.classList.remove('coma'); } });
 })();

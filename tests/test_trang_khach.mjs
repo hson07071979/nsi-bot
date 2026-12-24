@@ -9,4 +9,6 @@ assert(g.indexOf("'p28.js'") > g.indexOf("'p27.js'") && g.indexOf("'p28.js'") < 
 assert(/_khachXem\(\)\) return MA_QUEN/.test(p('p27.js')), 'dải mã cạnh ô tìm không lộ mã đang chờ mua cho khách');
 assert(/KHOA_KHACH = false/.test(s), 'web đang mở free: không che gì với khách');
 assert(/laKhach\(\) \|\| document/.test(s) && /sdt: +'0559 562 157'/.test(p('part2.js')) && !/\.cbar\{display:none\} /.test(p('part1.html').split('@media')[0]), 'thanh liên hệ phải hiện');
+// Khách quay lại: mã xem lần trước chỉ được mở SAU khi nạp hết script, nếu không cả trang trắng (24/12/2026).
+assert(/if \(init && L\[init\] && !hep\(\)\) setTimeout\(/.test(p('p10.js')), 'mở lại mã cũ phải nằm trong setTimeout');
 console.log('OK trang khách');
