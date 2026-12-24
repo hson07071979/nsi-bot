@@ -39,6 +39,8 @@ jobs:
         run: node tests/test_trang_khach.mjs
       - name: Nguồn dữ liệu dự phòng (Toàn cảnh, VN-Index, thứ tự dây chuyền tối)
         run: python tests/test_nguon_du_phong.py
+      - name: Chế độ sinh tồn (nguồn chết, treo, mất cache, sàn nghỉ, luồng quý hỏng không kéo chết luồng ngày)
+        run: python tests/test_sinh_ton.py
       - name: Vietcap hỏng thì dùng danh sách mã lượt trước
         run: python tests/test_bootstrap_du_phong.py
       - name: Test lớp quan sát R27A (đường đi sau breakout + gần đạt 7/8 — chỉ hiển thị)

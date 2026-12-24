@@ -21,6 +21,21 @@ import signal_spec as SP
 OUT = 'out'
 
 
+def khoa_mua(th):
+    """Ma ma BCTC chua xac nhan duoc (moi nguon chet qua 3 dem trong mua bao cao): giu trong ro de xep hang va xet luat ban nhu cu,
+    chi khoa duong MUA moi: dac ta (cong rui ro), cua V, lenh nhoi."""
+    import manual
+    K = set(manual.khoa_bctc())
+    if not K:
+        return
+    for s in K & set(th['syms']):
+        x = th['syms'][s]; x['block'] = 'BCTC chưa xác nhận được'
+        if x.get('spec'):
+            x['spec'] = dict(x['spec'], blocked=True, block_why='BCTC chưa xác nhận được')
+    th['cua_v'] = dict(th['cua_v'], ds=[v for v in th['cua_v'].get('ds') or [] if v.get('sym') not in K])
+    th['nhoi'] = dict(th['nhoi'], gia={s: v for s, v in (th['nhoi'].get('gia') or {}).items() if s not in K})
+
+
 def main():
     if not os.path.exists('site/index.html'):
         sys.exit('HONG: chua co site/index.html, chay build_site2.py truoc')
@@ -129,6 +144,7 @@ def main():
         n=len(syms),
         syms=syms,
     )
+    khoa_mua(th)
     json.dump(th, open(f'{OUT}/thresholds.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
 
@@ -137,6 +153,12 @@ def main():
     for f in ('loai.txt', 'ghim.txt'):
         if os.path.exists(f):
             shutil.copy(f, f'{OUT}/{f}')
+    import manual
+    khoa = manual.khoa_bctc()
+    if khoa:        # repo public doc loai.txt cho ca so lenh lan chuong
+        with open(f'{OUT}/loai.txt', 'a', encoding='utf-8') as g:
+            g.write('\n# tu dong: BCTC chua xac nhan duoc, khoa mua moi toi khi nguon song lai\n' + '\n'.join(khoa) + '\n')
+        print(f'khoa mua moi {len(khoa)} ma vi BCTC chua xac nhan duoc')
     # Shared definitions travel to the runtime repo byte-for-byte: the live scanner
     # and the paper book import THESE files, so they cannot drift from the engine.
     for f in ('signal_spec.py', 'allocator.py', 'exit_rules.py', 'regime_live.py', 'nhoi_live.py'):

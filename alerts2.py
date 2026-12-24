@@ -137,8 +137,8 @@ def build(cfg=None):
         wl = set()
 
     # anh Son co quyen phu quyet: ma trong loai.txt khong bao gio keu chuong
-    from manual import loai as _loai
-    LOAI = _loai()
+    from manual import loai as _loai, khoa_bctc as _khoa
+    LOAI = _loai() | set(_khoa())
 
     cand = [j for j, s in enumerate(S)
             if MC[i, j] > C['min_mktcap'] and I['nbars'][i, j] >= C['min_history']

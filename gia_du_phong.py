@@ -84,6 +84,19 @@ def thanh_khoan(data, ma):
     return sorted((s for s in ma if data[s]['d']), key=lambda s: -(statistics.median([x or 0 for x in data[s]['TotalValue'][-5:]])))
 
 
+def noi_tiep(rows, data, ly):
+    """VPS, DNSE, KBS đều chết: không có nguồn thứ hai để so. Trước 24/12/2026 trường hợp này được cho qua không kiểm gì.
+    Nay kiểm bằng chính lịch sử đã có: giá tham chiếu HOSE của phiên mới phải bằng giá đóng cửa phiên trước (>= 85% mã, phần còn
+    lại là ngày chia quyền), giá đóng cửa nằm trong biên độ, và phải có giao dịch thật. Trượt thì bỏ nguồn."""
+    ma = [s for s in thanh_khoan(data, [s for s in rows if s in data]) if data[s]['d'] and data[s]['PriceClose'][-1]][:100]
+    co = [s for s in ma if rows[s].get('_khop') and rows[s].get('PriceBasic') and rows[s].get('PriceClose')]
+    if len(co) < 30:
+        return False, f'{ly}; chỉ {len(co)} mã lớn có giao dịch — không đủ để tự kiểm'
+    khop = sum(1 for s in co if abs(rows[s]['PriceBasic'] / data[s]['PriceClose'][-1] - 1) <= LECH_THAM_CHIEU) / len(co)
+    bien = sum(1 for s in co if abs(rows[s]['PriceClose'] / rows[s]['PriceBasic'] - 1) <= 0.155) / len(co)
+    return khop >= 0.85 and bien >= 0.98, f'{ly}; tự kiểm: tham chiếu nối đúng {khop:.0%}, trong biên độ {bien:.0%}'
+
+
 def doi_chung(rows, data, ngay, n=30):
     """So giá đóng cửa + khối lượng khớp với một nguồn KHÁC cho n mã thanh khoản nhất. -> (đạt?, mô tả)"""
     from nguon_dp import gia
@@ -91,7 +104,7 @@ def doi_chung(rows, data, ngay, n=30):
     with ThreadPoolExecutor(4) as p:
         kq = [(s, x) for s, x in zip(ma, p.map(lambda s: gia.dong_cua(s, ngay), ma)) if x]
     if len(kq) < 10:
-        return True, f'chỉ {len(kq)} mã đối chứng được'
+        return noi_tiep(rows, data, f'chỉ {len(kq)} mã đối chứng được')
     sai = [s for s, (c, v, _) in kq if abs(rows[s]['PriceClose'] / c - 1) > 0.002 or abs(rows[s]['_khop'] / max(v, 1) - 1) > 0.02]
     return len(sai) <= 0.1 * len(kq), f'{len(kq) - len(sai)}/{len(kq)} mã khớp {"/".join(sorted({x[2] for _, x in kq}))}' + (f', lệch: {" ".join(sai[:8])}' if sai else '')
 

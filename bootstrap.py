@@ -77,7 +77,13 @@ def listing_vci():
     # Danh sách mã đổi rất chậm → dùng bản của lượt thành công gần nhất (cache, xem daily.yml).
     ex = listing_cu()
     if ex is None:
-        raise SystemExit('KHỞI TẠO HỎNG: không lấy được danh sách mã từ Vietcap (VCI), cũng không có bản lượt trước')
+        # 24/12/2026: mất cả cache -> dựng danh sách từ VNDIRECT (không có tên công ty, chỉ đủ để chạy tiếp)
+        ex = cap_nhat_san(pd.DataFrame(columns=['symbol', 'type', *VCI_COLS.values()], dtype=object))
+        if len(ex) >= 300:
+            ex = ex.fillna('')
+            print(f'::warning::Vietcap (VCI) hỏng và mất cache — danh sách {len(ex)} mã lấy từ VNDIRECT')
+            return ex
+        raise SystemExit('KHỞI TẠO HỎNG: không lấy được danh sách mã từ Vietcap (VCI), cũng không có bản lượt trước, VNDIRECT cũng hỏng')
     print(f'::warning::Vietcap (VCI) hỏng — dùng danh sách mã của lượt trước ({len(ex)} dòng)')
     return cap_nhat_san(ex)
 
@@ -95,7 +101,9 @@ def cap_nhat_san(ex):
     co = ex.type == 'STOCK'
     moi = ex.symbol.map(ds).where(co)
     doi = moi.notna() & (moi != ex.exchange)
-    if int(doi.sum()) > 60:
+    # 28/12/2026: cả 299 mã HNX sang HOSE cùng lúc — đúng chiều này thì không phải "khác định nghĩa"
+    chuyen = doi & (ex.exchange == 'HNX') & (moi == 'HSX') & (dt.date.today() >= dt.date(2026, 12, 25))
+    if int((doi & ~chuyen).sum()) > 60:
         print(f'  VNDIRECT lệch sàn {int(doi.sum())} mã — nghi khác định nghĩa, giữ nguyên bản lượt trước')
         return ex
     ex.loc[doi, 'exchange'] = moi[doi]

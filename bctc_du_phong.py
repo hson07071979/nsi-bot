@@ -18,7 +18,7 @@ from nguon_dp import bctc as B
 F, AGE = 'data/funda_raw2.json', 'data/funda_age.json'
 CHAM_NGAY = 2
 MAX_DEM_CHUA_RO = 3        # số đêm liên tiếp tối đa một mã không nguồn nào xác nhận được
-MAX_CHUA_RO = 0.03         # y như MAX_MISSING_IS của fetch_funda.py
+KHOA = 'data/bctc_khoa_mua.json'      # manual.py đọc: các mã này không có lệnh MUA mới
 
 
 def quy(k):
@@ -52,6 +52,8 @@ def dung_quy(sym, vc, sau, hom):
     """-> dict(kq='moi'|'khong_co'|'lech'|'khong_ro', ...)"""
     X = {'VNDIRECT': B.vndirect(sym), 'FireAnt': B.fireant(sym)}
     song = {t: x for t, x in X.items() if x and x['ky']}
+    if sau >= B.quy_cuoi(hom) and not any(k > sau for x in song.values() for k in x['ky']):
+        return dict(kq='khong_co')          # quý đang giữ là quý cuối cùng đã kết thúc: chưa thể có BCTC mới hơn, nguồn chết cũng không sao
     if not song:
         return dict(kq='khong_ro', ly='VNDIRECT và FireAnt đều không trả lời')
     han = B.quy_cuoi(hom)
@@ -136,14 +138,16 @@ def chay(hom=None):
     for s in chua[:15]: print('   ', s, kq[s].get('ly'))
     from nguon_dp.chung import LOI, bao
     import data_health as DH
+    json.dump(sorted(qua) if vc_hong else [], open(KHOA, 'w'))
     if vc_hong:
-        dat = len(qua) <= MAX_CHUA_RO * len(ma)
-        DH.put('vietcap', dict(source='VNDIRECT + FireAnt + CafeF (DỰ PHÒNG — Vietcap không trả lời)', status='OK' if dat else 'FAIL', expected=len(uni), received=len(ma),
+        # Luồng QUÝ hỏng không được kéo chết luồng NGÀY (24/12/2026): giá vẫn chạy, chỉ khoá lệnh MUA mới ở mã chưa biết đã có quý mới chưa.
+        khoa = sorted(qua)
+        DH.put('vietcap', dict(source='VNDIRECT + FireAnt + CafeF (DỰ PHÒNG — Vietcap không trả lời)', status='OK', khoa_mua=khoa, expected=len(uni), received=len(ma),
                                coverage=round(1 - len(chua) / max(1, len(ma)), 4), missing_is=0, missing_cf=0, stale=len(chua), stale_sample={s: tuoi[s] for s in chua[:40]},
                                last_error='Vietcap hỏng lượt này', quy_moi=moi, lech=lech[:20]))
         bao('BCTC đang chạy bằng nguồn dự phòng', f'Vietcap không trả lời. {len(moi)} mã có quý mới lấy từ VNDIRECT/FireAnt, {len(chua)} mã chưa xác nhận được.')
-        if not dat:
-            sys.exit(f'HỎNG: {len(qua)} mã không nguồn nào xác nhận được quá {MAX_DEM_CHUA_RO} đêm.')
+        if khoa:
+            bao('BCTC: khoá mua mới một số mã', f'{len(khoa)} mã không nguồn nào xác nhận được quá {MAX_DEM_CHUA_RO} đêm: {" ".join(khoa[:30])}. Giá và luật bán vẫn chạy; nguồn sống lại thì tự mở.')
     else:
         DH.put('bctc_du_phong', dict(source='VNDIRECT + FireAnt + CafeF', status='OK', coverage=None, hoi=len(viec), quy_moi=moi, lech=lech[:20], chua_ro=chua[:40],
                                      last_error=(LOI.most_common(1) or [(None,)])[0][0]))

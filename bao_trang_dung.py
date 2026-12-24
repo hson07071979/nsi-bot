@@ -36,7 +36,24 @@ def phien_moi_nhat(now):
                 return max(str(r.get('Date', ''))[:10] for r in rows)
         except Exception:
             pass
+    # 24/12/2026: chi hoi FireAnt thi FireAnt chet la chuong cam dung luc can keu nhat
+    to = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    for u in ('https://dchart-api.vndirect.com.vn/dchart/history?resolution=D', 'https://histdatafeed.vps.com.vn/tradingview/history?resolution=1D'):
+        try:
+            t = _get(f'{u}&symbol=VNINDEX&from={to - 12 * 86400}&to={to}').get('t')
+            if t:
+                return dt.datetime.fromtimestamp(t[-1], dt.timezone.utc).date().isoformat()
+        except Exception:
+            pass
     return ''
+
+
+def phien_doan(now):
+    """Khong nguon nao tra loi: lay ngay lam viec gan nhat da dong cua. Co the bao thua ngay le, khong bao thieu."""
+    d = now.date() if now.hour >= 15 else now.date() - dt.timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= dt.timedelta(days=1)
+    return d.isoformat()
 
 
 def gui(tieu_de, noi_dung):
@@ -67,6 +84,8 @@ def gui(tieu_de, noi_dung):
 def main():
     now = dt.datetime.utcnow() + dt.timedelta(hours=7)
     phien = phien_moi_nhat(now)
+    mu = not phien
+    phien = phien or phien_doan(now)
     asof = ''
     try:
         asof = str(_get('https://raw.githubusercontent.com/'
@@ -90,6 +109,8 @@ def main():
     tieu_de = f'Trang đang đứng ở phiên {asof or "?"} — phiên {phien} chưa đăng ({gio:.0f} giờ)'
     noi = ('Lý do:\n' + '\n'.join('• ' + x for x in ly_do[:4]) if ly_do
            else 'Dây chuyền hỏng trước bước kiểm tra — xem log.')
+    if mu:
+        noi = 'KHONG nguon gia nao tra loi (FireAnt, VNDIRECT, VPS). Phien suy tu lich, co the la ngay le.\n' + noi
     if vuot:
         noi += ('\n\nNếu nguồn KHÔNG có số phiên này (không phải chậm): trang quản trị → Chẩn đoán → '
                 '"Cổng dòng tiền — nút vượt". Anh quyết, bot không tự vượt.')

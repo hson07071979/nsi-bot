@@ -10,6 +10,11 @@ LOI = Counter()
 _khoa = threading.Lock()
 _ke = {}
 _tls = threading.local()
+# CẦU DAO (24/12/2026): máy chủ treo thì mỗi lần hỏi mất 3 × 30 giây, nhân 700 mã là hết giờ của bước dự phòng. NGAT lần hỏng liên tiếp
+# (không tính 400/404: máy chủ còn sống, chỉ thiếu mã) thì ngừng hỏi máy chủ đó NGHI giây, trả None ngay cho nguồn kế tiếp chạy.
+NGAT, NGHI = 6, 300
+_hong = {}
+_mo = {}
 
 
 def _phien():
@@ -26,8 +31,11 @@ def goi(url, params=None, ref=None, nhip=0.15, lan=3, timeout=30, ten=None, **k)
     ten = ten or may
     h = {'Referer': ref} if ref else {}
     h.update(k.pop('headers', {}))
-    loi = None
+    loi, chet = None, True
     for a in range(lan):
+        if _mo.get(may, 0) > time.monotonic():
+            LOI[f'{ten}: cầu dao ngắt'] += 1
+            return None
         with _khoa:
             now = time.monotonic()
             cho = max(0.0, _ke.get(may, 0) - now)
@@ -38,9 +46,12 @@ def goi(url, params=None, ref=None, nhip=0.15, lan=3, timeout=30, ten=None, **k)
             r = _phien().request(k.get('method', 'GET'), url, params=params, headers=h, timeout=timeout,
                                  json=k.get('json'), data=k.get('data'))
             if r.status_code == 200:
-                return r.json()
+                j = r.json()
+                _hong[may] = 0
+                return j
             loi = f'HTTP {r.status_code}'
             if r.status_code in (400, 404):
+                chet = False
                 break
             ra = r.headers.get('Retry-After')
             time.sleep(float(ra) if ra and ra.isdigit() and int(ra) < 60 else 1.2 * (a + 1))
@@ -48,6 +59,12 @@ def goi(url, params=None, ref=None, nhip=0.15, lan=3, timeout=30, ten=None, **k)
             loi = type(e).__name__
             time.sleep(1.2 * (a + 1))
     LOI[f'{ten}: {loi}'] += 1
+    with _khoa:
+        _hong[may] = _hong.get(may, 0) + 1 if chet else 0
+        if _hong[may] >= NGAT:
+            _mo[may] = time.monotonic() + NGHI
+            _hong[may] = NGAT - 1           # hết giờ nghỉ mà vẫn hỏng một lần nữa thì ngắt tiếp
+            print(f'  {may}: hỏng {NGAT} lần liên tiếp ({loi}) — ngừng hỏi {NGHI // 60} phút', flush=True)
     return None
 
 
