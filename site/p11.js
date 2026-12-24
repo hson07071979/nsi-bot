@@ -487,7 +487,13 @@ async function docJSON(ten) {
    Lỗi từng gặp: sửa sổ tay ở tab Sổ tay xong bấm sang tab Danh mục thì vẫn thấy
    bảng cũ — vì bộ điều hướng chỉ vẽ một lần rồi thôi. Trang đang mở thì vẽ lại
    ngay; trang đang ẩn thì xoá cờ để lần sau mở tới nó vẽ lại từ đầu. */
-function veLaiTrang(id) {
+/* khách: thay một dòng dài liệt kê đủ điều kiện thiếu bằng chấm đếm, rê chuột xem đủ */
+function thieuGon(m) {
+  return `<span class="thg" title="Còn thiếu: ${escA(m.join(' · '))}"><i>${'<u></u>'.repeat(Math.min(8, m.length))}</i> thiếu ${m.length} điều kiện</span>`;
+}
+veLaiTrang.cuon = 0;
+addEventListener('scroll', () => { veLaiTrang.cuon = Date.now(); }, { passive: true });
+function veLaiTrang(id, ngay) {
   const s = (typeof secs !== 'undefined') && secs[id];
   if (!s || !s.rendered) return;
   // 03/10/2026: trang Hiệu suất chỉ có MỘT ô đổi theo giá (danh mục đang cầm) — vẽ lại riêng ô đó,
@@ -495,6 +501,15 @@ function veLaiTrang(id) {
   if (id === 'hieusuat') { capNhatDanhMucHieuSuat(); return; }
   if (!s.node.classList.contains('on')) { s.node.innerHTML = ''; s.rendered = false; return; }
   if (id === 'bieudo' && typeof capNhatGiaBieuDo === 'function' && capNhatGiaBieuDo()) return;
+  // 24/12/2026: giá mới về mỗi 15 giây mà dựng lại cả trang ngay lúc khách đang cuộn thì màn hình khựng.
+  // Đợi ngừng cuộn 0,6 giây (tối đa 6 giây) rồi mới vẽ. Chuông, thông báo, tín hiệu tính ở chỗ khác nên không trễ.
+  if (!ngay && !s._doi && Date.now() - veLaiTrang.cuon < 600) {
+    s._doi = Date.now();
+    const cho = () => { if (Date.now() - veLaiTrang.cuon < 600 && Date.now() - s._doi < 6000) return setTimeout(cho, 250);
+      s._doi = 0; (window.requestIdleCallback || setTimeout)(() => veLaiTrang(id, true)); };
+    setTimeout(cho, 300); return;
+  }
+  if (!ngay && s._doi) return;
   // giữ nguyên chỗ đang cuộn + chiều cao trong lúc dựng lại, trang không giật lên giật xuống
   const y = window.scrollY, cao = s.node.offsetHeight;
   s.node.style.minHeight = cao + 'px';
@@ -977,7 +992,7 @@ function pageLiveTrucTiep(root, L) {
   const bang = (list, tieude, mota) => !list.length ? '' : `
     <h2>${tieude}</h2>
     
-    <div class="card tblwrap"><table class="the"><thead><tr>
+    <div class="card tblwrap${GON && list.length > 14 && !veLaiTrang.het ? ' cat12' : ''}"><table class="the"><thead><tr>
       <th>Mã</th><th>Doanh nghiệp</th><th style="text-align:right">Giá</th>
       <th style="text-align:right">%</th><th style="text-align:right">Cần đạt</th>
       <th style="text-align:right">Vol/TB20</th><th style="text-align:right">GTGD</th>
@@ -1010,17 +1025,18 @@ function pageLiveTrucTiep(root, L) {
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`
           : h.dang_cam ? '<b>Hệ thống đang cầm mã này — không mua thêm.</b> Luật thoát xem ở Danh mục hệ thống.'
           : h.da_bao_do && h.level === 'SAP_DU' && !h.uu_tien ? `<b>Đã báo mua dò trong phiên, giờ thiếu:</b> ${h.miss.length ? h.miss.join(' · ') : '—'} · chấm lại bằng số đóng cửa tối nay; không đủ thì bán 100% ATC T+${cpV('sell_from', 3)} nếu đã mua`
-          : (h.miss.length ? '<span class="chidt">Còn thiếu: </span>' + h.miss.join(' · ') : '—')}</td>
+          : (h.miss.length ? (GON && h.level === 'THEO_DOI' ? thieuGon(h.miss) : '<span class="chidt">Còn thiếu: </span>' + h.miss.join(' · ')) : '—')}</td>
       </tr>`).join('')}
-    </tbody></table></div>`;
+    </tbody></table></div>${GON && list.length > 14 && !veLaiTrang.het ? `<button type="button" class="btn ghost xemhet" onclick="veLaiTrang.het=1;this.previousElementSibling.classList.remove('cat12');this.remove()">Xem cả ${list.length} mã</button>` : ''}`;
 
   root.innerHTML = `
   <h1>Hệ thống hôm nay</h1>
   ${bangSoLieuCu()}
+  <div class="chtren"><div class="chphu">
   ${typeof bangLenhBan === 'function' ? bangLenhBan() : bangThoat()}
   ${typeof bangDieuKhienChuong === 'function' ? bangDieuKhienChuong() : ''}
-
-  <div class="card" style="display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+  </div>
+  <div class="card chden" style="display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
     <div><div class="muted" style="text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:12px">Đèn thị trường</div>
       <div style="font-size:34px;font-weight:750;color:var(${LIGHTVAR[last.light]})">${LIGHTNAME[last.light].toUpperCase()}</div>
       <div class="muted">Cỡ vị thế ${Math.round(smul * 100)}% — tức ${dec(42 * smul, 1)}% NAV mỗi lệnh</div>
@@ -1042,7 +1058,7 @@ function pageLiveTrucTiep(root, L) {
       <div style="font-size:34px;font-weight:750;color:${mua.length ? 'var(--critical)' : 'var(--text-muted)'}">${mua.length}</div>
       <div class="muted">${sap.length} sắp đủ · ${dem.length} để mắt · ${theo.length} động đậy</div>
     </div>
-  </div>
+  </div></div>
 
 
   ${mua.length ? bang(mua, '🔴 Đủ điểm mua', '')

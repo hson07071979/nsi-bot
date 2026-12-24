@@ -1,7 +1,7 @@
 /* ==========================================================================
    p28 — TRANG "BẮT ĐẦU" + LỜI MỜI ĐĂNG KÝ CHO KHÁCH CHƯA ĐĂNG NHẬP (24/12/2026)
    Chỉ là lớp hiển thị cho KHÁCH. Không tính tín hiệu, không đụng luật mua bán, không đụng chuông.
-     1. trang #batdau: web này là gì, 3 sản phẩm, chưa / đã đăng ký xem được gì, 3 bước, hỏi đáp
+     1. trang #batdau: web này là gì, vì sao có, một ngày dùng ra sao, mỗi trang trả lời câu gì, nút đi một vòng (p29)
      2. khách chưa đăng nhập: Chuông và Theo dõi vẫn hiện số thật, nhưng che tên mã; bài phân tích đọc trọn 3 mã
      3. khách đã đăng nhập: trang Bắt đầu đổi thành 3 việc làm trong ngày đầu
    Che ở đây là để mời đăng ký, KHÔNG phải bảo mật (người rành máy tính vẫn đọc được mã nguồn).
@@ -18,63 +18,66 @@ const DEN_DE = {
   CAM: ['Yếu', 'Hệ thống mua rất ít, ưu tiên giữ tiền.'],
   DO: ['Xấu', 'Hệ thống giữ tiền mặt là chính.'],
 };
-const BD_VE = {
-  chuong: '<path d="M18 8A6 6 0 1 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
-  bai: '<path d="M6 3h9l4 4v14H6Z"/><path d="M15 3v4h4M9 12h7M9 16h7"/>',
-  canh: '<path d="M4 17a8 8 0 1 1 16 0"/><path d="m12 17 4-5"/>',
-};
+/* mỗi trang trả lời một câu hỏi (24/12/2026, anh Sơn: bỏ hỏi đáp, thay bằng hướng dẫn) */
+const BD_TRANG = [
+  ['toancanh', 'Toàn cảnh', 'Hôm nay thị trường thuận hay xấu?', 'Nhìn màu đèn trước. Bên dưới là giá đắt hay rẻ, lãi suất và khối ngoại.'],
+  ['chuong', 'Chuông báo', 'Mã nào vừa đủ điều kiện mua?', 'Bật chuông một lần. Máy kêu khi có mã đủ điều kiện, kèm giá và khối lượng cần đạt.'],
+  ['danhmuc', 'Danh mục hệ thống', 'Hệ thống đang giữ gì, khi nào bán?', 'Mỗi dòng một mã: giá mua, lãi lỗ hiện tại và việc cần làm.'],
+  ['watchlist', 'Theo dõi', 'Mã nào tốt nhưng chưa tới lúc mua?', 'Các mã đã đạt về công ty, còn chờ một phiên tăng mạnh.'],
+  ['bieudo', 'Chi tiết mã', 'Mã này đáng giá bao nhiêu?', 'Gõ mã để xem giá trị hợp lý ở ba kịch bản và rủi ro lớn nhất.'],
+  ['nganh', 'So sánh trong ngành', 'Cùng ngành thì mã nào rẻ hơn?', 'Mã nằm càng gần góc trên bên trái thì lãi càng tốt mà giá càng rẻ.'],
+  ['boloc', 'Bộ lọc', 'Vì sao một mã chưa được chọn?', 'Mỗi ô là một điều kiện. Nhìn ô nào chưa đạt là biết lý do.'],
+  ['hieusuat', 'Hiệu suất', 'Làm theo thì kết quả ra sao?', 'Luật chạy lại trên dữ liệu từ 2023, so với VN-Index, có đủ lệnh lãi và lệnh lỗ.'],
+];
 
 function pageBatDau(root) {
   const khach = laKhach(), R = (D.regime || []), L = R[R.length - 1] || {}, den = DEN_DE[L.light];
   const sap = _hitKhach(['MUA', 'MUA_DO', 'SAP_DU']), wl = ((D.watchlist || {}).members || []).filter(m => m.status === 'đạt').length;
-  const sp = (ve, ten, khi, co, nut, di) => `<article class="card bdsp"><svg viewBox="0 0 24 24" aria-hidden="true">${BD_VE[ve]}</svg>
-      <h3>${ten}</h3><p>${khi}</p><p class="bdco">${co}</p><button type="button" class="btn ghost bdnut" data-di="${di}">${nut}</button></article>`;
-  const hoi = (q, a) => `<details class="card bdhoi"><summary>${q}</summary><p>${a}</p></details>`;
+  const ic = id => `<svg viewBox="0 0 24 24" aria-hidden="true">${(window.nsiIC || {})[id] || ''}</svg>`;
   const viec = (k, t, m, di) => { const x = _luu.doc('nsi_viec').includes(k); return `<li class="${x ? 'xong' : ''}"><button type="button" data-viec="${k}" data-di="${di}"><i aria-hidden="true">${x ? '✓' : ''}</i><span><b>${t}</b><small>${m}</small></span></button></li>`; };
-  root.innerHTML = `<div class="bdtren${khach ? ' hai' : ''}">
+  const moc = (gio, ten, loi, di) => `<li><button type="button" data-di="${di}"><time>${gio}</time><span class="bdic">${ic(di)}</span><b>${ten}</b><small>${loi}</small></button></li>`;
+  root.innerHTML = `<div class="bdtren hai">
   <div class="bddau">
-    <h1>${khach ? 'Hôm nay nên để ý mã nào, và khi nào thì nên thoát?' : 'Chào bạn. Làm 3 việc này là dùng được ngay.'}</h1>
-    <p class="lead">${khach ? 'Máy quét 180 cổ phiếu mỗi phiên theo một bộ luật cố định rồi báo cho bạn. Bạn không cần biết phân tích, chỉ cần đọc.' : 'Mỗi việc khoảng một phút.'}</p>
-    ${khach ? `<div class="bdhang">${nutDK()}<button type="button" class="btn ghost bdnut" data-di="hieusuat">Xem kết quả trước</button></div>
-    <p class="bdnho">Web đang mở miễn phí, xem hết không cần tài khoản. Đã có tài khoản? <a data-bd="1" href="/dang-nhap">Đăng nhập</a></p>` : ''}
-  </div>
-  ${khach ? '' : `<ol class="card bdviec">
+    <h1>${khach ? 'Web này canh cổ phiếu thay bạn' : 'Chào bạn. Làm 3 việc này là dùng được ngay.'}</h1>
+    <p class="lead">${khach ? 'Mỗi phiên, máy chấm 180 cổ phiếu theo cùng một bộ luật. Mã nào đủ điều kiện mua hoặc tới lúc bán thì web báo cho bạn.' : 'Mỗi việc khoảng một phút.'}</p>
+    ${khach ? '' : `<ol class="card bdviec">
     ${viec('chuong', 'Bật chuông', 'Có mã đủ điều kiện là máy bạn kêu.', 'chuong')}
     ${viec('sao', 'Đánh dấu mã bạn đang có', 'Bấm vào một mã rồi bấm ngôi sao. Lần sau mở web là thấy ngay.', 'watchlist')}
     ${viec('canh', 'Đọc Toàn cảnh hôm nay', 'Biết thị trường đang thuận hay xấu trước khi quyết định.', 'toancanh')}</ol>`}
+    <div class="bdhang"><button type="button" class="btn${khach ? '' : ' ghost'} bdnut" data-vong="1">Dẫn tôi đi một vòng</button>${khach ? nutDK('', 1) : ''}</div>
+    ${khach ? `<p class="bdnho">Web đang mở miễn phí, xem hết không cần tài khoản. Đã có tài khoản? <a data-bd="1" href="/dang-nhap">Đăng nhập</a></p>` : ''}
+  </div>
   <div class="card bdnay">
-    ${den ? `<div><span>Thị trường hôm nay</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small></div>` : ''}
-    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>${khach && KHOA_KHACH ? 'Mở tài khoản để xem tên mã.' : 'Xem ở Chuông báo.'}</small></div>
-    <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>${khach && KHOA_KHACH ? `Xem trước ${HANG_THU} mã ở trang Theo dõi.` : 'Xem ở trang Theo dõi.'}</small></div>
+    ${den ? `<div><span>Thị trường hôm nay</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small>
+      <div class="bdden" aria-hidden="true">${['XANH', 'VANG', 'CAM', 'DO'].map(m => `<i class="${m === L.light ? 'on' : ''}" style="--m:var(${LIGHTVAR[m]})"><u></u>${DEN_DE[m][0]}</i>`).join('')}</div></div>` : ''}
+    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>Xem ở Chuông báo.</small></div>
+    <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>Xem ở trang Theo dõi.</small></div>
   </div>
   </div>
 
-  <h2>Ở đây có 3 thứ cho bạn</h2>
-  <div class="bdba">
-    ${sp('chuong', 'Chuông báo', 'Dùng khi bạn không có thời gian ngồi canh bảng giá.', 'Báo mã đủ điều kiện mua. Đang giữ thì báo khi nào nên bán.', 'Xem Chuông báo', 'chuong')}
-    ${sp('bai', 'Phân tích từng mã', 'Dùng khi bạn đang giữ hoặc định mua một mã.', 'Công ty làm gì, giá đang đắt hay rẻ, rủi ro lớn nhất là gì.', 'Đọc thử một mã', 'phantich-VNM')}
-    ${sp('canh', 'Toàn cảnh thị trường', 'Dùng khi bạn muốn biết hôm nay nên mạnh tay hay đứng ngoài.', 'Một đèn màu cho cả thị trường, kèm lý do ngắn.', 'Xem hôm nay', 'toancanh')}
+  <h2>Vì sao có web này</h2>
+  <div class="bdvi">
+    <div><p>Đi làm cả ngày, không ngồi canh bảng giá được.</p><i aria-hidden="true"></i><b>Máy canh thay. Có việc thì chuông kêu.</b></div>
+    <div><p>Thấy giá chạy là nóng ruột, mua đuổi rồi bán vội.</p><i aria-hidden="true"></i><b>Mua và bán theo luật định sẵn, không theo cảm xúc.</b></div>
+    <div><p>Tin nhiều quá, đọc xong vẫn không biết giá đang đắt hay rẻ.</p><i aria-hidden="true"></i><b>Mỗi mã gói lại trong 6 câu hỏi và một mức giá trị hợp lý.</b></div>
   </div>
 
-  ${khach && KHOA_KHACH ? `<h2>Đăng ký rồi được thêm gì?</h2>
-  <div class="card tblwrap"><table class="bdso"><thead><tr><th></th><th>Chưa đăng ký</th><th>Đã đăng ký</th></tr></thead><tbody>
-    <tr><td>Kết quả và lịch sử lệnh, cả lãi lẫn lỗ</td><td>Xem hết</td><td>Xem hết</td></tr>
-    <tr><td>Toàn cảnh thị trường</td><td>Xem hết</td><td>Xem hết</td></tr>
-    <tr><td>Mã đang có tín hiệu hôm nay</td><td>Che tên mã</td><td><b>Thấy tên mã</b></td></tr>
-    <tr><td>Danh sách mã chờ điểm mua</td><td>${HANG_THU} mã đầu</td><td><b>Đủ ${wl} mã</b></td></tr>
-    <tr><td>Bài phân tích từng mã</td><td>${SO_BAI_THU} mã</td><td><b>Tất cả</b></td></tr></tbody></table></div>` : ''}
-  ${khach ? `<h2>Mở tài khoản thế nào?</h2>
-  <p class="bdnho">Mở sẵn một tài khoản để khi web chỉ còn dành cho thành viên, bạn vẫn vào được.</p>
-  <ol class="card bdbuoc"><li><b>Điền tên và số điện thoại.</b> Đặt một mật khẩu bạn nhớ được.</li>
-    <li><b>Chờ Nguyễn Sơn duyệt.</b> Muốn nhanh thì bấm nút nhắn Zalo hiện ra sau khi gửi.</li>
-    <li><b>Đăng nhập bằng số điện thoại.</b> Web sẽ chỉ bạn 3 việc đầu tiên.</li></ol>
-  <div class="bdhang">${nutDK()}</div>` : ''}
+  <h2>Một ngày dùng web</h2>
+  <ol class="bdngay">
+    ${moc('Trước 9:00', 'Xem đèn', 'Đỏ thì giữ tiền, xanh thì tìm mã.', 'toancanh')}
+    ${moc('Trong phiên', 'Để chuông canh', 'Bạn cứ làm việc của mình.', 'chuong')}
+    ${moc('Khi chuông kêu', 'Đọc mã đó', 'Giá đắt hay rẻ, rủi ro là gì.', 'bieudo')}
+    ${moc('Khi đang giữ', 'Xem khi nào bán', 'Mỗi mã có sẵn mức phải bán.', 'danhmuc')}
+  </ol>
 
-  <h2>Câu hỏi hay gặp</h2>
-  ${hoi('Có mất tiền không?', 'Hiện tại không. Web không yêu cầu bạn chuyển tiền hay cho mật khẩu tài khoản chứng khoán. Ai nhân danh web hỏi những thứ đó là lừa đảo.')}
-  ${hoi('Chuông báo thì có chắc lãi không?', `Không. ${bdThang()} Hệ thống sống nhờ lệnh lãi lớn hơn lệnh lỗ, không nhờ lần nào cũng đúng.`)}
-  ${hoi('Con số lợi nhuận trên web là tiền thật à?', 'Phần lớn là mô phỏng: lấy luật đang dùng chạy lại trên dữ liệu từ 2023, đã trừ phí. Quá khứ không bảo đảm tương lai. Sổ giao dịch thực tế được ghi riêng ở trang Danh mục.')}
-  ${hoi('Tôi mới tinh, nên bắt đầu từ đâu?', 'Đọc Toàn cảnh để biết thị trường đang thuận hay xấu. Sau đó mở bài phân tích của một công ty bạn quen. Chưa cần mua gì cả.')}
+  <h2>Mỗi trang trả lời một câu hỏi</h2>
+  <div class="bdtrang">${BD_TRANG.map(([id, ten, hoi, cach]) => `<button type="button" data-di="${id}"><span class="bdic">${ic(id)}</span><span><small>${ten}</small><b>${hoi}</b><span>${cach}</span></span></button>`).join('')}</div>
+
+  <h2>Đọc trước khi dùng</h2>
+  <ul class="bdluu"><li>Chuông báo không có nghĩa là chắc lãi. ${bdThang()}</li>
+    <li>Con số ở trang Hiệu suất là chạy lại trên dữ liệu cũ, đã trừ phí. Quá khứ không bảo đảm tương lai.</li>
+    <li>Web không bao giờ hỏi mật khẩu tài khoản chứng khoán hay nhờ bạn chuyển tiền.</li></ul>
+  ${khach ? `<div class="bdhang">${nutDK()}<span class="bdnho" style="margin:0;align-self:center">Điền tên và số điện thoại, Nguyễn Sơn duyệt là vào được.</span></div>` : ''}
   <p class="muted bdnho">Nội dung để tham khảo. Bạn tự quyết định và tự chịu trách nhiệm với tiền của mình.</p>`;
 }
 function bdThang() {      // lấy đúng số đang hiện ở trang Hiệu suất, không gõ tay con số

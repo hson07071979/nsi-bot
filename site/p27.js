@@ -298,7 +298,7 @@ function doDinh() {      // chiều cao phần dính trên đầu, để nhảy 
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') dongXemNhanh();
     if (e.key === 'Enter' && e.target.matches && e.target.matches('.ddo')) e.target.click();
-    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) { const i = document.getElementById('lkIn'); if (i) { e.preventDefault(); i.focus(); } }
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) { const i = document.getElementById('lkIn'); if (i) { e.preventDefault(); if (GON && _rong()) moTim(); else i.focus(); } }
     // giữ phím Tab trong ngăn khi đang mở
     if (e.key === 'Tab' && _xn && _xn.classList.contains('on')) { const f = [..._xn.querySelectorAll('button')], a = document.activeElement;
       if (e.shiftKey && (a === f[0] || !f.includes(a))) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && a === f[f.length - 1]) { e.preventDefault(); f[0].focus(); } }

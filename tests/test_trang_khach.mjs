@@ -11,4 +11,10 @@ assert(/KHOA_KHACH = false/.test(s), 'web đang mở free: không che gì với 
 assert(/laKhach\(\) \|\| document/.test(s) && /sdt: +'0559 562 157'/.test(p('part2.js')) && !/\.cbar\{display:none\} /.test(p('part1.html').split('@media')[0]), 'thanh liên hệ phải hiện');
 // Khách quay lại: mã xem lần trước chỉ được mở SAU khi nạp hết script, nếu không cả trang trắng (24/12/2026).
 assert(/if \(init && L\[init\] && !hep\(\)\) setTimeout\(/.test(p('p10.js')), 'mở lại mã cũ phải nằm trong setTimeout');
+// Bản gọn (24/12/2026): chỉ ẩn với khách, trang quản trị giữ đủ; hoãn vẽ lại lúc cuộn không được chạm phần tính tín hiệu hay chuông.
+assert(/const GON = !laQuanTri\(\)/.test(p('part2.js')) && /body\.gon \.chiqt\{display:none!important\}/.test(p('part1.html')), 'chiqt chỉ ẩn dưới body.gon');
+for (const [f, m] of [['p9.js', 'id="lenhthat"'], ['p12.js', 'Nhật ký sổ giao dịch thực tế'], ['p8.js', 'Nhật ký thay đổi']]) assert(p(f).includes(m) && p(f).includes('class="chiqt"'), f + ': bảng vẫn phải còn cho quản trị');
+assert(!/LIVE\.data\s*=(?!=)|D\.\w+\s*=(?!=)|RTV\./.test(p('p29.js')), 'p29 chỉ là giao diện');
+const vl = p('p11.js'), hv = vl.slice(vl.indexOf('function veLaiTrang('), vl.indexOf('\n}\n', vl.indexOf('function veLaiTrang(')));
+assert(hv.includes('veLaiTrang.cuon') && !/reoChuong|tinhLai|bao\(/.test(hv), 'hoãn vẽ trang tách khỏi chuông');
 console.log('OK trang khách');

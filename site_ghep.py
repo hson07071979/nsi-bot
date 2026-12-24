@@ -45,6 +45,8 @@ def ghep(data):
         'p27.js',
         # p28 = trang Bắt đầu cho người mới + lời mời đăng ký, che tên mã với khách chưa đăng nhập (24/12/2026)
         'p28.js',
+        # p29 = bản gọn cho khách trên máy tính + đi một vòng hướng dẫn (24/12/2026)
+        'p29.js',
         'p7.js',
         # p17 = lop dien thoai + cai thanh app (service worker, thanh dieu huong duoi).
         #       Day la file DUY NHAT duoc nam SAU p7.js: no DOC `secs` va `go` ma p7

@@ -486,25 +486,25 @@ function pageSoLenh(root) {
     <div class="card tblwrap"><table class="the"><thead><tr>
       <th>Mã</th><th>Mua</th><th>Bán</th><th style="text-align:right">Giá vốn</th>
       <th style="text-align:right">Giá bán</th><th style="text-align:right">Lãi/lỗ</th>
-      <th style="text-align:right">Giữ</th><th>Phần bán</th><th>Lý do bán</th><th>Nguồn</th></tr></thead><tbody>
+      <th style="text-align:right">Giữ</th><th class="chiqt">Phần bán</th><th>Lý do bán</th><th class="chiqt">Nguồn</th></tr></thead><tbody>
       ${ls.map(c => `<tr>
         <td class="sym">${esc(c.sym)}</td><td data-l="Mua">${ddmm(c.entry)}<span class="chidt"> giá ${dec(+c.entry_px)}</span></td><td data-l="Bán">${ddmm(c.exit)}<span class="chidt"> giá ${dec(+c.exit_px)}</span></td>
         <td class="o-an" style="text-align:right">${dec(+c.entry_px)}</td>
         <td class="o-an" style="text-align:right">${dec(+c.exit_px)}</td>
         <td style="text-align:right;font-weight:660" class="o-chinh ${cls(c.pnl)}">${c.pnl >= 0 ? '+' : ''}${dec(c.pnl)}%</td>
         <td style="text-align:right" class="muted" data-l="Giữ">${c.held == null ? '—' : c.held + ' phiên'}</td>
-        <td class="o-an" style="font-size:12.5px">${c.phan == null ? '—' : (c.phan < 1 ? '<b style="color:var(--serious)">1/3</b>' : '100%')}${
+        <td class="o-an chiqt" style="font-size:12.5px">${c.phan == null ? '—' : (c.phan < 1 ? '<b style="color:var(--serious)">1/3</b>' : '100%')}${
           c.sh ? `<div class="muted" style="font-size:11px">${num(c.sh)} cp${c.pct_nav != null ? ' ≈ ' + dec(c.pct_nav, 1) + '% NAV' : ''}</div>` : ''}</td>
         <td class="muted o-dai" style="font-size:12.5px">${c.hard ? nhanHard(c.hard) + ' ' : ''}${esc(c.reason)}</td>
-        <td class="o-an">${nhanNguon(c.nguon)}</td></tr>`).join('')}
+        <td class="o-an chiqt">${nhanNguon(c.nguon)}</td></tr>`).join('')}
     </tbody></table></div>`;
 
   // 03/10/2026 (anh Sơn): nhật ký chỉ còn dòng MUA / BÁN, mỗi dòng một câu ngắn.
   const nkDong = nhatKyNgan(F);
   const nhatKy = !nkDong.length ? '' : `
-    <h2>Nhật ký sổ giao dịch thực tế</h2>
+    <div class="chiqt"><h2>Nhật ký sổ giao dịch thực tế</h2>
     <div class="card nk">${nkDong.slice(0, 40).map(x => `
-      <div class="nkd"><b>${x.ngay}</b> · <span class="${x.mua ? 'nkm' : 'nkb'}">${x.mua ? 'MUA' : 'BÁN'}</span> <b class="sym">${esc(x.sym)}</b> ${x.gia}${x.them ? ` · <span class="${x.cls || ''}">${x.them}</span>` : ''}</div>`).join('')}</div>`;
+      <div class="nkd"><b>${x.ngay}</b> · <span class="${x.mua ? 'nkm' : 'nkb'}">${x.mua ? 'MUA' : 'BÁN'}</span> <b class="sym">${esc(x.sym)}</b> ${x.gia}${x.them ? ` · <span class="${x.cls || ''}">${x.them}</span>` : ''}</div>`).join('')}</div></div>`;
 
   const lenhDo = lenhDoHomNay(new Set(dm.map(x => x.sym)));
   root.innerHTML = `

@@ -11,7 +11,7 @@ function pageWatchlist(root){
   root.innerHTML=`
   <h1>Watchlist</h1>
 
-  <div class="grid kpis" style="margin-bottom:16px">
+  <div class="grid kpis chiqt" style="margin-bottom:16px">
     ${kpi('Đang theo dõi', W.members.length, `${fit.length} đạt chuẩn · ${pin.length} ghim thủ công`)}
     ${kpi('Vừa thêm', W.added.length, W.added.length? W.added.slice(0,4).map(a=>a.sym).join(' · '):'—','pos')}
     ${kpi('Vừa loại', W.removed.length, W.removed.length? W.removed.slice(0,4).map(a=>a.sym).join(' · '):'—', W.removed.length?'neg':'')}
@@ -24,8 +24,8 @@ function pageWatchlist(root){
   
   <div class="tblwrap full wtbang"><table id="wt" class="the"><thead><tr>
     <th data-k="sym">Mã</th><th data-k="sector">Ngành</th><th data-k="price" style="text-align:right">Giá</th>
-    <th data-k="score" style="text-align:right">Điểm</th><th data-k="fund" style="text-align:right">Cơ bản</th>
-    <th data-k="tech" style="text-align:right">Kỹ thuật</th><th data-k="base" style="text-align:right">Nền %</th>
+    <th data-k="score" style="text-align:right">Điểm</th><th class="chiqt" data-k="fund" style="text-align:right">Cơ bản</th>
+    <th class="chiqt" data-k="tech" style="text-align:right">Kỹ thuật</th><th data-k="base" style="text-align:right">Nền %</th>
     <th data-k="rs" style="text-align:right">RS</th><th data-k="gtgd20" style="text-align:right">GTGD</th>
     <th data-k="ordimb20" style="text-align:right">Dòng tiền</th><th data-k="roe" style="text-align:right">ROE</th>
     <th data-k="rev_yoy" style="text-align:right">DThu YoY</th><th data-k="npat_yoy" style="text-align:right">LNST YoY</th>
@@ -33,7 +33,7 @@ function pageWatchlist(root){
 
   ${(D.screener.watchlist||[]).some(m=>m.tim) ? `` : ''}
 
-  ${typeof soiCFO === 'function' ? soiCFO() : ''}
+  <div class="chiqt">${typeof soiCFO === 'function' ? soiCFO() : ''}
 
   <h2>Chưa đạt về cơ bản — FA (${fa.length})</h2>
   
@@ -90,7 +90,7 @@ function pageWatchlist(root){
   </div>
 
   ${nhatKyWatchlist(W)}
-  ${nhatKyBCTC(W)}`;
+  ${nhatKyBCTC(W)}</div>`;
   let sk='score',sd=-1;
   function rend(){
     const rows=[...fit].sort((a,b)=>{const x=a[sk]??-1e9,y=b[sk]??-1e9;return (x>y?1:x<y?-1:0)*sd;});
@@ -99,9 +99,9 @@ function pageWatchlist(root){
       return x && x.tim ? ` <span title="Đèn tím — ${esc(x.tim_vi) || ''}" style="color:var(--s7)">●</span>` : ''; };
     document.getElementById('wtb').innerHTML=rows.map(m=>`<tr>
       <td class="sym">${esc(m.sym)}${_tim(m.sym)}</td><td class="o-mo">${esc(m.sector) || ''}</td><td class="o-chinh" style="text-align:right">${vn(m.price)}</td>
-      <td data-l="Điểm" style="text-align:right;font-weight:650;color:var(--text-primary)">${vn(m.score)}</td>
-      <td class="o-an" style="text-align:right">${vn(m.fund)}<span class="muted">/55</span></td>
-      <td class="o-an" style="text-align:right">${vn(m.tech)}<span class="muted">/50</span></td>
+      <td data-l="Điểm" class="odiem" style="text-align:right;font-weight:650;color:var(--text-primary);--d:${Math.min(100, m.score || 0)}%">${vn(m.score)}</td>
+      <td class="o-an chiqt" style="text-align:right">${vn(m.fund)}<span class="muted">/55</span></td>
+      <td class="o-an chiqt" style="text-align:right">${vn(m.tech)}<span class="muted">/50</span></td>
       <td class="o-an" style="text-align:right">${vn(m.base)}</td><td data-l="Sức mạnh giá" style="text-align:right">${vn(m.rs)}</td>
       <td class="o-an" style="text-align:right">${vn(m.gtgd20)}</td>
       <td style="text-align:right;font-weight:600" class="o-an ${(m.ordimb20||0)>=cpV('ordimb_min',1.4)?'pos':''}">${vn(m.ordimb20)}</td>
@@ -133,7 +133,7 @@ function pageScreener(root){
     <select id="sr" aria-label="Cổng rủi ro"><option value="">Cả bị chặn &amp; không</option><option value="ok">Chỉ mã qua cổng rủi ro</option><option value="no">Chỉ mã bị chặn</option></select>
     <select id="sw" aria-label="Danh sách theo dõi"><option value="">Tất cả</option><option value="wl">Chỉ mã trong watchlist</option></select>
   </div>
-  <div class="grid kpis" id="skpi" style="margin-bottom:14px"></div>
+  <div class="grid kpis chiqt" id="skpi" style="margin-bottom:14px"></div>
   <div class="tblwrap"><table id="st"><thead><tr>
     <th data-k="sym">Mã</th><th data-k="sector">Ngành</th><th data-k="price" style="text-align:right">Giá</th>
     <th data-k="mktcap" style="text-align:right">Vốn hoá</th><th data-k="score" style="text-align:right">Điểm</th>
