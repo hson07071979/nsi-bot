@@ -192,7 +192,7 @@ jobs:
     # goi deu dung lai 14 phut du 19:30 da dang xong. Nay chi BAM TAY moi ep chay.
     if: (github.event_name == 'workflow_dispatch' && (github.event.inputs.nguon || 'tay') == 'tay') || needs.kiem.outputs.bo_qua != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 200      # tổng trần các bước cào là 170 phút; để 150 thì nguồn treo là cả lượt bị cắt trước khi tới nguồn dự phòng
 
     steps:
       - name: Lấy mã nguồn
@@ -239,11 +239,18 @@ jobs:
 
       # 24/12/2026: FireAnt hỏng KHÔNG còn dừng cả bản dựng — bước sau nối phiên thiếu bằng VNDIRECT / Vietstock / CafeF.
       # fireant.py chỉ ghi file khi đủ độ phủ, nên hỏng giữa chừng thì bản cache lượt trước còn nguyên.
+      - name: Mất cache giá thì lấy từ kho sinh tồn
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python kho_sinh_ton.py lay gia
+
       - name: Cào giá và dòng tiền (FireAnt)
         id: fireant
         continue-on-error: true
         timeout-minutes: 40
-        run: python fireant.py
+        run: python do_song.py fireant && python fireant.py
 
       - name: Bù giá bằng nguồn dự phòng nếu FireAnt hỏng, chậm hoặc thiếu mã
         timeout-minutes: 20
@@ -307,11 +314,18 @@ jobs:
           key: bctc-${{ github.run_id }}
           restore-keys: bctc-
 
+      - name: Mất cache BCTC thì lấy từ kho sinh tồn
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python kho_sinh_ton.py lay bctc
+
       - name: Cào báo cáo tài chính (Vietcap IQ)
         id: vietcap
         continue-on-error: true      # 24/12/2026: hỏng thì bước "BCTC dự phòng" bên dưới quyết định có đi tiếp được không
         timeout-minutes: 40
-        run: python fetch_funda.py
+        run: python do_song.py vietcap && python fetch_funda.py
 
       # Bien the C (anh Son chot 09/10/2026): ngay ban DAU cua BCTC quy tu Vietstock +
       # CafeF, de prep.py dung ngay ban dau cho quy 2 / quy 4 thay ngay ban soat xet /
@@ -320,7 +334,7 @@ jobs:
       - name: Cào ngày công bố BCTC (Vietstock + CafeF)
         continue-on-error: true
         timeout-minutes: 30
-        run: python fetch_ngay_cong_bo.py
+        run: python do_song.py congbo && python fetch_ngay_cong_bo.py
 
       - name: BCTC dự phòng (Vietcap hỏng, thiếu mã, hoặc ra quý mới chậm)
         timeout-minutes: 25
@@ -413,8 +427,10 @@ jobs:
           mkdir -p data
           # override.json = nut vuot cong dong tien anh Son bam o trang Chan doan (vuot.py)
           for f in portfolio.json manual.json config.json watchlist_state.json override.json; do
-            if curl -fsSL -o "data/.tmp.$f" \
-                 "https://raw.githubusercontent.com/${CHU}/${REPO}/main/$f"; then
+            # 24/12/2026: tải hụt một lần là dùng sổ cũ trong repo và nhật ký watchlist bị xoá -> thử lại, rồi lấy từ chính trang web
+            if curl -fsSL --retry 4 --retry-all-errors --max-time 60 -o "data/.tmp.$f" \
+                 "https://raw.githubusercontent.com/${CHU}/${REPO}/main/$f" \
+               || curl -fsSL --retry 2 --retry-all-errors --max-time 60 -o "data/.tmp.$f" "https://${CHU}.github.io/${REPO}/$f"; then
               mv "data/.tmp.$f" "data/$f"
               echo "đã lấy $f"
             else
@@ -573,6 +589,24 @@ jobs:
             echo "Đã đăng lên https://${CHU}.github.io/${REPO}/"
           fi
 
+      - name: Hôm nay có cất kho sinh tồn không
+        id: kho
+        continue-on-error: true
+        run: python kho_sinh_ton.py den_ngay >> "$GITHUB_OUTPUT"
+
+      - name: Cất kho sinh tồn (thứ Hai, thứ Năm)
+        if: steps.kho.outputs.co == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: kho-sinh-ton
+          path: |
+            data/fireant_daily.json
+            data/funda_raw2.json
+            data/funda_age.json
+            data/ngay_cong_bo.json
+          retention-days: 30
+
       - name: Báo khi hỏng
         if: failure()
         env:
@@ -585,3 +619,20 @@ jobs:
           echo "::error::Dây chuyền hỏng. Vào tab Actions bấm vào lần chạy này để xem bước nào đỏ."
           # 11/10/2026: trang dung >= 10 tieng sau dong cua phien moi nhat -> chuong cho anh Son
           python bao_trang_dung.py || true
+
+  # Lượt bị cắt vì hết giờ có kết quả "cancelled", không phải "failure": bước "Báo khi hỏng" ở trên không chạy.
+  bao_bi_cat:
+    needs: build
+    if: always() && needs.build.result == 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Báo khi lượt dựng bị cắt
+        env:
+          CHU:   ${{ vars.PAGES_OWNER }}
+          REPO:  ${{ vars.PAGES_REPO }}
+          NTFY_TOPIC:     ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT:  ${{ secrets.TELEGRAM_CHAT }}
+        run: python bao_trang_dung.py

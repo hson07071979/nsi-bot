@@ -205,7 +205,8 @@ def v_theo_doi(d, I, C, base_rng, TOPN, tls, sect, day_next=None):
     for j in np.where(ok)[0]:
         sym=str(d['sym'][j]); fx=float(PC[-1,j]/AC[-1,j])
         can=float(Lp[j])*(1+float(P['v_up']))*fx
-        bien={'HNX':0.10,'UPCOM':0.15}.get(str(d['exch'][j]).upper(),0.07)
+        import san_ngay as SG       # phien toi: tu 24/12/2026 ma HNX cu theo bien do HOSE
+        bien={'HNX':0.10,'UPCOM':0.15}.get(SG.san_phien(sym, d['exch'][j], day_next or d['cal'][-1]).upper(),0.07)
         if can>float(PC[-1,j])*(1+bien)+1e-6: continue          # ngoai bien do tran phien toi
         rmul=1.0
         if C.get('v_fa','gate')!='off':
@@ -420,7 +421,7 @@ def screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day, held=(),
     uni = TOPN[i] if TOPN is not None else np.ones(len(S),dtype=bool)
     _volok = I['volr'][i]>=C['vol_floor']
     if C.get('ceil_vol_floor') is not None:     # research: closes AT the ceiling may pass on less volume
-        _volok = _volok | ((I['pct'][i]>=I['thr_hard']-0.001) & (I['volr'][i]>=C['ceil_vol_floor']))
+        _volok = _volok | ((I['pct'][i]>=I['thr_hard'][i]-0.001) & (I['volr'][i]>=C['ceil_vol_floor']))
     cand=np.where(trig[i] & uni & (MC[i]>C['min_mktcap']) & (I['nbars'][i]>=C['min_history'])
                   & _volok & (TV[i]>=C['gtgd_min'])
                   & (I['volat20'][i]>=C['volat_min'])
@@ -473,11 +474,12 @@ def _trig_thr(d, thr, C):
     which read I['thr'], stay identical to the backtest."""
     if C.get('hard_ceiling') or C.get('trig_pct') is not None:
         return thr
-    ex = np.asarray(d['exch'])
+    import san_ngay as SG
+    hnx = SG.ma_tran(d)         # 28/12/2026 HNX sang HOSE: moc theo tung phien, khong theo nhan san hien tai
     if C.get('trig_hose') is not None:
-        thr = np.where(ex != 'HNX', np.float32(C['trig_hose']), thr).astype(np.float32)
+        thr = np.where(~hnx, np.float32(C['trig_hose']), thr).astype(np.float32)
     if C.get('trig_hnx') is not None:
-        thr = np.where(ex == 'HNX', np.float32(C['trig_hnx']), thr).astype(np.float32)
+        thr = np.where(hnx, np.float32(C['trig_hnx']), thr).astype(np.float32)
     return thr
 
 _OIC = {}
@@ -531,7 +533,7 @@ def prep_masks(d, I, C):
         TOPN=build_topn(I, int(C.get('top_n',300)))
     base_ok=(base_rng<=C['base_range'])
     if C['use_shelf']: base_ok=base_ok|(shelf_rng<=C['shelf_range'])
-    _thr=(I['thr_hard'] if C['hard_ceiling'] else I['thr'])
+    _thr=(I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])
     if C.get('trig_pct') is not None: _thr=np.full_like(_thr, float(C['trig_pct']))
     _thr=_trig_thr(d, _thr, C)
     trig=I['pct']>=_thr
@@ -601,7 +603,8 @@ def _run_core(cfg=None, log=True):
         ref=float(d['PriceBasic'][i,j]) if 'PriceBasic' in d else float('nan')
         if not (ref==ref and ref>0): ref=float(PX[i-1,j]) if i>0 else float('nan')
         if not (ref==ref and ref>0): return None
-        ex=str(d['exch'][j]) if 'exch' in d else 'HOSE'
+        import san_ngay as SG
+        ex=SG.san_phien(d['sym'][j], d['exch'][j], cal[i]) if 'exch' in d else 'HOSE'
         b={'HNX':0.10,'UPCOM':0.15}.get(ex.upper(),0.07)
         hi=ref*(1+b); lo=ref*(1-b)
         hi=np.floor(round(hi/_buoc(hi,ex),6))*_buoc(hi,ex); lo=np.ceil(round(lo/_buoc(lo,ex),6))*_buoc(lo,ex)
@@ -705,7 +708,7 @@ def _run_core(cfg=None, log=True):
     if C.get('wave_base') and _WV is not None:
         base_ok = base_ok | ((base_rng<=float(C['wave_base'])) & _WV)
     _LQ = EXTRA.get('liq') if C.get('liq_thr') else None
-    _thr = (I['thr_hard'] if C['hard_ceiling'] else I['thr'])
+    _thr = (I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])
     if C.get('trig_pct') is not None:
         _thr = np.full_like(_thr, float(C['trig_pct']))
     _thr = _trig_thr(d, _thr, C)

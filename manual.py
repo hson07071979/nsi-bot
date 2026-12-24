@@ -110,6 +110,18 @@ def loai():
     return set(_gop(doc_ds(LOAI_FILE), _web('loai')))
 
 
+KHOA_BCTC = 'data/bctc_khoa_mua.json'
+
+
+def khoa_bctc():
+    """24/12/2026: dang mua bao cao ma moi nguon BCTC chet qua 3 dem -> bctc_du_phong.py ghi cac ma khong biet da co quy moi chua.
+    Truoc day ca trang dung lai; nay gia hang ngay chay tiep, rieng cac ma nay khong co lenh MUA moi. Nguon song lai thi tu het."""
+    try:
+        return list(json.load(open(KHOA_BCTC, encoding='utf-8')))
+    except Exception:
+        return []
+
+
 if __name__ == '__main__':
     g, l = ghim(), loai()
     print(f'GHIM : {len(g)} ma  {" ".join(g) if g else "(trong)"}')

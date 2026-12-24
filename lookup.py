@@ -13,6 +13,7 @@ import datetime as dt
 import numpy as np
 from engine import risk_gate, canslim_score, as_of
 from manual import loai as _loai
+from manual import khoa_bctc as _khoa
 from vithe import phan_bo, tom_tat_danh_muc
 from fa_ind import rmax as _rmax, rmin as _rmin
 import signal_spec as _SP
@@ -89,7 +90,7 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
     i = len(cal) - 1
     today = dt.date.fromisoformat(cal[i])
     NM = _names()
-    LOAI = _loai()          # ma anh Son loai thu cong trong loai.txt
+    LOAI = _loai() | set(_khoa())          # ma anh Son loai thu cong trong loai.txt
     import engine2 as _E2
     MC, TV, AC = _E2.mc_hieu_luc(d), d['TotalValue'], d['AdjClose']   # R45: von hoa trong/0 -> so gan nhat
     # ⚠️ NEN GIA PHAI TINH CHO PHIEN KE TIEP, KHONG PHAI PHIEN VUA CHOT.

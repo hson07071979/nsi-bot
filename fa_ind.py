@@ -66,8 +66,13 @@ def indicators(d, base_len=30):
     # Dieu kien 1 (bien do tang gia). HOSE 5,8% -> 5,6% ngay 25/09/2026 (R11: Monte
     # Carlo + ca hai nua ky, evidence/r11_progress.json). PHAI trung produce2.PROD
     # trig_hose/trig_hnx (tests/test_regressions.py kiem).
-    I['thr']=np.where(d['exch']=='HNX',THR_HNX,THR_HOSE).astype(np.float32)
-    I['thr_hard']=np.where(d['exch']=='HNX',0.098,0.068).astype(np.float32)
+    # thr: moc cua PHIEN KE TIEP (1 so/ma: chuong, tra cuu, dac ta). Lich su theo tung phien: thr_ls, thr_hard (phien x ma) — san_ngay.py
+    import san_ngay as SG
+    _h=SG.ma_tran(d)
+    _ke=np.array([SG.la_hnx(s,e,'9999-12-31' if str(d['cal'][-1])[:10]>=SG.CUOI_HNX else d['cal'][-1]) for s,e in zip(d['sym'],d['exch'])])
+    I['thr']=np.where(_ke,THR_HNX,THR_HOSE).astype(np.float32)
+    I['thr_ls']=np.where(_h,THR_HNX,THR_HOSE).astype(np.float32)
+    I['thr_hard']=np.where(_h,0.098,0.068).astype(np.float32)
     I['volr']=V/np.where(I['vma20']>0,I['vma20'],np.nan)
     rng=(AH-AL)/np.where(AC>0,AC,np.nan)
     I['volat20']=sma_seq(rng,20)

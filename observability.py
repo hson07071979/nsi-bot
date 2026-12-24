@@ -100,7 +100,7 @@ SOFT = ('pct', 'vol', 'volat', 'base', 'risk')     # cong duoc phep la cong DUY 
 
 def _thr(d, I, C):
     import engine2 as E
-    t = (I['thr_hard'] if C['hard_ceiling'] else I['thr'])
+    t = (I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])
     if C.get('trig_pct') is not None: t = np.full_like(t, float(C['trig_pct']))
     return E._trig_thr(d, t, C)
 

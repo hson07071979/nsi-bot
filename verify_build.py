@@ -10,6 +10,7 @@ import re
 import sys
 import datetime as dt
 import vuot
+import san_nghi
 
 FAIL = []
 WARN = []
@@ -277,6 +278,11 @@ try:
     _exn = _np.array([_cur.get(str(s_), str(e_)) for s_, e_ in zip(_d['sym'], _d['exch'])])
     for _ex in ('HOSE', 'HNX'):
         _m = (_exn == _ex) & (_TV >= 5e9)
+        if not _m.any():        # 24/12/2026: khong ma nao thanh khoan -> 0/0 bi doc thanh 0%, trang ket mai mai sau khi HNX doi san
+            _dat, _ly = san_nghi.xet(_ex, asof, int((_exn == _ex).sum()), float(_np.nansum(_np.where(_exn == _ex, _d['Volume'][-1], 0))))
+            print(f'dong tien phien cuoi {_ex}: khong co ma thanh khoan — {_ly}')
+            check(_dat, f'dong tien phien cuoi {_ex}: khong ma nao co giao dich va khong nguon nao xac nhan san nghi — {_ly}')
+            continue
         _c = float(((_BC > 0) & (_SC > 0) & _m).sum()) / max(1, int(_m.sum()))
         print(f'dong tien phien cuoi {_ex}: {_c:.0%} ma thanh khoan co BuyCount')
         # Nut vuot (vuot.py): anh Son bam o trang Chan doan cho DUNG san + phien nay. Khong co

@@ -69,7 +69,7 @@ class ToanCanh(unittest.TestCase):
 class DayChuyen(unittest.TestCase):
     def test_buoc_du_phong_dung_cho(self):
         s = open(os.path.join(G, '.github/workflows/daily.yml'), encoding='utf-8').read()
-        vt = [s.index(x) for x in ('run: python fireant.py', 'run: python gia_du_phong.py', 'run: python fetch_funda.py', 'run: python bctc_du_phong.py', 'name: Cất BCTC đêm nay')]
+        vt = [s.index(x) for x in ('&& python fireant.py', 'run: python gia_du_phong.py', '&& python fetch_funda.py', 'run: python bctc_du_phong.py', 'name: Cất BCTC đêm nay')]
         self.assertEqual(vt, sorted(vt))
         self.assertIn('steps.fireant.outcome', s); self.assertIn('steps.vietcap.outcome', s)
 

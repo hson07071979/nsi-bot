@@ -239,11 +239,17 @@ function phienLamViecTu(iso) {
   return n - 1;                       // chính phiên nền không tính là trễ
 }
 
-function bangSoLieuCu() {
-  const tre = phienLamViecTu(D.asof);
-  if (tre <= 3) return '';            // nghỉ lễ dài vẫn có thể trễ 2-3 phiên
-  const nang = tre > 7;
-  return ``;
+/* vẽ khung trước, điền lại khi live.json về: lúc trang vẽ lần đầu chưa biết phiên nào đang giao dịch */
+function bangSoLieuCu() { return `<div class="bangcu-cho">${noiSoLieuCu()}</div>`; }
+function noiSoLieuCu() {
+  // 24/12/2026: hàm này từng trả về chuỗi rỗng nên trang kẹt mà không ai thấy. So với phiên bộ quét ĐÃ THẤY giao dịch
+  // (live.json) nên ngày lễ không báo nhầm: nền 23/12, đang quét phiên 24/12 là bình thường; đang quét 25/12 là thiếu một phiên.
+  const ses = String((LIVE.server || {}).session || ''), nen = String(D.asof || '');
+  const ngay = (a, b) => { let n = 0; for (let t = new Date(a + 'T00:00:00Z'); (t.setUTCDate(t.getUTCDate() + 1), t.toISOString().slice(0, 10) <= b);) { const d = t.getUTCDay(); if (d && d !== 6) n++; } return n; };
+  const thieu = /^\d{4}-\d\d-\d\d$/.test(ses) && ses > nen ? ngay(nen, ses) >= 2 : phienLamViecTu(nen) > 7;
+  if (!thieu) return '';
+  return `<div class="note bangcu" role="status" style="margin-bottom:14px"><b>Phần phân tích đang dừng ở phiên ${esc(nen.split('-').reverse().join('/'))}.</b>
+    Điểm số, ngưỡng mua và watchlist chưa cập nhật các phiên sau đó; giá và biểu đồ vẫn chạy bình thường. Không dùng ngưỡng trên trang để vào lệnh mới cho tới khi dòng này biến mất.</div>`;
 }
 
 function renderLiveBar() {
@@ -655,6 +661,7 @@ async function napLive() {
     return;
   }
   LIVE.server = L;
+  document.querySelectorAll('.bangcu-cho').forEach(o => { const h = noiSoLieuCu(); if (o.innerHTML !== h) o.innerHTML = h; });
   baoCuaV(L);
   // lệnh MUA DÒ mới trong phiên -> trang Danh mục hiện ngay dòng "chờ vào sổ" (29/09/2026)
   const _dsig = (L.hits || []).filter(h => h.mua_do || h.truot9).map(h => h.sym + (h.truot9 ? '!' : '')).join(',');

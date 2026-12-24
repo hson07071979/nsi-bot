@@ -93,8 +93,9 @@ V, TV = d['Volume'], d['TotalValue']
 from dealstats import deals as _deals
 DEALS = _deals(r0['trades'])
 EXCH = {str(s): str(x) for s, x in zip(d['sym'], d['exch'])}
-def _ceil(sym):
-    return 0.097 if EXCH.get(sym) == 'HNX' else 0.067
+import san_ngay as _SG
+def _ceil(sym, ngay):
+    return 0.097 if _SG.la_hnx(sym, EXCH.get(sym), ngay) else 0.067
 tran_cung = 0
 mong = 0
 chi_tiet = []
@@ -104,7 +105,7 @@ for t in DEALS:
     px, pb = PX[i, j], PB[i, j]
     if not (px and pb) or np.isnan(px) or np.isnan(pb): continue
     pct = px / pb - 1
-    tran = pct >= _ceil(t['sym'])             # cham tran (HOSE 7% / HNX 10%) hoac gan
+    tran = pct >= _ceil(t['sym'], t['entry'])             # cham tran (HOSE 7% / HNX 10%) hoac gan
     vr = float(I['volr'][i, j]) if not np.isnan(I['volr'][i, j]) else 0
     if tran:
         tran_cung += 1
@@ -127,7 +128,7 @@ for k, t in enumerate(DEALS):
     i = idx_ngay.get(t['entry']); j = idx_ma.get(t['sym'])
     if i is None or j is None: continue
     px, pb = PX[i, j], PB[i, j]
-    if px and pb and not np.isnan(px) and not np.isnan(pb) and px / pb - 1 >= _ceil(t['sym']):
+    if px and pb and not np.isnan(px) and not np.isnan(pb) and px / pb - 1 >= _ceil(t['sym'], t['entry']):
         la_tran[k] = True
 # hieu chuan co vi the de duong von dung lai khop backtest that
 lo, hi = 1e-4, 1.0

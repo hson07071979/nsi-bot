@@ -89,6 +89,13 @@ def export(d, I, tls, sect, C, i, next_day=None, scan_n=None, syms_extra=()):
     return out, U
 
 
+def _thr_phien(d, I, i, j, next_day):
+    """Moc bien do cho phien SAU phien i: phat lai qua khu thi ma HNX cu van theo moc HNX."""
+    if i + 1 < len(d['cal']):
+        return float(I['thr_ls'][i + 1, j])
+    return float(I['thr'][j])
+
+
 def sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=None, rng=None, topn_cut=None):
     """Dac ta MOT ma cho phien i+1 (so den het phien i) — dung chung cho export() (live) va
     engine2 chot 14:25 (R48) de hai ben tinh chot_du tren CUNG dau vao. None = khong co gia phien i."""
@@ -127,7 +134,7 @@ def sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=None, rng=None, topn_cut=None)
     ts, tc = _s19(TV[:, j], i)
     rs_, rc = _s19(rng[:, j], i)
     return dict(
-        thr=float(I['thr'][j]), ref=_f(PC[i, j]),
+        thr=_thr_phien(d, I, i, j, next_day), ref=_f(PC[i, j]),
         vol_s19=vs, vol_c19=vc, tv_s19=ts, tv_c19=tc, rng_s19=rs_, rng_c19=rc,
         hi52_249=_f(np.nanmax(AH[max(0, i - 248):i + 1, j])),
         c250=_f(AC[i - 249, j]) if i >= 249 else None,
