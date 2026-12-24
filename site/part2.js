@@ -15,6 +15,10 @@
    Nguyên tắc: dữ liệu KHÔNG BAO GIỜ được tự biến thành mã. Kể cả dữ liệu của
    chính mình — vì hôm nay là của mình, ngày mai là của file bị sửa.
    ========================================================================== */
+/* 24/12/2026 (anh Sơn): khách xem bản GỌN, trang quản trị giữ đủ mọi bảng. Khối nào chỉ dành cho quản trị thì bọc class "chiqt". Chỉ là hiển thị. */
+const GON = !laQuanTri();
+if (GON) document.body.classList.add('gon');
+
 function esc(x) {
   if (x == null) return '';
   return String(x)

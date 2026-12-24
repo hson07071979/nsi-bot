@@ -226,6 +226,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
     nganh: '<circle cx="7" cy="16" r="2.2"/><circle cx="12" cy="9" r="2.2"/><circle cx="18" cy="13" r="2.2"/><path d="M3 21h18"/>',
     toancanh: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   };
+  window.nsiIC = IC;
   const GT = {
     chuong: 'Tín hiệu <b>mua / bán của hệ thống trong phiên</b>, cập nhật trực tiếp. Bật chuông để được báo ngay khi có lệnh.',
     danhmuc: 'Những mã <b>hệ thống đang nắm giữ</b>: giá vốn, lãi / lỗ hiện tại và việc cần làm với từng mã.',

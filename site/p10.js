@@ -570,6 +570,7 @@ function pageNotebook(root){
     const k = list[i].k; inp.value = k; sug.classList.remove('on'); show(k);
     // điện thoại: thanh trên đầu không đủ chỗ ghi điều kiện mua -> mở thẻ xem nhanh (đang ở Chi tiết mã thì trang tự đổi mã)
     if (hep()) { inp.blur(); if (document.body.dataset.trang !== 'bieudo' && typeof xemNhanh === 'function') xemNhanh(k); }
+    else if (GON && document.body.dataset.trang !== 'bieudo') { inp.blur(); moMa(k); }      // khách trên máy tính: chọn mã là mở luôn trang mã đó
   }
   inp.addEventListener('input', e => search(e.target.value));
   inp.addEventListener('keydown', e => {

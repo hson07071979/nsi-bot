@@ -756,7 +756,7 @@ function nsiChonMa(sym, tu) {
       const LK = doc(() => (D.lookup || {}));
       const cu = doc(() => _chartSym);
       if (S && S.bieudo && S.bieudo.rendered && LK && LK[sym] && cu !== sym) {
-        try { _chartSym = sym; veLaiTrang('bieudo'); } catch (e) {}
+        try { _chartSym = sym; veLaiTrang('bieudo', true); } catch (e) {}
       }
     }
   } finally { nsiChonMa._dang = false; }

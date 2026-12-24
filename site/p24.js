@@ -386,7 +386,7 @@ function ptVeKhoi(r, m, idx) {
   const af = 'ABCDEF'.split('').map(k => { const x = K.muc[k];
     return `<button data-m="${k}" style="--c:${PT_TONE[x.tone]}" title="${escA(PT_HOI[k] + ' — ' + x.tieu_de)}"><span class="k">${k} · ${PT_NGAN[k]}</span><span class="s">${esc(x.so)}</span><span class="n">${esc(x.nhan)}</span></button>`; }).join('');
   const muc = 'ABCDEF'.split('').map(k => { const x = K.muc[k];
-    return `<details class="ptm" id="ptm-${k}" style="--c:${PT_TONE[x.tone]}" open>
+    return `<details class="ptm" id="ptm-${k}" style="--c:${PT_TONE[x.tone]}"${GON && _rong() ? '' : ' open'}>
       <summary><span class="lt">${k}</span><span><span class="q">${esc(PT_HOI[k])}</span><div class="h">${esc(x.tieu_de)}</div></span>
         <span class="so"><b>${esc(x.so)}</b><span>${esc(x.nhan)}</span><span class="chev">▾</span></span></summary>
       <div class="bd"><p>${ptDam(ptGl(x.noi_dung))}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');

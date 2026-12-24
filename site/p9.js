@@ -47,15 +47,15 @@ function chiSoKhung(K){
 function soThatTu(){
   const F = typeof pfData === 'function' ? pfData() : null;
   const d = [...((F && F.closed) || []), ...((F && F.open) || [])].map(t => t.entry).filter(Boolean).sort()[0];
-  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, <a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>.` : '';
+  return d ? ` Sổ giao dịch thực tế mới bắt đầu từ ${d.split('-').reverse().join('/')}, ${GON ? `<a href="#danhmuc">xem các lệnh đã vào thật</a>` : `<a href="#lenhthat" onclick="event.preventDefault();document.getElementById('lenhthat').scrollIntoView({block:'start'})">xem các lệnh đã vào thật</a>`}.` : '';
 }
 function pageHome(root){
   const K = khungHieuSuat(), C = chiSoKhung(K);
   root.innerHTML = `
   ${typeof bangSoLieuCu === 'function' ? bangSoLieuCu() : ''}
   <div class="hero">
-    <div class="badge">Dữ liệu real-time · nguồn FireAnt · chỉ giao dịch TOP ${cpTop()} mã thanh khoản nhất</div>
-    <h1>Kết quả chạy lại hệ thống,<br>${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
+    <div class="badge chiqt">Dữ liệu real-time · nguồn FireAnt · chỉ giao dịch TOP ${cpTop()} mã thanh khoản nhất</div>
+    <h1>Kết quả chạy lại hệ thống,${GON ? ' ' : '<br>'}${K.full ? `đo trên ${dec(dates.length/250,1)} năm dữ liệu.` : `từ ${K.tu.slice(0,4)} đến nay.`}</h1>
     <p class="lead hslead">Đây là backtest: áp luật đang dùng lên dữ liệu đã qua, đã trừ phí mua 0,15% và bán 0,25%.${soThatTu()}</p>
   </div>
   <div class="grid kpis" id="hkpi"></div>
@@ -74,7 +74,7 @@ function pageHome(root){
     <select id="lsx" class="chidt" aria-label="Sắp xếp"><option value="entry,-1">Mới nhất</option><option value="pnl_pct,-1">Lãi nhiều nhất</option><option value="pnl_pct,1">Lỗ nhiều nhất</option><option value="held,-1">Giữ lâu nhất</option></select>
     <button class="mini" id="lxoa">Xoá lọc</button>
   </div>
-  <dl class="kphu" id="lkpi" style="margin:0 0 14px"></dl>
+  <dl class="kphu chiqt" id="lkpi" style="margin:0 0 14px"></dl>
   <div class="card tblwrap"><table id="ltab" class="lsl the"><thead><tr>
     <th data-k="sym">Mã</th><th data-k="sector">Ngành</th>
     <th data-k="entry">Ngày mua</th><th data-k="exit">Ngày bán</th>
@@ -84,6 +84,7 @@ function pageHome(root){
     <tbody id="lbody"></tbody></table></div>
   <div class="muted" id="ldem" style="font-size:12.5px;margin-top:6px"></div>
 
+  <div class="chiqt">
   <h2 id="lenhthat">Lệnh đã vào thật — sổ giao dịch thực tế</h2>
   <p class="muted" style="margin-top:-6px;font-size:13.5px">Các lệnh chuông đã báo và sổ thực tế đã khớp trong phiên. Bảng trên là số của hệ thống
   chạy lại theo luật; đôi khi hai sổ lệch nhau (cùng phiên nhiều mã đủ điểm, dữ liệu trong phiên khác số cuối ngày) — cột "Hệ thống" ghi rõ.
@@ -92,6 +93,7 @@ function pageHome(root){
 
   <h2>Danh mục hệ thống đang cầm</h2>
   <div class="card" id="hopen"></div>
+  </div>
   `;
 
   // 4 số chính là thẻ lớn, 4 số phụ là một dải gọn: trước đây 8 thẻ bằng nhau, điện thoại phải cuộn hết mới tới biểu đồ
@@ -324,7 +326,7 @@ function pageChart(root){
 
   <h2 style="margin-top:26px">Tài chính — 12 quý gần nhất</h2>
   <div id="ctQuy" style="margin:-4px 0 12px"></div>
-  <div class="two">
+  <div class="bontc"><div class="two">
     <div class="card"><h3 style="margin:0 0 4px">Tăng trưởng cùng kỳ</h3>
       <div class="legend" style="margin:0 0 4px"><span><i style="background:var(--s1)"></i>%YoY Doanh thu</span><span><i style="background:var(--s5)"></i>%YoY LNST</span></div>
       <div id="fc1"></div>
@@ -341,10 +343,10 @@ function pageChart(root){
       <div class="legend" style="margin:0 0 4px"><span><i style="background:var(--s1)"></i>P/E</span><span><i style="background:var(--s5)"></i>P/B</span></div>
       <div id="fc4"></div>
       </div>
-  </div>
+  </div></div>
 
-  <h2 style="margin-top:26px">Bảng số liệu quý</h2>
-  <div id="ctBang"></div>
+  ${GON ? '<details class="gapnhe"><summary>Xem bảng số liệu 12 quý</summary>' : '<h2 style="margin-top:26px">Bảng số liệu quý</h2>'}
+  <div id="ctBang"></div>${GON ? '</details>' : ''}
   <div id="ctPhanTich"></div>
   `;
 
