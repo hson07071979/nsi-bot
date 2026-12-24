@@ -495,7 +495,7 @@ function pageSoLenh(root) {
         <td style="text-align:right" class="muted" data-l="Giữ">${c.held == null ? '—' : c.held + ' phiên'}</td>
         <td class="o-an chiqt" style="font-size:12.5px">${c.phan == null ? '—' : (c.phan < 1 ? '<b style="color:var(--serious)">1/3</b>' : '100%')}${
           c.sh ? `<div class="muted" style="font-size:11px">${num(c.sh)} cp${c.pct_nav != null ? ' ≈ ' + dec(c.pct_nav, 1) + '% NAV' : ''}</div>` : ''}</td>
-        <td class="muted o-dai" style="font-size:12.5px">${c.hard ? nhanHard(c.hard) + ' ' : ''}${esc(c.reason)}</td>
+        <td class="muted o-dai" style="font-size:12.5px">${c.hard ? nhanHard(c.hard) + ' ' : ''}${esc(lyDoKhach(c.reason))}</td>
         <td class="o-an chiqt">${nhanNguon(c.nguon)}</td></tr>`).join('')}
     </tbody></table></div>`;
 

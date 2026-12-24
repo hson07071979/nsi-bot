@@ -16,7 +16,7 @@ const VONG = [
   ['chuong', '.rtbox', 'Bật chuông', 'Có mã đủ điều kiện mua là máy bạn kêu. Bảng bên dưới cho biết từng mã còn thiếu gì.'],
   ['bieudo', '#lkIn', 'Tìm một mã', 'Gõ mã bạn đang giữ hoặc định mua. Trang hiện giá, tài chính và giá trị hợp lý của mã đó.'],
   ['watchlist', '#wt', 'Mã đang chờ điểm mua', 'Đây là các mã đã đạt điều kiện về công ty. Hệ thống còn chờ một phiên tăng mạnh mới mua.'],
-  ['danhmuc', '#pg-danhmuc .tblwrap', 'Mã hệ thống đang giữ', 'Xem mua giá nào, đang lãi hay lỗ, và khi nào thì bán.'],
+  ['danhmuc', '#dangcam', 'Mã hệ thống đang giữ', 'Mua giá nào, lãi hay lỗ, khi nào bán đều ở đây. Trống nghĩa là hệ thống đang giữ tiền mặt.'],
   ['hieusuat', '#heq', 'Kết quả', 'Luật đang dùng được chạy lại trên dữ liệu cũ, so với VN-Index. Có lệnh lãi và lệnh lỗ, xem đủ ở bảng bên dưới.'],
 ];
 let _vong = null;
@@ -30,13 +30,13 @@ function diMotVong(b) {
   _vong.innerHTML = `<div class="vgi">${VONG.map((_, i) => `<i class="${i <= b ? 'on' : ''}"></i>`).join('')}</div><b>${ten}</b><p>${loi}</p>
     <div class="vgn"><button type="button" class="vgx">Thôi</button>${b ? `<button type="button" class="btn ghost" data-b="${b - 1}">Lùi</button>` : ''}<button type="button" class="btn"${cuoi ? '' : ` data-b="${b + 1}"`}>${cuoi ? 'Xong' : 'Tiếp'}</button></div>`;
   _vong.querySelector('.btn:not(.ghost)').focus({ preventScroll: true });
-  let lan = 0; const tim = () => { if (!_vong || document.body.dataset.trang !== trang) return; const o = document.querySelector(cho);
+  let lan = 0; const tim = () => { if (!_vong || document.body.dataset.trang !== trang) return; const o = document.querySelector(cho === '#dangcam' ? '#pg-danhmuc h2 + .card' : cho);
     if (!o || !o.offsetParent) { if (lan++ < 25) setTimeout(tim, 200); return; }
     const t = cho === '#lkIn' ? o.closest('.lkwrap') : o; t.classList.add('vongsang');
     if (cho === '#lkIn') scrollTo({ top: 0 }); else scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + scrollY - 130), behavior: itChuyenDong() ? 'auto' : 'smooth' }); };
   setTimeout(tim, 120);
 }
-function dungVong() { if (_vong) _vong.remove(); _vong = null; document.querySelectorAll('.vongsang').forEach(o => o.classList.remove('vongsang')); }
+function dungVong() { if (_vong) { _vong.remove(); const n = document.querySelector('[data-vong]'); if (n && n.offsetParent) n.focus({ preventScroll: true }); } _vong = null; document.querySelectorAll('.vongsang').forEach(o => o.classList.remove('vongsang')); }
 
 if (GON) document.addEventListener('DOMContentLoaded', () => {
   const nut = document.createElement('button'); nut.type = 'button'; nut.className = 'timnut'; nut.setAttribute('aria-label', 'Tìm mã'); nut.title = 'Tìm mã (phím /)';
@@ -45,7 +45,7 @@ if (GON) document.addEventListener('DOMContentLoaded', () => {
   // rút ngắn hai tên dài để menu không bị cắt
   if (_rong()) for (const [id, t] of [['danhmuc', 'Danh mục'], ['nganh', 'So sánh']]) { const b = document.querySelector(`#tabs [data-id="${id}"]`), n = b && [...b.childNodes].find(x => x.nodeType === 3 && x.textContent.trim()); if (n) n.textContent = t; }
   // liên hệ: màn rộng thì số điện thoại và Zalo nằm hẳn trên đầu trang (không che số liệu), màn vừa thì là viên nhỏ góc phải
-  const cb = document.querySelector('.cbar'), rong = matchMedia('(min-width:1500px)');
+  const cb = document.querySelector('.cbar'), rong = matchMedia('(min-width:1240px)');
   const dat = () => { if (rong.matches) document.getElementById('themebtn').before(cb); else document.querySelector('header.top').after(cb); document.body.classList.toggle('lhtren', rong.matches); const m = document.querySelector('.mtk'); if (m && rong.matches) cb.after(m); };
   dat(); setTimeout(dat, 0); rong.addEventListener('change', dat);
   cb.title = 'Nguyễn Hoàng Sơn · gọi hoặc nhắn Zalo';

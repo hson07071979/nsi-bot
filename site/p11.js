@@ -992,7 +992,7 @@ function pageLiveTrucTiep(root, L) {
   const bang = (list, tieude, mota) => !list.length ? '' : `
     <h2>${tieude}</h2>
     
-    <div class="card tblwrap${GON && list.length > 14 && !veLaiTrang.het ? ' cat12' : ''}"><table class="the"><thead><tr>
+    <div class="card tblwrap${GON && _rong() && list.length > 14 && !veLaiTrang.het ? ' cat12' : ''}"><table class="the"><thead><tr>
       <th>Mã</th><th>Doanh nghiệp</th><th style="text-align:right">Giá</th>
       <th style="text-align:right">%</th><th style="text-align:right">Cần đạt</th>
       <th style="text-align:right">Vol/TB20</th><th style="text-align:right">GTGD</th>
@@ -1027,7 +1027,7 @@ function pageLiveTrucTiep(root, L) {
           : h.da_bao_do && h.level === 'SAP_DU' && !h.uu_tien ? `<b>Đã báo mua dò trong phiên, giờ thiếu:</b> ${h.miss.length ? h.miss.join(' · ') : '—'} · chấm lại bằng số đóng cửa tối nay; không đủ thì bán 100% ATC T+${cpV('sell_from', 3)} nếu đã mua`
           : (h.miss.length ? (GON && h.level === 'THEO_DOI' ? thieuGon(h.miss) : '<span class="chidt">Còn thiếu: </span>' + h.miss.join(' · ')) : '—')}</td>
       </tr>`).join('')}
-    </tbody></table></div>${GON && list.length > 14 && !veLaiTrang.het ? `<button type="button" class="btn ghost xemhet" onclick="veLaiTrang.het=1;this.previousElementSibling.classList.remove('cat12');this.remove()">Xem cả ${list.length} mã</button>` : ''}`;
+    </tbody></table></div>${GON && _rong() && list.length > 14 && !veLaiTrang.het ? `<button type="button" class="btn ghost xemhet" onclick="veLaiTrang.het=1;document.querySelectorAll('.cat12').forEach(o=>o.classList.remove('cat12'));this.remove()">Xem cả ${list.length} mã</button>` : ''}`;
 
   root.innerHTML = `
   <h1>Hệ thống hôm nay</h1>

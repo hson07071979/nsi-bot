@@ -27,7 +27,7 @@ const BD_TRANG = [
   ['bieudo', 'Chi tiết mã', 'Mã này đáng giá bao nhiêu?', 'Gõ mã để xem giá trị hợp lý ở ba kịch bản và rủi ro lớn nhất.'],
   ['nganh', 'So sánh trong ngành', 'Cùng ngành thì mã nào rẻ hơn?', 'Mã nằm càng gần góc trên bên trái thì lãi càng tốt mà giá càng rẻ.'],
   ['boloc', 'Bộ lọc', 'Vì sao một mã chưa được chọn?', 'Mỗi ô là một điều kiện. Nhìn ô nào chưa đạt là biết lý do.'],
-  ['hieusuat', 'Hiệu suất', 'Làm theo thì kết quả ra sao?', 'Luật chạy lại trên dữ liệu từ 2023, so với VN-Index, có đủ lệnh lãi và lệnh lỗ.'],
+  ['hieusuat', 'Hiệu suất', 'Luật này chạy trên dữ liệu cũ ra sao?', 'Luật chạy lại trên dữ liệu từ 2023, so với VN-Index, có đủ lệnh lãi và lệnh lỗ.'],
 ];
 
 function pageBatDau(root) {
@@ -48,7 +48,7 @@ function pageBatDau(root) {
     ${khach ? `<p class="bdnho">Web đang mở miễn phí, xem hết không cần tài khoản. Đã có tài khoản? <a data-bd="1" href="/dang-nhap">Đăng nhập</a></p>` : ''}
   </div>
   <div class="card bdnay">
-    ${den ? `<div><span>Thị trường hôm nay</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small>
+    ${den ? `<div><span>Đèn thị trường${L.date ? ', phiên ' + L.date.slice(8) + '/' + L.date.slice(5, 7) : ''}</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small>
       <div class="bdden" aria-hidden="true">${['XANH', 'VANG', 'CAM', 'DO'].map(m => `<i class="${m === L.light ? 'on' : ''}" style="--m:var(${LIGHTVAR[m]})"><u></u>${DEN_DE[m][0]}</i>`).join('')}</div></div>` : ''}
     <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>Xem ở Chuông báo.</small></div>
     <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>Xem ở trang Theo dõi.</small></div>
@@ -67,7 +67,7 @@ function pageBatDau(root) {
     ${moc('Trước 9:00', 'Xem đèn', 'Đỏ thì giữ tiền, xanh thì tìm mã.', 'toancanh')}
     ${moc('Trong phiên', 'Để chuông canh', 'Bạn cứ làm việc của mình.', 'chuong')}
     ${moc('Khi chuông kêu', 'Đọc mã đó', 'Giá đắt hay rẻ, rủi ro là gì.', 'bieudo')}
-    ${moc('Khi đang giữ', 'Xem khi nào bán', 'Mỗi mã có sẵn mức phải bán.', 'danhmuc')}
+    ${moc('Khi đang giữ', 'Xem khi nào bán', 'Mỗi mã có sẵn điều kiện bán.', 'danhmuc')}
   </ol>
 
   <h2>Mỗi trang trả lời một câu hỏi</h2>
