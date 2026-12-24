@@ -44,6 +44,12 @@ if (GON) document.addEventListener('DOMContentLoaded', () => {
   nut.onclick = moTim; document.getElementById('mktPill').before(nut);
   // rút ngắn hai tên dài để menu không bị cắt
   if (_rong()) for (const [id, t] of [['danhmuc', 'Danh mục'], ['nganh', 'So sánh']]) { const b = document.querySelector(`#tabs [data-id="${id}"]`), n = b && [...b.childNodes].find(x => x.nodeType === 3 && x.textContent.trim()); if (n) n.textContent = t; }
+  // liên hệ: màn rộng thì số điện thoại và Zalo nằm hẳn trên đầu trang (không che số liệu), màn vừa thì là viên nhỏ góc phải
+  const cb = document.querySelector('.cbar'), rong = matchMedia('(min-width:1500px)');
+  const dat = () => { if (rong.matches) document.getElementById('themebtn').before(cb); else document.querySelector('header.top').after(cb); document.body.classList.toggle('lhtren', rong.matches); const m = document.querySelector('.mtk'); if (m && rong.matches) cb.after(m); };
+  dat(); setTimeout(dat, 0); rong.addEventListener('change', dat);
+  cb.title = 'Nguyễn Hoàng Sơn · gọi hoặc nhắn Zalo';
+  const ft = document.querySelector('footer .wrap'); if (ft) ft.insertAdjacentHTML('afterbegin', `<div class="ftlh"><b>${esc(LIENHE.ten)}</b> <a href="tel:${esc(LIENHE.zalo)}">${esc(LIENHE.sdt)}</a> <a href="${escA(document.getElementById('cbCta').href)}" target="_blank" rel="noopener noreferrer">Nhắn Zalo</a></div>`);
   const dong = () => document.body.classList.remove('timma');
   document.getElementById('lkIn').addEventListener('blur', () => setTimeout(dong, 250));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { dungVong(); dong(); } });
