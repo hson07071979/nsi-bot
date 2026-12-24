@@ -86,6 +86,47 @@ class BCTC(unittest.TestCase):
                 os.chdir(cu)
 
 
+class DoiSan(unittest.TestCase):
+    """HNX -> HOSE: quá khứ giữ nguyên từng ô, từ 24/12/2026 theo HOSE. Chạy qua fa_ind + engine2 thật trên giá giả lập."""
+    def _d(self, nhan, cal):
+        import numpy as np
+        N, S = len(cal), ['SHS', 'FPT', 'PVS']; r = np.random.default_rng(1)
+        C = 20000 * np.cumprod(1 + r.normal(0, .045, (N, 3)), 0); B = np.vstack([C[:1], C[:-1]])
+        d = {k: C.copy() for k in ('AdjClose', 'AdjHigh', 'AdjLow', 'AdjOpen', 'PriceClose', 'PriceOpen', 'PriceHigh', 'PriceLow')}
+        d.update(PriceBasic=B, sym=np.array(S), cal=np.array(cal), exch=np.array(nhan), **{k: np.full((N, 3), 1e6) for k in
+                 ('Volume', 'TotalValue', 'MarketCap', 'BuyCount', 'SellCount', 'BuyQuantity', 'SellQuantity', 'BuyForeignQuantity', 'SellForeignQuantity', 'AdjRatio', 'TotalTrade')})
+        return d
+
+    def test_moc_theo_ngay(self):
+        import numpy as np, engine2 as E, spec_export as SE
+        from fa_ind import indicators
+        cal = [str(x) for x in np.arange('2025-06-01', '2027-01-09', dtype='datetime64[D]') if np.is_busday(x)]
+        k = cal.index('2026-12-23') + 1; C = dict(hard_ceiling=False, trig_hose=.056, trig_hnx=.088)
+        d = self._d(['HOSE'] * 3, cal); I = indicators(d); t = E._trig_thr(d, I['thr_ls'], C)
+        cu = np.array([.088, .056, .088], np.float32)                               # mốc trước khi đổi nhãn
+        self.assertTrue((t[:k] == cu).all()); self.assertTrue((t[k:] == np.float32(.056)).all())
+        a = I['pct'] >= t; b = I['pct'] >= np.broadcast_to(cu, I['pct'].shape)
+        self.assertTrue((a[:k] == b[:k]).all()); self.assertGreater(int(a[k - 200:k, 0].sum()), 0)
+        self.assertGreater(int((I['pct'][:k] >= np.float32(.056)).sum()), int(a[:k].sum()))   # áp HOSE ngược thì số sẽ đổi
+        i = cal.index('2026-12-22')
+        self.assertAlmostEqual(SE._thr_phien(d, I, i, 0, None), .088, 5); self.assertAlmostEqual(SE._thr_phien(d, I, i + 1, 0, None), .056, 5)
+        for het in ('2026-12-23', '2026-12-25'):                                    # bản dựng tối 25/12 phải cho mốc HOSE sáng 28/12
+            n = cal.index(het) + 1; e = self._d(['HNX', 'HOSE', 'HNX'], cal[:n]); self.assertTrue((indicators(e)['thr'] == np.float32(.056)).all())
+        e = self._d(['HNX', 'HOSE', 'HNX'], cal[:i + 1]); self.assertAlmostEqual(float(indicators(e)['thr'][0]), .088, 5)
+
+    def test_nhan_san(self):
+        import pandas as pd
+        f = lambda: pd.DataFrame([dict(symbol='SHS', exchange='HNX', type='STOCK'), dict(symbol='ACV', exchange='UPCOM', type='STOCK')])
+        cu = os.getcwd()
+        with tempfile.TemporaryDirectory() as t:
+            os.chdir(t)
+            try:
+                os.mkdir('data')
+                self.assertEqual(list(bootstrap.theo_hose(f(), dt.date(2026, 12, 23)).exchange), ['HNX', 'UPCOM'])
+                self.assertEqual(list(bootstrap.theo_hose(f(), dt.date(2026, 12, 25)).exchange), ['HSX', 'UPCOM'])
+            finally: os.chdir(cu)
+
+
 class Treo(unittest.TestCase):
     def test_cau_dao(self):
         chung._hong.clear(); chung._mo.clear()

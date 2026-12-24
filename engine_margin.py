@@ -95,7 +95,7 @@ def run(cfg=None, log=True):
         TOPN=build_topn(I, int(C.get('top_n',300)))
     base_ok = (base_rng<=C['base_range'])
     if C['use_shelf']: base_ok = base_ok | (shelf_rng<=C['shelf_range'])
-    _thr = (I['thr_hard'] if C['hard_ceiling'] else I['thr'])
+    _thr = (I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])
     if C.get('trig_pct') is not None:
         _thr = np.full_like(_thr, float(C['trig_pct']))
     trig=I['pct']>=_thr

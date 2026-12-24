@@ -158,6 +158,18 @@ def step_listing():
     return ex, ind
 
 
+def theo_hose(ex, hom=None):
+    """HNX nghi tu 24/12/2026, mo lai tren HOSE 28/12: doi nhan ngay, khong cho Vietcap doi (phien 28/12 dung bien do 7%, buoc gia HOSE)."""
+    import san_ngay as SG
+    hom = hom or (dt.datetime.utcnow() + dt.timedelta(hours=7)).date()
+    m = (ex.type == 'STOCK') & (ex.exchange == 'HNX')
+    if hom.isoformat() > SG.CUOI_HNX and int(m.sum()):
+        ex.loc[m, 'exchange'] = 'HSX'
+        ex.to_csv('data/by_exchange.csv', index=False)
+        print(f'  {int(m.sum())} mã HNX chuyển nhãn sang HOSE (phiên đầu 28/12/2026)')
+    return ex
+
+
 def step_sector(ind):
     if ind is None:
         # nganh ICB doi rat cham; giu ban da commit thay vi dung ca ban dung toi
@@ -252,6 +264,7 @@ if __name__ == '__main__':
     if _iu.find_spec('vnstock') and not patch_vnstock():
         print('  cảnh báo: không vá được vnstock, thử chạy tiếp')
     ex, ind = step_listing()
+    ex = theo_hose(ex)
     step_sector(ind)
     step_universe(ex)
     step_vnindex()
