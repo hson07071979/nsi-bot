@@ -17,4 +17,6 @@ for (const [f, m] of [['p9.js', 'id="lenhthat"'], ['p12.js', 'Nhật ký sổ gi
 assert(!/LIVE\.data\s*=(?!=)|D\.\w+\s*=(?!=)|RTV\./.test(p('p29.js')), 'p29 chỉ là giao diện');
 const vl = p('p11.js'), hv = vl.slice(vl.indexOf('function veLaiTrang('), vl.indexOf('\n}\n', vl.indexOf('function veLaiTrang(')));
 assert(hv.includes('veLaiTrang.cuon') && !/reoChuong|tinhLai|bao\(/.test(hv), 'hoãn vẽ trang tách khỏi chuông');
+// 7 MB dữ liệu nằm lại trong trang làm Chrome đứng hình 12–14 giây khi có tiện ích đọc trang (đo 24/12/2026)
+assert(/getElementById\('DATA'\)\.textContent = ''/.test(p('part2.js')), 'đọc DATA xong phải bỏ khỏi trang');
 console.log('OK trang khách');

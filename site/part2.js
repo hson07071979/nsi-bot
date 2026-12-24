@@ -29,6 +29,10 @@ function esc(x) {
 function escA(x) { return esc(x).replace(/`/g, '&#96;'); }
 
 const D = JSON.parse(document.getElementById('DATA').textContent);
+/* 24/12/2026: đọc xong thì bỏ 6,5 MB chữ này khỏi trang. Để lại thì mỗi lần tiện ích trình duyệt (dịch, chặn quảng cáo, trợ lý…)
+   đọc trang là phải chép cả khối: đo trên Chrome của anh Sơn, trang đứng hình 12–14 giây, bỏ đi thì hết hẳn. */
+document.getElementById('DATA').textContent = '';
+document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('script:not([src])').forEach(s => { if (s.textContent.length > 5e4) s.textContent = ''; }));
 const _asEl = document.getElementById('asof');
 if (_asEl) _asEl.textContent = D.asof;
 /* Nut vuot cong dong tien (anh Son bam, dung mot phien): san thieu so lenh mua/ban phien nay

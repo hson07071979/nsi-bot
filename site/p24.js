@@ -90,7 +90,7 @@ ol.tcdn li::before{content:counter(tc);position:absolute;left:0;top:0;width:24px
 .ptdk{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
 .ptdk .k{flex:0 0 auto;font-weight:800;width:18px;text-align:center}
 .ptrow{cursor:pointer} .ptrow:hover td{background:var(--surface-2)}
-.ptnote{font-size:11.5px;color:var(--text-muted);line-height:1.5;margin-top:6px}
+.ptnote{font-size:13px;color:var(--text-muted);line-height:1.5;margin-top:6px}
 .ptbar{height:8px;border-radius:5px;background:var(--surface-2);position:relative;overflow:hidden}
 .ptbar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:5px}
 @media (max-width:900px){.ptgrid,.ptgrid2,.ptg1{grid-template-columns:minmax(0,1fr)!important}.ptld{grid-template-columns:1fr}}

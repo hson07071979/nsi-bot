@@ -1078,4 +1078,6 @@ function pageLiveTrucTiep(root, L) {
   ${bang(theo, '🟡 Đang động đậy', 'Đã qua mọi cổng nhưng còn xa điểm mua. Để đây theo dõi.')}
 
   `;
+  if (GON) root.querySelectorAll('h2').forEach(h => { const m = h.textContent.match(/^\s*(🔴|🟠|🟡|⚪|⛔|🔻)\s*/u); if (!m) return;      // khách: chấm màu của web thay cho emoji
+    h.innerHTML = `<i class="chm" style="background:var(${{ '🔴': '--critical', '🔻': '--critical', '🟠': '--serious', '🟡': '--warn' }[m[1]] || '--text-muted'})"></i>` + h.innerHTML.replace(m[0].trim(), '').trimStart(); });
 }
