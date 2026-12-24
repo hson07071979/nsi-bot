@@ -70,7 +70,8 @@ def lay(ds, goi=_goi):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'den_ngay':
-        thu = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=7)).weekday()
-        print('co=' + ('true' if thu in (0, 3) and tot(GIA[0]) and tot(BCTC[0]) else 'false'))
+        hom = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=7)).date()
+        dau = hom <= dt.date(2026, 12, 31)      # tuần đầu cất mọi lượt để kho có bản ngay
+        print('co=' + ('true' if (dau or hom.weekday() in (0, 3)) and tot(GIA[0]) and tot(BCTC[0]) else 'false'))
     else:
         lay(dict(gia=GIA, bctc=BCTC)[sys.argv[2]])

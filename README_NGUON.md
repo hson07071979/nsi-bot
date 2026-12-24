@@ -17,3 +17,12 @@
 - Phần chỉ số BCTC (ROE, nợ/vốn, EBIT) không dựng lại từ nguồn dự phòng; quý đó chờ như luật "BCTC ra chậm" sẵn có.
 - Bảng giá dự phòng trong phiên không gồm khối lượng thoả thuận (FireAnt có), nên chuông có thể báo thiếu, không báo thừa.
 - `kiem_nguon.yml` (thứ Bảy): giả lập từng nguồn chính chết rồi so với số thật; trượt thì báo điện thoại. Không ghi, không đăng gì.
+
+## Chế độ sinh tồn (24/12/2026)
+- Dò nguồn trước khi cào (`do_song.py`), máy chủ hỏng 6 lần liên tiếp thì ngừng hỏi 5 phút (`nguon_dp/chung.py`): nguồn treo không ăn hết giờ của lượt dựng.
+- Mất cache: `kho_sinh_ton.py` lấy lại giá + BCTC từ artifact (cất thứ Hai, thứ Năm, giữ 30 ngày).
+- Cả sàn không giao dịch: `san_nghi.py` phân biệt sàn nghỉ thật với nguồn trả dòng rỗng.
+- Luồng BCTC quý hỏng quá 3 đêm trong mùa báo cáo: giá ngày vẫn chạy, chỉ khoá mua mới các mã chưa xác nhận (`data/bctc_khoa_mua.json`).
+- VPS, DNSE, KBS cùng chết: giá dự phòng tự kiểm bằng giá tham chiếu nối với phiên trước.
+- Mọi nguồn giá cùng chết: không đăng số đoán. Web giữ bản cũ, tự hiện dòng "đang dừng ở phiên ..." và báo điện thoại.
+- Thử phá nguồn: `tests/test_sinh_ton.py`. Monte Carlo: `dien_tap/monte_carlo_nguon.py` (ngày), `dien_tap/monte_carlo_quy.py` (quý).
