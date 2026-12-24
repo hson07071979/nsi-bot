@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-24",
+ "ngay": "2026-12-25",
  "site_asof": "2026-12-23",
  "ro": {
   "phien_ban": 2,
@@ -25,7 +25,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-24T08:31:51+07:00",
+   "luc": "2026-12-25T00:44:51+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -41,8 +41,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "giá điều chỉnh (port_gia.npz)": 149,
-   "thiếu giá": 1
+   "thiếu giá": 1,
+   "giá điều chỉnh (port_gia.npz)": 149
   }
  },
  "dinh_gia": {
@@ -93,7 +93,13 @@
   ],
   "co_mo": [],
   "da_dong": [],
-  "ready_khong_mua": [],
+  "ready_khong_mua": [
+   {
+    "ma": "CTG",
+    "diem": 58.0,
+    "ly_do": "READY nhưng điểm phiếu < 60 → tỷ trọng 0"
+   }
+  ],
   "luat": {
    "cong": "READY (Tầm soát CONFIRMED)",
    "ty_trong": {
@@ -132,7 +138,7 @@
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 18,
-  "hang_cho": 62,
+  "hang_cho": 55,
   "da_cham": 18,
   "doi_chieu_pt": 0
  },
