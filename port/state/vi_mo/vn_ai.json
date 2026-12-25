@@ -43,12 +43,12 @@
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 2.79,
-   "ky": "22/12/2026",
-   "ngay": "2026-12-22",
+   "gia_tri": 2.23,
+   "ky": "23/12/2026",
+   "ngay": "2026-12-23",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Ngân hàng Nhà nước, số ngày 22/12/2026.",
+   "ly_do": "Ngân hàng Nhà nước, số ngày 23/12/2026.",
    "nguon": "Ngân hàng Nhà nước",
    "truc_tiep": true
   },
@@ -157,11 +157,11 @@
    "ten": "Lợi suất trái phiếu Chính phủ VN 10 năm",
    "dv": "%/năm",
    "gia_tri": 4.39,
-   "ky": "23/12/2026",
-   "ngay": "2026-12-23",
+   "ky": "24/12/2026",
+   "ngay": "2026-12-24",
    "xu_huong": "ngang",
    "nguon": "VIRA, bản tin hằng ngày",
-   "ly_do": "VIRA, bản tin hằng ngày, số ngày 23/12/2026.",
+   "ly_do": "VIRA, bản tin hằng ngày, số ngày 24/12/2026.",
    "truc_tiep": true
   }
  }
