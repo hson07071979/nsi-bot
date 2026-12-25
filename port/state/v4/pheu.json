@@ -68,7 +68,7 @@
     "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 6 vượt thế nền máy đo 4 (nền 13% chưa chặt −3; khối lượng 72% — chưa cạn hẳn −1; thanh khoản lớn: hạng 27/150 −2) → 4"
+    "thời điểm 6 vượt thế nền máy đo 4 (nền 13% chưa chặt −3; khối lượng 74% — chưa cạn hẳn −1; thanh khoản lớn: hạng 26/150 −2) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -124,7 +124,7 @@
     "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 8 vượt thế nền máy đo 6 (khối lượng 102% mức thường — không xiết −4) → 6"
+    "thời điểm 8 vượt thế nền máy đo 6 (khối lượng 105% mức thường — không xiết −4) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -162,7 +162,7 @@
     "thoi_diem": 2.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 2 (nền 15% chưa chặt −3; khối lượng 82% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 343 tỷ, hạng 9/150 −4) → 2"
+    "thời điểm 3 vượt thế nền máy đo 2 (nền 15% chưa chặt −3; khối lượng 83% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 346 tỷ, hạng 9/150 −4) → 2"
    ],
    "du_pitch": true,
    "cu": false,
@@ -274,7 +274,7 @@
     "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (44%) −2; khối lượng 103% mức thường — không xiết −4) → 4"
+    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (40%) −2; khối lượng 106% mức thường — không xiết −4) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -294,7 +294,7 @@
     "thoi_diem": 3.0
    },
    "ha": [
-    "thời điểm 9 vượt thế nền máy đo 3 (nền lỏng/thiếu −6; khối lượng 76% — chưa cạn hẳn −1) → 3"
+    "thời điểm 9 vượt thế nền máy đo 3 (nền lỏng/thiếu −6; khối lượng 85% — chưa cạn hẳn −1) → 3"
    ],
    "du_pitch": true,
    "cu": false,
@@ -332,7 +332,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 87% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 458 tỷ, hạng 6/150 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 88% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 460 tỷ, hạng 6/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -370,7 +370,7 @@
     "thoi_diem": 8.0
    },
    "ha": [
-    "thời điểm 9 vượt thế nền máy đo 8 (nền 11% −1; khối lượng 73% — chưa cạn hẳn −1) → 8"
+    "thời điểm 9 vượt thế nền máy đo 8 (nền 11% −1; khối lượng 72% — chưa cạn hẳn −1) → 8"
    ],
    "du_pitch": true,
    "cu": false,
@@ -402,6 +402,7 @@
   "VRE"
  ],
  "hang_cho": [
+  "DSE",
   "VGC",
   "IDC",
   "VHC",
@@ -409,53 +410,52 @@
   "DRI",
   "ORS",
   "TAL",
-  "DSE",
   "TNG",
   "PVP",
-  "IJC",
   "TV2",
   "KHG",
-  "NT2",
   "DPR",
+  "SHB",
   "PVS",
   "SAM",
+  "VAB",
+  "SJS",
   "MZG",
-  "SHB",
+  "IJC",
+  "KSB",
   "DGW",
+  "NT2",
   "PHR",
   "BVS",
-  "EVF",
-  "HCM",
-  "SJS",
   "REE",
-  "CTD",
   "MWG",
   "POW",
-  "PVD",
   "KBC",
+  "HCM",
   "CTR",
   "PHP",
-  "KSB",
-  "GEE",
+  "HVN",
+  "PAN",
+  "PVD",
   "SHS",
   "NVL",
+  "DGC",
   "VGS",
-  "DHC",
-  "TCB",
+  "EVF",
+  "CTD",
   "CSV",
   "HDG",
-  "PAN",
   "HSG",
-  "HVN",
   "BID",
-  "VIX",
   "BSI",
-  "DGC",
+  "GEE",
   "SSB",
+  "TCB",
   "FPT",
   "GMD",
   "SSI",
   "LPB",
+  "VIX",
   "EIB"
  ],
  "vuong_cong": {
