@@ -1,6 +1,6 @@
 {
  "ngay": "2026-12-25",
- "site_asof": "2026-12-23",
+ "site_asof": "2026-12-24",
  "ro": {
   "phien_ban": 2,
   "so_ma": 150,
@@ -25,7 +25,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-25T00:44:51+07:00",
+   "luc": "2026-12-25T08:04:50+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -70,22 +70,22 @@
  "so_v4": {
   "co_du_lieu": true,
   "mo_ngay": "2026-11-22",
-  "den": "2026-12-23",
-  "nav": 997315728,
-  "lai_pct": -0.27,
-  "sut_giam_lon_nhat": -0.35,
-  "tien_mat_pct": 92.3,
-  "da_giai_ngan_pct": 7.7,
+  "den": "2026-12-24",
+  "nav": 995425728,
+  "lai_pct": -0.46,
+  "sut_giam_lon_nhat": -0.54,
+  "tien_mat_pct": 92.5,
+  "da_giai_ngan_pct": 7.5,
   "so_lenh": 1,
   "vi_the": [
    {
     "ma": "CTG",
     "cp": 2700,
     "gia_von": 29.49,
-    "gia": 28.5,
-    "gia_tri": 76950000,
-    "ty_trong": 7.7,
-    "lai_pct": -3.37,
+    "gia": 27.8,
+    "gia_tri": 75060000,
+    "ty_trong": 7.5,
+    "lai_pct": -5.74,
     "ngay_mo": "2026-12-14",
     "ty_trong_muc_tieu": 8.0,
     "diem": 60.0
@@ -143,11 +143,11 @@
   "doi_chieu_pt": 0
  },
  "phan_tich": {
-  "ngay": "2026-12-23",
+  "ngay": "2026-12-24",
   "co_bao_cao": 147,
   "nhan": {
-   "TICH_CUC": 59,
-   "QUAN_SAT": 51,
+   "TICH_CUC": 71,
+   "QUAN_SAT": 39,
    "TIEU_CUC": 32,
    "KHONG_DG": 5
   }
