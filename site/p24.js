@@ -569,7 +569,7 @@ function ptChiTiet2(r, m, G) {
   // 1. đối chiếu
   const dc = C.doi_chieu;
   s += tieu('Kiểm chứng số liệu', `${dc.dong.filter(d => d.khop === 'khop').length}/${dc.dong.length} chỉ tiêu khớp`) +
-    bang(['Chỉ tiêu', 'BCTC (Vietcap IQ)', 'Nguồn đối chiếu', 'Kết quả'], dc.dong.map(d => `<tr><td style="text-align:left">${esc(d.chi_tieu)}</td><td>${esc(d.nsi)}</td><td>${esc(d.ngoai)}${d.nguon ? `<div class="muted" style="font-size:11px">${esc(d.nguon)}</div>` : ''}</td>
+    bang(['Chỉ tiêu', dc.cot_goc || 'BCTC (Vietcap IQ)', 'Nguồn đối chiếu', 'Kết quả'], dc.dong.map(d => `<tr><td style="text-align:left">${esc(d.chi_tieu)}</td><td>${esc(d.nsi)}</td><td>${esc(d.ngoai)}${d.nguon ? `<div class="muted" style="font-size:11px">${esc(d.nguon)}</div>` : ''}</td>
       <td style="white-space:normal;max-width:260px">${d.khop === 'chu_y' && (d.ngoai === '—' || !d.ngoai || d.nsi === '—') ? '<span class="muted">chỉ có một nguồn</span>' : `<span class="ptok ${d.khop}">${OK[d.khop][0]} ${OK[d.khop][1]}</span>`}${d.ghi ? `<div class="muted" style="font-size:11.5px;text-align:left">${esc(d.ghi)}</div>` : ''}</td></tr>`).join(''), '', true) +
     `<div class="ptnote">${esc(dc.ghi)}</div>`;
   // 2. kinh doanh

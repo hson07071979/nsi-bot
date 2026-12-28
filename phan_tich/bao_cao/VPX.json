@@ -1,0 +1,247 @@
+{
+ "ma": "VPX",
+ "ten": "Công ty Cổ phần Chứng khoán VPBank (VPBankS)",
+ "nganh": "Chứng khoán",
+ "san": "HOSE",
+ "cap_nhat": "2026-12-29",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "lam_lai": "Sau BCTC Q4/2026 (khoảng cuối 1/2027)",
+ "nguoi_viet": "Claude (Opus 5.6)",
+ "ban": "chinh_thuc",
+ "gia_tham_chieu": 12400.0,
+ "ngay_gia": "2026-12-28",
+ "tieu_de": "Dư nợ ký quỹ lên thứ hai toàn ngành, nhưng lỗ đánh giá lại danh mục kéo lợi nhuận quý 3 giảm 64% — giá xuống dưới giá trị sổ sách",
+ "tom_tat": "LNTT 2026E ~4.616 tỷ, cơ sở 2027 5.200 tỷ, P/B 1,15 → 17,1 nghìn đ (+38%).",
+ "thong_tin": {
+  "cp_luu_hanh_trieu": 2718.75,
+  "lnst_ttm_ty": null,
+  "von_csh_ty": 36300
+ },
+ "dinh_gia": {
+  "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+  "xau": {
+   "gia": 11600,
+   "eps": 14452,
+   "pe": 0.8
+  },
+  "co_so": {
+   "gia": 17100,
+   "eps": 14899,
+   "pe": 1.15
+  },
+  "tot": {
+   "gia": 21400,
+   "eps": 15253,
+   "pe": 1.4
+  }
+ },
+ "du_phong": {
+  "cot": [
+   "2025A",
+   "2026E",
+   "2027E"
+  ],
+  "dong": [
+   {
+    "ten": "LNTT (tỷ)",
+    "gt": [
+     4476,
+     4616,
+     5200
+    ]
+   },
+   {
+    "ten": "LNST công ty mẹ (tỷ)",
+    "gt": [
+     null,
+     3693,
+     4160
+    ],
+    "dam": true
+   },
+   {
+    "ten": "Sổ sách/cp cuối kỳ (đ)",
+    "gt": [
+     null,
+     13675,
+     14899
+    ]
+   },
+   {
+    "ten": "P/B tại giá hiện tại",
+    "gt": [
+     null,
+     null,
+     null
+    ],
+    "dv": "x",
+    "may_tinh": true,
+    "goc": "Sổ sách"
+   }
+  ],
+  "ghi": "2026E = 9 tháng đã công bố + quý 4 ước tính. Tính theo 2718,8 triệu cổ phiếu."
+ },
+ "trang2": {
+  "gia_dinh": [
+   {
+    "bien": "LNTT 2027",
+    "xau": "3.300 tỷ",
+    "co_so": "5.200 tỷ",
+    "tot": "6.700 tỷ",
+    "can_cu": "2025: 4.476 tỷ; 2026E 4.616 tỷ; DSC dự phóng 2027 5.226 tỷ"
+   },
+   {
+    "bien": "P/B",
+    "xau": "0,80",
+    "co_so": "1,15",
+    "tot": "1,40",
+    "can_cu": "ROE 2027 lần lượt 6,9% · 10,7% · 13,6%"
+   }
+  ],
+  "nguon": [
+   {
+    "ten": "Báo Đầu tư — kết quả quý 3 giảm 64%, thị phần HOSE còn 2,81%",
+    "url": "https://baodautu.vn/vpbanks-bao-lai-giam-manh-64-chi-phi-hoat-dong-tang-vot-d728283.html"
+   },
+   {
+    "ten": "Báo Đầu tư — lãi hơn 3.500 tỷ trong 9 tháng, cơ cấu danh mục",
+    "url": "https://baodautu.vn/vpbanks-bao-lai-hon-3500-ty-dong-trong-9-thang-nam-2026-d728283.html"
+   },
+   {
+    "ten": "Nhịp sống nhà đất — lãi trước thuế 3.516 tỷ sau 9 tháng",
+    "url": "https://nhipsongnhadat.vn/vpbanks-lai-truoc-thue-3-516-ty-dong-sau-9-thang-nam-2026.html"
+   },
+   {
+    "ten": "VietnamPlus — dư nợ cho vay lên tốp 2 thị trường",
+    "url": "https://www.vietnamplus.vn/du-no-cho-vay-len-gan-40000-ty-dong-vpbanks-vuon-len-top-2-toan-thi-truong-post1144566.vnp"
+   },
+   {
+    "ten": "VietnamFinance — chi phí đánh giá lại tài sản",
+    "url": "https://vietnamfinance.vn/chi-phi-danh-gia-lai-tai-san-keo-lui-loi-nhuan-cua-vpbanks-d152397.html"
+   },
+   {
+    "ten": "Vietbao — khuyến nghị của DSC (25/12/2026)",
+    "url": "https://vietbao.vn/mot-so-co-phieu-can-quan-tam-2512-co-hoi-tiem-nang-voi-frt-va-vpx-619920.html"
+   }
+  ]
+ },
+ "so_nganh": {
+  "chi_so": "P/B",
+  "tieu_chi": "P/B tại 28/12/2026 (tính từ BCTC quý 3) · cùng ngành",
+  "ma": [
+   {
+    "ma": "SSI",
+    "pe": 1.23
+   },
+   {
+    "ma": "TCX",
+    "pe": 1.55
+   },
+   {
+    "ma": "HCM",
+    "pe": 2.14
+   },
+   {
+    "ma": "VIX",
+    "pe": 0.81
+   },
+   {
+    "ma": "VCI",
+    "pe": 1.01
+   },
+   {
+    "ma": "VND",
+    "pe": 0.79
+   }
+  ],
+  "ghi": "Chỉ để định vị, không dùng làm giá mục tiêu."
+ },
+ "luan_diem": [
+  {
+   "so": "−64%",
+   "nhan": "lợi nhuận trước thuế quý 3",
+   "tieu_de": "Cho vay tăng tốt, danh mục đầu tư kéo lợi nhuận xuống",
+   "noi_dung": "Quý 3 lợi nhuận trước thuế 843 tỷ (−64%), lợi nhuận sau thuế khoảng 670 tỷ (−65%), dù doanh thu hoạt động 3.575 tỷ gần như đi ngang. Nguyên nhân là lỗ từ tài sản tài chính 1.638 tỷ, trong đó riêng đánh giá lại theo giá thị trường tăng lên 1.367 tỷ; chi phí lãi vay cũng lên 864 tỷ. Ngược lại, lãi từ cho vay đạt 1.099 tỷ, tăng gần 94%. Lũy kế 9 tháng, lợi nhuận trước thuế 3.516 tỷ (+8%), mới đạt 54% kế hoạch năm 6.453 tỷ, nên khả năng hoàn thành kế hoạch rất thấp.",
+   "nguon": "Báo Đầu tư · Nhịp sống nhà đất · VietnamFinance"
+  },
+  {
+   "so": "+38%",
+   "nhan": "giá trị hợp lý 17,1 nghìn đồng",
+   "tieu_de": "P/B 0,93, dưới giá trị sổ sách",
+   "noi_dung": "Ở giá tham chiếu 12.400đ (28/12), VPX bằng khoảng 0,93 lần giá trị sổ sách (P/B), thấp hơn SSI (1,23) và TCX (1,55). Chúng tôi định giá bằng P/B vì lợi nhuận công ty chứng khoán biến động theo thị trường: giá trị sổ sách cuối 2027 khoảng 14.899đ/cp × 1,15 = 17,1 nghìn đồng, cao hơn giá khoảng 38%. Mức P/B 1,15 tương ứng với ROE 2027 khoảng 11%. DSC đặt giá mục tiêu 19.900đ và dùng P/B 1,4, lạc quan hơn chúng tôi.",
+   "nguon": "Mô hình định giá của chúng tôi · Vietbao (DSC, 25/12/2026)"
+  },
+  {
+   "so": "11,6 nghìn",
+   "nhan": "giá trị nếu danh mục tiếp tục lỗ (−6%)",
+   "tieu_de": "Rủi ro: danh mục trái phiếu, đánh giá lại tài sản và đòn bẩy",
+   "noi_dung": "Rủi ro lớn nhất nằm ở tài sản: cuối tháng 9 công ty nắm hơn 16.540 tỷ trái phiếu, chủ yếu chưa niêm yết và khó bán nhanh nếu thị trường trái phiếu gặp sự cố, cùng hơn 5.294 tỷ cổ phiếu niêm yết. Kịch bản xấu giả định danh mục tiếp tục lỗ, lợi nhuận trước thuế 2027 còn 3.300 tỷ và P/B 0,8: giá trị hợp lý khoảng 11,6 nghìn đồng (−6%). Nếu trái phiếu gặp sự cố tín dụng, mức giảm có thể lớn hơn con số này. Dấu hiệu cảnh báo: lỗ đánh giá lại thêm hai quý liền hoặc dư nợ ký quỹ giảm so với quý trước.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đầu tư"
+  }
+ ],
+ "catalyst": [
+  {
+   "thoi_diem": "Cuối 1/2027",
+   "loai": "hai_chieu",
+   "tieu_de": "Kết quả kinh doanh quý 4/2026",
+   "noi_dung": "LNTT quý 4 ≥ 1.100 tỷ, danh mục đầu tư hết lỗ",
+   "tac_dong": "—",
+   "tac_dong_ghi": "P/B ±0,1 ↔ ±1,5 nghìn/cp",
+   "theo_doi": "Lịch công bố cố định."
+  },
+  {
+   "thoi_diem": "2027",
+   "loai": "hai_chieu",
+   "tieu_de": "Phát hành trái phiếu 6.000 tỷ",
+   "noi_dung": "Lãi suất phát hành thấp hơn lãi cho vay ký quỹ",
+   "tac_dong": "—",
+   "tac_dong_ghi": "Thêm nguồn cho vay",
+   "theo_doi": "Tăng trưởng cho vay chậm lại."
+  },
+  {
+   "thoi_diem": "Liên tục",
+   "loai": "rui_ro",
+   "tieu_de": "Rủi ro: danh mục trái phiếu, đánh giá lại tài sản và đòn bẩy",
+   "noi_dung": "Danh mục đầu tư tiếp tục lỗ; LNTT 2027 còn 3.300 tỷ; P/B 0,8.",
+   "tac_dong": "Giá trị ~11,6 nghìn đồng (−6%).",
+   "tac_dong_ghi": "",
+   "theo_doi": "Danh mục đầu tư lỗ hai quý liền.",
+   "muc": 2
+  }
+ ],
+ "lop_nsi": {
+  "khau5": {
+   "ky_vong_ngam": "P/B 0,93 lần; cơ sở +38%.",
+   "nguoi_ban": "—",
+   "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
+   "phep_thu": "Danh mục đầu tư lỗ hai quý liền.",
+   "ket_luan": "Giá trị ~11,6 nghìn đồng (−6%)."
+  },
+  "bon_dk": [
+   {
+    "dk": "Lợi nhuận lõi tăng thật",
+    "kq": "mot_phan",
+    "gt": "Lãi cho vay tăng gần 94% trong quý 3; tự doanh lỗ đánh giá lại."
+   },
+   {
+    "dk": "Tăng trưởng không chậm lại",
+    "kq": "truot",
+    "gt": "LNTT quý 3 −64%."
+   },
+   {
+    "dk": "Lý do giảm nằm ngoài doanh nghiệp",
+    "kq": "mot_phan",
+    "gt": "Thị trường giảm, nhưng quy mô danh mục là lựa chọn của công ty."
+   },
+   {
+    "dk": "Giá đã ổn định",
+    "kq": "truot",
+    "gt": "Giá sát đáy 52 tuần (12.300đ)."
+   }
+  ],
+  "sai_khi": [
+   "Danh mục đầu tư lỗ hai quý liền.",
+   "Có sự cố tín dụng trong danh mục trái phiếu."
+  ]
+ }
+}
