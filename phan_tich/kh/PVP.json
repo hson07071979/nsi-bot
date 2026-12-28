@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 2 kỷ lục rồi quý 3 về khoảng 68 tỷ — P/E 5, nợ giảm, đang tính mua tàu Aframax thứ 3",
- "mot_cau": "PVTrans Pacific vận chuyển dầu thô cho các nhà máy lọc dầu trong nước và khu vực, hưởng lợi khi giá cước tàu dầu tăng. Lợi nhuận dao động theo thời điểm ký hợp đồng, nhưng giá cổ phiếu chỉ khoảng 5 lần lãi; chúng tôi thấy dư địa khoảng 24%.",
+ "mot_cau": "PVTrans Pacific vận chuyển dầu thô cho các nhà máy lọc dầu trong nước và khu vực, hưởng lợi khi giá cước tàu dầu tăng. Lợi nhuận dao động theo thời điểm ký hợp đồng, nhưng giá cổ phiếu chỉ khoảng 5 lần lợi nhuận; chúng tôi thấy dư địa khoảng 24%.",
  "muc": {
   "A": {
    "so": "68 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (−2%)",
    "tone": "trung",
    "tieu_de": "Quý 2 đỉnh, quý 3 về mức thường",
-   "noi_dung": "Quý 3 doanh thu khoảng 838 tỷ (+1%), lãi gộp 94 tỷ, lãi sau thuế khoảng 67,5 tỷ (−2,5%) và LNST công ty mẹ 68 tỷ. Quý 2 LNST công ty mẹ 135 tỷ là mức kỷ lục; 6 tháng ước lãi khoảng 260 tỷ, đạt 95% kế hoạch lãi trước thuế 270 tỷ. Tổng nợ vay giảm còn khoảng 608,5 tỷ (từ 922,5 tỷ năm 2024), tiền mặt tăng lên 718 tỷ. Dòng tiền kinh doanh 4 quý dương khoảng 634 tỷ.",
+   "noi_dung": "Quý 3 doanh thu khoảng 838 tỷ (+1%), lợi nhuận gộp 94 tỷ, lợi nhuận sau thuế khoảng 67,5 tỷ (−2,5%) và LNST công ty mẹ 68 tỷ. Quý 2 LNST công ty mẹ 135 tỷ là mức kỷ lục; 6 tháng ước lãi khoảng 260 tỷ, đạt 95% kế hoạch lợi nhuận trước thuế 270 tỷ. Tổng nợ vay giảm còn khoảng 608,5 tỷ (từ 922,5 tỷ năm 2024), tiền mặt tăng lên 718 tỷ. Dòng tiền kinh doanh 4 quý dương khoảng 634 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney (VDSC) · Tinnhanhchungkhoan"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+24%",
-   "nhan": "giá trị hợp lý 20,1 nghìn",
+   "nhan": "giá trị hợp lý 20,1 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 5,2 — gần mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 16.200đ (11/12), PVP khoảng 5,2 lần lãi 4 quý (P/E) và 0,8 lần sổ sách, gần mức thấp 10% lịch sử (4,7) và dưới trung vị 7,7. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 3.092đ/cp nhân P/E 6,5 — dưới trung vị vì vận tải biển là ngành chu kỳ: giá trị 20,1 nghìn, cao hơn giá khoảng 24%. Cổ phiếu từng lập đỉnh 20.500đ cuối tháng 9/2026 trước khi điều chỉnh theo kết quả quý 3.",
+   "noi_dung": "Ở giá tham chiếu 16.200đ (11/12), PVP khoảng 5,2 lần lợi nhuận 4 quý gần nhất (P/E) và 0,8 lần giá trị sổ sách, gần phân vị 10% lịch sử (4,7) và dưới trung vị 7,7. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 3.092đ/cp nhân P/E 6,5 — dưới trung vị vì vận tải biển là ngành chu kỳ: giá trị hợp lý 20,1 nghìn đồng, cao hơn giá khoảng 24%. Cổ phiếu từng lập đỉnh 20.500đ cuối tháng 9/2026 trước khi điều chỉnh theo kết quả quý 3.",
    "nguon": "Mô hình định giá của chúng tôi · Báo Pháp luật"
   },
   "E": {
-   "so": "11,6 nghìn",
+   "so": "11,6 nghìn đồng",
    "nhan": "giá trị nếu cước giảm sâu (−28%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: chu kỳ cước, tàu già, đầu tư mới",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 13,5% — LNST công ty mẹ khoảng 241 tỷ; với P/E 5, giá trị khoảng 11,6 nghìn (−28%). Giá cước tàu dầu có thể giảm nhanh khi căng thẳng địa chính trị hạ nhiệt hoặc đội tàu thế giới tăng. Tàu cũ cần chi phí sửa chữa định kỳ lớn, và mua tàu mới bằng vốn vay sẽ làm tăng rủi ro. Dấu hiệu cảnh báo: lãi quý dưới 50 tỷ hoặc nợ vay tăng trên 1.500 tỷ vì mua tàu.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 13,5% — LNST công ty mẹ khoảng 241 tỷ; với P/E 5, giá trị hợp lý khoảng 11,6 nghìn đồng (−28%). Giá cước tàu dầu có thể giảm nhanh khi căng thẳng địa chính trị hạ nhiệt hoặc đội tàu thế giới tăng. Tàu cũ cần chi phí sửa chữa định kỳ lớn, và mua tàu mới bằng vốn vay sẽ làm tăng rủi ro. Dấu hiệu cảnh báo: lãi quý dưới 50 tỷ hoặc nợ vay tăng trên 1.500 tỷ vì mua tàu.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Rẻ, nợ thấp, nhưng phải chấp nhận chu kỳ cước",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản tốt khoảng 31,3 nghìn (+93%), kịch bản xấu khoảng 11,6 nghìn (−28%). PVP có bảng cân đối khỏe và dòng tiền dương, mô hình đã giả định cước giảm năm 2027. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 250 tỷ, hoặc thương vụ tàu mới làm nợ vay tăng mạnh mà không có hợp đồng thuê dài hạn đi kèm. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản tốt khoảng 31,3 nghìn đồng (+93%), kịch bản xấu khoảng 11,6 nghìn đồng (−28%). PVP có bảng cân đối khỏe và dòng tiền dương, mô hình đã giả định cước giảm năm 2027. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 250 tỷ, hoặc thương vụ tàu mới làm nợ vay tăng mạnh mà không có hợp đồng thuê dài hạn đi kèm. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -68,13 +68,13 @@
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "85 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "11,2%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -152,9 +152,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 98 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 98 tỷ",
     "tac_dong": "P/E ±1 ↔ ±3,1 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -209,7 +209,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 5,2 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 5,2 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "16.100",
     "so_gia": "−1%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -247,9 +247,9 @@
    "gia_dinh": "Doanh thu −15%; biên 13,5%; P/E 5.",
    "ung_ho": "Chu kỳ cước; tàu cũ; vay mua tàu.",
    "phan_bac": "Nợ thấp; PVTrans; tiền dương.",
-   "tac_dong": "Lãi 2027 ~241 tỷ, giá trị ~11,6 nghìn (−28%).",
+   "tac_dong": "Lợi nhuận 2027 ~241 tỷ, giá trị ~11,6 nghìn đồng (−28%).",
    "xac_nhan": "Lãi quý < 50 tỷ.",
-   "bac_bo": "Lãi 2027 > 405 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 405 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 dưới 250 tỷ.",

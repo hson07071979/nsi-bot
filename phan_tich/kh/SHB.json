@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "P/B 0,69 thấp nhất nhóm dù ROE gần 19% — lãi bán SHBFinance quý 4 là một lần, câu hỏi là thu nhập lãi có giữ được không",
- "mot_cau": "SHB làm ra lãi tốt và đã dọn bớt nợ xấu trong quý 2, nhưng thị trường vẫn định giá ngân hàng này rẻ nhất nhóm. Chúng tôi cho rằng mức chiết khấu đã quá lớn, kể cả sau khi trừ phần lãi một lần.",
+ "mot_cau": "SHB có lợi nhuận tốt và đã xử lý bớt nợ xấu trong quý 2, nhưng thị trường vẫn định giá ngân hàng này rẻ nhất nhóm. Chúng tôi cho rằng mức chiết khấu đã quá lớn, kể cả sau khi trừ phần lãi một lần.",
  "muc": {
   "A": {
    "so": "~14.300 tỷ",
-   "nhan": "lãi trước thuế 9 tháng (+17%)",
+   "nhan": "lợi nhuận trước thuế 9 tháng (+17%)",
    "tone": "tot",
    "tieu_de": "Đã xử lý nợ lớn trong quý 2",
-   "noi_dung": "Lãi trước thuế 9 tháng ước 14.300 tỷ (+17%), đạt khoảng 81% kế hoạch 17.655 tỷ; quý 3 khoảng 5.166 tỷ. Trong quý 2, SHB trích lập 3.825 tỷ và xóa 4.164 tỷ nợ, kéo nợ xấu từ 2,6% về khoảng 2,1% (theo NHNN 1,76% cuối tháng 6). Điểm cần lưu ý: Dữ liệu Vietcap IQ cho thấy thu nhập lãi thuần quý 4/2025 chỉ 187 tỷ — một quý bất thường do hoàn lãi dự thu khi xử lý nợ, không phải mặt bằng mới. Thu phí đã lên khoảng 26% tổng thu nhập, nên lợi nhuận gần đây đỡ nhiều bởi phí hơn là cho vay.",
+   "noi_dung": "Lợi nhuận trước thuế 9 tháng ước 14.300 tỷ (+17%), đạt khoảng 81% kế hoạch 17.655 tỷ; quý 3 khoảng 5.166 tỷ. Trong quý 2, SHB trích lập 3.825 tỷ và xóa 4.164 tỷ nợ, kéo nợ xấu từ 2,6% về khoảng 2,1% (theo NHNN 1,76% cuối tháng 6). Điểm cần lưu ý: Dữ liệu Vietcap IQ cho thấy thu nhập lãi thuần quý 4/2025 chỉ 187 tỷ — một quý bất thường do hoàn lãi dự thu khi xử lý nợ, không phải mặt bằng mới. Thu phí đã lên khoảng 26% tổng thu nhập, nên lợi nhuận gần đây được phí dịch vụ hỗ trợ nhiều hơn cho vay.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · TCBS (Q2/2026)"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+77%",
-   "nhan": "giá trị hợp lý 18,1 nghìn",
+   "nhan": "giá trị hợp lý 18,1 nghìn đồng",
    "tone": "tot",
    "tieu_de": "Rẻ ngay cả khi so với lịch sử định giá thấp của chính SHB",
-   "noi_dung": "Ở giá tham chiếu 10.200đ (10/12), SHB bằng khoảng 0,69 lần sổ sách (P/B) và chỉ 4 lần lãi 4 quý (P/E). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 17% (cao hơn nhóm ngân hàng lớn để trừ rủi ro tập trung khách hàng) cho P/B 1,0, nhân sổ sách cuối 2027 khoảng 18.148đ/cp = 18,1 nghìn, cao hơn giá khoảng 77%. Ngay cả ở P/B trung vị lịch sử 0,84, giá trị vẫn khoảng 15,2 nghìn (+49%) — nghĩa là luận điểm không dựa vào việc thị trường \"đổi cách nhìn\" SHB.",
+   "noi_dung": "Ở giá tham chiếu 10.200đ (10/12), SHB bằng khoảng 0,69 lần giá trị sổ sách (P/B) và chỉ 4 lần lợi nhuận 4 quý gần nhất (P/E). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 17% (cao hơn nhóm ngân hàng lớn để trừ rủi ro tập trung khách hàng) cho P/B 1,0, nhân giá trị sổ sách cuối 2027 khoảng 18.148đ/cp = 18,1 nghìn đồng, cao hơn giá khoảng 77%. Ngay cả ở P/B trung vị lịch sử 0,84, giá trị vẫn khoảng 15,2 nghìn đồng (+49%) — nghĩa là luận điểm không dựa vào việc thị trường định giá lại SHB.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "13,1 nghìn",
+   "so": "13,1 nghìn đồng",
    "nhan": "giá trị nếu thu nhập lãi đi ngang (+28%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: tập trung khách hàng lớn và nợ xấu quay lại",
-   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +2%, dự phòng lên khoảng 11.453 tỷ — lãi khoảng 11.091 tỷ; với P/B 0,75, giá trị khoảng 13,1 nghìn, vẫn cao hơn giá khoảng 28%. Lý do thị trường chiết khấu SHB lâu nay là dư nợ tập trung vào một số tập đoàn lớn và lịch sử xử lý nợ tồn đọng; nếu một khách hàng lớn gặp khó, chi phí dự phòng có thể tăng đột biến như quý 2. Dấu hiệu cảnh báo: nợ xấu quay lại trên 2,5% hoặc thu nhập lãi thuần giảm hai quý liền.",
+   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +2%, dự phòng lên khoảng 11.453 tỷ — lợi nhuận khoảng 11.091 tỷ; với P/B 0,75, giá trị hợp lý khoảng 13,1 nghìn đồng, vẫn cao hơn giá khoảng 28%. Lý do thị trường chiết khấu SHB lâu nay là dư nợ tập trung vào một số tập đoàn lớn và lịch sử xử lý nợ tồn đọng; nếu một khách hàng lớn gặp khó, chi phí dự phòng có thể tăng đột biến như quý 2. Dấu hiệu cảnh báo: nợ xấu quay lại trên 2,5% hoặc thu nhập lãi thuần giảm hai quý liền.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,16 +51,16 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Biên an toàn lớn nhất nhóm ngân hàng — kể cả kịch bản xấu",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 77% và kịch bản xấu vẫn cao hơn giá khoảng 28%. Vì rủi ro chính là sự kiện tín dụng khó dự báo, hợp lý là mua dần và tránh để tỷ trọng quá lớn. Luận điểm mất hiệu lực nếu nợ xấu vượt 2,5% hoặc thu nhập lãi thuần năm 2027 giảm so với 2026 — hai dấu hiệu cho thấy rủi ro tập trung đã thành hiện thực. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 77% và kịch bản xấu vẫn cao hơn giá khoảng 28%. Vì rủi ro chính là sự kiện tín dụng khó dự báo, phương án phù hợp là tích lũy từng phần và tránh để tỷ trọng quá lớn. Luận điểm mất hiệu lực nếu nợ xấu vượt 2,5% hoặc thu nhập lãi thuần năm 2027 giảm so với 2026 — hai dấu hiệu cho thấy rủi ro tập trung đã thành hiện thực. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "5.166 tỷ",
      "ngoai": "9 tháng ước 14.300 tỷ (+17%)",
      "khop": "chu_y",
@@ -155,7 +155,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "LNST công ty mẹ ≈ 2.720 tỷ; nợ xấu ≤ 2,1%",
     "tac_dong": "P/B ±0,1 ↔ ±1,8 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -222,11 +222,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,4 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 6,4 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,69 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,69 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "12.500",
     "so_gia": "+23%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -261,10 +261,10 @@
    "ds": []
   },
   "bear": {
-   "gia_dinh": "Thu nhập lãi 2027 +2%; dự phòng ~11.453 tỷ; P/B 0,75.",
+   "gia_dinh": "Thu nhập lợi nhuận 2027 +2%; dự phòng ~11.453 tỷ; P/B 0,75.",
    "ung_ho": "Dư nợ tập trung; lịch sử xử lý nợ; thu nhập lãi quý 3 giảm.",
    "phan_bac": "ROE ~19%; đã dọn nợ quý 2; vốn tăng; P/B rất thấp.",
-   "tac_dong": "Lãi 2027 ~11.091 tỷ, giá trị ~13,1 nghìn (+28%).",
+   "tac_dong": "Lợi nhuận 2027 ~11.091 tỷ, giá trị ~13,1 nghìn đồng (+28%).",
    "xac_nhan": "Nợ xấu > 2,5% hoặc thu nhập lãi giảm hai quý liền.",
    "bac_bo": "Thu nhập lãi quý 4 tăng lại."
   },

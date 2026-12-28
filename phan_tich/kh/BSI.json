@@ -11,7 +11,7 @@
    "nhan": "LNST công ty mẹ quý 3 (−23,5%)",
    "tone": "chu_y",
    "tieu_de": "Doanh thu tăng, lãi vay ăn mòn lợi nhuận",
-   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 818,7 tỷ (+19%), lãi trước thuế khoảng 207 tỷ, lãi sau thuế khoảng 165 tỷ (−23,5%). Chi phí lãi vay tăng hơn gấp đôi, trong khi môi giới và tự doanh kém tích cực; mảng ngân hàng đầu tư (IB) đóng góp lớn hơn. Nợ vay khoảng 12.100 tỷ, gấp hơn 2 lần vốn chủ khoảng 5.860 tỷ; dòng tiền kinh doanh âm nhiều quý do mở rộng cho vay và danh mục.",
+   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 818,7 tỷ (+19%), lợi nhuận trước thuế khoảng 207 tỷ, lợi nhuận sau thuế khoảng 165 tỷ (−23,5%). Chi phí lãi vay tăng hơn gấp đôi, trong khi môi giới và tự doanh kém tích cực; mảng ngân hàng đầu tư (IB) đóng góp lớn hơn. Nợ vay khoảng 12.100 tỷ, gấp hơn 2 lần vốn chủ khoảng 5.860 tỷ; dòng tiền kinh doanh âm nhiều quý do mở rộng cho vay và danh mục.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · VietnamFinance · Thời báo Tài chính · Baomoi"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+6%",
-   "nhan": "giá trị hợp lý 27,6 nghìn",
+   "nhan": "giá trị hợp lý 27,6 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 1,2 — đúng với ROE khoảng 8–10%",
-   "noi_dung": "Ở giá tham chiếu 26.050đ (10/12), BSI bằng khoảng 1,2 lần sổ sách (P/B) và gần 15 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 23.965đ/cp × 1,15 = 27,6 nghìn, cao hơn giá khoảng 6%. P/B trung vị lịch sử (1,92) thuộc giai đoạn thị trường sôi động; với ROE khoảng 8–10%, mức quanh 1,1–1,2 là hợp lý.",
+   "noi_dung": "Ở giá tham chiếu 26.050đ (10/12), BSI bằng khoảng 1,2 lần giá trị sổ sách (P/B) và gần 15 lần lợi nhuận 4 quý gần nhất. Vì lợi nhuận công ty chứng khoán biến động, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 23.965đ/cp × 1,15 = 27,6 nghìn đồng, cao hơn giá khoảng 6%. P/B trung vị lịch sử (1,92) thuộc giai đoạn thị trường sôi động; với ROE khoảng 8–10%, mức quanh 1,1–1,2 là hợp lý.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "20,5 nghìn",
+   "so": "20,5 nghìn đồng",
    "nhan": "giá trị nếu thị trường giảm (−21%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: đòn bẩy, chi phí vốn và tự doanh",
-   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 10%, tự doanh lỗ — lãi chỉ khoảng 174 tỷ; với P/B 0,9, giá trị khoảng 20,5 nghìn (−21%). Đòn bẩy hơn 2 lần vốn chủ khuếch đại tác động của lãi suất và thị trường. Chi phí vốn vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cảnh báo: lãi quý dưới 100 tỷ hoặc lỗ tự doanh lớn trong hai quý liền nhau.",
+   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 10%, tự doanh lỗ — lãi chỉ khoảng 174 tỷ; với P/B 0,9, giá trị hợp lý khoảng 20,5 nghìn đồng (−21%). Đòn bẩy hơn 2 lần vốn chủ khuếch đại tác động của lãi suất và thị trường. Chi phí vốn vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cảnh báo: lãi quý dưới 100 tỷ hoặc lỗ tự doanh lớn trong hai quý liền nhau.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Đúng giá, chưa đủ biên an toàn",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 34,6 nghìn (+33%), kịch bản xấu khoảng 20,5 nghìn (−21%). Mức giá hấp dẫn hơn là khi giá về khoảng 24.000đ (đủ 15% biên an toàn) hoặc khi lãi quý trở lại trên 200 tỷ ổn định. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 900 tỷ (ROE trên 14%) — khi đó P/B 1,4 là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 34,6 nghìn đồng (+33%), kịch bản xấu khoảng 20,5 nghìn đồng (−21%). Mức giá hấp dẫn hơn là khi giá về khoảng 24.000đ (đủ 15% biên an toàn) hoặc khi lãi quý trở lại trên 200 tỷ ổn định. Luận điểm (thận trọng) mất hiệu lực nếu lợi nhuận 2027 vượt 900 tỷ (ROE trên 14%) — khi đó P/B 1,4 là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "Thời báo Tài chính"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "207 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "61,8%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -150,9 +150,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 165 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 165 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±2,4 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -207,7 +207,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,20 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,20 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "28.800",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -245,9 +245,9 @@
    "gia_dinh": "Thị trường giảm; doanh thu −10%; P/B 0,9.",
    "ung_ho": "Đòn bẩy; chi phí vốn; tự doanh.",
    "phan_bac": "Ngân hàng mẹ; IB; margin tăng.",
-   "tac_dong": "Lãi 2027 ~174 tỷ, giá trị ~20,5 nghìn (−21%).",
+   "tac_dong": "Lợi nhuận 2027 ~174 tỷ, giá trị ~20,5 nghìn đồng (−21%).",
    "xac_nhan": "Lãi quý < 100 tỷ.",
-   "bac_bo": "Lãi 2027 > 900 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 900 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 900 tỷ.",

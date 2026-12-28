@@ -3,22 +3,22 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Lãi quý 3 −88% vì cùng kỳ có lãi bán dự án — quý 4 phải gánh hai phần ba kế hoạch",
- "mot_cau": "Hodeco là chủ đầu tư bất động sản ở Bà Rịa – Vũng Tàu cũ, lãi đến chủ yếu từ chuyển nhượng dự án. Giá cổ phiếu dưới sổ sách nhưng dòng tiền âm và lãi khó đoán; chúng tôi thấy giá gần đúng giá trị.",
+ "tieu_de": "Lãi quý 3 −88% vì cùng kỳ có lãi bán dự án — quý 4 cần đóng góp hai phần ba kế hoạch",
+ "mot_cau": "Hodeco là chủ đầu tư bất động sản ở Bà Rịa – Vũng Tàu cũ, lãi đến chủ yếu từ chuyển nhượng dự án. Giá cổ phiếu dưới giá trị sổ sách nhưng dòng tiền âm và lãi khó đoán; chúng tôi thấy giá gần đúng giá trị.",
  "muc": {
   "A": {
    "so": "63 tỷ",
-   "nhan": "lãi sau thuế quý 3 (−88%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (−88%)",
    "tone": "chu_y",
    "tieu_de": "Mất lãi tài chính một lần, dòng tiền kinh doanh âm",
-   "noi_dung": "Quý 3 doanh thu 116 tỷ (+13,7%), lãi sau thuế 63 tỷ (−88,4%). Mức giảm là do quý 3/2025 có khoảng 700 tỷ lãi tài chính từ thoái vốn dự án Đại Dương. 9 tháng doanh thu 459 tỷ (+63%), lãi 165 tỷ (−73%), mới đạt 33,5% kế hoạch năm 493 tỷ; để đạt kế hoạch, quý 4 cần khoảng 1.500 tỷ doanh thu và 328 tỷ lãi. Dòng tiền kinh doanh 9 tháng âm khoảng 534 tỷ; nợ vay khoảng 1.600 tỷ (giảm 7%), so với vốn chủ khoảng 3.000 tỷ.",
+   "noi_dung": "Quý 3 doanh thu 116 tỷ (+13,7%), lợi nhuận sau thuế 63 tỷ (−88,4%). Mức giảm là do quý 3/2025 có khoảng 700 tỷ lãi tài chính từ thoái vốn dự án Đại Dương. 9 tháng doanh thu 459 tỷ (+63%), lãi 165 tỷ (−73%), mới đạt 33,5% kế hoạch năm 493 tỷ; để đạt kế hoạch, quý 4 cần khoảng 1.500 tỷ doanh thu và 328 tỷ lãi. Dòng tiền kinh doanh 9 tháng âm khoảng 534 tỷ; nợ vay khoảng 1.600 tỷ (giảm 7%), so với vốn chủ khoảng 3.000 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · 24hmoney · Báo Pháp Luật"
   },
   "B": {
    "so": "1.050 tỷ",
    "nhan": "giá trị dự kiến chuyển nhượng Hodeco Seavillage",
    "tone": "trung",
-   "tieu_de": "Chủ đầu tư bất động sản Vũng Tàu, sống nhờ thương vụ",
+   "tieu_de": "Chủ đầu tư bất động sản Vũng Tàu, phụ thuộc vào thương vụ",
    "noi_dung": "Hodeco phát triển nhà ở, khu đô thị ở Vũng Tàu cũ và Bà Rịa, cùng mảng thương mại – dịch vụ. Công ty đã thông qua việc chuyển nhượng toàn bộ dự án Khu nhà ở phía Đông đường 3/2 (Hodeco Seavillage) với giá trị khoảng 1.050 tỷ. Dự án The Light City chiếm tồn kho lớn nhất (khoảng 960 tỷ), có thể ghi nhận khoảng 300 tỷ doanh thu cuối 2026 hoặc đầu 2027 nhưng biên lãi thấp. Tổng giám đốc đã mua 1 triệu cổ phiếu từ 9/10 đến 3/11/2026.",
    "nguon": "Báo Pháp Luật · vnbusiness"
   },
@@ -32,32 +32,32 @@
   },
   "D": {
    "so": "+4%",
-   "nhan": "giá trị hợp lý 10,9 nghìn",
+   "nhan": "giá trị hợp lý 10,9 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 0,8 — dưới mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 10.500đ (10/12), HDC bằng khoảng 0,8 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,15), và 12,5 lần lãi 4 quý. Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 14.483đ/cp × 0,75 = 10,9 nghìn, cao hơn giá khoảng 4%. P/B lịch sử cao thuộc giai đoạn bất động sản Vũng Tàu sôi động; với ROE khoảng 6%, mức dưới 1 lần sổ sách là hợp lý cho doanh nghiệp có lãi chủ yếu từ chuyển nhượng dự án.",
+   "noi_dung": "Ở giá tham chiếu 10.500đ (10/12), HDC bằng khoảng 0,8 lần giá trị sổ sách (P/B), dưới phân vị 10% lịch sử (1,15), và 12,5 lần lợi nhuận 4 quý gần nhất. Chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 14.483đ/cp × 0,75 = 10,9 nghìn đồng, cao hơn giá khoảng 4%. P/B lịch sử cao thuộc giai đoạn bất động sản Vũng Tàu sôi động; với ROE khoảng 6%, mức dưới 1 lần giá trị sổ sách là hợp lý cho doanh nghiệp có lãi chủ yếu từ chuyển nhượng dự án.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "7,8 nghìn",
+   "so": "7,8 nghìn đồng",
    "nhan": "giá trị nếu thương vụ chậm (−26%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thời điểm thương vụ và dòng tiền",
-   "noi_dung": "Kịch bản xấu: thương vụ Seavillage chậm, doanh thu 2027 giảm 30% — lãi khoảng 159 tỷ; với P/B 0,55, giá trị khoảng 7,8 nghìn (−26%). Dòng tiền kinh doanh âm kéo dài trong khi tiền mặt cuối quý 3 chỉ khoảng 21 tỷ, buộc công ty phụ thuộc vay ngắn hạn và tiền từ chuyển nhượng. Thị trường bất động sản địa phương nhạy với hạ tầng và sáp nhập hành chính. Dấu hiệu cảnh báo: thương vụ chưa hoàn tất đến giữa 2027.",
+   "noi_dung": "Kịch bản xấu: thương vụ Seavillage chậm, doanh thu 2027 giảm 30% — lợi nhuận khoảng 159 tỷ; với P/B 0,55, giá trị hợp lý khoảng 7,8 nghìn đồng (−26%). Dòng tiền kinh doanh âm kéo dài trong khi tiền mặt cuối quý 3 chỉ khoảng 21 tỷ, buộc công ty phụ thuộc vay ngắn hạn và tiền từ chuyển nhượng. Thị trường bất động sản địa phương nhạy với hạ tầng và sáp nhập hành chính. Dấu hiệu cảnh báo: thương vụ chưa hoàn tất đến giữa 2027.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
-   "tieu_de": "Rẻ so với sổ sách, nhưng lãi phụ thuộc thương vụ",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 4%, kịch bản tốt khoảng 14,1 nghìn (+34%), kịch bản xấu khoảng 7,8 nghìn (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 9.300đ (đủ 15% biên an toàn) hoặc khi thương vụ Seavillage được ghi nhận và thu tiền. Luận điểm (thận trọng) mất hiệu lực nếu lãi năm 2027 vượt 400 tỷ — khi đó P/B 0,95 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "tieu_de": "Rẻ so với giá trị sổ sách, nhưng lãi phụ thuộc thương vụ",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 4%, kịch bản tốt khoảng 14,1 nghìn đồng (+34%), kịch bản xấu khoảng 7,8 nghìn đồng (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 9.300đ (đủ 15% biên an toàn) hoặc khi thương vụ Seavillage được ghi nhận và thu tiền. Luận điểm (thận trọng) mất hiệu lực nếu lãi năm 2027 vượt 400 tỷ — khi đó P/B 0,95 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "70 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "17,2%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -95,7 +95,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "163 tỷ",
-     "ngoai": "9 tháng DT 459,15 tỷ; LNST 165,06 tỷ (−73%)",
+     "ngoai": "9 tháng doanh thu 459,15 tỷ; LNST 165,06 tỷ (−73%)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
@@ -116,7 +116,7 @@
     {
      "chi_tieu": "Kế hoạch 2026",
      "nsi": "—",
-     "ngoai": "DT 1.959 tỷ; LNST 493 tỷ",
+     "ngoai": "Doanh thu 1.959 tỷ; LNST 493 tỷ",
      "khop": "chu_y",
      "nguon": "Báo Pháp Luật"
     }
@@ -154,7 +154,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Ghi nhận Seavillage",
     "tac_dong": "P/B ±0,1 ↔ ±1,4 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "Giữa 2027",
@@ -209,7 +209,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,80 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,80 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "11.600",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -241,9 +241,9 @@
    "gia_dinh": "Thương vụ chậm; doanh thu −30%; P/B 0,55.",
    "ung_ho": "Lãi theo thương vụ; tiền âm.",
    "phan_bac": "P/B thấp; lãnh đạo mua vào; Seavillage.",
-   "tac_dong": "Lãi 2027 ~159 tỷ, giá trị ~7,8 nghìn (−26%).",
+   "tac_dong": "Lợi nhuận 2027 ~159 tỷ, giá trị ~7,8 nghìn đồng (−26%).",
    "xac_nhan": "Thương vụ chưa xong giữa 2027.",
-   "bac_bo": "Lãi 2027 > 400 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 400 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 400 tỷ.",

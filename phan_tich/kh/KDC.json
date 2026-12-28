@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 gấp 4 lần nhờ bán mảng kem, dầu ăn lõi lãi rất mỏng — P/E 19 đang tính trên lợi nhuận không lặp lại",
- "mot_cau": "KIDO đã bán gần hết mảng kem (Merino, Celano) cho Nutifood và giờ chủ yếu là doanh nghiệp dầu ăn với biên lãi thấp. Lợi nhuận 2026 được đẩy lên bởi thoái vốn; trên lãi cốt lõi 2027, chúng tôi thấy giá cao hơn giá trị hợp lý khoảng một nửa.",
+ "mot_cau": "KIDO đã bán gần hết mảng kem (Merino, Celano) cho Nutifood và giờ chủ yếu là doanh nghiệp dầu ăn với biên lãi thấp. Lợi nhuận 2026 được đẩy lên bởi thoái vốn; trên lợi nhuận cốt lõi 2027, chúng tôi thấy giá cao hơn giá trị hợp lý khoảng một nửa.",
  "muc": {
   "A": {
    "so": "218 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (gấp ~4 lần)",
    "tone": "chu_y",
    "tieu_de": "Lãi tăng nhờ thoái vốn, cốt lõi yếu",
-   "noi_dung": "Quý 3 doanh thu khoảng 2.571 tỷ (+6%), lãi gộp 523 tỷ, lãi trước thuế 271 tỷ và LNST công ty mẹ 218 tỷ, gấp khoảng 4 lần cùng kỳ. 9 tháng LNST công ty mẹ khoảng 284 tỷ (+151%). Ngược lại, quý 2 doanh thu 1.864 tỷ (−7%), lãi trước thuế 52,9 tỷ (−60%), lãi ròng chỉ khoảng 9,5 tỷ. Vốn chủ giảm từ 7.738 tỷ cuối 2025 xuống 5.810 tỷ.",
+   "noi_dung": "Quý 3 doanh thu khoảng 2.571 tỷ (+6%), lợi nhuận gộp 523 tỷ, lợi nhuận trước thuế 271 tỷ và LNST công ty mẹ 218 tỷ, gấp khoảng 4 lần cùng kỳ. 9 tháng LNST công ty mẹ khoảng 284 tỷ (+151%). Ngược lại, quý 2 doanh thu 1.864 tỷ (−7%), lợi nhuận trước thuế 52,9 tỷ (−60%), lợi nhuận ròng chỉ khoảng 9,5 tỷ. Vốn chủ giảm từ 7.738 tỷ cuối 2025 xuống 5.810 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp luật · DNSE"
   },
   "B": {
@@ -19,7 +19,7 @@
    "nhan": "giá trị bán mảng kem cho Nutifood",
    "tone": "trung",
    "tieu_de": "Từ kem biên cao sang dầu ăn biên thấp",
-   "noi_dung": "KIDO quyết định rút hoàn toàn khỏi mảng kem và đông lạnh, chuyển nhượng vốn tại Kido Foods (nay là Nuti KD) cho Nutifood với tổng giá trị khoảng 2.500 tỷ; sau đợt bán trong quý 3, KIDO còn khoảng 14,7%. Mảng kem từng có biên gộp gần 50%, trong khi dầu ăn — trụ cột doanh thu còn lại — chỉ có biên gộp khoảng 13–17%. Công ty cũng đã thoái vốn Dabaco Food và đặt kế hoạch 2026 doanh thu 12.000 tỷ, lãi trước thuế 700 tỷ.",
+   "noi_dung": "KIDO quyết định rút hoàn toàn khỏi mảng kem và đông lạnh, chuyển nhượng vốn tại Kido Foods (nay là Nuti KD) cho Nutifood với tổng giá trị khoảng 2.500 tỷ; sau đợt bán trong quý 3, KIDO còn khoảng 14,7%. Mảng kem từng có biên gộp gần 50%, trong khi dầu ăn — trụ cột doanh thu còn lại — chỉ có biên gộp khoảng 13–17%. Công ty cũng đã thoái vốn Dabaco Food và đặt kế hoạch 2026 doanh thu 12.000 tỷ, lợi nhuận trước thuế 700 tỷ.",
    "nguon": "24hmoney · Báo Pháp luật · vnbusiness"
   },
   "C": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "−51%",
-   "nhan": "giá trị hợp lý 24,7 nghìn",
+   "nhan": "giá trị hợp lý 24,7 nghìn đồng",
    "tone": "xau",
-   "tieu_de": "P/E 19 trên lãi một lần; lãi cốt lõi chỉ đỡ khoảng nửa giá",
-   "noi_dung": "Ở giá tham chiếu 50.000đ (11/12), KDC khoảng 19,1 lần lãi 4 quý (P/E) và 2,4 lần sổ sách. P/E nhìn thấp hơn trung vị lịch sử (36,5), nhưng lợi nhuận 4 quý gồm nhiều khoản thoái vốn một lần. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.370đ/cp nhân P/E 18: giá trị 24,7 nghìn, thấp hơn giá khoảng 51%. Ngay cả kịch bản tốt (37,1 nghìn) cũng thấp hơn giá khoảng 26%.",
+   "tieu_de": "P/E 19 trên lãi một lần; lợi nhuận cốt lõi chỉ tương ứng khoảng nửa giá",
+   "noi_dung": "Ở giá tham chiếu 50.000đ (11/12), KDC khoảng 19,1 lần lợi nhuận 4 quý gần nhất (P/E) và 2,4 lần giá trị sổ sách. P/E nhìn thấp hơn trung vị lịch sử (36,5), nhưng lợi nhuận 4 quý gồm nhiều khoản thoái vốn một lần. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 1.370đ/cp nhân P/E 18: giá trị hợp lý 24,7 nghìn đồng, thấp hơn giá khoảng 51%. Ngay cả kịch bản tốt (37,1 nghìn đồng) cũng thấp hơn giá khoảng 26%.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "13,0 nghìn",
+   "so": "13,0 nghìn đồng",
    "nhan": "giá trị nếu dầu ăn co biên (−74%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: dầu ăn biên mỏng, dùng vốn, quản trị",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 đi ngang, biên gộp 19,2% và thu nhập tài chính giảm còn khoảng 448 tỷ — lãi khoảng 239 tỷ; với P/E 15, giá trị khoảng 13,0 nghìn (−74%). Giá dầu cọ, dầu đậu nành thế giới và cạnh tranh từ các nhà sản xuất lớn khiến biên dầu ăn dễ co. KIDO từng bị UBCKNN phạt vì giao dịch cổ phiếu quỹ không đúng đăng ký, và quỹ ngoại Star Pacifica đã rời ghế cổ đông lớn. Dấu hiệu cảnh báo: lãi gộp quý dưới 400 tỷ.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 đi ngang, biên gộp 19,2% và thu nhập tài chính giảm còn khoảng 448 tỷ — lợi nhuận khoảng 239 tỷ; với P/E 15, giá trị hợp lý khoảng 13,0 nghìn đồng (−74%). Giá dầu cọ, dầu đậu nành thế giới và cạnh tranh từ các nhà sản xuất lớn khiến biên dầu ăn dễ co. KIDO từng bị UBCKNN phạt vì giao dịch cổ phiếu quỹ không đúng đăng ký, và quỹ ngoại Star Pacifica đã rời ghế cổ đông lớn. Dấu hiệu cảnh báo: lợi nhuận gộp quý dưới 400 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi · Báo Pháp luật"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "không mua",
    "tone": "xau",
    "tieu_de": "Giá đang trả cho lãi bán tài sản, không phải lãi kinh doanh",
-   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 51%, kịch bản tốt khoảng 37,1 nghìn (−26%), kịch bản xấu khoảng 13,0 nghìn (−74%). KIDO đã đổi một mảng biên cao lấy tiền mặt; nếu không có kế hoạch dùng tiền tạo lợi nhuận mới, giá cổ phiếu khó giữ mức hiện tại. Luận điểm này mất hiệu lực nếu KIDO chi trả cổ tức tiền mặt rất lớn từ tiền thoái vốn, hoặc lãi cốt lõi 2027 vượt 700 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 51%, kịch bản tốt khoảng 37,1 nghìn đồng (−26%), kịch bản xấu khoảng 13,0 nghìn đồng (−74%). KIDO đã đổi một mảng biên cao lấy tiền mặt; nếu không có kế hoạch dùng tiền tạo lợi nhuận mới, giá cổ phiếu khó giữ mức hiện tại. Luận điểm này mất hiệu lực nếu KIDO chi trả cổ tức tiền mặt rất lớn từ tiền thoái vốn, hoặc lợi nhuận cốt lõi 2027 vượt 700 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -68,7 +68,7 @@
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "271 tỷ",
      "ngoai": "Quý 2 52,9 tỷ (−60%)",
      "khop": "chu_y",
@@ -76,7 +76,7 @@
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "20,3%",
      "ngoai": "Dầu ăn ~13–17%",
      "khop": "chu_y",
@@ -126,7 +126,7 @@
     {
      "chi_tieu": "Kế hoạch 2026",
      "nsi": "—",
-     "ngoai": "DT 12.000 tỷ, LNTT 700 tỷ",
+     "ngoai": "Doanh thu 12.000 tỷ, LNTT 700 tỷ",
      "khop": "chu_y",
      "nguon": "vnbusiness"
     }
@@ -153,7 +153,7 @@
     "tieu_de": "Định giá",
     "y": [
      "P/E ~19.",
-     "Lãi cốt lõi thấp.",
+     "Lợi nhuận cốt lõi thấp.",
      "Bị UBCKNN phạt."
     ]
    }
@@ -162,9 +162,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 95 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 95 tỷ",
     "tac_dong": "P/E ±1 ↔ ±1,4 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -219,7 +219,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 19,1 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 19,1 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "26.200",
     "so_gia": "−48%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -251,13 +251,13 @@
    "gia_dinh": "Doanh thu đi ngang; biên 19,2%; tài chính ~448 tỷ; P/E 15.",
    "ung_ho": "Dầu ăn biên mỏng; dùng vốn; quản trị.",
    "phan_bac": "Tiền thoái vốn; thương hiệu dầu ăn.",
-   "tac_dong": "Lãi 2027 ~239 tỷ, giá trị ~13,0 nghìn (−74%).",
-   "xac_nhan": "Lãi gộp quý < 400 tỷ.",
-   "bac_bo": "Lãi cốt lõi > 700 tỷ."
+   "tac_dong": "Lợi nhuận 2027 ~239 tỷ, giá trị ~13,0 nghìn đồng (−74%).",
+   "xac_nhan": "Lợi nhuận gộp quý < 400 tỷ.",
+   "bac_bo": "Lợi nhuận cốt lõi > 700 tỷ."
   },
   "sai_khi": [
    "Chi trả cổ tức tiền mặt rất lớn từ tiền thoái vốn.",
-   "Lãi cốt lõi 2027 vượt 700 tỷ."
+   "Lợi nhuận cốt lõi 2027 vượt 700 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

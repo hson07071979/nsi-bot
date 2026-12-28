@@ -3,20 +3,20 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Ngân hàng tư nhân lãi trên vốn cao nhất, giá rẻ — nhưng nợ xấu đang tăng và bộ đệm dự phòng chỉ 85%",
- "mot_cau": "MB vẫn là cỗ máy sinh lời tốt nhất nhóm tư nhân lớn và giá đang thấp. Cái giá phải trả là khẩu vị rủi ro tăng: cho vay bất động sản tăng mạnh, nợ nhóm 3 gấp đôi và tiền phòng hờ chưa đủ phủ hết nợ xấu.",
+ "tieu_de": "Ngân hàng tư nhân tỷ suất lợi nhuận trên vốn cao nhất, giá rẻ — nhưng nợ xấu đang tăng và bộ đệm dự phòng chỉ 85%",
+ "mot_cau": "MB có khả năng sinh lời tốt nhất nhóm tư nhân lớn và giá đang thấp. Đánh đổi là khẩu vị rủi ro tăng: cho vay bất động sản tăng mạnh, nợ nhóm 3 gấp đôi và dự phòng chưa đủ bao phủ toàn bộ nợ xấu.",
  "muc": {
   "A": {
    "so": "84,7%",
    "nhan": "tiền dự phòng / nợ xấu",
    "tone": "chu_y",
    "tieu_de": "Điểm yếu là bộ đệm nợ xấu mỏng đi",
-   "noi_dung": "Quý 3 lãi trước thuế 10.330 tỷ, LNST công ty mẹ 8.039 tỷ; 9 tháng 23.784 tỷ. Nợ xấu (khoản vay trễ hạn trên 90 ngày) cuối quý 3 là 1,42%, tăng 0,13 điểm so với quý 2. Đáng lo hơn là cơ cấu: nợ nhóm 3 tăng 2,2 lần lên 7.231 tỷ, nợ nhóm 5 (khó đòi nhất) tăng 47,4% lên 9.465 tỷ. Tỷ lệ bao phủ (tiền dự phòng đã trích so với nợ xấu) giảm từ 93,6% xuống 84,7% — nếu nợ xấu phải xử lý hết, ngân hàng còn thiếu khoảng 3.300 tỷ dự phòng.",
+   "noi_dung": "Quý 3 lợi nhuận trước thuế 10.330 tỷ, LNST công ty mẹ 8.039 tỷ; 9 tháng 23.784 tỷ. Nợ xấu (khoản vay trễ hạn trên 90 ngày) cuối quý 3 là 1,42%, tăng 0,13 điểm so với quý 2. Đáng lo hơn là cơ cấu: nợ nhóm 3 tăng 2,2 lần lên 7.231 tỷ, nợ nhóm 5 (khó đòi nhất) tăng 47,4% lên 9.465 tỷ. Tỷ lệ bao phủ (tiền dự phòng đã trích so với nợ xấu) giảm từ 93,6% xuống 84,7% — nếu nợ xấu phải xử lý hết, ngân hàng còn thiếu khoảng 3.300 tỷ dự phòng.",
    "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · 24hmoney (Yuanta, phân tích BCTC Q3)"
   },
   "B": {
    "so": "~22%",
-   "nhan": "lãi trên vốn cổ đông mỗi năm (ROE)",
+   "nhan": "tỷ suất lợi nhuận trên vốn mỗi năm (ROE)",
    "tone": "tot",
    "tieu_de": "Tăng trưởng tín dụng nhanh kéo lợi nhuận — kèm theo rủi ro",
    "noi_dung": "MB kiếm tiền chủ yếu từ chênh lệch lãi cho vay và lãi huy động: thu nhập lãi thuần quý 3 đạt 17.836 tỷ, tăng 37% so với cùng kỳ, nhờ dư nợ tăng nhanh hơn ngành. Lợi thế lớn là nguồn vốn rẻ từ tiền gửi thanh toán (CASA) và hệ sinh thái các công ty con (bảo hiểm, chứng khoán, tài chính tiêu dùng). Mỗi 100 đồng vốn cổ đông làm ra khoảng 22 đồng lãi mỗi năm (ROE), thuộc nhóm cao nhất hệ thống. Mặt trái: cho vay kinh doanh bất động sản tăng gần 59.000 tỷ trong năm, và chi phí dự phòng quý 3 đã lên 5.241 tỷ (+38% so cùng kỳ).",
@@ -28,39 +28,39 @@
    "tone": "trung",
    "tieu_de": "Lãi quý 4 và chất lượng nợ cuối năm",
    "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 8.413 tỷ, thấp hơn cùng kỳ (8.763 tỷ) vì đã tính chi phí dự phòng cao hơn — đây là mốc khá an toàn. Ngân hàng đặt mục tiêu giữ nợ xấu dưới 1,5% cuối năm; các công ty chứng khoán dự báo khoảng 1,45%. Mốc lớn hơn là hạn mức tín dụng 2027: MB thường được giao hạn mức cao nhờ chỉ tiêu an toàn tốt, và mỗi điểm tăng trưởng tín dụng thêm đều chuyển gần như thẳng vào lợi nhuận. Nếu quý 4 nợ nhóm 2 và nhóm 3 ngừng tăng, mối lo lớn nhất ở mục A được gỡ.",
-   "nguon": "Mô hình định giá của chúng tôi · Thương hiệu & Công luận (dự báo CTCK)"
+   "nguon": "Mô hình định giá của chúng tôi · Thương hiệu & Công luận (dự báo công ty chứng khoán)"
   },
   "D": {
    "so": "+49%",
-   "nhan": "giá trị hợp lý 27,4 nghìn",
+   "nhan": "giá trị hợp lý 27,4 nghìn đồng",
    "tone": "tot",
    "tieu_de": "Giá thấp so với khả năng sinh lời",
-   "noi_dung": "Ở giá tham chiếu 18.350đ (10/12), MBB bằng 1,15 lần sổ sách (P/B) và 5,8 lần lãi 4 quý. Chúng tôi định giá ngân hàng bằng P/B gắn với khả năng sinh lời: ROE 2027 khoảng 18,9% so với chi phí vốn (mức lãi tối thiểu nhà đầu tư đòi hỏi) 15,5% cho P/B khoảng 1,35, nhân sổ sách cuối 2027 khoảng 20.318đ/cp = 27,4 nghìn (+49%). DSC (18/11) cho 26.300đ với P/B 1,3 lần, ACBS (8/2026) cho 27.000đ — rất gần mức của chúng tôi. Nếu dùng chi phí vốn khắt khe 17%, giá trị vẫn khoảng 21,4 nghìn, cao hơn giá 17%.",
+   "noi_dung": "Ở giá tham chiếu 18.350đ (10/12), MBB bằng 1,15 lần giá trị sổ sách (P/B) và 5,8 lần lợi nhuận 4 quý gần nhất. Chúng tôi định giá ngân hàng bằng P/B gắn với khả năng sinh lời: ROE 2027 khoảng 18,9% so với chi phí vốn (mức lãi tối thiểu nhà đầu tư đòi hỏi) 15,5% cho P/B khoảng 1,35, nhân giá trị sổ sách cuối 2027 khoảng 20.318đ/cp = 27,4 nghìn đồng (+49%). DSC (18/11) cho 26.300đ với P/B 1,3 lần, ACBS (8/2026) cho 27.000đ — rất gần mức của chúng tôi. Nếu dùng chi phí vốn khắt khe 17%, giá trị vẫn khoảng 21,4 nghìn đồng, cao hơn giá 17%.",
    "nguon": "Mô hình định giá của chúng tôi · DSC 18/11/2026 · ACBS 10/8/2026"
   },
   "E": {
-   "so": "21,4 nghìn",
-   "nhan": "giá trị nếu nợ xấu bùng (+17%)",
+   "so": "21,4 nghìn đồng",
+   "nhan": "giá trị nếu nợ xấu tăng mạnh (+17%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: tín dụng bất động sản và nợ nhóm 3 tăng cùng lúc",
-   "noi_dung": "Kịch bản xấu: nợ xấu tiếp tục tăng, ngân hàng phải nâng bao phủ lên gần 100% như mục tiêu, chi phí dự phòng 2027 lên khoảng 26.000 tỷ (cơ sở 20.000 tỷ) và lãi chỉ còn khoảng 27.100 tỷ. Với P/B 1,1, giá trị khoảng 21,4 nghìn — vẫn cao hơn giá hiện tại, nhưng biên an toàn mỏng đi nhiều. Rủi ro lớn nhất là tập trung: dư nợ bất động sản tăng nhanh đúng lúc lãi suất huy động toàn ngành đi lên và thị trường nhà đất phân hóa. Toàn ngành quý 3 có tỷ lệ nợ xấu 2,1% và bao phủ 75%, nên MB không đứng ngoài xu hướng. Dấu hiệu cảnh báo: bao phủ dưới 80% hoặc nợ xấu vượt 1,6%.",
+   "noi_dung": "Kịch bản xấu: nợ xấu tiếp tục tăng, ngân hàng phải nâng bao phủ lên gần 100% như mục tiêu, chi phí dự phòng 2027 lên khoảng 26.000 tỷ (cơ sở 20.000 tỷ) và lãi chỉ còn khoảng 27.100 tỷ. Với P/B 1,1, giá trị hợp lý khoảng 21,4 nghìn đồng — vẫn cao hơn giá hiện tại, nhưng biên an toàn mỏng đi nhiều. Rủi ro lớn nhất là tập trung: dư nợ bất động sản tăng nhanh đúng lúc lãi suất huy động toàn ngành đi lên và thị trường nhà đất phân hóa. Toàn ngành quý 3 có tỷ lệ nợ xấu 2,1% và bao phủ 75%, nên MB không đứng ngoài xu hướng. Dấu hiệu cảnh báo: bao phủ dưới 80% hoặc nợ xấu vượt 1,6%.",
    "nguon": "Mô hình định giá của chúng tôi · Báo Đầu tư (SSI Research, nợ xấu 27 ngân hàng Q3/2026)"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "không dồn tỷ trọng",
+   "nhan": "tỷ trọng vừa phải",
    "tone": "tot",
-   "tieu_de": "Rẻ và lãi tốt — mua được, nhưng theo dõi sát chất lượng nợ",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá gần 50% và kể cả kịch bản xấu vẫn trên giá hiện tại. Nhưng vì nợ xấu và tín dụng bất động sản đang tăng, đây không phải cổ phiếu để dồn tỷ trọng lớn; hợp lý là mua từng phần và kiểm tra lại sau báo cáo quý 4. Luận điểm mất hiệu lực nếu bao phủ nợ xấu dưới 80% hoặc nợ xấu vượt 1,6% ở quý 4, hoặc ngân hàng phải tăng mạnh vốn bằng phát hành giá thấp. Cập nhật tiếp theo trước 15/2/2027.",
+   "tieu_de": "Định giá thấp, sinh lời tốt — cần theo dõi sát chất lượng nợ",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá gần 50% và kể cả kịch bản xấu vẫn trên giá hiện tại. Nhưng vì nợ xấu và tín dụng bất động sản đang tăng, đây không phải cổ phiếu để tập trung tỷ trọng lớn; hợp lý là mua từng phần và kiểm tra lại sau báo cáo quý 4. Luận điểm mất hiệu lực nếu bao phủ nợ xấu dưới 80% hoặc nợ xấu vượt 1,6% ở quý 4, hoặc ngân hàng phải tăng mạnh vốn bằng phát hành giá thấp. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "10.330 tỷ",
      "ngoai": "10.330 tỷ",
      "khop": "khop",
@@ -91,7 +91,7 @@
      "nsi": "23.784 tỷ",
      "ngoai": "—",
      "khop": "chu_y",
-     "ghi": "Tổng 3 quý trong kho."
+     "ghi": "Tổng 3 quý theo Vietcap IQ."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -154,14 +154,14 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "LNST công ty mẹ ≈ 8.400 tỷ; nợ xấu ≤ 1,5%; bao phủ ≥ 85%",
     "tac_dong": "Dự phòng 2026 ±20% ↔ ±2,1 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "Đầu 2027",
     "su_kien": "Hạn mức tín dụng",
     "dieu_kien": "MB được ≥ 15%",
     "tac_dong": "NIM ±0,1 điểm ↔ ±1,4 nghìn/cp",
-    "neu_tre": "Hạn mức thấp: lãi 2027 thấp hơn, luận điểm vẫn giữ vì giá rẻ."
+    "neu_tre": "Hạn mức thấp: lợi nhuận 2027 thấp hơn, luận điểm vẫn giữ vì giá rẻ."
    }
   ],
   "kich_ban": {
@@ -221,11 +221,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 7,8 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 7,8 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,15 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,15 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "23.400",
     "so_gia": "+27%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -269,17 +269,17 @@
    ]
   },
   "bear": {
-   "gia_dinh": "Nợ xấu tiếp tục hình thành từ nhóm bất động sản và cá nhân; MB nâng bao phủ lên ~100%, chi phí dự phòng 2027 ~26.000 tỷ; lãi 2027 ~27.100 tỷ.",
+   "gia_dinh": "Nợ xấu tiếp tục hình thành từ nhóm bất động sản và cá nhân; MB nâng bao phủ lên ~100%, chi phí dự phòng 2027 ~26.000 tỷ; lợi nhuận 2027 ~27.100 tỷ.",
    "ung_ho": "Nợ nhóm 3 gấp 2,2 lần, nhóm 5 +47%; bao phủ giảm 9 điểm trong một quý; cho vay bất động sản tăng ~59.000 tỷ; nợ xấu toàn ngành 2,1%.",
    "phan_bac": "Nợ xấu vẫn thấp hơn đầu năm; ROE ~22% đủ dày để hấp thụ dự phòng cao hơn; ngân hàng chủ động trích lập.",
-   "tac_dong": "Giá trị ~21,4 nghìn — vẫn trên giá hiện tại ~17%.",
+   "tac_dong": "Giá trị ~21,4 nghìn đồng — vẫn trên giá hiện tại ~17%.",
    "xac_nhan": "Quý 4: bao phủ < 80% hoặc nợ xấu > 1,6%.",
    "bac_bo": "Quý 4: nợ nhóm 2–3 giảm và bao phủ quay lại ≥ 90%."
   },
   "sai_khi": [
    "Bao phủ nợ xấu dưới 80%.",
    "Nợ xấu vượt 1,6% ở quý 4/2026.",
-   "Phát hành tăng vốn với giá thấp hơn sổ sách."
+   "Phát hành tăng vốn với giá thấp hơn giá trị sổ sách."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

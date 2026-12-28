@@ -3,7 +3,7 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Long Châu gánh khoảng 85% lợi nhuận, lãi quý 3 gấp đôi — ở P/E 17 cho 2027, dư địa chỉ còn khoảng 12%",
+ "tieu_de": "Long Châu đóng góp khoảng 85% lợi nhuận, lãi quý 3 gấp đôi — ở P/E 17 cho 2027, dư địa chỉ còn khoảng 12%",
  "mot_cau": "FPT Retail đang tăng trưởng rất tốt nhờ chuỗi nhà thuốc Long Châu và FPT Shop đã có lãi trở lại. Doanh nghiệp tốt, nhưng giá đã phản ánh phần lớn — chúng tôi chờ giá thấp hơn để có biên an toàn.",
  "muc": {
   "A": {
@@ -11,7 +11,7 @@
    "nhan": "LNST công ty mẹ quý 3 (+101%)",
    "tone": "tot",
    "tieu_de": "Lãi gấp đôi, tồn kho và nợ vay tăng",
-   "noi_dung": "Quý 3 doanh thu 17.530 tỷ (+34%), lãi sau thuế hợp nhất 559 tỷ (+110%), LNST công ty mẹ 440 tỷ (+101%); phần chênh lệch là lãi của cổ đông thiểu số tại Long Châu. 9 tháng doanh thu 48.273 tỷ (+33%), lãi trước thuế +114%; cả hai chuỗi đều đạt 81% kế hoạch doanh thu năm. Dòng tiền kinh doanh quý 3 dương khoảng 1.246 tỷ, nhưng tồn kho tăng mạnh và vay ngắn hạn lên khoảng 14.200 tỷ, gấp 2,2 lần vốn chủ. Biên gộp cải thiện và chi phí tăng chậm hơn doanh thu.",
+   "noi_dung": "Quý 3 doanh thu 17.530 tỷ (+34%), lợi nhuận sau thuế hợp nhất 559 tỷ (+110%), LNST công ty mẹ 440 tỷ (+101%); phần chênh lệch là lãi của cổ đông thiểu số tại Long Châu. 9 tháng doanh thu 48.273 tỷ (+33%), lợi nhuận trước thuế +114%; cả hai chuỗi đều đạt 81% kế hoạch doanh thu năm. Dòng tiền kinh doanh quý 3 dương khoảng 1.246 tỷ, nhưng tồn kho tăng mạnh và vay ngắn hạn lên khoảng 14.200 tỷ, gấp 2,2 lần vốn chủ. Biên gộp cải thiện và chi phí tăng chậm hơn doanh thu.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · BBW · KIS"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+12%",
-   "nhan": "giá trị hợp lý 173,1 nghìn",
+   "nhan": "giá trị hợp lý 173,1 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/E 17 cho tăng trưởng đang chậm dần",
-   "noi_dung": "Ở giá tham chiếu 154.200đ (10/12), FRT khoảng 20 lần lãi 4 quý (P/E) và 4,2 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 10.184đ/cp nhân P/E 17 (thấp hơn mức thấp 10% lịch sử 18,5 vì tăng trưởng chậm dần): giá trị 173,1 nghìn, cao hơn giá khoảng 12%. P/E trung vị lịch sử (40,5) thuộc giai đoạn lợi nhuận còn thấp, không dùng làm mốc. Shinhan đầu năm đặt mục tiêu 188.600đ.",
+   "noi_dung": "Ở giá tham chiếu 154.200đ (10/12), FRT khoảng 20 lần lợi nhuận 4 quý gần nhất (P/E) và 4,2 lần giá trị sổ sách. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 10.184đ/cp nhân P/E 17 (thấp hơn phân vị 10% lịch sử 18,5 vì tăng trưởng chậm dần): giá trị hợp lý 173,1 nghìn đồng, cao hơn giá khoảng 12%. P/E trung vị lịch sử (40,5) thuộc giai đoạn lợi nhuận còn thấp, không dùng làm mốc. Shinhan đầu năm đặt mục tiêu 188.600đ.",
    "nguon": "Mô hình định giá của chúng tôi · Shinhan"
   },
   "E": {
-   "so": "114,8 nghìn",
+   "so": "114,8 nghìn đồng",
    "nhan": "giá trị nếu biên dược giảm (−26%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: cạnh tranh nhà thuốc, chính sách và nợ vay",
-   "noi_dung": "Kịch bản xấu: cạnh tranh nhà thuốc gay gắt, doanh thu 2027 chỉ +15%, biên gộp 19,5% — lãi khoảng 1.466 tỷ; với P/E 14, giá trị khoảng 114,8 nghìn (−26%). Ngành dược bán lẻ chịu quy định chặt về kê đơn, giá thuốc; thay đổi chính sách có thể ảnh hưởng biên. Vay ngắn hạn lớn để tài trợ tồn kho — nếu hàng chậm bán, chi phí lãi và rủi ro giảm giá hàng tăng. Dấu hiệu cảnh báo: biên gộp giảm dưới 19% hoặc tồn kho tăng nhanh hơn doanh thu hai quý liền.",
+   "noi_dung": "Kịch bản xấu: cạnh tranh nhà thuốc gay gắt, doanh thu 2027 chỉ +15%, biên gộp 19,5% — lợi nhuận khoảng 1.466 tỷ; với P/E 14, giá trị hợp lý khoảng 114,8 nghìn đồng (−26%). Ngành dược bán lẻ chịu quy định chặt về kê đơn, giá thuốc; thay đổi chính sách có thể ảnh hưởng biên. Vay ngắn hạn lớn để tài trợ tồn kho — nếu hàng chậm bán, chi phí lãi và rủi ro giảm giá hàng tăng. Dấu hiệu cảnh báo: biên gộp giảm dưới 19% hoặc tồn kho tăng nhanh hơn doanh thu hai quý liền.",
    "nguon": "Mô hình định giá của chúng tôi · BBW"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp xuất sắc, giá chưa đủ rẻ",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 236,0 nghìn (+53%), kịch bản xấu khoảng 114,8 nghìn (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 150.000đ trở xuống (đủ 15% biên an toàn) hoặc khi quý 4 xác nhận lãi trên 450 tỷ. Luận điểm (thận trọng) mất hiệu lực nếu LNST công ty mẹ 2027 vượt 2.100 tỷ — khi đó giá trị gần kịch bản tốt. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 236,0 nghìn đồng (+53%), kịch bản xấu khoảng 114,8 nghìn đồng (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 150.000đ trở xuống (đủ 15% biên an toàn) hoặc khi quý 4 xác nhận lãi trên 450 tỷ. Luận điểm (thận trọng) mất hiệu lực nếu LNST công ty mẹ 2027 vượt 2.100 tỷ — khi đó giá trị gần kịch bản tốt. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "KIS"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "686 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "20,0%",
      "ngoai": "Biên gộp cải thiện",
      "khop": "chu_y",
@@ -96,7 +96,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "1.068 tỷ",
-     "ngoai": "9 tháng DT 48.273 tỷ (+33%); LNTT +114%",
+     "ngoai": "9 tháng doanh thu 48.273 tỷ (+33%); LNTT +114%",
      "khop": "chu_y",
      "nguon": "VietnamFinance, VNReview",
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
@@ -123,7 +123,7 @@
     {
      "chi_tieu": "Long Châu 9 tháng",
      "nsi": "—",
-     "ngoai": "DT 33.408 tỷ (+35%), 69% hợp nhất",
+     "ngoai": "Doanh thu 33.408 tỷ (+35%), 69% hợp nhất",
      "khop": "chu_y",
      "nguon": "Vietbao"
     }
@@ -159,9 +159,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 416 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 416 tỷ",
     "tac_dong": "P/E ±1 ↔ ±10,2 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -216,7 +216,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 20,3 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 20,3 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "206.700",
     "so_gia": "+34%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -259,9 +259,9 @@
    "gia_dinh": "Cạnh tranh; doanh thu +15%; biên gộp 19,5%; P/E 14.",
    "ung_ho": "Tăng trưởng chậm dần; nợ vay tồn kho.",
    "phan_bac": "Long Châu dẫn đầu; FPT Shop có lãi; ROE cao.",
-   "tac_dong": "Lãi 2027 ~1.466 tỷ, giá trị ~114,8 nghìn (−26%).",
+   "tac_dong": "Lợi nhuận 2027 ~1.466 tỷ, giá trị ~114,8 nghìn đồng (−26%).",
    "xac_nhan": "Biên gộp < 19%.",
-   "bac_bo": "Lãi 2027 > 2.100 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 2.100 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 vượt 2.100 tỷ.",

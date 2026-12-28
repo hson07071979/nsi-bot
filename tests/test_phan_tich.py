@@ -62,7 +62,10 @@ def main():
     print('test_phan_tich: DAT')
 
 
-CAM = ('Tầm soát', 'tầm soát', 'CONFIRMED', 'NAV', 'V4', 'anh Sơn', 'sổ giả lập', 'phiếu chấm')
+CAM = ('Tầm soát', 'tầm soát', 'CONFIRMED', 'NAV', 'V4', 'anh Sơn', 'sổ giả lập', 'phiếu chấm',
+       # 29/12/2026: nhà tuyển dụng cũng đọc -> văn phong báo cáo phân tích, không từ nội bộ / khẩu ngữ
+       'NSI', 'kho dữ liệu', 'Kho dữ liệu', 'kho facts', 'Số liệu khớp', 'Nhãn TÍCH', 'Nhãn QUAN', 'Nhãn TIÊU', 'mô hình cần', 'Mô hình cần',
+       'tiền thật', 'Tiền thu thật', 'bắt đáy', 'mua đuổi', 'bẫy', 'lãi cổ đông', 'LN cổ đông', 'Mốc gần:')
 
 
 def _so_cau(t):

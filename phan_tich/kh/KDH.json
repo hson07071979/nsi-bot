@@ -3,15 +3,15 @@
   "cap_nhat": "2026-12-13",
   "ky_so_lieu": "BCTC Q3/2026",
   "nguoi_viet": "Claude (Opus 5.5)",
-  "tieu_de": "Căn hộ Gladia Heights bán gần hết trong một ngày, nhưng tiền lãi phải chờ đến cuối 2027 — trong lúc đó nợ vay tăng 75%",
-  "mot_cau": "Giá đã rơi xuống dưới giá trị sổ sách, nhưng lợi nhuận năm 2026 chủ yếu từ giao dịch một lần và lãi bàn giao lớn tiếp theo còn hơn một năm nữa. Rẻ, nhưng chưa đủ rẻ để chờ.",
+  "tieu_de": "Căn hộ Gladia Heights bán gần hết trong một ngày, nhưng lợi nhuận phải chờ đến cuối 2027 — trong lúc đó nợ vay tăng 75%",
+  "mot_cau": "Giá đã rơi xuống dưới giá trị sổ sách, nhưng lợi nhuận năm 2026 chủ yếu từ giao dịch một lần và lãi bàn giao lớn tiếp theo còn hơn một năm nữa. Định giá thấp, nhưng chưa đủ bù cho thời gian chờ ghi nhận.",
   "muc": {
     "A": {
       "so": "~1.180 tỷ",
       "nhan": "lãi từ hai giao dịch một lần",
       "tone": "chu_y",
-      "tieu_de": "Lãi 2026 phần lớn từ giao dịch một lần, không phải bán nhà",
-      "noi_dung": "9 tháng doanh thu chỉ 483 tỷ (−83%), riêng quý 3 còn 41 tỷ (−96%), nhưng LNST công ty mẹ 9 tháng khoảng 1.209 tỷ, gấp đôi cùng kỳ. Phần lớn số lãi này đến từ hai giao dịch một lần: bán bớt vốn ở công ty dự án Bình Trưng Mới (~896 tỷ) và 'lãi mua rẻ' 285 tỷ khi mua dự án An Lập (kế toán ghi lãi vì giá mua thấp hơn giá trị sổ sách của dự án). Doanh thu sụt mạnh một phần do cách ghi sổ: dự án Gladia làm chung với Keppel (KDH 51%) nay được ghi qua dòng 'lãi từ liên doanh, liên kết' (quý 3: 133 tỷ) thay vì doanh thu. Dòng tiền kinh doanh 4 quý xấp xỉ tiền lãi (1,03 lần), nhưng gần như nhờ một mình quý 3 (+1.949 tỷ).",
+      "tieu_de": "Lợi nhuận 2026 phần lớn từ giao dịch một lần, không phải bán nhà",
+      "noi_dung": "9 tháng doanh thu chỉ 483 tỷ (−83%), riêng quý 3 còn 41 tỷ (−96%), nhưng LNST công ty mẹ 9 tháng khoảng 1.209 tỷ, gấp đôi cùng kỳ. Phần lớn số lãi này đến từ hai giao dịch một lần: bán bớt vốn ở công ty dự án Bình Trưng Mới (~896 tỷ) và 'lãi mua rẻ' 285 tỷ khi mua dự án An Lập (kế toán ghi lãi vì giá mua thấp hơn giá trị sổ sách của dự án). Doanh thu sụt mạnh một phần do cách ghi sổ: dự án Gladia làm chung với Keppel (KDH 51%) nay được ghi qua dòng 'lãi từ liên doanh, liên kết' (quý 3: 133 tỷ) thay vì doanh thu. Dòng tiền kinh doanh 4 quý xấp xỉ tiền lãi (1,03 lần), nhưng gần như chỉ nhờ quý 3 (+1.949 tỷ).",
       "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · Báo Pháp Luật · 24hmoney (Vietcap) · Người Quan Sát 10/11/2026"
     },
     "B": {
@@ -27,37 +27,37 @@
       "nhan": "Gladia Heights bắt đầu bàn giao",
       "tone": "trung",
       "tieu_de": "Hàng đã bán gần hết, nhưng lãi phải chờ đến cuối 2027",
-      "noi_dung": "Phân khu căn hộ Gladia Heights mở bán ngày 1/8/2026: hơn 90% trong khoảng 500 căn được đặt mua ngay ngày đầu, tổng giá trị gần 4.000 tỷ — tín hiệu sức mua tốt nhất của KDH trong hai năm. Nhưng tiền lãi chỉ được ghi khi bàn giao, dự kiến từ quý 4/2027, và đi qua dòng lãi liên doanh theo tỷ lệ của KDH. Trong lúc chờ, công ty chỉ còn 15 căn thấp tầng Gladia bàn giao trong quý 4/2026 và 30 căn trong năm 2027, nên lãi 2027 sẽ thấp hơn nhiều so với 2026. Các dự án kế tiếp (Bình Trưng Đông, The Solina, khu công nghiệp Lê Minh Xuân) được kế hoạch mở bán, cho thuê từ 2027 — đây là các mốc cần theo dõi.",
+      "noi_dung": "Phân khu căn hộ Gladia Heights mở bán ngày 1/8/2026: hơn 90% trong khoảng 500 căn được đặt mua ngay ngày đầu, tổng giá trị gần 4.000 tỷ — tín hiệu sức mua tốt nhất của KDH trong hai năm. Nhưng tiền lãi chỉ được ghi khi bàn giao, dự kiến từ quý 4/2027, và đi qua dòng lãi liên doanh theo tỷ lệ của KDH. Trong lúc chờ, công ty chỉ còn 15 căn thấp tầng Gladia bàn giao trong quý 4/2026 và 30 căn trong năm 2027, nên lợi nhuận 2027 sẽ thấp hơn nhiều so với 2026. Các dự án kế tiếp (Bình Trưng Đông, The Solina, khu công nghiệp Lê Minh Xuân) được kế hoạch mở bán, cho thuê từ 2027 — đây là các mốc cần theo dõi.",
       "nguon": "24hmoney 31/10/2026 (Vietcap) · CafeF 4/8/2026 · Người Quan Sát"
     },
     "D": {
       "so": "+8%",
-      "nhan": "giá trị hợp lý 14,3 nghìn",
+      "nhan": "giá trị hợp lý 14,3 nghìn đồng",
       "tone": "trung",
       "tieu_de": "Giá dưới giá trị sổ sách — rẻ, nhưng có lý do",
-      "noi_dung": "Giá tham chiếu 13.300đ (10/12) chỉ bằng 0,82 lần giá trị sổ sách (P/B — giá so với tài sản ròng mỗi cổ phiếu), thấp nhất từ 2022 và dưới cả mức thấp 10% lịch sử (1,13), sau khi cổ phiếu mất khoảng 55% trong 12 tháng. Vì lợi nhuận lên xuống theo dự án, chúng tôi định giá bằng P/B thay vì P/E: sổ sách cuối 2027 khoảng 16.836đ/cp × 0,85 = 14,3 nghìn, chỉ cao hơn giá 8% — chưa đủ biên an toàn 15%. Chúng tôi để P/B dưới 1 vì lãi trên vốn năm 2027 dự kiến chỉ khoảng 2% và nợ đang tăng nhanh. BSC (17/11) cho 18.400đ, SHS (8/2026) 19.600đ; các mục tiêu 34.000–43.000đ hồi đầu năm được lập khi giá còn trên 24.000đ.",
+      "noi_dung": "Giá tham chiếu 13.300đ (10/12) chỉ bằng 0,82 lần giá trị sổ sách (P/B — giá so với tài sản ròng mỗi cổ phiếu), thấp nhất từ 2022 và dưới cả phân vị 10% lịch sử (1,13), sau khi cổ phiếu mất khoảng 55% trong 12 tháng. Vì lợi nhuận lên xuống theo dự án, chúng tôi định giá bằng P/B thay vì P/E: giá trị sổ sách cuối 2027 khoảng 16.836đ/cp × 0,85 = 14,3 nghìn đồng, chỉ cao hơn giá 8% — chưa đủ biên an toàn 15%. Chúng tôi để P/B dưới 1 vì tỷ suất lợi nhuận trên vốn năm 2027 dự kiến chỉ khoảng 2% và nợ đang tăng nhanh. BSC (17/11) cho 18.400đ, SHS (8/2026) 19.600đ; các mục tiêu 34.000–43.000đ hồi đầu năm được lập khi giá còn trên 24.000đ.",
       "nguon": "Mô hình định giá của chúng tôi · Người Quan Sát 18/11/2026 (BSC) · 24hmoney (SHS, VDSC, ACBS, Vietcap)"
     },
     "E": {
-      "so": "10,0 nghìn",
+      "so": "10,0 nghìn đồng",
       "nhan": "giá trị nếu thị trường tiếp tục bi quan (−25%)",
       "tone": "xau",
       "tieu_de": "Rủi ro: nợ tăng nhanh trong lúc chưa có tiền bàn giao",
-      "noi_dung": "Rủi ro chính là thời gian: nợ vay đã tăng 75% trong 9 tháng, sắp giải ngân thêm khoản vay gần 13.500 tỷ cho dự án BT, trong khi tiền bàn giao lớn phải chờ đến cuối 2027. Nếu Gladia Heights bàn giao chậm sang 2028 hoặc lãi suất vay tiếp tục lên, thị trường có thể chỉ trả 0,6 lần sổ sách — giá trị khoảng 10,0 nghìn (−25%). Dự án BT phụ thuộc thủ tục với Nhà nước nên tiến độ và thời điểm nhận đất khó dự báo. Dấu hiệu cảnh báo: nợ vay vượt vốn chủ sở hữu (hiện khoảng 0,88 lần) hoặc dòng tiền kinh doanh âm trở lại nhiều quý liền.",
+      "noi_dung": "Rủi ro chính là thời gian: nợ vay đã tăng 75% trong 9 tháng, sắp giải ngân thêm khoản vay gần 13.500 tỷ cho dự án BT, trong khi tiền bàn giao lớn phải chờ đến cuối 2027. Nếu Gladia Heights bàn giao chậm sang 2028 hoặc lãi suất vay tiếp tục lên, thị trường có thể chỉ trả 0,6 lần giá trị sổ sách — giá trị hợp lý khoảng 10,0 nghìn đồng (−25%). Dự án BT phụ thuộc thủ tục với Nhà nước nên tiến độ và thời điểm nhận đất khó dự báo. Dấu hiệu cảnh báo: nợ vay vượt vốn chủ sở hữu (hiện khoảng 0,88 lần) hoặc dòng tiền kinh doanh âm trở lại nhiều quý liền.",
       "nguon": "Mô hình định giá của chúng tôi · BSC (rủi ro huy động vốn và tiến độ)"
     },
     "F": {
       "so": "≤ 12.400đ",
       "nhan": "vùng giá có đủ biên an toàn",
       "tone": "trung",
-      "tieu_de": "Hàng bán tốt, nhưng chưa đủ rẻ để chờ hơn một năm",
+      "tieu_de": "Bán hàng tốt, nhưng chiết khấu chưa đủ bù thời gian chờ hơn một năm",
       "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá 8%, trong khi phải chờ đến cuối 2027 mới có lãi bàn giao lớn và nợ đang tăng. Điểm tích cực là nhóm quỹ VinaCapital vừa nâng sở hữu từ 6,2% lên 7,2% — nhà đầu tư tổ chức đang gom ở vùng giá này. Mức giá hấp dẫn hơn là khi giá về quanh 12.400đ (P/B ~0,77, đủ 15% biên an toàn) hoặc khi Gladia Heights bàn giao đúng hẹn. Luận điểm mất hiệu lực nếu nợ vay vượt vốn chủ hoặc Gladia Heights lùi bàn giao sang 2028. Cập nhật tiếp theo trước 15/2/2027.",
       "nguon": "Chúng tôi · Vietbao (VinaCapital nâng sở hữu)"
     }
   },
   "ct": {
     "doi_chieu": {
-      "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với báo chí trích BCTC hợp nhất Q3/2026 và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+      "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với báo chí trích BCTC hợp nhất Q3/2026 và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
       "dong": [
         {
           "chi_tieu": "Doanh thu Q3/2026",
@@ -79,10 +79,10 @@
           "ngoai": "~1.200 tỷ (+117%)",
           "khop": "khop",
           "nguon": "24hmoney (Vietcap)",
-          "ghi": "Báo chí ghi 1.267 tỷ là lãi sau thuế hợp nhất (gồm cổ đông thiểu số)."
+          "ghi": "Báo chí ghi 1.267 tỷ là lợi nhuận sau thuế hợp nhất (gồm cổ đông thiểu số)."
         },
         {
-          "chi_tieu": "Biên lãi gộp Q3",
+          "chi_tieu": "Biên lợi nhuận gộp Q3",
           "nsi": "14,9% (6/41 tỷ)",
           "ngoai": "14,8%",
           "khop": "khop",
@@ -128,7 +128,7 @@
     },
     "kinh_doanh": [
       {
-        "tieu_de": "Nguồn lãi 2026",
+        "tieu_de": "Nguồn lợi nhuận 2026",
         "y": [
           "Thu nhập tài chính 9 tháng ~916 tỷ, gấp ~32 lần cùng kỳ, chủ yếu từ chuyển nhượng vốn Bình Trưng Mới.",
           "Lãi mua rẻ An Lập 285 tỷ (quý 1). Quý 3 thu nhập khác 127 tỷ từ đền bù đất cho dự án giao thông công cộng.",
@@ -136,7 +136,7 @@
         ]
       },
       {
-        "tieu_de": "Nguồn lãi 2027–2028",
+        "tieu_de": "Nguồn lợi nhuận 2027–2028",
         "y": [
           "Gladia Heights: ~500/616 căn chào bán 1/8/2026, >90% đặt mua, gần 4.000 tỷ; bàn giao dự kiến từ quý 4/2027.",
           "Bình Trưng Đông (18,2 ha), The Solina (16,4 ha): kế hoạch mở bán từ 2027.",
@@ -147,7 +147,7 @@
         "tieu_de": "Điểm yếu",
         "y": [
           "Nợ vay 17.776 tỷ (+75%), nợ/vốn chủ ~0,88 lần; thêm hạn mức ~13.500 tỷ cho dự án BT Mả Lạng và Chợ Gà – Gạo.",
-          "Lãi 2027 dự kiến chỉ ~433 tỷ (chúng tôi) đến ~690 tỷ (BSC) — giảm mạnh so 2026.",
+          "Lợi nhuận 2027 dự kiến chỉ ~433 tỷ (chúng tôi) đến ~690 tỷ (BSC) — giảm mạnh so 2026.",
           "Cổ phiếu mất ~55% trong 12 tháng; khối ngoại bán ròng (BSC)."
         ]
       }
@@ -155,10 +155,10 @@
     "moc": [
       {
         "khi": "Cuối 1/2027",
-        "su_kien": "KQKD quý 4/2026",
+        "su_kien": "Kết quả kinh doanh quý 4/2026",
         "dieu_kien": "LNST công ty mẹ Q4 ~388 tỷ (lệch >15% thì làm lại)",
         "tac_dong": "Ảnh hưởng sổ sách nhỏ: ±100 tỷ lãi ↔ ±70đ/cp",
-        "neu_tre": "Không trễ được."
+        "neu_tre": "Lịch công bố cố định."
       },
       {
         "khi": "2027",
@@ -216,23 +216,23 @@
           "dam": true
         }
       ],
-      "ghi": "Giá trị dựa vào hệ số P/B nhiều hơn vào lợi nhuận: thêm 250 tỷ lãi 2027 chỉ làm giá trị tăng khoảng 170đ/cp."
+      "ghi": "Giá trị dựa vào hệ số P/B nhiều hơn vào lợi nhuận: thêm 250 tỷ lợi nhuận 2027 chỉ làm giá trị tăng khoảng 170đ/cp."
     },
     "stress": [
       {
-        "tinh_huong": "Thị trường giữ P/B 0,82 như hôm nay",
+        "tinh_huong": "Thị trường giữ P/B 0,82 như ngày phát hành",
         "gia_tri": "13.800",
         "so_gia": "+4%",
         "ghi": "Gần như toàn bộ phần tăng đến từ lãi giữ lại."
       },
       {
-        "tinh_huong": "Lãi 2027 theo BSC (~690 tỷ), P/B 0,85",
+        "tinh_huong": "Lợi nhuận 2027 theo BSC (~690 tỷ), P/B 0,85",
         "gia_tri": "14.500",
         "so_gia": "+9%",
         "ghi": "Lãi cao hơn gần như không đổi kết luận."
       },
       {
-        "tinh_huong": "P/B về mức thấp 10% lịch sử (1,13)",
+        "tinh_huong": "P/B về phân vị 10% lịch sử (1,13)",
         "gia_tri": "19.000",
         "so_gia": "+43%",
         "ghi": "Cần thị trường tin lại vào tiến độ dự án."
@@ -280,9 +280,9 @@
     },
     "bear": {
       "gia_dinh": "Lãi suất vay tiếp tục tăng; dự án BT và Bình Trưng Đông chậm thủ tục; Gladia Heights lùi bàn giao sang 2028; thị trường áp mức chiết khấu như doanh nghiệp bất động sản nợ cao.",
-      "ung_ho": "Nợ vay +75% trong 9 tháng; thêm hạn mức ~13.500 tỷ; lãi 2027 giảm mạnh; khối ngoại bán ròng, cổ phiếu −55% trong 12 tháng.",
+      "ung_ho": "Nợ vay +75% trong 9 tháng; thêm hạn mức ~13.500 tỷ; lợi nhuận 2027 giảm mạnh; khối ngoại bán ròng, cổ phiếu −55% trong 12 tháng.",
       "phan_bac": "Gladia Heights bán >90% ngay ngày đầu (~4.000 tỷ); quỹ đất có pháp lý ở khu Đông; nhóm quỹ VinaCapital mua thêm ~15,9 triệu cổ phiếu trong tháng 11; nợ/vốn chủ vẫn dưới 1.",
-      "tac_dong": "Giá trị ~10,0 nghìn (−25%).",
+      "tac_dong": "Giá trị ~10,0 nghìn đồng (−25%).",
       "xac_nhan": "Nợ vay vượt vốn chủ, hoặc công ty thông báo lùi bàn giao Gladia Heights, hoặc dòng tiền kinh doanh âm hai quý liền.",
       "bac_bo": "Có giấy phép mở bán Bình Trưng Đông/The Solina trong nửa đầu 2027 và Gladia Heights thi công đúng tiến độ."
     },

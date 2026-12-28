@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Doanh thu tăng khoảng 10% nhưng lãi quý 3 giảm 24%, mới đạt hơn nửa kế hoạch — P/E 7,8, P/B 0,65 dưới đáy lịch sử",
- "mot_cau": "Dệt may Thành Công là doanh nghiệp sợi – dệt – may khép kín do E-Land (Hàn Quốc) chi phối, xuất khẩu chủ yếu sang Hàn Quốc, Mỹ, Nhật. Lợi nhuận đang giảm dù doanh thu tăng, nhưng giá cổ phiếu đã rất thấp so với sổ sách; chúng tôi thấy dư địa khoảng 17%.",
+ "mot_cau": "Dệt may Thành Công là doanh nghiệp sợi – dệt – may khép kín do E-Land (Hàn Quốc) chi phối, xuất khẩu chủ yếu sang Hàn Quốc, Mỹ, Nhật. Lợi nhuận đang giảm dù doanh thu tăng, nhưng giá cổ phiếu đã rất thấp so với giá trị sổ sách; chúng tôi thấy dư địa khoảng 17%.",
  "muc": {
   "A": {
    "so": "48 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (−24%)",
    "tone": "trung",
    "tieu_de": "Doanh thu tăng, biên giảm",
-   "noi_dung": "Quý 3 doanh thu khoảng 991 tỷ (+10%), lãi gộp 136 tỷ (biên khoảng 13,7%), lãi trước thuế 61 tỷ và LNST công ty mẹ 48 tỷ (−24%). 9 tháng LNST công ty mẹ khoảng 159 tỷ, mới đạt khoảng 54% kế hoạch kỷ lục 293 tỷ; 5 tháng đầu năm lãi công ty mẹ đã giảm 32%. Quý 2 doanh thu 968 tỷ (+11%) nhưng giá vốn tăng nhanh hơn. Tiền mặt khoảng 766 tỷ gần bằng nợ vay khoảng 887 tỷ.",
+   "noi_dung": "Quý 3 doanh thu khoảng 991 tỷ (+10%), lợi nhuận gộp 136 tỷ (biên khoảng 13,7%), lợi nhuận trước thuế 61 tỷ và LNST công ty mẹ 48 tỷ (−24%). 9 tháng LNST công ty mẹ khoảng 159 tỷ, mới đạt khoảng 54% kế hoạch kỷ lục 293 tỷ; 5 tháng đầu năm lãi công ty mẹ đã giảm 32%. Quý 2 doanh thu 968 tỷ (+11%) nhưng giá vốn tăng nhanh hơn. Tiền mặt khoảng 766 tỷ gần bằng nợ vay khoảng 887 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Stockbiz · Báo Pháp luật"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+17%",
-   "nhan": "giá trị hợp lý 15,9 nghìn",
+   "nhan": "giá trị hợp lý 15,9 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 7,8 và P/B 0,65 — dưới đáy lịch sử",
-   "noi_dung": "Ở giá tham chiếu 13.550đ (11/12), TCM khoảng 7,8 lần lãi 4 quý (P/E) và 0,65 lần sổ sách, thấp hơn mức thấp 10% lịch sử về cả P/E (9,2) và P/B (0,96). Chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.875đ/cp nhân P/E 8,5 — thấp hơn đáy lịch sử để tính rủi ro ngành: giá trị 15,9 nghìn, cao hơn giá khoảng 17%. Giá trị dự án TC Tower là phần thưởng chưa tính vào mô hình.",
+   "noi_dung": "Ở giá tham chiếu 13.550đ (11/12), TCM khoảng 7,8 lần lợi nhuận 4 quý gần nhất (P/E) và 0,65 lần giá trị sổ sách, thấp hơn phân vị 10% lịch sử về cả P/E (9,2) và P/B (0,96). Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 1.875đ/cp nhân P/E 8,5 — thấp hơn đáy lịch sử để tính rủi ro ngành: giá trị hợp lý 15,9 nghìn đồng, cao hơn giá khoảng 17%. Giá trị dự án TC Tower là phần thưởng chưa tính vào mô hình.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "10,1 nghìn",
+   "so": "10,1 nghìn đồng",
    "nhan": "giá trị nếu đơn hàng giảm (−25%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: đơn hàng, thuế Mỹ, quản trị",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 13,1% — LNST công ty mẹ khoảng 170 tỷ; với P/E 7, giá trị khoảng 10,1 nghìn (−25%). Thuế quan Mỹ và sức mua yếu có thể làm khách hàng giảm đơn. Cổ phiếu từng giảm hơn 40% trong một năm và một thành viên HĐQT bị công ty chứng khoán bán giải chấp cổ phiếu tháng 7/2026. Dấu hiệu cảnh báo: lãi quý dưới 35 tỷ hoặc biên gộp dưới 12%.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 13,1% — LNST công ty mẹ khoảng 170 tỷ; với P/E 7, giá trị hợp lý khoảng 10,1 nghìn đồng (−25%). Thuế quan Mỹ và sức mua yếu có thể làm khách hàng giảm đơn. Cổ phiếu từng giảm hơn 40% trong một năm và một thành viên HĐQT bị công ty chứng khoán bán giải chấp cổ phiếu tháng 7/2026. Dấu hiệu cảnh báo: lãi quý dưới 35 tỷ hoặc biên gộp dưới 12%.",
    "nguon": "Mô hình định giá của chúng tôi · Tinnhanhchungkhoan · Stockbiz"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "mua thăm dò",
    "tone": "tot",
    "tieu_de": "Rẻ trên mọi thước đo, cần lợi nhuận ổn định lại",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 17%, kịch bản tốt khoảng 22,6 nghìn (+67%), kịch bản xấu khoảng 10,1 nghìn (−25%). Giá đã phản ánh lợi nhuận giảm; nền tài chính lành mạnh với tiền mặt gần bằng nợ vay. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 175 tỷ hoặc biên gộp dưới 12% hai quý liền. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4 năm 2026.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 17%, kịch bản tốt khoảng 22,6 nghìn đồng (+67%), kịch bản xấu khoảng 10,1 nghìn đồng (−25%). Giá đã phản ánh lợi nhuận giảm; nền tài chính lành mạnh với tiền mặt gần bằng nợ vay. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 175 tỷ hoặc biên gộp dưới 12% hai quý liền. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4 năm 2026.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "Stockbiz"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "61 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "13,7%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -112,7 +112,7 @@
     {
      "chi_tieu": "Kế hoạch 2026",
      "nsi": "—",
-     "ngoai": "DT 4.385,7 tỷ, LN 293 tỷ",
+     "ngoai": "Doanh thu 4.385,7 tỷ, lợi nhuận 293 tỷ",
      "khop": "chu_y",
      "nguon": "Báo Pháp luật"
     }
@@ -148,9 +148,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 51 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 51 tỷ",
     "tac_dong": "P/E ±1 ↔ ±1,9 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -205,7 +205,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 7,8 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 7,8 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "14.600",
     "so_gia": "+8%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -237,9 +237,9 @@
    "gia_dinh": "Doanh thu −5%; biên 13,1%; P/E 7.",
    "ung_ho": "Đơn hàng; thuế Mỹ; quản trị.",
    "phan_bac": "Khép kín; tiền nhiều; TC Tower.",
-   "tac_dong": "Lãi 2027 ~170 tỷ, giá trị ~10,1 nghìn (−25%).",
+   "tac_dong": "Lợi nhuận 2027 ~170 tỷ, giá trị ~10,1 nghìn đồng (−25%).",
    "xac_nhan": "Lãi quý < 35 tỷ.",
-   "bac_bo": "Lãi 2027 > 265 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 265 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 dưới 175 tỷ.",

@@ -3,15 +3,15 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Doanh thu +82% nhưng giá heo về sát hòa vốn — lãi quý 3 chỉ 21 tỷ, giá cổ phiếu gần 3 lần sổ sách",
+ "tieu_de": "Doanh thu +82% nhưng giá heo về sát hòa vốn — lãi quý 3 chỉ 21 tỷ, giá cổ phiếu gần 3 lần giá trị sổ sách",
  "mot_cau": "BAF mở rộng đàn heo rất nhanh bằng vốn vay và phát hành, nhưng lợi nhuận phụ thuộc gần như hoàn toàn vào giá heo hơi đang đi xuống. Chúng tôi thấy giá cổ phiếu đã cao hơn nhiều so với khả năng sinh lời hiện tại.",
  "muc": {
   "A": {
    "so": "21 tỷ",
-   "nhan": "lãi sau thuế quý 3 (−6%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (−6%)",
    "tone": "xau",
    "tieu_de": "Doanh thu tăng mạnh, lãi gần như không còn",
-   "noi_dung": "Quý 3 doanh thu 2.067 tỷ (+82%), lãi sau thuế 21,2 tỷ (−6%); 9 tháng lãi khoảng 331 tỷ (−9%), mới đạt khoảng 32% kế hoạch kỷ lục 1.036 tỷ. Nguyên nhân là giá heo hơi bình quân quý 3 giảm khoảng 11% so với quý 2 và còn giảm tiếp về 46.000–49.000đ/kg trong tháng 10, sát giá thành của nhiều doanh nghiệp, trong khi giá cám tăng. Nợ vay tăng nhanh, từ khoảng 2.600 tỷ giữa 2025 lên khoảng 6.700 tỷ, vượt vốn chủ khoảng 4.400 tỷ. Dòng tiền kinh doanh lên xuống thất thường, nhiều quý âm.",
+   "noi_dung": "Quý 3 doanh thu 2.067 tỷ (+82%), lợi nhuận sau thuế 21,2 tỷ (−6%); 9 tháng lãi khoảng 331 tỷ (−9%), mới đạt khoảng 32% kế hoạch kỷ lục 1.036 tỷ. Nguyên nhân là giá heo hơi bình quân quý 3 giảm khoảng 11% so với quý 2 và còn giảm tiếp về 46.000–49.000đ/kg trong tháng 10, sát giá thành của nhiều doanh nghiệp, trong khi giá cám tăng. Nợ vay tăng nhanh, từ khoảng 2.600 tỷ giữa 2025 lên khoảng 6.700 tỷ, vượt vốn chủ khoảng 4.400 tỷ. Dòng tiền kinh doanh lên xuống thất thường, nhiều quý âm.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · Thời báo Tài chính · Người Quan Sát (VCBS)"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "−43%",
-   "nhan": "giá trị hợp lý 17,4 nghìn",
+   "nhan": "giá trị hợp lý 17,4 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 2,9 cho ROE khoảng 2%",
-   "noi_dung": "Ở giá tham chiếu 30.650đ (10/12), BAF bằng khoảng 2,9 lần sổ sách (P/B) và hơn 130 lần lãi 4 quý (P/E) vì quý 4/2025 lỗ. Vì lợi nhuận chưa ổn định, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 12.463đ/cp × 1,4 = 17,4 nghìn, thấp hơn giá khoảng 43%. P/B 1,4 đã cao hơn mức hợp lý cho ROE khoảng 10% của năm tốt; thị trường đang trả giá cho kỳ vọng tăng trưởng quy mô.",
+   "noi_dung": "Ở giá tham chiếu 30.650đ (10/12), BAF bằng khoảng 2,9 lần giá trị sổ sách (P/B) và hơn 130 lần lợi nhuận 4 quý gần nhất (P/E) vì quý 4/2025 lỗ. Vì lợi nhuận chưa ổn định, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 12.463đ/cp × 1,4 = 17,4 nghìn đồng, thấp hơn giá khoảng 43%. P/B 1,4 đã cao hơn mức hợp lý cho ROE khoảng 10% của năm tốt; thị trường đang trả giá cho kỳ vọng tăng trưởng quy mô.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "11,5 nghìn",
+   "so": "11,5 nghìn đồng",
    "nhan": "giá trị nếu giá heo thấp kéo dài (−62%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: chu kỳ giá heo và đòn bẩy",
-   "noi_dung": "Kịch bản xấu: giá heo thấp kéo dài cả năm 2027, doanh thu không tăng, biên gộp 17,2% — lãi khoảng 218 tỷ; với P/B 1, giá trị khoảng 11,5 nghìn (−62%). Dịch bệnh (dịch tả heo châu Phi) có thể làm thiệt hại đàn lớn trong thời gian ngắn. Nợ vay lớn và phát hành thêm cổ phiếu làm pha loãng cổ đông hiện hữu. Dấu hiệu cảnh báo: lỗ quý 4/2026 hoặc nợ vay vượt 7.500 tỷ.",
+   "noi_dung": "Kịch bản xấu: giá heo thấp kéo dài cả năm 2027, doanh thu không tăng, biên gộp 17,2% — lợi nhuận khoảng 218 tỷ; với P/B 1, giá trị hợp lý khoảng 11,5 nghìn đồng (−62%). Dịch bệnh (dịch tả heo châu Phi) có thể làm thiệt hại đàn lớn trong thời gian ngắn. Nợ vay lớn và phát hành thêm cổ phiếu làm pha loãng cổ đông hiện hữu. Dấu hiệu cảnh báo: lỗ quý 4/2026 hoặc nợ vay vượt 7.500 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Câu chuyện tăng trưởng tốt, nhưng giá đã đi xa so với lợi nhuận",
-   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 43%, kịch bản tốt khoảng 24,1 nghìn vẫn thấp hơn giá khoảng 21%. Ngay cả khi giá heo hồi phục, mức định giá hiện tại đòi hỏi lợi nhuận cao hơn nhiều so với khả năng trong 1–2 năm tới. Luận điểm mất hiệu lực nếu lãi năm 2027 vượt 1.200 tỷ (ROE trên 20%) — khi đó P/B 2,5 trở lên mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 43%, kịch bản tốt khoảng 24,1 nghìn đồng vẫn thấp hơn giá khoảng 21%. Ngay cả khi giá heo hồi phục, mức định giá hiện tại đòi hỏi lợi nhuận cao hơn nhiều so với khả năng trong 1–2 năm tới. Luận điểm mất hiệu lực nếu lãi năm 2027 vượt 1.200 tỷ (ROE trên 20%) — khi đó P/B 2,5 trở lên mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "21 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "16,5%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -119,7 +119,7 @@
      "nguon": "CafeF (VCBS)"
     },
     {
-     "chi_tieu": "Kế hoạch LN 2026",
+     "chi_tieu": "Kế hoạch lợi nhuận 2026",
      "nsi": "9 tháng ~32%",
      "ngoai": "1.036 tỷ",
      "khop": "chu_y",
@@ -157,9 +157,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 130 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 130 tỷ",
     "tac_dong": "P/B ±0,2 ↔ ±2,5 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -214,7 +214,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 2,86 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 2,86 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "35.600",
     "so_gia": "+16%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -246,9 +246,9 @@
    "gia_dinh": "Giá heo thấp kéo dài; doanh thu đi ngang; biên gộp 17,2%; P/B 1.",
    "ung_ho": "Giá heo sát hòa vốn; nợ vay tăng; ROE ~2%.",
    "phan_bac": "Quy mô lớn; chủ động thức ăn; mô hình mới.",
-   "tac_dong": "Lãi 2027 ~218 tỷ, giá trị ~11,5 nghìn (−62%).",
+   "tac_dong": "Lợi nhuận 2027 ~218 tỷ, giá trị ~11,5 nghìn đồng (−62%).",
    "xac_nhan": "Lỗ quý 4/2026.",
-   "bac_bo": "Lãi 2027 > 1.200 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 1.200 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 1.200 tỷ.",

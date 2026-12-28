@@ -8,10 +8,10 @@
  "muc": {
   "A": {
    "so": "847 tỷ",
-   "nhan": "lãi sau thuế quý 3 (+346%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (+346%)",
    "tone": "tot",
    "tieu_de": "Lãi kỷ lục, thu nhập lãi tăng mạnh",
-   "noi_dung": "Quý 3 lãi sau thuế khoảng 847 tỷ (+346%, cao nhất từ khi thành lập), 9 tháng gần 1.574 tỷ (gấp 2,4 lần). Thu nhập lãi thuần 9 tháng khoảng 3.334 tỷ (+71%), tổng thu nhập hoạt động 3.942 tỷ (+74%); riêng quý 3 thu nhập lãi thuần khoảng 1.508 tỷ. Nhưng quý 4/2025 ngân hàng lỗ khoảng 652 tỷ, và dự phòng quý 3 tăng lại lên 370 tỷ. Dòng tiền kinh doanh âm liên tục bốn quý.",
+   "noi_dung": "Quý 3 lợi nhuận sau thuế khoảng 847 tỷ (+346%, cao nhất từ khi thành lập), 9 tháng gần 1.574 tỷ (gấp 2,4 lần). Thu nhập lãi thuần 9 tháng khoảng 3.334 tỷ (+71%), tổng thu nhập hoạt động 3.942 tỷ (+74%); riêng quý 3 thu nhập lãi thuần khoảng 1.508 tỷ. Nhưng quý 4/2025 ngân hàng lỗ khoảng 652 tỷ, và dự phòng quý 3 tăng lại lên 370 tỷ. Dòng tiền kinh doanh âm liên tục bốn quý.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Đấu thầu · VNBA"
   },
   "B": {
@@ -35,15 +35,15 @@
    "nhan": "ROE ~6% < chi phí vốn",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 15.400đ (11/12), NVB bằng khoảng 1,79 lần sổ sách (P/B) và khoảng 49 lần lãi 4 quý, vì lãi 4 quý còn gồm quý lỗ năm 2025. Chúng tôi định giá ngân hàng theo P/B gắn với ROE và chi phí vốn; với ROE khoảng 6% và chi phí vốn khoảng 18%, công thức rơi xuống mức sàn (P/B 0,4) — con số không phản ánh đúng một ngân hàng đang tăng vốn và tái cơ cấu. Giá hiện tại đang phản ánh kỳ vọng về tái cơ cấu và cổ đông mới, không phải lợi nhuận hiện tại.",
+   "noi_dung": "Ở giá tham chiếu 15.400đ (11/12), NVB bằng khoảng 1,79 lần giá trị sổ sách (P/B) và khoảng 49 lần lợi nhuận 4 quý gần nhất, vì lãi 4 quý còn gồm quý lỗ năm 2025. Chúng tôi định giá ngân hàng theo P/B gắn với ROE và chi phí vốn; với ROE khoảng 6% và chi phí vốn khoảng 18%, công thức rơi xuống mức sàn (P/B 0,4) — con số không phản ánh đúng một ngân hàng đang tăng vốn và tái cơ cấu. Giá hiện tại đang phản ánh kỳ vọng về tái cơ cấu và cổ đông mới, không phải lợi nhuận hiện tại.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "~8,6 nghìn",
+   "so": "~8,6 nghìn đồng",
    "nhan": "giá nếu về P/B 1,0 (−44%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: pha loãng, tín dụng tập trung, nguồn vốn",
-   "noi_dung": "Rủi ro chính là pha loãng: nếu vốn điều lệ tăng lên mốc dự kiến mà lợi nhuận không tăng tương ứng, sổ sách mỗi cổ phiếu và ROE đều bị kéo xuống. Tín dụng tăng nhanh và tập trung vào dự án hạ tầng, đô thị lớn khiến rủi ro tập trung cao. Nếu thị trường định giá lại về khoảng 1,0 lần sổ sách, giá vào khoảng 8,6 nghìn (−44%). Dấu hiệu cảnh báo: lỗ quý trở lại hoặc dự phòng quý vượt 600 tỷ.",
+   "noi_dung": "Rủi ro chính là pha loãng: nếu vốn điều lệ tăng lên mốc dự kiến mà lợi nhuận không tăng tương ứng, giá trị sổ sách mỗi cổ phiếu và ROE đều bị kéo xuống. Tín dụng tăng nhanh và tập trung vào dự án hạ tầng, đô thị lớn khiến rủi ro tập trung cao. Nếu thị trường định giá lại về khoảng 1,0 lần giá trị sổ sách, giá vào khoảng 8,6 nghìn đồng (−44%). Dấu hiệu cảnh báo: lỗ quý trở lại hoặc dự phòng quý vượt 600 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi · Báo Đấu thầu"
   },
   "F": {
@@ -57,10 +57,10 @@
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "847 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -154,7 +154,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Lãi ≈ 288 tỷ; dự phòng không tăng vọt",
     "tac_dong": "Quyết định có định giá lại",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -221,11 +221,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,8 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,8 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,79 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,79 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "17.000",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -257,7 +257,7 @@
    "gia_dinh": "Pha loãng mạnh; lãi không theo kịp vốn; P/B 1,0.",
    "ung_ho": "Tăng vốn lớn; tín dụng tập trung; dự phòng.",
    "phan_bac": "Lãi kỷ lục; vốn mới; dự án lớn.",
-   "tac_dong": "Giá ~8,6 nghìn (−44%).",
+   "tac_dong": "Giá ~8,6 nghìn đồng (−44%).",
    "xac_nhan": "Lỗ quý.",
    "bac_bo": "ROE > 10% hai quý."
   },

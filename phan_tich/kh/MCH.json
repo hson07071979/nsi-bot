@@ -10,8 +10,8 @@
    "so": "1.938 tỷ",
    "nhan": "lãi trước thiểu số quý 3 (+14,1%)",
    "tone": "tot",
-   "tieu_de": "Tăng trưởng nhanh nhất ba năm, tiền về tốt",
-   "noi_dung": "Quý 3 doanh thu 8.743 tỷ (+16,3%, nhanh nhất ba năm), lãi sau thuế trước lợi ích thiểu số 1.938 tỷ (+14,1%), LNST công ty mẹ khoảng 1.929 tỷ. 9 tháng doanh thu 24.380 tỷ (+14,6%), gần mức cao của kế hoạch tăng trưởng 11–15%; lãi 9 tháng hơn 5.222 tỷ. Dòng tiền kinh doanh quý 3 dương khoảng 2.655 tỷ, cao hơn lợi nhuận. Kênh bán lẻ truyền thống tăng 17,3% nhờ chương trình đối tác bán lẻ.",
+   "tieu_de": "Tăng trưởng nhanh nhất ba năm, dòng tiền tốt",
+   "noi_dung": "Quý 3 doanh thu 8.743 tỷ (+16,3%, nhanh nhất ba năm), lợi nhuận sau thuế trước lợi ích thiểu số 1.938 tỷ (+14,1%), LNST công ty mẹ khoảng 1.929 tỷ. 9 tháng doanh thu 24.380 tỷ (+14,6%), gần mức cao của kế hoạch tăng trưởng 11–15%; lãi 9 tháng hơn 5.222 tỷ. Dòng tiền kinh doanh quý 3 dương khoảng 2.655 tỷ, cao hơn lợi nhuận. Kênh bán lẻ truyền thống tăng 17,3% nhờ chương trình đối tác bán lẻ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Vietbao · Báo Pháp Luật · 24hmoney"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "−7%",
-   "nhan": "giá trị hợp lý 116,1 nghìn",
+   "nhan": "giá trị hợp lý 116,1 nghìn đồng",
    "tone": "chu_y",
    "tieu_de": "P/E 19 hợp lý cho chất lượng — giá đang trên mức đó",
-   "noi_dung": "Ở giá tham chiếu 124.500đ (10/12), MCH khoảng 22,4 lần lãi 4 quý (P/E) và 8,7 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 6.109đ/cp nhân P/E 19 (bằng trung vị lịch sử): giá trị 116,1 nghìn, thấp hơn giá khoảng 7%. P/B cao là bình thường với ROE khoảng 40%; vấn đề là giá đã trả trước khoảng một năm tăng trưởng, nên người mua mới có ít biên an toàn.",
+   "noi_dung": "Ở giá tham chiếu 124.500đ (10/12), MCH khoảng 22,4 lần lợi nhuận 4 quý gần nhất (P/E) và 8,7 lần giá trị sổ sách. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 6.109đ/cp nhân P/E 19 (bằng trung vị lịch sử): giá trị hợp lý 116,1 nghìn đồng, thấp hơn giá khoảng 7%. P/B cao là bình thường với ROE khoảng 40%; vấn đề là giá đã trả trước khoảng một năm tăng trưởng, nên người mua mới có ít biên an toàn.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "87,6 nghìn",
+   "so": "87,6 nghìn đồng",
    "nhan": "giá trị nếu tiêu dùng chậm (−30%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: sức mua, chi phí và cổ phiếu tự do ít",
-   "noi_dung": "Kịch bản xấu: tiêu dùng chậm, doanh thu 2027 chỉ +6%, biên gộp 44,6% — lãi khoảng 7.154 tỷ; với P/E 16, giá trị khoảng 87,6 nghìn (−30%). Chi phí nguyên liệu (bột mì, dầu ăn, đường) tăng có thể ép biên. Cổ phiếu tự do ít khiến giá biến động mạnh khi có giao dịch lớn của cổ đông. Dấu hiệu cảnh báo: tăng trưởng doanh thu quý dưới 8% hoặc biên gộp dưới 44%.",
+   "noi_dung": "Kịch bản xấu: tiêu dùng chậm, doanh thu 2027 chỉ +6%, biên gộp 44,6% — lợi nhuận khoảng 7.154 tỷ; với P/E 16, giá trị hợp lý khoảng 87,6 nghìn đồng (−30%). Chi phí nguyên liệu (bột mì, dầu ăn, đường) tăng có thể ép biên. Cổ phiếu tự do ít khiến giá biến động mạnh khi có giao dịch lớn của cổ đông. Dấu hiệu cảnh báo: tăng trưởng doanh thu quý dưới 8% hoặc biên gộp dưới 44%.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "định giá cao",
    "tone": "chu_y",
    "tieu_de": "Doanh nghiệp xuất sắc, giá cao hơn giá trị",
-   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 7%, kịch bản tốt khoảng 142,7 nghìn (+15%), kịch bản xấu khoảng 87,6 nghìn (−30%). Đánh giá phản ánh giá chứ không phản ánh chất lượng doanh nghiệp — mua hợp lý khi giá về khoảng 100.000đ. Luận điểm mất hiệu lực nếu doanh thu 2027 tăng trên 16% và LNST công ty mẹ vượt 8.500 tỷ — khi đó P/E 21 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 7%, kịch bản tốt khoảng 142,7 nghìn đồng (+15%), kịch bản xấu khoảng 87,6 nghìn đồng (−30%). Đánh giá phản ánh giá chứ không phản ánh chất lượng doanh nghiệp — mua hợp lý khi giá về khoảng 100.000đ. Luận điểm mất hiệu lực nếu doanh thu 2027 tăng trên 16% và LNST công ty mẹ vượt 8.500 tỷ — khi đó P/E 21 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "Vietbao"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "2.269 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "45,4%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -94,7 +94,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "5.178 tỷ",
-     "ngoai": "9 tháng DT 24.380 tỷ (+14,6%); LNST >5.222 tỷ",
+     "ngoai": "9 tháng doanh thu 24.380 tỷ (+14,6%); LNST >5.222 tỷ",
      "khop": "khop",
      "nguon": "Vietbao, Báo Pháp Luật"
     },
@@ -149,9 +149,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 2.025 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 2.025 tỷ",
     "tac_dong": "P/E ±1 ↔ ±6,1 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -206,7 +206,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 22,4 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 22,4 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "136.800",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -244,9 +244,9 @@
    "gia_dinh": "Tiêu dùng chậm; doanh thu +6%; biên 44,6%; P/E 16.",
    "ung_ho": "Định giá cao; chi phí nguyên liệu; free float ít.",
    "phan_bac": "Thương hiệu mạnh; ROE 40%; tăng tốc.",
-   "tac_dong": "Lãi 2027 ~7.154 tỷ, giá trị ~87,6 nghìn (−30%).",
+   "tac_dong": "Lợi nhuận 2027 ~7.154 tỷ, giá trị ~87,6 nghìn đồng (−30%).",
    "xac_nhan": "Doanh thu quý < +8%.",
-   "bac_bo": "Lãi 2027 > 8.500 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 8.500 tỷ."
   },
   "sai_khi": [
    "Doanh thu 2027 tăng trên 16% và lãi vượt 8.500 tỷ.",

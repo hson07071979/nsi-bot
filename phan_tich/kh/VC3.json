@@ -4,7 +4,7 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "ROE khoảng 5% với P/B 2,2 — giá đi trước lợi nhuận rất xa",
- "mot_cau": "Nam Mê Kông (tiền thân Vinaconex 3) chuyển từ xây dựng sang bất động sản, có dự án nhà ở xã hội ở Quảng Trị. Lợi nhuận nhỏ và đang giảm, nợ vay tăng, nhưng giá cổ phiếu vẫn ở mức hơn 2 lần sổ sách.",
+ "mot_cau": "Nam Mê Kông (tiền thân Vinaconex 3) chuyển từ xây dựng sang bất động sản, có dự án nhà ở xã hội ở Quảng Trị. Lợi nhuận nhỏ và đang giảm, nợ vay tăng, nhưng giá cổ phiếu vẫn ở mức hơn 2 lần giá trị sổ sách.",
  "muc": {
   "A": {
    "so": "~10 tỷ",
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "−38%",
-   "nhan": "giá trị hợp lý 14,5 nghìn",
+   "nhan": "giá trị hợp lý 14,5 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 2,2 cho ROE 5%",
-   "noi_dung": "Ở giá tham chiếu 23.200đ (10/12), VC3 bằng khoảng 2,2 lần sổ sách (P/B) và gần 49 lần lãi 4 quý. Vì lợi nhuận bất động sản theo đợt, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 11.125đ/cp × 1,3 = 14,5 nghìn, thấp hơn giá khoảng 38%. P/B 1,3 đã hào phóng với ROE khoảng 5%; mức P/B lịch sử 2,2–2,5 phản ánh thanh khoản và kỳ vọng hơn là lợi nhuận thực tế.",
+   "noi_dung": "Ở giá tham chiếu 23.200đ (10/12), VC3 bằng khoảng 2,2 lần giá trị sổ sách (P/B) và gần 49 lần lợi nhuận 4 quý gần nhất. Vì lợi nhuận bất động sản theo đợt, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 11.125đ/cp × 1,3 = 14,5 nghìn đồng, thấp hơn giá khoảng 38%. P/B 1,3 đã cao với ROE khoảng 5%; mức P/B lịch sử 2,2–2,5 phản ánh thanh khoản và kỳ vọng hơn là lợi nhuận thực tế.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "9,8 nghìn",
+   "so": "9,8 nghìn đồng",
    "nhan": "giá trị nếu bàn giao chậm (−58%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ vay, quy mô nhỏ và định giá",
-   "noi_dung": "Kịch bản xấu: bàn giao chậm, doanh thu 2027 giảm 30% — lãi chỉ khoảng 33 tỷ; với P/B 0,9, giá trị khoảng 9,8 nghìn (−58%). Nợ vay tăng nhanh trong khi dòng tiền kinh doanh dao động quanh 0 làm tăng rủi ro tài chính. Quy mô nhỏ khiến một dự án chậm cũng ảnh hưởng lớn đến kết quả cả năm. Dấu hiệu cảnh báo: nợ vay vượt 1.000 tỷ, chi phí lãi vay vượt lãi gộp hoặc lỗ quý.",
+   "noi_dung": "Kịch bản xấu: bàn giao chậm, doanh thu 2027 giảm 30% — lãi chỉ khoảng 33 tỷ; với P/B 0,9, giá trị hợp lý khoảng 9,8 nghìn đồng (−58%). Nợ vay tăng nhanh trong khi dòng tiền kinh doanh dao động quanh 0 làm tăng rủi ro tài chính. Quy mô nhỏ khiến một dự án chậm cũng ảnh hưởng lớn đến kết quả cả năm. Dấu hiệu cảnh báo: nợ vay vượt 1.000 tỷ, chi phí lãi vay vượt lợi nhuận gộp hoặc lỗ quý.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Giá cao so với khả năng sinh lời",
-   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 38%, kịch bản tốt khoảng 19,4 nghìn vẫn thấp hơn giá khoảng 16%. Người mua ở giá hiện tại đang trả cho kỳ vọng chưa có trong lợi nhuận của doanh nghiệp. Luận điểm mất hiệu lực nếu lãi năm 2027 vượt 200 tỷ (ROE trên 12%) nhờ bàn giao lớn hoặc mảng mới có lãi — khi đó P/B 2 mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 38%, kịch bản tốt khoảng 19,4 nghìn đồng vẫn thấp hơn giá khoảng 16%. Người mua ở giá hiện tại đang trả cho kỳ vọng chưa có trong lợi nhuận của doanh nghiệp. Luận điểm mất hiệu lực nếu lãi năm 2027 vượt 200 tỷ (ROE trên 12%) nhờ bàn giao lớn hoặc mảng mới có lãi — khi đó P/B 2 mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "12 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "29,5%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -94,7 +94,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "60 tỷ",
-     "ngoai": "6 tháng DT 268,75 tỷ; LN 50,53 tỷ (−38%)",
+     "ngoai": "6 tháng doanh thu 268,75 tỷ; lợi nhuận 50,53 tỷ (−38%)",
      "khop": "chu_y",
      "nguon": "DNSE",
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
@@ -114,7 +114,7 @@
     {
      "chi_tieu": "Năm 2025",
      "nsi": "—",
-     "ngoai": "DT 607,95 tỷ; LN 109,89 tỷ",
+     "ngoai": "Doanh thu 607,95 tỷ; lợi nhuận 109,89 tỷ",
      "khop": "chu_y",
      "nguon": "DNSE"
     }
@@ -150,9 +150,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 13 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 13 tỷ",
     "tac_dong": "P/B ±0,2 ↔ ±2,2 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -207,7 +207,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 2,20 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 2,20 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "24.500",
     "so_gia": "+5%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -239,9 +239,9 @@
    "gia_dinh": "Bàn giao chậm; doanh thu −30%; P/B 0,9.",
    "ung_ho": "Nợ tăng; quy mô nhỏ; định giá cao.",
    "phan_bac": "Dự án NOXH; hướng mới.",
-   "tac_dong": "Lãi 2027 ~33 tỷ, giá trị ~9,8 nghìn (−58%).",
+   "tac_dong": "Lợi nhuận 2027 ~33 tỷ, giá trị ~9,8 nghìn đồng (−58%).",
    "xac_nhan": "Nợ vay > 1.000 tỷ.",
-   "bac_bo": "Lãi 2027 > 200 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 200 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 200 tỷ.",

@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 gấp 5 lần nhờ bàn giao 45 ha khu công nghiệp, 9 tháng vượt kế hoạch 25% — P/E khoảng 10, gần đáy lịch sử",
- "mot_cau": "Viglacera có quỹ đất khu công nghiệp lớn nhất miền Bắc và mảng vật liệu xây dựng đang hồi phục. Lợi nhuận 2026 tăng mạnh nhờ bàn giao đất với biên cao, nhưng giá cổ phiếu chỉ khoảng 10 lần lãi; chúng tôi thấy dư địa khoảng 22%.",
+ "mot_cau": "Viglacera có quỹ đất khu công nghiệp lớn nhất miền Bắc và mảng vật liệu xây dựng đang hồi phục. Lợi nhuận 2026 tăng mạnh nhờ bàn giao đất với biên cao, nhưng giá cổ phiếu chỉ khoảng 10 lần lợi nhuận; chúng tôi thấy dư địa khoảng 22%.",
  "muc": {
   "A": {
    "so": "464 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (gấp ~5 lần)",
    "tone": "tot",
    "tieu_de": "Khu công nghiệp kéo lợi nhuận, kính hết lỗ",
-   "noi_dung": "Quý 3 doanh thu khoảng 3.795 tỷ (+17%), lãi sau thuế 616 tỷ và LNST công ty mẹ 464 tỷ, gấp khoảng 5 lần cùng kỳ. 9 tháng LNST công ty mẹ 1.242 tỷ (+46%), lãi trước thuế 2.281 tỷ, vượt 25% kế hoạch năm. Mảng kính và gương chuyển từ lỗ sang lãi. Nhưng dòng tiền kinh doanh 3 quý 2026 chỉ khoảng 709 tỷ, thấp hơn nhiều lợi nhuận, và tiền mặt giảm còn 918 tỷ.",
+   "noi_dung": "Quý 3 doanh thu khoảng 3.795 tỷ (+17%), lợi nhuận sau thuế 616 tỷ và LNST công ty mẹ 464 tỷ, gấp khoảng 5 lần cùng kỳ. 9 tháng LNST công ty mẹ 1.242 tỷ (+46%), lợi nhuận trước thuế 2.281 tỷ, vượt 25% kế hoạch năm. Mảng kính và gương chuyển từ lỗ sang lãi. Nhưng dòng tiền kinh doanh 3 quý 2026 chỉ khoảng 709 tỷ, thấp hơn nhiều lợi nhuận, và tiền mặt giảm còn 918 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney (VDSC) · Znews"
   },
   "B": {
@@ -19,7 +19,7 @@
    "nhan": "quỹ đất khu công nghiệp",
    "tone": "tot",
    "tieu_de": "Khu công nghiệp lớn nhất miền Bắc và vật liệu xây dựng",
-   "noi_dung": "VGC có hai mảng: bất động sản khu công nghiệp — quỹ đất khoảng 5.966 ha, lớn nhất miền Bắc — và vật liệu xây dựng (kính, gạch ốp lát, sứ, sen vòi). Doanh thu khu công nghiệp quý 3 tăng 51% nhờ bàn giao khoảng 45 ha; 9 tháng bàn giao 120 ha (+41%) với biên gộp khoảng 53%. Mảng này chỉ chiếm khoảng 28% doanh thu nhưng tạo khoảng 54% lãi gộp. Công ty chuẩn bị khởi công 3 khu công nghiệp mới khoảng 867 ha; cổ đông lớn là GELEX.",
+   "noi_dung": "VGC có hai mảng: bất động sản khu công nghiệp — quỹ đất khoảng 5.966 ha, lớn nhất miền Bắc — và vật liệu xây dựng (kính, gạch ốp lát, sứ, sen vòi). Doanh thu khu công nghiệp quý 3 tăng 51% nhờ bàn giao khoảng 45 ha; 9 tháng bàn giao 120 ha (+41%) với biên gộp khoảng 53%. Mảng này chỉ chiếm khoảng 28% doanh thu nhưng tạo khoảng 54% lợi nhuận gộp. Công ty chuẩn bị khởi công 3 khu công nghiệp mới khoảng 867 ha; cổ đông lớn là GELEX.",
    "nguon": "Znews · CafeF · KBSV"
   },
   "C": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+22%",
-   "nhan": "giá trị hợp lý 48,1 nghìn",
+   "nhan": "giá trị hợp lý 48,1 nghìn đồng",
    "tone": "tot",
-   "tieu_de": "P/E 9,8 — sát mức thấp 10% lịch sử (9,3)",
-   "noi_dung": "Ở giá tham chiếu 39.300đ (11/12), VGC khoảng 9,8 lần lãi 4 quý (P/E) và 1,45 lần sổ sách, sát mức thấp 10% lịch sử về P/E (9,3) và dưới mức thấp về P/B (1,58). Chúng tôi định giá trên lãi 2027 cơ sở khoảng 4.011đ/cp nhân P/E 12 — vẫn dưới trung vị 16,2 để tính rủi ro lãi đi theo đợt bàn giao: giá trị 48,1 nghìn, cao hơn giá khoảng 22%. Quỹ đất lớn là giá trị dài hạn chưa tính hết vào mô hình.",
+   "tieu_de": "P/E 9,8 — sát phân vị 10% lịch sử (9,3)",
+   "noi_dung": "Ở giá tham chiếu 39.300đ (11/12), VGC khoảng 9,8 lần lợi nhuận 4 quý gần nhất (P/E) và 1,45 lần giá trị sổ sách, sát phân vị 10% lịch sử về P/E (9,3) và dưới mức thấp về P/B (1,58). Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 4.011đ/cp nhân P/E 12 — vẫn dưới trung vị 16,2 để tính rủi ro lãi đi theo đợt bàn giao: giá trị hợp lý 48,1 nghìn đồng, cao hơn giá khoảng 22%. Quỹ đất lớn là giá trị dài hạn chưa tính hết vào mô hình.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "31,7 nghìn",
+   "so": "31,7 nghìn đồng",
    "nhan": "giá trị nếu bàn giao chậm (−19%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: tiến độ bàn giao, vật liệu, dòng tiền",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 28,4% và không có lãi tài chính — LNST công ty mẹ khoảng 1.423 tỷ; với P/E 10, giá trị khoảng 31,7 nghìn (−19%). Mảng kính, gương chiếm hơn 18% doanh thu nhưng chỉ khoảng 6% lãi gộp và rất nhạy với thị trường bất động sản. Dòng tiền kinh doanh đang thấp hơn lợi nhuận, vay khoảng 5.251 tỷ. Dấu hiệu cảnh báo: bàn giao dưới 100 ha/năm hoặc kính lỗ trở lại.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 28,4% và không có lãi tài chính — LNST công ty mẹ khoảng 1.423 tỷ; với P/E 10, giá trị hợp lý khoảng 31,7 nghìn đồng (−19%). Mảng kính, gương chiếm hơn 18% doanh thu nhưng chỉ khoảng 6% lợi nhuận gộp và rất nhạy với thị trường bất động sản. Dòng tiền kinh doanh đang thấp hơn lợi nhuận, vay khoảng 5.251 tỷ. Dấu hiệu cảnh báo: bàn giao dưới 100 ha/năm hoặc kính lỗ trở lại.",
    "nguon": "Mô hình định giá của chúng tôi · CafeF"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Quỹ đất lớn nhất miền Bắc ở giá gần đáy",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 22%, kịch bản tốt khoảng 64,1 nghìn (+63%), kịch bản xấu khoảng 31,7 nghìn (−19%). Dòng FDI vào miền Bắc và quỹ đất lớn cho VGC dư địa nhiều năm; mảng vật liệu đã qua đáy. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 1.450 tỷ, hoặc diện tích bàn giao năm 2027 dưới 100 ha. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 22%, kịch bản tốt khoảng 64,1 nghìn đồng (+63%), kịch bản xấu khoảng 31,7 nghìn đồng (−19%). Dòng FDI vào miền Bắc và quỹ đất lớn cho VGC dư địa nhiều năm; mảng vật liệu đã qua đáy. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 1.450 tỷ, hoặc diện tích bàn giao năm 2027 dưới 100 ha. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,7 +67,7 @@
      "nguon": "Elibook"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "829 tỷ",
      "ngoai": "9 tháng 2.281 tỷ (vượt KH 25%)",
      "khop": "chu_y",
@@ -75,7 +75,7 @@
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "31,9%",
      "ngoai": "KCN 9 tháng ~53,3%",
      "khop": "chu_y",
@@ -152,9 +152,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 467 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 467 tỷ",
     "tac_dong": "P/E ±1 ↔ ±4,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -209,7 +209,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 9,8 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 9,8 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "39.300",
     "so_gia": "0%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -247,9 +247,9 @@
    "gia_dinh": "Doanh thu −5%; biên 28,4%; P/E 10.",
    "ung_ho": "Bàn giao chậm; kính; dòng tiền.",
    "phan_bac": "Quỹ đất lớn; FDI; vật liệu hồi phục.",
-   "tac_dong": "Lãi 2027 ~1.423 tỷ, giá trị ~31,7 nghìn (−19%).",
+   "tac_dong": "Lợi nhuận 2027 ~1.423 tỷ, giá trị ~31,7 nghìn đồng (−19%).",
    "xac_nhan": "Bàn giao < 100 ha.",
-   "bac_bo": "Lãi 2027 > 2.050 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 2.050 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 dưới 1.450 tỷ.",

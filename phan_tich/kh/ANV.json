@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 giảm 27% về khoảng 207 tỷ khi giá cá tra hạ nhiệt — P/E 5,6, rẻ so với chuỗi khép kín",
- "mot_cau": "Nam Việt là doanh nghiệp cá tra có chuỗi khép kín từ giống, thức ăn tới chế biến xuất khẩu. Lợi nhuận đã giảm từ đỉnh khoảng 330 tỷ/quý khi biên co lại, nhưng giá cổ phiếu chỉ khoảng 5,6 lần lãi; chúng tôi thấy dư địa khoảng 22%.",
+ "mot_cau": "Nam Việt là doanh nghiệp cá tra có chuỗi khép kín từ giống, thức ăn tới chế biến xuất khẩu. Lợi nhuận đã giảm từ đỉnh khoảng 330 tỷ/quý khi biên co lại, nhưng giá cổ phiếu chỉ khoảng 5,6 lần lợi nhuận; chúng tôi thấy dư địa khoảng 22%.",
  "muc": {
   "A": {
    "so": "207 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (−27%)",
    "tone": "trung",
    "tieu_de": "Doanh thu nhích, biên co lại",
-   "noi_dung": "Quý 3 doanh thu 2.071 tỷ (+4%), lãi trước thuế 243 tỷ (−29%), lãi sau thuế khoảng 206 tỷ (−27%). Biên gộp quý 3 khoảng 19,6%, giảm từ khoảng 24,4% cùng kỳ. 9 tháng LNST công ty mẹ khoảng 537 tỷ, mới đạt khoảng một nửa kế hoạch lãi sau thuế 1.070 tỷ. Tiền gửi có kỳ hạn tăng lên gần 974 tỷ, nhưng vay ngắn hạn cũng tăng lên khoảng 1.962 tỷ.",
+   "noi_dung": "Quý 3 doanh thu 2.071 tỷ (+4%), lợi nhuận trước thuế 243 tỷ (−29%), lợi nhuận sau thuế khoảng 206 tỷ (−27%). Biên gộp quý 3 khoảng 19,6%, giảm từ khoảng 24,4% cùng kỳ. 9 tháng LNST công ty mẹ khoảng 537 tỷ, mới đạt khoảng một nửa kế hoạch lợi nhuận sau thuế 1.070 tỷ. Tiền gửi có kỳ hạn tăng lên gần 974 tỷ, nhưng vay ngắn hạn cũng tăng lên khoảng 1.962 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · VietnamFinance"
   },
   "B": {
@@ -27,23 +27,23 @@
    "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
    "tieu_de": "Giá cá tra mùa cuối năm",
-   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 214 tỷ (cùng kỳ 252 tỷ), tức cả năm khoảng 750 tỷ — thấp hơn kế hoạch khá xa. Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, biên gộp 16,8% (thấp hơn 17,8% năm 2026) — LNST công ty mẹ khoảng 718 tỷ. Như vậy mô hình đã giả định biên tiếp tục giảm nhẹ. Chi phí hoa hồng quý 3 giảm 80% còn 4 tỷ giúp đỡ lợi nhuận, khó lặp lại mãi.",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 214 tỷ (cùng kỳ 252 tỷ), tức cả năm khoảng 750 tỷ — thấp hơn kế hoạch khá xa. Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, biên gộp 16,8% (thấp hơn 17,8% năm 2026) — LNST công ty mẹ khoảng 718 tỷ. Như vậy mô hình đã giả định biên tiếp tục giảm nhẹ. Chi phí hoa hồng quý 3 giảm 80% còn 4 tỷ hỗ trợ lợi nhuận, nhưng khó lặp lại.",
    "nguon": "Mô hình định giá của chúng tôi · VietnamFinance"
   },
   "D": {
    "so": "+22%",
-   "nhan": "giá trị hợp lý 20,2 nghìn",
+   "nhan": "giá trị hợp lý 20,2 nghìn đồng",
    "tone": "tot",
-   "tieu_de": "P/E 5,6 — gần mức thấp 10% lịch sử (5,3)",
-   "noi_dung": "Ở giá tham chiếu 16.600đ (11/12), ANV khoảng 5,6 lần lãi 4 quý (P/E) và 1,1 lần sổ sách, gần mức thấp 10% lịch sử (5,3) và dưới trung vị 10,3. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 2.695đ/cp nhân P/E 7,5 — vẫn thấp hơn trung vị vì ngành chu kỳ: giá trị 20,2 nghìn, cao hơn giá khoảng 22%. ROE khoảng 21% cho thấy doanh nghiệp vẫn sinh lời tốt dù đang ở pha biên giảm.",
+   "tieu_de": "P/E 5,6 — gần phân vị 10% lịch sử (5,3)",
+   "noi_dung": "Ở giá tham chiếu 16.600đ (11/12), ANV khoảng 5,6 lần lợi nhuận 4 quý gần nhất (P/E) và 1,1 lần giá trị sổ sách, gần phân vị 10% lịch sử (5,3) và dưới trung vị 10,3. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 2.695đ/cp nhân P/E 7,5 — vẫn thấp hơn trung vị vì ngành chu kỳ: giá trị hợp lý 20,2 nghìn đồng, cao hơn giá khoảng 22%. ROE khoảng 21% cho thấy doanh nghiệp vẫn sinh lời tốt dù đang ở pha biên giảm.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "13,0 nghìn",
+   "so": "13,0 nghìn đồng",
    "nhan": "giá trị nếu giá cá tra giảm sâu (−22%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá cá tra, thuế xuất khẩu, vốn lưu động",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 15,8% — LNST công ty mẹ khoảng 579 tỷ; với P/E 6, giá trị khoảng 13,0 nghìn (−22%). Giá cá tra xuất khẩu dao động theo cung nuôi trong nước và cầu Trung Quốc; thuế chống bán phá giá ở Mỹ là rủi ro thường trực. Vay ngắn hạn tăng đều theo tồn kho cá nuôi. Dấu hiệu cảnh báo: biên gộp quý dưới 16% hoặc lãi quý dưới 150 tỷ.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 15,8% — LNST công ty mẹ khoảng 579 tỷ; với P/E 6, giá trị hợp lý khoảng 13,0 nghìn đồng (−22%). Giá cá tra xuất khẩu dao động theo cung nuôi trong nước và cầu Trung Quốc; thuế chống bán phá giá ở Mỹ là rủi ro thường trực. Vay ngắn hạn tăng đều theo tồn kho cá nuôi. Dấu hiệu cảnh báo: biên gộp quý dưới 16% hoặc lãi quý dưới 150 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Chuỗi khép kín ở giá thấp, chấp nhận chu kỳ giá cá",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 22%, kịch bản tốt khoảng 28,6 nghìn (+72%), kịch bản xấu khoảng 13,0 nghìn (−22%). Lợi nhuận đã giảm từ đỉnh nhưng vẫn cao hơn nhiều so với chu kỳ trước, và mô hình đã giả định biên tiếp tục giảm. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 600 tỷ hoặc biên gộp dưới 15,5% hai quý liên tiếp. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 22%, kịch bản tốt khoảng 28,6 nghìn đồng (+72%), kịch bản xấu khoảng 13,0 nghìn đồng (−22%). Lợi nhuận đã giảm từ đỉnh nhưng vẫn cao hơn nhiều so với chu kỳ trước, và mô hình đã giả định biên tiếp tục giảm. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 600 tỷ hoặc biên gộp dưới 15,5% hai quý liên tiếp. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,14 +67,14 @@
      "nguon": "VietnamFinance"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "243 tỷ",
      "ngoai": "243 tỷ (−29%)",
      "khop": "khop",
      "nguon": "VietnamFinance"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "19,6%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -120,7 +120,7 @@
     {
      "chi_tieu": "Kế hoạch 2026",
      "nsi": "—",
-     "ngoai": "DT 7.700 tỷ, LNST 1.070 tỷ",
+     "ngoai": "Doanh thu 7.700 tỷ, LNST 1.070 tỷ",
      "khop": "chu_y",
      "nguon": "VietnamFinance"
     }
@@ -156,9 +156,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 214 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 214 tỷ",
     "tac_dong": "P/E ±1 ↔ ±2,7 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -213,7 +213,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 5,6 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 5,6 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "15.100",
     "so_gia": "−9%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -251,9 +251,9 @@
    "gia_dinh": "Doanh thu −5%; biên 15,8%; P/E 6.",
    "ung_ho": "Giá cá tra; thuế Mỹ; vốn lưu động.",
    "phan_bac": "Chuỗi khép kín; ROE cao; đa thị trường.",
-   "tac_dong": "Lãi 2027 ~579 tỷ, giá trị ~13,0 nghìn (−22%).",
+   "tac_dong": "Lợi nhuận 2027 ~579 tỷ, giá trị ~13,0 nghìn đồng (−22%).",
    "xac_nhan": "Lãi quý < 150 tỷ.",
-   "bac_bo": "Lãi 2027 > 845 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 845 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 dưới 600 tỷ.",

@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Nhơn Trạch 3&4 đổi quy mô lợi nhuận — nhưng 2026 có khoản hồi tố, biên quý 3 đã giảm; chúng tôi đã trừ phần đó mà giá vẫn rẻ",
- "mot_cau": "PV Power vừa đưa hai nhà máy điện LNG đầu tiên vào vận hành và có năm lãi gấp ba. Một phần lãi 2026 là khoản một lần, nhưng ngay cả với biên lãi thấp hơn năm 2027, giá trị vẫn cao hơn giá khá xa.",
+ "mot_cau": "PV Power vừa đưa hai nhà máy điện LNG đầu tiên vào vận hành và có năm lãi gấp ba. Một phần lợi nhuận 2026 là khoản một lần, nhưng ngay cả với biên lãi thấp hơn năm 2027, giá trị vẫn cao hơn giá khá xa.",
  "muc": {
   "A": {
    "so": "~6.900 tỷ",
-   "nhan": "lãi sau thuế 9 tháng (gấp 3)",
+   "nhan": "lợi nhuận sau thuế 9 tháng (gấp 3)",
    "tone": "tot",
    "tieu_de": "Có phần hồi tố và hoàn nhập",
-   "noi_dung": "Quý 3 doanh thu 16.772 tỷ, lãi trước thuế 2.414 tỷ, lãi sau thuế 2.073 tỷ (cùng kỳ 948 tỷ), LNST công ty mẹ 1.860 tỷ; 9 tháng lãi sau thuế gần 6.900 tỷ, gấp hơn 6 lần kế hoạch năm. Một phần lãi đến từ khoản hồi tố giá điện và xử lý công nợ tồn đọng trong nửa đầu năm; SHS ước lãi cốt lõi quý 3 khoảng 1.580 tỷ sau khi loại hoàn nhập dự phòng. Biên lãi gộp quý 3 giảm còn 13,8%, so với 22,6% quý 2, và chi phí lãi vay tăng khoảng 4 lần vì hai nhà máy mới. Dòng tiền từ hoạt động kinh doanh quý 3 đạt 5.682 tỷ sau quý 2 âm.",
+   "noi_dung": "Quý 3 doanh thu 16.772 tỷ, lợi nhuận trước thuế 2.414 tỷ, lợi nhuận sau thuế 2.073 tỷ (cùng kỳ 948 tỷ), LNST công ty mẹ 1.860 tỷ; 9 tháng lợi nhuận sau thuế gần 6.900 tỷ, gấp hơn 6 lần kế hoạch năm. Một phần lãi đến từ khoản hồi tố giá điện và xử lý công nợ tồn đọng trong nửa đầu năm; SHS ước lợi nhuận cốt lõi quý 3 khoảng 1.580 tỷ sau khi loại hoàn nhập dự phòng. Biên lợi nhuận gộp quý 3 giảm còn 13,8%, so với 22,6% quý 2, và chi phí lãi vay tăng khoảng 4 lần vì hai nhà máy mới. Dòng tiền từ hoạt động kinh doanh quý 3 đạt 5.682 tỷ sau quý 2 âm.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · BBW (SHS) · Nhà Đầu tư"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+45%",
-   "nhan": "giá trị hợp lý 18,5 nghìn",
+   "nhan": "giá trị hợp lý 18,5 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 5,6 — thấp hơn xa lịch sử",
-   "noi_dung": "Ở giá tham chiếu 12.800đ (10/12), POW khoảng 5,6 lần lãi 4 quý (P/E) và 0,85 lần sổ sách, trong khi mức thấp 10% lịch sử của P/E là 13,1. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 2.308đ/cp nhân P/E 8 — thấp hơn xa lịch sử để trừ phần hồi tố và rủi ro giá khí: giá trị 18,5 nghìn, cao hơn giá khoảng 45%. Các CTCK đầu năm (giá mục tiêu khoảng 16.700đ) được viết khi chưa thấy Nhơn Trạch 3&4 hòa vốn nhanh như hiện tại.",
+   "noi_dung": "Ở giá tham chiếu 12.800đ (10/12), POW khoảng 5,6 lần lợi nhuận 4 quý gần nhất (P/E) và 0,85 lần giá trị sổ sách, trong khi phân vị 10% lịch sử của P/E là 13,1. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 2.308đ/cp nhân P/E 8 — thấp hơn xa lịch sử để trừ phần hồi tố và rủi ro giá khí: giá trị hợp lý 18,5 nghìn đồng, cao hơn giá khoảng 45%. Các công ty chứng khoán đầu năm (giá mục tiêu khoảng 16.700đ) được viết khi chưa thấy Nhơn Trạch 3&4 hòa vốn nhanh như hiện tại.",
    "nguon": "Mô hình định giá của chúng tôi · Stockbiz"
   },
   "E": {
-   "so": "9,7 nghìn",
+   "so": "9,7 nghìn đồng",
    "nhan": "giá trị nếu biên lãi về đáy (−24%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá LNG, nợ vay và huy động",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 10%, biên gộp 12,6% (giá LNG cao, ít được huy động), chi phí tài chính khoảng 836 tỷ — lãi khoảng 4.949 tỷ; với P/E 6, giá trị khoảng 9,7 nghìn (−24%). Nợ vay đã lên khoảng 37.500 tỷ vì hai nhà máy mới, chi phí lãi vay cao sẽ kéo dài nhiều năm. Rủi ro khác là năm nhiều nước làm điện khí và than ít được huy động, và các khoản phải thu từ EVN. Dấu hiệu cảnh báo: biên gộp quý dưới 12% hoặc Qc năm 2027 bị giảm dưới 65%.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 10%, biên gộp 12,6% (giá LNG cao, ít được huy động), chi phí tài chính khoảng 836 tỷ — lợi nhuận khoảng 4.949 tỷ; với P/E 6, giá trị hợp lý khoảng 9,7 nghìn đồng (−24%). Nợ vay đã lên khoảng 37.500 tỷ vì hai nhà máy mới, chi phí lãi vay cao sẽ kéo dài nhiều năm. Rủi ro khác là năm nhiều nước làm điện khí và than ít được huy động, và các khoản phải thu từ EVN. Dấu hiệu cảnh báo: biên gộp quý dưới 12% hoặc Qc năm 2027 bị giảm dưới 65%.",
    "nguon": "Mô hình định giá của chúng tôi · CafeF"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Nhà máy mới thay đổi quy mô — giá chưa phản ánh dù đã trừ phần một lần",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 45%, kịch bản tốt khoảng 29,9 nghìn (+134%), kịch bản xấu khoảng 9,7 nghìn (−24%). Vì lợi nhuận ngành điện phụ thuộc chính sách huy động và giá nhiên liệu, hợp lý là mua dần và kiểm tra biên gộp mỗi quý. Luận điểm mất hiệu lực nếu biên gộp hai quý liền dưới 12% hoặc LNST công ty mẹ 2027 dưới 5.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 45%, kịch bản tốt khoảng 29,9 nghìn đồng (+134%), kịch bản xấu khoảng 9,7 nghìn đồng (−24%). Vì lợi nhuận ngành điện phụ thuộc chính sách huy động và giá nhiên liệu, phương án phù hợp là tích lũy từng phần và kiểm tra biên gộp mỗi quý. Luận điểm mất hiệu lực nếu biên gộp hai quý liền dưới 12% hoặc LNST công ty mẹ 2027 dưới 5.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,14 +66,14 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "2.414 tỷ",
      "ngoai": "2.414 tỷ (cùng kỳ 1.012)",
      "khop": "khop",
      "nguon": "Tạp chí Tòa án"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "13,8%",
      "ngoai": "13,8% (Q2: 22,6%)",
      "khop": "khop",
@@ -115,7 +115,7 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi cốt lõi quý 3 (loại hoàn nhập)",
+     "chi_tieu": "Lợi nhuận cốt lõi quý 3 (loại hoàn nhập)",
      "nsi": "LNST công ty mẹ 1.860 tỷ",
      "ngoai": "~1.580 tỷ",
      "khop": "chu_y",
@@ -159,10 +159,10 @@
   "moc": [
    {
     "khi": "Cuối 1/2027",
-    "su_kien": "KQKD quý 4/2026",
+    "su_kien": "Kết quả kinh doanh quý 4/2026",
     "dieu_kien": "LNST công ty mẹ ≈ 2.135 tỷ; sản lượng ~5,7 tỷ kWh",
     "tac_dong": "P/E ±1 ↔ ±2,3 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -217,7 +217,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 5,6 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 5,6 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "12.900",
     "so_gia": "+1%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -258,11 +258,11 @@
   },
   "bear": {
    "gia_dinh": "Doanh thu −10%; biên gộp 12,6%; P/E 6.",
-   "ung_ho": "Lãi 2026 có hồi tố; biên quý 3 giảm; nợ vay cao.",
+   "ung_ho": "Lợi nhuận 2026 có hồi tố; biên quý 3 giảm; nợ vay cao.",
    "phan_bac": "NT3&4 có Qc 65%; sản lượng tăng 44%; dòng tiền kinh doanh quý 3 tốt.",
-   "tac_dong": "Lãi 2027 ~4.949 tỷ, giá trị ~9,7 nghìn (−24%).",
+   "tac_dong": "Lợi nhuận 2027 ~4.949 tỷ, giá trị ~9,7 nghìn đồng (−24%).",
    "xac_nhan": "Biên gộp quý < 12%.",
-   "bac_bo": "Lãi cốt lõi quý 4 > 2.000 tỷ."
+   "bac_bo": "Lợi nhuận cốt lõi quý 4 > 2.000 tỷ."
   },
   "sai_khi": [
    "Biên gộp hai quý liền dưới 12%.",

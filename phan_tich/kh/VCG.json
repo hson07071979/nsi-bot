@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 −91% vì cùng kỳ có lãi bán Cát Bà Amatina — lợi nhuận thường khoảng 250–350 tỷ/quý, P/B 0,74 là rẻ",
- "mot_cau": "Vinaconex là nhà thầu xây dựng – bất động sản lớn, hưởng lợi từ đầu tư công. Sau khi bỏ khoản lãi một lần năm trước, lãi thường vẫn ổn và giá cổ phiếu dưới sổ sách — chúng tôi thấy dư địa khoảng 20%.",
+ "mot_cau": "Vinaconex là nhà thầu xây dựng – bất động sản lớn, hưởng lợi từ đầu tư công. Sau khi bỏ khoản lãi một lần năm trước, lãi thường vẫn ổn và giá cổ phiếu dưới giá trị sổ sách — chúng tôi thấy dư địa khoảng 20%.",
  "muc": {
   "A": {
    "so": "306 tỷ",
-   "nhan": "LNST công ty mẹ quý 3 (−90,7% vì nền cao)",
+   "nhan": "LNST công ty mẹ quý 3 (−90,7% vì mức nền cao)",
    "tone": "chu_y",
-   "tieu_de": "Giảm do nền cao, dòng tiền kinh doanh âm",
-   "noi_dung": "Quý 3 doanh thu 3.296 tỷ (−26%), lãi trước thuế khoảng 441,5 tỷ, lãi sau thuế 371 tỷ, LNST công ty mẹ 305,9 tỷ (−90,7%). Mức giảm là do quý 3/2025 có lãi hơn 3.000 tỷ từ thoái 51% vốn tại chủ đầu tư dự án Cát Bà Amatina. 9 tháng doanh thu 10.536 tỷ (−8%), lãi sau thuế hơn 1.015 tỷ, đạt 98% kế hoạch năm. Điểm cần chú ý: dòng tiền kinh doanh 9 tháng âm hơn 1.800 tỷ, và thu nhập lãi tiền gửi, cho vay, trả chậm 9 tháng khoảng 670 tỷ (gấp 3 lần) — báo cáo chưa nêu rõ các bên vay.",
+   "tieu_de": "Giảm do mức nền cao, dòng tiền kinh doanh âm",
+   "noi_dung": "Quý 3 doanh thu 3.296 tỷ (−26%), lợi nhuận trước thuế khoảng 441,5 tỷ, lợi nhuận sau thuế 371 tỷ, LNST công ty mẹ 305,9 tỷ (−90,7%). Mức giảm là do quý 3/2025 có lãi hơn 3.000 tỷ từ thoái 51% vốn tại chủ đầu tư dự án Cát Bà Amatina. 9 tháng doanh thu 10.536 tỷ (−8%), lợi nhuận sau thuế hơn 1.015 tỷ, đạt 98% kế hoạch năm. Điểm cần chú ý: dòng tiền kinh doanh 9 tháng âm hơn 1.800 tỷ, và thu nhập lãi tiền gửi, cho vay, trả chậm 9 tháng khoảng 670 tỷ (gấp 3 lần) — báo cáo chưa nêu rõ các bên vay.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · An ninh Thủ đô · Vietbao"
   },
   "B": {
@@ -32,32 +32,32 @@
   },
   "D": {
    "so": "+20%",
-   "nhan": "giá trị hợp lý 16,2 nghìn",
+   "nhan": "giá trị hợp lý 16,2 nghìn đồng",
    "tone": "tot",
    "tieu_de": "Dưới sổ sách — rẻ cho lãi thường ổn định",
-   "noi_dung": "Ở giá tham chiếu 13.550đ (10/12), VCG bằng khoảng 0,74 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,80), và 8,4 lần lãi 4 quý (đã gồm phần một lần). Vì lãi xây dựng – bất động sản theo dự án, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 20.233đ/cp × 0,8 = 16,2 nghìn, cao hơn giá khoảng 20%. P/B 0,8 vẫn thấp so với trung vị 1,08 vì ROE thường chỉ khoảng 9%.",
+   "noi_dung": "Ở giá tham chiếu 13.550đ (10/12), VCG bằng khoảng 0,74 lần giá trị sổ sách (P/B), dưới phân vị 10% lịch sử (0,80), và 8,4 lần lợi nhuận 4 quý gần nhất (đã gồm phần một lần). Vì lãi xây dựng – bất động sản theo dự án, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 20.233đ/cp × 0,8 = 16,2 nghìn đồng, cao hơn giá khoảng 20%. P/B 0,8 vẫn thấp so với trung vị 1,08 vì ROE thường chỉ khoảng 9%.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "11,9 nghìn",
+   "so": "11,9 nghìn đồng",
    "nhan": "giá trị nếu xây lắp chậm (−12%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: dòng tiền âm và các khoản cho vay",
-   "noi_dung": "Kịch bản xấu: giải ngân đầu tư công chậm, doanh thu 2027 giảm 10%, biên gộp 10,6% — lãi khoảng 932 tỷ; với P/B 0,6, giá trị khoảng 11,9 nghìn (−12%). Dòng tiền kinh doanh âm lớn trong khi lãi kế toán dương cho thấy vốn đang bị \"giam\" vào dự án và các khoản phải thu. Các khoản cho vay chưa công bố bên vay là rủi ro minh bạch. Dấu hiệu cảnh báo: phải thu và cho vay tiếp tục tăng hoặc nợ vay quay lại trên 8.000 tỷ.",
+   "noi_dung": "Kịch bản xấu: giải ngân đầu tư công chậm, doanh thu 2027 giảm 10%, biên gộp 10,6% — lợi nhuận khoảng 932 tỷ; với P/B 0,6, giá trị hợp lý khoảng 11,9 nghìn đồng (−12%). Dòng tiền kinh doanh âm lớn trong khi lợi nhuận kế toán dương cho thấy vốn đang bị ứ đọng tại dự án và các khoản phải thu. Các khoản cho vay chưa công bố bên vay là rủi ro minh bạch. Dấu hiệu cảnh báo: phải thu và cho vay tiếp tục tăng hoặc nợ vay quay lại trên 8.000 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi · Vietbao"
   },
   "F": {
    "so": "Tích cực",
    "nhan": "tích lũy từng phần",
    "tone": "tot",
-   "tieu_de": "Rẻ so với sổ sách, rủi ro giảm giá vừa phải",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 20%, kịch bản xấu thấp hơn giá khoảng 12%, kịch bản tốt khoảng 20,5 nghìn (+51%). Phù hợp với người muốn hưởng lợi từ đầu tư công với mức giá dưới sổ sách. Luận điểm mất hiệu lực nếu dòng tiền kinh doanh tiếp tục âm cả năm 2027 hoặc các khoản cho vay bên liên quan tăng mạnh — khi đó mức chiết khấu so với sổ sách là xứng đáng. Cập nhật tiếp theo trước 15/2/2027.",
+   "tieu_de": "Rẻ so với giá trị sổ sách, rủi ro giảm giá vừa phải",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 20%, kịch bản xấu thấp hơn giá khoảng 12%, kịch bản tốt khoảng 20,5 nghìn đồng (+51%). Phù hợp với người muốn hưởng lợi từ đầu tư công với mức giá dưới giá trị sổ sách. Luận điểm mất hiệu lực nếu dòng tiền kinh doanh tiếp tục âm cả năm 2027 hoặc các khoản cho vay bên liên quan tăng mạnh — khi đó mức chiết khấu so với giá trị sổ sách là xứng đáng. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,14 +67,14 @@
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "442 tỷ",
      "ngoai": "~441,5 tỷ (cùng kỳ >3.098 tỷ)",
      "khop": "khop",
      "nguon": "An ninh Thủ đô"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "13,3%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -153,9 +153,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 310 tỷ; dòng tiền kinh doanh cải thiện",
+    "dieu_kien": "Lợi nhuận ≈ 310 tỷ; dòng tiền kinh doanh cải thiện",
     "tac_dong": "P/B ±0,1 ↔ ±2,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -210,7 +210,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,74 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,74 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "15.000",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -242,7 +242,7 @@
    "gia_dinh": "Xây lắp chậm; doanh thu −10%; biên gộp 10,6%; P/B 0,6.",
    "ung_ho": "Tiền âm; cho vay chưa rõ bên vay.",
    "phan_bac": "Backlog lớn; nợ giảm; P/B dưới mức thấp lịch sử.",
-   "tac_dong": "Lãi 2027 ~932 tỷ, giá trị ~11,9 nghìn (−12%).",
+   "tac_dong": "Lợi nhuận 2027 ~932 tỷ, giá trị ~11,9 nghìn đồng (−12%).",
    "xac_nhan": "Phải thu, cho vay tăng thêm.",
    "bac_bo": "Dòng tiền kinh doanh dương quý 4."
   },

@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Quý 3 lãi 5 tỷ nhưng có khoảng 13.000 tỷ hàng đã bán chờ bàn giao — P/B 0,64 thấp hơn mức thấp lịch sử",
- "mot_cau": "Nam Long là chủ đầu tư nhà ở có kỷ luật tài chính tốt, lợi nhuận dồn theo đợt bàn giao nên quý 3 rất thấp. Với lượng hàng đã bán lớn và giá dưới sổ sách, chúng tôi thấy cổ phiếu rẻ khoảng 20%.",
+ "mot_cau": "Nam Long là chủ đầu tư nhà ở có kỷ luật tài chính tốt, lợi nhuận tập trung theo đợt bàn giao nên quý 3 rất thấp. Với lượng hàng đã bán lớn và giá dưới giá trị sổ sách, chúng tôi thấy cổ phiếu rẻ khoảng 20%.",
  "muc": {
   "A": {
    "so": "5 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (−97%)",
    "tone": "chu_y",
    "tieu_de": "Quý thấp vì chưa bàn giao, tiền khách trả trước lớn",
-   "noi_dung": "Quý 3 doanh thu 328 tỷ (−83%), lãi gộp 151 tỷ (biên 46,1%), LNST công ty mẹ chỉ 5 tỷ (−97%). 9 tháng doanh thu 2.022 tỷ, lãi sau thuế 181 tỷ; quý 4 được kỳ vọng đóng góp khoảng 70% doanh thu kế hoạch năm. Tiền người mua trả trước khoảng 3.192 tỷ và giá trị hàng đã bán chưa ghi nhận khoảng 13.000 tỷ (Southgate khoảng 60%). Dòng tiền kinh doanh âm 3 quý do xây dựng dự án; nợ vay khoảng 5.050 tỷ so với vốn chủ 15.500 tỷ và tiền mặt khoảng 3.800 tỷ.",
+   "noi_dung": "Quý 3 doanh thu 328 tỷ (−83%), lợi nhuận gộp 151 tỷ (biên 46,1%), LNST công ty mẹ chỉ 5 tỷ (−97%). 9 tháng doanh thu 2.022 tỷ, lợi nhuận sau thuế 181 tỷ; quý 4 được kỳ vọng đóng góp khoảng 70% doanh thu kế hoạch năm. Tiền người mua trả trước khoảng 3.192 tỷ và giá trị hàng đã bán chưa ghi nhận khoảng 13.000 tỷ (Southgate khoảng 60%). Dòng tiền kinh doanh âm 3 quý do xây dựng dự án; nợ vay khoảng 5.050 tỷ so với vốn chủ 15.500 tỷ và tiền mặt khoảng 3.800 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · VietnamFinance"
   },
   "B": {
@@ -27,37 +27,37 @@
    "nhan": "hàng đã bán chưa ghi nhận doanh thu",
    "tone": "tot",
    "tieu_de": "Bàn giao quý 4 và doanh số mới",
-   "noi_dung": "Quý 4 dự kiến bàn giao lớn ở Southgate, Central Lake Cần Thơ giai đoạn 3 và có thể ghi nhận chuyển nhượng trường học tại Izumi City. Mô hình của chúng tôi thận trọng chỉ cần LNST công ty mẹ quý 4 khoảng 39 tỷ; năm 2027 kịch bản cơ sở dự phóng doanh thu +20%, biên gộp 38% — LNST công ty mẹ khoảng 194 tỷ, thấp hơn nhiều so với dự báo của CTCK (BSC kỳ vọng tăng trưởng lợi nhuận khoảng 47%/năm 2026–2028). Rủi ro chính là doanh số bán mới quý 3 giảm mạnh — nếu kéo dài, lợi nhuận 2028 trở đi chịu áp lực.",
+   "noi_dung": "Quý 4 dự kiến bàn giao lớn ở Southgate, Central Lake Cần Thơ giai đoạn 3 và có thể ghi nhận chuyển nhượng trường học tại Izumi City. Mô hình của chúng tôi thận trọng chỉ cần LNST công ty mẹ quý 4 khoảng 39 tỷ; năm 2027 kịch bản cơ sở dự phóng doanh thu +20%, biên gộp 38% — LNST công ty mẹ khoảng 194 tỷ, thấp hơn nhiều so với dự báo của công ty chứng khoán (BSC kỳ vọng tăng trưởng lợi nhuận khoảng 47%/năm 2026–2028). Rủi ro chính là doanh số bán mới quý 3 giảm mạnh — nếu kéo dài, lợi nhuận 2028 trở đi chịu áp lực.",
    "nguon": "Mô hình định giá của chúng tôi · 24hmoney (VDSC) · BSC"
   },
   "D": {
    "so": "+19%",
-   "nhan": "giá trị hợp lý 24,3 nghìn",
+   "nhan": "giá trị hợp lý 24,3 nghìn đồng",
    "tone": "tot",
    "tieu_de": "Dưới sổ sách, dưới mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 20.350đ (10/12), NLG bằng khoảng 0,64 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,73). Vì lợi nhuận dồn theo đợt bàn giao, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 32.423đ/cp × 0,75 = 24,3 nghìn, cao hơn giá khoảng 19%. Mô hình đã dùng lợi nhuận thấp hơn nhiều so với hàng đã bán, nên phần tăng thêm nếu bàn giao đúng hẹn là đáng kể. BSC đặt mục tiêu 33.400đ.",
+   "noi_dung": "Ở giá tham chiếu 20.350đ (10/12), NLG bằng khoảng 0,64 lần giá trị sổ sách (P/B), dưới phân vị 10% lịch sử (0,73). Vì lợi nhuận tập trung theo đợt bàn giao, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 32.423đ/cp × 0,75 = 24,3 nghìn đồng, cao hơn giá khoảng 19%. Mô hình đã dùng lợi nhuận thấp hơn nhiều so với hàng đã bán, nên phần tăng thêm nếu bàn giao đúng hẹn là đáng kể. BSC đặt mục tiêu 33.400đ.",
    "nguon": "Mô hình định giá của chúng tôi · BSC"
   },
   "E": {
-   "so": "16,1 nghìn",
+   "so": "16,1 nghìn đồng",
    "nhan": "giá trị nếu bàn giao chậm (−21%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: tiến độ bàn giao và sức mua",
-   "noi_dung": "Kịch bản xấu: bàn giao chậm và doanh số bán mới yếu, doanh thu 2027 giảm 20%, biên gộp 35% — lãi khoảng 107 tỷ; với P/B 0,5, giá trị khoảng 16,1 nghìn (−21%). Thị trường bất động sản vệ tinh (Long An, Đồng Nai) nhạy với lãi suất và hạ tầng kết nối. Dòng tiền kinh doanh âm kéo dài nếu xây dựng nhanh hơn tốc độ thu tiền. Dấu hiệu cảnh báo: quý 4 bàn giao thấp hơn kế hoạch hoặc doanh số bán mới dưới 1.000 tỷ/quý hai quý liền.",
+   "noi_dung": "Kịch bản xấu: bàn giao chậm và doanh số bán mới yếu, doanh thu 2027 giảm 20%, biên gộp 35% — lợi nhuận khoảng 107 tỷ; với P/B 0,5, giá trị hợp lý khoảng 16,1 nghìn đồng (−21%). Thị trường bất động sản vệ tinh (Long An, Đồng Nai) nhạy với lãi suất và hạ tầng kết nối. Dòng tiền kinh doanh âm kéo dài nếu xây dựng nhanh hơn tốc độ thu tiền. Dấu hiệu cảnh báo: quý 4 bàn giao thấp hơn kế hoạch hoặc doanh số bán mới dưới 1.000 tỷ/quý hai quý liền.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tích cực",
    "nhan": "tích lũy từng phần",
    "tone": "tot",
-   "tieu_de": "Hàng đã bán lớn, nợ thấp, giá dưới sổ sách",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 32,6 nghìn (+60%), kịch bản xấu khoảng 16,1 nghìn (−21%). Mô hình của chúng tôi đã thận trọng về lợi nhuận, nên phần lớn rủi ro nằm ở tiến độ chứ không ở chất lượng tài sản. Luận điểm mất hiệu lực nếu quý 4/2026 không bàn giao được phần lớn Southgate hoặc doanh số bán mới năm 2027 dưới 5.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "tieu_de": "Hàng đã bán lớn, nợ thấp, giá dưới giá trị sổ sách",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 32,6 nghìn đồng (+60%), kịch bản xấu khoảng 16,1 nghìn đồng (−21%). Mô hình của chúng tôi đã thận trọng về lợi nhuận, nên phần lớn rủi ro nằm ở tiến độ chứ không ở chất lượng tài sản. Luận điểm mất hiệu lực nếu quý 4/2026 không bàn giao được phần lớn Southgate hoặc doanh số bán mới năm 2027 dưới 5.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "38 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "46,0%",
      "ngoai": "46,1%",
      "khop": "khop",
@@ -95,7 +95,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "128 tỷ",
-     "ngoai": "9 tháng DT 2.022 tỷ; LNST 181 tỷ",
+     "ngoai": "9 tháng doanh thu 2.022 tỷ; LNST 181 tỷ",
      "khop": "chu_y",
      "nguon": "VietnamFinance",
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
@@ -160,7 +160,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Bàn giao Southgate lớn",
     "tac_dong": "P/B ±0,1 ↔ ±3,2 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -215,7 +215,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,64 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,64 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "20.800",
     "so_gia": "+2%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -252,7 +252,7 @@
    "gia_dinh": "Bàn giao chậm; doanh thu −20%; biên 35%; P/B 0,5.",
    "ung_ho": "Doanh số quý 3 giảm; tiền âm.",
    "phan_bac": "Hàng đã bán lớn; nợ thấp; đối tác Nhật.",
-   "tac_dong": "Lãi 2027 ~107 tỷ, giá trị ~16,1 nghìn (−21%).",
+   "tac_dong": "Lợi nhuận 2027 ~107 tỷ, giá trị ~16,1 nghìn đồng (−21%).",
    "xac_nhan": "Quý 4 bàn giao thấp.",
    "bac_bo": "Doanh số 2027 > 15.000 tỷ."
   },

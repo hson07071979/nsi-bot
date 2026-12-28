@@ -3,7 +3,7 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Lãi 2026 là đỉnh của giá dầu cao và khoản hoàn nhập — giá đã giảm mạnh từ đỉnh, nhưng 2027 vẫn đi xuống trước khi khí Lô B về",
+ "tieu_de": "Lợi nhuận 2026 là đỉnh của giá dầu cao và khoản hoàn nhập — giá đã giảm mạnh từ đỉnh, nhưng 2027 vẫn đi xuống trước khi khí Lô B về",
  "mot_cau": "PV GAS đang có năm tốt nhất nhờ Brent quanh 97 USD và sản lượng LNG tăng, cộng một khoản hoàn nhập dự phòng. Giá cổ phiếu đã phản ánh phần lớn việc lãi sẽ giảm, nên hiện ở mức hợp lý chứ chưa rẻ.",
  "muc": {
   "A": {
@@ -11,7 +11,7 @@
    "nhan": "lãi một lần (hoàn nhập) trong 2026",
    "tone": "chu_y",
    "tieu_de": "Một phần lãi năm nay không lặp lại",
-   "noi_dung": "Quý 3 doanh thu 39.708 tỷ (+11,3%), lãi trước thuế 5.773 tỷ (+80%), LNST công ty mẹ 4.576 tỷ; 9 tháng lãi sau thuế 13.595 tỷ, vượt 51% kế hoạch cả năm. Tiền mặt và tiền gửi hơn 50.800 tỷ, gần một nửa tổng tài sản, nên bảng cân đối rất khỏe. Điểm cần lưu ý: lãi 2026 có khoảng 1.800 tỷ (sau thuế) từ hoàn nhập dự phòng nợ khó đòi — khoản này không lặp lại, nên chúng tôi tách ra khi định giá. Phần còn lại tăng mạnh vì giá dầu Brent bình quân quý 3 khoảng 97 USD/thùng, so với 69 USD cùng kỳ.",
+   "noi_dung": "Quý 3 doanh thu 39.708 tỷ (+11,3%), lợi nhuận trước thuế 5.773 tỷ (+80%), LNST công ty mẹ 4.576 tỷ; 9 tháng lợi nhuận sau thuế 13.595 tỷ, vượt 51% kế hoạch cả năm. Tiền mặt và tiền gửi hơn 50.800 tỷ, gần một nửa tổng tài sản, nên bảng cân đối rất khỏe. Điểm cần lưu ý: lợi nhuận 2026 có khoảng 1.800 tỷ (sau thuế) từ hoàn nhập dự phòng nợ khó đòi — khoản này không lặp lại, nên chúng tôi tách ra khi định giá. Phần còn lại tăng mạnh vì giá dầu Brent bình quân quý 3 khoảng 97 USD/thùng, so với 69 USD cùng kỳ.",
    "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · VCCI 8/12/2026 · Báo Pháp Luật · BBW 2/11/2026"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+3%",
-   "nhan": "giá trị hợp lý 73,2 nghìn",
+   "nhan": "giá trị hợp lý 73,2 nghìn đồng",
    "tone": "trung",
    "tieu_de": "Giá đã giảm khoảng 45% từ đỉnh — nay hợp lý, chưa rẻ",
-   "noi_dung": "Ở giá tham chiếu 71.400đ (10/12), GAS khoảng 11,7 lần lãi 4 quý (P/E), gần mức thấp 10% lịch sử 12,1 sau khi giảm khoảng 45% từ vùng 117.000đ hồi đầu năm. Chúng tôi định giá trên lãi 2027 đã bỏ hoàn nhập (khoảng 6.100đ/cp) nhân P/E 12 — mức neo theo lãi suất tiền gửi hiện nay và cổ tức khoảng 5–6%: giá trị 73,2 nghìn, chỉ cao hơn giá khoảng 3%. Nói cách khác, thị trường đã định giá đúng việc lãi 2027 thấp hơn 2026; muốn có lợi nhuận tốt hơn cần giá dầu cao bền hơn dự kiến hoặc Lô B về sớm.",
+   "noi_dung": "Ở giá tham chiếu 71.400đ (10/12), GAS khoảng 11,7 lần lợi nhuận 4 quý gần nhất (P/E), gần phân vị 10% lịch sử 12,1 sau khi giảm khoảng 45% từ vùng 117.000đ hồi đầu năm. Chúng tôi định giá dựa trên lợi nhuận 2027 đã bỏ hoàn nhập (khoảng 6.100đ/cp) nhân P/E 12 — mức neo theo lãi suất tiền gửi hiện nay và cổ tức khoảng 5–6%: giá trị hợp lý 73,2 nghìn đồng, chỉ cao hơn giá khoảng 3%. Nói cách khác, thị trường đã định giá đúng việc lợi nhuận 2027 thấp hơn 2026; muốn có lợi nhuận tốt hơn cần giá dầu cao bền hơn dự kiến hoặc Lô B về sớm.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "47,2 nghìn",
+   "so": "47,2 nghìn đồng",
    "nhan": "giá trị nếu Brent về 70 USD (−34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá dầu quay đầu nhanh",
-   "noi_dung": "Kịch bản xấu: xung đột Trung Đông hạ nhiệt, Brent bình quân 2027 về khoảng 70 USD, biên gộp về 12,3% như năm 2025 và lãi chỉ còn khoảng 11.400 tỷ. Với P/E 10, giá trị khoảng 47,2 nghìn (−34%). Lưu ý EIA dự báo Brent giảm về khoảng 77 USD vào quý 4/2027, nên kịch bản này không xa. Rủi ro thứ hai là nhu cầu LNG cho điện thấp hơn kỳ vọng vì giá điện từ LNG đắt. Dấu hiệu cảnh báo: Brent dưới 75 USD trong một quý hoặc biên gộp quý dưới 13%.",
+   "noi_dung": "Kịch bản xấu: xung đột Trung Đông hạ nhiệt, Brent bình quân 2027 về khoảng 70 USD, biên gộp về 12,3% như năm 2025 và lãi chỉ còn khoảng 11.400 tỷ. Với P/E 10, giá trị hợp lý khoảng 47,2 nghìn đồng (−34%). Lưu ý EIA dự báo Brent giảm về khoảng 77 USD vào quý 4/2027, nên kịch bản này không xa. Rủi ro thứ hai là nhu cầu LNG cho điện thấp hơn kỳ vọng vì giá điện từ LNG đắt. Dấu hiệu cảnh báo: Brent dưới 75 USD trong một quý hoặc biên gộp quý dưới 13%.",
    "nguon": "Mô hình định giá của chúng tôi · EIA STEO 11/2026 qua TCBS"
   },
   "F": {
@@ -57,7 +57,7 @@
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,14 +67,14 @@
      "nguon": "Thương hiệu & Công luận"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "5.773 tỷ",
      "ngoai": "5.773 tỷ (+80,1%)",
      "khop": "khop",
      "nguon": "Thương hiệu & Công luận"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "15,7%",
      "ngoai": "15,7% (cùng kỳ 11,5%)",
      "khop": "khop",
@@ -100,7 +100,7 @@
      "ngoai": "LNST 9 tháng 13.595 tỷ (+33,5%)",
      "khop": "khop",
      "nguon": "VCCI, BBW",
-     "ghi": "Số ngoài là lãi sau thuế hợp nhất."
+     "ghi": "Số ngoài là lợi nhuận sau thuế hợp nhất."
     },
     {
      "chi_tieu": "Dòng tiền kinh doanh 4 quý",
@@ -143,7 +143,7 @@
     "tieu_de": "Tài chính",
     "y": [
      "Tiền và tiền gửi >50.800 tỷ.",
-     "9 tháng lãi sau thuế 13.595 tỷ, vượt 51% kế hoạch.",
+     "9 tháng lợi nhuận sau thuế 13.595 tỷ, vượt 51% kế hoạch.",
      "Hoàn nhập ~1.800 tỷ sau thuế trong 2026, không lặp lại."
     ]
    },
@@ -159,10 +159,10 @@
   "moc": [
    {
     "khi": "Cuối 1/2027",
-    "su_kien": "KQKD quý 4/2026",
+    "su_kien": "Kết quả kinh doanh quý 4/2026",
     "dieu_kien": "LNST công ty mẹ ≈ 2.900 tỷ",
-    "tac_dong": "Brent ±10 USD ↔ thay đổi lớn ở lãi 2027",
-    "neu_tre": "Không trễ được."
+    "tac_dong": "Brent ±10 USD ↔ thay đổi lớn ở lợi nhuận 2027",
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "Cuối 2027",
@@ -224,7 +224,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 11,7 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 11,7 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "71.400",
     "so_gia": "0%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -259,15 +259,15 @@
   },
   "bear": {
    "gia_dinh": "Brent bình quân 2027 ~70 USD; biên gộp về ~12,3%; không còn hoàn nhập; P/E 10.",
-   "ung_ho": "EIA dự báo Brent ~77 USD vào Q4/2027; lãi 2026 có khoản hoàn nhập; nguồn khí trong nước cạn dần.",
+   "ung_ho": "EIA dự báo Brent ~77 USD vào Q4/2027; lợi nhuận 2026 có khoản hoàn nhập; nguồn khí trong nước cạn dần.",
    "phan_bac": "Tiền mặt >50.800 tỷ; sản lượng LNG tăng; vị thế gần độc quyền; Lô B từ 2028.",
-   "tac_dong": "Lãi 2027 ~11.400 tỷ, giá trị ~47,2 nghìn (−34%).",
+   "tac_dong": "Lợi nhuận 2027 ~11.400 tỷ, giá trị ~47,2 nghìn đồng (−34%).",
    "xac_nhan": "Brent < 75 USD một quý hoặc biên gộp quý < 13%.",
    "bac_bo": "Brent giữ > 85 USD và sản lượng LNG tiếp tục +20%."
   },
   "sai_khi": [
    "Brent bình quân một quý dưới 75 USD.",
-   "Biên lãi gộp quý dưới 13%.",
+   "Biên lợi nhuận gộp quý dưới 13%.",
    "Lô B lùi dòng khí đầu tiên sang sau 2028."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

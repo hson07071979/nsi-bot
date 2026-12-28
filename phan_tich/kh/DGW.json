@@ -8,10 +8,10 @@
  "muc": {
   "A": {
    "so": "276 tỷ",
-   "nhan": "lãi sau thuế quý 3 (+66%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (+66%)",
    "tone": "tot",
    "tieu_de": "Doanh thu kỷ lục, biên co, tiền âm",
-   "noi_dung": "Quý 3 doanh thu 11.022 tỷ (+49%, cao nhất lịch sử), lãi sau thuế khoảng 276 tỷ (+66%). 9 tháng doanh thu khoảng 26.800 tỷ (+44%), lãi khoảng 785 tỷ (+102%), vượt khoảng 19% kế hoạch năm 660 tỷ. Biên gộp quý 3 về khoảng 8,4% từ khoảng 12% quý 2 (khi giá RAM, chip tăng mạnh), và lãi quý 3 thấp hơn quý 2. Dòng tiền kinh doanh quý 3 âm khoảng 1.273 tỷ do phải thu tăng; vay ngắn hạn lên khoảng 3.870 tỷ và chi phí tài chính gần gấp đôi.",
+   "noi_dung": "Quý 3 doanh thu 11.022 tỷ (+49%, cao nhất lịch sử), lợi nhuận sau thuế khoảng 276 tỷ (+66%). 9 tháng doanh thu khoảng 26.800 tỷ (+44%), lãi khoảng 785 tỷ (+102%), vượt khoảng 19% kế hoạch năm 660 tỷ. Biên gộp quý 3 về khoảng 8,4% từ khoảng 12% quý 2 (khi giá RAM, chip tăng mạnh), và lãi quý 3 thấp hơn quý 2. Dòng tiền kinh doanh quý 3 âm khoảng 1.273 tỷ do phải thu tăng; vay ngắn hạn lên khoảng 3.870 tỷ và chi phí tài chính gần gấp đôi.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Vietbao · DSC"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+14%",
-   "nhan": "giá trị hợp lý 43,9 nghìn",
+   "nhan": "giá trị hợp lý 43,9 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/E 9 thấp, nhưng lãi đang ở đỉnh chu kỳ biên",
-   "noi_dung": "Ở giá tham chiếu 38.550đ (10/12), DGW khoảng 9,1 lần lãi 4 quý (P/E), đúng mức thấp 10% lịch sử, và 2,5 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 3.995đ/cp nhân P/E 11: giá trị 43,9 nghìn, cao hơn giá khoảng 14%. P/E trung vị lịch sử (18,5) thuộc giai đoạn tăng trưởng mạnh trước đây; với lãi đang chứa phần biên cao bất thường, mức 11 là thận trọng.",
+   "noi_dung": "Ở giá tham chiếu 38.550đ (10/12), DGW khoảng 9,1 lần lợi nhuận 4 quý gần nhất (P/E), đúng phân vị 10% lịch sử, và 2,5 lần giá trị sổ sách. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 3.995đ/cp nhân P/E 11: giá trị hợp lý 43,9 nghìn đồng, cao hơn giá khoảng 14%. P/E trung vị lịch sử (18,5) thuộc giai đoạn tăng trưởng mạnh trước đây; với lãi đang chứa phần biên cao bất thường, mức 11 là thận trọng.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "20,5 nghìn",
+   "so": "20,5 nghìn đồng",
    "nhan": "giá trị nếu biên về mức thấp (−47%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: biên mỏng, phải thu và giá linh kiện",
-   "noi_dung": "Kịch bản xấu: giá linh kiện giảm, doanh thu 2027 chỉ +5%, biên gộp về 8% — lãi khoảng 508 tỷ; với P/E 9, giá trị khoảng 20,5 nghìn (−47%). Phải thu tăng mạnh và tiền âm cho thấy vốn lưu động bị giam lớn; nếu khách hàng chậm trả, chi phí vay và dự phòng tăng. Lãi năm 2026 đã chứa phần biên cao bất thường, nên so sánh năm sau sẽ khó. Dấu hiệu cảnh báo: biên gộp quý dưới 8% hoặc phải thu tiếp tục tăng nhanh hơn doanh thu.",
+   "noi_dung": "Kịch bản xấu: giá linh kiện giảm, doanh thu 2027 chỉ +5%, biên gộp về 8% — lợi nhuận khoảng 508 tỷ; với P/E 9, giá trị hợp lý khoảng 20,5 nghìn đồng (−47%). Phải thu tăng mạnh và tiền âm cho thấy vốn lưu động bị giam lớn; nếu khách hàng chậm trả, chi phí vay và dự phòng tăng. Lãi năm 2026 đã chứa phần biên cao bất thường, nên so sánh năm sau sẽ khó. Dấu hiệu cảnh báo: biên gộp quý dưới 8% hoặc phải thu tiếp tục tăng nhanh hơn doanh thu.",
    "nguon": "Mô hình định giá của chúng tôi · 24hmoney"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Tăng trưởng tốt, nhưng đỉnh biên có thể đã qua",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 14%, kịch bản tốt khoảng 77,4 nghìn (+101%), kịch bản xấu khoảng 20,5 nghìn (−47%). Biên độ hai chiều rất rộng vì lãi nhạy với biên gộp. Mức giá hấp dẫn hơn là khi giá về khoảng 37.300đ (đủ 15% biên an toàn) hoặc khi quý 4 xác nhận biên gộp trên 9%. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 1.300 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 14%, kịch bản tốt khoảng 77,4 nghìn đồng (+101%), kịch bản xấu khoảng 20,5 nghìn đồng (−47%). Biên độ hai chiều rất rộng vì lãi nhạy với biên gộp. Mức giá hấp dẫn hơn là khi giá về khoảng 37.300đ (đủ 15% biên an toàn) hoặc khi quý 4 xác nhận biên gộp trên 9%. Luận điểm (thận trọng) mất hiệu lực nếu lợi nhuận 2027 vượt 1.300 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "352 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "8,4%",
      "ngoai": "Quý 3 ~8,2–8,4% (quý 2 ~12%)",
      "khop": "khop",
@@ -154,9 +154,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 330 tỷ; biên ≥ 9%",
+    "dieu_kien": "Lợi nhuận ≈ 330 tỷ; biên ≥ 9%",
     "tac_dong": "P/E ±1 ↔ ±4,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -211,7 +211,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 9,1 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 9,1 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "36.400",
     "so_gia": "−6%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -249,9 +249,9 @@
    "gia_dinh": "Giá linh kiện giảm; doanh thu +5%; biên 8%; P/E 9.",
    "ung_ho": "Biên đỉnh; phải thu; tiền âm.",
    "phan_bac": "Quy mô lớn; ngành hàng mới; cổ tức cao.",
-   "tac_dong": "Lãi 2027 ~508 tỷ, giá trị ~20,5 nghìn (−47%).",
+   "tac_dong": "Lợi nhuận 2027 ~508 tỷ, giá trị ~20,5 nghìn đồng (−47%).",
    "xac_nhan": "Biên gộp < 8%.",
-   "bac_bo": "Lãi 2027 > 1.300 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 1.300 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 1.300 tỷ.",

@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi đều khoảng 300 tỷ/quý nhờ cho vay ký quỹ — giá ở mức thấp lịch sử nhưng tăng trưởng đã chậm lại",
- "mot_cau": "Chứng khoán MB sống chủ yếu nhờ cho vay ký quỹ với nguồn vốn từ ngân hàng mẹ. Lợi nhuận ổn định nhưng đi ngang và kế hoạch năm khó đạt; giá hiện tại gần đúng giá trị.",
+ "mot_cau": "Chứng khoán MB có lợi nhuận chủ yếu từ cho vay ký quỹ với nguồn vốn từ ngân hàng mẹ. Lợi nhuận ổn định nhưng đi ngang và kế hoạch năm khó đạt; giá hiện tại gần đúng giá trị.",
  "muc": {
   "A": {
    "so": "315 tỷ",
-   "nhan": "lãi sau thuế quý 3 (−5%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (−5%)",
    "tone": "trung",
    "tieu_de": "Doanh thu kỷ lục nhưng lãi lùi",
-   "noi_dung": "Quý 3 doanh thu hoạt động 1.453 tỷ (+25%, cao nhất lịch sử), lãi trước thuế 394 tỷ (−5,7%), lãi sau thuế 315 tỷ (−5%). Lãi cho vay ký quỹ khoảng 476 tỷ (+28%) là nguồn thu chính; dư nợ cho vay 16.696 tỷ, chiếm khoảng 47% tổng tài sản. Mảng môi giới quý 3 lỗ gộp nhẹ (doanh thu 127,6 tỷ, chi phí 130,4 tỷ) do thanh khoản thị trường giảm. Sau 9 tháng, công ty mới đạt khoảng 61–62% kế hoạch lãi trước thuế 1.850 tỷ.",
+   "noi_dung": "Quý 3 doanh thu hoạt động 1.453 tỷ (+25%, cao nhất lịch sử), lợi nhuận trước thuế 394 tỷ (−5,7%), lợi nhuận sau thuế 315 tỷ (−5%). Lãi cho vay ký quỹ khoảng 476 tỷ (+28%) là nguồn thu chính; dư nợ cho vay 16.696 tỷ, chiếm khoảng 47% tổng tài sản. Mảng môi giới quý 3 lỗ gộp nhẹ (doanh thu 127,6 tỷ, chi phí 130,4 tỷ) do thanh khoản thị trường giảm. Sau 9 tháng, công ty mới đạt khoảng 61–62% kế hoạch lợi nhuận trước thuế 1.850 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Stockbiz · Đại biểu Nhân dân · 24hmoney"
   },
   "B": {
@@ -27,23 +27,23 @@
    "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
    "tieu_de": "Thanh khoản thị trường và lãi suất",
-   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 398 tỷ (cùng kỳ 308 tỷ) — cao hơn quý 3, cần thanh khoản thị trường phục hồi. Để đạt kế hoạch, quý 4 cần khoảng 710 tỷ lãi trước thuế, gấp 1,8 lần quý 3 — khó khả thi. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8% và chi phí lãi vay khoảng 1.216 tỷ — LNST công ty mẹ khoảng 1.488 tỷ. Lãi suất liên ngân hàng giảm từ giữa tháng 10 hỗ trợ chi phí vốn; mỗi 0,5 điểm % lãi suất tương đương khoảng 90 tỷ lợi nhuận.",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 398 tỷ (cùng kỳ 308 tỷ) — cao hơn quý 3, cần thanh khoản thị trường phục hồi. Để đạt kế hoạch, quý 4 cần khoảng 710 tỷ lợi nhuận trước thuế, gấp 1,8 lần quý 3 — khó khả thi. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8% và chi phí lãi vay khoảng 1.216 tỷ — LNST công ty mẹ khoảng 1.488 tỷ. Lãi suất liên ngân hàng giảm từ giữa tháng 10 hỗ trợ chi phí vốn; mỗi 0,5 điểm % lãi suất tương đương khoảng 90 tỷ lợi nhuận.",
    "nguon": "Mô hình định giá của chúng tôi · Elibook · Thời báo Tài chính"
   },
   "D": {
    "so": "+7%",
-   "nhan": "giá trị hợp lý 15,9 nghìn",
+   "nhan": "giá trị hợp lý 15,9 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 1,3 ở mức thấp lịch sử — đúng với ROE 13%",
-   "noi_dung": "Ở giá tham chiếu 14.900đ (10/12), MBS bằng khoảng 1,32 lần sổ sách (P/B), đúng mức thấp 10% lịch sử, và 12 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động theo thị trường, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 12.684đ/cp × 1,25 = 15,9 nghìn, cao hơn giá khoảng 7%. P/B 1,25 tương ứng ROE khoảng 13% sau đợt phát hành làm tăng vốn chủ sở hữu.",
+   "noi_dung": "Ở giá tham chiếu 14.900đ (10/12), MBS bằng khoảng 1,32 lần giá trị sổ sách (P/B), đúng phân vị 10% lịch sử, và 12 lần lợi nhuận 4 quý gần nhất. Vì lợi nhuận công ty chứng khoán biến động theo thị trường, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 12.684đ/cp × 1,25 = 15,9 nghìn đồng, cao hơn giá khoảng 7%. P/B 1,25 tương ứng ROE khoảng 13% sau đợt phát hành làm tăng vốn chủ sở hữu.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "12,2 nghìn",
+   "so": "12,2 nghìn đồng",
    "nhan": "giá trị nếu thanh khoản thấp kéo dài (−18%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thanh khoản và rủi ro cho vay",
-   "noi_dung": "Kịch bản xấu: thanh khoản thị trường thấp kéo dài, doanh thu 2027 giảm 10% — lãi khoảng 775 tỷ; với P/B 1, giá trị khoảng 12,2 nghìn (−18%). Môi giới đã lỗ gộp, nên phụ thuộc gần như hoàn toàn vào chênh lệch lãi cho vay. Thị trường giảm mạnh có thể khiến khách hàng vay ký quỹ thua lỗ, phát sinh nợ khó đòi. Dấu hiệu cảnh báo: dư nợ cho vay giảm dưới 14.000 tỷ hoặc phát sinh trích lập lớn.",
+   "noi_dung": "Kịch bản xấu: thanh khoản thị trường thấp kéo dài, doanh thu 2027 giảm 10% — lợi nhuận khoảng 775 tỷ; với P/B 1, giá trị hợp lý khoảng 12,2 nghìn đồng (−18%). Môi giới đã lỗ gộp, nên phụ thuộc gần như hoàn toàn vào chênh lệch lãi cho vay. Thị trường giảm mạnh có thể khiến khách hàng vay ký quỹ thua lỗ, phát sinh nợ khó đòi. Dấu hiệu cảnh báo: dư nợ cho vay giảm dưới 14.000 tỷ hoặc phát sinh trích lập lớn.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Ổn định nhưng chưa đủ rẻ",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 19,5 nghìn (+31%), kịch bản xấu khoảng 12,2 nghìn (−18%). Mức giá hấp dẫn hơn là khi giá về khoảng 13.800đ (đủ 15% biên an toàn) hoặc khi thanh khoản thị trường quay lại trên 30.000 tỷ/phiên. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 1.900 tỷ nhờ thanh khoản thị trường bùng nổ trở lại. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 19,5 nghìn đồng (+31%), kịch bản xấu khoảng 12,2 nghìn đồng (−18%). Mức giá hấp dẫn hơn là khi giá về khoảng 13.800đ (đủ 15% biên an toàn) hoặc khi thanh khoản thị trường quay lại trên 30.000 tỷ/phiên. Luận điểm (thận trọng) mất hiệu lực nếu lợi nhuận 2027 vượt 1.900 tỷ nhờ thanh khoản thị trường phục hồi mạnh trở lại. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,14 +67,14 @@
      "nguon": "Stockbiz"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "394 tỷ",
      "ngoai": "394 tỷ (−5,7%)",
      "khop": "khop",
      "nguon": "Stockbiz"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "56,6%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -122,7 +122,7 @@
     {
      "chi_tieu": "Môi giới quý 3",
      "nsi": "—",
-     "ngoai": "DT 127,6 tỷ; CP 130,4 tỷ",
+     "ngoai": "Doanh thu 127,6 tỷ; CP 130,4 tỷ",
      "khop": "chu_y",
      "nguon": "Đại biểu Nhân dân"
     }
@@ -158,9 +158,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 400 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 400 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,3 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -215,7 +215,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,32 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,32 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "16.700",
     "so_gia": "+12%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -247,9 +247,9 @@
    "gia_dinh": "Thanh khoản thấp; doanh thu −10%; P/B 1.",
    "ung_ho": "Môi giới lỗ; lãi đi ngang; kế hoạch khó đạt.",
    "phan_bac": "Vốn từ MB; tự doanh an toàn; room margin.",
-   "tac_dong": "Lãi 2027 ~775 tỷ, giá trị ~12,2 nghìn (−18%).",
+   "tac_dong": "Lợi nhuận 2027 ~775 tỷ, giá trị ~12,2 nghìn đồng (−18%).",
    "xac_nhan": "Dư nợ cho vay < 14.000 tỷ.",
-   "bac_bo": "Lãi 2027 > 1.900 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 1.900 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 1.900 tỷ.",

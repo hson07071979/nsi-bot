@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng giảm 41%, kế hoạch năm bị hạ 15% — ROE khoảng 8% nên chúng tôi chưa gắn giá trị hợp lý",
- "mot_cau": "SeABank có quý 3 cải thiện nhưng cả năm lợi nhuận giảm mạnh so với năm trước và vừa phải hạ kế hoạch. Với lãi trên vốn thấp hơn chi phí vốn, công thức định giá theo khả năng sinh lời không cho con số có nghĩa, nên chúng tôi không định giá cho đến khi ROE ổn định trên 10%.",
+ "mot_cau": "SeABank có quý 3 cải thiện nhưng cả năm lợi nhuận giảm mạnh so với năm trước và vừa phải hạ kế hoạch. Với tỷ suất lợi nhuận trên vốn thấp hơn chi phí vốn, công thức định giá theo khả năng sinh lời không cho con số có nghĩa, nên chúng tôi không định giá cho đến khi ROE ổn định trên 10%.",
  "muc": {
   "A": {
    "so": "3.940 tỷ",
-   "nhan": "lãi trước thuế 9 tháng (−41,5%)",
+   "nhan": "lợi nhuận trước thuế 9 tháng (−41,5%)",
    "tone": "chu_y",
    "tieu_de": "Quý 3 tốt lên nhưng cả năm giảm mạnh",
-   "noi_dung": "Quý 3 lãi trước thuế khoảng 1.315 tỷ (+37,5%), lãi sau thuế khoảng 1.052 tỷ. Nhưng 9 tháng lãi trước thuế 3.940 tỷ, giảm 41,5% so với 6.739 tỷ cùng kỳ (năm 2025 có các khoản thu nhập lớn không lặp lại). Ngày 22/10/2026, ngân hàng hạ 15% kế hoạch lãi trước thuế năm từ 7.068 xuống 6.008 tỷ; sau 9 tháng mới đạt khoảng 65,6%. Thu nhập lãi thuần 9 tháng 7.132 tỷ, đạt 103% kế hoạch 9 tháng — phần cốt lõi ổn, phần thiếu nằm ở thu nhập khác.",
+   "noi_dung": "Quý 3 lợi nhuận trước thuế khoảng 1.315 tỷ (+37,5%), lợi nhuận sau thuế khoảng 1.052 tỷ. Nhưng 9 tháng lợi nhuận trước thuế 3.940 tỷ, giảm 41,5% so với 6.739 tỷ cùng kỳ (năm 2025 có các khoản thu nhập lớn không lặp lại). Ngày 22/10/2026, ngân hàng hạ 15% kế hoạch lợi nhuận trước thuế năm từ 7.068 xuống 6.008 tỷ; sau 9 tháng mới đạt khoảng 65,6%. Thu nhập lãi thuần 9 tháng 7.132 tỷ, đạt 103% kế hoạch 9 tháng — phần cốt lõi ổn, phần thiếu nằm ở thu nhập khác.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Vietbao · VNBA"
   },
   "B": {
@@ -24,10 +24,10 @@
   },
   "C": {
    "so": "~2.068 tỷ",
-   "nhan": "lãi trước thuế quý 4 cần có để đạt kế hoạch mới",
+   "nhan": "lợi nhuận trước thuế quý 4 cần có để đạt kế hoạch mới",
    "tone": "chu_y",
    "tieu_de": "Quý 4 cần cao hơn quý 3 khoảng 57%",
-   "noi_dung": "Để đạt kế hoạch đã hạ, SeABank cần khoảng 2.068 tỷ lãi trước thuế trong quý 4, cao hơn hẳn quý 3 (1.315 tỷ). Mô hình của chúng tôi thận trọng hơn: LNST công ty mẹ quý 4 khoảng 829 tỷ. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +10%, dự phòng khoảng 1.989 tỷ, LNST công ty mẹ khoảng 4.318 tỷ — tương ứng ROE chỉ khoảng 9%. Điều kiện để chúng tôi định giá lại là ROE quay về trên 10% trong hai quý liên tiếp.",
+   "noi_dung": "Để đạt kế hoạch đã hạ, SeABank cần khoảng 2.068 tỷ lợi nhuận trước thuế trong quý 4, cao hơn hẳn quý 3 (1.315 tỷ). Mô hình của chúng tôi thận trọng hơn: LNST công ty mẹ quý 4 khoảng 829 tỷ. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +10%, dự phòng khoảng 1.989 tỷ, LNST công ty mẹ khoảng 4.318 tỷ — tương ứng ROE chỉ khoảng 9%. Điều kiện để chúng tôi định giá lại là ROE quay về trên 10% trong hai quý liên tiếp.",
    "nguon": "Mô hình định giá của chúng tôi · Vietbao"
   },
   "D": {
@@ -35,15 +35,15 @@
    "nhan": "ROE ~8% < chi phí vốn",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 14.850đ (10/12), SSB bằng khoảng 1,19 lần sổ sách (P/B), gần mức thấp 10% lịch sử (1,21), và 15,8 lần lãi 4 quý. Chúng tôi định giá ngân hàng theo P/B gắn với khả năng sinh lời; khi ROE khoảng 8–9% thấp hơn chi phí vốn khoảng 15%, công thức rơi xuống mức sàn (P/B 0,4) và cho con số khoảng 5.600đ — không phản ánh thực tế vì thị trường chưa bao giờ định giá SeABank thấp như vậy. Thay vì đưa ra con số gây hiểu lầm, chúng tôi để trống giá trị hợp lý.",
+   "noi_dung": "Ở giá tham chiếu 14.850đ (10/12), SSB bằng khoảng 1,19 lần giá trị sổ sách (P/B), gần phân vị 10% lịch sử (1,21), và 15,8 lần lợi nhuận 4 quý gần nhất. Chúng tôi định giá ngân hàng theo P/B gắn với khả năng sinh lời; khi ROE khoảng 8–9% thấp hơn chi phí vốn khoảng 15%, công thức rơi xuống mức sàn (P/B 0,4) và cho con số khoảng 5.600đ — không phản ánh thực tế vì thị trường chưa bao giờ định giá SeABank thấp như vậy. Thay vì đưa ra con số gây hiểu lầm, chúng tôi để trống giá trị hợp lý.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "~12,5 nghìn",
-   "nhan": "giá nếu về 1 lần sổ sách (−16%)",
+   "so": "~12,5 nghìn đồng",
+   "nhan": "giá nếu về 1 lần giá trị sổ sách (−16%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: lợi nhuận phụ thuộc thu nhập ngoài lãi, chi phí vốn tăng",
-   "noi_dung": "Rủi ro chính là ROE thấp kéo dài: nếu thu nhập ngoài lãi không quay lại và chi phí vốn tăng (tiền gửi khách hàng giảm, phải huy động bằng giấy tờ có giá), lãi trên vốn khó vượt 10%. Khi đó P/B 1,2 hiện tại khó giữ và cổ phiếu có thể về quanh 1 lần sổ sách (khoảng 12.500đ). Nợ xấu 2,28% vẫn trong kiểm soát nhưng tăng trưởng tín dụng 11% đi kèm rủi ro trễ hạn. Dấu hiệu cảnh báo: nợ xấu vượt 3% hoặc kế hoạch năm tiếp tục bị hạ.",
+   "noi_dung": "Rủi ro chính là ROE thấp kéo dài: nếu thu nhập ngoài lãi không quay lại và chi phí vốn tăng (tiền gửi khách hàng giảm, phải huy động bằng giấy tờ có giá), tỷ suất lợi nhuận trên vốn khó vượt 10%. Khi đó P/B 1,2 hiện tại khó giữ và cổ phiếu có thể về quanh 1 lần giá trị sổ sách (khoảng 12.500đ). Nợ xấu 2,28% vẫn trong kiểm soát nhưng tăng trưởng tín dụng 11% đi kèm rủi ro trễ hạn. Dấu hiệu cảnh báo: nợ xấu vượt 3% hoặc kế hoạch năm tiếp tục bị hạ.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
@@ -51,16 +51,16 @@
    "nhan": "chờ ROE ổn định",
    "tone": "trung",
    "tieu_de": "Chưa có cơ sở để mua hay bán theo giá trị",
-   "noi_dung": "Chúng tôi không đánh giá TÍCH CỰC hay tiêu cực cho SSB: thu nhập cốt lõi ổn nhưng lãi trên vốn quá thấp để định giá theo phương pháp chung. Nhà đầu tư nên theo dõi hai chỉ báo: ROE quý và nợ xấu. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền; khi đó chúng tôi dự kiến định giá quanh 1,0–1,2 lần sổ sách. Trong lúc chờ, giá cổ phiếu chủ yếu đi theo kỳ vọng phục hồi hơn là theo giá trị. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi chưa đưa ra đánh giá cho SSB: thu nhập cốt lõi ổn nhưng tỷ suất lợi nhuận trên vốn quá thấp để định giá theo phương pháp chung. Nhà đầu tư nên theo dõi hai chỉ báo: ROE quý và nợ xấu. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền; khi đó chúng tôi dự kiến định giá quanh 1,0–1,2 lần giá trị sổ sách. Trong lúc chờ, giá cổ phiếu chủ yếu đi theo kỳ vọng phục hồi hơn là theo giá trị. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "1.315 tỷ",
      "ngoai": "Quý 3 ~1.315 tỷ (+37,5%); 9 tháng 3.940 tỷ (−41,5%)",
      "khop": "khop",
@@ -154,7 +154,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "LNTT quý 4 tiến gần 2.068 tỷ",
     "tac_dong": "Quyết định có định giá lại",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -221,11 +221,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,5 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,5 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,19 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,19 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "16.600",
     "so_gia": "+12%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -263,7 +263,7 @@
   },
   "sai_khi": [
    "ROE vượt 10% hai quý liền (khi đó chúng tôi sẽ định giá).",
-   "Lãi trước thuế 2026 đạt kế hoạch 6.008 tỷ."
+   "Lợi nhuận trước thuế 2026 đạt kế hoạch 6.008 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

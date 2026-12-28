@@ -4,14 +4,14 @@
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "BOT thu phí đều, quỹ đất Thủ Thiêm chờ — nhưng lãi về cổ đông mẹ gần bằng 0 vì lãi vay hơn 4 tỷ mỗi ngày",
- "mot_cau": "CII sở hữu mạng BOT thu phí ổn định và quỹ đất có giá trị ở Thủ Thiêm, nhưng gánh nợ gần 1 tỷ USD ăn hết lợi nhuận. Giá cổ phiếu ở mức 0,6 lần sổ sách, gần giá trị hợp lý của chúng tôi.",
+ "mot_cau": "CII sở hữu mạng BOT thu phí ổn định và quỹ đất có giá trị ở Thủ Thiêm, nhưng gánh nợ gần 1 tỷ USD bào mòn gần hết lợi nhuận. Giá cổ phiếu ở mức 0,6 lần giá trị sổ sách, gần giá trị hợp lý của chúng tôi.",
  "muc": {
   "A": {
    "so": "7 tỷ",
    "nhan": "LNST công ty mẹ quý 3",
    "tone": "xau",
    "tieu_de": "Doanh thu tăng, lãi gần bằng 0",
-   "noi_dung": "Quý 3 doanh thu 914 tỷ, lãi gộp 518 tỷ (biên khoảng 57%), nhưng lãi trước thuế chỉ 71 tỷ và LNST công ty mẹ khoảng 7 tỷ. Nguyên nhân là chi phí lãi vay rất lớn (hơn 4 tỷ đồng mỗi ngày) và doanh thu tài chính từ quyền lợi BOT giảm. Dòng tiền từ hoạt động kinh doanh âm 4 quý liền. Đáng chú ý, chi phí lãi vay trả trước chờ phân bổ dài hạn đã lên khoảng 5.672 tỷ — tức một phần lãi vay đang được \"dời\" sang các năm sau theo quy định kế toán BOT.",
+   "noi_dung": "Quý 3 doanh thu 914 tỷ, lợi nhuận gộp 518 tỷ (biên khoảng 57%), nhưng lợi nhuận trước thuế chỉ 71 tỷ và LNST công ty mẹ khoảng 7 tỷ. Nguyên nhân là chi phí lãi vay rất lớn (hơn 4 tỷ đồng mỗi ngày) và doanh thu tài chính từ quyền lợi BOT giảm. Dòng tiền từ hoạt động kinh doanh âm 4 quý liền. Đáng chú ý, chi phí lãi vay trả trước chờ phân bổ dài hạn đã lên khoảng 5.672 tỷ — tức một phần lãi vay đang được \"dời\" sang các năm sau theo quy định kế toán BOT.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Stockbiz · DNSE"
   },
   "B": {
@@ -19,7 +19,7 @@
    "nhan": "nợ vay (gần 1 tỷ USD)",
    "tone": "xau",
    "tieu_de": "Chủ đầu tư hạ tầng: BOT, BT và bất động sản Thủ Thiêm",
-   "noi_dung": "CII khai thác nhiều dự án BOT giao thông (Xa lộ Hà Nội, cầu Rạch Miễu, các BOT ở Ninh Thuận…) với doanh thu thu phí ổn định, và sở hữu quỹ đất từ các hợp đồng BT ở Thủ Thiêm qua công ty con Năm Bảy Bảy. Theo lãnh đạo, dự án BOT giai đoạn đầu có lãi vay và khấu hao cao nên dòng tiền chỉ cải thiện rõ từ khoảng năm 2029. Công ty còn có danh mục cổ phiếu (trong đó có PC1) và tiếp tục được giao nghiên cứu các dự án lớn như Quốc lộ 51 và mở rộng Vành đai 3. Kế hoạch 2026: doanh thu 3.720 tỷ, lãi ròng 225 tỷ.",
+   "noi_dung": "CII khai thác nhiều dự án BOT giao thông (Xa lộ Hà Nội, cầu Rạch Miễu, các BOT ở Ninh Thuận…) với doanh thu thu phí ổn định, và sở hữu quỹ đất từ các hợp đồng BT ở Thủ Thiêm qua công ty con Năm Bảy Bảy. Theo lãnh đạo, dự án BOT giai đoạn đầu có lãi vay và khấu hao cao nên dòng tiền chỉ cải thiện rõ từ khoảng năm 2029. Công ty còn có danh mục cổ phiếu (trong đó có PC1) và tiếp tục được giao nghiên cứu các dự án lớn như Quốc lộ 51 và mở rộng Vành đai 3. Kế hoạch 2026: doanh thu 3.720 tỷ, lợi nhuận ròng 225 tỷ.",
    "nguon": "Stockbiz · Finhay · Tinnhanhchungkhoan · Viettimes"
   },
   "C": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+1%",
-   "nhan": "giá trị hợp lý 11,9 nghìn",
+   "nhan": "giá trị hợp lý 11,9 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 0,6 — đúng giá với lợi nhuận gần 0",
-   "noi_dung": "Ở giá tham chiếu 11.800đ (10/12), CII bằng khoảng 0,6 lần sổ sách (P/B) và 75 lần lãi 4 quý (P/E rất cao vì lãi gần 0). Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 19.809đ/cp × 0,6 = 11,9 nghìn, gần đúng bằng giá. Chiết khấu 40% so với sổ sách phản ánh việc phần lớn tài sản là quyền thu phí dài hạn và đất chưa khai thác, trong khi nợ vay phải trả lãi ngay.",
+   "noi_dung": "Ở giá tham chiếu 11.800đ (10/12), CII bằng khoảng 0,6 lần giá trị sổ sách (P/B) và 75 lần lợi nhuận 4 quý gần nhất (P/E rất cao vì lãi gần 0). Chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 19.809đ/cp × 0,6 = 11,9 nghìn đồng, gần đúng bằng giá. Chiết khấu 40% so với giá trị sổ sách phản ánh việc phần lớn tài sản là quyền thu phí dài hạn và đất chưa khai thác, trong khi nợ vay phải trả lãi ngay.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "7,9 nghìn",
+   "so": "7,9 nghìn đồng",
    "nhan": "giá trị nếu Thủ Thiêm tiếp tục chậm (−33%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: lãi suất và nợ đến hạn",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 10%, chi phí tài chính khoảng 1.342 tỷ — lãi âm khoảng 14 tỷ; với P/B 0,4, giá trị khoảng 7,9 nghìn (−33%). Với nợ vay khoảng 25.500 tỷ, mỗi 1 điểm phần trăm lãi suất tăng làm chi phí tăng khoảng 250 tỷ mỗi năm — lớn hơn cả lãi hiện tại. Vay từ các công ty chứng khoán của nhóm CII tăng gần 8 lần lên hơn 669 tỷ, cho thấy nhu cầu vốn ngắn hạn. Dấu hiệu cảnh báo: lỗ quý hoặc tăng vốn pha loãng ở giá thấp.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 10%, chi phí tài chính khoảng 1.342 tỷ — lãi âm khoảng 14 tỷ; với P/B 0,4, giá trị hợp lý khoảng 7,9 nghìn đồng (−33%). Với nợ vay khoảng 25.500 tỷ, mỗi 1 điểm phần trăm lãi suất tăng làm chi phí tăng khoảng 250 tỷ mỗi năm — lớn hơn cả lãi hiện tại. Vay từ các công ty chứng khoán của nhóm CII tăng gần 8 lần lên hơn 669 tỷ, cho thấy nhu cầu vốn ngắn hạn. Dấu hiệu cảnh báo: lỗ quý hoặc tăng vốn pha loãng ở giá thấp.",
    "nguon": "Mô hình định giá của chúng tôi · Viettimes"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chỉ khi có tin Thủ Thiêm",
    "tone": "trung",
    "tieu_de": "Tài sản tốt, cấu trúc vốn nặng — chờ chất xúc tác",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở gần bằng giá, kịch bản tốt khoảng 15,9 nghìn (+35%), kịch bản xấu khoảng 7,9 nghìn (−33%). Cổ phiếu chỉ hấp dẫn khi có tín hiệu rõ về mở bán Thủ Thiêm hoặc giảm nợ. Luận điểm (thận trọng) mất hiệu lực nếu CII công bố mở bán dự án Thủ Thiêm với doanh thu trên 3.000 tỷ trong 2027 — khi đó nợ giảm và P/B có thể về gần 0,8. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở gần bằng giá, kịch bản tốt khoảng 15,9 nghìn đồng (+35%), kịch bản xấu khoảng 7,9 nghìn đồng (−33%). Cổ phiếu chỉ hấp dẫn khi có tín hiệu rõ về mở bán Thủ Thiêm hoặc giảm nợ. Luận điểm (thận trọng) mất hiệu lực nếu CII công bố mở bán dự án Thủ Thiêm với doanh thu trên 3.000 tỷ trong 2027 — khi đó nợ giảm và P/B có thể về gần 0,8. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "71 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "56,7%",
      "ngoai": "Q2: 61,8% (cùng kỳ 57,4%)",
      "khop": "chu_y",
@@ -121,7 +121,7 @@
     {
      "chi_tieu": "Kế hoạch 2026",
      "nsi": "—",
-     "ngoai": "DT 3.720 tỷ; LN ròng 225 tỷ",
+     "ngoai": "Doanh thu 3.720 tỷ; lợi nhuận ròng 225 tỷ",
      "khop": "chu_y",
      "nguon": "Stockbiz"
     }
@@ -159,7 +159,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Không lỗ",
     "tac_dong": "P/B ±0,1 ↔ ±2,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -214,7 +214,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,60 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,60 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "11.900",
     "so_gia": "+1%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -252,7 +252,7 @@
    "gia_dinh": "Doanh thu 2027 −10%; chi phí tài chính 1.342 tỷ; P/B 0,4.",
    "ung_ho": "Nợ lớn; tiền âm; lãi mẹ gần 0.",
    "phan_bac": "BOT thu đều; quỹ đất Thủ Thiêm; dự án mới.",
-   "tac_dong": "Lãi ~−14 tỷ, giá trị ~7,9 nghìn (−33%).",
+   "tac_dong": "Lãi ~−14 tỷ, giá trị ~7,9 nghìn đồng (−33%).",
    "xac_nhan": "Lỗ quý.",
    "bac_bo": "Mở bán Thủ Thiêm."
   },

@@ -11,7 +11,7 @@
    "nhan": "LNST công ty mẹ quý 3 (+96%)",
    "tone": "tot",
    "tieu_de": "Năm nước tốt, lãi kỷ lục",
-   "noi_dung": "Quý 3 doanh thu khoảng 826 tỷ (+31%), lãi gộp 348 tỷ (biên khoảng 42%), lãi trước thuế 288 tỷ và LNST công ty mẹ 245 tỷ (+96%). Quý 2 LNST công ty mẹ 177,7 tỷ (+72%); 9 tháng khoảng 563 tỷ. Dòng tiền kinh doanh quý 3 dương khoảng 764 tỷ. Nhưng vay dài hạn tăng từ 2.749 lên 3.603 tỷ trong quý 3 để mua dự án mới; tổng nợ phải trả chiếm khoảng 61% nguồn vốn.",
+   "noi_dung": "Quý 3 doanh thu khoảng 826 tỷ (+31%), lợi nhuận gộp 348 tỷ (biên khoảng 42%), lợi nhuận trước thuế 288 tỷ và LNST công ty mẹ 245 tỷ (+96%). Quý 2 LNST công ty mẹ 177,7 tỷ (+72%); 9 tháng khoảng 563 tỷ. Dòng tiền kinh doanh quý 3 dương khoảng 764 tỷ. Nhưng vay dài hạn tăng từ 2.749 lên 3.603 tỷ trong quý 3 để mua dự án mới; tổng nợ phải trả chiếm khoảng 61% nguồn vốn.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · DNSE · VCCI"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+36%",
-   "nhan": "giá trị hợp lý 45,3 nghìn",
+   "nhan": "giá trị hợp lý 45,3 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 4,0 — sát đáy lịch sử (3,9)",
-   "noi_dung": "Ở giá tham chiếu 33.400đ (11/12), VCP khoảng 4,0 lần lãi 4 quý (P/E) và 0,86 lần sổ sách, sát mức thấp 10% lịch sử (3,9) và dưới trung vị 6,6. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 6.977đ/cp — đã giảm khoảng 26% so với 2026 — nhân P/E 6,5: giá trị 45,3 nghìn, cao hơn giá khoảng 36%. Ngay cả khi lãi giảm về mức năm nước xấu, P/E hiện tại vẫn thấp so với ngành điện.",
+   "noi_dung": "Ở giá tham chiếu 33.400đ (11/12), VCP khoảng 4,0 lần lợi nhuận 4 quý gần nhất (P/E) và 0,86 lần giá trị sổ sách, sát phân vị 10% lịch sử (3,9) và dưới trung vị 6,6. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 6.977đ/cp — đã giảm khoảng 26% so với 2026 — nhân P/E 6,5: giá trị hợp lý 45,3 nghìn đồng, cao hơn giá khoảng 36%. Ngay cả khi lãi giảm về mức năm nước xấu, P/E hiện tại vẫn thấp so với ngành điện.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "22,1 nghìn",
+   "so": "22,1 nghìn đồng",
    "nhan": "giá trị nếu thủy văn rất kém (−34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thủy văn, nợ M&A, giá điện",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 34,3% — LNST công ty mẹ khoảng 370 tỷ; với P/E 5, giá trị khoảng 22,1 nghìn (−34%). Thủy văn là biến số không kiểm soát được, và chu kỳ El Nino có thể làm sản lượng giảm mạnh. Nợ vay khoảng 4.282 tỷ với lãi suất tới 10%/năm, trong khi các nhà máy mới chưa có dòng tiền. Dấu hiệu cảnh báo: sản lượng quý giảm trên 25% hoặc nợ vay vượt 5.000 tỷ.",
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 34,3% — LNST công ty mẹ khoảng 370 tỷ; với P/E 5, giá trị hợp lý khoảng 22,1 nghìn đồng (−34%). Thủy văn là biến số không kiểm soát được, và chu kỳ El Nino có thể làm sản lượng giảm mạnh. Nợ vay khoảng 4.282 tỷ với lãi suất tới 10%/năm, trong khi các nhà máy mới chưa có dòng tiền. Dấu hiệu cảnh báo: sản lượng quý giảm trên 25% hoặc nợ vay vượt 5.000 tỷ.",
    "nguon": "Mô hình định giá của chúng tôi · VCCI"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Rẻ ngay cả khi tính năm nước bình thường",
-   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 36%, kịch bản tốt khoảng 77,1 nghìn (+131%), kịch bản xấu khoảng 22,1 nghìn (−34%). Mô hình đã trừ phần lãi do năm nước tốt, nên mức rẻ không dựa vào thủy văn thuận lợi tiếp diễn. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 400 tỷ, hoặc các thương vụ M&A làm nợ vay vượt 5.000 tỷ mà không tăng sản lượng tương ứng. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 36%, kịch bản tốt khoảng 77,1 nghìn đồng (+131%), kịch bản xấu khoảng 22,1 nghìn đồng (−34%). Mô hình đã trừ phần lãi do năm nước tốt, nên mức rẻ không dựa vào thủy văn thuận lợi tiếp diễn. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 400 tỷ, hoặc các thương vụ M&A làm nợ vay vượt 5.000 tỷ mà không tăng sản lượng tương ứng. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "288 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "42,1%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -150,9 +150,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 229 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 229 tỷ",
     "tac_dong": "P/E ±1 ↔ ±7,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -207,7 +207,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 4,0 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 4,0 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "27.900",
     "so_gia": "−16%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -245,9 +245,9 @@
    "gia_dinh": "Doanh thu −30%; biên 34,3%; P/E 5.",
    "ung_ho": "Thủy văn; nợ M&A; giá điện.",
    "phan_bac": "ROE cao; nhà máy mới; P/E đáy.",
-   "tac_dong": "Lãi 2027 ~370 tỷ, giá trị ~22,1 nghìn (−34%).",
+   "tac_dong": "Lợi nhuận 2027 ~370 tỷ, giá trị ~22,1 nghìn đồng (−34%).",
    "xac_nhan": "Sản lượng −25%.",
-   "bac_bo": "Lãi 2027 > 800 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 800 tỷ."
   },
   "sai_khi": [
    "LNST công ty mẹ 2027 dưới 400 tỷ.",

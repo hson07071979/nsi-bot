@@ -3,15 +3,15 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Môi giới giảm 62% nhưng cho vay ký quỹ và tự doanh đỡ lãi — 9 tháng vẫn +11%, giá đã phản ánh đúng mức đó",
- "mot_cau": "SSI là công ty chứng khoán lớn và cân bằng nhất, nên khi thanh khoản thị trường giảm mạnh, lợi nhuận chỉ chững chứ không sập. Giá hiện tại xấp xỉ giá trị hợp lý của chúng tôi.",
+ "tieu_de": "Môi giới giảm 62% nhưng cho vay ký quỹ và tự doanh bù đắp — 9 tháng vẫn +11%, giá đã phản ánh đúng mức đó",
+ "mot_cau": "SSI là công ty chứng khoán lớn và cân bằng nhất, nên khi thanh khoản thị trường giảm mạnh, lợi nhuận chỉ chững lại chứ không giảm sâu. Giá hiện tại xấp xỉ giá trị hợp lý của chúng tôi.",
  "muc": {
   "A": {
    "so": "~1.390 tỷ",
-   "nhan": "lãi trước thuế quý 3 (−24%)",
+   "nhan": "lợi nhuận trước thuế quý 3 (−24%)",
    "tone": "trung",
    "tieu_de": "Quý 3 giảm vì môi giới và nền cao",
-   "noi_dung": "Quý 3 doanh thu hợp nhất khoảng 3.219 tỷ, lãi trước thuế khoảng 1.388 tỷ (−24%); 9 tháng doanh thu 9.871 tỷ, lãi trước thuế 4.510 tỷ (+11%), đạt 77% kế hoạch năm. Quý 3 năm trước có lãi lớn từ khoản đầu tư cổ phiếu VPB nên nền so sánh cao. Áp lực rõ nhất là môi giới: doanh thu môi giới và tư vấn quý 3 chỉ 350 tỷ (−62%) dù thị phần vẫn khoảng 11%. Dòng tiền kinh doanh lên xuống mạnh theo dư nợ ký quỹ, đặc trưng của công ty chứng khoán.",
+   "noi_dung": "Quý 3 doanh thu hợp nhất khoảng 3.219 tỷ, lợi nhuận trước thuế khoảng 1.388 tỷ (−24%); 9 tháng doanh thu 9.871 tỷ, lợi nhuận trước thuế 4.510 tỷ (+11%), đạt 77% kế hoạch năm. Quý 3 năm trước có lãi lớn từ khoản đầu tư cổ phiếu VPB nên nền so sánh cao. Áp lực rõ nhất là môi giới: doanh thu môi giới và tư vấn quý 3 chỉ 350 tỷ (−62%) dù thị phần vẫn khoảng 11%. Dòng tiền kinh doanh lên xuống mạnh theo dư nợ ký quỹ, đặc trưng của công ty chứng khoán.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · 24hmoney (VDSC) · Thời báo Tài chính"
   },
   "B": {
@@ -32,18 +32,18 @@
   },
   "D": {
    "so": "+3%",
-   "nhan": "giá trị hợp lý 19,0 nghìn",
+   "nhan": "giá trị hợp lý 19,0 nghìn đồng",
    "tone": "trung",
    "tieu_de": "Đúng giá",
-   "noi_dung": "Ở giá tham chiếu 18.450đ (10/12), SSI khoảng 12,4 lần lãi 4 quý (P/E) và 1,41 lần sổ sách, cả hai dưới mức thấp 10% lịch sử (12,9 và 1,44). Chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.585đ/cp nhân P/E 12: giá trị 19,0 nghìn, chỉ cao hơn giá khoảng 3%. Mức giá rẻ so với lịch sử phản ánh việc thanh khoản thị trường đã giảm khoảng 55–60% so với đỉnh 2025, không phải sai lệch. Nếu thanh khoản hồi, P/E và lãi cùng tăng nên giá trị nhạy theo chiều lên.",
+   "noi_dung": "Ở giá tham chiếu 18.450đ (10/12), SSI khoảng 12,4 lần lợi nhuận 4 quý gần nhất (P/E) và 1,41 lần giá trị sổ sách, cả hai dưới phân vị 10% lịch sử (12,9 và 1,44). Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 1.585đ/cp nhân P/E 12: giá trị hợp lý 19,0 nghìn đồng, chỉ cao hơn giá khoảng 3%. Mức giá rẻ so với lịch sử phản ánh việc thanh khoản thị trường đã giảm khoảng 55–60% so với đỉnh 2025, không phải sai lệch. Nếu thanh khoản hồi, P/E và lãi cùng tăng nên giá trị nhạy theo chiều lên.",
    "nguon": "Mô hình định giá của chúng tôi · Elibook (VCBS mục tiêu ~22.000đ, 9/2026)"
   },
   "E": {
-   "so": "11,1 nghìn",
+   "so": "11,1 nghìn đồng",
    "nhan": "giá trị nếu thanh khoản tiếp tục thấp (−40%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thanh khoản thấp kéo dài và biên cho vay mỏng",
-   "noi_dung": "Kịch bản xấu: doanh thu hoạt động 2027 chỉ 11.500 tỷ, biên sau chi phí 68%, chi phí tài chính khoảng 3.400 tỷ — lãi khoảng 3.337 tỷ; với P/E 10, giá trị khoảng 11,1 nghìn (−40%). Mức giảm lớn vì lợi nhuận công ty chứng khoán nhạy với thanh khoản và vì P/E bị thu hẹp cùng lúc. Rủi ro thứ hai là chi phí vốn: cứ 100 đồng lãi ký quỹ, phần lớn phải trả lại cho ngân hàng khi lãi suất huy động tăng. Dấu hiệu cảnh báo: thanh khoản bình quân quý dưới mức quý 3 hoặc dư nợ ký quỹ giảm thêm 10%.",
+   "noi_dung": "Kịch bản xấu: doanh thu hoạt động 2027 chỉ 11.500 tỷ, biên sau chi phí 68%, chi phí tài chính khoảng 3.400 tỷ — lợi nhuận khoảng 3.337 tỷ; với P/E 10, giá trị hợp lý khoảng 11,1 nghìn đồng (−40%). Mức giảm lớn vì lợi nhuận công ty chứng khoán nhạy với thanh khoản và vì P/E bị thu hẹp cùng lúc. Rủi ro thứ hai là chi phí vốn: cứ 100 đồng lãi ký quỹ, phần lớn phải trả lại cho ngân hàng khi lãi suất huy động tăng. Dấu hiệu cảnh báo: thanh khoản bình quân quý dưới mức quý 3 hoặc dư nợ ký quỹ giảm thêm 10%.",
    "nguon": "Mô hình định giá của chúng tôi · Elibook"
   },
   "F": {
@@ -51,13 +51,13 @@
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp đầu ngành, giá hợp lý — chờ thanh khoản xác nhận",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá khoảng 3%, kịch bản tốt cao hơn khoảng 67% nếu thanh khoản hồi phục mạnh. Mức giá hấp dẫn hơn là khi giá về khoảng 16.500đ (đủ 15% biên an toàn) hoặc khi thanh khoản thị trường tăng trở lại hai tháng liền. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 5.500 tỷ nhờ thị trường được nâng hạng — khi đó giá trị theo P/E 12 vào khoảng 25.000đ. Cập nhật tiếp theo trước 15/2/2027.",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá khoảng 3%, kịch bản tốt cao hơn khoảng 67% nếu thanh khoản hồi phục mạnh. Mức giá hấp dẫn hơn là khi giá về khoảng 16.500đ (đủ 15% biên an toàn) hoặc khi thanh khoản thị trường tăng trở lại hai tháng liền. Luận điểm (thận trọng) mất hiệu lực nếu lợi nhuận 2027 vượt 5.500 tỷ nhờ thị trường được nâng hạng — khi đó giá trị theo P/E 12 vào khoảng 25.000đ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,14 +67,14 @@
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "1.389 tỷ",
      "ngoai": "Ước ~1.388 tỷ (−24%)",
      "khop": "khop",
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "73,0%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -160,10 +160,10 @@
   "moc": [
    {
     "khi": "Cuối 1/2027",
-    "su_kien": "KQKD quý 4/2026",
+    "su_kien": "Kết quả kinh doanh quý 4/2026",
     "dieu_kien": "LNST công ty mẹ ≈ 1.055 tỷ",
     "tac_dong": "P/E ±1 ↔ ±1,6 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -218,7 +218,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 12,4 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 12,4 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "19.700",
     "so_gia": "+7%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -255,12 +255,12 @@
    "gia_dinh": "Thanh khoản thấp kéo dài; doanh thu 2027 11.500 tỷ; chi phí tài chính tăng; P/E 10.",
    "ung_ho": "Môi giới −62%; biên ký quỹ bị ép; dư nợ giảm.",
    "phan_bac": "Đầu ngành, đa dạng nguồn thu; tự doanh vẫn lãi; lợi thế nâng hạng.",
-   "tac_dong": "Lãi 2027 ~3.337 tỷ, giá trị ~11,1 nghìn (−40%).",
+   "tac_dong": "Lợi nhuận 2027 ~3.337 tỷ, giá trị ~11,1 nghìn đồng (−40%).",
    "xac_nhan": "Thanh khoản quý dưới mức quý 3.",
    "bac_bo": "Thanh khoản tăng hai tháng liền."
   },
   "sai_khi": [
-   "Lãi 2027 vượt 5.500 tỷ.",
+   "Lợi nhuận 2027 vượt 5.500 tỷ.",
    "Thanh khoản bình quân 2027 vượt mức 2025."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
@@ -302,7 +302,7 @@
  "tin_moi": [
   {
    "ngay": "2026-12-25",
-   "noi_dung": "Thanh khoản toàn thị trường quý 4 tới 23/12 chỉ khoảng 16.300 tỷ mỗi phiên. HSC dự báo lãi trước thuế quý 4 của SSI giảm 34% so với quý 3.",
+   "noi_dung": "Thanh khoản toàn thị trường quý 4 tới 23/12 chỉ khoảng 16.300 tỷ mỗi phiên. HSC dự báo lợi nhuận trước thuế quý 4 của SSI giảm 34% so với quý 3.",
    "tac_dong": "Nếu đúng, quý 4 sẽ thấp hơn mốc gần bằng quý 3 mà bài viết cần. Chờ số chính thức cuối tháng 1.",
    "nguon": "Elibook 25/12/2026 (HSC)",
    "url": "https://elibook.vn/2026/12/25/co-phieu-chung-khoan-2027-dung-dem-thanh-khoan-hay-nhin-lai-suat-nhat-la-voi-ssi/"

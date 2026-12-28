@@ -3,22 +3,22 @@
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Lãi dồn theo thương vụ bán dự án, ROE khoảng 7% — giá dưới sổ sách nhưng tiền mặt đã giảm mạnh",
- "mot_cau": "DIC Corp có quỹ đất lớn ở Vũng Tàu, Đồng Nai nhưng nhiều năm vướng pháp lý, lợi nhuận chủ yếu đến từ bán bớt dự án. Giá cổ phiếu dưới sổ sách, đủ hấp dẫn để theo dõi nhưng chưa đủ biên an toàn.",
+ "tieu_de": "Lợi nhuận tập trung theo thương vụ bán dự án, ROE khoảng 7% — giá dưới giá trị sổ sách nhưng tiền mặt đã giảm mạnh",
+ "mot_cau": "DIC Corp có quỹ đất lớn ở Vũng Tàu, Đồng Nai nhưng nhiều năm vướng pháp lý, lợi nhuận chủ yếu đến từ bán bớt dự án. Giá cổ phiếu dưới giá trị sổ sách, đủ hấp dẫn để theo dõi nhưng chưa đủ biên an toàn.",
  "muc": {
   "A": {
    "so": "77 tỷ",
    "nhan": "LNST công ty mẹ quý 3 (−64%)",
    "tone": "chu_y",
    "tieu_de": "Doanh thu bất động sản giảm, tiền mặt giảm",
-   "noi_dung": "Quý 3 doanh thu khoảng 761 tỷ, LNST công ty mẹ 77 tỷ (−64%) do doanh thu bất động sản thu hẹp. 9 tháng doanh thu 1.519 tỷ (−14%), lãi sau thuế 202,7 tỷ (+1,4%), mới đạt khoảng 40% kế hoạch năm. Tiền mặt giảm từ khoảng 2.240 tỷ cuối quý 2 xuống khoảng 280 tỷ cuối quý 3 và dòng tiền kinh doanh quý 3 âm khoảng 220 tỷ; tồn kho và phải thu vẫn ở mức cao. Nợ vay đã giảm mạnh, còn khoảng 1.270 tỷ so với vốn chủ hơn 10.200 tỷ.",
+   "noi_dung": "Quý 3 doanh thu khoảng 761 tỷ, LNST công ty mẹ 77 tỷ (−64%) do doanh thu bất động sản thu hẹp. 9 tháng doanh thu 1.519 tỷ (−14%), lợi nhuận sau thuế 202,7 tỷ (+1,4%), mới đạt khoảng 40% kế hoạch năm. Tiền mặt giảm từ khoảng 2.240 tỷ cuối quý 2 xuống khoảng 280 tỷ cuối quý 3 và dòng tiền kinh doanh quý 3 âm khoảng 220 tỷ; tồn kho và phải thu vẫn ở mức cao. Nợ vay đã giảm mạnh, còn khoảng 1.270 tỷ so với vốn chủ hơn 10.200 tỷ.",
    "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật"
   },
   "B": {
    "so": "Đại Phước",
    "nhan": "chuyển nhượng 4 phân khu cuối 2025, thêm 2 phân khu 2026",
    "tone": "trung",
-   "tieu_de": "Chủ đầu tư bất động sản phía Nam, sống nhờ bán bớt dự án",
+   "tieu_de": "Chủ đầu tư bất động sản phía Nam, phụ thuộc vào bán bớt dự án",
    "noi_dung": "DIC Corp sở hữu các dự án lớn như Khu phức hợp Cap Saint Jacques (Vũng Tàu), khu đô thị Đại Phước (Đồng Nai), Vị Thanh và nhiều dự án khác, cùng mảng vật liệu xây dựng. Nhiều năm qua lợi nhuận thường chỉ khoảng 100 tỷ/năm do vướng pháp lý; các năm tốt đến từ thương vụ chuyển nhượng (Lam Hạ quý 3/2025, Đại Phước quý 4/2025). Công ty tiếp tục chuyển nhượng thêm hai phân khu tại Đại Phước trong bối cảnh cần cân đối dòng tiền. Chủ tịch đã mua 5 triệu cổ phiếu từ 12/10 đến 2/11 sau chuỗi bị bán giải chấp.",
    "nguon": "Báo Pháp Luật · Nhà Đầu tư"
   },
@@ -32,32 +32,32 @@
   },
   "D": {
    "so": "+10%",
-   "nhan": "giá trị hợp lý 10,1 nghìn",
+   "nhan": "giá trị hợp lý 10,1 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 0,76 — thấp hơn lịch sử, đúng với ROE thấp",
-   "noi_dung": "Ở giá tham chiếu 9.180đ (10/12), DIG bằng khoảng 0,76 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,98), và 12 lần lãi 4 quý. Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 12.603đ/cp × 0,8 = 10,1 nghìn, cao hơn giá khoảng 10%. P/B lịch sử cao (trung vị 1,63) thuộc giai đoạn thị trường bất động sản sôi động; với ROE khoảng 7%, mức dưới 1 lần sổ sách là hợp lý.",
+   "noi_dung": "Ở giá tham chiếu 9.180đ (10/12), DIG bằng khoảng 0,76 lần giá trị sổ sách (P/B), dưới phân vị 10% lịch sử (0,98), và 12 lần lợi nhuận 4 quý gần nhất. Chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 12.603đ/cp × 0,8 = 10,1 nghìn đồng, cao hơn giá khoảng 10%. P/B lịch sử cao (trung vị 1,63) thuộc giai đoạn thị trường bất động sản sôi động; với ROE khoảng 7%, mức dưới 1 lần giá trị sổ sách là hợp lý.",
    "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "6,8 nghìn",
+   "so": "6,8 nghìn đồng",
    "nhan": "giá trị nếu không bán được dự án (−26%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: pháp lý, dòng tiền và giải chấp",
-   "noi_dung": "Kịch bản xấu: không ghi nhận thêm thương vụ lớn, doanh thu 2027 giảm 30%, biên gộp 13,1% — lãi chỉ khoảng 42 tỷ; với P/B 0,55, giá trị khoảng 6,8 nghìn (−26%). Tồn kho và phải thu lớn cho thấy tài sản chưa chuyển thành tiền. Lãnh đạo từng bị bán giải chấp, cho thấy cổ phiếu dễ bị áp lực bán khi thị trường giảm. Dấu hiệu cảnh báo: tiền mặt tiếp tục giảm hoặc vay mới tăng mạnh để tài trợ dự án.",
+   "noi_dung": "Kịch bản xấu: không ghi nhận thêm thương vụ lớn, doanh thu 2027 giảm 30%, biên gộp 13,1% — lãi chỉ khoảng 42 tỷ; với P/B 0,55, giá trị hợp lý khoảng 6,8 nghìn đồng (−26%). Tồn kho và phải thu lớn cho thấy tài sản chưa chuyển thành tiền. Lãnh đạo từng bị bán giải chấp, cho thấy cổ phiếu dễ bị áp lực bán khi thị trường giảm. Dấu hiệu cảnh báo: tiền mặt tiếp tục giảm hoặc vay mới tăng mạnh để tài trợ dự án.",
    "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
-   "tieu_de": "Rẻ so với sổ sách — nhưng lãi khó đoán",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 10%, kịch bản tốt khoảng 13,6 nghìn (+48%), kịch bản xấu khoảng 6,8 nghìn (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 8.600đ (đủ 15% biên an toàn) hoặc khi có thông báo ghi nhận thương vụ chuyển nhượng mới. Luận điểm (thận trọng) mất hiệu lực nếu lãi năm 2027 vượt 550 tỷ nhờ bàn giao Cap Saint Jacques. Cập nhật tiếp theo trước 15/2/2027.",
+   "tieu_de": "Rẻ so với giá trị sổ sách — nhưng lãi khó đoán",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 10%, kịch bản tốt khoảng 13,6 nghìn đồng (+48%), kịch bản xấu khoảng 6,8 nghìn đồng (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 8.600đ (đủ 15% biên an toàn) hoặc khi có thông báo ghi nhận thương vụ chuyển nhượng mới. Luận điểm (thận trọng) mất hiệu lực nếu lãi năm 2027 vượt 550 tỷ nhờ bàn giao Cap Saint Jacques. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "96 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "21,0%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -86,7 +86,7 @@
     {
      "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "77 tỷ",
-     "ngoai": "LN quý 3 −64%",
+     "ngoai": "Lợi nhuận quý 3 −64%",
      "khop": "chu_y",
      "nguon": "Báo Pháp Luật",
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
@@ -94,7 +94,7 @@
     {
      "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "210 tỷ",
-     "ngoai": "9 tháng DT 1.519,16 tỷ (−14%); LNST 202,69 tỷ (+1,4%)",
+     "ngoai": "9 tháng doanh thu 1.519,16 tỷ (−14%); LNST 202,69 tỷ (+1,4%)",
      "khop": "chu_y",
      "nguon": "Báo Pháp Luật",
      "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
@@ -150,9 +150,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 120 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 120 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,3 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -207,7 +207,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,76 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,76 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "9.600",
     "so_gia": "+4%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -239,9 +239,9 @@
    "gia_dinh": "Không có thương vụ; doanh thu −30%; biên gộp 13,1%; P/B 0,55.",
    "ung_ho": "Lãi theo thương vụ; tiền mặt giảm; giải chấp.",
    "phan_bac": "Nợ thấp; quỹ đất lớn; lãnh đạo mua vào.",
-   "tac_dong": "Lãi 2027 ~42 tỷ, giá trị ~6,8 nghìn (−26%).",
+   "tac_dong": "Lợi nhuận 2027 ~42 tỷ, giá trị ~6,8 nghìn đồng (−26%).",
    "xac_nhan": "Tiền mặt tiếp tục giảm.",
-   "bac_bo": "Lãi 2027 > 550 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 550 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 550 tỷ.",
