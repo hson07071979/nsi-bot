@@ -107,6 +107,7 @@
       o.dataset.ma = (m && coMa(m)) ? m : '-';
       if (o.dataset.ma !== '-') {
         o.classList.add('malink');
+        o.tabIndex = 0;                       // 29/12/2026: mở được bằng bàn phím (Tab rồi Enter)
         if (!o.title) o.title = o.dataset.ma + ' — bấm để mở Chi tiết mã';
       }
     });
@@ -123,6 +124,10 @@
     try { openChart(sym); } catch (e) { return; }
     // Đồng bộ luôn thanh tra cứu trên đỉnh, để hai chỗ không nói hai mã khác nhau.
     try { if (typeof nsiChonMa === 'function') nsiChonMa(sym, 'trang'); } catch (e) {}
+  });
+
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Enter' && ev.target.classList && ev.target.classList.contains('malink')) { ev.preventDefault(); ev.target.click(); }
   });
 
   // Bảng được vẽ lại mỗi lần đổi trang / sắp xếp lại cột -> phải đánh dấu lại.

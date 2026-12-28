@@ -1,18 +1,18 @@
 {
  "ma": "BSR",
- "cap_nhat": "2026-12-14",
- "ky_so_lieu": "BCTC Q3/2026",
+ "cap_nhat": "2026-12-29",
+ "ky_so_lieu": "BCTC Q3/2026 và ước 2026",
  "nguoi_viet": "Claude (Opus 5.5)",
- "tieu_de": "Lãi quý kỷ lục nhờ chênh lệch giá lọc dầu cao gấp 2–3 lần bình thường — năm 2027 chênh lệch hạ nhiệt và nhà máy còn dừng bảo dưỡng",
- "mot_cau": "BSR là cổ phiếu chu kỳ thuần túy: lợi nhuận 2026 đến từ chênh lệch giá sản phẩm lọc dầu cao bất thường. Chính công ty dự báo chênh lệch 2027 giảm khoảng 30%, cộng thêm đợt bảo dưỡng tổng thể, nên lợi nhuận năm sau có thể chỉ còn khoảng một nửa.",
+ "tieu_de": "Lợi nhuận 2026 đã qua đỉnh — công ty đặt kế hoạch 2027 giảm 82% và nhà máy dừng 32 ngày để bảo dưỡng",
+ "mot_cau": "BSR ước lãi trước thuế 2026 gần 28.500 tỷ, cao nhất lịch sử, nhưng phần lớn đã nằm trong 9 tháng đầu. Với biên lợi nhuận gộp 2027 về mức năm 2023, chúng tôi định giá 14,5 nghìn đồng, thấp hơn giá hiện tại khoảng 19%.",
  "muc": {
   "A": {
-   "so": "31,1 USD",
-   "nhan": "chênh lệch giá lọc dầu bình quân 9 tháng",
+   "so": "~28.500 tỷ",
+   "nhan": "lợi nhuận trước thuế 2026 (công ty ước)",
    "tone": "chu_y",
-   "tieu_de": "Lợi nhuận kỷ lục, nhưng đến từ một chu kỳ bất thường",
-   "noi_dung": "Quý 3 doanh thu 59.581 tỷ (+69%), lợi nhuận trước thuế 10.072 tỷ, LNST công ty mẹ 8.968 tỷ — quý lãi cao nhất lịch sử và là quý thứ ba liên tiếp lãi trên 7.000 tỷ. Nguồn gốc là chênh lệch giá giữa sản phẩm (xăng A95, dầu diesel, nhiên liệu bay) và dầu thô — gọi là crack spread — bình quân 9 tháng đạt 31,1 USD/thùng, gấp 1,8–3,4 lần bình quân 2025. Dòng tiền từ hoạt động kinh doanh 4 quý khoảng 19.500 tỷ, thấp hơn lãi khá nhiều vì vốn lưu động tăng theo giá dầu. Tiền mặt cuối quý 3 còn 1.758 tỷ (giữa năm 2025 khoảng 17.200 tỷ) khi công ty tập trung vốn cho dự án nâng cấp mở rộng nhà máy.",
-   "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · Znews · 24hmoney (gặp nhà đầu tư BSR)"
+   "tieu_de": "Năm kỷ lục, nhưng quý 4 đã hụt mạnh",
+   "noi_dung": "Quý 3 doanh thu 59.581 tỷ (+69%), LNST công ty mẹ 8.968 tỷ, quý thứ ba liên tiếp lợi nhuận trước thuế trên 7.000 tỷ. Cả năm 2026, công ty ước doanh thu 215.000 tỷ (+51%) và lợi nhuận trước thuế gần 28.500 tỷ (+375%). Trừ 9 tháng đã công bố (27.998 tỷ), quý 4 chỉ còn khoảng 500 tỷ; báo chí lại ghi quý 4 khoảng 2.590 tỷ, nên cần chờ báo cáo tài chính để biết số nào đúng. Theo cách nào thì quý 4 cũng thấp xa ba quý trước. Dòng tiền kinh doanh 4 quý khoảng 19.500 tỷ và tiền mặt cuối quý 3 còn 1.758 tỷ do công ty tập trung vốn cho dự án nâng cấp nhà máy.",
+   "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · Vietstock 28/12/2026 · Kinh tế Chứng khoán 28/12/2026"
   },
   "B": {
    "so": "6,5 triệu tấn",
@@ -23,35 +23,35 @@
    "nguon": "SHS (báo cáo lần đầu) · Báo Pháp Luật (Vietcap) · Vietstock"
   },
   "C": {
-   "so": "~30%",
-   "nhan": "crack spread 2027 giảm (công ty dự báo)",
+   "so": "5.012 tỷ",
+   "nhan": "kế hoạch lợi nhuận trước thuế 2027 (−82%)",
    "tone": "xau",
-   "tieu_de": "Hai yếu tố làm giảm lợi nhuận 2027: chênh lệch giá hạ nhiệt và bảo dưỡng tổng thể",
-   "noi_dung": "Ban lãnh đạo BSR dự báo crack spread năm 2027 khoảng 18–27 USD/thùng (bình quân 22,5 USD), thấp hơn 2026 khoảng 30%. Năm 2027 nhà máy còn thực hiện bảo dưỡng tổng thể lần thứ 6, thường dừng vận hành vài tuần và làm giảm sản lượng. Kịch bản cơ sở dự phóng lợi nhuận 2027 khoảng 16.671 tỷ, chỉ bằng khoảng một nửa 2026. Mốc ngắn hạn là quý 4: dự phóng của chúng tôi hàm ý lãi khoảng 8.984 tỷ, khả thi nếu crack spread giữ được; quá trình thoái vốn nhà nước dự kiến xong trước 11/3/2027 cũng có thể tạo áp lực cung cổ phiếu.",
-   "nguon": "24hmoney (gặp nhà đầu tư BSR) · DNSE · Stockbiz"
+   "tieu_de": "Kế hoạch 2027: chênh lệch giá lọc dầu hạ nhiệt và nhà máy dừng 32 ngày",
+   "noi_dung": "Kế hoạch 2027 được Petrovietnam chấp thuận gồm doanh thu 180.000 tỷ (−16%) và lợi nhuận trước thuế 5.012 tỷ, tương đương biên lợi nhuận gộp khoảng 2,9%. Hai nguyên nhân chính là crack spread hạ nhiệt (công ty dự báo 18–27 USD/thùng, bình quân 22,5 USD) và đợt bảo dưỡng tổng thể lần thứ 6 dừng nhà máy 32 ngày, kéo sản lượng từ 8,15 xuống 7,34 triệu tấn. Kế hoạch doanh nghiệp nhà nước thường thận trọng: năm 2026 ước vượt 38%. Vì vậy kịch bản cơ sở của chúng tôi cao hơn kế hoạch: biên gộp 6,6% bằng năm 2023, LNST công ty mẹ khoảng 10.387 tỷ. Sự kiện gần nhất là báo cáo quý 4 (cuối 1/2027) và tiến độ thoái vốn nhà nước trước 11/3/2027.",
+   "nguon": "Vietstock 28/12/2026 · Người Quan Sát 28/12/2026 · 24hmoney (gặp nhà đầu tư BSR)"
   },
   "D": {
-   "so": "+4%",
-   "nhan": "giá trị hợp lý 23,3 nghìn đồng",
-   "tone": "chu_y",
-   "tieu_de": "P/E 4 lần phản ánh lợi nhuận đỉnh chu kỳ",
-   "noi_dung": "Ở giá tham chiếu 22.500đ (10/12), BSR chỉ khoảng 4 lần lợi nhuận 4 quý gần nhất (P/E), có vẻ rất thấp, nhưng đó là lãi của năm crack spread cao nhất nhiều năm — P/E thấp ở đây là đặc trưng của đỉnh chu kỳ. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở (khoảng 3.329đ/cp) nhân P/E 7 — thấp hơn trung vị lịch sử 8,8 vì lợi nhuận ngành lọc dầu biến động rất mạnh: giá trị hợp lý 23,3 nghìn đồng, chỉ cao hơn giá khoảng 4%. DSC (Q3/2026) còn thận trọng hơn, cho giá mục tiêu 13.300đ với nhận định 2026 là đỉnh lợi nhuận.",
+   "so": "−19%",
+   "nhan": "giá trị hợp lý 14,5 nghìn đồng",
+   "tone": "xau",
+   "tieu_de": "P/E 3,2 lần trên lợi nhuận đỉnh, nhưng 8,6 lần trên lợi nhuận 2027",
+   "noi_dung": "Ở giá tham chiếu 17.800đ (28/12), BSR khoảng 3,2 lần lợi nhuận 4 quý gần nhất (P/E), thấp vì đó là lợi nhuận đỉnh chu kỳ. Tính trên EPS 2027 kịch bản cơ sở khoảng 2.074đ/cp, P/E là 8,6 lần. Chúng tôi áp dụng P/E 7, thấp hơn trung vị lịch sử 8,8 vì lợi nhuận ngành lọc dầu biến động rất mạnh: giá trị hợp lý 14,5 nghìn đồng, thấp hơn giá khoảng 19% và tương đương 0,87 lần giá trị sổ sách. So với bản trước (23,3 nghìn đồng), thay đổi đến từ dự phóng lợi nhuận 2027 giảm từ 16.671 xuống 10.387 tỷ. DSC đặt giá mục tiêu 13.300đ.",
    "nguon": "Mô hình định giá của chúng tôi · DSC (Q3/2026)"
   },
   "E": {
-   "so": "9,6 nghìn đồng",
-   "nhan": "giá trị nếu crack spread về bình thường (−57%)",
+   "so": "6,2 nghìn",
+   "nhan": "giá trị nếu lợi nhuận đúng kế hoạch (−65%)",
    "tone": "xau",
-   "tieu_de": "Rủi ro lớn: lợi nhuận về mức năm thường",
-   "noi_dung": "Kịch bản xấu: crack spread về quanh mức bình quân nhiều năm, doanh thu 2027 giảm 20%, biên gộp chỉ còn 6% và lãi khoảng 9.600 tỷ. Với P/E 5, giá trị hợp lý khoảng 9,6 nghìn đồng (−57%) — biên độ rủi ro rất rộng, đúng bản chất ngành lọc dầu. Ngoài ra còn rủi ro lỗ tồn kho nếu giá dầu đảo chiều nhanh (giá dầu đã đi xuống từ đỉnh tháng 10), và chi phí vốn lớn cho dự án nâng cấp làm tiền mặt mỏng đi. Dấu hiệu cảnh báo: crack spread bình quân quý dưới 20 USD/thùng.",
-   "nguon": "Mô hình định giá của chúng tôi · TCBS cập nhật ngành dầu khí Q3/2026"
+   "tieu_de": "Rủi ro chính: lợi nhuận 2027 chỉ đạt kế hoạch công ty",
+   "noi_dung": "Kịch bản xấu dùng đúng kế hoạch công ty: doanh thu 180.000 tỷ, lợi nhuận trước thuế 5.012 tỷ, LNST công ty mẹ khoảng 4.457 tỷ; với P/E 7, giá trị hợp lý khoảng 6,2 nghìn đồng (−65%), tức 0,37 lần giá trị sổ sách. Lịch sử cho thấy lợi nhuận có thể xuống thấp hơn nữa: năm 2024 biên gộp chỉ 0,4% và LNST công ty mẹ 631 tỷ. Rủi ro khác gồm lỗ tồn kho khi giá dầu giảm, thời gian dừng nhà máy kéo dài và nhu cầu vốn lớn cho dự án nâng cấp. Dấu hiệu cảnh báo: crack spread bình quân quý dưới 20 USD/thùng.",
+   "nguon": "Mô hình định giá của chúng tôi · BCTC 2018–2025 (Vietcap IQ)"
   },
   "F": {
-   "so": "Quan sát",
-   "nhan": "P/E thấp do lợi nhuận đỉnh chu kỳ",
-   "tone": "chu_y",
-   "tieu_de": "Cổ phiếu chu kỳ ở đỉnh — điểm mua phù hợp nằm ở pha đáy chu kỳ",
-   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá 4% trong khi kịch bản xấu thấp hơn giá tới 57%, nên rủi ro lệch hẳn về phía giảm. Mức giá hấp dẫn hơn là khi crack spread đã về vùng thấp và giá phản ánh lãi năm xấu, chứ không phải lúc lãi kỷ lục. Luận điểm (thận trọng) mất hiệu lực nếu crack spread năm 2027 giữ trên 27 USD/thùng — khi đó lợi nhuận 2027 sẽ gần kịch bản tốt. Cập nhật tiếp theo trước 15/2/2027.",
+   "so": "Tiêu cực",
+   "nhan": "định giá chưa phản ánh hết mức giảm lợi nhuận",
+   "tone": "xau",
+   "tieu_de": "Lợi nhuận qua đỉnh, định giá chưa có biên an toàn",
+   "noi_dung": "Chúng tôi hạ đánh giá từ QUAN SÁT xuống TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 19%, kịch bản tốt khoảng 26,4 nghìn đồng (+48%), kịch bản xấu khoảng 6,2 nghìn đồng (−65%). P/E thấp chủ yếu phản ánh lợi nhuận đỉnh chu kỳ, chưa phải định giá hấp dẫn. Mức giá có biên an toàn 15% so với giá trị cơ sở là khoảng 12.600đ. Luận điểm mất hiệu lực nếu crack spread bình quân nửa đầu 2027 giữ trên 27 USD/thùng hoặc lợi nhuận trước thuế quý 1/2027 vượt 5.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
    "nguon": "Tổng hợp của chúng tôi"
   }
  },
@@ -118,6 +118,14 @@
      "ngoai": "31,1 USD/thùng",
      "khop": "chu_y",
      "nguon": "24hmoney"
+    },
+    {
+     "chi_tieu": "LNTT 2026 (ước)",
+     "nsi": "9 tháng 27.998 tỷ",
+     "ngoai": "Cả năm gần 28.500 tỷ; riêng quý 4 báo ghi ~2.590 tỷ",
+     "khop": "lech",
+     "nguon": "Vietstock, Kinh tế Chứng khoán 28/12/2026",
+     "ghi": "Cả năm trừ 9 tháng ra khoảng 500 tỷ, không khớp 2.590 tỷ. Chờ BCTC quý 4."
     }
    ]
   },
@@ -125,7 +133,7 @@
    {
     "tieu_de": "Lợi nhuận 2026",
     "y": [
-     "3 quý liền lợi nhuận trước thuế > 7.000 tỷ; quý 3 kỷ lục.",
+     "Công ty ước LNTT 2026 gần 28.500 tỷ, doanh thu 215.000 tỷ.",
      "Crack spread 9 tháng 31,1 USD/thùng (gấp 1,8–3,4 lần 2025).",
      "Brent +26%, sản lượng bán +5%."
     ]
@@ -133,9 +141,9 @@
    {
     "tieu_de": "Năm 2027",
     "y": [
-     "Công ty dự báo crack spread 18–27 USD (bình quân 22,5, −30%).",
-     "Bảo dưỡng tổng thể lần thứ 6 (TA6).",
-     "Thoái vốn nhà nước trước 11/3/2027."
+     "Kế hoạch: doanh thu 180.000 tỷ, LNTT 5.012 tỷ, sản lượng 7,34 triệu tấn.",
+     "Dừng nhà máy 32 ngày để bảo dưỡng tổng thể lần thứ 6.",
+     "Công ty dự báo crack spread 18–27 USD (bình quân 22,5, −30%)."
     ]
    },
    {
@@ -151,8 +159,8 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "Kết quả kinh doanh quý 4/2026",
-    "dieu_kien": "LNST công ty mẹ ≈ 9.000 tỷ",
-    "tac_dong": "Biên gộp 2027 ±1 điểm ↔ thay đổi lớn",
+    "dieu_kien": "LNTT quý 4 ≥ 2.500 tỷ",
+    "tac_dong": "Xác nhận tốc độ giảm lợi nhuận",
     "neu_tre": "Lịch công bố cố định."
    },
    {
@@ -165,7 +173,7 @@
    {
     "khi": "2027",
     "su_kien": "Bảo dưỡng tổng thể TA6",
-    "dieu_kien": "Đúng thời gian dự kiến",
+    "dieu_kien": "Dừng không quá 32 ngày",
     "tac_dong": "Giảm sản lượng năm 2027",
     "neu_tre": "Kéo dài: lợi nhuận 2027 thấp hơn."
    }
@@ -180,69 +188,69 @@
     {
      "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
-      "9.598",
-      "16.671",
-      "24.778"
+      "4.457",
+      "10.387",
+      "16.497"
      ]
     },
     {
      "ten": "EPS 2027 (đ)",
      "gt": [
-      "1.917",
-      "3.329",
-      "4.948"
+      "890",
+      "2.074",
+      "3.294"
      ]
     },
     {
      "ten": "P/E",
      "gt": [
-      "5,0",
       "7,0",
-      "9,0"
+      "7,0",
+      "8,0"
      ]
     },
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      "9.600",
-      "23.300",
-      "44.500"
+      "6.200",
+      "14.500",
+      "26.400"
      ],
      "dam": true
     }
    ],
-   "ghi": ""
+   "ghi": "Xấu: đúng kế hoạch công ty. Cơ sở: biên gộp 6,6% như năm 2023. Tốt: biên gộp 9,0%, gần mức năm 2022."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 4,0 như ngày phát hành, trên số cơ sở 2027",
-    "gia_tri": "13.300",
-    "so_gia": "−41%",
-    "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
+    "tinh_huong": "Thị trường giữ P/E 3,2 như ngày phát hành, trên số cơ sở 2027",
+    "gia_tri": "6.600",
+    "so_gia": "−63%",
+    "ghi": "P/E thấp hiện tại không kéo dài được nếu lợi nhuận giảm."
    },
    {
-    "tinh_huong": "Kịch bản xấu: P/E 5,0",
-    "gia_tri": "9.600",
-    "so_gia": "−57%",
+    "tinh_huong": "Kịch bản xấu: đúng kế hoạch công ty, P/E 7,0",
+    "gia_tri": "6.200",
+    "so_gia": "−65%",
     "ghi": ""
    },
    {
-    "tinh_huong": "Cực đoan: số kịch bản xấu × P/E thấp nhất từ 2022 (2,60)",
-    "gia_tri": "5.000",
-    "so_gia": "−78%",
-    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan nhất nhiều năm."
+    "tinh_huong": "Cực đoan: kế hoạch công ty × P/E phân vị 10% lịch sử (3,5)",
+    "gia_tri": "3.100",
+    "so_gia": "−83%",
+    "ghi": "Cần cùng lúc lợi nhuận xấu và thị trường bi quan."
    },
    {
-    "tinh_huong": "Kịch bản tốt: P/E 9,0",
-    "gia_tri": "44.500",
-    "so_gia": "+98%",
-    "ghi": "Cần các giả định thuận lợi cùng xảy ra."
+    "tinh_huong": "Kịch bản tốt: P/E 8,0",
+    "gia_tri": "26.400",
+    "so_gia": "+48%",
+    "ghi": "Cần crack spread giữ cao dù nhà máy dừng 32 ngày."
    }
   ],
   "do_nhay": [
-   "P/E ±1 lần ↔ ±3,3 nghìn/cp",
-   "Biên gộp 2027 ±1 điểm % ↔ ±2,6 nghìn/cp",
-   "Doanh thu 2027 ±5% ↔ ±1,2 nghìn/cp",
+   "P/E ±1 lần ↔ ±2,1 nghìn/cp",
+   "Biên gộp 2027 ±1 điểm % ↔ ±2,2 nghìn/cp",
+   "Doanh thu 2027 ±5% ↔ ±0,7 nghìn/cp",
    "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
   ],
   "ctck": {
@@ -255,19 +263,31 @@
    ]
   },
   "bear": {
-   "gia_dinh": "Crack spread về mức bình quân nhiều năm; doanh thu 2027 −20%; biên gộp 6%; P/E 5.",
-   "ung_ho": "Chính BSR dự báo crack spread 2027 −30%; bảo dưỡng tổng thể 2027; giá dầu đi xuống từ đỉnh tháng 10; DSC cho 13.300đ.",
-   "phan_bac": "Nguồn cung lọc dầu thế giới còn hẹp; nhu cầu xăng dầu trong nước tăng; nhà máy chạy ổn định ở công suất cao.",
-   "tac_dong": "Lợi nhuận 2027 ~9.600 tỷ, giá trị ~9,6 nghìn đồng (−57%).",
+   "gia_dinh": "Lợi nhuận đúng kế hoạch công ty: doanh thu 180.000 tỷ, LNTT 5.012 tỷ; P/E 7.",
+   "ung_ho": "Kế hoạch do chính công ty lập; crack spread dự báo −30%; dừng nhà máy 32 ngày; quý 4 đã hụt mạnh; DSC cho 13.300đ.",
+   "phan_bac": "Kế hoạch thường thận trọng (2026 ước vượt 38%); nguồn cung lọc dầu thế giới còn hẹp; nhu cầu xăng dầu trong nước tăng.",
+   "tac_dong": "LNST công ty mẹ 2027 ~4.457 tỷ, giá trị ~6,2 nghìn đồng (−65%).",
    "xac_nhan": "Crack spread bình quân quý < 20 USD/thùng.",
    "bac_bo": "Crack spread giữ > 27 USD/thùng nửa đầu 2027."
   },
   "sai_khi": [
-   "Crack spread bình quân năm 2027 giữ trên 27 USD/thùng (khi đó chúng tôi quá thận trọng).",
-   "Lãi quý 1/2027 vẫn trên 7.000 tỷ."
+   "Crack spread bình quân nửa đầu 2027 giữ trên 27 USD/thùng (khi đó chúng tôi quá thận trọng).",
+   "LNTT quý 1/2027 vượt 5.000 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [
+   {
+    "ten": "Vietstock — BSR lập ba kỷ lục trong năm 2026; kế hoạch 2027 (28/12/2026)",
+    "url": "https://vietstock.vn/2026/12/bsr-lap-ba-ky-luc-trong-nam-2026-kien-tao-dong-luc-tang-truong-dai-han-737-1528331.htm"
+   },
+   {
+    "ten": "Người Quan Sát — mục tiêu lợi nhuận 2027 thấp hơn 82%",
+    "url": "https://nguoiquansat.vn/sau-nam-lai-ky-luc-28-500-ty-dong-bsr-dat-muc-tieu-loi-nhuan-2027-thap-hon-82-335724.html"
+   },
+   {
+    "ten": "Kinh tế Chứng khoán — BSR ước lãi gần 28.500 tỷ (28/12/2026)",
+    "url": "https://kinhtechungkhoan.vn/bsr-uoc-lai-gan-28500-ty-dong-trong-nam-2026-dat-muc-tieu-kinh-doanh-ra-sao-trong-2027"
+   },
    {
     "ten": "Znews — BSR quý III/2026: lợi nhuận quý cao kỷ lục",
     "url": "https://znews.vn/znews-post1693352.html"
@@ -290,26 +310,16 @@
   "loai": "pe",
   "cp": 5007.81,
   "ln": [
-   6668,
-   30008,
-   16671
+   600,
+   25345,
+   10387
   ],
   "buoc_ln": 100,
   "he": [
    3,
-   15,
+   12,
    7
   ],
   "buoc_he": 0.5
- },
- "tin_moi": [
-  {
-   "ngay": "2026-12-28",
-   "noi_dung": "BSR ước lợi nhuận trước thuế 2026 gần 28.500 tỷ. Báo ghi quý 4 khoảng 2.590 tỷ; trừ lùi từ số 9 tháng theo Vietcap IQ (27.998 tỷ) thì chỉ khoảng 500 tỷ. Kế hoạch 2027 là 5.012 tỷ (−82%), nhà máy dừng 32 ngày để bảo dưỡng.",
-   "tac_dong": "Theo cách nào thì quý 4 cũng thấp xa mốc khoảng 9.000 tỷ mà bài viết cần, và kế hoạch 2027 thấp hơn cả kịch bản xấu (LNST công ty mẹ 9.598 tỷ). Công ty thường đặt kế hoạch thận trọng, nhưng khoảng cách này quá lớn: giá trị hợp lý 23,3 nghìn đồng phải tính lại.",
-   "nguon": "Kinh tế Chứng khoán 28/12/2026",
-   "url": "https://kinhtechungkhoan.vn/bsr-uoc-lai-gan-28500-ty-dong-trong-nam-2026-dat-muc-tieu-kinh-doanh-ra-sao-trong-2027"
-  }
- ],
- "xem_lai": true
+ }
 }

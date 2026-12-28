@@ -1,0 +1,239 @@
+{
+ "ma": "VCK",
+ "ten": "Công ty Cổ phần Chứng khoán VPS",
+ "nganh": "Chứng khoán",
+ "san": "HOSE",
+ "cap_nhat": "2026-12-29",
+ "ky_so_lieu": "BCTC Q3/2026",
+ "lam_lai": "Sau BCTC Q4/2026 (khoảng cuối 1/2027)",
+ "nguoi_viet": "Claude (Opus 5.6)",
+ "ban": "chinh_thuc",
+ "gia_tham_chieu": 25000.0,
+ "ngay_gia": "2026-12-28",
+ "tieu_de": "Vẫn số một thị phần, nhưng thị phần HOSE giảm từ 17% xuống 11,5% trong một năm và lãi môi giới gần như không còn",
+ "tom_tat": "LNTT 2026E ~5.144 tỷ, cơ sở 2027 5.550 tỷ, P/B 1,40 → 21,0 nghìn đ (−16%).",
+ "thong_tin": {
+  "cp_luu_hanh_trieu": 2434.9,
+  "lnst_ttm_ty": null,
+  "von_csh_ty": 32074
+ },
+ "dinh_gia": {
+  "phuong_phap": "P/B × giá trị sổ sách cuối 2027E · lợi nhuận chưa đủ ổn định để dùng P/E",
+  "xau": {
+   "gia": 16000,
+   "eps": 14559,
+   "pe": 1.1
+  },
+  "co_so": {
+   "gia": 21000,
+   "eps": 14993,
+   "pe": 1.4
+  },
+  "tot": {
+   "gia": 26900,
+   "eps": 15374,
+   "pe": 1.75
+  }
+ },
+ "du_phong": {
+  "cot": [
+   "2025A",
+   "2026E",
+   "2027E"
+  ],
+  "dong": [
+   {
+    "ten": "LNTT (tỷ)",
+    "gt": [
+     4457,
+     5144,
+     5550
+    ]
+   },
+   {
+    "ten": "LNST công ty mẹ (tỷ)",
+    "gt": [
+     null,
+     4113,
+     4440
+    ],
+    "dam": true
+   },
+   {
+    "ten": "Sổ sách/cp cuối kỳ (đ)",
+    "gt": [
+     null,
+     13534,
+     14993
+    ]
+   },
+   {
+    "ten": "P/B tại giá hiện tại",
+    "gt": [
+     null,
+     null,
+     null
+    ],
+    "dv": "x",
+    "may_tinh": true,
+    "goc": "Sổ sách"
+   }
+  ],
+  "ghi": "2026E = 9 tháng đã công bố + quý 4 ước tính. Tính theo 2434,9 triệu cổ phiếu."
+ },
+ "trang2": {
+  "gia_dinh": [
+   {
+    "bien": "LNTT 2027",
+    "xau": "3.900 tỷ",
+    "co_so": "5.550 tỷ",
+    "tot": "7.000 tỷ",
+    "can_cu": "2025: ~4.457 tỷ; 2026E 5.144 tỷ; kế hoạch 2026 5.750 tỷ"
+   },
+   {
+    "bien": "P/B",
+    "xau": "1,10",
+    "co_so": "1,40",
+    "tot": "1,75",
+    "can_cu": "ROE 2027 lần lượt 9,1% · 12,8% · 15,9%"
+   }
+  ],
+  "nguon": [
+   {
+    "ten": "Mekong ASEAN — lợi nhuận VPS thấp nhất 5 quý",
+    "url": "https://mekongasean.vn/loi-nhuan-cua-vps-thap-nhat-5-quy-mang-moi-gioi-giam-manh-60888.html"
+   },
+   {
+    "ten": "Báo Đầu tư — VPS lãi 3.233 tỷ trong 9 tháng",
+    "url": "https://baodautu.vn/chung-khoan-vps-bao-lai-3233-ty-dong-trong-9-thang-d728612.html"
+   },
+   {
+    "ten": "CafeF — nhân sự VPS giảm 286 người trong quý 3",
+    "url": "https://cafef.vn/gan-300-nhan-vien-tai-mot-cong-ty-chung-khoan-nghi-viec-trong-quy-3-188261027003507821.chn"
+   },
+   {
+    "ten": "CafeF — thị phần VPS quý 3/2026",
+    "url": "https://cafef.vn/vps-quy-iii-2026-tich-luy-nen-tang-kien-tao-tuong-lai-188261008154649263.chn"
+   }
+  ]
+ },
+ "so_nganh": {
+  "chi_so": "P/B",
+  "tieu_chi": "P/B tại 28/12/2026 (tính từ BCTC quý 3) · cùng ngành",
+  "ma": [
+   {
+    "ma": "SSI",
+    "pe": 1.23
+   },
+   {
+    "ma": "TCX",
+    "pe": 1.55
+   },
+   {
+    "ma": "HCM",
+    "pe": 2.14
+   },
+   {
+    "ma": "VIX",
+    "pe": 0.81
+   },
+   {
+    "ma": "VCI",
+    "pe": 1.01
+   },
+   {
+    "ma": "VND",
+    "pe": 0.79
+   }
+  ],
+  "ghi": "Chỉ để định vị, không dùng làm giá mục tiêu."
+ },
+ "luan_diem": [
+  {
+   "so": "−20%",
+   "nhan": "lợi nhuận trước thuế quý 3",
+   "tieu_de": "Lợi nhuận quý thấp nhất 5 quý",
+   "noi_dung": "Quý 3 doanh thu hoạt động 2.076 tỷ (−23%), lợi nhuận trước thuế 1.119 tỷ (−20%) và lợi nhuận sau thuế 894 tỷ (−21%), thấp nhất trong 5 quý. Lũy kế 9 tháng vẫn tăng: lợi nhuận trước thuế 4.044 tỷ (+27%), lợi nhuận sau thuế 3.233 tỷ (+26%), đạt 70% kế hoạch năm. Động lực là lãi cho vay ký quỹ 2.926 tỷ (+68%), bù cho doanh thu môi giới 2.122 tỷ (−26%). Chất lượng lợi nhuận vì vậy đang dịch từ phí môi giới sang lãi cho vay.",
+   "nguon": "Mekong ASEAN · Báo Đầu tư"
+  },
+  {
+   "so": "−16%",
+   "nhan": "giá trị hợp lý 21,0 nghìn đồng",
+   "tieu_de": "P/B 1,9, cao hơn các công ty cùng quy mô",
+   "noi_dung": "Ở giá tham chiếu 25.000đ (28/12), VCK bằng khoảng 1,90 lần giá trị sổ sách (P/B), cao hơn SSI (1,23) và TCX (1,55). Chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 14.993đ/cp × 1,4 = 21,0 nghìn đồng, thấp hơn giá khoảng 16%. Mức P/B 1,4 tương ứng với ROE 2027 khoảng 13% và phần cộng thêm cho vị trí dẫn đầu thị phần. Để P/B 1,9 hợp lý, ROE cần quay lại trên 17%, trong khi vốn chủ lớn và dư nợ ký quỹ giảm đang kéo ROE đi xuống.",
+   "nguon": "Mô hình định giá của chúng tôi"
+  },
+  {
+   "so": "16,0 nghìn",
+   "nhan": "giá trị nếu thị phần tiếp tục giảm (−36%)",
+   "tieu_de": "Rủi ro: thị phần, thanh khoản và cạnh tranh phí",
+   "noi_dung": "Kịch bản xấu giả định thị phần tiếp tục giảm và thanh khoản thấp kéo dài, lợi nhuận trước thuế 2027 còn 3.900 tỷ và P/B 1,1: giá trị hợp lý khoảng 16,0 nghìn đồng (−36%). Các công ty chứng khoán thuộc ngân hàng đang tăng vốn nhanh và cạnh tranh trực tiếp bằng phí thấp, lãi vay ký quỹ thấp. Mặt an toàn là bảng cân đối: vốn chủ 32.074 tỷ chiếm 66% tổng tài sản, danh mục đầu tư chủ yếu là chứng chỉ tiền gửi và trái phiếu. Dấu hiệu cảnh báo: thị phần HOSE xuống dưới 10% hoặc mất vị trí số một vào tay SSI.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đầu tư"
+  }
+ ],
+ "catalyst": [
+  {
+   "thoi_diem": "Cuối 1/2027",
+   "loai": "hai_chieu",
+   "tieu_de": "Kết quả kinh doanh quý 4/2026",
+   "noi_dung": "LNTT quý 4 ≥ 1.300 tỷ",
+   "tac_dong": "—",
+   "tac_dong_ghi": "P/B ±0,1 ↔ ±1,5 nghìn/cp",
+   "theo_doi": "Lịch công bố cố định."
+  },
+  {
+   "thoi_diem": "Đầu 1/2027",
+   "loai": "hai_chieu",
+   "tieu_de": "Công bố thị phần môi giới quý 4",
+   "noi_dung": "Thị phần HOSE ngừng giảm",
+   "tac_dong": "—",
+   "tac_dong_ghi": "Quyết định P/B hợp lý",
+   "theo_doi": "Giảm tiếp: nghiêng về kịch bản xấu."
+  },
+  {
+   "thoi_diem": "Liên tục",
+   "loai": "rui_ro",
+   "tieu_de": "Rủi ro: thị phần, thanh khoản và cạnh tranh phí",
+   "noi_dung": "Thị phần tiếp tục giảm; LNTT 2027 còn 3.900 tỷ; P/B 1,1.",
+   "tac_dong": "Giá trị ~16,0 nghìn đồng (−36%).",
+   "tac_dong_ghi": "",
+   "theo_doi": "Thị phần HOSE dưới 10%.",
+   "muc": 2
+  }
+ ],
+ "lop_nsi": {
+  "khau5": {
+   "ky_vong_ngam": "P/B 1,90 lần; cơ sở −16%.",
+   "nguoi_ban": "—",
+   "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
+   "phep_thu": "Thị phần HOSE dưới 10%.",
+   "ket_luan": "Giá trị ~16,0 nghìn đồng (−36%)."
+  },
+  "bon_dk": [
+   {
+    "dk": "Lợi nhuận lõi tăng thật",
+    "kq": "mot_phan",
+    "gt": "Lãi cho vay 9 tháng +68%; doanh thu môi giới −26%."
+   },
+   {
+    "dk": "Tăng trưởng không chậm lại",
+    "kq": "truot",
+    "gt": "LNTT quý 3 −20%."
+   },
+   {
+    "dk": "Lý do giảm nằm ngoài doanh nghiệp",
+    "kq": "mot_phan",
+    "gt": "Thanh khoản giảm 58%, nhưng thị phần cũng giảm."
+   },
+   {
+    "dk": "Giá đã ổn định",
+    "kq": "truot",
+    "gt": "Giá sát đáy 52 tuần (24.350đ)."
+   }
+  ],
+  "sai_khi": [
+   "Thị phần HOSE quay lại trên 14%.",
+   "LNTT vượt 1.700 tỷ mỗi quý trong hai quý liền."
+  ]
+ }
+}

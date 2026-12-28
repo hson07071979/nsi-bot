@@ -3,21 +3,21 @@
  "ten": "Công ty Cổ phần Lọc hóa dầu Bình Sơn",
  "nganh": "Lọc dầu",
  "san": "HOSE",
- "cap_nhat": "2026-12-11",
- "ky_so_lieu": "BCTC Q3/2026",
+ "cap_nhat": "2026-12-29",
+ "ky_so_lieu": "BCTC Q3/2026 + ước 2026 và kế hoạch 2027 (28/12/2026)",
  "lam_lai": "Sau BCTC Q4/2026 (khoảng cuối 1/2027)",
  "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
  "ban": "chinh_thuc",
- "gia_tham_chieu": 22500.0,
- "ngay_gia": "2026-12-10",
- "tieu_de": "Lãi 9 tháng gần 25.000 tỷ — đỉnh crack spread; năm 2027 còn bảo dưỡng tổng thể",
- "tom_tat": "LN cổ đông 2026E ~33.883 tỷ (+550%). Cơ sở 2027: 16.671 tỷ (−51%), P/E 7 → 23,3 nghìn đ (+3,6%). ",
+ "gia_tham_chieu": 17800.0,
+ "ngay_gia": "2026-12-28",
+ "tieu_de": "Lợi nhuận 2026 đã qua đỉnh từ quý 4; kế hoạch 2027 giảm 82%, nhà máy dừng 32 ngày",
+ "tom_tat": "LN cổ đông 2026E ~25.345 tỷ (+386%). Cơ sở 2027: 10.387 tỷ (−59%), P/E 7 → 14,5 nghìn đ (−18,5%). ",
  "luan_diem": [
   {
-   "so": "4,0",
+   "so": "3,2",
    "nhan": "P/E hiện tại (lần)",
-   "tieu_de": "P/E trên mức thấp 10% lịch sử",
-   "noi_dung": "P/E từ 10/2022 có trung vị 8,8, mức thấp 10% 3,5; nay 4,0. LN cổ đông 4 quý 27.961 tỷ, ROE 39,7%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%.",
+   "tieu_de": "P/E dưới mức thấp 10% lịch sử, trên lợi nhuận đỉnh",
+   "noi_dung": "P/E từ 10/2022 có trung vị 8,8, mức thấp 10% 3,5; nay 3,2. LN cổ đông 4 quý 27.961 tỷ, ROE 39,7%. Định giá thấp so với lịch sử chỉ là bối cảnh — mặt bằng cũ hình thành khi lãi tiết kiệm ~5%, nay 8,3%.",
    "nguon": "NSI tính từ BCTC + vốn hóa"
   },
   {
@@ -28,10 +28,10 @@
    "nguon": "Znews · Vietnam News · DSC · Tạp chí Công Thương"
   },
   {
-   "so": "23,3",
+   "so": "14,5",
    "nhan": "giá trị cơ sở 12 tháng (nghìn đ)",
-   "tieu_de": "P/E 7: +3,6% so với giá",
-   "noi_dung": "EPS 2027E 3.329 đ × P/E 7 = 23,3 nghìn. Xấu 9,6 (P/E 5); tốt 44,5 (P/E 9).",
+   "tieu_de": "P/E 7: −18,5% so với giá",
+   "noi_dung": "EPS 2027E 2.074 đ × P/E 7 = 14,5 nghìn. Xấu 6,2 (đúng kế hoạch công ty, P/E 7); tốt 26,4 (P/E 8).",
    "nguon": "mô hình"
   }
  ],
@@ -40,7 +40,7 @@
    "thoi_diem": "Cuối 1/2027",
    "loai": "hai_chieu",
    "tieu_de": "KQKD Q4/2026",
-   "noi_dung": "Mô hình cần LN cổ đông Q4 ~8.984 tỷ (cùng kỳ 3.062). Lệch quá 15% thì làm lại mô hình.",
+   "noi_dung": "Ước cả năm trừ 9 tháng: LN cổ đông Q4 chỉ khoảng 446 tỷ (cùng kỳ 3.062); báo chí ghi LNTT quý 4 khoảng 2.590 tỷ. BCTC sẽ cho biết số nào đúng.",
    "tac_dong": "±1,2 nghìn đ/cp",
    "tac_dong_ghi": "mỗi 5% doanh thu 2027",
    "theo_doi": "LN Q4, biên gộp"
@@ -77,11 +77,11 @@
  ],
  "lop_nsi": {
   "khau5": {
-   "ky_vong_ngam": "Ở 22,5 nghìn, P/E 4,0 lần. Giá trị cơ sở cao hơn giá 4%: thị trường đang trả như thể lợi nhuận hoặc hệ số định giá sẽ thấp hơn mô hình.",
+   "ky_vong_ngam": "Ở 17,8 nghìn, P/E 3,2 lần trên lợi nhuận 4 quý, nhưng 8,6 lần trên cơ sở 2027. Giá trị cơ sở thấp hơn giá 19%.",
    "nguoi_ban": "Dòng tiền rời thị trường khi lãi tiết kiệm lên 8,3%.",
    "tin_xau_ke_tiep": "KQKD Q4/2026 (cuối 1/2027).",
    "phep_thu": "Nếu tin xấu ra mà giá không thủng đáy 52 tuần trên khối lượng lớn → tin xấu đã vào giá.",
-   "ket_luan": "Kịch bản cơ sở +3,6%; kịch bản xấu −57,3%."
+   "ket_luan": "Kịch bản cơ sở −18,5%; kịch bản xấu −65,2%."
   },
   "bon_dk": [
    {
@@ -92,7 +92,7 @@
    {
     "dk": "Tăng trưởng không chậm lại",
     "kq": "truot",
-    "gt": "2026E +550%; 2027E cơ sở −51%."
+    "gt": "2026E +386%; 2027E cơ sở −59%; kế hoạch công ty −82%."
    },
    {
     "dk": "Lý do giảm nằm ngoài doanh nghiệp",
@@ -105,7 +105,7 @@
     "gt": "Máy NSI chưa xác nhận nền giá — xem trang Chi tiết mã."
    }
   ],
-  "bay_dinh": "Đúng bẫy đỉnh chu kỳ: P/E 4 lần trên lợi nhuận đỉnh. Mô hình hạ biên gộp 2027 ~8 điểm và P/E 7.",
+  "bay_dinh": "Đúng bẫy đỉnh chu kỳ: P/E 3,2 lần trên lợi nhuận đỉnh. Mô hình hạ biên gộp 2027 từ 13% về 6,6% và P/E 7.",
   "sai_khi": [
    "Biên gộp quý dưới 5%."
   ]
@@ -118,19 +118,19 @@
  "dinh_gia": {
   "phuong_phap": "P/E × LN cổ đông 2027E · P/E neo vào lãi suất",
   "xau": {
-   "gia": 9600,
-   "eps": 1917,
-   "pe": 5
+   "gia": 6200,
+   "eps": 890,
+   "pe": 7
   },
   "co_so": {
-   "gia": 23300,
-   "eps": 3329,
+   "gia": 14500,
+   "eps": 2074,
    "pe": 7
   },
   "tot": {
-   "gia": 44500,
-   "eps": 4948,
-   "pe": 9
+   "gia": 26400,
+   "eps": 3294,
+   "pe": 8
   }
  },
  "du_phong": {
@@ -144,16 +144,16 @@
     "ten": "Doanh thu (tỷ)",
     "gt": [
      141582,
-     223725,
-     205827
+     215000,
+     180000
     ]
    },
    {
     "ten": "Biên gộp (%)",
     "gt": [
      4.3,
-     17.0,
-     9.0
+     13.2,
+     6.6
     ],
     "dv": "%"
    },
@@ -161,8 +161,8 @@
     "ten": "LN cổ đông (tỷ)",
     "gt": [
      5215,
-     33883,
-     16671
+     25345,
+     10387
     ],
     "dam": true
    },
@@ -170,8 +170,8 @@
     "ten": "Tăng trưởng",
     "gt": [
      null,
-     549.7,
-     -50.8
+     386.0,
+     -59.0
     ],
     "dv": "pct"
    },
@@ -179,8 +179,8 @@
     "ten": "EPS (đ)",
     "gt": [
      1041,
-     6767,
-     3329
+     5061,
+     2074
     ]
    },
    {
@@ -194,7 +194,7 @@
     "may_tinh": true
    }
   ],
-  "ghi": "2026E = 9 tháng BCTC + Q4 ước tính. EPS theo 5.007,3 triệu cổ phiếu."
+  "ghi": "2026E theo ước của công ty (LNTT gần 28.500 tỷ), quy ra LNST công ty mẹ bằng tỷ lệ 9 tháng (88,9%). EPS theo 5.007,8 triệu cổ phiếu."
  },
  "trang2": {
   "du_phong_mang": {
@@ -211,8 +211,8 @@
        "ten": "Doanh thu (tỷ)",
        "gt": [
         141582,
-        223725,
-        205827
+        215000,
+        180000
        ],
        "tang": true
       },
@@ -220,8 +220,8 @@
        "ten": "Lãi gộp (tỷ)",
        "gt": [
         6114,
-        38087,
-        18573
+        28487,
+        11880
        ],
        "tang": true
       },
@@ -229,8 +229,8 @@
        "ten": "Biên gộp (%)",
        "gt": [
         4.3,
-        17.0,
-        9.0
+        13.2,
+        6.6
        ]
       },
       {
@@ -238,7 +238,7 @@
        "gt": [
         1577,
         1992,
-        1832
+        1800
        ]
       },
       {
@@ -246,15 +246,15 @@
        "gt": [
         1468,
         2005,
-        2005
+        1600
        ]
       },
       {
        "ten": "LNTT (tỷ)",
        "gt": [
         6005,
-        38100,
-        18746
+        28500,
+        11680
        ],
        "tang": true
       },
@@ -262,8 +262,8 @@
        "ten": "LN cổ đông (tỷ)",
        "gt": [
         5215,
-        33883,
-        16671
+        25345,
+        10387
        ],
        "tang": true,
        "dam": true
@@ -271,7 +271,7 @@
      ]
     }
    ],
-   "ghi": "Q4/2026E: DT 59.508 tỷ, biên gộp 17,0% → LN cổ đông 8.984 tỷ."
+   "ghi": "Quý 4/2026 suy ra từ ước cả năm trừ 9 tháng: LNST công ty mẹ khoảng 446 tỷ."
   },
   "dinh_gia_phan": {
    "cot": [
@@ -283,33 +283,33 @@
     {
      "ten": "LN cổ đông 2027E (tỷ)",
      "gt": [
-      9598,
-      16671,
-      24778
+      4457,
+      10387,
+      16497
      ]
     },
     {
      "ten": "EPS 2027E (đ)",
      "gt": [
-      1917,
-      3329,
-      4948
+      890,
+      2074,
+      3294
      ]
     },
     {
      "ten": "P/E",
      "gt": [
-      5,
       7,
-      9
+      7,
+      8
      ]
     },
     {
      "ten": "Giá trị mỗi cổ phiếu (đ)",
      "gt": [
-      9600,
-      23300,
-      44500
+      6200,
+      14500,
+      26400
      ],
      "dam": true
     }
@@ -319,76 +319,76 @@
   "do_nhay": [
    {
     "bien": "P/E ±1 lần",
-    "gt": 3329
+    "gt": 2074
    },
    {
     "bien": "Biên gộp 2027 ±1 điểm %",
-    "gt": 2558
+    "gt": 2240
    },
    {
     "bien": "Doanh thu 2027 ±5%",
-    "gt": 1154
+    "gt": 740
    },
    {
     "bien": "Chi phí bán hàng + QL ±5%",
-    "gt": 114
+    "gt": 110
    }
   ],
   "gia_dinh": [
    {
     "bien": "Doanh thu 2027",
-    "xau": "−20%",
-    "co_so": "−8%",
-    "tot": "+3%",
-    "can_cu": "2026E 223.725 tỷ"
+    "xau": "180.000 tỷ",
+    "co_so": "180.000 tỷ",
+    "tot": "205.000 tỷ",
+    "can_cu": "Kế hoạch công ty 180.000 tỷ; ước 2026 215.000 tỷ"
    },
    {
     "bien": "Biên gộp 2027",
-    "xau": "6,0%",
-    "co_so": "9,0%",
-    "tot": "12,0%",
-    "can_cu": "2026E 17,0%"
+    "xau": "2,9%",
+    "co_so": "6,6%",
+    "tot": "9,0%",
+    "can_cu": "Xấu: suy từ kế hoạch LNTT 5.012 tỷ; cơ sở: bằng năm 2023; năm 2022 là 9,6%"
    },
    {
     "bien": "Tài chính, liên kết, khác",
-    "xau": "1.604 tỷ",
-    "co_so": "2.005 tỷ",
-    "tot": "2.206 tỷ",
-    "can_cu": "2026E 2.005 tỷ"
+    "xau": "1.600 tỷ",
+    "co_so": "1.600 tỷ",
+    "tot": "2.000 tỷ",
+    "can_cu": "2026E 2.005 tỷ; tiền gửi giảm do đầu tư nhà máy"
    },
    {
     "bien": "P/E",
-    "xau": "5",
+    "xau": "7",
     "co_so": "7",
-    "tot": "9",
-    "can_cu": "Thấp 10% lịch sử 3,5, trung vị 8,8"
+    "tot": "8",
+    "can_cu": "Phân vị 10% lịch sử 3,5, trung vị 8,8"
    }
   ],
   "cau_noi": {
    "dau": [
     "2026E",
-    33883
+    25345
    ],
    "cuoi": [
     "2027E",
-    16671
+    10387
    ],
    "buoc": [
     [
      "Doanh thu (giữ biên 2026E)",
-     -2710
+     -4124
     ],
     [
      "Biên gộp",
-     -14644
+     -10645
     ],
     [
      "Bán hàng, quản lý",
-     142
+     171
     ],
     [
      "Tài chính, liên kết, khác",
-     0
+     -360
     ]
    ]
   },
@@ -405,17 +405,17 @@
    {
     "ky": "Q4/2026",
     "cung_ky": 3062,
-    "xau": 7636,
-    "co_so": 8984,
-    "tot": 10332,
+    "xau": null,
+    "co_so": 446,
+    "tot": 2303,
     "thuc_te": null
    },
    {
     "ky": "Cả năm 2026",
     "cung_ky": 5215,
-    "xau": 32535,
-    "co_so": 33883,
-    "tot": 35231,
+    "xau": null,
+    "co_so": 25345,
+    "tot": 27202,
     "thuc_te": null
    }
   ],
@@ -699,6 +699,10 @@
   },
   "nguon": [
    {
+    "ten": "Vietstock — ước 2026 và kế hoạch 2027",
+    "url": "https://vietstock.vn/2026/12/bsr-lap-ba-ky-luc-trong-nam-2026-kien-tao-dong-luc-tang-truong-dai-han-737-1528331.htm"
+   },
+   {
     "ten": "Znews — Q3 kỷ lục",
     "url": "https://znews.vn/znews-post1693352.html"
    },
@@ -750,10 +754,10 @@
   "gt": [
    [
     5215,
-    33883,
-    9598,
-    16671,
-    24778
+    25345,
+    4457,
+    10387,
+    16497
    ]
   ],
   "ghi": "Ba cột cuối là ba kịch bản năm 2027."

@@ -1236,7 +1236,7 @@ function veDauCT(time) {
     ${p == null ? '' : `<span style="color:${m}">${p >= 0 ? '+' : ''}${dec(p, 2)}%</span>`}
     <span class="ohd">${b.time.split('-').reverse().join('/')}</span>
     <span class="ohvol"><span class="ohk">KL</span><span>${tr(b.value)}</span>
-    <span class="ohk" style="color:${CT.M ? CT.M.s4 : ''}">TB KL 20</span><span>${tb ? tr(tb) : '—'}</span>
+    <span class="ohk"><i style="display:inline-block;width:10px;height:2px;margin-right:4px;vertical-align:middle;background:${CT.M ? CT.M.s4 : ''}"></i>TB KL 20</span><span>${tb ? tr(tb) : '—'}</span>
     ${tl == null ? '' : `<span class="${tl >= 100 ? 'pos' : 'muted'}">${tl.toFixed(0)}%</span>`}
     <span class="ohk">GTGD≈</span><span>${gt >= 1 ? dec(gt, 1) : dec(gt, 2)} tỷ</span></span>`;
 }
