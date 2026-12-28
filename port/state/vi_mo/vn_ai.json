@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-21",
- "luc": "2026-12-21T12:57+07:00",
+ "ngay": "2026-12-28",
+ "luc": "2026-12-28T08:05+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -8,37 +8,31 @@
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {},
  "loai": {
-  "ls_huy_dong_vn": "thiếu",
-  "ls_cho_vay_vn": "thiếu",
-  "ls_lien_nh_vn": "thiếu",
   "tin_dung_vn": "thiếu",
-  "tpcp_10y_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
  "bien": {
   "ls_huy_dong_vn": {
    "ten": "Lãi suất huy động VN (12 tháng)",
    "dv": "%/năm",
-   "gia_tri": 5.5,
+   "gia_tri": 5.4,
    "ky": "12/2026",
-   "ngay": "2026-12-13",
+   "ngay": "2026-12-28",
    "xu_huong": "ngang",
    "xu_huong_tu": "model",
-   "ly_do": "Lãi suất Vietcombank cao nhất 5,5%/năm theo tin mới nhất. — tin: \"Lãi suất Vietcombank cao nhất 5,5%/năm, gửi 550 triệu đồng nhận lãi 132 triệu đồng - Laodong.vn\"",
-   "nguon": "Laodong.vn 2026-12-13 (tin RSS)",
-   "loi": "2026-12-21: thiếu — giữ số cũ"
+   "ly_do": "Trung vị niêm yết tại quầy của 4 ngân hàng quốc doanh 5.4%.",
+   "nguon": "Bảng niêm yết các ngân hàng"
   },
   "ls_cho_vay_vn": {
    "ten": "Lãi suất cho vay VN",
    "dv": "%/năm",
-   "gia_tri": 10.35,
-   "ky": "12/2026",
-   "ngay": "2026-12-01",
-   "xu_huong": "giam",
+   "gia_tri": 12.0,
+   "ky": "2026",
+   "ngay": "2026-12-27",
+   "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm. — tin: \"Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm - Báo Thanh Niên\"",
-   "nguon": "Báo Thanh Niên 2026-12-01 (tin RSS)",
-   "loi": "2026-12-21: thiếu — giữ số cũ"
+   "ly_do": "Lãi suất cho vay bình quân lên sát 12%/năm. — tin: \"Lãi suất cho vay bình quân lên sát 12%/năm, ngân hàng nào cho vay rẻ nhất? - Tin tức 24h\"",
+   "nguon": "Tin tức 24h 2026-12-27 (tin RSS)"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
@@ -49,8 +43,7 @@
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Ngân hàng Nhà nước, số ngày 24/12/2026.",
-   "nguon": "Ngân hàng Nhà nước",
-   "truc_tiep": true
+   "nguon": "Ngân hàng Nhà nước"
   },
   "tin_dung_vn": {
    "ten": "Tăng trưởng tín dụng VN",
@@ -62,18 +55,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
    "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
-   "loi": "2026-12-21: thiếu — giữ số cũ"
+   "loi": "2026-12-28: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 86.9,
+   "gia_tri": 90.5,
    "ky": "2026",
-   "ngay": "2026-12-18",
+   "ngay": "2026-12-27",
    "xu_huong": "tang",
-   "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Giải ngân vốn đầu tư công cả nước đạt 86,9% kế hoạch năm — tin: \"Infographics: Giải ngân vốn đầu tư công cả nước đạt 86,9% kế hoạch năm - Thời báo Tài chính Việt Nam\"",
-   "nguon": "Thời báo Tài chính Việt Nam 2026-12-18 (tin RSS)"
+   "xu_huong_tu": "model",
+   "ly_do": "Giải ngân vốn đầu tư công cả nước đạt 90,5% kế hoạch. — tin: \"Giải ngân vốn đầu tư công cả nước đạt 90,5% kế hoạch - Báo Thanh Hóa\"",
+   "nguon": "Báo Thanh Hóa 2026-12-27 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -83,7 +76,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
+   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước, cao hơn mức tăng của tháng trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -94,7 +87,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Tổng mức bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ.",
+   "ly_do": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng 11 tháng năm 2026 tăng 13,9% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "xuat_khau_vn": {
@@ -105,7 +98,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Kim ngạch xuất khẩu hàng hoá 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
+   "ly_do": "Kim ngạch xuất khẩu hàng hóa 11 tháng năm 2026 tăng 31,0% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "pmi_vn": {
@@ -116,7 +109,7 @@
    "ngay": "2026-12-01",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
+   "ly_do": "PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng. — tin: \"PMI tháng 11/2026 đạt 52,1 điểm, ngành sản xuất Việt Nam duy trì đà tăng trưởng - VnEconomy\"",
    "nguon": "VnEconomy 2026-12-01 (tin RSS)"
   },
   "fdi_vn": {
@@ -127,7 +120,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng 13,6% so với cùng kỳ.",
+   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng so với mức thực hiện cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
@@ -138,8 +131,20 @@
    "ngay": "2026-12-16",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "GDP Việt Nam tăng 9,95% trong quý III — tin: \"GDP Việt Nam tăng 9,95% trong quý III: Giám đốc Quốc gia ADB tại Việt Nam chỉ rõ động lực khó lặp lại năm 2027 - Người Quan Sát\"",
+   "ly_do": "GDP Việt Nam tăng 9,95% trong quý III. — tin: \"GDP Việt Nam tăng 9,95% trong quý III: Giám đốc Quốc gia ADB tại Việt Nam chỉ rõ động lực khó lặp lại năm 2027 - Người Quan Sát\"",
    "nguon": "Người Quan Sát 2026-12-16 (tin RSS)"
+  },
+  "tpcp_10y_vn": {
+   "ten": "Lợi suất trái phiếu Chính phủ VN 10 năm",
+   "dv": "%/năm",
+   "gia_tri": 4.39,
+   "ky": "25/12/2026",
+   "ngay": "2026-12-25",
+   "xu_huong": "ngang",
+   "xu_huong_tu": "model",
+   "ly_do": "VIRA, bản tin hằng ngày, số ngày 25/12/2026.",
+   "nguon": "VIRA, bản tin hằng ngày",
+   "truc_tiep": true
   },
   "von_ngoai_vn": {
    "ten": "Dòng vốn ngoại vào chứng khoán VN",
@@ -151,18 +156,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng. — tin: \"[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử\"",
    "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)",
-   "loi": "2026-12-21: thiếu — giữ số cũ"
-  },
-  "tpcp_10y_vn": {
-   "ten": "Lợi suất trái phiếu Chính phủ VN 10 năm",
-   "dv": "%/năm",
-   "gia_tri": 4.39,
-   "ky": "25/12/2026",
-   "ngay": "2026-12-25",
-   "xu_huong": "ngang",
-   "nguon": "VIRA, bản tin hằng ngày",
-   "ly_do": "VIRA, bản tin hằng ngày, số ngày 25/12/2026.",
-   "truc_tiep": true
+   "loi": "2026-12-28: thiếu — giữ số cũ"
   }
  }
 }
