@@ -8,24 +8,14 @@
   "bao_cao": {
    "phien_ban": 2,
    "so_ma": 150,
-   "lech_thanh_khoan": {
-    "ngoai_ro_nay_thanh_khoan": [
-     "VCK",
-     "VPX"
-    ],
-    "trong_ro_nay_roi_top": [
-     "KLB",
-     "VGS"
-    ]
-   },
+   "lech_thanh_khoan": null,
    "ra_soat": false,
-   "nguon": "rổ 150 Phân tích",
-   "chuyen_150": false
+   "ghi_chu": "không đọc được rổ 150 trang Phân tích hôm nay — giữ rổ"
   }
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-28T08:04:52+07:00",
+   "luc": "2026-12-28T08:37:51+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -41,8 +31,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "thiếu giá": 1,
-   "giá điều chỉnh (port_gia.npz)": 149
+   "giá điều chỉnh (port_gia.npz)": 149,
+   "thiếu giá": 1
   }
  },
  "dinh_gia": {
@@ -142,14 +132,5 @@
   "da_cham": 18,
   "doi_chieu_pt": 0
  },
- "phan_tich": {
-  "ngay": "2026-12-25",
-  "co_bao_cao": 147,
-  "nhan": {
-   "TICH_CUC": 69,
-   "QUAN_SAT": 41,
-   "TIEU_CUC": 32,
-   "KHONG_DG": 5
-  }
- }
+ "phan_tich": null
 }
