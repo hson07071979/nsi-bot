@@ -2,17 +2,17 @@
  "ma": "BAF",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Doanh thu +82% nhưng giá heo về sát hòa vốn — lãi quý 3 chỉ 21 tỷ, giá cổ phiếu gần 3 lần sổ sách",
- "mot_cau": "BAF mở rộng đàn heo rất nhanh bằng vốn vay và phát hành, nhưng lợi nhuận phụ thuộc gần như hoàn toàn vào giá heo hơi đang đi xuống. NSI thấy giá cổ phiếu đã cao hơn nhiều so với khả năng sinh lời hiện tại.",
+ "mot_cau": "BAF mở rộng đàn heo rất nhanh bằng vốn vay và phát hành, nhưng lợi nhuận phụ thuộc gần như hoàn toàn vào giá heo hơi đang đi xuống. Chúng tôi thấy giá cổ phiếu đã cao hơn nhiều so với khả năng sinh lời hiện tại.",
  "muc": {
   "A": {
    "so": "21 tỷ",
    "nhan": "lãi sau thuế quý 3 (−6%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — doanh thu tăng mạnh, lãi gần như không còn",
-   "noi_dung": "Quý 3 doanh thu 2.067 tỷ (+82%), lãi sau thuế 21,2 tỷ (−6%) — khớp giữa kho dữ liệu NSI và báo cáo công ty; 9 tháng lãi khoảng 331 tỷ (−9%), mới đạt khoảng 32% kế hoạch kỷ lục 1.036 tỷ. Nguyên nhân là giá heo hơi bình quân quý 3 giảm khoảng 11% so với quý 2 và còn giảm tiếp về 46.000–49.000đ/kg trong tháng 10, sát giá thành của nhiều doanh nghiệp, trong khi giá cám tăng. Nợ vay tăng nhanh, từ khoảng 2.600 tỷ giữa 2025 lên khoảng 6.700 tỷ, vượt vốn chủ khoảng 4.400 tỷ. Tiền kinh doanh lên xuống thất thường, nhiều quý âm.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · CafeF · Thời báo Tài chính · Người Quan Sát (VCBS)"
+   "tieu_de": "Doanh thu tăng mạnh, lãi gần như không còn",
+   "noi_dung": "Quý 3 doanh thu 2.067 tỷ (+82%), lãi sau thuế 21,2 tỷ (−6%); 9 tháng lãi khoảng 331 tỷ (−9%), mới đạt khoảng 32% kế hoạch kỷ lục 1.036 tỷ. Nguyên nhân là giá heo hơi bình quân quý 3 giảm khoảng 11% so với quý 2 và còn giảm tiếp về 46.000–49.000đ/kg trong tháng 10, sát giá thành của nhiều doanh nghiệp, trong khi giá cám tăng. Nợ vay tăng nhanh, từ khoảng 2.600 tỷ giữa 2025 lên khoảng 6.700 tỷ, vượt vốn chủ khoảng 4.400 tỷ. Dòng tiền kinh doanh lên xuống thất thường, nhiều quý âm.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · Thời báo Tài chính · Người Quan Sát (VCBS)"
   },
   "B": {
    "so": "~1 triệu",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~130 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "xau",
-   "tieu_de": "Mốc gần: giá heo quý 4 và Tết",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 130 tỷ (cùng kỳ lỗ 237 tỷ) — dựa vào nhu cầu Tết, nhưng giá heo đầu quý 4 còn thấp hơn quý 3. Năm 2027 mô hình cơ sở cho doanh thu +15%, biên gộp 19,2% và chi phí lãi vay khoảng 500 tỷ — lãi cổ đông khoảng 597 tỷ. Chi phí lãi vay tăng theo nợ là gánh nặng cố định, kể cả khi giá heo tốt. Dấu hiệu tích cực cần theo dõi là giá heo hơi quay lại trên 60.000đ/kg.",
-   "nguon": "Mô hình NSI · Người Quan Sát"
+   "tieu_de": "Giá heo quý 4 và Tết",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 130 tỷ (cùng kỳ lỗ 237 tỷ) — dựa vào nhu cầu Tết, nhưng giá heo đầu quý 4 còn thấp hơn quý 3. Năm 2027 kịch bản cơ sở dự phóng doanh thu +15%, biên gộp 19,2% và chi phí lãi vay khoảng 500 tỷ — LNST công ty mẹ khoảng 597 tỷ. Chi phí lãi vay tăng theo nợ là gánh nặng cố định, kể cả khi giá heo tốt. Dấu hiệu tích cực cần theo dõi là giá heo hơi quay lại trên 60.000đ/kg.",
+   "nguon": "Mô hình định giá của chúng tôi · Người Quan Sát"
   },
   "D": {
    "so": "−43%",
    "nhan": "giá trị hợp lý 17,4 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 2,9 cho ROE khoảng 2%",
-   "noi_dung": "Ở giá tham chiếu 30.650đ (10/12), BAF bằng khoảng 2,9 lần sổ sách (P/B) và hơn 130 lần lãi 4 quý (P/E) vì quý 4/2025 lỗ. Vì lợi nhuận chưa ổn định, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 12.463đ/cp × 1,4 = 17,4 nghìn, thấp hơn giá khoảng 43%. P/B 1,4 đã cao hơn mức hợp lý cho ROE khoảng 10% của năm tốt; thị trường đang trả giá cho kỳ vọng tăng trưởng quy mô.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 30.650đ (10/12), BAF bằng khoảng 2,9 lần sổ sách (P/B) và hơn 130 lần lãi 4 quý (P/E) vì quý 4/2025 lỗ. Vì lợi nhuận chưa ổn định, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 12.463đ/cp × 1,4 = 17,4 nghìn, thấp hơn giá khoảng 43%. P/B 1,4 đã cao hơn mức hợp lý cho ROE khoảng 10% của năm tốt; thị trường đang trả giá cho kỳ vọng tăng trưởng quy mô.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "11,5 nghìn",
    "nhan": "giá trị nếu giá heo thấp kéo dài (−62%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: chu kỳ giá heo và đòn bẩy",
-   "noi_dung": "Kịch bản xấu: giá heo thấp kéo dài cả năm 2027, doanh thu không tăng, biên gộp 17,2% — lãi khoảng 218 tỷ; với P/B 1, giá trị khoảng 11,5 nghìn (−62%). Dịch bệnh (dịch tả heo châu Phi) có thể làm thiệt hại đàn lớn trong thời gian ngắn. Nợ vay lớn và phát hành thêm cổ phiếu làm pha loãng cổ đông hiện hữu. Dấu hiệu cần lo: lỗ quý 4/2026 hoặc nợ vay vượt 7.500 tỷ.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: giá heo thấp kéo dài cả năm 2027, doanh thu không tăng, biên gộp 17,2% — lãi khoảng 218 tỷ; với P/B 1, giá trị khoảng 11,5 nghìn (−62%). Dịch bệnh (dịch tả heo châu Phi) có thể làm thiệt hại đàn lớn trong thời gian ngắn. Nợ vay lớn và phát hành thêm cổ phiếu làm pha loãng cổ đông hiện hữu. Dấu hiệu cảnh báo: lỗ quý 4/2026 hoặc nợ vay vượt 7.500 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Câu chuyện tăng trưởng tốt, nhưng giá đã đi xa so với lợi nhuận",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 43%, kịch bản tốt khoảng 24,1 nghìn vẫn thấp hơn giá khoảng 21%. Ngay cả khi giá heo hồi phục, mức định giá hiện tại đòi hỏi lợi nhuận cao hơn nhiều so với khả năng trong 1–2 năm tới. Luận điểm sai nếu lãi năm 2027 vượt 1.200 tỷ (ROE trên 20%) — khi đó P/B 2,5 trở lên mới có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 43%, kịch bản tốt khoảng 24,1 nghìn vẫn thấp hơn giá khoảng 21%. Ngay cả khi giá heo hồi phục, mức định giá hiện tại đòi hỏi lợi nhuận cao hơn nhiều so với khả năng trong 1–2 năm tới. Luận điểm mất hiệu lực nếu lãi năm 2027 vượt 1.200 tỷ (ROE trên 20%) — khi đó P/B 2,5 trở lên mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,22 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "20 tỷ",
      "ngoai": "LNST 21,2 tỷ (−6%)",
-     "khop": "khop",
-     "nguon": "CafeF"
+     "khop": "chu_y",
+     "nguon": "CafeF",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "329 tỷ",
      "ngoai": "LNST 9 tháng ~331 tỷ (−9%)",
      "khop": "khop",
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-496 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -176,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "218",
       "597",
@@ -238,7 +239,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

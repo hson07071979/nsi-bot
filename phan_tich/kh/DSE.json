@@ -2,17 +2,17 @@
  "ma": "DSE",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 giảm khoảng 69% còn 43 tỷ, ROE khoảng 3% — P/E 54 trả cho câu chuyện môi giới số và phái sinh",
- "mot_cau": "DNSE là công ty chứng khoán số với 2 triệu tài khoản và thị phần phái sinh đứng thứ hai. Doanh thu tăng nhưng lợi nhuận rất thấp so với vốn; ở P/B khoảng 1,4, NSI thấy giá cao hơn giá trị hợp lý khoảng 15%.",
+ "mot_cau": "DNSE là công ty chứng khoán số với 2 triệu tài khoản và thị phần phái sinh đứng thứ hai. Doanh thu tăng nhưng lợi nhuận rất thấp so với vốn; ở P/B khoảng 1,4, chúng tôi thấy giá cao hơn giá trị hợp lý khoảng 15%.",
  "muc": {
   "A": {
    "so": "43 tỷ",
    "nhan": "lãi sau thuế quý 3 (−69%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — doanh thu tăng, lãi giảm sâu",
-   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 454,6 tỷ (−7%), lãi trước thuế gần 60 tỷ và lãi sau thuế gần 43 tỷ, so với khoảng 137 tỷ cùng kỳ — khớp giữa kho dữ liệu NSI và báo cáo công ty; tổng chi phí tăng 24%. 9 tháng doanh thu 1.302,9 tỷ (+27%) nhưng lãi trước thuế chỉ 171,3 tỷ, lãi sau thuế 135,8 tỷ. Vay ngắn hạn khoảng 8.710 tỷ, gấp khoảng 1,6 lần vốn chủ 5.483 tỷ; tiền kinh doanh 4 quý âm khoảng 1.733 tỷ khi dư nợ ký quỹ tăng.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Báo Pháp luật"
+   "tieu_de": "Doanh thu tăng, lãi giảm sâu",
+   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 454,6 tỷ (−7%), lãi trước thuế gần 60 tỷ và lãi sau thuế gần 43 tỷ, so với khoảng 137 tỷ cùng kỳ; tổng chi phí tăng 24%. 9 tháng doanh thu 1.302,9 tỷ (+27%) nhưng lãi trước thuế chỉ 171,3 tỷ, lãi sau thuế 135,8 tỷ. Vay ngắn hạn khoảng 8.710 tỷ, gấp khoảng 1,6 lần vốn chủ 5.483 tỷ; dòng tiền kinh doanh 4 quý âm khoảng 1.733 tỷ khi dư nợ ký quỹ tăng.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Báo Pháp luật"
   },
   "B": {
    "so": "26,62%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~58 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: thanh khoản và chi phí vốn",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 58 tỷ (cùng kỳ 9 tỷ), tức cả năm khoảng 194 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 32,2% — lãi cổ đông khoảng 225 tỷ, ROE chỉ khoảng 4%. Chi phí vốn vay cho mảng ký quỹ và chi phí công nghệ, marketing đang ăn gần hết doanh thu tăng thêm. Vì lợi nhuận dao động mạnh theo thanh khoản, NSI định giá theo sổ sách.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Thanh khoản và chi phí vốn",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 58 tỷ (cùng kỳ 9 tỷ), tức cả năm khoảng 194 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +10%, biên gộp 32,2% — LNST công ty mẹ khoảng 225 tỷ, ROE chỉ khoảng 4%. Chi phí vốn vay cho mảng ký quỹ và chi phí công nghệ, marketing đang bào mòn gần hết doanh thu tăng thêm. Vì lợi nhuận dao động mạnh theo thanh khoản, chúng tôi định giá theo sổ sách.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "−15%",
    "nhan": "giá trị hợp lý 15,5 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 1,43 cho ROE khoảng 3–4% là đắt",
-   "noi_dung": "Ở giá tham chiếu 18.250đ (11/12), DSE khoảng 1,43 lần sổ sách (P/B) và tới 53,9 lần lãi 4 quý (P/E). P/B đã thấp hơn mức thấp 10% lịch sử (1,72), nhưng các mức lịch sử hình thành khi thị trường kỳ vọng tăng trưởng rất cao. NSI định giá theo P/B 1,15 nhân sổ sách cuối 2027 khoảng 13.466đ/cp: giá trị 15,5 nghìn, thấp hơn giá khoảng 15%. Mức P/B này vẫn đã cộng thêm phần thưởng cho quy mô khách hàng lớn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 18.250đ (11/12), DSE khoảng 1,43 lần sổ sách (P/B) và tới 53,9 lần lãi 4 quý (P/E). P/B đã thấp hơn mức thấp 10% lịch sử (1,72), nhưng các mức lịch sử hình thành khi thị trường kỳ vọng tăng trưởng rất cao. Chúng tôi định giá theo P/B 1,15 nhân sổ sách cuối 2027 khoảng 13.466đ/cp: giá trị 15,5 nghìn, thấp hơn giá khoảng 15%. Mức P/B này vẫn đã cộng thêm phần thưởng cho quy mô khách hàng lớn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "11,8 nghìn",
    "nhan": "giá trị nếu thanh khoản giảm (−35%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: thanh khoản, cạnh tranh phí, đòn bẩy",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 27,2% — lãi chỉ khoảng 61 tỷ; với P/B 0,9, giá trị khoảng 11,8 nghìn (−35%). Mô hình phí thấp khiến lợi nhuận rất nhạy với thanh khoản thị trường. Cạnh tranh miễn phí giao dịch ngày càng gay gắt, trong khi vay ngắn hạn lớn để tài trợ ký quỹ. Dấu hiệu cần lo: lãi quý dưới 20 tỷ hoặc quỹ ngoại tiếp tục bán ra.",
-   "nguon": "Mô hình NSI · Stockbiz"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 27,2% — lãi chỉ khoảng 61 tỷ; với P/B 0,9, giá trị khoảng 11,8 nghìn (−35%). Mô hình phí thấp khiến lợi nhuận rất nhạy với thanh khoản thị trường. Cạnh tranh miễn phí giao dịch ngày càng gay gắt, trong khi vay ngắn hạn lớn để tài trợ ký quỹ. Dấu hiệu cảnh báo: lãi quý dưới 20 tỷ hoặc quỹ ngoại tiếp tục bán ra.",
+   "nguon": "Mô hình định giá của chúng tôi · Stockbiz"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "chưa mua",
+   "nhan": "chưa đủ hấp dẫn",
    "tone": "xau",
    "tieu_de": "Tăng trưởng khách hàng tốt nhưng chưa thành lợi nhuận",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 15%, kịch bản tốt khoảng 19,2 nghìn (+5%), kịch bản xấu khoảng 11,8 nghìn (−35%). Ngay cả kịch bản tốt cũng chỉ cao hơn giá một chút, nên rủi ro lớn hơn phần thưởng. Luận điểm này sai nếu lãi cổ đông 2027 vượt 400 tỷ (ROE khoảng 7%), hoặc giá về dưới khoảng 13,5 nghìn. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 15%, kịch bản tốt khoảng 19,2 nghìn (+5%), kịch bản xấu khoảng 11,8 nghìn (−35%). Ngay cả kịch bản tốt cũng chỉ cao hơn giá một chút, nên rủi ro lớn hơn phần thưởng. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 vượt 400 tỷ (ROE khoảng 7%), hoặc giá về dưới khoảng 13,5 nghìn. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -86,21 +86,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "43 tỷ",
      "ngoai": "LNST ~43 tỷ",
      "khop": "khop",
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "136 tỷ",
      "ngoai": "9 tháng LNST 135,8 tỷ",
      "khop": "khop",
      "nguon": "Báo Pháp luật"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-1.733 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -170,7 +170,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "61",
       "225",
@@ -232,7 +232,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -244,7 +244,7 @@
    "bac_bo": "Lãi 2027 > 400 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 400 tỷ.",
+   "LNST công ty mẹ 2027 vượt 400 tỷ.",
    "Giá về dưới khoảng 13,5 nghìn (nâng lên quan sát)."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

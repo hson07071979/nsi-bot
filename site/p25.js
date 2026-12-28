@@ -156,7 +156,7 @@ function tcKhoiNgoai(K) {
 function tcBucTranh(B) {
   if (!B) return '';
   const d = B.dem || {}, tong = B.so_bao_cao || 1;
-  const thanh = ['TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'KHONG_DG'].filter(k => d[k]).map(k =>
+  const thanh = ['TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'XEM_LAI', 'KHONG_DG'].filter(k => d[k]).map(k =>
     `<div title="${PT_NHAN[k][0]}: ${d[k]} mã" style="flex:${d[k]};background:${PT_NHAN[k][1]};color:var(--tren-mau);font-size:12px;font-weight:700;padding:6px 7px;white-space:nowrap;overflow:hidden">${d[k] / tong < 0.06 ? '' : PT_NHAN[k][0]} ${d[k]}</div>`).join('');
   const mx = Math.max(...B.theo_nganh.map(x => Math.abs(x.tiem_nang_tv || 0)), 0.01);
   const ng = `<div class="tcng">${B.theo_nganh.map(x => { const v = x.tiem_nang_tv || 0, w = Math.abs(v) / mx * 50, con = Math.max(0, x.so_ma - x.tich_cuc - x.tieu_cuc);

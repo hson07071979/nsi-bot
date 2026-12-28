@@ -2,17 +2,17 @@
  "ma": "MCH",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Doanh thu quý 3 +16%, nhanh nhất ba năm — ROE khoảng 40% nhưng P/B gần 9 lần đã trả cho tăng trưởng",
- "mot_cau": "Masan Consumer là doanh nghiệp hàng tiêu dùng có thương hiệu mạnh (Chin-su, Omachi, Kokomi, Wake-up 247) và hiệu quả vốn rất cao. Doanh nghiệp xuất sắc, nhưng giá hiện tại cao hơn giá trị hợp lý NSI ước tính.",
+ "mot_cau": "Masan Consumer là doanh nghiệp hàng tiêu dùng có thương hiệu mạnh (Chin-su, Omachi, Kokomi, Wake-up 247) và hiệu quả vốn rất cao. Doanh nghiệp xuất sắc, nhưng giá hiện tại cao hơn giá trị hợp lý chúng tôi ước tính.",
  "muc": {
   "A": {
    "so": "1.938 tỷ",
    "nhan": "lãi trước thiểu số quý 3 (+14,1%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — tăng trưởng nhanh nhất ba năm, tiền về tốt",
-   "noi_dung": "Quý 3 doanh thu 8.743 tỷ (+16,3%, nhanh nhất ba năm), lãi sau thuế trước lợi ích thiểu số 1.938 tỷ (+14,1%), lãi thuộc cổ đông khoảng 1.929 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 24.380 tỷ (+14,6%), gần mức cao của kế hoạch tăng trưởng 11–15%; lãi 9 tháng hơn 5.222 tỷ. Tiền kinh doanh quý 3 dương khoảng 2.655 tỷ, cao hơn lợi nhuận. Kênh bán lẻ truyền thống tăng 17,3% nhờ chương trình đối tác bán lẻ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Vietbao · Báo Pháp Luật · 24hmoney"
+   "tieu_de": "Tăng trưởng nhanh nhất ba năm, tiền về tốt",
+   "noi_dung": "Quý 3 doanh thu 8.743 tỷ (+16,3%, nhanh nhất ba năm), lãi sau thuế trước lợi ích thiểu số 1.938 tỷ (+14,1%), LNST công ty mẹ khoảng 1.929 tỷ. 9 tháng doanh thu 24.380 tỷ (+14,6%), gần mức cao của kế hoạch tăng trưởng 11–15%; lãi 9 tháng hơn 5.222 tỷ. Dòng tiền kinh doanh quý 3 dương khoảng 2.655 tỷ, cao hơn lợi nhuận. Kênh bán lẻ truyền thống tăng 17,3% nhờ chương trình đối tác bán lẻ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Vietbao · Báo Pháp Luật · 24hmoney"
   },
   "B": {
    "so": "~75%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~2.025 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: quý 4 mùa Tết",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.025 tỷ (cùng kỳ 2.079 tỷ) — quý 4 là mùa cao điểm Tết. Năm 2027 mô hình cơ sở cho doanh thu +12%, biên gộp 45,6% — lãi cổ đông khoảng 7.987 tỷ. Tăng trưởng đến từ cao cấp hóa sản phẩm, mở rộng kênh hiện đại (mục tiêu khoảng 30% doanh thu từ nhà bán lẻ lớn) và xuất khẩu. Rủi ro gần là sức mua tiêu dùng và chi phí nguyên liệu.",
-   "nguon": "Mô hình NSI · VCCI"
+   "tieu_de": "Quý 4 mùa Tết",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 2.025 tỷ (cùng kỳ 2.079 tỷ) — quý 4 là mùa cao điểm Tết. Năm 2027 kịch bản cơ sở dự phóng doanh thu +12%, biên gộp 45,6% — LNST công ty mẹ khoảng 7.987 tỷ. Tăng trưởng đến từ cao cấp hóa sản phẩm, mở rộng kênh hiện đại (mục tiêu khoảng 30% doanh thu từ nhà bán lẻ lớn) và xuất khẩu. Rủi ro gần là sức mua tiêu dùng và chi phí nguyên liệu.",
+   "nguon": "Mô hình định giá của chúng tôi · VCCI"
   },
   "D": {
    "so": "−7%",
    "nhan": "giá trị hợp lý 116,1 nghìn",
    "tone": "chu_y",
    "tieu_de": "P/E 19 hợp lý cho chất lượng — giá đang trên mức đó",
-   "noi_dung": "Ở giá tham chiếu 124.500đ (10/12), MCH khoảng 22,4 lần lãi 4 quý (P/E) và 8,7 lần sổ sách. NSI định giá trên lãi 2027 cơ sở khoảng 6.109đ/cp nhân P/E 19 (bằng trung vị lịch sử): giá trị 116,1 nghìn, thấp hơn giá khoảng 7%. P/B cao là bình thường với ROE khoảng 40%; vấn đề là giá đã trả trước khoảng một năm tăng trưởng, nên người mua mới có ít biên an toàn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 124.500đ (10/12), MCH khoảng 22,4 lần lãi 4 quý (P/E) và 8,7 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 6.109đ/cp nhân P/E 19 (bằng trung vị lịch sử): giá trị 116,1 nghìn, thấp hơn giá khoảng 7%. P/B cao là bình thường với ROE khoảng 40%; vấn đề là giá đã trả trước khoảng một năm tăng trưởng, nên người mua mới có ít biên an toàn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "87,6 nghìn",
    "nhan": "giá trị nếu tiêu dùng chậm (−30%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: sức mua, chi phí và cổ phiếu tự do ít",
-   "noi_dung": "Kịch bản xấu: tiêu dùng chậm, doanh thu 2027 chỉ +6%, biên gộp 44,6% — lãi khoảng 7.154 tỷ; với P/E 16, giá trị khoảng 87,6 nghìn (−30%). Chi phí nguyên liệu (bột mì, dầu ăn, đường) tăng có thể ép biên. Cổ phiếu tự do ít khiến giá biến động mạnh khi có giao dịch lớn của cổ đông. Dấu hiệu cần lo: tăng trưởng doanh thu quý dưới 8% hoặc biên gộp dưới 44%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: tiêu dùng chậm, doanh thu 2027 chỉ +6%, biên gộp 44,6% — lãi khoảng 7.154 tỷ; với P/E 16, giá trị khoảng 87,6 nghìn (−30%). Chi phí nguyên liệu (bột mì, dầu ăn, đường) tăng có thể ép biên. Cổ phiếu tự do ít khiến giá biến động mạnh khi có giao dịch lớn của cổ đông. Dấu hiệu cảnh báo: tăng trưởng doanh thu quý dưới 8% hoặc biên gộp dưới 44%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "chu_y",
    "tieu_de": "Doanh nghiệp xuất sắc, giá cao hơn giá trị",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 7%, kịch bản tốt khoảng 142,7 nghìn (+15%), kịch bản xấu khoảng 87,6 nghìn (−30%). Nhãn phản ánh giá chứ không phản ánh chất lượng doanh nghiệp — mua hợp lý khi giá về khoảng 100.000đ. Luận điểm sai nếu doanh thu 2027 tăng trên 16% và lãi cổ đông vượt 8.500 tỷ — khi đó P/E 21 là có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 7%, kịch bản tốt khoảng 142,7 nghìn (+15%), kịch bản xấu khoảng 87,6 nghìn (−30%). Đánh giá phản ánh giá chứ không phản ánh chất lượng doanh nghiệp — mua hợp lý khi giá về khoảng 100.000đ. Luận điểm mất hiệu lực nếu doanh thu 2027 tăng trên 16% và LNST công ty mẹ vượt 8.500 tỷ — khi đó P/E 21 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.929 tỷ",
      "ngoai": "NPAT trước thiểu số 1.938 tỷ (+14,1%)",
      "khop": "khop",
      "nguon": "Vietbao"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "5.178 tỷ",
      "ngoai": "9 tháng DT 24.380 tỷ (+14,6%); LNST >5.222 tỷ",
      "khop": "khop",
      "nguon": "Vietbao, Báo Pháp Luật"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "6.635 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -169,7 +169,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "7.154",
       "7.987",
@@ -237,7 +237,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±5,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -283,5 +283,14 @@
    19
   ],
   "buoc_he": 0.5
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "11 tháng doanh thu 30.264 tỷ (+13%). Trừ 9 tháng đầu năm (24.380 tỷ, +14,6%) thì riêng tháng 10 và 11 chỉ tăng khoảng 7%.",
+   "tac_dong": "Chậm hơn mức +16% của quý 3 mà tiêu đề bài nhấn mạnh. Tháng 12 là mùa nhập hàng Tết nên chờ số cả quý 4 mới kết luận.",
+   "nguon": "Bnews 22/12/2026",
+   "url": "https://baomoi.com/masan-group-ve-dich-ke-hoach-nam-2026-truoc-1-thang-c56820880.epi"
+  }
+ ]
 }

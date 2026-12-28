@@ -2,17 +2,17 @@
  "ma": "FPT",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý kỷ lục, công nghệ +15%, ký mới nước ngoài +32% — nhưng thị trường đang trả P/E 9 như thể FPT sắp bị AI thay thế",
- "mot_cau": "FPT vẫn tăng lãi hai chữ số đều đặn, nhưng giá đã về mức rẻ nhất nhiều năm vì nỗi lo AI làm co nhu cầu gia công phần mềm. NSI cho rằng mức giá này đã trừ quá nhiều, nhưng ghi rõ điều gì sẽ chứng minh NSI sai.",
+ "mot_cau": "FPT vẫn tăng lãi hai chữ số đều đặn, nhưng giá đã về mức rẻ nhất nhiều năm vì nỗi lo AI làm co nhu cầu gia công phần mềm. Chúng tôi cho rằng mức giá này đã trừ quá nhiều, nhưng ghi rõ điều gì sẽ chứng minh chúng tôi sai.",
  "muc": {
   "A": {
    "so": "2.723 tỷ",
-   "nhan": "lãi cổ đông quý 3 — cao nhất lịch sử",
+   "nhan": "LNST công ty mẹ quý 3 — cao nhất lịch sử",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp; doanh thu \"giảm\" chỉ vì đổi cách hợp nhất",
-   "noi_dung": "Quý 3 lãi thuộc cổ đông 2.723 tỷ, cao nhất từ trước đến nay; 9 tháng doanh thu 40.023 tỷ (+12,4%), lãi trước thuế 8.770 tỷ (+17%), lãi cổ đông 7.778 tỷ (+13,3%) — khớp giữa kho dữ liệu NSI và công bố của FPT. Doanh thu quý trong kho thấp hơn hẳn năm 2025 vì từ 2026 FPT không hợp nhất FPT Telecom nữa mà chỉ ghi phần lãi theo tỷ lệ sở hữu; số so sánh đã được điều chỉnh tương ứng. Sau 10 tháng, lãi trước thuế 9.954 tỷ (+16,8%). Điểm cần nói rõ: tiền thu thật từ kinh doanh 9 tháng chỉ khoảng 950 tỷ, thấp xa lãi, do phải thu khách hàng và chi phí dự án tăng — cần theo dõi ở quý 4.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VnExpress · Báo Pháp Luật · Thương hiệu & Công luận"
+   "tieu_de": "Doanh thu \"giảm\" chỉ vì đổi cách hợp nhất",
+   "noi_dung": "Quý 3 LNST công ty mẹ 2.723 tỷ, cao nhất từ trước đến nay; 9 tháng doanh thu 40.023 tỷ (+12,4%), lãi trước thuế 8.770 tỷ (+17%), LNST công ty mẹ 7.778 tỷ (+13,3%). Doanh thu quý trong kho thấp hơn hẳn năm 2025 vì từ 2026 FPT không hợp nhất FPT Telecom nữa mà chỉ ghi phần lãi theo tỷ lệ sở hữu; số so sánh đã được điều chỉnh tương ứng. Sau 10 tháng, lãi trước thuế 9.954 tỷ (+16,8%). Điểm cần lưu ý: dòng tiền từ hoạt động kinh doanh 9 tháng chỉ khoảng 950 tỷ, thấp xa lãi, do phải thu khách hàng và chi phí dự án tăng — cần theo dõi ở quý 4.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VnExpress · Báo Pháp Luật · Thương hiệu & Công luận"
   },
   "B": {
    "so": "89%",
@@ -26,38 +26,38 @@
    "so": "+32%",
    "nhan": "doanh thu ký mới nước ngoài 6 tháng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: hợp đồng ký mới cho thấy nhu cầu chưa bị AI thay thế",
-   "noi_dung": "Doanh thu ký mới của mảng CNTT nước ngoài 6 tháng đạt 26.338 tỷ (+32,3%) với 14 dự án trên 10 triệu USD — đây là chỉ báo sớm cho doanh thu 1–2 năm tới và là bằng chứng ngược với nỗi lo AI. Mô hình cần lãi cổ đông quý 4 khoảng 3.002 tỷ (cùng kỳ 2.510 tỷ); với lãi tháng 10 khoảng 1.058 tỷ, mốc này khả thi. Năm 2027 mô hình cơ sở cho doanh thu 63.900 tỷ, biên gộp 31,8% và lãi cổ đông khoảng 11.850 tỷ (+16%). Kế hoạch 2026 của công ty là lãi trước thuế 11.629 tỷ; sau 10 tháng đạt khoảng 86%.",
-   "nguon": "Tạp chí Công Thương · Báo Mới · Mô hình NSI"
+   "tieu_de": "Hợp đồng ký mới cho thấy nhu cầu chưa bị AI thay thế",
+   "noi_dung": "Doanh thu ký mới của mảng CNTT nước ngoài 6 tháng đạt 26.338 tỷ (+32,3%) với 14 dự án trên 10 triệu USD — đây là chỉ báo sớm cho doanh thu 1–2 năm tới và là bằng chứng ngược với nỗi lo AI. Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 3.002 tỷ (cùng kỳ 2.510 tỷ); với lãi tháng 10 khoảng 1.058 tỷ, mốc này khả thi. Năm 2027 kịch bản cơ sở dự phóng doanh thu 63.900 tỷ, biên gộp 31,8% và LNST công ty mẹ khoảng 11.850 tỷ (+16%). Kế hoạch 2026 của công ty là lãi trước thuế 11.629 tỷ; sau 10 tháng đạt khoảng 86%.",
+   "nguon": "Tạp chí Công Thương · Báo Mới · Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+43%",
    "nhan": "giá trị hợp lý 69,1 nghìn",
    "tone": "tot",
    "tieu_de": "P/E 9 — rẻ nhất nhiều năm",
-   "noi_dung": "Ở giá tham chiếu 48.300đ (10/12), FPT khoảng 8,9 lần lãi 4 quý (P/E), dưới xa mức thấp 10% lịch sử 12,4 và trung vị 19,2. NSI định giá trên lãi 2027 cơ sở khoảng 6.284đ/cp nhân P/E 11 — vẫn thấp hơn mức thấp lịch sử, để trừ rủi ro AI và tiền về yếu: giá trị 69,1 nghìn, cao hơn giá khoảng 43%. Kịch bản xấu (P/E 8, lãi thấp hơn) cho khoảng 42,8 nghìn, thấp hơn giá khoảng 11% — tỷ lệ lời/lỗ nghiêng rõ về phía có lợi.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 48.300đ (10/12), FPT khoảng 8,9 lần lãi 4 quý (P/E), dưới xa mức thấp 10% lịch sử 12,4 và trung vị 19,2. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 6.284đ/cp nhân P/E 11 — vẫn thấp hơn mức thấp lịch sử, để trừ rủi ro AI và tiền về yếu: giá trị 69,1 nghìn, cao hơn giá khoảng 43%. Kịch bản xấu (P/E 8, lãi thấp hơn) cho khoảng 42,8 nghìn, thấp hơn giá khoảng 11% — tỷ lệ lời/lỗ nghiêng rõ về phía có lợi.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "42,8 nghìn",
    "nhan": "giá trị nếu thị trường giữ P/E 8 (−11%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: AI thay thế gia công và tiền về chậm",
-   "noi_dung": "Rủi ro lớn nhất là cấu trúc: nếu các mô hình AI làm giảm số giờ lập trình khách hàng cần mua, doanh thu gia công có thể chững dù hợp đồng ký mới đang tăng — thị trường đang định giá đúng kịch bản đó. Kịch bản xấu của NSI: doanh thu 2027 59.900 tỷ, biên gộp 31%, chi phí bán hàng – quản lý 17,5% doanh thu, lãi khoảng 10.084 tỷ, P/E 8 → 42,8 nghìn. Rủi ro thứ hai là tỷ giá yên Nhật (thị trường lớn nhất) và tiền thu thật yếu kéo dài. Dấu hiệu cần lo: doanh thu ký mới nước ngoài tăng dưới 10% hoặc tiền kinh doanh cả năm âm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Rủi ro lớn nhất là cấu trúc: nếu các mô hình AI làm giảm số giờ lập trình khách hàng cần mua, doanh thu gia công có thể chững dù hợp đồng ký mới đang tăng — thị trường đang định giá đúng kịch bản đó. Kịch bản xấu của chúng tôi: doanh thu 2027 59.900 tỷ, biên gộp 31%, chi phí bán hàng – quản lý 17,5% doanh thu, lãi khoảng 10.084 tỷ, P/E 8 → 42,8 nghìn. Rủi ro thứ hai là tỷ giá yên Nhật (thị trường lớn nhất) và dòng tiền kinh doanh yếu kéo dài. Dấu hiệu cảnh báo: doanh thu ký mới nước ngoài tăng dưới 10% hoặc dòng tiền kinh doanh cả năm âm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Thị trường đang trả giá cho nỗi lo, chưa phải cho số liệu",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 43%, kịch bản xấu thấp hơn giá khoảng 11%. Vì rủi ro AI là có thật và khó đo, hợp lý là mua dần và kiểm tra hai chỉ báo mỗi quý: doanh thu ký mới nước ngoài và tiền thu thật từ kinh doanh. Luận điểm sai nếu ký mới nước ngoài tăng dưới 10% hai quý liền hoặc doanh thu khối công nghệ tăng dưới 8% năm 2027. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 43%, kịch bản xấu thấp hơn giá khoảng 11%. Vì rủi ro AI là có thật và khó đo, hợp lý là mua dần và kiểm tra hai chỉ báo mỗi quý: doanh thu ký mới nước ngoài và dòng tiền từ hoạt động kinh doanh. Luận điểm mất hiệu lực nếu ký mới nước ngoài tăng dưới 10% hai quý liền hoặc doanh thu khối công nghệ tăng dưới 8% năm 2027. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "2.723 tỷ",
      "ngoai": "2.723 tỷ (kỷ lục)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "7.778 tỷ",
      "ngoai": "7.778 tỷ (+13,3%)",
      "khop": "khop",
      "nguon": "VnExpress"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "5.060 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -156,7 +156,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "KQKD năm 2026",
-    "dieu_kien": "LN cổ đông quý 4 ≈ 3.000 tỷ; tiền kinh doanh dương",
+    "dieu_kien": "LNST công ty mẹ quý 4 ≈ 3.000 tỷ; dòng tiền kinh doanh dương",
     "tac_dong": "P/E ±1 ↔ ±6,3 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -176,7 +176,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "10.084",
       "11.850",
@@ -238,16 +238,16 @@
    "Chi phí bán hàng + QL ±5% ↔ ±2,8 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "AI làm co nhu cầu gia công; doanh thu 2027 59.900 tỷ; biên gộp 31%; P/E 8.",
-   "ung_ho": "Thị trường đã hạ P/E mạnh; tiền thu thật yếu; tỷ giá yên.",
+   "ung_ho": "Thị trường đã hạ P/E mạnh; dòng tiền kinh doanh yếu; tỷ giá yên.",
    "phan_bac": "Ký mới +32%; lãi kỷ lục; dịch vụ AI +55%; nhà máy AI có lãi.",
    "tac_dong": "Lãi 2027 ~10.084 tỷ, giá trị ~42,8 nghìn (−11%).",
    "xac_nhan": "Ký mới nước ngoài tăng < 10%.",
-   "bac_bo": "Ký mới tăng > 20% và tiền kinh doanh dương."
+   "bac_bo": "Ký mới tăng > 20% và dòng tiền kinh doanh dương."
   },
   "sai_khi": [
    "Ký mới nước ngoài tăng dưới 10% hai quý liền.",
@@ -288,5 +288,14 @@
    11
   ],
   "buoc_he": 0.5
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-17",
+   "noi_dung": "11 tháng: lãi trước thuế 11.019 tỷ (+16%), đạt 94% kế hoạch. Ký mới nước ngoài 42.127 tỷ (+19,9%), riêng tháng 11 chỉ tăng hơn 4%.",
+   "tac_dong": "Lãi đúng nhịp, nhưng ký mới chậm hẳn so với mức +32% của nửa đầu năm. Đây là chỉ báo quan trọng nhất của bài: dưới 10% hai quý liền thì luận điểm mất hiệu lực.",
+   "nguon": "Người Quan Sát 17/12/2026",
+   "url": "https://nguoiquansat.vn/fpt-lai-truoc-thue-hon-11-000-ty-dong-sau-11-thang-hoan-thanh-94-ke-hoach-nam-333860.html"
+  }
+ ]
 }

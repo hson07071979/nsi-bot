@@ -2,17 +2,17 @@
  "ma": "KSB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Đá xây dựng +30% nhờ đầu tư công, nhưng đổi cách ghi nhận cho thuê KCN làm lãi quý 3 đi ngang — P/B 0,46, P/E 6,5",
- "mot_cau": "KSB khai thác đá xây dựng ở Bình Dương cũ và có khu công nghiệp Đất Cuốc. Mảng đá hưởng lợi rõ từ đầu tư công; lợi nhuận kế toán bị kéo xuống vì cách ghi nhận mới cho thuê đất. Giá cổ phiếu chỉ khoảng nửa sổ sách; NSI thấy dư địa khoảng 19%.",
+ "mot_cau": "KSB khai thác đá xây dựng ở Bình Dương cũ và có khu công nghiệp Đất Cuốc. Mảng đá hưởng lợi rõ từ đầu tư công; lợi nhuận kế toán bị kéo xuống vì cách ghi nhận mới cho thuê đất. Giá cổ phiếu chỉ khoảng nửa sổ sách; chúng tôi thấy dư địa khoảng 19%.",
  "muc": {
   "A": {
    "so": "35 tỷ",
-   "nhan": "lãi cổ đông quý 3 (−1%)",
+   "nhan": "LNST công ty mẹ quý 3 (−1%)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — đá tăng, KCN giảm do kế toán",
-   "noi_dung": "Quý 3 doanh thu khoảng 259 tỷ (đi ngang), lãi gộp 92 tỷ, lãi sau thuế gần 35 tỷ (−1%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Doanh thu vật liệu xây dựng đạt gần 242 tỷ (+30%), nhưng doanh thu cho thuê khu công nghiệp nay phải phân bổ theo thời gian thuê nên giảm mạnh. 9 tháng lãi cổ đông khoảng 160 tỷ, nhờ quý 2 đạt 93 tỷ. Tiền kinh doanh quý 3 âm khoảng 314 tỷ, tiền mặt giảm còn 20 tỷ; vay khoảng 1.149 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · TheLeader"
+   "tieu_de": "Đá tăng, KCN giảm do kế toán",
+   "noi_dung": "Quý 3 doanh thu khoảng 259 tỷ (đi ngang), lãi gộp 92 tỷ, lãi sau thuế gần 35 tỷ (−1%). Doanh thu vật liệu xây dựng đạt gần 242 tỷ (+30%), nhưng doanh thu cho thuê khu công nghiệp nay phải phân bổ theo thời gian thuê nên giảm mạnh. 9 tháng LNST công ty mẹ khoảng 160 tỷ, nhờ quý 2 đạt 93 tỷ. Dòng tiền kinh doanh quý 3 âm khoảng 314 tỷ, tiền mặt giảm còn 20 tỷ; vay khoảng 1.149 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · TheLeader"
   },
   "B": {
    "so": "3,975 triệu m³",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~55 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: mỏ Tam Lập 3 và lấp đầy Đất Cuốc",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 55 tỷ (cùng kỳ 41 tỷ), tức cả năm khoảng 215 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 33,6% — lãi cổ đông khoảng 207 tỷ. Hai động lực quý 4 là đưa mỏ Tam Lập 3 vào khai thác thương mại đầy đủ và tốc độ lấp đầy khu công nghiệp Đất Cuốc. Công ty từng có kế hoạch chào bán cổ phiếu khoảng 1.144 tỷ để tài trợ mở rộng.",
-   "nguon": "Mô hình NSI · TheLeader · Báo Đấu thầu"
+   "tieu_de": "Mỏ Tam Lập 3 và lấp đầy Đất Cuốc",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 55 tỷ (cùng kỳ 41 tỷ), tức cả năm khoảng 215 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 33,6% — LNST công ty mẹ khoảng 207 tỷ. Hai động lực quý 4 là đưa mỏ Tam Lập 3 vào khai thác thương mại đầy đủ và tốc độ lấp đầy khu công nghiệp Đất Cuốc. Công ty từng có kế hoạch chào bán cổ phiếu khoảng 1.144 tỷ để tài trợ mở rộng.",
+   "nguon": "Mô hình định giá của chúng tôi · TheLeader · Báo Đấu thầu"
   },
   "D": {
    "so": "+19%",
    "nhan": "giá trị hợp lý 13,6 nghìn",
    "tone": "tot",
    "tieu_de": "P/E 6,5, P/B 0,46 — dưới đáy lịch sử",
-   "noi_dung": "Ở giá tham chiếu 11.450đ (11/12), KSB khoảng 6,5 lần lãi 4 quý (P/E) và 0,46 lần sổ sách, dưới mức thấp 10% lịch sử về cả P/E (7,3) và P/B (0,61). NSI định giá trên lãi 2027 cơ sở khoảng 1.807đ/cp nhân P/E 7,5 — thấp hơn trung vị 18,5 vì ROE chỉ khoảng 7%: giá trị 13,6 nghìn, cao hơn giá khoảng 19%. Trữ lượng mỏ đá và quỹ đất khu công nghiệp là giá trị chưa tính hết.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 11.450đ (11/12), KSB khoảng 6,5 lần lãi 4 quý (P/E) và 0,46 lần sổ sách, dưới mức thấp 10% lịch sử về cả P/E (7,3) và P/B (0,61). Chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.807đ/cp nhân P/E 7,5 — thấp hơn trung vị 18,5 vì ROE chỉ khoảng 7%: giá trị 13,6 nghìn, cao hơn giá khoảng 19%. Trữ lượng mỏ đá và quỹ đất khu công nghiệp là giá trị chưa tính hết.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "7,6 nghìn",
    "nhan": "giá trị nếu đầu tư công chậm (−34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giải ngân công, pha loãng, dòng tiền",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 31,6% và không có thu nhập tài chính — lãi cổ đông khoảng 146 tỷ; với P/E 6, giá trị khoảng 7,6 nghìn (−34%). Cầu đá phụ thuộc tốc độ giải ngân đầu tư công; nếu dự án lớn chậm, sản lượng giảm nhanh. Chi phí mở rộng mỏ lớn đang dùng vốn vay, tiền mặt cạn, và đợt chào bán cổ phiếu nếu thực hiện sẽ pha loãng. Dấu hiệu cần lo: tiền kinh doanh âm hai quý liền hoặc vay vượt 1.500 tỷ.",
-   "nguon": "Mô hình NSI · Báo Đấu thầu"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 31,6% và không có thu nhập tài chính — LNST công ty mẹ khoảng 146 tỷ; với P/E 6, giá trị khoảng 7,6 nghìn (−34%). Cầu đá phụ thuộc tốc độ giải ngân đầu tư công; nếu dự án lớn chậm, sản lượng giảm nhanh. Chi phí mở rộng mỏ lớn đang dùng vốn vay, tiền mặt cạn, và đợt chào bán cổ phiếu nếu thực hiện sẽ pha loãng. Dấu hiệu cảnh báo: dòng tiền kinh doanh âm hai quý liền hoặc vay vượt 1.500 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đấu thầu"
   },
   "F": {
    "so": "Tích cực",
    "nhan": "mua thăm dò",
    "tone": "tot",
    "tieu_de": "Đá xây dựng hưởng lợi hạ tầng, giá dưới nửa sổ sách",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 19,7 nghìn (+72%), kịch bản xấu khoảng 7,6 nghìn (−34%). Biên độ rộng vì lợi nhuận phụ thuộc cả đầu tư công lẫn kế toán khu công nghiệp. Luận điểm này sai nếu lãi cổ đông 2027 dưới 150 tỷ, hoặc chào bán cổ phiếu dưới giá sổ sách làm pha loãng mạnh. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 19,7 nghìn (+72%), kịch bản xấu khoảng 7,6 nghìn (−34%). Biên độ rộng vì lợi nhuận phụ thuộc cả đầu tư công lẫn kế toán khu công nghiệp. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 150 tỷ, hoặc chào bán cổ phiếu dưới giá sổ sách làm pha loãng mạnh. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -82,24 +82,25 @@
      "chi_tieu": "Nợ vay 30/9/2026",
      "nsi": "1.149 tỷ",
      "ngoai": "1.217,88 tỷ (30/6)",
-     "khop": "khop",
-     "nguon": "DNSE"
+     "khop": "chu_y",
+     "nguon": "DNSE",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "35 tỷ",
      "ngoai": "LNST gần 35 tỷ (−1%)",
      "khop": "khop",
      "nguon": "TheLeader"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "160 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-62 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -176,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "146",
       "207",
@@ -244,7 +245,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -256,7 +257,7 @@
    "bac_bo": "Lãi 2027 > 250 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 150 tỷ.",
+   "LNST công ty mẹ 2027 dưới 150 tỷ.",
    "Chào bán cổ phiếu dưới giá sổ sách làm pha loãng mạnh."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

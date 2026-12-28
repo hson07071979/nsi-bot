@@ -2,7 +2,7 @@
  "ma": "GAS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 2026 là đỉnh của giá dầu cao và khoản hoàn nhập — giá đã giảm mạnh từ đỉnh, nhưng 2027 vẫn đi xuống trước khi khí Lô B về",
  "mot_cau": "PV GAS đang có năm tốt nhất nhờ Brent quanh 97 USD và sản lượng LNG tăng, cộng một khoản hoàn nhập dự phòng. Giá cổ phiếu đã phản ánh phần lớn việc lãi sẽ giảm, nên hiện ở mức hợp lý chứ chưa rẻ.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "~1.800 tỷ",
    "nhan": "lãi một lần (hoàn nhập) trong 2026",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — nhưng một phần lãi năm nay không lặp lại",
-   "noi_dung": "Quý 3 doanh thu 39.708 tỷ (+11,3%), lãi trước thuế 5.773 tỷ (+80%), lãi thuộc cổ đông 4.576 tỷ; 9 tháng lãi sau thuế 13.595 tỷ, vượt 51% kế hoạch cả năm — khớp giữa kho dữ liệu NSI và báo cáo đã kiểm toán. Tiền mặt và tiền gửi hơn 50.800 tỷ, gần một nửa tổng tài sản, nên bảng cân đối rất khỏe. Điểm cần nói rõ: lãi 2026 có khoảng 1.800 tỷ (sau thuế) từ hoàn nhập dự phòng nợ khó đòi — khoản này không lặp lại, nên NSI tách ra khi định giá. Phần còn lại tăng mạnh vì giá dầu Brent bình quân quý 3 khoảng 97 USD/thùng, so với 69 USD cùng kỳ.",
-   "nguon": "BCTC hợp nhất Q3/2026 (kho NSI) · VCCI 8/12/2026 · Báo Pháp Luật · BBW 2/11/2026"
+   "tieu_de": "Một phần lãi năm nay không lặp lại",
+   "noi_dung": "Quý 3 doanh thu 39.708 tỷ (+11,3%), lãi trước thuế 5.773 tỷ (+80%), LNST công ty mẹ 4.576 tỷ; 9 tháng lãi sau thuế 13.595 tỷ, vượt 51% kế hoạch cả năm. Tiền mặt và tiền gửi hơn 50.800 tỷ, gần một nửa tổng tài sản, nên bảng cân đối rất khỏe. Điểm cần lưu ý: lãi 2026 có khoảng 1.800 tỷ (sau thuế) từ hoàn nhập dự phòng nợ khó đòi — khoản này không lặp lại, nên chúng tôi tách ra khi định giá. Phần còn lại tăng mạnh vì giá dầu Brent bình quân quý 3 khoảng 97 USD/thùng, so với 69 USD cùng kỳ.",
+   "nguon": "BCTC hợp nhất Q3/2026 (Vietcap IQ) · VCCI 8/12/2026 · Báo Pháp Luật · BBW 2/11/2026"
   },
   "B": {
    "so": "+24%",
@@ -27,37 +27,37 @@
    "nhan": "khí Lô B: dòng đầu tiên → sản lượng thật",
    "tone": "trung",
    "tieu_de": "Động lực lớn nhất còn xa; trước mắt lãi phụ thuộc giá dầu",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.923 tỷ (cùng kỳ 1.361 tỷ) — khả thi khi giá dầu quý 4 vẫn cao. Năm 2027 mô hình cơ sở cho lãi khoảng 14.720 tỷ (−10%) với Brent bình quân khoảng 85 USD và không còn hoàn nhập. Động lực tăng trưởng thật là Lô B – Ô Môn: dòng khí đầu tiên dự kiến cuối 2027, nhưng sản lượng có ý nghĩa từ 2028, nên NSI chưa tính vào giá trị cơ sở. Một mốc khác là thoái vốn nhà nước, có thể tạo nguồn cung cổ phiếu lớn trong ngắn hạn.",
-   "nguon": "Mô hình NSI · BSC · Báo Pháp Luật"
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 2.923 tỷ (cùng kỳ 1.361 tỷ) — khả thi khi giá dầu quý 4 vẫn cao. Năm 2027 kịch bản cơ sở dự phóng lãi khoảng 14.720 tỷ (−10%) với Brent bình quân khoảng 85 USD và không còn hoàn nhập. Động lực tăng trưởng thật là Lô B – Ô Môn: dòng khí đầu tiên dự kiến cuối 2027, nhưng sản lượng có ý nghĩa từ 2028, nên chúng tôi chưa tính vào giá trị cơ sở. Một mốc khác là thoái vốn nhà nước, có thể tạo nguồn cung cổ phiếu lớn trong ngắn hạn.",
+   "nguon": "Mô hình định giá của chúng tôi · BSC · Báo Pháp Luật"
   },
   "D": {
    "so": "+3%",
    "nhan": "giá trị hợp lý 73,2 nghìn",
    "tone": "trung",
    "tieu_de": "Giá đã giảm khoảng 45% từ đỉnh — nay hợp lý, chưa rẻ",
-   "noi_dung": "Ở giá tham chiếu 71.400đ (10/12), GAS khoảng 11,7 lần lãi 4 quý (P/E), gần mức thấp 10% lịch sử 12,1 sau khi giảm khoảng 45% từ vùng 117.000đ hồi đầu năm. NSI định giá trên lãi 2027 đã bỏ hoàn nhập (khoảng 6.100đ/cp) nhân P/E 12 — mức neo theo lãi suất tiền gửi hiện nay và cổ tức khoảng 5–6%: giá trị 73,2 nghìn, chỉ cao hơn giá khoảng 3%. Nói cách khác, thị trường đã định giá đúng việc lãi 2027 thấp hơn 2026; muốn có lợi nhuận tốt hơn cần giá dầu cao bền hơn dự kiến hoặc Lô B về sớm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 71.400đ (10/12), GAS khoảng 11,7 lần lãi 4 quý (P/E), gần mức thấp 10% lịch sử 12,1 sau khi giảm khoảng 45% từ vùng 117.000đ hồi đầu năm. Chúng tôi định giá trên lãi 2027 đã bỏ hoàn nhập (khoảng 6.100đ/cp) nhân P/E 12 — mức neo theo lãi suất tiền gửi hiện nay và cổ tức khoảng 5–6%: giá trị 73,2 nghìn, chỉ cao hơn giá khoảng 3%. Nói cách khác, thị trường đã định giá đúng việc lãi 2027 thấp hơn 2026; muốn có lợi nhuận tốt hơn cần giá dầu cao bền hơn dự kiến hoặc Lô B về sớm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "47,2 nghìn",
    "nhan": "giá trị nếu Brent về 70 USD (−34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá dầu quay đầu nhanh",
-   "noi_dung": "Kịch bản xấu: xung đột Trung Đông hạ nhiệt, Brent bình quân 2027 về khoảng 70 USD, biên gộp về 12,3% như năm 2025 và lãi chỉ còn khoảng 11.400 tỷ. Với P/E 10, giá trị khoảng 47,2 nghìn (−34%). Lưu ý EIA dự báo Brent giảm về khoảng 77 USD vào quý 4/2027, nên kịch bản này không xa. Rủi ro thứ hai là nhu cầu LNG cho điện thấp hơn kỳ vọng vì giá điện từ LNG đắt. Dấu hiệu cần lo: Brent dưới 75 USD trong một quý hoặc biên gộp quý dưới 13%.",
-   "nguon": "Mô hình NSI · EIA STEO 11/2026 qua TCBS"
+   "noi_dung": "Kịch bản xấu: xung đột Trung Đông hạ nhiệt, Brent bình quân 2027 về khoảng 70 USD, biên gộp về 12,3% như năm 2025 và lãi chỉ còn khoảng 11.400 tỷ. Với P/E 10, giá trị khoảng 47,2 nghìn (−34%). Lưu ý EIA dự báo Brent giảm về khoảng 77 USD vào quý 4/2027, nên kịch bản này không xa. Rủi ro thứ hai là nhu cầu LNG cho điện thấp hơn kỳ vọng vì giá điện từ LNG đắt. Dấu hiệu cảnh báo: Brent dưới 75 USD trong một quý hoặc biên gộp quý dưới 13%.",
+   "nguon": "Mô hình định giá của chúng tôi · EIA STEO 11/2026 qua TCBS"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp tốt, tiền nhiều — nhưng năm sau lãi giảm, giá chưa đủ rẻ",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá 3% và kịch bản xấu thấp hơn giá 34%. Mua hợp lý hơn khi giá về khoảng 63.600đ trở xuống (đủ 15% biên an toàn), hoặc khi có thông tin chắc chắn về tiến độ và giá khí Lô B. Luận điểm sai nếu Brent bình quân một quý dưới 75 USD hoặc thoái vốn nhà nước diễn ra với giá thấp tạo áp lực bán kéo dài. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá 3% và kịch bản xấu thấp hơn giá 34%. Mức giá hấp dẫn hơn là khi giá về khoảng 63.600đ trở xuống (đủ 15% biên an toàn), hoặc khi có thông tin chắc chắn về tiến độ và giá khí Lô B. Luận điểm mất hiệu lực nếu Brent bình quân một quý dưới 75 USD hoặc thoái vốn nhà nước diễn ra với giá thấp tạo áp lực bán kéo dài. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -88,14 +88,14 @@
      "ghi": "Nợ vay nhỏ so với tiền mặt."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "4.576 tỷ",
      "ngoai": "LNST >4.500 tỷ (+~75%)",
      "khop": "khop",
      "nguon": "Mekong ASEAN, BBW"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "13.381 tỷ",
      "ngoai": "LNST 9 tháng 13.595 tỷ (+33,5%)",
      "khop": "khop",
@@ -103,7 +103,7 @@
      "ghi": "Số ngoài là lãi sau thuế hợp nhất."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "12.561 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -160,7 +160,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "KQKD quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 2.900 tỷ",
+    "dieu_kien": "LNST công ty mẹ ≈ 2.900 tỷ",
     "tac_dong": "Brent ±10 USD ↔ thay đổi lớn ở lãi 2027",
     "neu_tre": "Không trễ được."
    },
@@ -187,7 +187,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "11.398",
       "14.720",

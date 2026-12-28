@@ -9,7 +9,7 @@ let _ptMa = null, _ptIdx = null;
 const _ptCache = {};
 const PT_NHAN = {
   TICH_CUC: ['TÍCH CỰC', 'var(--good)'], QUAN_SAT: ['QUAN SÁT', 'var(--warn)'], TIEU_CUC: ['TIÊU CỰC', 'var(--critical)'],
-  KHONG_DG: ['KHÔNG ĐỊNH GIÁ', 'var(--text-muted)'],
+  KHONG_DG: ['KHÔNG ĐỊNH GIÁ', 'var(--text-muted)'], XEM_LAI: ['ĐANG XEM LẠI', 'var(--warn)'],
 };
 const ptF0 = x => x == null || !isFinite(x) ? '—' : Math.round(x).toLocaleString('vi-VN');
 const ptF1 = (x, n = 1) => x == null || !isFinite(x) ? '—' : (+x).toLocaleString('vi-VN', {minimumFractionDigits: n, maximumFractionDigits: n});
@@ -270,6 +270,7 @@ abbr.ptg:hover::after,abbr.ptg:focus::after{content:attr(data-g);position:absolu
 .ptmo:focus-visible{outline:2px solid var(--accent)}
 .ptct h3{font-size:15px;margin:22px 0 8px;display:flex;gap:8px;align-items:baseline}
 .ptct h3 .n{font-size:12px;color:var(--text-muted);font-weight:600}
+.ptmoi{padding:12px 16px;border-left:4px solid var(--warn);margin:10px 0}.ptmoi p{margin:6px 0 0;font-size:13.5px;line-height:1.55}
 .ptok{font-weight:800}.ptok.khop{color:var(--good)}.ptok.lech{color:var(--critical)}.ptok.chu_y{color:var(--warn)}
 .ptul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6;color:var(--text-secondary)}
 .ptbear td{vertical-align:top;text-align:left!important;white-space:normal!important;font-size:13.5px;line-height:1.5}
@@ -377,9 +378,19 @@ const ptKdg = l => `<div class="card" style="padding:14px 16px"><div class="pth"
   <p style="margin:6px 0 0">${ptGl((x => x.charAt(0).toUpperCase() + x.slice(1))(String(l).replace(/^Không định giá:\s*/, '')))}</p>
   <p class="ptnote" style="margin-top:8px">Các kịch bản và phép thử trong phần chi tiết vẫn được giữ để tham khảo, nhưng không dùng để gắn nhãn hay mức giá.</p></div>`;
 
+/* 29/12/2026: lời văn viết theo giá ngày viết, còn nhãn và biểu đồ theo giá hôm nay → nói rõ chỗ lệch để khách không thấy hai nhãn ngược nhau. */
+const ptLucViet = t => String(t).replace(/Nhãn (TÍCH CỰC|QUAN SÁT|TIÊU CỰC)/g, 'Nhãn lúc viết là $1');
+function ptMoi(r, m, G) {
+  const K = r.kh, g0 = (r.gia_tham_chieu || 0) * G.hs, d = g0 > 0 ? G.gia / g0 - 1 : 0, o = [];
+  if (!r.dinh_gia.khong_dinh_gia && (m.nhan === 'XEM_LAI' || K.xem_lai)) o.push(`<p><b>Nhãn đang tạm dừng.</b> ${K.xem_lai ? 'Có thông tin mới làm giá trị hợp lý trong bài không còn chắc.' : 'Giá đã rơi từ 20% so với ngày viết; phần chênh lớn hơn là do giá giảm, chưa phải do doanh nghiệp tốt lên.'} Số cũ vẫn để bên dưới cho bạn tham khảo.</p>`);
+  if (Math.abs(d) >= 0.05) o.push(`<p>Bài viết theo giá <b>${ptNg(g0)}</b> ngày ${ptNgay(r.ngay_gia)}; giá nay <b>${ptNg(G.gia)}</b> (${ptPc(d, 0)}). Các phần trăm trong lời văn tính theo giá ngày viết; nhãn và biểu đồ tính theo giá hôm nay.</p>`);
+  for (const t of K.tin_moi || []) o.push(`<p><b>${ptNgay(t.ngay)}:</b> ${esc(t.noi_dung)} <span class="muted">→ ${esc(t.tac_dong)}</span> <a href="${escA(t.url)}" target="_blank" rel="noopener">${esc(t.nguon)}</a></p>`);
+  return o.length ? `<div class="card ptmoi"><div class="pth">Từ ngày viết tới nay</div>${o.join('')}</div>` : '';
+}
+
 function ptVeKhoi(r, m, idx) {
   const K = r.kh, G = ptGiaNay(r, m), gia = G.gia, tn = G.cs / gia - 1;
-  const kdg = r.dinh_gia.khong_dinh_gia, nh = ptNhan(tn, kdg);
+  const kdg = r.dinh_gia.khong_dinh_gia, nh = !kdg && (m.nhan === 'XEM_LAI' || K.xem_lai) ? 'XEM_LAI' : ptNhan(tn, kdg);
   const xn = K.trang_thai === 'da_xac_nhan' ? `<div class="ptxn"><b class="t">✓ ĐÃ XÁC NHẬN</b>
       <span>Giá mua tham khảo <b>${esc(K.gia_mua)}</b></span><span>Cắt lỗ: ${esc(K.cat_lo)}</span>
       <span class="muted" style="font-size:12px">Đã qua đối chiếu số liệu và kiểm tra kịch bản xấu. Đây là tham khảo, không phải lệnh.</span></div>` : '';
@@ -389,7 +400,7 @@ function ptVeKhoi(r, m, idx) {
     return `<details class="ptm" id="ptm-${k}" style="--c:${PT_TONE[x.tone]}"${GON && _rong() ? '' : ' open'}>
       <summary><span class="lt">${k}</span><span><span class="q">${esc(PT_HOI[k])}</span><div class="h">${esc(x.tieu_de)}</div></span>
         <span class="so"><b>${esc(x.so)}</b><span>${esc(x.nhan)}</span><span class="chev">▾</span></span></summary>
-      <div class="bd"><p>${ptDam(ptGl(x.noi_dung))}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');
+      <div class="bd"><p>${ptDam(ptGl(ptLucViet(x.noi_dung)))}</p><div class="ptnote">Nguồn: ${esc(x.nguon)}</div></div></details>`; }).join('');
   return `
   <div class="meta">Cập nhật ${ptNgay(K.cap_nhat)} · số liệu ${esc(K.ky_so_lieu)} · giá ${ptNgay(G.ngay)}${G.hs !== 1 ? ' · giá trị đã chia theo số cổ phiếu mới' : ''}</div>
   <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-top:6px">
@@ -397,6 +408,7 @@ function ptVeKhoi(r, m, idx) {
     <div class="hr">${ptPill(nh, true)}<div class="meta" style="margin-top:4px">Giá ${ptNg(gia)}${kdg ? '' : ` · Giá trị hợp lý ${ptNg(G.cs)} <b class="${tn >= 0 ? 'pos' : 'neg'}">${ptPc(tn)}</b>`}</div></div>
   </div>
   <p class="mc"><span class="mcl">Luận điểm chính</span>${ptGl(K.mot_cau)}</p>
+  ${ptMoi(r, m, G)}
   ${xn}
   ${kdg ? ptKdg(kdg) : `
   <div class="card" style="padding:14px 16px 12px">
@@ -410,7 +422,7 @@ function ptVeKhoi(r, m, idx) {
   <div class="ptmlist">${muc}</div>
   <button class="ptmo" id="ptmo" aria-expanded="false">Xem phân tích chi tiết <span>▾</span></button>
   <div class="ptct" id="ptct" hidden></div>
-  <p class="ptnote" style="margin-top:14px">Phân tích của Nguyễn Sơn Invest dựa trên báo cáo tài chính, công bố của doanh nghiệp, tin tức và báo cáo công ty chứng khoán (chỉ để tham khảo). Nhãn tính lại mỗi ngày theo giá: TÍCH CỰC khi giá trị hợp lý cao hơn giá từ 15%, TIÊU CỰC khi thấp hơn giá trên 5%. Đây không phải lời mời mua bán.</p>`;
+  <p class="ptnote" style="margin-top:14px">Phân tích của Nguyễn Sơn Invest dựa trên báo cáo tài chính, công bố của doanh nghiệp, tin tức và báo cáo công ty chứng khoán (chỉ để tham khảo). Nhãn tính lại mỗi ngày theo giá: TÍCH CỰC khi giá trị hợp lý cao hơn giá từ 15%, TIÊU CỰC khi thấp hơn giá trên 5%. Nhãn tạm dừng (ĐANG XEM LẠI) khi có tin làm mô hình hết đúng, hoặc khi giá rơi từ 20% khiến nhãn tự tốt lên. Đây không phải lời mời mua bán.</p>`;
 }
 
 function ptTruotHtml(t) {
@@ -493,7 +505,7 @@ function ptGanKhoi(root, r, m) {
       const p = v / gia - 1;
       root.querySelector('#ptTv').textContent = ptNg(v) + ' nghìn';
       root.querySelector('#ptTp').innerHTML = `<b class="${p >= 0 ? 'pos' : 'neg'}">${ptPc(p)}</b> so với giá`;
-      root.querySelector('#ptTn').innerHTML = ptPill(ptNhan(p, false)) + ` <span class="muted" style="font-size:11.5px">gần kịch bản ${esc(cot[[0, 1, 2].sort((x, y) => Math.abs(giaTri[x] - v) - Math.abs(giaTri[y] - v))[0]].toLowerCase())}</span>`;
+      root.querySelector('#ptTn').innerHTML = (m.nhan === 'XEM_LAI' || r.kh.xem_lai ? '' : ptPill(ptNhan(p, false))) + ` <span class="muted" style="font-size:11.5px">gần kịch bản ${esc(cot[[0, 1, 2].sort((x, y) => Math.abs(giaTri[x] - v) - Math.abs(giaTri[y] - v))[0]].toLowerCase())}</span>`;
       const doi = Math.abs(a - coSo[0]) > 1e-9 || Math.abs(b - coSo[1]) > 1e-9;
       mk.style.display = doi ? '' : 'none'; mk.style.left = px(v) + '%'; mk.title = 'Giá trị theo thanh trượt ' + ptNg(v);
     };

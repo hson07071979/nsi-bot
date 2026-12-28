@@ -2,7 +2,7 @@
  "ma": "TCX",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Quý lãi cao nhất lịch sử nhờ cho vay ký quỹ và trái phiếu — nhưng chi phí vốn tăng gần bằng thu nhập tăng, và danh mục trái phiếu chưa niêm yết rất lớn",
  "mot_cau": "TCBS vẫn tăng trưởng khi phần lớn công ty chứng khoán giảm lãi, nhờ cho vay ký quỹ và phát hành trái phiếu. Nhưng tăng trưởng đến từ quy mô, biên lãi đang mỏng đi, và giá hiện tại đã ở mức P/B trả cho tăng trưởng đó.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "75,7%",
    "nhan": "danh mục AFS là trái phiếu chưa niêm yết",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — điểm cần biết là \"nhà kho\" trái phiếu",
-   "noi_dung": "Quý 3 lãi trước thuế 2.152 tỷ (+6,3%), cao nhất lịch sử; lãi sau thuế 1.748 tỷ (+7,9%); 9 tháng lãi trước thuế 5.707 tỷ, đạt 76% kế hoạch — khớp giữa kho dữ liệu NSI và báo cáo công ty. Điểm cần nói rõ: danh mục tài sản sẵn sàng để bán (AFS) 30.255 tỷ, trong đó 22.894 tỷ (75,7%) là trái phiếu doanh nghiệp chưa niêm yết — đây là hàng TCBS mua vào để phân phối lại cho khách, không phải tự doanh cổ phiếu, nhưng vẫn là rủi ro tín dụng nằm trên bảng cân đối. Lãi mỗi cổ phiếu 9 tháng còn giảm nhẹ 0,9% (1.378đ so với 1.390đ) vì số cổ phiếu tăng sau đợt phát hành ra công chúng.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · CafeF · Elibook 24/10/2026 · BBW"
+   "tieu_de": "Điểm cần biết là \"nhà kho\" trái phiếu",
+   "noi_dung": "Quý 3 lãi trước thuế 2.152 tỷ (+6,3%), cao nhất lịch sử; lãi sau thuế 1.748 tỷ (+7,9%); 9 tháng lãi trước thuế 5.707 tỷ, đạt 76% kế hoạch. Điểm cần lưu ý: danh mục tài sản sẵn sàng để bán (AFS) 30.255 tỷ, trong đó 22.894 tỷ (75,7%) là trái phiếu doanh nghiệp chưa niêm yết — đây là hàng TCBS mua vào để phân phối lại cho khách, không phải tự doanh cổ phiếu, nhưng vẫn là rủi ro tín dụng nằm trên bảng cân đối. Lãi mỗi cổ phiếu 9 tháng còn giảm nhẹ 0,9% (1.378đ so với 1.390đ) vì số cổ phiếu tăng sau đợt phát hành ra công chúng.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · Elibook 24/10/2026 · BBW"
   },
   "B": {
    "so": "54.740 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~1.910 tỷ",
-   "nhan": "lãi cổ đông cần có ở quý 4",
+   "nhan": "LNST công ty mẹ cần có ở quý 4",
    "tone": "trung",
-   "tieu_de": "Mốc gần: quý 4 và chi phí vốn",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.910 tỷ (cùng kỳ 1.633 tỷ), khả thi nếu dư nợ cho vay giữ đà. Điều cần theo dõi là chi phí vốn: trong quý 3, chi phí tài chính thuần tăng thêm đã ăn gần 4/5 phần thu nhập tăng thêm. Ngoài ra TCBS bán ra 45.600 tỷ trái phiếu trong quý 3 (gấp 2,4 lần) nhưng thu nhập từ hoạt động này chỉ tăng 30% — kỷ lục đang chạy bằng sản lượng, biên mỏng đi. Nếu Ngân hàng Nhà nước tiếp tục siết tín dụng bất động sản, doanh nghiệp sẽ tìm đến trái phiếu nhiều hơn, có lợi cho mảng phát hành.",
-   "nguon": "Mô hình NSI · BBW · Elibook 24/10/2026"
+   "tieu_de": "Quý 4 và chi phí vốn",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.910 tỷ (cùng kỳ 1.633 tỷ), khả thi nếu dư nợ cho vay giữ đà. Điều cần theo dõi là chi phí vốn: trong quý 3, chi phí tài chính thuần tăng thêm đã ăn gần 4/5 phần thu nhập tăng thêm. Ngoài ra TCBS bán ra 45.600 tỷ trái phiếu trong quý 3 (gấp 2,4 lần) nhưng thu nhập từ hoạt động này chỉ tăng 30% — kỷ lục đang chạy bằng sản lượng, biên mỏng đi. Nếu Ngân hàng Nhà nước tiếp tục siết tín dụng bất động sản, doanh nghiệp sẽ tìm đến trái phiếu nhiều hơn, có lợi cho mảng phát hành.",
+   "nguon": "Mô hình định giá của chúng tôi · BBW · Elibook 24/10/2026"
   },
   "D": {
    "so": "−3%",
    "nhan": "giá trị hợp lý 26,6 nghìn",
    "tone": "trung",
    "tieu_de": "Giá đã trả đủ cho chất lượng",
-   "noi_dung": "Ở giá tham chiếu 27.400đ (10/12), TCX khoảng 14,7 lần lãi 4 quý (P/E) và 1,92 lần sổ sách (P/B) — đúng mức thấp 10% lịch sử của chính nó, nhưng cao hơn mặt bằng công ty chứng khoán. NSI định giá bằng P/B vì lãi chứng khoán biến động theo thị trường: sổ sách cuối 2027 khoảng 16.599đ/cp × 1,6 = 26,6 nghìn, thấp hơn giá khoảng 3%. Mức P/B 1,6 tương ứng với lãi trên vốn khoảng 14–16%/năm — đúng với hiệu quả hiện tại sau khi tăng vốn lớn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 27.400đ (10/12), TCX khoảng 14,7 lần lãi 4 quý (P/E) và 1,92 lần sổ sách (P/B) — đúng mức thấp 10% lịch sử của chính nó, nhưng cao hơn mặt bằng công ty chứng khoán. Chúng tôi định giá bằng P/B vì lãi chứng khoán biến động theo thị trường: sổ sách cuối 2027 khoảng 16.599đ/cp × 1,6 = 26,6 nghìn, thấp hơn giá khoảng 3%. Mức P/B 1,6 tương ứng với lãi trên vốn khoảng 14–16%/năm — đúng với hiệu quả hiện tại sau khi tăng vốn lớn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "20,9 nghìn",
    "nhan": "giá trị nếu thị trường trái phiếu gặp sự cố (−24%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: trái phiếu chưa niêm yết và tín dụng ký quỹ",
-   "noi_dung": "Kịch bản xấu: thị trường trái phiếu doanh nghiệp gặp sự cố như 2022, TCBS khó phân phối lại danh mục trái phiếu đang nắm, doanh thu 2027 giảm 5% và thị trường chỉ trả 1,3 lần sổ sách — giá trị khoảng 20,9 nghìn (−24%). Rủi ro thứ hai là cho vay ký quỹ khi thị trường giảm sâu: dư nợ lớn kéo theo rủi ro bán giải chấp và nợ khó đòi. Rủi ro thứ ba là cạnh tranh margin với các công ty chứng khoán của ngân hàng khác đang tăng vốn rất nhanh. Dấu hiệu cần lo: danh mục trái phiếu chưa niêm yết tăng tiếp trong khi doanh số phân phối giảm.",
-   "nguon": "Mô hình NSI · Elibook · TCBS (toàn cảnh ĐHCĐ chứng khoán 2026)"
+   "noi_dung": "Kịch bản xấu: thị trường trái phiếu doanh nghiệp gặp sự cố như 2022, TCBS khó phân phối lại danh mục trái phiếu đang nắm, doanh thu 2027 giảm 5% và thị trường chỉ trả 1,3 lần sổ sách — giá trị khoảng 20,9 nghìn (−24%). Rủi ro thứ hai là cho vay ký quỹ khi thị trường giảm sâu: dư nợ lớn kéo theo rủi ro bán giải chấp và nợ khó đòi. Rủi ro thứ ba là cạnh tranh margin với các công ty chứng khoán của ngân hàng khác đang tăng vốn rất nhanh. Dấu hiệu cảnh báo: danh mục trái phiếu chưa niêm yết tăng tiếp trong khi doanh số phân phối giảm.",
+   "nguon": "Mô hình định giá của chúng tôi · Elibook · TCBS (toàn cảnh ĐHCĐ chứng khoán 2026)"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Công ty chứng khoán tốt nhất nhóm — nhưng giá đã phản ánh",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở thấp hơn giá khoảng 3%, kịch bản tốt cao hơn khoảng 18%. Mua hợp lý hơn khi giá về khoảng 23.100đ (đủ 15% biên an toàn) hoặc khi lãi trên vốn quay lại trên 18% nhờ dùng hết vốn mới. Luận điểm sai nếu chi phí vốn tiếp tục ăn hết phần thu nhập tăng thêm hai quý liền, hoặc có sự cố tín dụng ở danh mục trái phiếu. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 3%, kịch bản tốt cao hơn khoảng 18%. Mức giá hấp dẫn hơn là khi giá về khoảng 23.100đ (đủ 15% biên an toàn) hoặc khi lãi trên vốn quay lại trên 18% nhờ dùng hết vốn mới. Luận điểm mất hiệu lực nếu chi phí vốn tiếp tục ăn hết phần thu nhập tăng thêm hai quý liền, hoặc có sự cố tín dụng ở danh mục trái phiếu. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.748 tỷ",
      "ngoai": "1.748 tỷ (+7,9%)",
      "khop": "khop",
      "nguon": "Vietbao"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "4.588 tỷ",
      "ngoai": "LNST 9 tháng >4.587 tỷ (+13%)",
      "khop": "khop",
      "nguon": "BBW"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-10.841 tỷ",
      "ngoai": "—",
      "khop": "chu_y",
@@ -157,7 +157,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "KQKD quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 1.910 tỷ",
+    "dieu_kien": "LNST công ty mẹ ≈ 1.910 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,7 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -177,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "5.136",
       "7.435",
@@ -239,7 +239,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

@@ -2,17 +2,17 @@
  "ma": "ACV",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Quý 3 lãi thấp nhất 11 quý (−35%), biên gộp từ 62% về 47% — Long Thành bắt đầu khấu hao, giá ở đáy 6 năm",
- "mot_cau": "ACV độc quyền khai thác 22 sân bay và là chủ đầu tư sân bay Long Thành. Khấu hao các công trình mới đang ép lợi nhuận ngắn hạn, nhưng lượng khách vẫn tăng và nợ thấp; NSI thấy giá thấp hơn giá trị khoảng 19%.",
+ "mot_cau": "ACV độc quyền khai thác 22 sân bay và là chủ đầu tư sân bay Long Thành. Khấu hao các công trình mới đang ép lợi nhuận ngắn hạn, nhưng lượng khách vẫn tăng và nợ thấp; chúng tôi thấy giá thấp hơn giá trị khoảng 19%.",
  "muc": {
   "A": {
    "so": "2.083 tỷ",
    "nhan": "lãi sau thuế quý 3 (−35%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — doanh thu giảm nhẹ, chi phí tăng mạnh",
-   "noi_dung": "Quý 3 doanh thu 6.066 tỷ (−6%), lãi sau thuế hợp nhất 2.083 tỷ (−35%) — thấp nhất 11 quý; lãi thuộc cổ đông trong kho dữ liệu NSI khoảng 2.206 tỷ. 9 tháng doanh thu 19.226 tỷ (+0,3%), lãi 8.742 tỷ (−2,2%). Biên gộp giảm mạnh do khấu hao nhà ga T2 Nội Bài mở rộng, T3 Tân Sơn Nhất và chi phí sửa chữa lớn quý 3 khoảng 934 tỷ (tăng hơn 700 tỷ). Nhân sự toàn hệ thống giảm khoảng 3.700 người (−34%) sau khi chấm dứt một mảng dịch vụ. Tiền kinh doanh quý 3 khoảng 3.650 tỷ; nợ vay khoảng 9.200 tỷ so với vốn chủ khoảng 76.300 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Mekong ASEAN · Diễn đàn Doanh nghiệp · Báo Pháp Luật"
+   "tieu_de": "Doanh thu giảm nhẹ, chi phí tăng mạnh",
+   "noi_dung": "Quý 3 doanh thu 6.066 tỷ (−6%), lãi sau thuế hợp nhất 2.083 tỷ (−35%) — thấp nhất 11 quý; LNST công ty mẹ theo Vietcap IQ khoảng 2.206 tỷ. 9 tháng doanh thu 19.226 tỷ (+0,3%), lãi 8.742 tỷ (−2,2%). Biên gộp giảm mạnh do khấu hao nhà ga T2 Nội Bài mở rộng, T3 Tân Sơn Nhất và chi phí sửa chữa lớn quý 3 khoảng 934 tỷ (tăng hơn 700 tỷ). Nhân sự toàn hệ thống giảm khoảng 3.700 người (−34%) sau khi chấm dứt một mảng dịch vụ. Dòng tiền kinh doanh quý 3 khoảng 3.650 tỷ; nợ vay khoảng 9.200 tỷ so với vốn chủ khoảng 76.300 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Mekong ASEAN · Diễn đàn Doanh nghiệp · Báo Pháp Luật"
   },
   "B": {
    "so": "94,1 triệu",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~2.480 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: Long Thành vận hành và khấu hao",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.479 tỷ (cùng kỳ 3.123 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 48,3% (2026E 58,3%) vì khấu hao Long Thành — lãi cổ đông khoảng 8.877 tỷ. Khấu hao cao trong 3–5 năm đầu trước khi lượng khách đủ lớn để bù đắp. Biến số dài hạn là tốc độ tăng khách quốc tế và cơ chế giá dịch vụ hàng không, nhất là giá phục vụ hành khách quốc tế.",
-   "nguon": "Mô hình NSI · The Leader"
+   "tieu_de": "Long Thành vận hành và khấu hao",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 2.479 tỷ (cùng kỳ 3.123 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu +10%, biên gộp 48,3% (2026E 58,3%) vì khấu hao Long Thành — LNST công ty mẹ khoảng 8.877 tỷ. Khấu hao cao trong 3–5 năm đầu trước khi lượng khách đủ lớn để bù đắp. Biến số dài hạn là tốc độ tăng khách quốc tế và cơ chế giá dịch vụ hàng không, nhất là giá phục vụ hành khách quốc tế.",
+   "nguon": "Mô hình định giá của chúng tôi · The Leader"
   },
   "D": {
    "so": "+19%",
    "nhan": "giá trị hợp lý 42,1 nghìn",
    "tone": "tot",
    "tieu_de": "P/E 12 — thấp hơn mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 35.300đ (10/12), ACV khoảng 12 lần lãi 4 quý (P/E) và 1,7 lần sổ sách — cả hai dưới mức thấp 10% lịch sử (14,2 và 2,09). Vốn hóa đã mất hơn 101.000 tỷ sau 10 tháng, thị giá về đáy hơn 6 năm. NSI định giá trên lãi 2027 cơ sở khoảng 2.478đ/cp nhân P/E 17 (thấp hơn trung vị 22,2 vì khấu hao): giá trị 42,1 nghìn, cao hơn giá khoảng 19%. DSC đặt mục tiêu 45.000đ.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật · DSC"
+   "noi_dung": "Ở giá tham chiếu 35.300đ (10/12), ACV khoảng 12 lần lãi 4 quý (P/E) và 1,7 lần sổ sách — cả hai dưới mức thấp 10% lịch sử (14,2 và 2,09). Vốn hóa đã mất hơn 101.000 tỷ sau 10 tháng, thị giá về đáy hơn 6 năm. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 2.478đ/cp nhân P/E 17 (thấp hơn trung vị 22,2 vì khấu hao): giá trị 42,1 nghìn, cao hơn giá khoảng 19%. DSC đặt mục tiêu 45.000đ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật · DSC"
   },
   "E": {
    "so": "29,7 nghìn",
    "nhan": "giá trị nếu khấu hao nặng hơn dự kiến (−16%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: khấu hao, lượng khách và cổ phiếu nhà nước",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 chỉ +5%, biên gộp 44,3% khi Long Thành khấu hao mạnh — lãi khoảng 7.601 tỷ; với P/E 14, giá trị khoảng 29,7 nghìn (−16%). Lượng khách nội địa có thể chậm lại khi giá vé cao, trong khi chi phí vận hành sân bay mới cố định. Cơ cấu sở hữu nhà nước hơn 95% khiến thanh khoản thấp và quyết định đầu tư phục vụ mục tiêu chính sách. Dấu hiệu cần lo: biên gộp quý dưới 45% hoặc chi phí đầu tư Long Thành vượt dự toán.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 chỉ +5%, biên gộp 44,3% khi Long Thành khấu hao mạnh — lãi khoảng 7.601 tỷ; với P/E 14, giá trị khoảng 29,7 nghìn (−16%). Lượng khách nội địa có thể chậm lại khi giá vé cao, trong khi chi phí vận hành sân bay mới cố định. Cơ cấu sở hữu nhà nước hơn 95% khiến thanh khoản thấp và quyết định đầu tư phục vụ mục tiêu chính sách. Dấu hiệu cảnh báo: biên gộp quý dưới 45% hoặc chi phí đầu tư Long Thành vượt dự toán.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Tài sản độc quyền ở mức giá thấp nhất nhiều năm",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 56,6 nghìn (+60%), kịch bản xấu khoảng 29,7 nghìn (−16%). Lợi nhuận ngắn hạn sẽ còn chịu áp lực khấu hao, nên phù hợp với người nắm giữ dài hạn. Luận điểm sai nếu lãi cổ đông 2027 dưới 7.500 tỷ hoặc Long Thành chậm vận hành quá năm 2027 — khi đó P/E 14 là phù hợp. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 19%, kịch bản tốt khoảng 56,6 nghìn (+60%), kịch bản xấu khoảng 29,7 nghìn (−16%). Lợi nhuận ngắn hạn sẽ còn chịu áp lực khấu hao, nên phù hợp với người nắm giữ dài hạn. Luận điểm mất hiệu lực nếu LNST công ty mẹ 2027 dưới 7.500 tỷ hoặc Long Thành chậm vận hành quá năm 2027 — khi đó P/E 14 là phù hợp. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -76,8 +76,9 @@
      "chi_tieu": "Biên lãi gộp Q3",
      "nsi": "47,4%",
      "ngoai": "Giảm do khấu hao, sửa chữa 934 tỷ",
-     "khop": "khop",
-     "nguon": "Diễn đàn Doanh nghiệp"
+     "khop": "chu_y",
+     "nguon": "Diễn đàn Doanh nghiệp",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -86,22 +87,23 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "2.206 tỷ",
      "ngoai": "LNST hợp nhất 2.083 tỷ (−35%)",
      "khop": "chu_y",
      "nguon": "Mekong ASEAN",
-     "ghi": "Kho NSI ghi lãi cổ đông ~2.206 tỷ."
+     "ghi": "Số trên Vietcap IQ ghi LNST công ty mẹ ~2.206 tỷ."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "7.436 tỷ",
      "ngoai": "9 tháng DT 19.226 tỷ; LNST 8.742 tỷ (−2,2%)",
-     "khop": "khop",
-     "nguon": "Diễn đàn Doanh nghiệp"
+     "khop": "chu_y",
+     "nguon": "Diễn đàn Doanh nghiệp",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "12.009 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +173,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "7.601",
       "8.877",
@@ -239,7 +241,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": [
     {
      "ten": "DSC (11/2026)",
@@ -256,7 +258,7 @@
    "bac_bo": "Lãi 2027 > 10.000 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 7.500 tỷ.",
+   "LNST công ty mẹ 2027 dưới 7.500 tỷ.",
    "Long Thành chậm vận hành quá năm 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

@@ -2,17 +2,17 @@
  "ma": "SSB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
- "tieu_de": "Lãi 9 tháng giảm 41%, kế hoạch năm bị hạ 15% — ROE khoảng 8% nên NSI chưa gắn giá trị hợp lý",
- "mot_cau": "SeABank có quý 3 cải thiện nhưng cả năm lợi nhuận giảm mạnh so với năm trước và vừa phải hạ kế hoạch. Với lãi trên vốn thấp hơn chi phí vốn, công thức định giá theo khả năng sinh lời không cho con số có nghĩa, nên NSI không định giá cho đến khi ROE ổn định trên 10%.",
+ "nguoi_viet": "Claude (Opus 5.5)",
+ "tieu_de": "Lãi 9 tháng giảm 41%, kế hoạch năm bị hạ 15% — ROE khoảng 8% nên chúng tôi chưa gắn giá trị hợp lý",
+ "mot_cau": "SeABank có quý 3 cải thiện nhưng cả năm lợi nhuận giảm mạnh so với năm trước và vừa phải hạ kế hoạch. Với lãi trên vốn thấp hơn chi phí vốn, công thức định giá theo khả năng sinh lời không cho con số có nghĩa, nên chúng tôi không định giá cho đến khi ROE ổn định trên 10%.",
  "muc": {
   "A": {
    "so": "3.940 tỷ",
    "nhan": "lãi trước thuế 9 tháng (−41,5%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — quý 3 tốt lên nhưng cả năm giảm mạnh",
-   "noi_dung": "Quý 3 lãi trước thuế khoảng 1.315 tỷ (+37,5%), lãi sau thuế khoảng 1.052 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng. Nhưng 9 tháng lãi trước thuế 3.940 tỷ, giảm 41,5% so với 6.739 tỷ cùng kỳ (năm 2025 có các khoản thu nhập lớn không lặp lại). Ngày 22/10/2026, ngân hàng hạ 15% kế hoạch lãi trước thuế năm từ 7.068 xuống 6.008 tỷ; sau 9 tháng mới đạt khoảng 65,6%. Thu nhập lãi thuần 9 tháng 7.132 tỷ, đạt 103% kế hoạch 9 tháng — phần cốt lõi ổn, phần thiếu nằm ở thu nhập khác.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Vietbao · VNBA"
+   "tieu_de": "Quý 3 tốt lên nhưng cả năm giảm mạnh",
+   "noi_dung": "Quý 3 lãi trước thuế khoảng 1.315 tỷ (+37,5%), lãi sau thuế khoảng 1.052 tỷ. Nhưng 9 tháng lãi trước thuế 3.940 tỷ, giảm 41,5% so với 6.739 tỷ cùng kỳ (năm 2025 có các khoản thu nhập lớn không lặp lại). Ngày 22/10/2026, ngân hàng hạ 15% kế hoạch lãi trước thuế năm từ 7.068 xuống 6.008 tỷ; sau 9 tháng mới đạt khoảng 65,6%. Thu nhập lãi thuần 9 tháng 7.132 tỷ, đạt 103% kế hoạch 9 tháng — phần cốt lõi ổn, phần thiếu nằm ở thu nhập khác.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Vietbao · VNBA"
   },
   "B": {
    "so": "429.376 tỷ",
@@ -26,38 +26,38 @@
    "so": "~2.068 tỷ",
    "nhan": "lãi trước thuế quý 4 cần có để đạt kế hoạch mới",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 cần cao hơn quý 3 khoảng 57%",
-   "noi_dung": "Để đạt kế hoạch đã hạ, SeABank cần khoảng 2.068 tỷ lãi trước thuế trong quý 4, cao hơn hẳn quý 3 (1.315 tỷ). Mô hình NSI thận trọng hơn: lãi cổ đông quý 4 khoảng 829 tỷ. Năm 2027 mô hình cơ sở cho thu nhập lãi +10%, dự phòng khoảng 1.989 tỷ, lãi cổ đông khoảng 4.318 tỷ — tương ứng ROE chỉ khoảng 9%. Điều kiện để NSI định giá lại là ROE quay về trên 10% trong hai quý liên tiếp.",
-   "nguon": "Mô hình NSI · Vietbao"
+   "tieu_de": "Quý 4 cần cao hơn quý 3 khoảng 57%",
+   "noi_dung": "Để đạt kế hoạch đã hạ, SeABank cần khoảng 2.068 tỷ lãi trước thuế trong quý 4, cao hơn hẳn quý 3 (1.315 tỷ). Mô hình của chúng tôi thận trọng hơn: LNST công ty mẹ quý 4 khoảng 829 tỷ. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +10%, dự phòng khoảng 1.989 tỷ, LNST công ty mẹ khoảng 4.318 tỷ — tương ứng ROE chỉ khoảng 9%. Điều kiện để chúng tôi định giá lại là ROE quay về trên 10% trong hai quý liên tiếp.",
+   "nguon": "Mô hình định giá của chúng tôi · Vietbao"
   },
   "D": {
    "so": "Chưa định giá",
    "nhan": "ROE ~8% < chi phí vốn",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 14.850đ (10/12), SSB bằng khoảng 1,19 lần sổ sách (P/B), gần mức thấp 10% lịch sử (1,21), và 15,8 lần lãi 4 quý. NSI định giá ngân hàng theo P/B gắn với khả năng sinh lời; khi ROE khoảng 8–9% thấp hơn chi phí vốn khoảng 15%, công thức rơi xuống mức sàn (P/B 0,4) và cho con số khoảng 5.600đ — không phản ánh thực tế vì thị trường chưa bao giờ định giá SeABank thấp như vậy. Thay vì đưa ra con số gây hiểu lầm, NSI để trống giá trị hợp lý.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 14.850đ (10/12), SSB bằng khoảng 1,19 lần sổ sách (P/B), gần mức thấp 10% lịch sử (1,21), và 15,8 lần lãi 4 quý. Chúng tôi định giá ngân hàng theo P/B gắn với khả năng sinh lời; khi ROE khoảng 8–9% thấp hơn chi phí vốn khoảng 15%, công thức rơi xuống mức sàn (P/B 0,4) và cho con số khoảng 5.600đ — không phản ánh thực tế vì thị trường chưa bao giờ định giá SeABank thấp như vậy. Thay vì đưa ra con số gây hiểu lầm, chúng tôi để trống giá trị hợp lý.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "~12,5 nghìn",
    "nhan": "giá nếu về 1 lần sổ sách (−16%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: lợi nhuận phụ thuộc thu nhập ngoài lãi, chi phí vốn tăng",
-   "noi_dung": "Rủi ro chính là ROE thấp kéo dài: nếu thu nhập ngoài lãi không quay lại và chi phí vốn tăng (tiền gửi khách hàng giảm, phải huy động bằng giấy tờ có giá), lãi trên vốn khó vượt 10%. Khi đó P/B 1,2 hiện tại khó giữ và cổ phiếu có thể về quanh 1 lần sổ sách (khoảng 12.500đ). Nợ xấu 2,28% vẫn trong kiểm soát nhưng tăng trưởng tín dụng 11% đi kèm rủi ro trễ hạn. Dấu hiệu cần lo: nợ xấu vượt 3% hoặc kế hoạch năm tiếp tục bị hạ.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Rủi ro chính là ROE thấp kéo dài: nếu thu nhập ngoài lãi không quay lại và chi phí vốn tăng (tiền gửi khách hàng giảm, phải huy động bằng giấy tờ có giá), lãi trên vốn khó vượt 10%. Khi đó P/B 1,2 hiện tại khó giữ và cổ phiếu có thể về quanh 1 lần sổ sách (khoảng 12.500đ). Nợ xấu 2,28% vẫn trong kiểm soát nhưng tăng trưởng tín dụng 11% đi kèm rủi ro trễ hạn. Dấu hiệu cảnh báo: nợ xấu vượt 3% hoặc kế hoạch năm tiếp tục bị hạ.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Không định giá",
    "nhan": "chờ ROE ổn định",
    "tone": "trung",
    "tieu_de": "Chưa có cơ sở để mua hay bán theo giá trị",
-   "noi_dung": "NSI không gắn nhãn tích cực hay tiêu cực cho SSB: thu nhập cốt lõi ổn nhưng lãi trên vốn quá thấp để định giá theo phương pháp chung. Nhà đầu tư nên theo dõi hai chỉ báo: ROE quý và nợ xấu. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền; khi đó NSI dự kiến định giá quanh 1,0–1,2 lần sổ sách. Trong lúc chờ, giá cổ phiếu chủ yếu đi theo kỳ vọng phục hồi hơn là theo giá trị. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi không đánh giá TÍCH CỰC hay tiêu cực cho SSB: thu nhập cốt lõi ổn nhưng lãi trên vốn quá thấp để định giá theo phương pháp chung. Nhà đầu tư nên theo dõi hai chỉ báo: ROE quý và nợ xấu. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền; khi đó chúng tôi dự kiến định giá quanh 1,0–1,2 lần sổ sách. Trong lúc chờ, giá cổ phiếu chủ yếu đi theo kỳ vọng phục hồi hơn là theo giá trị. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -70,8 +70,9 @@
      "chi_tieu": "Thu nhập lãi thuần Q3",
      "nsi": "2.468 tỷ",
      "ngoai": "9 tháng 7.132 tỷ, 103% kế hoạch 9 tháng",
-     "khop": "khop",
-     "nguon": "VNBA"
+     "khop": "chu_y",
+     "nguon": "VNBA",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi từ dịch vụ Q3",
@@ -86,14 +87,14 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.052 tỷ",
      "ngoai": "LNST quý 3 ~1.052 tỷ",
      "khop": "khop",
      "nguon": "Tiền Phong"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "3.154 tỷ",
      "ngoai": "LNST 9 tháng 3.153 tỷ (−41,7%)",
      "khop": "khop",
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "3.514",
       "4.318",
@@ -249,7 +250,7 @@
    "Dự phòng 2026E ±20% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -261,7 +262,7 @@
    "bac_bo": "ROE > 10% hai quý liền."
   },
   "sai_khi": [
-   "ROE vượt 10% hai quý liền (khi đó NSI sẽ định giá).",
+   "ROE vượt 10% hai quý liền (khi đó chúng tôi sẽ định giá).",
    "Lãi trước thuế 2026 đạt kế hoạch 6.008 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

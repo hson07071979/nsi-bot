@@ -90,7 +90,7 @@ def chay(D: dict, hom_nay: date, lay_bctc: bool = True) -> dict:
                   doi_chieu_pt=len(ph.get('doi_chieu_pt') or {})),
         phan_tich=None if PT is None else dict(ngay=idx.get('ngay'), co_bao_cao=sum(1 for v in PT.values() if v.get('co_bao_cao')),
                                                nhan={k: sum(1 for v in PT.values() if v.get('nhan') == k)
-                                                     for k in ('TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'KHONG_DG')}))
+                                                     for k in ('TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'KHONG_DG', 'XEM_LAI')}))
     IO.wj(IO.STATE / 'tom_tat.json', tom)
     return tom
 

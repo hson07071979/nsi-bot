@@ -2,17 +2,17 @@
  "ma": "BID",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 +39% nhờ giảm trích lập — nhưng nợ xấu +36% và bao phủ rơi từ gần 100% xuống 73%",
- "mot_cau": "BIDV có lợi nhuận đẹp trong quý 3, nhưng phần tăng đến từ việc trích lập ít hơn trong khi nợ xấu tăng nhanh. NSI cho rằng giá hiện tại đã hợp lý khi tính đến khả năng phải trích lập bù trong các quý tới.",
+ "mot_cau": "BIDV có lợi nhuận đẹp trong quý 3, nhưng phần tăng đến từ việc trích lập ít hơn trong khi nợ xấu tăng nhanh. Chúng tôi cho rằng giá hiện tại đã hợp lý khi tính đến khả năng phải trích lập bù trong các quý tới.",
  "muc": {
   "A": {
    "so": "73,4%",
    "nhan": "tỷ lệ bao phủ nợ xấu (đầu năm ~99,9%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi tăng nhờ dự phòng giảm",
-   "noi_dung": "Quý 3 lãi trước thuế 10.579 tỷ (+39,3%), lãi sau thuế 8.473 tỷ; 9 tháng lãi trước thuế 29.483 tỷ (+24,8%) — khớp giữa kho dữ liệu NSI và báo cáo của ngân hàng. Thu nhập lãi thuần quý 3 khoảng 17.056 tỷ (+12,4%), nhưng chi phí dự phòng quý 3 chỉ khoảng 4.641 tỷ, giảm 25% — đây là nguồn chính của mức tăng lãi. Nợ xấu tăng 35,8% lên 47.486 tỷ (1,85%), nợ nhóm 2 tăng 25% lên 39.505 tỷ, kéo bao phủ từ gần 100% xuống khoảng 73,4%. Tiền kinh doanh hai quý gần nhất âm.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Viettimes · CafeF"
+   "tieu_de": "Lãi tăng nhờ dự phòng giảm",
+   "noi_dung": "Quý 3 lãi trước thuế 10.579 tỷ (+39,3%), lãi sau thuế 8.473 tỷ; 9 tháng lãi trước thuế 29.483 tỷ (+24,8%). Thu nhập lãi thuần quý 3 khoảng 17.056 tỷ (+12,4%), nhưng chi phí dự phòng quý 3 chỉ khoảng 4.641 tỷ, giảm 25% — đây là nguồn chính của mức tăng lãi. Nợ xấu tăng 35,8% lên 47.486 tỷ (1,85%), nợ nhóm 2 tăng 25% lên 39.505 tỷ, kéo bao phủ từ gần 100% xuống khoảng 73,4%. Dòng tiền kinh doanh hai quý gần nhất âm.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Viettimes · CafeF"
   },
   "B": {
    "so": "~2,5 triệu tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~8.430 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 thường là quý trích lập lớn",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 8.430 tỷ, thấp hơn cùng kỳ (11.356 tỷ) — giả định ngân hàng phải trích lập bù cho bao phủ. Năm 2027 mô hình cơ sở cho thu nhập lãi +10% và dự phòng khoảng 24.469 tỷ (2026E 21.277 tỷ), lãi cổ đông khoảng 32.828 tỷ. Ngân hàng đặt mục tiêu giữ nợ xấu dưới 1,6% — hiện đã vượt (1,85%), nên áp lực xử lý nợ cuối năm lớn. Vietcap dự báo tăng trưởng lãi trước thuế bình quân khoảng 16%/năm giai đoạn 2026–2030.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật · Diễn đàn Doanh nghiệp"
+   "tieu_de": "Quý 4 thường là quý trích lập lớn",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 8.430 tỷ, thấp hơn cùng kỳ (11.356 tỷ) — giả định ngân hàng phải trích lập bù cho bao phủ. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +10% và dự phòng khoảng 24.469 tỷ (2026E 21.277 tỷ), LNST công ty mẹ khoảng 32.828 tỷ. Ngân hàng đặt mục tiêu giữ nợ xấu dưới 1,6% — hiện đã vượt (1,85%), nên áp lực xử lý nợ cuối năm lớn. Vietcap dự báo tăng trưởng lãi trước thuế bình quân khoảng 16%/năm giai đoạn 2026–2030.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật · Diễn đàn Doanh nghiệp"
   },
   "D": {
    "so": "+2%",
    "nhan": "giá trị hợp lý 25,3 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 1,1 — dưới lịch sử, nhưng đúng với rủi ro",
-   "noi_dung": "Ở giá tham chiếu 24.750đ (10/12), BID bằng khoảng 1,12 lần sổ sách (P/B) và 6,6 lần lãi 4 quý, dưới xa mức thấp 10% lịch sử của P/B (1,45). NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 15% cho P/B 0,95, nhân sổ sách cuối 2027 khoảng 26.623đ/cp = 25,3 nghìn, cao hơn giá khoảng 2%. Chi phí vốn 15% cao hơn Vietcombank vì bộ đệm dự phòng mỏng hơn và CASA thấp hơn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 24.750đ (10/12), BID bằng khoảng 1,12 lần sổ sách (P/B) và 6,6 lần lãi 4 quý, dưới xa mức thấp 10% lịch sử của P/B (1,45). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 15% cho P/B 0,95, nhân sổ sách cuối 2027 khoảng 26.623đ/cp = 25,3 nghìn, cao hơn giá khoảng 2%. Chi phí vốn 15% cao hơn Vietcombank vì bộ đệm dự phòng mỏng hơn và CASA thấp hơn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "17,9 nghìn",
    "nhan": "giá trị nếu phải trích lập mạnh (−28%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: nợ xấu tăng nhanh hơn dự phòng",
-   "noi_dung": "Kịch bản xấu: để đưa bao phủ về gần 100%, dự phòng 2027 lên khoảng 31.916 tỷ, thu nhập lãi chỉ +5% — lãi khoảng 23.065 tỷ; với P/B 0,7, giá trị khoảng 17,9 nghìn (−28%). Nợ xấu đang tăng gấp hơn 4 lần tốc độ tăng dư nợ, và nợ nhóm 2 cũng tăng — dấu hiệu nợ xấu có thể tiếp tục hình thành. Toàn ngành nợ xấu quý 3 khoảng 2,12% và bao phủ 74%, nên đây không phải vấn đề riêng BIDV. Dấu hiệu cần lo: nợ xấu vượt 2% hoặc bao phủ dưới 70%.",
-   "nguon": "Mô hình NSI · Vietbao"
+   "noi_dung": "Kịch bản xấu: để đưa bao phủ về gần 100%, dự phòng 2027 lên khoảng 31.916 tỷ, thu nhập lãi chỉ +5% — lãi khoảng 23.065 tỷ; với P/B 0,7, giá trị khoảng 17,9 nghìn (−28%). Nợ xấu đang tăng gấp hơn 4 lần tốc độ tăng dư nợ, và nợ nhóm 2 cũng tăng — dấu hiệu nợ xấu có thể tiếp tục hình thành. Toàn ngành nợ xấu quý 3 khoảng 2,12% và bao phủ 74%, nên đây không phải vấn đề riêng BIDV. Dấu hiệu cảnh báo: nợ xấu vượt 2% hoặc bao phủ dưới 70%.",
+   "nguon": "Mô hình định giá của chúng tôi · Vietbao"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ bao phủ cải thiện",
    "tone": "trung",
    "tieu_de": "Ngân hàng lớn nhất, giá hợp lý — lợi nhuận đang được \"vay trước\" từ dự phòng",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 2%, kịch bản tốt khoảng 32,8 nghìn (+33%), kịch bản xấu khoảng 17,9 nghìn (−28%). Mua hợp lý hơn khi giá về khoảng 22.000đ (đủ 15% biên an toàn) hoặc khi bao phủ nợ xấu quay lại trên 90%. Luận điểm (thận trọng) sai nếu nợ xấu giảm về dưới 1,5% trong khi lãi vẫn tăng trên 15%. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 2%, kịch bản tốt khoảng 32,8 nghìn (+33%), kịch bản xấu khoảng 17,9 nghìn (−28%). Mức giá hấp dẫn hơn là khi giá về khoảng 22.000đ (đủ 15% biên an toàn) hoặc khi bao phủ nợ xấu quay lại trên 90%. Luận điểm (thận trọng) mất hiệu lực nếu nợ xấu giảm về dưới 1,5% trong khi lãi vẫn tăng trên 15%. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -87,14 +87,14 @@
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "8.331 tỷ",
      "ngoai": "LNST quý 3 8.473 tỷ (+39,2%)",
      "khop": "khop",
      "nguon": "Người Quan Sát"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "23.278 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -172,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "23.065",
       "32.828",
@@ -250,7 +250,7 @@
    "Dự phòng 2026E ±20% ↔ ±2,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

@@ -2,7 +2,7 @@
  "ma": "DCM",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Giá urê đưa lãi 9 tháng +50%, công ty nâng kế hoạch 83% — nhưng biên lãi quý 3 đã thu hẹp và năm 2027 khó giữ đỉnh",
  "mot_cau": "Đạm Cà Mau có năm tốt nhờ giá urê thế giới tăng vọt khi căng thẳng Trung Đông. Lợi nhuận đã qua đỉnh quý 2, và giá hiện tại đã phản ánh việc lãi 2027 sẽ thấp hơn — hợp lý, chưa rẻ.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "19%",
    "nhan": "biên lãi gộp quý 3 (quý 2: 31%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi đã qua đỉnh quý 2",
-   "noi_dung": "Quý 3 doanh thu 5.742 tỷ (+92%), lãi ròng 430 tỷ (+31%); 9 tháng lãi sau thuế 2.285 tỷ (+49,6%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Công ty vừa nâng kế hoạch lãi trước thuế cả năm thêm hơn 83% lên 2.419 tỷ. Nhưng biên lãi gộp quý 3 chỉ khoảng 19%, giảm mạnh so với khoảng 31% của quý 2, và chi phí tài chính quý 3 tăng hơn 5 lần — tức đỉnh lợi nhuận đã đi qua. Doanh thu tăng mạnh một phần nhờ mảng tự doanh phân bón (mua đi bán lại) có biên rất thấp.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · Mekong ASEAN"
+   "tieu_de": "Lãi đã qua đỉnh quý 2",
+   "noi_dung": "Quý 3 doanh thu 5.742 tỷ (+92%), lãi ròng 430 tỷ (+31%); 9 tháng lãi sau thuế 2.285 tỷ (+49,6%). Công ty vừa nâng kế hoạch lãi trước thuế cả năm thêm hơn 83% lên 2.419 tỷ. Nhưng biên lãi gộp quý 3 chỉ khoảng 19%, giảm mạnh so với khoảng 31% của quý 2, và chi phí tài chính quý 3 tăng hơn 5 lần — tức đỉnh lợi nhuận đã đi qua. Doanh thu tăng mạnh một phần nhờ mảng tự doanh phân bón (mua đi bán lại) có biên rất thấp.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · Mekong ASEAN"
   },
   "B": {
    "so": "~0,8 triệu tấn",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~755 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 cần lãi cao hơn quý 3 — không dễ",
-   "noi_dung": "Mô hình cần lãi quý 4 khoảng 755 tỷ, cao hơn nhiều so với quý 3 (430 tỷ) — mốc này phụ thuộc vào việc giá urê giữ được mặt bằng cao. Sản lượng tiêu thụ tháng 10 là 70.400 tấn, giảm 10% so với tháng 9, nên quý 4 có thể thấp hơn mô hình. Năm 2027 mô hình cơ sở cho lãi khoảng 1.981 tỷ, thấp hơn 2026 khoảng 35%, vì giả định giá urê hạ nhiệt và biên gộp về 21,6%. Vietcap đánh giá chưa có dấu hiệu rủi ro gián đoạn nguồn khí cho DCM.",
-   "nguon": "Mô hình NSI · Người Quan Sát 19/11/2026"
+   "tieu_de": "Quý 4 cần lãi cao hơn quý 3 — không dễ",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý lãi quý 4 khoảng 755 tỷ, cao hơn nhiều so với quý 3 (430 tỷ) — mốc này phụ thuộc vào việc giá urê giữ được mặt bằng cao. Sản lượng tiêu thụ tháng 10 là 70.400 tấn, giảm 10% so với tháng 9, nên quý 4 có thể thấp hơn mô hình. Năm 2027 kịch bản cơ sở dự phóng lãi khoảng 1.981 tỷ, thấp hơn 2026 khoảng 35%, vì giả định giá urê hạ nhiệt và biên gộp về 21,6%. Vietcap đánh giá chưa có dấu hiệu rủi ro gián đoạn nguồn khí cho DCM.",
+   "nguon": "Mô hình định giá của chúng tôi · Người Quan Sát 19/11/2026"
   },
   "D": {
    "so": "+2%",
    "nhan": "giá trị hợp lý 29,6 nghìn",
    "tone": "trung",
    "tieu_de": "Đã phản ánh việc lãi đi xuống",
-   "noi_dung": "Ở giá tham chiếu 28.900đ (10/12), DCM khoảng 5,6 lần lãi 4 quý (P/E), sau khi cổ phiếu giảm khoảng 31% từ đỉnh 50.200đ hồi tháng 3. NSI định giá trên lãi 2027 cơ sở khoảng 3.294đ/cp nhân P/E 9 (gần trung vị lịch sử 10,2, vì đây là ngành chu kỳ có tiền mặt và cổ tức tốt): giá trị 29,6 nghìn, chỉ cao hơn giá khoảng 2%. Thị trường đã định giá gần đúng việc lãi năm sau giảm; cổ tức là phần lợi nhuận chính cho người nắm giữ.",
-   "nguon": "Mô hình NSI · Nhà Đầu tư 28/6/2026"
+   "noi_dung": "Ở giá tham chiếu 28.900đ (10/12), DCM khoảng 5,6 lần lãi 4 quý (P/E), sau khi cổ phiếu giảm khoảng 31% từ đỉnh 50.200đ hồi tháng 3. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 3.294đ/cp nhân P/E 9 (gần trung vị lịch sử 10,2, vì đây là ngành chu kỳ có tiền mặt và cổ tức tốt): giá trị 29,6 nghìn, chỉ cao hơn giá khoảng 2%. Thị trường đã định giá gần đúng việc lãi năm sau giảm; cổ tức là phần lợi nhuận chính cho người nắm giữ.",
+   "nguon": "Mô hình định giá của chúng tôi · Nhà Đầu tư 28/6/2026"
   },
   "E": {
    "so": "11,9 nghìn",
    "nhan": "giá trị nếu giá urê sập (−59%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: chu kỳ urê đảo chiều mạnh",
-   "noi_dung": "Kịch bản xấu: Trung Đông ổn định, giá urê về đáy chu kỳ trong khi giá khí vẫn cao, doanh thu 2027 giảm 25%, biên gộp chỉ 17,6% và lãi khoảng 1.019 tỷ — với P/E 7, giá trị khoảng 11,9 nghìn (−59%). Mức giảm lớn vì lợi nhuận của ngành phân đạm co lại rất nhanh khi chênh lệch giá thu hẹp. Rủi ro khác là thị trường trong nước yếu (urê nội địa và NPK đều giảm) và phụ thuộc xuất khẩu. Dấu hiệu cần lo: biên gộp quý dưới 15% hoặc giá urê Trung Đông về dưới mức trước xung đột.",
-   "nguon": "Mô hình NSI · Stockbiz"
+   "noi_dung": "Kịch bản xấu: Trung Đông ổn định, giá urê về đáy chu kỳ trong khi giá khí vẫn cao, doanh thu 2027 giảm 25%, biên gộp chỉ 17,6% và lãi khoảng 1.019 tỷ — với P/E 7, giá trị khoảng 11,9 nghìn (−59%). Mức giảm lớn vì lợi nhuận của ngành phân đạm co lại rất nhanh khi chênh lệch giá thu hẹp. Rủi ro khác là thị trường trong nước yếu (urê nội địa và NPK đều giảm) và phụ thuộc xuất khẩu. Dấu hiệu cảnh báo: biên gộp quý dưới 15% hoặc giá urê Trung Đông về dưới mức trước xung đột.",
+   "nguon": "Mô hình định giá của chúng tôi · Stockbiz"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Cổ phiếu chu kỳ đã giảm — nhưng chưa đủ rẻ",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá khoảng 2%, kịch bản xấu thấp hơn giá tới 59%. Mua hợp lý hơn khi giá về khoảng 25.700đ (đủ 15% biên an toàn) hoặc khi giá urê ổn định ở mức cao hơn giả định cơ sở. Luận điểm (thận trọng) sai nếu biên gộp 2027 giữ trên 25% — khi đó lãi 2027 gần kịch bản tốt và giá trị có thể lên khoảng 58.000đ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá khoảng 2%, kịch bản xấu thấp hơn giá tới 59%. Mức giá hấp dẫn hơn là khi giá về khoảng 25.700đ (đủ 15% biên an toàn) hoặc khi giá urê ổn định ở mức cao hơn giả định cơ sở. Luận điểm (thận trọng) mất hiệu lực nếu biên gộp 2027 giữ trên 25% — khi đó lãi 2027 gần kịch bản tốt và giá trị có thể lên khoảng 58.000đ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -70,8 +70,9 @@
      "chi_tieu": "Biên lãi gộp Q3",
      "nsi": "19,1%",
      "ngoai": "Biên gộp quý 3 thu hẹp",
-     "khop": "khop",
-     "nguon": "Mekong ASEAN"
+     "khop": "chu_y",
+     "nguon": "Mekong ASEAN",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -80,21 +81,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "430 tỷ",
      "ngoai": "Lãi ròng 430 tỷ (+31,1%)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.283 tỷ",
      "ngoai": "LNST 9 tháng 2.285 tỷ (+49,6%)",
      "khop": "khop",
      "nguon": "Mekong ASEAN"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "2.553 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -164,7 +165,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.019",
       "1.981",
@@ -232,7 +233,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±1,8 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -244,7 +245,7 @@
    "bac_bo": "Biên gộp 2027 > 25%."
   },
   "sai_khi": [
-   "Biên gộp 2027 giữ trên 25% (khi đó NSI quá thận trọng).",
+   "Biên gộp 2027 giữ trên 25% (khi đó chúng tôi quá thận trọng).",
    "Lãi quý 4/2026 vượt 755 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

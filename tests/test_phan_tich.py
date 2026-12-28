@@ -17,7 +17,24 @@ def test_he_so_cp():
     assert abs(hs - 1 / 1.5) < 1e-3
 
 
+def test_nhan_ngay():
+    """29/12/2026: giá rơi ≥20% không được tự nâng nhãn; cờ xem_lai thắng; các mã khác giữ công thức cũ."""
+    r = dict(gia_tham_chieu=13950.0, dinh_gia=dict(co_so=dict(gia=12300)))
+    assert PT.nhan_ngay(r, {}, 13950, 12300) == 'TIEU_CUC' and PT.nhan_ngay(r, {}, 11300, 12300) == 'QUAN_SAT'
+    assert PT.nhan_ngay(r, {}, 7830, 12300) == 'XEM_LAI'
+    t = dict(gia_tham_chieu=20000.0, dinh_gia=dict(co_so=dict(gia=26000)))
+    assert PT.nhan_ngay(t, {}, 15000, 26000) == 'TICH_CUC'                       # đã tích cực từ lúc viết: giá rơi không đổi nhãn
+    assert PT.nhan_ngay(t, {'xem_lai': True}, 20000, 26000) == 'XEM_LAI'
+    assert PT.nhan_ngay(r, {}, 4650, 4100, 1 / 3) == 'TIEU_CUC'                  # chia tách 3:1 không phải giá rơi
+    assert PT.nhan_ngay(dict(r, dinh_gia=dict(r['dinh_gia'], khong_dinh_gia='x')), {'xem_lai': True}, 7000, 12300) == 'KHONG_DG'
+    for f in glob.glob('phan_tich/kh/*.json'):
+        k = json.load(open(f, encoding='utf-8'))
+        for m in k.get('tin_moi', []):
+            assert m['ngay'] >= k['cap_nhat'][:8] and m['noi_dung'] and m['tac_dong'] and m['nguon'] and m['url'].startswith('https://'), k['ma']
+
+
 def main():
+    test_nhan_ngay()
     test_he_so_cp()
     assert PT.nhan(0.15) == 'TICH_CUC' and PT.nhan(0.1499) == 'QUAN_SAT'
     assert PT.nhan(-0.05) == 'QUAN_SAT' and PT.nhan(-0.0501) == 'TIEU_CUC' and PT.nhan(None) is None

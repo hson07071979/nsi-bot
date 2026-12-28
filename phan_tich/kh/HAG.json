@@ -2,17 +2,17 @@
  "ma": "HAG",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng hơn 2.400 tỷ nhưng phần lớn là lãi trái phiếu được miễn giảm — lợi nhuận lõi khoảng 400 tỷ/quý",
  "mot_cau": "Hoàng Anh Gia Lai đã thoát khủng hoảng, có lãi đều từ chuối, sầu riêng và heo. P/E 5 trông rẻ nhưng đang tính cả khoản lãi một lần; trên lợi nhuận lõi, giá chỉ gần đúng giá trị.",
  "muc": {
   "A": {
    "so": "406 tỷ",
-   "nhan": "lãi cổ đông quý 3 (−2%)",
+   "nhan": "LNST công ty mẹ quý 3 (−2%)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — lãi lõi ổn định, lãi 9 tháng chứa khoản một lần",
-   "noi_dung": "Quý 3 doanh thu hơn 1.900 tỷ (gần đi ngang), lãi thuộc cổ đông 406 tỷ (−2%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu khoảng 4.950 tỷ (−12%) nhưng lãi hơn 2.400 tỷ (gần gấp đôi), phần lớn do khoản lãi trái phiếu được miễn giảm ghi nhận trong nửa đầu năm — không lặp lại. Lãi lõi từ nông nghiệp vì vậy chỉ khoảng 400 tỷ/quý. Tiền kinh doanh dương nhưng nhỏ; nợ vay khoảng 8.700 tỷ so với vốn chủ khoảng 17.600 tỷ, tiền mặt cuối quý 3 chỉ khoảng 87 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · vnbusiness"
+   "tieu_de": "Lãi lõi ổn định, lãi 9 tháng chứa khoản một lần",
+   "noi_dung": "Quý 3 doanh thu hơn 1.900 tỷ (gần đi ngang), LNST công ty mẹ 406 tỷ (−2%). 9 tháng doanh thu khoảng 4.950 tỷ (−12%) nhưng lãi hơn 2.400 tỷ (gần gấp đôi), phần lớn do khoản lãi trái phiếu được miễn giảm ghi nhận trong nửa đầu năm — không lặp lại. Lãi lõi từ nông nghiệp vì vậy chỉ khoảng 400 tỷ/quý. Dòng tiền kinh doanh dương nhưng nhỏ; nợ vay khoảng 8.700 tỷ so với vốn chủ khoảng 17.600 tỷ, tiền mặt cuối quý 3 chỉ khoảng 87 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · vnbusiness"
   },
   "B": {
    "so": "7.500 tấn",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~850 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: sầu riêng Lào và giá chuối",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 846 tỷ (cùng kỳ 873 tỷ) — cao hơn nhiều so với quý 3, dựa vào vụ sầu riêng Lào và chuối. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 43,4%, và không còn khoản lãi tài chính một lần (chi phí tài chính ròng khoảng 500 tỷ) — lãi cổ đông khoảng 1.836 tỷ. Chi phí phát triển vườn cà phê tăng mạnh, chưa cho thu hoạch. Giá chuối và sầu riêng xuất khẩu sang Trung Quốc là biến số lớn nhất.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "tieu_de": "Sầu riêng Lào và giá chuối",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 846 tỷ (cùng kỳ 873 tỷ) — cao hơn nhiều so với quý 3, dựa vào vụ sầu riêng Lào và chuối. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 43,4%, và không còn khoản lãi tài chính một lần (chi phí tài chính ròng khoảng 500 tỷ) — LNST công ty mẹ khoảng 1.836 tỷ. Chi phí phát triển vườn cà phê tăng mạnh, chưa cho thu hoạch. Giá chuối và sầu riêng xuất khẩu sang Trung Quốc là biến số lớn nhất.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "D": {
    "so": "+5%",
    "nhan": "giá trị hợp lý 14,5 nghìn",
    "tone": "trung",
    "tieu_de": "P/E 5 là ảo — tính trên lãi lõi thì gần đúng giá",
-   "noi_dung": "Ở giá tham chiếu 13.800đ (10/12), HAG khoảng 5,3 lần lãi 4 quý (P/E) và gần 1 lần sổ sách. Nhưng lãi 4 quý chứa khoản miễn giảm lãi trái phiếu một lần; NSI định giá trên lãi 2027 cơ sở khoảng 1.448đ/cp (chỉ lãi lõi) nhân P/E 10: giá trị 14,5 nghìn, cao hơn giá khoảng 5%. P/E 10 cao hơn trung vị lịch sử (7,5) vì doanh nghiệp đã sạch nợ quá hạn và có tài sản sinh lời dài hạn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 13.800đ (10/12), HAG khoảng 5,3 lần lãi 4 quý (P/E) và gần 1 lần sổ sách. Nhưng lãi 4 quý chứa khoản miễn giảm lãi trái phiếu một lần; chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.448đ/cp (chỉ lãi lõi) nhân P/E 10: giá trị 14,5 nghìn, cao hơn giá khoảng 5%. P/E 10 cao hơn trung vị lịch sử (7,5) vì doanh nghiệp đã sạch nợ quá hạn và có tài sản sinh lời dài hạn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "7,7 nghìn",
    "nhan": "giá trị nếu giá trái cây giảm (−44%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá nông sản, thời tiết và xuất khẩu",
-   "noi_dung": "Kịch bản xấu: giá chuối, sầu riêng giảm hoặc Trung Quốc siết nhập khẩu, doanh thu 2027 giảm 5%, biên gộp 40,4% và chi phí tài chính tăng — lãi khoảng 1.220 tỷ; với P/E 8, giá trị khoảng 7,7 nghìn (−44%). Nông nghiệp chịu rủi ro thời tiết, dịch bệnh cây trồng và giá heo. Khoản đầu tư lớn vào cà phê cần nhiều năm mới có thu hoạch. Dấu hiệu cần lo: biên gộp dưới 38% hoặc tiền mặt tiếp tục cạn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: giá chuối, sầu riêng giảm hoặc Trung Quốc siết nhập khẩu, doanh thu 2027 giảm 5%, biên gộp 40,4% và chi phí tài chính tăng — lãi khoảng 1.220 tỷ; với P/E 8, giá trị khoảng 7,7 nghìn (−44%). Nông nghiệp chịu rủi ro thời tiết, dịch bệnh cây trồng và giá heo. Khoản đầu tư lớn vào cà phê cần nhiều năm mới có thu hoạch. Dấu hiệu cảnh báo: biên gộp dưới 38% hoặc tiền mặt tiếp tục cạn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp đã khỏe hơn, nhưng giá chưa rẻ trên lãi lõi",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 5%, kịch bản tốt khoảng 22,4 nghìn (+62%), kịch bản xấu khoảng 7,7 nghìn (−44%). Đừng nhìn P/E 5 — con số đó tính cả khoản lãi một lần. Mua hợp lý hơn khi giá về khoảng 12.300đ (đủ 15% biên an toàn) hoặc khi lãi lõi quý vượt 600 tỷ ổn định. Luận điểm (thận trọng) sai nếu lãi lõi 2027 vượt 2.400 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 5%, kịch bản tốt khoảng 22,4 nghìn (+62%), kịch bản xấu khoảng 7,7 nghìn (−44%). Đừng nhìn P/E 5 — con số đó tính cả khoản lãi một lần. Mức giá hấp dẫn hơn là khi giá về khoảng 12.300đ (đủ 15% biên an toàn) hoặc khi lãi lõi quý vượt 600 tỷ ổn định. Luận điểm (thận trọng) mất hiệu lực nếu lãi lõi 2027 vượt 2.400 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "406 tỷ",
      "ngoai": "Lãi ròng 406 tỷ (−2%)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.432 tỷ",
      "ngoai": "9 tháng DT ~4.950 tỷ (−12%); LNST >2.400 tỷ",
      "khop": "khop",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "2.626 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -169,7 +169,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.220",
       "1.836",
@@ -237,7 +237,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

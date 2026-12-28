@@ -2,17 +2,17 @@
  "ma": "VEA",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Gần như toàn bộ lãi khoảng 1.900 tỷ/quý đến từ Honda, Toyota, Ford — P/E 5,2 rẻ, nhưng xe điện đang bào mòn nguồn tiền",
- "mot_cau": "VEAM là cổ đông lớn của Honda Việt Nam (30%), Toyota Việt Nam (20%) và Ford Việt Nam (25%), nhận về 6.000–7.000 tỷ mỗi năm và chia phần lớn thành cổ tức. Giá rẻ so với lợi nhuận, nhưng Honda xe máy đang chịu sức ép từ xe điện; NSI thấy dư địa khoảng 14% và giữ nhãn quan sát.",
+ "mot_cau": "VEAM là cổ đông lớn của Honda Việt Nam (30%), Toyota Việt Nam (20%) và Ford Việt Nam (25%), nhận về 6.000–7.000 tỷ mỗi năm và chia phần lớn thành cổ tức. Giá rẻ so với lợi nhuận, nhưng Honda xe máy đang chịu sức ép từ xe điện; chúng tôi thấy dư địa khoảng 14% và giữ đánh giá quan sát.",
  "muc": {
   "A": {
    "so": "1.893 tỷ",
-   "nhan": "lãi cổ đông quý 3 (+5%)",
+   "nhan": "LNST công ty mẹ quý 3 (+5%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lãi đều, nguồn gần như chỉ từ liên doanh",
-   "noi_dung": "Quý 3 lãi trước thuế 1.985 tỷ (+6%), lãi cổ đông 1.893 tỷ (+5%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Doanh thu sản xuất của chính VEAM chỉ khoảng 1.256 tỷ/quý với lãi gộp khoảng 188 tỷ; phần còn lại của lợi nhuận là lãi liên doanh và lãi tiền gửi. 9 tháng lãi cổ đông khoảng 5.848 tỷ; riêng Honda Việt Nam đóng góp hơn 6.183 tỷ cổ tức và lợi nhuận được chia. Khoản phải thu cổ tức từ Honda giảm 37% còn khoảng 1.855 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Báo Pháp luật"
+   "tieu_de": "Lãi đều, nguồn gần như chỉ từ liên doanh",
+   "noi_dung": "Quý 3 lãi trước thuế 1.985 tỷ (+6%), LNST công ty mẹ 1.893 tỷ (+5%). Doanh thu sản xuất của chính VEAM chỉ khoảng 1.256 tỷ/quý với lãi gộp khoảng 188 tỷ; phần còn lại của lợi nhuận là lãi liên doanh và lãi tiền gửi. 9 tháng LNST công ty mẹ khoảng 5.848 tỷ; riêng Honda Việt Nam đóng góp hơn 6.183 tỷ cổ tức và lợi nhuận được chia. Khoản phải thu cổ tức từ Honda giảm 37% còn khoảng 1.855 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Báo Pháp luật"
   },
   "B": {
    "so": "~54.000 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~1.953 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: Honda và lịch chia cổ tức của Toyota",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.953 tỷ (cùng kỳ 1.976 tỷ), tức cả năm 2026 khoảng 7.800 tỷ. Năm 2027 mô hình cơ sở cho lãi liên doanh và tài chính khoảng 7.980 tỷ, lãi cổ đông khoảng 7.807 tỷ — gần như đi ngang. Lãnh đạo đã cảnh báo sản lượng Honda xe máy có xu hướng giảm khi thị trường chuyển sang xe điện, và Toyota đang cân nhắc giữ lại một phần lợi nhuận. Vì VEAM chia gần hết tiền nhận được, vốn chủ giảm mạnh ở các quý chi cổ tức (khoảng 4.800 tỷ trong quý 2/2026).",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "tieu_de": "Honda và lịch chia cổ tức của Toyota",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.953 tỷ (cùng kỳ 1.976 tỷ), tức cả năm 2026 khoảng 7.800 tỷ. Năm 2027 kịch bản cơ sở dự phóng lãi liên doanh và tài chính khoảng 7.980 tỷ, LNST công ty mẹ khoảng 7.807 tỷ — gần như đi ngang. Lãnh đạo đã cảnh báo sản lượng Honda xe máy có xu hướng giảm khi thị trường chuyển sang xe điện, và Toyota đang cân nhắc giữ lại một phần lợi nhuận. Vì VEAM chia gần hết tiền nhận được, vốn chủ giảm mạnh ở các quý chi cổ tức (khoảng 4.800 tỷ trong quý 2/2026).",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "D": {
    "so": "+14%",
    "nhan": "giá trị hợp lý 35,2 nghìn",
    "tone": "trung",
    "tieu_de": "P/E 5,2 — dưới mức thấp 10% lịch sử",
-   "noi_dung": "Ở giá tham chiếu 30.800đ (11/12), VEA khoảng 5,2 lần lãi 4 quý (P/E) và 1,6 lần sổ sách, thấp hơn cả mức thấp 10% lịch sử (6,1) và trung vị 6,9. NSI định giá trên lãi 2027 cơ sở khoảng 5.875đ/cp nhân P/E 6 — mức thấp vì lợi nhuận phụ thuộc đối tác nước ngoài và không tăng trưởng: giá trị 35,2 nghìn, cao hơn giá khoảng 14%. Thị trường đang chiết khấu cho rủi ro xe máy xăng và tình trạng ngoại trừ kiểm toán, nên mức rẻ này có lý do.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 30.800đ (11/12), VEA khoảng 5,2 lần lãi 4 quý (P/E) và 1,6 lần sổ sách, thấp hơn cả mức thấp 10% lịch sử (6,1) và trung vị 6,9. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 5.875đ/cp nhân P/E 6 — mức thấp vì lợi nhuận phụ thuộc đối tác nước ngoài và không tăng trưởng: giá trị 35,2 nghìn, cao hơn giá khoảng 14%. Thị trường đang chiết khấu cho rủi ro xe máy xăng và tình trạng ngoại trừ kiểm toán, nên mức rẻ này có lý do.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "26,3 nghìn",
    "nhan": "giá trị nếu Honda suy giảm (−15%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: xe điện, đối tác giữ lợi nhuận, kiểm toán",
-   "noi_dung": "Kịch bản xấu: lãi liên doanh và tài chính 2027 giảm còn khoảng 7.182 tỷ — lãi cổ đông khoảng 6.985 tỷ; với P/E 5, giá trị khoảng 26,3 nghìn (−15%). Rủi ro lớn nhất là xe máy điện và ô tô điện (VinFast) lấy thị phần của Honda, Toyota, cộng thêm lộ trình vùng phát thải thấp ở các đô thị lớn. VEAM gần như không kiểm soát được chính sách chia lợi nhuận của liên doanh. Dấu hiệu cần lo: doanh số Honda Việt Nam giảm trên 10% hoặc Toyota không chia cổ tức năm 2027.",
-   "nguon": "Mô hình NSI · Znews · vnbusiness"
+   "noi_dung": "Kịch bản xấu: lãi liên doanh và tài chính 2027 giảm còn khoảng 7.182 tỷ — LNST công ty mẹ khoảng 6.985 tỷ; với P/E 5, giá trị khoảng 26,3 nghìn (−15%). Rủi ro lớn nhất là xe máy điện và ô tô điện (VinFast) lấy thị phần của Honda, Toyota, cộng thêm lộ trình vùng phát thải thấp ở các đô thị lớn. VEAM gần như không kiểm soát được chính sách chia lợi nhuận của liên doanh. Dấu hiệu cảnh báo: doanh số Honda Việt Nam giảm trên 10% hoặc Toyota không chia cổ tức năm 2027.",
+   "nguon": "Mô hình định giá của chúng tôi · Znews · vnbusiness"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "giữ nếu đang có",
    "tone": "trung",
    "tieu_de": "Cổ phiếu cổ tức rẻ, nhưng không có tăng trưởng",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 14%, kịch bản tốt khoảng 43,5 nghìn (+41%), kịch bản xấu khoảng 26,3 nghìn (−15%). VEA phù hợp với người muốn dòng cổ tức tiền mặt lớn và chấp nhận lợi nhuận đi ngang; với người tìm tăng trưởng thì chưa hấp dẫn. Luận điểm này sai nếu lãi cổ đông 2027 dưới 7.000 tỷ, hoặc nếu VEAM hết ngoại trừ kiểm toán và chuyển lên HOSE — khi đó P/E có thể mở rộng. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 14%, kịch bản tốt khoảng 43,5 nghìn (+41%), kịch bản xấu khoảng 26,3 nghìn (−15%). VEA phù hợp với người muốn dòng cổ tức tiền mặt lớn và chấp nhận lợi nhuận đi ngang; với người tìm tăng trưởng thì chưa hấp dẫn. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 7.000 tỷ, hoặc nếu VEAM hết ngoại trừ kiểm toán và chuyển lên HOSE — khi đó P/E có thể mở rộng. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -75,8 +75,9 @@
      "chi_tieu": "Biên lãi gộp Q3",
      "nsi": "15,0%",
      "ngoai": "Quý 2 15,8% (từ 13,1%)",
-     "khop": "khop",
-     "nguon": "Người Quan sát"
+     "khop": "chu_y",
+     "nguon": "Người Quan sát",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -85,21 +86,22 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.893 tỷ",
      "ngoai": "Quý 2 LNST 2.218 tỷ (+4%)",
-     "khop": "khop",
-     "nguon": "Người Quan sát"
+     "khop": "chu_y",
+     "nguon": "Người Quan sát",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "5.848 tỷ",
      "ngoai": "Honda 9 tháng >6.183 tỷ",
      "khop": "chu_y",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-76 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -176,7 +178,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "6.985",
       "7.807",
@@ -238,7 +240,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -250,7 +252,7 @@
    "bac_bo": "Chuyển HOSE."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 7.000 tỷ.",
+   "LNST công ty mẹ 2027 dưới 7.000 tỷ.",
    "Hết ngoại trừ kiểm toán và chuyển lên HOSE."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

@@ -2,17 +2,17 @@
  "ma": "NAF",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Nửa đầu năm lãi kỷ lục nhưng quý 3 đi ngang, nợ vay gấp đôi vốn chủ — P/E 18 cao gần gấp đôi trung vị lịch sử",
- "mot_cau": "Nafoods là doanh nghiệp chanh leo, trái cây sấy và nước ép xuất khẩu, đã có hai quý lãi kỷ lục nhờ biên mở rộng. Nhưng quý 3 chững lại, tiền kinh doanh âm và nợ tăng nhanh; ở P/E 18, NSI thấy giá cao hơn giá trị hợp lý khoảng 17%.",
+ "mot_cau": "Nafoods là doanh nghiệp chanh leo, trái cây sấy và nước ép xuất khẩu, đã có hai quý lãi kỷ lục nhờ biên mở rộng. Nhưng quý 3 chững lại, dòng tiền kinh doanh âm và nợ tăng nhanh; ở P/E 18, chúng tôi thấy giá cao hơn giá trị hợp lý khoảng 17%.",
  "muc": {
   "A": {
    "so": "44 tỷ",
-   "nhan": "lãi cổ đông quý 3 (ngang cùng kỳ)",
+   "nhan": "LNST công ty mẹ quý 3 (ngang cùng kỳ)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — nửa đầu năm mạnh, quý 3 chững",
-   "noi_dung": "Quý 2 lãi sau thuế 80,5 tỷ (+37%) là mức cao nhất lịch sử, nâng 6 tháng lên 140,6 tỷ (+96%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Quý 3 doanh thu 565 tỷ (−10%), lãi gộp 123 tỷ (−16%), lãi cổ đông 44 tỷ, ngang cùng kỳ. 9 tháng lãi cổ đông khoảng 185 tỷ, đạt khoảng 92% kế hoạch 200 tỷ, trong đó quý 1 có 12 tỷ lãi mua rẻ một lần. Tiền kinh doanh 9 tháng âm khoảng 395 tỷ, tiền mặt chỉ còn 19 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · CafeF · ABS"
+   "tieu_de": "Nửa đầu năm mạnh, quý 3 chững",
+   "noi_dung": "Quý 2 lãi sau thuế 80,5 tỷ (+37%) là mức cao nhất lịch sử, nâng 6 tháng lên 140,6 tỷ (+96%). Quý 3 doanh thu 565 tỷ (−10%), lãi gộp 123 tỷ (−16%), LNST công ty mẹ 44 tỷ, ngang cùng kỳ. 9 tháng LNST công ty mẹ khoảng 185 tỷ, đạt khoảng 92% kế hoạch 200 tỷ, trong đó quý 1 có 12 tỷ lãi mua rẻ một lần. Dòng tiền kinh doanh 9 tháng âm khoảng 395 tỷ, tiền mặt chỉ còn 19 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · ABS"
   },
   "B": {
    "so": "3.000 tỷ",
@@ -24,47 +24,48 @@
   },
   "C": {
    "so": "~52 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: quý 4 thấp điểm và vốn lưu động",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 52 tỷ (cùng kỳ 30 tỷ), tức cả năm khoảng 237 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +12%, biên gộp 25,3% và chi phí tài chính ròng khoảng 36 tỷ — lãi cổ đông khoảng 269 tỷ. Quý 4 thường là mùa thấp điểm của chanh leo, nên biến số cần theo dõi là tồn kho và khoản phải thu có quay về tiền hay không. Nếu tiền kinh doanh tiếp tục âm, công ty sẽ phải vay thêm hoặc phát hành cổ phiếu.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Quý 4 thấp điểm và vốn lưu động",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 52 tỷ (cùng kỳ 30 tỷ), tức cả năm khoảng 237 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +12%, biên gộp 25,3% và chi phí tài chính ròng khoảng 36 tỷ — LNST công ty mẹ khoảng 269 tỷ. Quý 4 thường là mùa thấp điểm của chanh leo, nên biến số cần theo dõi là tồn kho và khoản phải thu có quay về tiền hay không. Nếu dòng tiền kinh doanh tiếp tục âm, công ty sẽ phải vay thêm hoặc phát hành cổ phiếu.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "−17%",
    "nhan": "giá trị hợp lý 43,1 nghìn",
    "tone": "xau",
    "tieu_de": "P/E 18 so với trung vị 10 — thị trường đã trả cho tăng trưởng",
-   "noi_dung": "Ở giá tham chiếu 52.100đ (11/12), NAF khoảng 18,1 lần lãi 4 quý (P/E) và 4,2 lần sổ sách, cao gần gấp đôi trung vị P/E lịch sử (10,4). NSI định giá trên lãi 2027 cơ sở khoảng 3.590đ/cp nhân P/E 12 — đã cao hơn trung vị để tính tới tăng trưởng: giá trị 43,1 nghìn, thấp hơn giá khoảng 17%. Để giá hiện tại hợp lý, cần P/E khoảng 14,5 trên lãi 2027, hoặc lãi khoảng 325 tỷ — trên cả kịch bản tốt.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 52.100đ (11/12), NAF khoảng 18,1 lần lãi 4 quý (P/E) và 4,2 lần sổ sách, cao gần gấp đôi trung vị P/E lịch sử (10,4). Chúng tôi định giá trên lãi 2027 cơ sở khoảng 3.590đ/cp nhân P/E 12 — đã cao hơn trung vị để tính tới tăng trưởng: giá trị 43,1 nghìn, thấp hơn giá khoảng 17%. Để giá hiện tại hợp lý, cần P/E khoảng 14,5 trên lãi 2027, hoặc lãi khoảng 325 tỷ — trên cả kịch bản tốt.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "29,8 nghìn",
    "nhan": "giá trị nếu biên co lại (−43%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nông sản, thuế Mỹ, nợ vay",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 chỉ +5%, biên gộp 24,3% và chi phí tài chính khoảng 43 tỷ — lãi khoảng 224 tỷ; với P/E 10, giá trị khoảng 29,8 nghìn (−43%). Nợ vay khoảng 2.000 tỷ, gấp khoảng 2,2 lần vốn chủ 927 tỷ, trong khi tiền mặt chỉ 19 tỷ. Giá chanh leo nguyên liệu, thời tiết vùng trồng và thuế quan Mỹ có thể làm biên co nhanh. Dấu hiệu cần lo: biên gộp quý dưới 22% hoặc vay ngắn hạn vượt 1.600 tỷ.",
-   "nguon": "Mô hình NSI · ABS"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 chỉ +5%, biên gộp 24,3% và chi phí tài chính khoảng 43 tỷ — lãi khoảng 224 tỷ; với P/E 10, giá trị khoảng 29,8 nghìn (−43%). Nợ vay khoảng 2.000 tỷ, gấp khoảng 2,2 lần vốn chủ 927 tỷ, trong khi tiền mặt chỉ 19 tỷ. Giá chanh leo nguyên liệu, thời tiết vùng trồng và thuế quan Mỹ có thể làm biên co nhanh. Dấu hiệu cảnh báo: biên gộp quý dưới 22% hoặc vay ngắn hạn vượt 1.600 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · ABS"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "chưa mua",
+   "nhan": "chưa đủ hấp dẫn",
    "tone": "xau",
    "tieu_de": "Doanh nghiệp tốt lên rõ, nhưng giá đã phản ánh quá nhiều",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 17%, kịch bản tốt khoảng 59,2 nghìn (+14%), kịch bản xấu khoảng 29,8 nghìn (−43%). Lợi nhuận nửa đầu năm cho thấy mô hình chuỗi đã hiệu quả hơn, nhưng quý 3 chững lại và dòng tiền chưa đi theo lợi nhuận. Luận điểm này sai nếu lãi cổ đông 2027 vượt 320 tỷ với tiền kinh doanh dương, hoặc doanh thu 2026 đạt kế hoạch 3.000 tỷ. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 17%, kịch bản tốt khoảng 59,2 nghìn (+14%), kịch bản xấu khoảng 29,8 nghìn (−43%). Lợi nhuận nửa đầu năm cho thấy mô hình chuỗi đã hiệu quả hơn, nhưng quý 3 chững lại và dòng tiền chưa đi theo lợi nhuận. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 vượt 320 tỷ với dòng tiền kinh doanh dương, hoặc doanh thu 2026 đạt kế hoạch 3.000 tỷ. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "565 tỷ",
      "ngoai": "Quý 2 718,16 tỷ",
-     "khop": "khop",
-     "nguon": "Báo Đầu tư"
+     "khop": "chu_y",
+     "nguon": "Báo Đầu tư",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -76,8 +77,9 @@
      "chi_tieu": "Biên lãi gộp Q3",
      "nsi": "21,8%",
      "ngoai": "Quý 1 24,8%",
-     "khop": "khop",
-     "nguon": "ABS"
+     "khop": "chu_y",
+     "nguon": "ABS",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -86,21 +88,23 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "44 tỷ",
      "ngoai": "Quý 2 LNST 80,5 tỷ (+37,2%)",
-     "khop": "khop",
-     "nguon": "CafeF"
+     "khop": "chu_y",
+     "nguon": "CafeF",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "185 tỷ",
      "ngoai": "6 tháng 140,6 tỷ (+96,3%)",
-     "khop": "khop",
-     "nguon": "CafeF"
+     "khop": "chu_y",
+     "nguon": "CafeF",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-243 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -170,7 +174,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "224",
       "269",
@@ -238,7 +242,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±2,0 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -250,7 +254,7 @@
    "bac_bo": "Lãi 2027 > 320 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 320 tỷ với tiền kinh doanh dương.",
+   "LNST công ty mẹ 2027 vượt 320 tỷ với dòng tiền kinh doanh dương.",
    "Doanh thu 2026 đạt kế hoạch 3.000 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

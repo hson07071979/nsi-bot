@@ -2,17 +2,17 @@
  "ma": "HHP",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Giảm sàn 6 phiên liên tiếp cuối tháng 11 — doanh thu khoảng 800 tỷ/quý nhưng lãi chỉ khoảng 15 tỷ, ROE khoảng 5%",
- "mot_cau": "HHP Global sản xuất giấy bao bì công nghiệp, vừa đưa nhà máy Phú Yên vào chạy thử. Cổ phiếu mất khoảng một nửa trong tháng 11; ở giá hiện tại NSI thấy gần đúng giá trị, nhưng nợ vay lớn là rủi ro cần theo dõi.",
+ "mot_cau": "HHP Global sản xuất giấy bao bì công nghiệp, vừa đưa nhà máy Phú Yên vào chạy thử. Cổ phiếu mất khoảng một nửa trong tháng 11; ở giá hiện tại chúng tôi thấy gần đúng giá trị, nhưng nợ vay lớn là rủi ro cần theo dõi.",
  "muc": {
   "A": {
    "so": "~13 tỷ",
-   "nhan": "lãi cổ đông quý 3",
+   "nhan": "LNST công ty mẹ quý 3",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi mỏng, nợ vay lớn",
-   "noi_dung": "Quý 3 doanh thu khoảng 839 tỷ, lãi trước thuế khoảng 19 tỷ, lãi thuộc cổ đông khoảng 13 tỷ — theo kho dữ liệu NSI; biên gộp chỉ khoảng 7–8%. Nợ vay và thuê tài chính cuối quý 3 vượt 2.300 tỷ, gấp gần 2 lần vốn chủ khoảng 1.200 tỷ, trong khi tiền mặt chỉ khoảng 28 tỷ. Công ty bị phạt 85 triệu đồng vì không báo cáo việc thay đổi phương án sử dụng tiền thu từ đợt phát hành riêng lẻ năm 2024 và chậm công bố tài liệu liên quan vay vốn. Tiền kinh doanh quý 3 dương nhẹ khoảng 19 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Người Quan Sát"
+   "tieu_de": "Lãi mỏng, nợ vay lớn",
+   "noi_dung": "Quý 3 doanh thu khoảng 839 tỷ, lãi trước thuế khoảng 19 tỷ, LNST công ty mẹ khoảng 13 tỷ — theo dữ liệu Vietcap IQ; biên gộp chỉ khoảng 7–8%. Nợ vay và thuê tài chính cuối quý 3 vượt 2.300 tỷ, gấp gần 2 lần vốn chủ khoảng 1.200 tỷ, trong khi tiền mặt chỉ khoảng 28 tỷ. Công ty bị phạt 85 triệu đồng vì không báo cáo việc thay đổi phương án sử dụng tiền thu từ đợt phát hành riêng lẻ năm 2024 và chậm công bố tài liệu liên quan vay vốn. Dòng tiền kinh doanh quý 3 dương nhẹ khoảng 19 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Người Quan Sát"
   },
   "B": {
    "so": "100.000 tấn/năm",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~16 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: Phú Yên vận hành thương mại",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 16 tỷ (cùng kỳ 9 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp 7,7% và chi phí tài chính khoảng 128 tỷ — lãi cổ đông khoảng 69 tỷ. Nhà máy Phú Yên chạy đủ công suất có thể tăng doanh thu đáng kể, nhưng khấu hao và lãi vay cũng tăng theo. Tổng giám đốc đã đăng ký mua 2 triệu cổ phiếu sau chuỗi giảm sàn, cho thấy lãnh đạo đánh giá giá đã thấp.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "tieu_de": "Phú Yên vận hành thương mại",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 16 tỷ (cùng kỳ 9 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, biên gộp 7,7% và chi phí tài chính khoảng 128 tỷ — LNST công ty mẹ khoảng 69 tỷ. Nhà máy Phú Yên chạy đủ công suất có thể tăng doanh thu đáng kể, nhưng khấu hao và lãi vay cũng tăng theo. Tổng giám đốc đã đăng ký mua 2 triệu cổ phiếu sau chuỗi giảm sàn, cho thấy lãnh đạo đánh giá giá đã thấp.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "D": {
    "so": "+6%",
    "nhan": "giá trị hợp lý 9,9 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 0,7 — đúng với ROE khoảng 5%",
-   "noi_dung": "Ở giá tham chiếu 9.350đ (10/12), HHP bằng khoảng 0,71 lần sổ sách (P/B), gần mức thấp 10% lịch sử (0,69), và 16 lần lãi 4 quý. NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 14.100đ/cp × 0,7 = 9,9 nghìn, cao hơn giá khoảng 6%. Giá cổ phiếu đã giảm từ khoảng 18.000đ đầu tháng 11 xuống quanh 9.000đ, đưa định giá về sát giá trị hợp lý theo sổ sách và mức sinh lời hiện tại.",
-   "nguon": "Mô hình NSI · Doanh nghiệp Hội nhập"
+   "noi_dung": "Ở giá tham chiếu 9.350đ (10/12), HHP bằng khoảng 0,71 lần sổ sách (P/B), gần mức thấp 10% lịch sử (0,69), và 16 lần lãi 4 quý. Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 14.100đ/cp × 0,7 = 9,9 nghìn, cao hơn giá khoảng 6%. Giá cổ phiếu đã giảm từ khoảng 18.000đ đầu tháng 11 xuống quanh 9.000đ, đưa định giá về sát giá trị hợp lý theo sổ sách và mức sinh lời hiện tại.",
+   "nguon": "Mô hình định giá của chúng tôi · Doanh nghiệp Hội nhập"
   },
   "E": {
    "so": "6,8 nghìn",
    "nhan": "giá trị nếu giá giấy giảm và lãi vay tăng (−27%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ vay, minh bạch và giá giấy",
-   "noi_dung": "Kịch bản xấu: giá giấy giảm khi nhiều nhà máy mới vận hành, doanh thu 2027 đi ngang, biên gộp 6,7% — lãi khoảng 19 tỷ; với P/B 0,5, giá trị khoảng 6,8 nghìn (−27%). Nợ vay gấp gần 2 lần vốn chủ khiến lãi suất tăng hoặc nhà máy mới chậm đạt công suất đều ảnh hưởng mạnh. Các vi phạm công bố thông tin là dấu hiệu cần chú ý về quản trị. Dấu hiệu cần lo: lỗ quý hoặc tiếp tục bị phạt về công bố thông tin.",
-   "nguon": "Mô hình NSI · Người Quan Sát"
+   "noi_dung": "Kịch bản xấu: giá giấy giảm khi nhiều nhà máy mới vận hành, doanh thu 2027 đi ngang, biên gộp 6,7% — lãi khoảng 19 tỷ; với P/B 0,5, giá trị khoảng 6,8 nghìn (−27%). Nợ vay gấp gần 2 lần vốn chủ khiến lãi suất tăng hoặc nhà máy mới chậm đạt công suất đều ảnh hưởng mạnh. Các vi phạm công bố thông tin là dấu hiệu cần chú ý về quản trị. Dấu hiệu cảnh báo: lỗ quý hoặc tiếp tục bị phạt về công bố thông tin.",
+   "nguon": "Mô hình định giá của chúng tôi · Người Quan Sát"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Đã giảm mạnh, nhưng nợ và quản trị cần thời gian kiểm chứng",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 13,1 nghìn (+40%), kịch bản xấu khoảng 6,8 nghìn (−27%). Mua hợp lý hơn khi giá về khoảng 8.400đ (đủ 15% biên an toàn) hoặc khi nhà máy Phú Yên vận hành thương mại và lãi quý vượt 30 tỷ. Luận điểm (thận trọng) sai nếu lãi 2027 vượt 110 tỷ — khi đó P/B 0,9 là hợp lý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 13,1 nghìn (+40%), kịch bản xấu khoảng 6,8 nghìn (−27%). Mức giá hấp dẫn hơn là khi giá về khoảng 8.400đ (đủ 15% biên an toàn) hoặc khi nhà máy Phú Yên vận hành thương mại và lãi quý vượt 30 tỷ. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 110 tỷ — khi đó P/B 0,9 là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,19 +85,19 @@
      "nguon": "Người Quan Sát"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "13 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "45 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-170 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -167,7 +167,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "19",
       "69",
@@ -229,7 +229,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

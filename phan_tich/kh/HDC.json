@@ -2,17 +2,17 @@
  "ma": "HDC",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 −88% vì cùng kỳ có lãi bán dự án — quý 4 phải gánh hai phần ba kế hoạch",
- "mot_cau": "Hodeco là chủ đầu tư bất động sản ở Bà Rịa – Vũng Tàu cũ, lãi đến chủ yếu từ chuyển nhượng dự án. Giá cổ phiếu dưới sổ sách nhưng dòng tiền âm và lãi khó đoán; NSI thấy giá gần đúng giá trị.",
+ "mot_cau": "Hodeco là chủ đầu tư bất động sản ở Bà Rịa – Vũng Tàu cũ, lãi đến chủ yếu từ chuyển nhượng dự án. Giá cổ phiếu dưới sổ sách nhưng dòng tiền âm và lãi khó đoán; chúng tôi thấy giá gần đúng giá trị.",
  "muc": {
   "A": {
    "so": "63 tỷ",
    "nhan": "lãi sau thuế quý 3 (−88%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — mất lãi tài chính một lần, tiền kinh doanh âm",
-   "noi_dung": "Quý 3 doanh thu 116 tỷ (+13,7%), lãi sau thuế 63 tỷ (−88,4%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Mức giảm là do quý 3/2025 có khoảng 700 tỷ lãi tài chính từ thoái vốn dự án Đại Dương. 9 tháng doanh thu 459 tỷ (+63%), lãi 165 tỷ (−73%), mới đạt 33,5% kế hoạch năm 493 tỷ; để đạt kế hoạch, quý 4 cần khoảng 1.500 tỷ doanh thu và 328 tỷ lãi. Tiền kinh doanh 9 tháng âm khoảng 534 tỷ; nợ vay khoảng 1.600 tỷ (giảm 7%), so với vốn chủ khoảng 3.000 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · 24hmoney · Báo Pháp Luật"
+   "tieu_de": "Mất lãi tài chính một lần, dòng tiền kinh doanh âm",
+   "noi_dung": "Quý 3 doanh thu 116 tỷ (+13,7%), lãi sau thuế 63 tỷ (−88,4%). Mức giảm là do quý 3/2025 có khoảng 700 tỷ lãi tài chính từ thoái vốn dự án Đại Dương. 9 tháng doanh thu 459 tỷ (+63%), lãi 165 tỷ (−73%), mới đạt 33,5% kế hoạch năm 493 tỷ; để đạt kế hoạch, quý 4 cần khoảng 1.500 tỷ doanh thu và 328 tỷ lãi. Dòng tiền kinh doanh 9 tháng âm khoảng 534 tỷ; nợ vay khoảng 1.600 tỷ (giảm 7%), so với vốn chủ khoảng 3.000 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · 24hmoney · Báo Pháp Luật"
   },
   "B": {
    "so": "1.050 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~60 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: thương vụ Seavillage",
-   "noi_dung": "Mô hình NSI thận trọng chỉ cần lãi cổ đông quý 4 khoảng 62 tỷ (cùng kỳ 30 tỷ), thấp hơn nhiều so với 328 tỷ kế hoạch đòi hỏi — chênh lệch nằm ở thời điểm ghi nhận Seavillage. Năm 2027 mô hình cơ sở cho doanh thu +20%, biên gộp 37,3% và thu nhập tài chính khoảng 157 tỷ — lãi cổ đông khoảng 245 tỷ. Nếu Seavillage được ghi nhận trong năm 2027, lãi có thể vượt kịch bản tốt.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "tieu_de": "Thương vụ Seavillage",
+   "noi_dung": "Mô hình của chúng tôi thận trọng chỉ cần LNST công ty mẹ quý 4 khoảng 62 tỷ (cùng kỳ 30 tỷ), thấp hơn nhiều so với 328 tỷ kế hoạch đòi hỏi — chênh lệch nằm ở thời điểm ghi nhận Seavillage. Năm 2027 kịch bản cơ sở dự phóng doanh thu +20%, biên gộp 37,3% và thu nhập tài chính khoảng 157 tỷ — LNST công ty mẹ khoảng 245 tỷ. Nếu Seavillage được ghi nhận trong năm 2027, lãi có thể vượt kịch bản tốt.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "D": {
    "so": "+4%",
    "nhan": "giá trị hợp lý 10,9 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 0,8 — dưới mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 10.500đ (10/12), HDC bằng khoảng 0,8 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,15), và 12,5 lần lãi 4 quý. NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 14.483đ/cp × 0,75 = 10,9 nghìn, cao hơn giá khoảng 4%. P/B lịch sử cao thuộc giai đoạn bất động sản Vũng Tàu sôi động; với ROE khoảng 6%, mức dưới 1 lần sổ sách là hợp lý cho doanh nghiệp có lãi chủ yếu từ chuyển nhượng dự án.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 10.500đ (10/12), HDC bằng khoảng 0,8 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,15), và 12,5 lần lãi 4 quý. Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 14.483đ/cp × 0,75 = 10,9 nghìn, cao hơn giá khoảng 4%. P/B lịch sử cao thuộc giai đoạn bất động sản Vũng Tàu sôi động; với ROE khoảng 6%, mức dưới 1 lần sổ sách là hợp lý cho doanh nghiệp có lãi chủ yếu từ chuyển nhượng dự án.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "7,8 nghìn",
    "nhan": "giá trị nếu thương vụ chậm (−26%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thời điểm thương vụ và dòng tiền",
-   "noi_dung": "Kịch bản xấu: thương vụ Seavillage chậm, doanh thu 2027 giảm 30% — lãi khoảng 159 tỷ; với P/B 0,55, giá trị khoảng 7,8 nghìn (−26%). Tiền kinh doanh âm kéo dài trong khi tiền mặt cuối quý 3 chỉ khoảng 21 tỷ, buộc công ty phụ thuộc vay ngắn hạn và tiền từ chuyển nhượng. Thị trường bất động sản địa phương nhạy với hạ tầng và sáp nhập hành chính. Dấu hiệu cần lo: thương vụ chưa hoàn tất đến giữa 2027.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: thương vụ Seavillage chậm, doanh thu 2027 giảm 30% — lãi khoảng 159 tỷ; với P/B 0,55, giá trị khoảng 7,8 nghìn (−26%). Dòng tiền kinh doanh âm kéo dài trong khi tiền mặt cuối quý 3 chỉ khoảng 21 tỷ, buộc công ty phụ thuộc vay ngắn hạn và tiền từ chuyển nhượng. Thị trường bất động sản địa phương nhạy với hạ tầng và sáp nhập hành chính. Dấu hiệu cảnh báo: thương vụ chưa hoàn tất đến giữa 2027.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Rẻ so với sổ sách, nhưng lãi phụ thuộc thương vụ",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 4%, kịch bản tốt khoảng 14,1 nghìn (+34%), kịch bản xấu khoảng 7,8 nghìn (−26%). Mua hợp lý hơn khi giá về khoảng 9.300đ (đủ 15% biên an toàn) hoặc khi thương vụ Seavillage được ghi nhận và thu tiền. Luận điểm (thận trọng) sai nếu lãi năm 2027 vượt 400 tỷ — khi đó P/B 0,95 là có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 4%, kịch bản tốt khoảng 14,1 nghìn (+34%), kịch bản xấu khoảng 7,8 nghìn (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 9.300đ (đủ 15% biên an toàn) hoặc khi thương vụ Seavillage được ghi nhận và thu tiền. Luận điểm (thận trọng) mất hiệu lực nếu lãi năm 2027 vượt 400 tỷ — khi đó P/B 0,95 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -86,25 +86,26 @@
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "63 tỷ",
      "ngoai": "LNST 63 tỷ (−88,4%)",
      "khop": "khop",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "163 tỷ",
      "ngoai": "9 tháng DT 459,15 tỷ; LNST 165,06 tỷ (−73%)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-996 tỷ",
      "ngoai": "9 tháng âm 534 tỷ",
-     "khop": "khop",
-     "nguon": "vnbusiness"
+     "khop": "chu_y",
+     "nguon": "vnbusiness",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "159",
       "245",
@@ -233,7 +234,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -246,7 +247,7 @@
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 400 tỷ.",
-   "Tiền kinh doanh dương cả năm 2027."
+   "Dòng tiền kinh doanh dương cả năm 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

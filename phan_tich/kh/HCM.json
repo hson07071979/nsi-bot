@@ -2,7 +2,7 @@
  "ma": "HCM",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "P/B 2,1 với ROE khoảng 9% — giá đã trả cho một chu kỳ thị trường tốt hơn nhiều so với hiện tại",
  "mot_cau": "HSC vừa tăng vốn mạnh để mở rộng cho vay ký quỹ, nhưng lợi nhuận chưa theo kịp và thị phần môi giới đang giảm. Giá cổ phiếu vẫn ở mức định giá của thời thị trường sôi động.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "371 tỷ",
    "nhan": "lãi trước thuế quý 3 (−32,5%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — mới đạt 47% kế hoạch năm",
-   "noi_dung": "Quý 3 doanh thu 1.244 tỷ, lãi trước thuế 371 tỷ (−32,5%), lãi sau thuế 297 tỷ (+9% so với quý 2, −33% so với cùng kỳ) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Sau 9 tháng, HSC mới hoàn thành khoảng 46,7% kế hoạch lãi trước thuế 2.302 tỷ; để đạt kế hoạch cần thêm khoảng 1.227 tỷ trong quý 4 — gấp hơn 3 lần quý 3, khó khả thi. Công ty đã đổ thêm khoảng 2.700 tỷ vào cho vay ký quỹ trong quý 3 nhưng lãi không tăng tương ứng vì chi phí vốn cao. Tiền kinh doanh quý 3 dương 6.064 tỷ do thu hồi bớt các khoản đầu tư.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance · Báo Pháp Luật"
+   "tieu_de": "Mới đạt 47% kế hoạch năm",
+   "noi_dung": "Quý 3 doanh thu 1.244 tỷ, lãi trước thuế 371 tỷ (−32,5%), lãi sau thuế 297 tỷ (+9% so với quý 2, −33% so với cùng kỳ). Sau 9 tháng, HSC mới hoàn thành khoảng 46,7% kế hoạch lãi trước thuế 2.302 tỷ; để đạt kế hoạch cần thêm khoảng 1.227 tỷ trong quý 4 — gấp hơn 3 lần quý 3, khó khả thi. Công ty đã đổ thêm khoảng 2.700 tỷ vào cho vay ký quỹ trong quý 3 nhưng lãi không tăng tương ứng vì chi phí vốn cao. Dòng tiền kinh doanh quý 3 dương 6.064 tỷ do thu hồi bớt các khoản đầu tư.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VietnamFinance · Báo Pháp Luật"
   },
   "B": {
    "so": "6,1%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~300 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: quý 4 gần bằng quý 3",
-   "noi_dung": "Mô hình cần lãi quý 4 khoảng 297 tỷ (cùng kỳ 319 tỷ) — giả định không có bứt phá, khác xa con số 1.227 tỷ mà kế hoạch năm cần. Năm 2027 mô hình cơ sở cho doanh thu đi ngang, biên gộp 36,5% và lãi khoảng 1.158 tỷ. Động lực tích cực có thể là nâng hạng thị trường (lợi thế khách hàng ngoại của HSC) và thanh khoản hồi phục. Ngược lại, cạnh tranh phí môi giới và chi phí vốn cao tiếp tục ép biên.",
-   "nguon": "Mô hình NSI · VietnamFinance"
+   "tieu_de": "Quý 4 gần bằng quý 3",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý lãi quý 4 khoảng 297 tỷ (cùng kỳ 319 tỷ) — giả định không có bứt phá, khác xa con số 1.227 tỷ mà kế hoạch năm cần. Năm 2027 kịch bản cơ sở dự phóng doanh thu đi ngang, biên gộp 36,5% và lãi khoảng 1.158 tỷ. Động lực tích cực có thể là nâng hạng thị trường (lợi thế khách hàng ngoại của HSC) và thanh khoản hồi phục. Ngược lại, cạnh tranh phí môi giới và chi phí vốn cao tiếp tục ép biên.",
+   "nguon": "Mô hình định giá của chúng tôi · VietnamFinance"
   },
   "D": {
    "so": "−40%",
    "nhan": "giá trị hợp lý 13,5 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 2,1 — cao so với khả năng sinh lời",
-   "noi_dung": "Ở giá tham chiếu 22.600đ (10/12), HCM bằng khoảng 2,14 lần sổ sách (P/B) và 26 lần lãi 4 quý (P/E). Vì lãi công ty chứng khoán biến động, NSI định giá bằng P/B: với ROE khoảng 9–10%, P/B hợp lý khoảng 1,2; nhân sổ sách cuối 2027 khoảng 11.211đ/cp = 13,5 nghìn, thấp hơn giá khoảng 40%. Ngay cả ở P/B mức thấp 10% lịch sử (1,42), giá trị khoảng 15,9 nghìn vẫn thấp hơn giá khoảng 30%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 22.600đ (10/12), HCM bằng khoảng 2,14 lần sổ sách (P/B) và 26 lần lãi 4 quý (P/E). Vì lãi công ty chứng khoán biến động, chúng tôi định giá bằng P/B: với ROE khoảng 9–10%, P/B hợp lý khoảng 1,2; nhân sổ sách cuối 2027 khoảng 11.211đ/cp = 13,5 nghìn, thấp hơn giá khoảng 40%. Ngay cả ở P/B mức thấp 10% lịch sử (1,42), giá trị khoảng 15,9 nghìn vẫn thấp hơn giá khoảng 30%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "10,0 nghìn",
    "nhan": "giá trị nếu thị trường yếu thêm (−56%)",
    "tone": "xau",
    "tieu_de": "Rủi ro cho người mua: định giá cao và lãi đang giảm",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 20%, biên gộp 31,5% — lãi khoảng 756 tỷ; với P/B 0,9, giá trị khoảng 10,0 nghìn (−56%). Cho vay ký quỹ là nguồn lãi chính nhưng biên mỏng khi lãi suất huy động tăng; nếu thị trường giảm mạnh, rủi ro nợ ký quỹ cũng tăng. Thị phần môi giới tiếp tục giảm cho thấy cạnh tranh ngày càng gay gắt. Dấu hiệu tốt ngược lại: thanh khoản hồi và ROE quý vượt 12%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 20%, biên gộp 31,5% — lãi khoảng 756 tỷ; với P/B 0,9, giá trị khoảng 10,0 nghìn (−56%). Cho vay ký quỹ là nguồn lãi chính nhưng biên mỏng khi lãi suất huy động tăng; nếu thị trường giảm mạnh, rủi ro nợ ký quỹ cũng tăng. Thị phần môi giới tiếp tục giảm cho thấy cạnh tranh ngày càng gay gắt. Tín hiệu tích cực ngược lại: thanh khoản hồi và ROE quý vượt 12%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Thương hiệu tốt, giá đã đi trước lợi nhuận",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 40%, kịch bản tốt khoảng 17,0 nghìn vẫn thấp hơn giá khoảng 25%. Mức giá hiện tại chỉ hợp lý nếu HSC quay lại ROE khoảng 18–20% như các năm thị trường sôi động. Luận điểm sai nếu lãi 2027 vượt 2.200 tỷ (ROE khoảng 14%) nhờ nâng hạng và thanh khoản hồi phục — khi đó P/B khoảng 1,6 là có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 40%, kịch bản tốt khoảng 17,0 nghìn vẫn thấp hơn giá khoảng 25%. Mức giá hiện tại chỉ hợp lý nếu HSC quay lại ROE khoảng 18–20% như các năm thị trường sôi động. Luận điểm mất hiệu lực nếu lãi 2027 vượt 2.200 tỷ (ROE khoảng 14%) nhờ nâng hạng và thanh khoản hồi phục — khi đó P/B khoảng 1,6 là có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "297 tỷ",
      "ngoai": "LNST 297 tỷ (−33%)",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "861 tỷ",
      "ngoai": "~46,7% kế hoạch LNTT 2.302 tỷ",
      "khop": "chu_y",
      "nguon": "VietnamFinance"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "2.169 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -158,7 +158,7 @@
     "su_kien": "Nâng hạng thị trường",
     "dieu_kien": "Dòng vốn ngoại vào",
     "tac_dong": "Lợi thế khối tổ chức",
-    "neu_tre": "Chậm: giữ nhãn."
+    "neu_tre": "Chậm: giữ đánh giá."
    }
   ],
   "kich_ban": {
@@ -169,7 +169,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "756",
       "1.158",
@@ -231,7 +231,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

@@ -2,17 +2,17 @@
  "ma": "DXG",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 gần như bằng 0, nhưng 9.100 tỷ tiền khách trả trước chờ ghi nhận từ 2027 — giá đúng bằng giá trị hợp lý",
  "mot_cau": "Đất Xanh (BlueMarq Group) đang ở \"khoảng trống\" giữa hai chu kỳ bàn giao: lãi hiện tại rất thấp nhưng tiền khách đặt mua dự án mới tăng mạnh. Giá cổ phiếu đã phản ánh khá sát cả hai mặt.",
  "muc": {
   "A": {
    "so": "15 tỷ",
-   "nhan": "lãi cổ đông quý 3 (−84%)",
+   "nhan": "LNST công ty mẹ quý 3 (−84%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi rất thấp, tiền khách trả trước tăng mạnh",
-   "noi_dung": "Quý 3 doanh thu 683 tỷ (−36%), lãi thuộc cổ đông khoảng 15 tỷ (−84%) — khớp giữa kho dữ liệu NSI và báo cáo công ty; 9 tháng lãi cổ đông chỉ khoảng 106 tỷ. Môi giới bất động sản giảm mạnh và Gem Sky World chưa đẩy mạnh bàn giao, trong khi chi phí quản lý và lãi vay tăng. Ngược lại, tiền khách trả trước lên khoảng 9.100 tỷ (+47% từ đầu năm), chủ yếu từ dự án The Privé — đây là doanh thu tương lai. Phải thu tăng thêm khoảng 900 tỷ lên 14.600 tỷ và tiền kinh doanh hai quý gần nhất âm.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney (Yuanta) · DSC"
+   "tieu_de": "Lãi rất thấp, tiền khách trả trước tăng mạnh",
+   "noi_dung": "Quý 3 doanh thu 683 tỷ (−36%), LNST công ty mẹ khoảng 15 tỷ (−84%); 9 tháng LNST công ty mẹ chỉ khoảng 106 tỷ. Môi giới bất động sản giảm mạnh và Gem Sky World chưa đẩy mạnh bàn giao, trong khi chi phí quản lý và lãi vay tăng. Ngược lại, tiền khách trả trước lên khoảng 9.100 tỷ (+47% từ đầu năm), chủ yếu từ dự án The Privé — đây là doanh thu tương lai. Phải thu tăng thêm khoảng 900 tỷ lên 14.600 tỷ và dòng tiền kinh doanh hai quý gần nhất âm.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney (Yuanta) · DSC"
   },
   "B": {
    "so": "~9.100 tỷ",
@@ -20,44 +20,44 @@
    "tone": "trung",
    "tieu_de": "Chủ đầu tư và môi giới bất động sản",
    "noi_dung": "Đất Xanh có hai mảng: phát triển dự án (Gem Sky World ở Long Thành với hơn 4.000 lô đã có giấy chứng nhận, The Privé ở TP.HCM, Gem Premium) và môi giới qua công ty con DXS. Lãi mảng phát triển 9 tháng khoảng 600 tỷ (−8%), mảng môi giới giảm mạnh theo thị trường. Hàng tồn kho khoảng 16.300 tỷ, nợ vay thấp (khoảng 5.600 tỷ), tiền và tiền gửi khoảng 5.100 tỷ. Phần lớn lãi hợp nhất thuộc cổ đông thiểu số của các công ty con, nên phần về cổ đông DXG mỏng.",
-   "nguon": "24hmoney · Báo Pháp Luật · kho NSI"
+   "nguon": "24hmoney · Báo Pháp Luật · số trên Vietcap IQ"
   },
   "C": {
    "so": "2027",
    "nhan": "The Privé bắt đầu bàn giao",
    "tone": "trung",
    "tieu_de": "Mốc quyết định: bàn giao The Privé",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 chỉ khoảng 42 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +30% khi The Privé bàn giao, biên gộp 47% — lãi cổ đông khoảng 194 tỷ; kịch bản tốt (doanh thu +80%) khoảng 344 tỷ. DSC đánh giá doanh thu sẽ được ghi nhận mạnh từ 2027 và đặt giá mục tiêu 13.300đ. Rủi ro gần là lãi suất vay mua nhà trên 10%/năm làm sức mua chậm lại.",
-   "nguon": "Mô hình NSI · DSC · Vietstock (ngành BĐS)"
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 chỉ khoảng 42 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +30% khi The Privé bàn giao, biên gộp 47% — LNST công ty mẹ khoảng 194 tỷ; kịch bản tốt (doanh thu +80%) khoảng 344 tỷ. DSC đánh giá doanh thu sẽ được ghi nhận mạnh từ 2027 và đặt giá mục tiêu 13.300đ. Rủi ro gần là lãi suất vay mua nhà trên 10%/năm làm sức mua chậm lại.",
+   "nguon": "Mô hình định giá của chúng tôi · DSC · Vietstock (ngành BĐS)"
   },
   "D": {
    "so": "−1%",
    "nhan": "giá trị hợp lý 10,1 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 0,61 — đúng giá",
-   "noi_dung": "Ở giá tham chiếu 10.200đ (10/12), DXG bằng khoảng 0,61 lần sổ sách (P/B), ngay mức thấp 10% lịch sử, và hơn 100 lần lãi 4 quý (vì lãi gần 0). NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 16.838đ/cp × 0,6 = 10,1 nghìn, gần bằng giá. Chiết khấu so với sổ sách phản ánh lãi trên vốn rất thấp và hàng tồn kho lớn cần thời gian chuyển thành tiền. Mục tiêu 13.300đ của DSC giả định bàn giao 2027 thuận lợi.",
-   "nguon": "Mô hình NSI · DSC (mục tiêu 13.300đ)"
+   "noi_dung": "Ở giá tham chiếu 10.200đ (10/12), DXG bằng khoảng 0,61 lần sổ sách (P/B), ngay mức thấp 10% lịch sử, và hơn 100 lần lãi 4 quý (vì lãi gần 0). Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 16.838đ/cp × 0,6 = 10,1 nghìn, gần bằng giá. Chiết khấu so với sổ sách phản ánh lãi trên vốn rất thấp và hàng tồn kho lớn cần thời gian chuyển thành tiền. Mục tiêu 13.300đ của DSC giả định bàn giao 2027 thuận lợi.",
+   "nguon": "Mô hình định giá của chúng tôi · DSC (mục tiêu 13.300đ)"
   },
   "E": {
    "so": "6,7 nghìn",
    "nhan": "giá trị nếu bàn giao chậm (−34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thị trường nhà ở chậm và lãi suất cao",
-   "noi_dung": "Kịch bản xấu: The Privé và Gem Sky World bàn giao chậm, doanh thu 2027 giảm 30% — lãi gần 0; với P/B 0,4, giá trị khoảng 6,7 nghìn (−34%). Lãi suất vay mua nhà cao làm khách chậm thanh toán, khiến phải thu tăng và tiền kinh doanh âm kéo dài. Mảng môi giới phụ thuộc hoàn toàn vào thanh khoản thị trường bất động sản. Dấu hiệu cần lo: tiền khách trả trước giảm hoặc phải thu tiếp tục tăng nhanh hơn doanh thu.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: The Privé và Gem Sky World bàn giao chậm, doanh thu 2027 giảm 30% — lãi gần 0; với P/B 0,4, giá trị khoảng 6,7 nghìn (−34%). Lãi suất vay mua nhà cao làm khách chậm thanh toán, khiến phải thu tăng và dòng tiền kinh doanh âm kéo dài. Mảng môi giới phụ thuộc hoàn toàn vào thanh khoản thị trường bất động sản. Dấu hiệu cảnh báo: tiền khách trả trước giảm hoặc phải thu tiếp tục tăng nhanh hơn doanh thu.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ bàn giao",
    "tone": "trung",
    "tieu_de": "Có \"của để dành\", nhưng giá đã tính đến",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần đúng bằng giá, kịch bản tốt khoảng 13,6 nghìn (+33%), kịch bản xấu khoảng 6,7 nghìn (−34%). Mua hợp lý hơn khi giá về khoảng 8.800đ (đủ 15% biên an toàn) hoặc khi The Privé bắt đầu bàn giao đúng hẹn. Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 500 tỷ — khi đó P/B quanh 0,8 là xứng đáng. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở gần đúng bằng giá, kịch bản tốt khoảng 13,6 nghìn (+33%), kịch bản xấu khoảng 6,7 nghìn (−34%). Mức giá hấp dẫn hơn là khi giá về khoảng 8.800đ (đủ 15% biên an toàn) hoặc khi The Privé bắt đầu bàn giao đúng hẹn. Luận điểm (thận trọng) mất hiệu lực nếu LNST công ty mẹ 2027 vượt 500 tỷ — khi đó P/B quanh 0,8 là xứng đáng. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,20 +85,20 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "15 tỷ",
      "ngoai": "~15 tỷ (−84%)",
      "khop": "khop",
      "nguon": "24hmoney (Yuanta)"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "106 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-667 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -175,7 +175,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "72",
       "194",
@@ -237,7 +237,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±1,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": [
     {
      "ten": "DSC (Q3/2026)",
@@ -254,7 +254,7 @@
    "bac_bo": "The Privé bàn giao đúng hẹn."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 500 tỷ.",
+   "LNST công ty mẹ 2027 vượt 500 tỷ.",
    "Tiền khách trả trước vượt 12.000 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

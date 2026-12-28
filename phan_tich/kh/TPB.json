@@ -2,17 +2,17 @@
  "ma": "TPB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "P/B 0,76 với ROE khoảng 18% — rẻ rõ ràng, dù tăng trưởng nhanh luôn đi kèm câu hỏi chất lượng tài sản",
- "mot_cau": "TPBank tăng quy mô nhanh, lãi 9 tháng +23% và giao dịch dưới sổ sách. NSI thấy biên an toàn lớn kể cả trong kịch bản xấu.",
+ "mot_cau": "TPBank tăng quy mô nhanh, lãi 9 tháng +23% và giao dịch dưới sổ sách. Chúng tôi thấy biên an toàn lớn kể cả trong kịch bản xấu.",
  "muc": {
   "A": {
    "so": "7.464 tỷ",
    "nhan": "lãi trước thuế 9 tháng (+23,4%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — thu nhập lãi tăng mạnh trong quý 3",
-   "noi_dung": "Lãi trước thuế 9 tháng 7.464 tỷ (+23,4%), quý 3 khoảng 2.981 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng; tương đương khoảng 81% lãi cả năm 2025. Thu nhập lãi thuần quý 3 khoảng 4.424 tỷ, tăng mạnh từ 3.634 tỷ quý 2 nhờ quy mô cho vay mở rộng. Tổng tài sản tăng hơn 90.000 tỷ trong 9 tháng lên sát 600.000 tỷ. Chi phí dự phòng quý 3 khoảng 906 tỷ, tương đương cùng kỳ — chưa có dấu hiệu tăng đột biến.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · CafeF"
+   "tieu_de": "Thu nhập lãi tăng mạnh trong quý 3",
+   "noi_dung": "Lãi trước thuế 9 tháng 7.464 tỷ (+23,4%), quý 3 khoảng 2.981 tỷ; tương đương khoảng 81% lãi cả năm 2025. Thu nhập lãi thuần quý 3 khoảng 4.424 tỷ, tăng mạnh từ 3.634 tỷ quý 2 nhờ quy mô cho vay mở rộng. Tổng tài sản tăng hơn 90.000 tỷ trong 9 tháng lên sát 600.000 tỷ. Chi phí dự phòng quý 3 khoảng 906 tỷ, tương đương cùng kỳ — chưa có dấu hiệu tăng đột biến.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · CafeF"
   },
   "B": {
    "so": "~600.000 tỷ",
@@ -20,51 +20,52 @@
    "tone": "trung",
    "tieu_de": "Ngân hàng số – bán lẻ, tăng trưởng nhanh",
    "noi_dung": "TPBank nổi bật về ngân hàng số và cho vay cá nhân (nhà ở, ô tô, thẻ tín dụng), có cổ đông lớn như PYN Elite Fund và là ngân hàng đầu tiên đáp ứng đồng thời Basel III và IFRS 9. Thu phí dịch vụ khoảng 1.100–1.250 tỷ mỗi quý. Mỗi 100 đồng vốn chủ đang làm ra khoảng 18 đồng lãi mỗi năm (ROE). Điểm yếu tương đối là tỷ lệ chi phí trên thu nhập cao hơn các ngân hàng cùng quy mô vì đầu tư công nghệ và mạng lưới.",
-   "nguon": "TCBS · DSC · kho NSI"
+   "nguon": "TCBS · DSC · số trên Vietcap IQ"
   },
   "C": {
    "so": "~2.800 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: quý 4 gần bằng quý 3",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.804 tỷ (cùng kỳ 2.565 tỷ), gần quý 3 — khả thi. Năm 2027 mô hình cơ sở cho thu nhập lãi +12% và dự phòng khoảng 3.266 tỷ (2026E 2.969 tỷ), lãi cổ đông khoảng 9.714 tỷ. Tăng trưởng tín dụng nhanh là động lực nhưng cũng là điểm cần theo dõi chất lượng nợ trong 12–24 tháng tới. Biên lãi quý 3 cải thiện cho thấy ngân hàng giữ được giá cho vay.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Quý 4 gần bằng quý 3",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 2.804 tỷ (cùng kỳ 2.565 tỷ), gần quý 3 — khả thi. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +12% và dự phòng khoảng 3.266 tỷ (2026E 2.969 tỷ), LNST công ty mẹ khoảng 9.714 tỷ. Tăng trưởng tín dụng nhanh là động lực nhưng cũng là điểm cần theo dõi chất lượng nợ trong 12–24 tháng tới. Biên lãi quý 3 cải thiện cho thấy ngân hàng giữ được giá cho vay.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+78%",
    "nhan": "giá trị hợp lý 22,3 nghìn",
    "tone": "tot",
    "tieu_de": "Dưới sổ sách dù sinh lời gần 18%",
-   "noi_dung": "Ở giá tham chiếu 12.500đ (10/12), TPB bằng khoảng 0,76 lần sổ sách (P/B) và 4,7 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử của cả hai (0,89 và 5,4). NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 15,5% cho P/B 1,1, nhân sổ sách cuối 2027 khoảng 20.266đ/cp = 22,3 nghìn, cao hơn giá khoảng 78%. Ngay cả kịch bản xấu (P/B 0,85) cũng cho khoảng 16,8 nghìn, cao hơn giá khoảng 34%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 12.500đ (10/12), TPB bằng khoảng 0,76 lần sổ sách (P/B) và 4,7 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử của cả hai (0,89 và 5,4). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 15,5% cho P/B 1,1, nhân sổ sách cuối 2027 khoảng 20.266đ/cp = 22,3 nghìn, cao hơn giá khoảng 78%. Ngay cả kịch bản xấu (P/B 0,85) cũng cho khoảng 16,8 nghìn, cao hơn giá khoảng 34%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "16,8 nghìn",
    "nhan": "giá trị nếu nợ xấu tăng (+34%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: chất lượng nợ của tăng trưởng nhanh",
-   "noi_dung": "Kịch bản xấu: thu nhập lãi 2027 chỉ +6%, dự phòng lên khoảng 4.157 tỷ, chi phí vốn 17% — lãi khoảng 8.208 tỷ; với P/B 0,85, giá trị khoảng 16,8 nghìn, vẫn cao hơn giá. Rủi ro chính là các khoản vay cá nhân mới (nhà ở, tiêu dùng) có thể xấu đi nếu thu nhập hộ gia đình chịu áp lực; nợ của tăng trưởng nhanh thường bộc lộ sau 12–24 tháng. Rủi ro thứ hai là chi phí vốn tăng làm biên lãi co lại. Dấu hiệu cần lo: dự phòng một quý vượt 1.300 tỷ hoặc nợ xấu vượt 2,5%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: thu nhập lãi 2027 chỉ +6%, dự phòng lên khoảng 4.157 tỷ, chi phí vốn 17% — lãi khoảng 8.208 tỷ; với P/B 0,85, giá trị khoảng 16,8 nghìn, vẫn cao hơn giá. Rủi ro chính là các khoản vay cá nhân mới (nhà ở, tiêu dùng) có thể xấu đi nếu thu nhập hộ gia đình chịu áp lực; nợ của tăng trưởng nhanh thường bộc lộ sau 12–24 tháng. Rủi ro thứ hai là chi phí vốn tăng làm biên lãi co lại. Dấu hiệu cảnh báo: dự phòng một quý vượt 1.300 tỷ hoặc nợ xấu vượt 2,5%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Một trong những ngân hàng rẻ nhất so với khả năng sinh lời",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 78%, kịch bản xấu vẫn cao hơn giá khoảng 34%, kịch bản tốt khoảng 27,8 nghìn (+122%). Tỷ lệ lời/lỗ rất thuận lợi; rủi ro chính là sự kiện chất lượng tài sản chưa thấy. Luận điểm sai nếu chi phí dự phòng năm 2027 vượt 5.000 tỷ hoặc ROE giảm dưới 13% — khi đó P/B 0,8 mới là hợp lý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 78%, kịch bản xấu vẫn cao hơn giá khoảng 34%, kịch bản tốt khoảng 27,8 nghìn (+122%). Tỷ lệ lời/lỗ rất thuận lợi; rủi ro chính là sự kiện chất lượng tài sản chưa thấy. Luận điểm mất hiệu lực nếu chi phí dự phòng năm 2027 vượt 5.000 tỷ hoặc ROE giảm dưới 13% — khi đó P/B 0,8 mới là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
      "nsi": "2.981 tỷ",
      "ngoai": "9 tháng 7.464 tỷ (+23,4%)",
-     "khop": "khop",
-     "nguon": "Báo Pháp Luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Thu nhập lãi thuần Q3",
@@ -85,13 +86,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "2.393 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "5.887 tỷ",
      "ngoai": "~72% kế hoạch năm",
      "khop": "chu_y",
@@ -142,7 +143,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 2.800 tỷ; dự phòng không đột biến",
+    "dieu_kien": "LNST công ty mẹ ≈ 2.800 tỷ; dự phòng không đột biến",
     "tac_dong": "P/B ±0,1 ↔ ±2,0 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -162,7 +163,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "8.208",
       "9.714",
@@ -246,7 +247,7 @@
    "Dự phòng 2026E ±20% ↔ ±1,1 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

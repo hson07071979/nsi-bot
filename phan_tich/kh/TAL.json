@@ -2,17 +2,17 @@
  "ma": "TAL",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "9 tháng lãi +80% lên khoảng 511 tỷ, nhưng vừa hạ kế hoạch năm từ 2.512 xuống 1.811 tỷ — tồn kho 12.567 tỷ, nợ dài hạn gần gấp đôi",
- "mot_cau": "Taseco Land là chủ đầu tư nhà ở và khu công nghiệp ở miền Bắc, đang mở rộng quỹ dự án rất nhanh bằng vốn vay. Lợi nhuận tăng nhưng còn xa kế hoạch; ở P/B khoảng 1,7, giá gần bằng giá trị hợp lý nên NSI giữ nhãn quan sát.",
+ "mot_cau": "Taseco Land là chủ đầu tư nhà ở và khu công nghiệp ở miền Bắc, đang mở rộng quỹ dự án rất nhanh bằng vốn vay. Lợi nhuận tăng nhưng còn xa kế hoạch; ở P/B khoảng 1,7, giá gần bằng giá trị hợp lý nên chúng tôi giữ đánh giá QUAN SÁT.",
  "muc": {
   "A": {
    "so": "199 tỷ",
-   "nhan": "lãi cổ đông quý 3",
+   "nhan": "LNST công ty mẹ quý 3",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — lãi tăng, kế hoạch hạ, tiền âm mạnh",
-   "noi_dung": "Quý 3 doanh thu khoảng 908 tỷ, lãi gộp 338 tỷ, lãi cổ đông 199 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 2.486,6 tỷ (+14,5%), lãi sau thuế 510,8 tỷ (+80%) nhờ cả doanh thu tài chính tăng 92%. Nhưng HĐQT vừa hạ mục tiêu lợi nhuận năm 2026 từ hơn 2.512 tỷ xuống 1.811 tỷ. Tiền kinh doanh quý 3 âm khoảng 3.721 tỷ, vay dài hạn tăng từ 3.344 lên 6.013 tỷ, hàng tồn kho lên khoảng 12.567 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance · CafeF"
+   "tieu_de": "Lãi tăng, kế hoạch hạ, tiền âm mạnh",
+   "noi_dung": "Quý 3 doanh thu khoảng 908 tỷ, lãi gộp 338 tỷ, LNST công ty mẹ 199 tỷ. 9 tháng doanh thu 2.486,6 tỷ (+14,5%), lãi sau thuế 510,8 tỷ (+80%) nhờ cả doanh thu tài chính tăng 92%. Nhưng HĐQT vừa hạ mục tiêu lợi nhuận năm 2026 từ hơn 2.512 tỷ xuống 1.811 tỷ. Dòng tiền kinh doanh quý 3 âm khoảng 3.721 tỷ, vay dài hạn tăng từ 3.344 lên 6.013 tỷ, hàng tồn kho lên khoảng 12.567 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VietnamFinance · CafeF"
   },
   "B": {
    "so": "1.811 tỷ",
@@ -24,47 +24,48 @@
   },
   "C": {
    "so": "~267 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: bàn giao quý 4 so với kế hoạch",
-   "noi_dung": "Mô hình cơ sở chỉ cần lãi cổ đông quý 4 khoảng 267 tỷ (cùng kỳ 375 tỷ), tức cả năm khoảng 757 tỷ — chưa bằng một nửa kế hoạch đã hạ 1.811 tỷ. Để đạt kế hoạch, quý 4 phải lãi khoảng 1.300 tỷ, cao gấp nhiều lần mọi quý trước. Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 35,9% — lãi cổ đông khoảng 833 tỷ. Vì lợi nhuận đi theo đợt bàn giao, NSI định giá theo sổ sách.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Bàn giao quý 4 so với kế hoạch",
+   "noi_dung": "Kịch bản cơ sở chỉ cần LNST công ty mẹ quý 4 khoảng 267 tỷ (cùng kỳ 375 tỷ), tức cả năm khoảng 757 tỷ — chưa bằng một nửa kế hoạch đã hạ 1.811 tỷ. Để đạt kế hoạch, quý 4 phải lãi khoảng 1.300 tỷ, cao gấp nhiều lần mọi quý trước. Năm 2027 kịch bản cơ sở dự phóng doanh thu +10%, biên gộp 35,9% — LNST công ty mẹ khoảng 833 tỷ. Vì lợi nhuận đi theo đợt bàn giao, chúng tôi định giá theo sổ sách.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+1%",
    "nhan": "giá trị hợp lý 23,6 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 1,72 — bằng trung vị lịch sử",
-   "noi_dung": "Ở giá tham chiếu 23.400đ (11/12), TAL khoảng 1,72 lần sổ sách (P/B) và 13,9 lần lãi 4 quý, bằng trung vị lịch sử về P/B. NSI định giá theo P/B 1,5 — cao hơn 1 vì quỹ đất và ROE khoảng 13% — nhân sổ sách cuối 2027 khoảng 15.738đ/cp: giá trị 23,6 nghìn, gần bằng giá. SHS (5/2026) khuyến nghị khả quan với giá mục tiêu 34.700đ, dựa trên giả định bàn giao lớn hơn mô hình NSI.",
-   "nguon": "Mô hình NSI · SHS"
+   "noi_dung": "Ở giá tham chiếu 23.400đ (11/12), TAL khoảng 1,72 lần sổ sách (P/B) và 13,9 lần lãi 4 quý, bằng trung vị lịch sử về P/B. Chúng tôi định giá theo P/B 1,5 — cao hơn 1 vì quỹ đất và ROE khoảng 13% — nhân sổ sách cuối 2027 khoảng 15.738đ/cp: giá trị 23,6 nghìn, gần bằng giá. SHS (5/2026) khuyến nghị khả quan với giá mục tiêu 34.700đ, dựa trên giả định bàn giao lớn hơn mô hình của chúng tôi.",
+   "nguon": "Mô hình định giá của chúng tôi · SHS"
   },
   "E": {
    "so": "16,5 nghìn",
    "nhan": "giá trị nếu bàn giao chậm (−29%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ vay, tồn kho, kế hoạch hụt",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 32,9% — lãi khoảng 464 tỷ; với P/B 1,1, giá trị khoảng 16,5 nghìn (−29%). Nợ vay khoảng 7.662 tỷ đã vượt vốn chủ 6.989 tỷ, và tồn kho gần gấp đôi vốn chủ, nên chậm bán hàng sẽ làm áp lực lãi vay tăng nhanh. Việc hạ kế hoạch giữa năm là dấu hiệu tiến độ dự án chậm hơn dự kiến. Dấu hiệu cần lo: lãi cả năm 2026 dưới 700 tỷ hoặc vay vượt 9.000 tỷ.",
-   "nguon": "Mô hình NSI · CafeF"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 32,9% — lãi khoảng 464 tỷ; với P/B 1,1, giá trị khoảng 16,5 nghìn (−29%). Nợ vay khoảng 7.662 tỷ đã vượt vốn chủ 6.989 tỷ, và tồn kho gần gấp đôi vốn chủ, nên chậm bán hàng sẽ làm áp lực lãi vay tăng nhanh. Việc hạ kế hoạch giữa năm là dấu hiệu tiến độ dự án chậm hơn dự kiến. Dấu hiệu cảnh báo: lãi cả năm 2026 dưới 700 tỷ hoặc vay vượt 9.000 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · CafeF"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ bàn giao thực tế",
    "tone": "trung",
    "tieu_de": "Quỹ dự án lớn, nhưng giá đã phản ánh và nợ tăng nhanh",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần bằng giá (+1%), kịch bản tốt khoảng 31,5 nghìn (+35%), kịch bản xấu khoảng 16,5 nghìn (−29%). TAL có quỹ dự án tốt ở miền Bắc, nhưng mức tăng trưởng mà kế hoạch đặt ra chưa được chứng minh bằng bàn giao. Luận điểm này sai nếu lãi cổ đông 2027 vượt 1.270 tỷ với tiền kinh doanh dương, hoặc lãi 2026 dưới 650 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở gần bằng giá (+1%), kịch bản tốt khoảng 31,5 nghìn (+35%), kịch bản xấu khoảng 16,5 nghìn (−29%). TAL có quỹ dự án tốt ở miền Bắc, nhưng mức tăng trưởng mà kế hoạch đặt ra chưa được chứng minh bằng bàn giao. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 vượt 1.270 tỷ với dòng tiền kinh doanh dương, hoặc lãi 2026 dưới 650 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "908 tỷ",
      "ngoai": "9 tháng 2.486,63 tỷ (+14,5%)",
-     "khop": "khop",
-     "nguon": "VietnamFinance"
+     "khop": "chu_y",
+     "nguon": "VietnamFinance",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -85,20 +86,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "199 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "490 tỷ",
      "ngoai": "9 tháng LNST 510,84 tỷ (+80,3%)",
-     "khop": "khop",
-     "nguon": "VietnamFinance"
+     "khop": "chu_y",
+     "nguon": "VietnamFinance",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.512 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -175,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "464",
       "833",
@@ -237,7 +239,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": [
     {
      "ten": "SHS (10/5/2026, KHẢ QUAN)",
@@ -254,8 +256,8 @@
    "bac_bo": "Lãi 2027 > 1.270 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 1.270 tỷ với tiền kinh doanh dương.",
-   "Lãi cổ đông 2026 dưới 650 tỷ."
+   "LNST công ty mẹ 2027 vượt 1.270 tỷ với dòng tiền kinh doanh dương.",
+   "LNST công ty mẹ 2026 dưới 650 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

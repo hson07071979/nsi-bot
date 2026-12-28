@@ -212,7 +212,7 @@ def sang(ro: list[str], CT: dict, TT: dict, pool_bang: list[dict], lk: dict | No
     # thứ tự đọc (anh Sơn 22/11): THẾ NỀN trước (nền dưới, chặt, vol cạn, ít người); rồi tỷ lệ đạt 4 điều kiện
     # (ngân hàng/CK không áp dụng được điều kiện CFO → so theo TỶ LỆ); rồi nền chặt hơn
     # 11/12/2026: cùng thế nền thì đọc trước mã mà báo cáo Phân tích TÍCH CỰC, rồi QUAN SÁT, chưa có báo cáo, TIÊU CỰC
-    BAC = dict(TICH_CUC=0, QUAN_SAT=1, TIEU_CUC=3, KHONG_DG=3)
+    BAC = dict(TICH_CUC=0, QUAN_SAT=1, TIEU_CUC=3, KHONG_DG=3, XEM_LAI=3)
     pt = pt or {}
     cho.sort(key=lambda m: (-out[m]['the_nen']['tran'], BAC.get((pt.get(m) or {}).get('nhan'), 2), -out[m]['ty_le_dk'],
                             out[m]['tin_hieu']['nen30'], m))

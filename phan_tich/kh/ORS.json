@@ -2,17 +2,17 @@
  "ma": "ORS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lợi nhuận phụ thuộc tự doanh trái phiếu, ROE khoảng 6% — P/B 1,1 chưa rẻ",
- "mot_cau": "Chứng khoán Tiên Phong là công ty con của TPBank, mạnh về trái phiếu nhưng lợi nhuận biến động theo giá trị danh mục. Giá cổ phiếu cao hơn giá trị hợp lý NSI ước tính khoảng 10%.",
+ "mot_cau": "Chứng khoán Tiên Phong là công ty con của TPBank, mạnh về trái phiếu nhưng lợi nhuận biến động theo giá trị danh mục. Giá cổ phiếu cao hơn giá trị hợp lý chúng tôi ước tính khoảng 10%.",
  "muc": {
   "A": {
    "so": "86,4 tỷ",
    "nhan": "lãi sau thuế quý 3 (−35%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — doanh thu tăng, lãi giảm vì đánh giá lại tài sản",
-   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 490 tỷ (+37%), lãi trước thuế khoảng 108,5 tỷ (−19%), lãi sau thuế 86,4 tỷ (−35%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Lãi giảm chủ yếu do đánh giá lại tài sản tự doanh; sau 9 tháng công ty đạt khoảng 73% kế hoạch lãi trước thuế 428 tỷ. Dư nợ cho vay ký quỹ tăng mạnh lên khoảng 2.663 tỷ. Tổng nợ phải trả khoảng 9.426 tỷ (+26% trong quý), tiền kinh doanh âm ba quý liền.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · Mekong ASEAN · VietnamFinance"
+   "tieu_de": "Doanh thu tăng, lãi giảm vì đánh giá lại tài sản",
+   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 490 tỷ (+37%), lãi trước thuế khoảng 108,5 tỷ (−19%), lãi sau thuế 86,4 tỷ (−35%). Lãi giảm chủ yếu do đánh giá lại tài sản tự doanh; sau 9 tháng công ty đạt khoảng 73% kế hoạch lãi trước thuế 428 tỷ. Dư nợ cho vay ký quỹ tăng mạnh lên khoảng 2.663 tỷ. Tổng nợ phải trả khoảng 9.426 tỷ (+26% trong quý), dòng tiền kinh doanh âm ba quý liền.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · Mekong ASEAN · VietnamFinance"
   },
   "B": {
    "so": "~86%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~118 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: lãi suất và thị trường trái phiếu",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 118 tỷ (cùng kỳ 98 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +5% và chi phí tài chính khoảng 517 tỷ — lãi cổ đông khoảng 406 tỷ, ROE khoảng 5%. Lãi suất giảm giúp giá trái phiếu tăng và chi phí vốn giảm; ngược lại, lãi suất tăng sẽ làm giảm giá trị danh mục. Mảng cho vay ký quỹ tăng nhanh là nguồn thu ổn định hơn.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Lãi suất và thị trường trái phiếu",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 118 tỷ (cùng kỳ 98 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu +5% và chi phí tài chính khoảng 517 tỷ — LNST công ty mẹ khoảng 406 tỷ, ROE khoảng 5%. Lãi suất giảm giúp giá trái phiếu tăng và chi phí vốn giảm; ngược lại, lãi suất tăng sẽ làm giảm giá trị danh mục. Mảng cho vay ký quỹ tăng nhanh là nguồn thu ổn định hơn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "−10%",
    "nhan": "giá trị hợp lý 12,8 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 1,1 cho ROE khoảng 6%",
-   "noi_dung": "Ở giá tham chiếu 14.150đ (10/12), ORS bằng khoảng 1,12 lần sổ sách (P/B) và 25 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động mạnh, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 13.483đ/cp × 0,95 = 12,8 nghìn, thấp hơn giá khoảng 10%. P/B 0,95 đã tính phần hỗ trợ từ ngân hàng mẹ; với ROE khoảng 5–6%, mức trên 1 lần sổ sách khó có cơ sở.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 14.150đ (10/12), ORS bằng khoảng 1,12 lần sổ sách (P/B) và 25 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động mạnh, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 13.483đ/cp × 0,95 = 12,8 nghìn, thấp hơn giá khoảng 10%. P/B 0,95 đã tính phần hỗ trợ từ ngân hàng mẹ; với ROE khoảng 5–6%, mức trên 1 lần sổ sách khó có cơ sở.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "9,7 nghìn",
    "nhan": "giá trị nếu trái phiếu gặp rủi ro (−31%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: tín dụng trái phiếu và đòn bẩy",
-   "noi_dung": "Kịch bản xấu: thị trường trái phiếu khó khăn, doanh thu 2027 giảm 20% — lãi chỉ khoảng 78 tỷ; với P/B 0,75, giá trị khoảng 9,7 nghìn (−31%). Trái phiếu chưa niêm yết khó định giá và khó bán khi cần, một khoản vỡ nợ có thể xóa lợi nhuận nhiều quý. Nợ phải trả tăng nhanh làm tăng đòn bẩy. Dấu hiệu cần lo: lỗ đánh giá lại lớn hoặc trích lập khoản trái phiếu mới.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: thị trường trái phiếu khó khăn, doanh thu 2027 giảm 20% — lãi chỉ khoảng 78 tỷ; với P/B 0,75, giá trị khoảng 9,7 nghìn (−31%). Trái phiếu chưa niêm yết khó định giá và khó bán khi cần, một khoản vỡ nợ có thể xóa lợi nhuận nhiều quý. Nợ phải trả tăng nhanh làm tăng đòn bẩy. Dấu hiệu cảnh báo: lỗ đánh giá lại lớn hoặc trích lập khoản trái phiếu mới.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Giá cao hơn khả năng sinh lời, rủi ro danh mục cao",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 10%, kịch bản tốt khoảng 15,9 nghìn chỉ cao hơn giá khoảng 12%, kịch bản xấu khoảng 9,7 nghìn (−31%). Tỷ lệ lời/lỗ không thuận lợi khi lợi nhuận phụ thuộc giá trái phiếu. Luận điểm sai nếu lãi 2027 vượt 600 tỷ (ROE trên 7,5%) nhờ cho vay ký quỹ và phân phối trái phiếu tăng mạnh. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 10%, kịch bản tốt khoảng 15,9 nghìn chỉ cao hơn giá khoảng 12%, kịch bản xấu khoảng 9,7 nghìn (−31%). Tỷ lệ lời/lỗ không thuận lợi khi lợi nhuận phụ thuộc giá trái phiếu. Luận điểm mất hiệu lực nếu lãi 2027 vượt 600 tỷ (ROE trên 7,5%) nhờ cho vay ký quỹ và phân phối trái phiếu tăng mạnh. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -87,21 +87,22 @@
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "86 tỷ",
      "ngoai": "LNST 86,4 tỷ (−35%)",
      "khop": "khop",
      "nguon": "Mekong ASEAN"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "249 tỷ",
      "ngoai": "9 tháng ~73% kế hoạch LNTT 428 tỷ",
-     "khop": "khop",
-     "nguon": "Báo Pháp Luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-3.525 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "78",
       "406",
@@ -239,7 +240,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

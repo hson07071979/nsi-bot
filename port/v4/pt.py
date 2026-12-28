@@ -21,7 +21,7 @@ REPO = Path(__file__).resolve().parents[2]
 URL = 'https://raw.githubusercontent.com/hson07071979/nguyensoninvest/main/phan_tich/index.json'
 SO_MA_TOI_THIEU = 140        # index thiếu mã (lỗi dựng) thì không dùng để đổi rổ
 TICH_CUC, TIEU_CUC = 'TICH_CUC', 'TIEU_CUC'
-TEN_NHAN = dict(TICH_CUC='TÍCH CỰC', QUAN_SAT='QUAN SÁT', TIEU_CUC='TIÊU CỰC', KHONG_DG='KHÔNG ĐỊNH GIÁ')
+TEN_NHAN = dict(TICH_CUC='TÍCH CỰC', QUAN_SAT='QUAN SÁT', TIEU_CUC='TIÊU CỰC', KHONG_DG='KHÔNG ĐỊNH GIÁ', XEM_LAI='ĐANG XEM LẠI')
 
 
 def doc_index() -> dict | None:

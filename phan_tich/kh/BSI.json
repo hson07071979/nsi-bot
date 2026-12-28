@@ -2,17 +2,17 @@
  "ma": "BSI",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "ROE khoảng 8%, P/B 1,2 — doanh thu tăng nhưng lãi vay tăng gấp đôi, giá gần đúng giá trị",
- "mot_cau": "Chứng khoán BIDV tăng quy mô cho vay ký quỹ và tự doanh bằng vốn vay, doanh thu tăng nhưng chi phí vốn tăng nhanh hơn. Giá cổ phiếu gần đúng giá trị NSI ước tính.",
+ "mot_cau": "Chứng khoán BIDV tăng quy mô cho vay ký quỹ và tự doanh bằng vốn vay, doanh thu tăng nhưng chi phí vốn tăng nhanh hơn. Giá cổ phiếu gần đúng giá trị chúng tôi ước tính.",
  "muc": {
   "A": {
    "so": "~165 tỷ",
-   "nhan": "lãi cổ đông quý 3 (−23,5%)",
+   "nhan": "LNST công ty mẹ quý 3 (−23,5%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — doanh thu tăng, lãi vay ăn mòn lợi nhuận",
-   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 818,7 tỷ (+19%), lãi trước thuế khoảng 207 tỷ, lãi sau thuế khoảng 165 tỷ (−23,5%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Chi phí lãi vay tăng hơn gấp đôi, trong khi môi giới và tự doanh kém tích cực; mảng ngân hàng đầu tư (IB) đóng góp lớn hơn. Nợ vay khoảng 12.100 tỷ, gấp hơn 2 lần vốn chủ khoảng 5.860 tỷ; tiền kinh doanh âm nhiều quý do mở rộng cho vay và danh mục.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VietnamFinance · Thời báo Tài chính · Baomoi"
+   "tieu_de": "Doanh thu tăng, lãi vay ăn mòn lợi nhuận",
+   "noi_dung": "Quý 3 doanh thu hoạt động khoảng 818,7 tỷ (+19%), lãi trước thuế khoảng 207 tỷ, lãi sau thuế khoảng 165 tỷ (−23,5%). Chi phí lãi vay tăng hơn gấp đôi, trong khi môi giới và tự doanh kém tích cực; mảng ngân hàng đầu tư (IB) đóng góp lớn hơn. Nợ vay khoảng 12.100 tỷ, gấp hơn 2 lần vốn chủ khoảng 5.860 tỷ; dòng tiền kinh doanh âm nhiều quý do mở rộng cho vay và danh mục.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VietnamFinance · Thời báo Tài chính · Baomoi"
   },
   "B": {
    "so": "~9.470 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~165 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: lãi suất và thanh khoản",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 165 tỷ (cùng kỳ 95 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +8% và chi phí tài chính khoảng 861 tỷ — lãi cổ đông khoảng 640 tỷ, ROE khoảng 10%. Chênh lệch giữa lãi cho vay ký quỹ và chi phí vốn vay là biến số chính. Lãi suất liên ngân hàng giảm sẽ hỗ trợ; thanh khoản thị trường phục hồi giúp môi giới và cho vay ký quỹ tăng lại theo giá trị giao dịch.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Lãi suất và thanh khoản",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 165 tỷ (cùng kỳ 95 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu +8% và chi phí tài chính khoảng 861 tỷ — LNST công ty mẹ khoảng 640 tỷ, ROE khoảng 10%. Chênh lệch giữa lãi cho vay ký quỹ và chi phí vốn vay là biến số chính. Lãi suất liên ngân hàng giảm sẽ hỗ trợ; thanh khoản thị trường phục hồi giúp môi giới và cho vay ký quỹ tăng lại theo giá trị giao dịch.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+6%",
    "nhan": "giá trị hợp lý 27,6 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 1,2 — đúng với ROE khoảng 8–10%",
-   "noi_dung": "Ở giá tham chiếu 26.050đ (10/12), BSI bằng khoảng 1,2 lần sổ sách (P/B) và gần 15 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 23.965đ/cp × 1,15 = 27,6 nghìn, cao hơn giá khoảng 6%. P/B trung vị lịch sử (1,92) thuộc giai đoạn thị trường sôi động; với ROE khoảng 8–10%, mức quanh 1,1–1,2 là hợp lý.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 26.050đ (10/12), BSI bằng khoảng 1,2 lần sổ sách (P/B) và gần 15 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 23.965đ/cp × 1,15 = 27,6 nghìn, cao hơn giá khoảng 6%. P/B trung vị lịch sử (1,92) thuộc giai đoạn thị trường sôi động; với ROE khoảng 8–10%, mức quanh 1,1–1,2 là hợp lý.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "20,5 nghìn",
    "nhan": "giá trị nếu thị trường giảm (−21%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: đòn bẩy, chi phí vốn và tự doanh",
-   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 10%, tự doanh lỗ — lãi chỉ khoảng 174 tỷ; với P/B 0,9, giá trị khoảng 20,5 nghìn (−21%). Đòn bẩy hơn 2 lần vốn chủ khuếch đại tác động của lãi suất và thị trường. Chi phí vốn vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cần lo: lãi quý dưới 100 tỷ hoặc lỗ tự doanh lớn trong hai quý liền nhau.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 10%, tự doanh lỗ — lãi chỉ khoảng 174 tỷ; với P/B 0,9, giá trị khoảng 20,5 nghìn (−21%). Đòn bẩy hơn 2 lần vốn chủ khuếch đại tác động của lãi suất và thị trường. Chi phí vốn vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cảnh báo: lãi quý dưới 100 tỷ hoặc lỗ tự doanh lớn trong hai quý liền nhau.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Đúng giá, chưa đủ biên an toàn",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 34,6 nghìn (+33%), kịch bản xấu khoảng 20,5 nghìn (−21%). Mua hợp lý hơn khi giá về khoảng 24.000đ (đủ 15% biên an toàn) hoặc khi lãi quý trở lại trên 200 tỷ ổn định. Luận điểm (thận trọng) sai nếu lãi 2027 vượt 900 tỷ (ROE trên 14%) — khi đó P/B 1,4 là hợp lý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 6%, kịch bản tốt khoảng 34,6 nghìn (+33%), kịch bản xấu khoảng 20,5 nghìn (−21%). Mức giá hấp dẫn hơn là khi giá về khoảng 24.000đ (đủ 15% biên an toàn) hoặc khi lãi quý trở lại trên 200 tỷ ổn định. Luận điểm (thận trọng) mất hiệu lực nếu lãi 2027 vượt 900 tỷ (ROE trên 14%) — khi đó P/B 1,4 là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -86,20 +86,21 @@
      "nguon": "Baomoi"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "165 tỷ",
      "ngoai": "LNST −23,5%",
-     "khop": "khop",
-     "nguon": "Baomoi"
+     "khop": "chu_y",
+     "nguon": "Baomoi",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "377 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.739 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -169,7 +170,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "174",
       "640",
@@ -237,7 +238,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

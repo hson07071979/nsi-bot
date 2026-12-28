@@ -2,17 +2,17 @@
  "ma": "EVF",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi đều, nợ xấu dưới 1% — nhưng ROE khoảng 10% thấp hơn chi phí vốn, nên chưa có cơ sở gắn giá trị hợp lý",
- "mot_cau": "EVF là công ty tài chính thuộc hệ sinh thái điện lực, lợi nhuận tăng đều và chất lượng tài sản kiểm soát tốt. Tuy vậy, mức sinh lời trên vốn vẫn thấp hơn mức nhà đầu tư đòi hỏi cho một tổ chức tín dụng nhỏ, nên NSI chưa gắn con số giá trị.",
+ "mot_cau": "EVF là công ty tài chính thuộc hệ sinh thái điện lực, lợi nhuận tăng đều và chất lượng tài sản kiểm soát tốt. Tuy vậy, mức sinh lời trên vốn vẫn thấp hơn mức nhà đầu tư đòi hỏi cho một tổ chức tín dụng nhỏ, nên chúng tôi chưa gắn con số giá trị.",
  "muc": {
   "A": {
    "so": "336,5 tỷ",
    "nhan": "lãi trước thuế quý 3 (+9,8%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lãi tăng đều, nợ xấu thấp",
-   "noi_dung": "Quý 3 lãi trước thuế 336,5 tỷ (+9,8%), lãi sau thuế 279,1 tỷ; 9 tháng lãi trước thuế khoảng 1.035,8 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Thu nhập lãi thuần quý 3 khoảng 610 tỷ, tăng mạnh nhờ giải ngân ròng lớn trong năm; chi phí dự phòng quý 3 khoảng 155 tỷ, thấp hơn cùng kỳ. Nợ xấu cuối quý 3 khoảng 646,4 tỷ, tỷ lệ 0,93%; quỹ dự phòng cho vay khoảng 831,9 tỷ, tức bao phủ khoảng 129%. Mục tiêu năm 2026 là lợi nhuận tăng 20%.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · Viettimes · Thị trường Tài chính Tiền tệ"
+   "tieu_de": "Lãi tăng đều, nợ xấu thấp",
+   "noi_dung": "Quý 3 lãi trước thuế 336,5 tỷ (+9,8%), lãi sau thuế 279,1 tỷ; 9 tháng lãi trước thuế khoảng 1.035,8 tỷ. Thu nhập lãi thuần quý 3 khoảng 610 tỷ, tăng mạnh nhờ giải ngân ròng lớn trong năm; chi phí dự phòng quý 3 khoảng 155 tỷ, thấp hơn cùng kỳ. Nợ xấu cuối quý 3 khoảng 646,4 tỷ, tỷ lệ 0,93%; quỹ dự phòng cho vay khoảng 831,9 tỷ, tức bao phủ khoảng 129%. Mục tiêu năm 2026 là lợi nhuận tăng 20%.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · Viettimes · Thị trường Tài chính Tiền tệ"
   },
   "B": {
    "so": "<1%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~240 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: chi phí vốn và dự phòng",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 241 tỷ (cùng kỳ 158 tỷ) — phù hợp nhịp các quý gần đây. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +10% và chi phí dự phòng khoảng 666 tỷ — lãi khoảng 1.162 tỷ, ROE khoảng 10–11%. Lãi suất liên ngân hàng giảm sẽ hỗ trợ biên lãi, nhưng nếu tăng trở lại, chi phí vốn của EVF tăng nhanh hơn ngân hàng. Tăng trưởng dư nợ nhanh có thể kéo theo dự phòng trong các năm sau.",
-   "nguon": "Mô hình NSI · Baomoi"
+   "tieu_de": "Chi phí vốn và dự phòng",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 241 tỷ (cùng kỳ 158 tỷ) — phù hợp nhịp các quý gần đây. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi thuần +10% và chi phí dự phòng khoảng 666 tỷ — lãi khoảng 1.162 tỷ, ROE khoảng 10–11%. Lãi suất liên ngân hàng giảm sẽ hỗ trợ biên lãi, nhưng nếu tăng trở lại, chi phí vốn của EVF tăng nhanh hơn ngân hàng. Tăng trưởng dư nợ nhanh có thể kéo theo dự phòng trong các năm sau.",
+   "nguon": "Mô hình định giá của chúng tôi · Baomoi"
   },
   "D": {
    "so": "Chưa định giá",
    "nhan": "ROE ~10% < chi phí vốn ~17%",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 10.800đ (10/12), EVF bằng khoảng 0,77 lần sổ sách (P/B) và 8,3 lần lãi 4 quý. NSI định giá tổ chức tín dụng bằng P/B gắn với khả năng sinh lời; với ROE khoảng 10% và chi phí vốn khoảng 17% cho một công ty tài chính quy mô nhỏ, nguồn vốn ngắn hạn, công thức rơi về mức sàn (P/B 0,4, khoảng 6.400đ). Con số đó không phản ánh giá trị thật vì nợ xấu thấp và lãi vẫn tăng; mức P/B 0,7–0,95 của lịch sử là hợp lý hơn. Vì vậy NSI không đưa ra giá trị hợp lý cho đến khi ROE cải thiện.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 10.800đ (10/12), EVF bằng khoảng 0,77 lần sổ sách (P/B) và 8,3 lần lãi 4 quý. Chúng tôi định giá tổ chức tín dụng bằng P/B gắn với khả năng sinh lời; với ROE khoảng 10% và chi phí vốn khoảng 17% cho một công ty tài chính quy mô nhỏ, nguồn vốn ngắn hạn, công thức rơi về mức sàn (P/B 0,4, khoảng 6.400đ). Con số đó không phản ánh giá trị thật vì nợ xấu thấp và lãi vẫn tăng; mức P/B 0,7–0,95 của lịch sử là hợp lý hơn. Vì vậy chúng tôi không đưa ra giá trị hợp lý cho đến khi ROE cải thiện.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "~8,4 nghìn",
    "nhan": "giá nếu về P/B 0,6 (−22%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: nguồn vốn ngắn hạn và dư nợ bất động sản",
-   "noi_dung": "Rủi ro chính là cơ cấu nguồn vốn: vay ngắn hạn trên liên ngân hàng để cho vay trung dài hạn khiến EVF nhạy với lãi suất và thanh khoản hệ thống. Dư nợ liên quan bất động sản có thể phát sinh nợ xấu nếu thị trường chững lại. Nếu lãi suất tăng hoặc nợ xấu vượt 2%, cổ phiếu có thể về quanh 0,6 lần sổ sách (khoảng 8.400đ). Dấu hiệu cần lo: chi phí dự phòng một quý vượt 300 tỷ hoặc thu nhập lãi thuần giảm hai quý liền.",
-   "nguon": "Mô hình NSI · Baomoi"
+   "noi_dung": "Rủi ro chính là cơ cấu nguồn vốn: vay ngắn hạn trên liên ngân hàng để cho vay trung dài hạn khiến EVF nhạy với lãi suất và thanh khoản hệ thống. Dư nợ liên quan bất động sản có thể phát sinh nợ xấu nếu thị trường chững lại. Nếu lãi suất tăng hoặc nợ xấu vượt 2%, cổ phiếu có thể về quanh 0,6 lần sổ sách (khoảng 8.400đ). Dấu hiệu cảnh báo: chi phí dự phòng một quý vượt 300 tỷ hoặc thu nhập lãi thuần giảm hai quý liền.",
+   "nguon": "Mô hình định giá của chúng tôi · Baomoi"
   },
   "F": {
    "so": "Không định giá",
    "nhan": "chờ ROE vượt 13%",
    "tone": "trung",
    "tieu_de": "Doanh nghiệp ổn, nhưng chưa đủ sinh lời để định giá theo phương pháp chung",
-   "noi_dung": "NSI không gắn nhãn cho EVF: chất lượng tài sản tốt nhưng lãi trên vốn chưa đủ cao so với rủi ro của mô hình công ty tài chính. Nhà đầu tư nên theo dõi ba chỉ báo mỗi quý: tỷ lệ nợ xấu, chi phí dự phòng và thu nhập lãi thuần. Luận điểm sẽ chuyển sang định giá khi ROE vượt 13% hai quý liền; khi đó NSI dự kiến định giá quanh 0,9–1,1 lần sổ sách. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi chưa đưa ra đánh giá cho EVF: chất lượng tài sản tốt nhưng lãi trên vốn chưa đủ cao so với rủi ro của mô hình công ty tài chính. Nhà đầu tư nên theo dõi ba chỉ báo mỗi quý: tỷ lệ nợ xấu, chi phí dự phòng và thu nhập lãi thuần. Luận điểm sẽ chuyển sang định giá khi ROE vượt 13% hai quý liền; khi đó chúng tôi dự kiến định giá quanh 0,9–1,1 lần sổ sách. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -86,14 +86,14 @@
      "nguon": "Viettimes"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "279 tỷ",
      "ngoai": "LNST quý 3 279,1 tỷ",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "836 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -163,7 +163,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "786",
       "1.162",
@@ -241,7 +241,7 @@
    "Dự phòng 2026E ±20% ↔ ±0,5 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

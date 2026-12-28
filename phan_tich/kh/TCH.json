@@ -2,17 +2,17 @@
  "ma": "TCH",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026 (quý 2 năm tài chính 2026)",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Bắt đầu bàn giao đại dự án ở Hải Phòng, lãi quý gấp 13 lần — lợi nhuận đến theo đợt nên định giá theo sổ sách",
- "mot_cau": "Hoàng Huy vừa bước vào giai đoạn ghi nhận các dự án lớn ở Hải Phòng sau nhiều năm chờ, với hơn 6.000 tỷ tiền khách trả trước. Giá hiện dưới sổ sách nhưng chỉ cao hơn giá trị hợp lý của NSI một chút, vì lợi nhuận bất động sản lên xuống theo đợt.",
+ "mot_cau": "Hoàng Huy vừa bước vào giai đoạn ghi nhận các dự án lớn ở Hải Phòng sau nhiều năm chờ, với hơn 6.000 tỷ tiền khách trả trước. Giá hiện dưới sổ sách nhưng chỉ cao hơn giá trị hợp lý của chúng tôi một chút, vì lợi nhuận bất động sản lên xuống theo đợt.",
  "muc": {
   "A": {
    "so": "48,8%",
    "nhan": "biên lãi gộp quý 3 (cao nhất 3 năm)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lãi đến từ đợt bàn giao đầu tiên của New City II",
-   "noi_dung": "Quý 3 năm 2026 (quý 2 theo năm tài chính của công ty, từ 1/4) doanh thu 1.958 tỷ (gấp 5,7 lần cùng kỳ), lãi trước thuế 929 tỷ, lãi thuộc cổ đông 538 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Gần như toàn bộ doanh thu (khoảng 1.954 tỷ) đến từ bàn giao nhà thấp tầng ở dự án Hoàng Huy New City II, biên lãi gộp 48,8% là cao nhất 3 năm. Phần lãi thuộc cổ đông thiểu số lớn vì dự án nằm ở công ty con không sở hữu 100%. Tiền thu thật từ kinh doanh vẫn âm (quý 3: −1.483 tỷ) do công ty đang dồn tiền xây dựng các dự án tiếp theo.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Mekong ASEAN"
+   "tieu_de": "Lãi đến từ đợt bàn giao đầu tiên của New City II",
+   "noi_dung": "Quý 3 năm 2026 (quý 2 theo năm tài chính của công ty, từ 1/4) doanh thu 1.958 tỷ (gấp 5,7 lần cùng kỳ), lãi trước thuế 929 tỷ, LNST công ty mẹ 538 tỷ. Gần như toàn bộ doanh thu (khoảng 1.954 tỷ) đến từ bàn giao nhà thấp tầng ở dự án Hoàng Huy New City II, biên lãi gộp 48,8% là cao nhất 3 năm. Phần lãi thuộc cổ đông thiểu số lớn vì dự án nằm ở công ty con không sở hữu 100%. Dòng tiền từ hoạt động kinh doanh vẫn âm (quý 3: −1.483 tỷ) do công ty đang dồn tiền xây dựng các dự án tiếp theo.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Mekong ASEAN"
   },
   "B": {
    "so": ">6.100 tỷ",
@@ -20,44 +20,44 @@
    "tone": "tot",
    "tieu_de": "Chủ đầu tư bất động sản Hải Phòng, không vay nợ",
    "noi_dung": "Hoàng Huy phát triển nhà ở và căn hộ tại Hải Phòng (New City I–II, Green River, Hoàng Huy Commerce H1–H2, Grand Tower) và có mảng phân phối ô tô, linh kiện. Lãi bất động sản chỉ ghi nhận khi bàn giao, nên giai đoạn 2024–2025 lợi nhuận thấp vì dự án cũ đã giao hết, dự án mới chưa xong. Tiền khách trả trước hơn 6.100 tỷ (cuối 3/2026) cho thấy hàng đã bán thật, chủ yếu ở New City II, Green River và tòa H2. Công ty gần như không vay nợ, vốn chủ khoảng 15.300 tỷ — điểm khác biệt lớn so với nhiều doanh nghiệp bất động sản khác.",
-   "nguon": "SHS (5/2026) · ABS · kho NSI"
+   "nguon": "SHS (5/2026) · ABS · số trên Vietcap IQ"
   },
   "C": {
    "so": "~320 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: tiếp tục bàn giao New City II và Green River",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 317 tỷ, thấp hơn quý 3 vì giả định tốc độ bàn giao chậm lại; nếu New City II và Green River tiếp tục bàn giao như quý 3 thì con số có thể cao hơn. Dự án Green River đang có chi phí dở dang khoảng 2.558 tỷ và tòa H2 khoảng 556 tỷ — đây là nguồn ghi nhận cho 2027. Mô hình cơ sở cho lãi 2027 khoảng 933 tỷ. Công ty cũng đang rót khoảng 3.000 tỷ vào hai dự án mới, cho thấy quỹ dự án được bổ sung tiếp.",
-   "nguon": "Mô hình NSI · Mekong ASEAN"
+   "tieu_de": "Tiếp tục bàn giao New City II và Green River",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 317 tỷ, thấp hơn quý 3 vì giả định tốc độ bàn giao chậm lại; nếu New City II và Green River tiếp tục bàn giao như quý 3 thì con số có thể cao hơn. Dự án Green River đang có chi phí dở dang khoảng 2.558 tỷ và tòa H2 khoảng 556 tỷ — đây là nguồn ghi nhận cho 2027. Kịch bản cơ sở dự phóng lãi 2027 khoảng 933 tỷ. Công ty cũng đang rót khoảng 3.000 tỷ vào hai dự án mới, cho thấy quỹ dự án được bổ sung tiếp.",
+   "nguon": "Mô hình định giá của chúng tôi · Mekong ASEAN"
   },
   "D": {
    "so": "+4%",
    "nhan": "giá trị hợp lý 12,4 nghìn",
    "tone": "trung",
    "tieu_de": "Dưới sổ sách — nhưng lãi trên vốn còn thấp",
-   "noi_dung": "Ở giá tham chiếu 11.950đ (10/12), TCH bằng khoảng 0,78 lần giá trị sổ sách (P/B), gần trung vị lịch sử 0,83. Vì lãi đến theo đợt, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 16.476đ/cp × 0,75 = 12,4 nghìn, chỉ cao hơn giá khoảng 4%. P/B dưới 1 phản ánh lãi trên vốn bình quân thấp (ROE 4 quý khoảng 5%), vì vốn chủ lớn nhưng lợi nhuận chỉ bùng lên khi có đợt bàn giao.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 11.950đ (10/12), TCH bằng khoảng 0,78 lần giá trị sổ sách (P/B), gần trung vị lịch sử 0,83. Vì lãi đến theo đợt, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 16.476đ/cp × 0,75 = 12,4 nghìn, chỉ cao hơn giá khoảng 4%. P/B dưới 1 phản ánh lãi trên vốn bình quân thấp (ROE 4 quý khoảng 5%), vì vốn chủ lớn nhưng lợi nhuận chỉ bùng lên khi có đợt bàn giao.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "8,1 nghìn",
    "nhan": "giá trị nếu bán hàng chậm (−32%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: phụ thuộc một thị trường và tiến độ bàn giao",
-   "noi_dung": "Kịch bản xấu: bàn giao 2027 chậm, doanh thu giảm 40%, biên gộp về 40,5% và thị trường chỉ trả 0,5 lần sổ sách — giá trị khoảng 8,1 nghìn (−32%). Toàn bộ dự án tập trung ở Hải Phòng, nên thị trường địa phương chững lại là rủi ro trực tiếp. Ngoài ra, công ty đang dùng nhiều tiền cho dự án mới; nếu tiền khách trả trước giảm mà vẫn phải đầu tư tiếp, dòng tiền sẽ chịu áp lực dù hiện không vay. Dấu hiệu cần lo: tiền khách trả trước giảm hai quý liền.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: bàn giao 2027 chậm, doanh thu giảm 40%, biên gộp về 40,5% và thị trường chỉ trả 0,5 lần sổ sách — giá trị khoảng 8,1 nghìn (−32%). Toàn bộ dự án tập trung ở Hải Phòng, nên thị trường địa phương chững lại là rủi ro trực tiếp. Ngoài ra, công ty đang dùng nhiều tiền cho dự án mới; nếu tiền khách trả trước giảm mà vẫn phải đầu tư tiếp, dòng tiền sẽ chịu áp lực dù hiện không vay. Dấu hiệu cảnh báo: tiền khách trả trước giảm hai quý liền.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Giai đoạn ghi nhận đã bắt đầu, nhưng giá đã phản ánh phần lớn",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá khoảng 4%, kịch bản tốt cao hơn khoảng 42%. Mua hợp lý hơn khi giá về khoảng 10.800đ (đủ 15% biên an toàn) hoặc khi lãi trên vốn bền vững trên 8% cho thấy P/B cao hơn là xứng đáng. Luận điểm sai nếu tiền khách trả trước giảm mạnh hoặc New City II chậm bàn giao — vì đó là nguồn lãi chính của 2026–2027. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá khoảng 4%, kịch bản tốt cao hơn khoảng 42%. Mức giá hấp dẫn hơn là khi giá về khoảng 10.800đ (đủ 15% biên an toàn) hoặc khi lãi trên vốn bền vững trên 8% cho thấy P/B cao hơn là xứng đáng. Luận điểm mất hiệu lực nếu tiền khách trả trước giảm mạnh hoặc New City II chậm bàn giao — vì đó là nguồn lãi chính của 2026–2027. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -84,24 +84,24 @@
      "nsi": "0 tỷ",
      "ngoai": "Gần như không vay",
      "khop": "khop",
-     "nguon": "kho NSI"
+     "nguon": "số trên Vietcap IQ"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "538 tỷ",
      "ngoai": "~538 tỷ (+1.237%)",
      "khop": "khop",
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "744 tỷ",
      "ngoai": "—",
      "khop": "chu_y",
      "ghi": "Năm tài chính của TCH bắt đầu 1/4; số 9 tháng dương lịch không phải kỳ báo cáo của công ty."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.608 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -142,7 +142,7 @@
     "y": [
      "Gần như không vay; vốn chủ ~15.300 tỷ.",
      "Tiền khách trả trước >6.100 tỷ.",
-     "Tiền kinh doanh âm do đầu tư xây dựng."
+     "Dòng tiền kinh doanh âm do đầu tư xây dựng."
     ]
    },
    {
@@ -158,7 +158,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "KQKD quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 320 tỷ",
+    "dieu_kien": "LNST công ty mẹ ≈ 320 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,6 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -178,7 +178,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "591",
       "933",
@@ -246,12 +246,12 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,1 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Bàn giao 2027 chậm; doanh thu −40%; biên gộp 40,5%; P/B 0,5.",
-   "ung_ho": "Lãi tập trung một thị trường; tiền kinh doanh âm; ROE thấp.",
+   "ung_ho": "Lãi tập trung một thị trường; dòng tiền kinh doanh âm; ROE thấp.",
    "phan_bac": "Tiền khách trả trước lớn; không nợ vay; biên gộp cao.",
    "tac_dong": "Giá trị ~8,1 nghìn (−32%).",
    "xac_nhan": "Tiền khách trả trước giảm hai quý liền.",

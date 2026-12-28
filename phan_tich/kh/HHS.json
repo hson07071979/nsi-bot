@@ -2,17 +2,17 @@
  "ma": "HHS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 gấp gần 19 lần nhờ bắt đầu bàn giao Hoàng Huy New City II — P/B 0,2, nhưng lãi thường còn rất nhỏ so với sổ sách",
- "mot_cau": "Hoàng Huy phân phối xe tải Dongfeng và phát triển bất động sản ở Hải Phòng, có vốn chủ rất lớn sau khoản lãi tài chính năm 2025. Dự án mới đã bắt đầu đóng góp, nhưng lợi nhuận so với sổ sách vẫn rất thấp; NSI giữ nhãn quan sát.",
+ "mot_cau": "Hoàng Huy phân phối xe tải Dongfeng và phát triển bất động sản ở Hải Phòng, có vốn chủ rất lớn sau khoản lãi tài chính năm 2025. Dự án mới đã bắt đầu đóng góp, nhưng lợi nhuận so với sổ sách vẫn rất thấp; chúng tôi giữ đánh giá QUAN SÁT.",
  "muc": {
   "A": {
    "so": "198 tỷ",
    "nhan": "lãi sau thuế quý 3 (+1.780%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — bàn giao dự án đẩy lãi",
-   "noi_dung": "Quý 3 doanh thu khoảng 1.901 tỷ (gấp gần 6 lần), lãi trước thuế 238 tỷ, lãi sau thuế 198,4 tỷ (+1.780%), phần thuộc cổ đông công ty mẹ khoảng 116 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Động lực là bắt đầu bàn giao căn hộ tại Hoàng Huy New City II (Thủy Nguyên, Hải Phòng). 9 tháng doanh thu 2.379 tỷ (+290%) nhưng lãi trước thuế 310 tỷ (−91%) vì cùng kỳ có khoản lãi tài chính hơn 3.500 tỷ. Tiền kinh doanh 9 tháng âm khoảng 2.110 tỷ; công ty không vay nợ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Người Quan sát · Stockbiz"
+   "tieu_de": "Bàn giao dự án đẩy lãi",
+   "noi_dung": "Quý 3 doanh thu khoảng 1.901 tỷ (gấp gần 6 lần), lãi trước thuế 238 tỷ, lãi sau thuế 198,4 tỷ (+1.780%), phần thuộc cổ đông công ty mẹ khoảng 116 tỷ. Động lực là bắt đầu bàn giao căn hộ tại Hoàng Huy New City II (Thủy Nguyên, Hải Phòng). 9 tháng doanh thu 2.379 tỷ (+290%) nhưng lãi trước thuế 310 tỷ (−91%) vì cùng kỳ có khoản lãi tài chính hơn 3.500 tỷ. Dòng tiền kinh doanh 9 tháng âm khoảng 2.110 tỷ; công ty không vay nợ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Người Quan sát · Stockbiz"
   },
   "B": {
    "so": "750 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~74 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: tốc độ bàn giao New City II",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 74 tỷ (cùng kỳ lỗ 39 tỷ), tức cả năm khoảng 233 tỷ — thấp hơn kế hoạch 750 tỷ lãi trước thuế vì phần lớn dự án nằm ở công ty con có cổ đông thiểu số. Năm 2027 mô hình cơ sở giữ doanh thu đi ngang khoảng 3.584 tỷ, biên gộp 15,1% — lãi cổ đông khoảng 233 tỷ, ROE chỉ khoảng 1,4%. Vì lợi nhuận quá nhỏ so với vốn chủ, NSI định giá theo sổ sách.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Tốc độ bàn giao New City II",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 74 tỷ (cùng kỳ lỗ 39 tỷ), tức cả năm khoảng 233 tỷ — thấp hơn kế hoạch 750 tỷ lãi trước thuế vì phần lớn dự án nằm ở công ty con có cổ đông thiểu số. Năm 2027 kịch bản cơ sở giữ doanh thu đi ngang khoảng 3.584 tỷ, biên gộp 15,1% — LNST công ty mẹ khoảng 233 tỷ, ROE chỉ khoảng 1,4%. Vì lợi nhuận quá nhỏ so với vốn chủ, chúng tôi định giá theo sổ sách.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+10%",
    "nhan": "giá trị hợp lý 8,8 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 0,2 — thấp hơn đáy lịch sử (0,29)",
-   "noi_dung": "Ở giá tham chiếu 7.980đ (11/12), HHS chỉ khoảng 0,2 lần sổ sách (P/B), thấp hơn mức thấp 10% lịch sử (0,29) và trung vị 0,5; P/E khoảng 28,6 vì lãi thường nhỏ. NSI định giá theo P/B 0,22 nhân sổ sách cuối 2027 khoảng 39.784đ/cp: giá trị 8,8 nghìn, cao hơn giá khoảng 10%. Mức chiết khấu khoảng 80% so với sổ sách phản ánh việc phần lớn vốn chủ nằm trong khoản đầu tư tài chính mà thị trường chưa tin sẽ chuyển thành tiền.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 7.980đ (11/12), HHS chỉ khoảng 0,2 lần sổ sách (P/B), thấp hơn mức thấp 10% lịch sử (0,29) và trung vị 0,5; P/E khoảng 28,6 vì lãi thường nhỏ. Chúng tôi định giá theo P/B 0,22 nhân sổ sách cuối 2027 khoảng 39.784đ/cp: giá trị 8,8 nghìn, cao hơn giá khoảng 10%. Mức chiết khấu khoảng 80% so với sổ sách phản ánh việc phần lớn vốn chủ nằm trong khoản đầu tư tài chính mà thị trường chưa tin sẽ chuyển thành tiền.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "5,9 nghìn",
    "nhan": "giá trị nếu bán hàng chậm (−26%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: chất lượng tài sản, dự án, xe tải",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 13,1% — lãi khoảng 142 tỷ; với P/B 0,15, giá trị khoảng 5,9 nghìn (−26%). Rủi ro chính là chất lượng của khoản lãi tài chính năm 2025: lợi nhuận phi tiền mặt lớn khiến sổ sách khó kiểm chứng. Mảng xe tải cạnh tranh mạnh và dự án bất động sản cần thời gian thu tiền. Dấu hiệu cần lo: lỗ quý trở lại hoặc tiền kinh doanh tiếp tục âm trên 500 tỷ mỗi quý.",
-   "nguon": "Mô hình NSI · Simply Wall St"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, biên gộp 13,1% — lãi khoảng 142 tỷ; với P/B 0,15, giá trị khoảng 5,9 nghìn (−26%). Rủi ro chính là chất lượng của khoản lãi tài chính năm 2025: lợi nhuận phi tiền mặt lớn khiến sổ sách khó kiểm chứng. Mảng xe tải cạnh tranh mạnh và dự án bất động sản cần thời gian thu tiền. Dấu hiệu cảnh báo: lỗ quý trở lại hoặc dòng tiền kinh doanh tiếp tục âm trên 500 tỷ mỗi quý.",
+   "nguon": "Mô hình định giá của chúng tôi · Simply Wall St"
   },
   "F": {
    "so": "Quan sát",
-   "nhan": "chưa mua",
+   "nhan": "chưa đủ hấp dẫn",
    "tone": "trung",
    "tieu_de": "Rẻ trên sổ sách, nhưng sổ sách cần được chứng minh bằng tiền",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 10%, kịch bản tốt khoảng 12,0 nghìn (+50%), kịch bản xấu khoảng 5,9 nghìn (−26%). Dự án New City II là chất xúc tác thật, nhưng phần lớn giá trị sổ sách chưa sinh lời. Luận điểm này sai nếu lãi cổ đông 2027 vượt 400 tỷ với tiền kinh doanh dương, hoặc công ty chia cổ tức tiền mặt lớn từ khoản lãi tài chính. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 10%, kịch bản tốt khoảng 12,0 nghìn (+50%), kịch bản xấu khoảng 5,9 nghìn (−26%). Dự án New City II là chất xúc tác thật, nhưng phần lớn giá trị sổ sách chưa sinh lời. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 vượt 400 tỷ với dòng tiền kinh doanh dương, hoặc công ty chia cổ tức tiền mặt lớn từ khoản lãi tài chính. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -86,21 +86,23 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "116 tỷ",
      "ngoai": "LNST 198,4 tỷ (+1.780%)",
-     "khop": "khop",
-     "nguon": "Người Quan sát"
+     "khop": "chu_y",
+     "nguon": "Người Quan sát",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "159 tỷ",
      "ngoai": "9 tháng LNST 261 tỷ (−93%)",
-     "khop": "khop",
-     "nguon": "Người Quan sát"
+     "khop": "chu_y",
+     "nguon": "Người Quan sát",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-1.395 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -170,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "142",
       "233",
@@ -232,7 +234,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -244,7 +246,7 @@
    "bac_bo": "Lãi 2027 > 400 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 400 tỷ với tiền kinh doanh dương.",
+   "LNST công ty mẹ 2027 vượt 400 tỷ với dòng tiền kinh doanh dương.",
    "Chia cổ tức tiền mặt lớn từ khoản lãi tài chính."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

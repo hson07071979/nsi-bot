@@ -2,17 +2,17 @@
  "ma": "GVR",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 kỷ lục hơn 3.300 tỷ nhờ giá cao su cao nhất 13 năm và tiền đền bù đất — cả hai khó lặp lại đều",
- "mot_cau": "Tập đoàn Cao su sở hữu quỹ đất khổng lồ, vừa hưởng lợi giá mủ cao vừa có tiền đền bù khi chuyển đất cao su sang khu công nghiệp. Năm 2026 là năm đỉnh; giá cổ phiếu đã gần đúng giá trị NSI ước tính.",
+ "mot_cau": "Tập đoàn Cao su sở hữu quỹ đất khổng lồ, vừa hưởng lợi giá mủ cao vừa có tiền đền bù khi chuyển đất cao su sang khu công nghiệp. Năm 2026 là năm đỉnh; giá cổ phiếu đã gần đúng giá trị chúng tôi ước tính.",
  "muc": {
   "A": {
    "so": ">3.300 tỷ",
-   "nhan": "lãi cổ đông quý 3 (+76%)",
+   "nhan": "LNST công ty mẹ quý 3 (+76%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lãi kỷ lục, có phần đền bù một lần",
-   "noi_dung": "Quý 3 doanh thu khoảng 9.506 tỷ (+2,3%), lãi trước thuế khoảng 4.423 tỷ, lãi thuộc cổ đông hơn 3.300 tỷ (+76%, kỷ lục) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Động lực là giá cao su xuất khẩu tháng 9 khoảng 2.323 USD/tấn (+30%, cao nhất gần 13 năm) và các khoản đền bù đất, cho thuê đất khu công nghiệp. Sau 10 tháng, tập đoàn ước lãi trước thuế gần 6.300 tỷ, vượt kế hoạch năm. Tiền kinh doanh quý 3 khoảng 4.130 tỷ; tiền mặt khoảng 9.900 tỷ, nợ vay chỉ khoảng 2.700 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Viettimes · Dân Việt"
+   "tieu_de": "Lãi kỷ lục, có phần đền bù một lần",
+   "noi_dung": "Quý 3 doanh thu khoảng 9.506 tỷ (+2,3%), lãi trước thuế khoảng 4.423 tỷ, LNST công ty mẹ hơn 3.300 tỷ (+76%, kỷ lục). Động lực là giá cao su xuất khẩu tháng 9 khoảng 2.323 USD/tấn (+30%, cao nhất gần 13 năm) và các khoản đền bù đất, cho thuê đất khu công nghiệp. Sau 10 tháng, tập đoàn ước lãi trước thuế gần 6.300 tỷ, vượt kế hoạch năm. Dòng tiền kinh doanh quý 3 khoảng 4.130 tỷ; tiền mặt khoảng 9.900 tỷ, nợ vay chỉ khoảng 2.700 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Viettimes · Dân Việt"
   },
   "B": {
    "so": "2.296 ha",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~2.800 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: đền bù quý 4 và giá mủ 2027",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 2.808 tỷ (cùng kỳ 694 tỷ) — dựa vào việc tiếp tục ghi nhận đền bù và mùa khai thác cao điểm. Năm 2027 mô hình cơ sở cho doanh thu +3%, biên gộp 26,7% (2026E 29,2%) và thu nhập tài chính – đền bù khoảng 3.578 tỷ (một nửa năm 2026) — lãi cổ đông khoảng 7.316 tỷ. Giá cao su có thể hạ từ mức đỉnh khi nguồn cung phục hồi. Tiền đền bù đến theo tiến độ phê duyệt của địa phương, khó dự báo.",
-   "nguon": "Mô hình NSI · MBS"
+   "tieu_de": "Đền bù quý 4 và giá mủ 2027",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 2.808 tỷ (cùng kỳ 694 tỷ) — dựa vào việc tiếp tục ghi nhận đền bù và mùa khai thác cao điểm. Năm 2027 kịch bản cơ sở dự phóng doanh thu +3%, biên gộp 26,7% (2026E 29,2%) và thu nhập tài chính – đền bù khoảng 3.578 tỷ (một nửa năm 2026) — LNST công ty mẹ khoảng 7.316 tỷ. Giá cao su có thể hạ từ mức đỉnh khi nguồn cung phục hồi. Tiền đền bù đến theo tiến độ phê duyệt của địa phương, khó dự báo.",
+   "nguon": "Mô hình định giá của chúng tôi · MBS"
   },
   "D": {
    "so": "0%",
    "nhan": "giá trị hợp lý 29,3 nghìn",
    "tone": "trung",
    "tieu_de": "P/E 16 trên lãi bình thường hóa — đúng giá",
-   "noi_dung": "Ở giá tham chiếu 29.350đ (10/12), GVR khoảng 13,9 lần lãi 4 quý (P/E), thấp hơn mức thấp 10% lịch sử (14,6), và 1,7 lần sổ sách. Nhưng lãi 4 quý ở đỉnh; NSI định giá trên lãi 2027 cơ sở khoảng 1.829đ/cp nhân P/E 16 (thấp hơn trung vị 24,4 vì lợi nhuận đỉnh chu kỳ): giá trị 29,3 nghìn, gần bằng giá. Giá trị quỹ đất dài hạn có thể cao hơn, nhưng thời điểm chuyển đổi kéo dài nhiều năm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 29.350đ (10/12), GVR khoảng 13,9 lần lãi 4 quý (P/E), thấp hơn mức thấp 10% lịch sử (14,6), và 1,7 lần sổ sách. Nhưng lãi 4 quý ở đỉnh; chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.829đ/cp nhân P/E 16 (thấp hơn trung vị 24,4 vì lợi nhuận đỉnh chu kỳ): giá trị 29,3 nghìn, gần bằng giá. Giá trị quỹ đất dài hạn có thể cao hơn, nhưng thời điểm chuyển đổi kéo dài nhiều năm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "16,7 nghìn",
    "nhan": "giá trị nếu giá cao su giảm và đền bù chậm (−43%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá mủ, tiến độ đền bù và cổ phiếu nhà nước",
-   "noi_dung": "Kịch bản xấu: giá cao su giảm, doanh thu 2027 giảm 8%, biên gộp 24,2%, đền bù chậm (khoảng 2.147 tỷ) — lãi khoảng 5.125 tỷ; với P/E 13, giá trị khoảng 16,7 nghìn (−43%). Trung Quốc giảm nhập khẩu cao su Việt Nam là rủi ro cho sản lượng. Thủ tục chuyển đổi đất và đền bù phụ thuộc chính quyền địa phương. Dấu hiệu cần lo: giá cao su xuất khẩu dưới 1.900 USD/tấn hoặc không có khoản đền bù mới trong hai quý.",
-   "nguon": "Mô hình NSI · KBSV"
+   "noi_dung": "Kịch bản xấu: giá cao su giảm, doanh thu 2027 giảm 8%, biên gộp 24,2%, đền bù chậm (khoảng 2.147 tỷ) — lãi khoảng 5.125 tỷ; với P/E 13, giá trị khoảng 16,7 nghìn (−43%). Trung Quốc giảm nhập khẩu cao su Việt Nam là rủi ro cho sản lượng. Thủ tục chuyển đổi đất và đền bù phụ thuộc chính quyền địa phương. Dấu hiệu cảnh báo: giá cao su xuất khẩu dưới 1.900 USD/tấn hoặc không có khoản đền bù mới trong hai quý.",
+   "nguon": "Mô hình định giá của chúng tôi · KBSV"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Năm đỉnh đã được giá phản ánh",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở gần bằng giá, kịch bản tốt khoảng 46,2 nghìn (+57%), kịch bản xấu khoảng 16,7 nghìn (−43%). Tài chính rất mạnh, nhưng lợi nhuận 2027 khó giữ mức năm 2026. Mua hợp lý hơn khi giá về khoảng 25.000đ (đủ 15% biên an toàn). Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 9.000 tỷ nhờ đền bù đất nhanh hơn dự kiến. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở gần bằng giá, kịch bản tốt khoảng 46,2 nghìn (+57%), kịch bản xấu khoảng 16,7 nghìn (−43%). Tài chính rất mạnh, nhưng lợi nhuận 2027 khó giữ mức năm 2026. Mức giá hấp dẫn hơn là khi giá về khoảng 25.000đ (đủ 15% biên an toàn). Luận điểm (thận trọng) mất hiệu lực nếu LNST công ty mẹ 2027 vượt 9.000 tỷ nhờ đền bù đất nhanh hơn dự kiến. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,20 +85,20 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "3.336 tỷ",
      "ngoai": "Lãi ròng >3.300 tỷ (+76%)",
      "khop": "khop",
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "7.750 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "12.161 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -175,7 +175,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "5.125",
       "7.316",
@@ -243,7 +243,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -255,7 +255,7 @@
    "bac_bo": "Lãi 2027 > 9.000 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 9.000 tỷ.",
+   "LNST công ty mẹ 2027 vượt 9.000 tỷ.",
    "Giá cao su xuất khẩu giữ trên 2.300 USD/tấn cả năm 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

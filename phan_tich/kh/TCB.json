@@ -2,7 +2,7 @@
  "ma": "TCB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý kỷ lục, ROE 16% — P/B 1,13 chỉ còn dư địa vừa phải khi CASA giảm và nợ xấu nhích lên",
  "mot_cau": "Techcombank là một trong những ngân hàng chất lượng nhất, lãi quý 3 cao nhất lịch sử. Giá hiện tại phản ánh khá đủ điều đó, nên dư địa tăng chỉ vừa phải.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "10.375 tỷ",
    "nhan": "lãi trước thuế quý 3 (+25,8%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lợi nhuận đa dạng, chất lượng tốt",
-   "noi_dung": "Quý 3 lãi trước thuế 10.375 tỷ (+25,8%), cao nhất theo quý từ trước đến nay; 9 tháng 28.915 tỷ (+23,7%), lãi sau thuế 23.014 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng. Thu nhập lãi thuần quý 3 khoảng 11.700 tỷ (+17,9%), biên lãi (NIM) hồi lên 3,5% từ 3,4% quý 2. Nợ xấu (tính cả tác động CIC) nhích lên 1,36% từ 1,15%, nhưng bao phủ vẫn 107% — bộ đệm dày. Đạt khoảng 77% kế hoạch lãi trước thuế 37.500 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Đại biểu Nhân dân · Báo Pháp Luật"
+   "tieu_de": "Lợi nhuận đa dạng, chất lượng tốt",
+   "noi_dung": "Quý 3 lãi trước thuế 10.375 tỷ (+25,8%), cao nhất theo quý từ trước đến nay; 9 tháng 28.915 tỷ (+23,7%), lãi sau thuế 23.014 tỷ. Thu nhập lãi thuần quý 3 khoảng 11.700 tỷ (+17,9%), biên lãi (NIM) hồi lên 3,5% từ 3,4% quý 2. Nợ xấu (tính cả tác động CIC) nhích lên 1,36% từ 1,15%, nhưng bao phủ vẫn 107% — bộ đệm dày. Đạt khoảng 77% kế hoạch lãi trước thuế 37.500 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Đại biểu Nhân dân · Báo Pháp Luật"
   },
   "B": {
    "so": "1,32 triệu tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~7.750 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: quý 4 và mức tăng vốn",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 7.752 tỷ (cùng kỳ 6.676 tỷ), thấp hơn quý 3 (7.943 tỷ) — khá an toàn. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +12% và dự phòng khoảng 4.500 tỷ, lãi cổ đông khoảng 33.272 tỷ. Báo chí ghi nhận Techcombank có kế hoạch tăng vốn lớn để mở rộng dư địa tăng trưởng — điều này tốt cho an toàn nhưng có thể làm ROE giảm nhẹ ngắn hạn. Kế hoạch lãi trước thuế 2026 là 37.500 tỷ (kịch bản cơ sở), cần quý 4 khoảng 8.600 tỷ.",
-   "nguon": "Mô hình NSI · Báo Mới · Báo Đầu tư"
+   "tieu_de": "Quý 4 và mức tăng vốn",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 7.752 tỷ (cùng kỳ 6.676 tỷ), thấp hơn quý 3 (7.943 tỷ) — khá an toàn. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi thuần +12% và dự phòng khoảng 4.500 tỷ, LNST công ty mẹ khoảng 33.272 tỷ. Báo chí ghi nhận Techcombank có kế hoạch tăng vốn lớn để mở rộng dư địa tăng trưởng — điều này tốt cho an toàn nhưng có thể làm ROE giảm nhẹ ngắn hạn. Kế hoạch lãi trước thuế 2026 là 37.500 tỷ (kịch bản cơ sở), cần quý 4 khoảng 8.600 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Mới · Báo Đầu tư"
   },
   "D": {
    "so": "+12%",
    "nhan": "giá trị hợp lý 23,5 nghìn",
    "tone": "trung",
    "tieu_de": "Hợp lý — có dư địa nhưng chưa nhiều",
-   "noi_dung": "Ở giá tham chiếu 21.050đ (10/12), TCB bằng khoảng 1,13 lần sổ sách (P/B) và 7,8 lần lãi 4 quý (P/E), gần trung vị lịch sử của P/B (1,21). NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 14,5% (thấp hơn nhóm vì chất lượng tài sản tốt) cho P/B 1,05, nhân sổ sách cuối 2027 khoảng 22.424đ/cp = 23,5 nghìn, cao hơn giá khoảng 12%. Mức này chưa đủ 15% biên an toàn mà NSI yêu cầu để gắn nhãn tích cực.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 21.050đ (10/12), TCB bằng khoảng 1,13 lần sổ sách (P/B) và 7,8 lần lãi 4 quý (P/E), gần trung vị lịch sử của P/B (1,21). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 14,5% (thấp hơn nhóm vì chất lượng tài sản tốt) cho P/B 1,05, nhân sổ sách cuối 2027 khoảng 22.424đ/cp = 23,5 nghìn, cao hơn giá khoảng 12%. Mức này chưa đủ 15% biên an toàn mà chúng tôi yêu cầu để đánh giá TÍCH CỰC.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "17,4 nghìn",
    "nhan": "giá trị nếu nợ xấu tăng mạnh (−17%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: cho vay bất động sản và hạ tầng tập trung",
-   "noi_dung": "Kịch bản xấu: dự phòng 2027 tăng lên khoảng 9.000 tỷ (gấp đôi cơ sở) vì các khoản vay bất động sản và hạ tầng gặp khó, thu nhập lãi chỉ +6% — lãi khoảng 26.409 tỷ; với P/B 0,8, giá trị khoảng 17,4 nghìn (−17%). Techcombank có tỷ trọng cho vay bất động sản cao trong ngành, nên chu kỳ bất động sản là rủi ro lớn nhất. Rủi ro thứ hai là CASA tiếp tục giảm làm biên lãi bị ép. Dấu hiệu cần lo: nợ xấu vượt 2% hoặc NIM quay lại dưới 3,3%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: dự phòng 2027 tăng lên khoảng 9.000 tỷ (gấp đôi cơ sở) vì các khoản vay bất động sản và hạ tầng gặp khó, thu nhập lãi chỉ +6% — lãi khoảng 26.409 tỷ; với P/B 0,8, giá trị khoảng 17,4 nghìn (−17%). Techcombank có tỷ trọng cho vay bất động sản cao trong ngành, nên chu kỳ bất động sản là rủi ro lớn nhất. Rủi ro thứ hai là CASA tiếp tục giảm làm biên lãi bị ép. Dấu hiệu cảnh báo: nợ xấu vượt 2% hoặc NIM quay lại dưới 3,3%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ giá tốt hơn",
    "tone": "trung",
    "tieu_de": "Ngân hàng tốt, giá hợp lý — thiếu biên an toàn",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 29,5 nghìn (+40%), kịch bản xấu khoảng 17,4 nghìn (−17%). Mua hợp lý hơn khi giá về khoảng 20.400đ (đủ 15% biên an toàn). Luận điểm (thận trọng) sai nếu ROE 2027 vượt 18% nhờ TCBS và phí, khi đó P/B cao hơn là xứng đáng và giá trị có thể lên khoảng 28.000đ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 12%, kịch bản tốt khoảng 29,5 nghìn (+40%), kịch bản xấu khoảng 17,4 nghìn (−17%). Mức giá hấp dẫn hơn là khi giá về khoảng 20.400đ (đủ 15% biên an toàn). Luận điểm (thận trọng) mất hiệu lực nếu ROE 2027 vượt 18% nhờ TCBS và phí, khi đó P/B cao hơn là xứng đáng và giá trị có thể lên khoảng 28.000đ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -87,17 +87,18 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "7.943 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "21.964 tỷ",
      "ngoai": "LNST 9 tháng 23.014 tỷ (+21,3%)",
-     "khop": "khop",
-     "nguon": "24hmoney"
+     "khop": "chu_y",
+     "nguon": "24hmoney",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -144,7 +145,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 7.750 tỷ; NIM ≥ 3,4%",
+    "dieu_kien": "LNST công ty mẹ ≈ 7.750 tỷ; NIM ≥ 3,4%",
     "tac_dong": "P/B ±0,1 ↔ ±2,2 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -164,7 +165,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "26.409",
       "33.272",
@@ -248,7 +249,7 @@
    "Dự phòng 2026E ±20% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

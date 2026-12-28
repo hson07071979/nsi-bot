@@ -2,17 +2,17 @@
  "ma": "HHV",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Thu phí BOT đều và tăng, nhưng ROE khoảng 5% vì nợ lớn — P/B 0,4 đã phản ánh phần lớn rủi ro",
- "mot_cau": "Đèo Cả sở hữu chuỗi hầm, cao tốc BOT trọng điểm với dòng thu phí ổn định và đang tăng. Gánh nặng là nợ vay và lãi vay rất lớn; với giá chỉ bằng 0,4 lần sổ sách, NSI thấy dư địa khoảng 18%.",
+ "mot_cau": "Đèo Cả sở hữu chuỗi hầm, cao tốc BOT trọng điểm với dòng thu phí ổn định và đang tăng. Gánh nặng là nợ vay và lãi vay rất lớn; với giá chỉ bằng 0,4 lần sổ sách, chúng tôi thấy dư địa khoảng 18%.",
  "muc": {
   "A": {
    "so": "212,8 tỷ",
    "nhan": "lãi sau thuế quý 3 (+40%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — thu phí tăng, lãi vay vẫn ăn phần lớn lợi nhuận",
-   "noi_dung": "Quý 3 doanh thu 1.114,4 tỷ (+22%), lãi sau thuế 212,8 tỷ (+40%), lãi thuộc cổ đông khoảng 186 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi sau thuế hợp nhất khoảng 564–602 tỷ (theo hai cách tính của báo chí), đạt khoảng 74% kế hoạch 766 tỷ; doanh thu thu phí BOT 9 tháng khoảng 1.835 tỷ (+12,8%). Chi phí lãi vay 9 tháng ghi vào kết quả khoảng 758,8 tỷ, bằng 53% lãi gộp, và báo chí ghi nhận hơn 7.000 tỷ lãi vay chưa trả trên bảng cân đối. Nợ vay dài hạn khoảng 16.900 tỷ, giảm dần qua các quý.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · 24hmoney · Finhay"
+   "tieu_de": "Thu phí tăng, lãi vay vẫn chiếm phần lớn lợi nhuận",
+   "noi_dung": "Quý 3 doanh thu 1.114,4 tỷ (+22%), lãi sau thuế 212,8 tỷ (+40%), LNST công ty mẹ khoảng 186 tỷ. 9 tháng lãi sau thuế hợp nhất khoảng 564–602 tỷ (theo hai cách tính của báo chí), đạt khoảng 74% kế hoạch 766 tỷ; doanh thu thu phí BOT 9 tháng khoảng 1.835 tỷ (+12,8%). Chi phí lãi vay 9 tháng ghi vào kết quả khoảng 758,8 tỷ, bằng 53% lãi gộp, và báo chí ghi nhận hơn 7.000 tỷ lãi vay chưa trả trên bảng cân đối. Nợ vay dài hạn khoảng 16.900 tỷ, giảm dần qua các quý.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · 24hmoney · Finhay"
   },
   "B": {
    "so": ">90%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~257 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: lưu lượng Tết và dự án mới",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 257 tỷ (cùng kỳ 175 tỷ) — quý 4 và Tết có lưu lượng cao. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 47,6% và chi phí tài chính ròng khoảng 911 tỷ — lãi cổ đông khoảng 884 tỷ. Dự án mới (TP.HCM – Trung Lương – Mỹ Thuận giai đoạn 2) có thể mang lại doanh thu xây lắp nhưng làm tăng nợ. Tăng trưởng thu phí khoảng 10–13%/năm là động lực chính.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Lưu lượng Tết và dự án mới",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 257 tỷ (cùng kỳ 175 tỷ) — quý 4 và Tết có lưu lượng cao. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 47,6% và chi phí tài chính ròng khoảng 911 tỷ — LNST công ty mẹ khoảng 884 tỷ. Dự án mới (TP.HCM – Trung Lương – Mỹ Thuận giai đoạn 2) có thể mang lại doanh thu xây lắp nhưng làm tăng nợ. Tăng trưởng thu phí khoảng 10–13%/năm là động lực chính.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+18%",
    "nhan": "giá trị hợp lý 10,5 nghìn",
    "tone": "tot",
    "tieu_de": "P/B 0,4 — gần mức thấp nhất lịch sử",
-   "noi_dung": "Ở giá tham chiếu 8.910đ (10/12), HHV bằng khoảng 0,39 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,40), và 7,5 lần lãi 4 quý. Vì tài sản BOT có thời hạn thu phí và gánh nợ lớn, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 25.051đ/cp × 0,42 = 10,5 nghìn, cao hơn giá khoảng 18%. BSC từng đặt mục tiêu 18.000đ, cao hơn NSI vì định giá theo dòng tiền dự án.",
-   "nguon": "Mô hình NSI · BSC"
+   "noi_dung": "Ở giá tham chiếu 8.910đ (10/12), HHV bằng khoảng 0,39 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (0,40), và 7,5 lần lãi 4 quý. Vì tài sản BOT có thời hạn thu phí và gánh nợ lớn, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 25.051đ/cp × 0,42 = 10,5 nghìn, cao hơn giá khoảng 18%. BSC từng đặt mục tiêu 18.000đ, cao hơn ước tính của chúng tôi vì định giá theo dòng tiền dự án.",
+   "nguon": "Mô hình định giá của chúng tôi · BSC"
   },
   "E": {
    "so": "7,4 nghìn",
    "nhan": "giá trị nếu lưu lượng chững và lãi suất tăng (−17%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: nợ vay, lãi suất và chính sách thu phí",
-   "noi_dung": "Kịch bản xấu: lưu lượng chững, doanh thu 2027 đi ngang, chi phí lãi vay tăng — lãi khoảng 570 tỷ; với P/B 0,3, giá trị khoảng 7,4 nghìn (−17%). Hơn 7.000 tỷ lãi vay chưa trả là nghĩa vụ thực tế cần dòng tiền thu phí trong nhiều năm. Chính sách thu phí (vị trí trạm, mức phí, cao tốc nhà nước miễn phí song song) có thể làm giảm lưu lượng. Dấu hiệu cần lo: doanh thu thu phí tăng dưới 5% hoặc phải phát hành thêm cổ phiếu giá thấp cho dự án mới.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "noi_dung": "Kịch bản xấu: lưu lượng chững, doanh thu 2027 đi ngang, chi phí lãi vay tăng — lãi khoảng 570 tỷ; với P/B 0,3, giá trị khoảng 7,4 nghìn (−17%). Hơn 7.000 tỷ lãi vay chưa trả là nghĩa vụ thực tế cần dòng tiền thu phí trong nhiều năm. Chính sách thu phí (vị trí trạm, mức phí, cao tốc nhà nước miễn phí song song) có thể làm giảm lưu lượng. Dấu hiệu cảnh báo: doanh thu thu phí tăng dưới 5% hoặc phải phát hành thêm cổ phiếu giá thấp cho dự án mới.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Tài sản hạ tầng tốt với giá rất thấp so với sổ sách",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 18%, kịch bản tốt khoảng 14,0 nghìn (+57%), kịch bản xấu khoảng 7,4 nghìn (−17%). Dòng thu phí đều là điểm tựa; rủi ro nằm ở nợ và các dự án mới cần vốn rất lớn. Luận điểm sai nếu lãi cổ đông 2027 dưới 600 tỷ hoặc công ty phát hành pha loãng lớn — khi đó P/B 0,3 là phù hợp. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 18%, kịch bản tốt khoảng 14,0 nghìn (+57%), kịch bản xấu khoảng 7,4 nghìn (−17%). Dòng thu phí đều là điểm tựa; rủi ro nằm ở nợ và các dự án mới cần vốn rất lớn. Luận điểm mất hiệu lực nếu LNST công ty mẹ 2027 dưới 600 tỷ hoặc công ty phát hành pha loãng lớn — khi đó P/B 0,3 là phù hợp. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -86,22 +86,23 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "186 tỷ",
      "ngoai": "LNST 212,8 tỷ (+40%)",
      "khop": "chu_y",
      "nguon": "vnbusiness",
-     "ghi": "Kho NSI là lãi cổ đông mẹ ~186 tỷ."
+     "ghi": "Số trên Vietcap IQ là LNST công ty mẹ ~186 tỷ."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "511 tỷ",
      "ngoai": "9 tháng LNST hợp nhất ~564 tỷ (74% kế hoạch)",
-     "khop": "khop",
-     "nguon": "24hmoney"
+     "khop": "chu_y",
+     "nguon": "24hmoney",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "2.295 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "570",
       "884",
@@ -233,7 +234,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,0 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": [
     {
      "ten": "BSC (11/2025)",
@@ -250,7 +251,7 @@
    "bac_bo": "Lãi 2027 > 1.100 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 600 tỷ.",
+   "LNST công ty mẹ 2027 dưới 600 tỷ.",
    "Phát hành pha loãng lớn cho dự án mới."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

@@ -2,17 +2,17 @@
  "ma": "BVH",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng +24% nhờ bảo hiểm và đầu tư — P/E 12 thấp hơn mức thấp lịch sử cho doanh nghiệp phòng thủ",
- "mot_cau": "Bảo Việt là tập đoàn bảo hiểm lớn nhất với danh mục đầu tư rất lớn, lợi nhuận ổn định và đi theo lãi suất. NSI thấy giá cổ phiếu thấp hơn giá trị hợp lý khoảng 24%.",
+ "mot_cau": "Bảo Việt là tập đoàn bảo hiểm lớn nhất với danh mục đầu tư rất lớn, lợi nhuận ổn định và đi theo lãi suất. Chúng tôi thấy giá cổ phiếu thấp hơn giá trị hợp lý khoảng 24%.",
  "muc": {
   "A": {
    "so": "~2.700 tỷ",
    "nhan": "lãi sau thuế 9 tháng (+24%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — cả nhân thọ và phi nhân thọ đều tăng",
-   "noi_dung": "9 tháng tổng doanh thu hợp nhất 47.928 tỷ (+9,1%), lãi sau thuế hợp nhất khoảng 2.700 tỷ (+23,9%) — khớp giữa kho dữ liệu NSI và báo cáo công ty; lãi thuộc cổ đông quý 3 khoảng 824 tỷ. Bảo Việt Nhân thọ doanh thu khoảng 35.600 tỷ (+7%), lãi khoảng 2.100 tỷ; Bảo hiểm Bảo Việt (phi nhân thọ) doanh thu 11.063 tỷ (+15,1%), lãi 245 tỷ (+23,1%). Thu nhập lãi tiền gửi ngân hàng khoảng 2.600 tỷ là nguồn đóng góp lớn. Toàn thị trường bảo hiểm 9 tháng chỉ tăng 2,4%, nên Bảo Việt tăng nhanh hơn ngành.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · LSVN · VietnamFinance · vnbusiness"
+   "tieu_de": "Cả nhân thọ và phi nhân thọ đều tăng",
+   "noi_dung": "9 tháng tổng doanh thu hợp nhất 47.928 tỷ (+9,1%), lãi sau thuế hợp nhất khoảng 2.700 tỷ (+23,9%); LNST công ty mẹ quý 3 khoảng 824 tỷ. Bảo Việt Nhân thọ doanh thu khoảng 35.600 tỷ (+7%), lãi khoảng 2.100 tỷ; Bảo hiểm Bảo Việt (phi nhân thọ) doanh thu 11.063 tỷ (+15,1%), lãi 245 tỷ (+23,1%). Thu nhập lãi tiền gửi ngân hàng khoảng 2.600 tỷ là nguồn đóng góp lớn. Toàn thị trường bảo hiểm 9 tháng chỉ tăng 2,4%, nên Bảo Việt tăng nhanh hơn ngành.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · LSVN · VietnamFinance · vnbusiness"
   },
   "B": {
    "so": "~12 tỷ USD",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~760 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: lãi suất và bồi thường",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 758 tỷ (cùng kỳ 729 tỷ) — phù hợp nhịp các quý. Năm 2027 mô hình cơ sở cho lãi hoạt động +8% — lãi cổ đông khoảng 3.686 tỷ. Lãi suất tiền gửi tăng nhẹ hỗ trợ thu nhập đầu tư; ngược lại, chi phí bồi thường bão lũ có thể ảnh hưởng mảng phi nhân thọ. Thị trường bảo hiểm nhân thọ đang phục hồi chậm sau giai đoạn mất niềm tin.",
-   "nguon": "Mô hình NSI · Thị trường Tài chính Tiền tệ"
+   "tieu_de": "Lãi suất và bồi thường",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 758 tỷ (cùng kỳ 729 tỷ) — phù hợp nhịp các quý. Năm 2027 kịch bản cơ sở dự phóng lãi hoạt động +8% — LNST công ty mẹ khoảng 3.686 tỷ. Lãi suất tiền gửi tăng nhẹ hỗ trợ thu nhập đầu tư; ngược lại, chi phí bồi thường bão lũ có thể ảnh hưởng mảng phi nhân thọ. Thị trường bảo hiểm nhân thọ đang phục hồi chậm sau giai đoạn mất niềm tin.",
+   "nguon": "Mô hình định giá của chúng tôi · Thị trường Tài chính Tiền tệ"
   },
   "D": {
    "so": "+24%",
    "nhan": "giá trị hợp lý 69,5 nghìn",
    "tone": "tot",
    "tieu_de": "P/E 12 thấp hơn mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 56.100đ (10/12), BVH khoảng 12,3 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử (15,5), và 1,5 lần sổ sách. NSI định giá trên lãi 2027 cơ sở khoảng 4.965đ/cp nhân P/E 14 (thấp hơn mức thấp lịch sử vì tăng trưởng chậm): giá trị 69,5 nghìn, cao hơn giá khoảng 24%. Kịch bản xấu (P/E 11) cho khoảng 52,1 nghìn, chỉ thấp hơn giá khoảng 7%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 56.100đ (10/12), BVH khoảng 12,3 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử (15,5), và 1,5 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 4.965đ/cp nhân P/E 14 (thấp hơn mức thấp lịch sử vì tăng trưởng chậm): giá trị 69,5 nghìn, cao hơn giá khoảng 24%. Kịch bản xấu (P/E 11) cho khoảng 52,1 nghìn, chỉ thấp hơn giá khoảng 7%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "52,1 nghìn",
    "nhan": "giá trị nếu lãi suất giảm sâu (−7%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: lãi suất, bồi thường và nhân thọ",
-   "noi_dung": "Kịch bản xấu: lãi suất giảm làm thu nhập đầu tư giảm, lãi hoạt động 2027 chỉ +3% — lãi khoảng 3.515 tỷ; với P/E 11, giá trị khoảng 52,1 nghìn (−7%). Thiên tai lớn có thể đẩy chi phí bồi thường phi nhân thọ tăng mạnh. Bảo hiểm nhân thọ có tỷ lệ hủy hợp đồng sớm cao trong ngành, ảnh hưởng doanh thu phí tái tục. Dấu hiệu cần lo: doanh thu phí nhân thọ giảm hai quý liền.",
-   "nguon": "Mô hình NSI · 24hmoney"
+   "noi_dung": "Kịch bản xấu: lãi suất giảm làm thu nhập đầu tư giảm, lãi hoạt động 2027 chỉ +3% — lãi khoảng 3.515 tỷ; với P/E 11, giá trị khoảng 52,1 nghìn (−7%). Thiên tai lớn có thể đẩy chi phí bồi thường phi nhân thọ tăng mạnh. Bảo hiểm nhân thọ có tỷ lệ hủy hợp đồng sớm cao trong ngành, ảnh hưởng doanh thu phí tái tục. Dấu hiệu cảnh báo: doanh thu phí nhân thọ giảm hai quý liền.",
+   "nguon": "Mô hình định giá của chúng tôi · 24hmoney"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Doanh nghiệp phòng thủ, giá thấp, rủi ro giảm giá nhỏ",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản xấu chỉ thấp hơn giá khoảng 7%, kịch bản tốt khoảng 87,5 nghìn (+56%). Phù hợp với người ưu tiên ổn định, ít biến động và nhận cổ tức đều. Luận điểm sai nếu lãi cổ đông 2027 dưới 3.300 tỷ hoặc thu nhập đầu tư giảm mạnh do lãi suất — khi đó P/E 11–12 là mức phù hợp hơn cho tăng trưởng thấp. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản xấu chỉ thấp hơn giá khoảng 7%, kịch bản tốt khoảng 87,5 nghìn (+56%). Phù hợp với người ưu tiên ổn định, ít biến động và nhận cổ tức đều. Luận điểm mất hiệu lực nếu LNST công ty mẹ 2027 dưới 3.300 tỷ hoặc thu nhập đầu tư giảm mạnh do lãi suất — khi đó P/E 11–12 là mức phù hợp hơn cho tăng trưởng thấp. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -84,20 +84,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "824 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.655 tỷ",
      "ngoai": "9 tháng DT 47.928 tỷ (+9,1%); LNST +23,9%",
-     "khop": "khop",
-     "nguon": "LSVN"
+     "khop": "chu_y",
+     "nguon": "LSVN",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-5.781 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -174,7 +175,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "3.515",
       "3.686",
@@ -236,7 +237,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±7,7 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -248,7 +249,7 @@
    "bac_bo": "Lãi 2027 > 3.800 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 3.300 tỷ.",
+   "LNST công ty mẹ 2027 dưới 3.300 tỷ.",
    "Thu nhập đầu tư giảm trên 15%."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

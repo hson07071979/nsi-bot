@@ -2,17 +2,17 @@
  "ma": "BMP",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 −9% vì giá PVC đầu vào, đứt chuỗi 6 quý tăng — nhưng ROE khoảng 40%, không nợ, cổ tức hơn 140%",
- "mot_cau": "Nhựa Bình Minh là doanh nghiệp ống nhựa dẫn đầu miền Nam, thuộc tập đoàn SCG (Thái Lan), có biên lãi cao nhất ngành và chia gần hết lợi nhuận thành cổ tức. Quý 3 biên co vì giá PVC, nhưng ở P/E khoảng 8,5, NSI thấy dư địa khoảng 20%.",
+ "mot_cau": "Nhựa Bình Minh là doanh nghiệp ống nhựa dẫn đầu miền Nam, thuộc tập đoàn SCG (Thái Lan), có biên lãi cao nhất ngành và chia gần hết lợi nhuận thành cổ tức. Quý 3 biên co vì giá PVC, nhưng ở P/E khoảng 8,5, chúng tôi thấy dư địa khoảng 20%.",
  "muc": {
   "A": {
    "so": "319 tỷ",
    "nhan": "lãi sau thuế quý 3 (−9%)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — biên co, 9 tháng vẫn tăng nhẹ",
-   "noi_dung": "Quý 3 doanh thu khoảng 1.463 tỷ (−4,5%), giá vốn tăng 9,4% làm lãi gộp giảm 19,7% còn 589,6 tỷ, biên gộp khoảng 40% (từ gần 48%); lãi sau thuế 319,3 tỷ (−8,9%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Kết quả này thấp hơn dự báo của SSI, MBS khoảng 11–15% và đứt chuỗi 6 quý tăng liên tiếp. 9 tháng lãi khoảng 990 tỷ (+2,4%), đạt 77,5% kế hoạch. Công ty gần như không vay, tiền kinh doanh 4 quý dương khoảng 728 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Elibook"
+   "tieu_de": "Biên co, 9 tháng vẫn tăng nhẹ",
+   "noi_dung": "Quý 3 doanh thu khoảng 1.463 tỷ (−4,5%), giá vốn tăng 9,4% làm lãi gộp giảm 19,7% còn 589,6 tỷ, biên gộp khoảng 40% (từ gần 48%); lãi sau thuế 319,3 tỷ (−8,9%). Kết quả này thấp hơn dự báo của SSI, MBS khoảng 11–15% và đứt chuỗi 6 quý tăng liên tiếp. 9 tháng lãi khoảng 990 tỷ (+2,4%), đạt 77,5% kế hoạch. Công ty gần như không vay, dòng tiền kinh doanh 4 quý dương khoảng 728 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Elibook"
   },
   "B": {
    "so": "148,6%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~321 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: giá PVC hạ và mùa cao điểm",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 321 tỷ (cùng kỳ 261 tỷ), tức cả năm khoảng 1.311 tỷ — khả thi nếu PVC giá thấp hơn đi vào giá vốn. Năm 2027 mô hình cơ sở cho doanh thu +4%, biên gộp 44,2% — lãi cổ đông khoảng 1.342 tỷ. Biên của BMP cao gần gấp đôi các đối thủ phía Bắc nhờ thương hiệu và mạng lưới đại lý, nhưng cạnh tranh giá đang tăng. Tỷ lệ chi trả cổ tức gần 100% lợi nhuận.",
-   "nguon": "Mô hình NSI · BSC"
+   "tieu_de": "Giá PVC hạ và mùa cao điểm",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 321 tỷ (cùng kỳ 261 tỷ), tức cả năm khoảng 1.311 tỷ — khả thi nếu PVC giá thấp hơn đi vào giá vốn. Năm 2027 kịch bản cơ sở dự phóng doanh thu +4%, biên gộp 44,2% — LNST công ty mẹ khoảng 1.342 tỷ. Biên của BMP cao gần gấp đôi các đối thủ phía Bắc nhờ thương hiệu và mạng lưới đại lý, nhưng cạnh tranh giá đang tăng. Tỷ lệ chi trả cổ tức gần 100% lợi nhuận.",
+   "nguon": "Mô hình định giá của chúng tôi · BSC"
   },
   "D": {
    "so": "+20%",
    "nhan": "giá trị hợp lý 155,7 nghìn",
    "tone": "tot",
    "tieu_de": "P/E 8,5 — dưới trung vị lịch sử (9,2)",
-   "noi_dung": "Ở giá tham chiếu 129.600đ (11/12), BMP khoảng 8,5 lần lãi 4 quý (P/E) và 3,4 lần sổ sách; P/B cao vì công ty chia gần hết lợi nhuận nên vốn chủ nhỏ. NSI định giá trên lãi 2027 cơ sở khoảng 16.392đ/cp nhân P/E 9,5 — quanh trung vị lịch sử: giá trị 155,7 nghìn, cao hơn giá khoảng 20%. Với tỷ lệ chi trả gần 100%, P/E 8,5 tương đương lợi suất cổ tức khoảng 11–12% mỗi năm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 129.600đ (11/12), BMP khoảng 8,5 lần lãi 4 quý (P/E) và 3,4 lần sổ sách; P/B cao vì công ty chia gần hết lợi nhuận nên vốn chủ nhỏ. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 16.392đ/cp nhân P/E 9,5 — quanh trung vị lịch sử: giá trị 155,7 nghìn, cao hơn giá khoảng 20%. Với tỷ lệ chi trả gần 100%, P/E 8,5 tương đương lợi suất cổ tức khoảng 11–12% mỗi năm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "121,6 nghìn",
    "nhan": "giá trị nếu biên không hồi (−6%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: giá PVC, cạnh tranh, thị phần",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 3%, biên gộp 42,7% — lãi cổ đông khoảng 1.172 tỷ; với P/E 8,5, giá trị khoảng 121,6 nghìn (−6%). Rủi ro chính là giá PVC biến động mạnh theo giá dầu và chênh lệch giữa thời điểm mua nguyên liệu và bán hàng. BSC từng ghi nhận dấu hiệu BMP mất thị phần, phải tăng chiết khấu để giữ sản lượng. Dấu hiệu cần lo: biên gộp quý dưới 38% hoặc sản lượng giảm hai quý liền.",
-   "nguon": "Mô hình NSI · BSC"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 3%, biên gộp 42,7% — LNST công ty mẹ khoảng 1.172 tỷ; với P/E 8,5, giá trị khoảng 121,6 nghìn (−6%). Rủi ro chính là giá PVC biến động mạnh theo giá dầu và chênh lệch giữa thời điểm mua nguyên liệu và bán hàng. BSC từng ghi nhận dấu hiệu BMP mất thị phần, phải tăng chiết khấu để giữ sản lượng. Dấu hiệu cảnh báo: biên gộp quý dưới 38% hoặc sản lượng giảm hai quý liền.",
+   "nguon": "Mô hình định giá của chúng tôi · BSC"
   },
   "F": {
    "so": "Tích cực",
    "nhan": "mua dần, nhận cổ tức",
    "tone": "tot",
    "tieu_de": "Doanh nghiệp chất lượng cao, rủi ro giảm giá hạn chế",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 20%, kịch bản tốt khoảng 189,5 nghìn (+46%), kịch bản xấu khoảng 121,6 nghìn (−6%). Tỷ lệ lợi nhuận/rủi ro tốt nhờ ROE cao, không nợ và cổ tức tiền mặt lớn; quý 3 yếu là do độ trễ giá nguyên liệu. Luận điểm này sai nếu lãi cổ đông 2027 dưới 1.180 tỷ hoặc biên gộp dưới 40% hai quý liền. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 20%, kịch bản tốt khoảng 189,5 nghìn (+46%), kịch bản xấu khoảng 121,6 nghìn (−6%). Tỷ lệ lợi nhuận/rủi ro tốt nhờ ROE cao, không nợ và cổ tức tiền mặt lớn; quý 3 yếu là do độ trễ giá nguyên liệu. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 1.180 tỷ hoặc biên gộp dưới 40% hai quý liền. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -87,21 +87,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "319 tỷ",
      "ngoai": "LNST 319,3 tỷ (−8,9%)",
      "khop": "khop",
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "990 tỷ",
      "ngoai": "9 tháng ~990 tỷ (+2,4%)",
      "khop": "khop",
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "728 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.172",
       "1.342",
@@ -239,7 +239,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±3,9 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -251,7 +251,7 @@
    "bac_bo": "Lãi 2027 > 1.480 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 1.180 tỷ.",
+   "LNST công ty mẹ 2027 dưới 1.180 tỷ.",
    "Biên gộp dưới 40% hai quý liền."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

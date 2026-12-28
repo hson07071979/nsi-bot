@@ -2,17 +2,17 @@
  "ma": "VFS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 giảm 37%, sắp chào bán 139,9 triệu cổ phiếu giá 10.000đ — cao hơn giá thị trường, pha loãng sổ sách",
- "mot_cau": "Chứng khoán Nhất Việt sống chủ yếu nhờ tự doanh và cho vay ký quỹ, lãi 9 tháng mới đạt khoảng nửa kế hoạch. Công ty đang chào bán gần gấp đôi số cổ phiếu ở giá 10.000đ để tăng vốn; P/B 0,77 trông rẻ nhưng sổ sách mỗi cổ phiếu sẽ giảm sau đợt phát hành, nên NSI giữ nhãn quan sát.",
+ "mot_cau": "Chứng khoán Nhất Việt sống chủ yếu nhờ tự doanh và cho vay ký quỹ, lãi 9 tháng mới đạt khoảng nửa kế hoạch. Công ty đang chào bán gần gấp đôi số cổ phiếu ở giá 10.000đ để tăng vốn; P/B 0,77 trông rẻ nhưng sổ sách mỗi cổ phiếu sẽ giảm sau đợt phát hành, nên chúng tôi giữ đánh giá QUAN SÁT.",
  "muc": {
   "A": {
    "so": "25 tỷ",
-   "nhan": "lãi cổ đông quý 3 (−37%)",
+   "nhan": "LNST công ty mẹ quý 3 (−37%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — lãi giảm ba quý liền",
-   "noi_dung": "Quý 3 doanh thu khoảng 157 tỷ (+11%) nhưng lãi trước thuế 31 tỷ và lãi cổ đông 25 tỷ (−37%) — khớp giữa kho dữ liệu NSI và báo cáo công ty. Quý 1 lãi 25,5 tỷ (−19,5%), 6 tháng 56 tỷ (−16%); 9 tháng khoảng 81 tỷ, mới đạt khoảng 49% kế hoạch lãi sau thuế 163,8 tỷ. Vay ngắn hạn tăng lại lên khoảng 4.029 tỷ, gấp khoảng 2,2 lần vốn chủ 1.800 tỷ. Tiền kinh doanh quý 3 âm khoảng 1.518 tỷ khi công ty mở rộng cho vay và danh mục tài sản tài chính.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · DNSE · Báo Pháp luật"
+   "tieu_de": "Lãi giảm ba quý liền",
+   "noi_dung": "Quý 3 doanh thu khoảng 157 tỷ (+11%) nhưng lãi trước thuế 31 tỷ và LNST công ty mẹ 25 tỷ (−37%). Quý 1 lãi 25,5 tỷ (−19,5%), 6 tháng 56 tỷ (−16%); 9 tháng khoảng 81 tỷ, mới đạt khoảng 49% kế hoạch lãi sau thuế 163,8 tỷ. Vay ngắn hạn tăng lại lên khoảng 4.029 tỷ, gấp khoảng 2,2 lần vốn chủ 1.800 tỷ. Dòng tiền kinh doanh quý 3 âm khoảng 1.518 tỷ khi công ty mở rộng cho vay và danh mục tài sản tài chính.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · DNSE · Báo Pháp luật"
   },
   "B": {
    "so": "52,5%",
@@ -26,45 +26,46 @@
    "so": "139,9 triệu cp",
    "nhan": "chào bán giá 10.000đ (chốt quyền 7/12)",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: kết quả đợt chào bán",
-   "noi_dung": "VFS chốt quyền ngày 7/12/2026 để chào bán 139,9 triệu cổ phiếu giá 10.000đ, dự kiến thu khoảng 1.399 tỷ cho tự doanh và cho vay ký quỹ. Giá thị trường khoảng 9.000đ thấp hơn giá chào bán, nên cổ đông ít có động lực mua — rủi ro đợt phát hành không bán hết. Nếu thành công, vốn chủ tăng lên khoảng 3.200 tỷ nhưng sổ sách mỗi cổ phiếu giảm từ khoảng 12.000đ xuống khoảng 11.000đ. Mô hình cơ sở cần lãi quý 4 khoảng 41 tỷ và lãi 2027 khoảng 136 tỷ.",
-   "nguon": "Báo Pháp luật · Mô hình NSI"
+   "tieu_de": "Kết quả đợt chào bán",
+   "noi_dung": "VFS chốt quyền ngày 7/12/2026 để chào bán 139,9 triệu cổ phiếu giá 10.000đ, dự kiến thu khoảng 1.399 tỷ cho tự doanh và cho vay ký quỹ. Giá thị trường khoảng 9.000đ thấp hơn giá chào bán, nên cổ đông ít có động lực mua — rủi ro đợt phát hành không bán hết. Nếu thành công, vốn chủ tăng lên khoảng 3.200 tỷ nhưng sổ sách mỗi cổ phiếu giảm từ khoảng 12.000đ xuống khoảng 11.000đ. Kịch bản cơ sở dự phóng lãi quý 4 khoảng 41 tỷ và lãi 2027 khoảng 136 tỷ.",
+   "nguon": "Báo Pháp luật · Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+7%",
    "nhan": "giá trị hợp lý 9,6 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 0,77 — rẻ, nhưng sẽ pha loãng",
-   "noi_dung": "Ở giá tham chiếu 9.000đ (11/12), VFS khoảng 0,77 lần sổ sách (P/B) và 11,2 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử (0,91). NSI định giá theo P/B 0,75 — tương xứng ROE khoảng 7% — nhân sổ sách cuối 2027 khoảng 12.838đ/cp: giá trị 9,6 nghìn, cao hơn giá khoảng 7%. Nếu tính đủ pha loãng của đợt chào bán, sổ sách mỗi cổ phiếu chỉ khoảng 11.000đ và giá trị ở P/B 0,75 vào khoảng 8,3 nghìn, thấp hơn giá khoảng 8%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 9.000đ (11/12), VFS khoảng 0,77 lần sổ sách (P/B) và 11,2 lần lãi 4 quý (P/E), dưới mức thấp 10% lịch sử (0,91). Chúng tôi định giá theo P/B 0,75 — tương xứng ROE khoảng 7% — nhân sổ sách cuối 2027 khoảng 12.838đ/cp: giá trị 9,6 nghìn, cao hơn giá khoảng 7%. Nếu tính đủ pha loãng của đợt chào bán, sổ sách mỗi cổ phiếu chỉ khoảng 11.000đ và giá trị ở P/B 0,75 vào khoảng 8,3 nghìn, thấp hơn giá khoảng 8%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "7,3 nghìn",
    "nhan": "giá trị nếu tự doanh lỗ (−19%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: tự doanh, đòn bẩy, phát hành",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 59,8% và chi phí tài chính khoảng 234 tỷ — lãi chỉ khoảng 27 tỷ; với P/B 0,60, giá trị khoảng 7,3 nghìn (−19%). Tự doanh chiếm hơn nửa doanh thu nên một quý thị trường giảm mạnh có thể làm lỗ. Đòn bẩy vay gấp hơn 2 lần vốn chủ, trong khi lịch sử tuân thủ từng có sai phạm. Dấu hiệu cần lo: đợt chào bán bán được dưới một nửa, hoặc lãi quý dưới 15 tỷ.",
-   "nguon": "Mô hình NSI · Báo Đầu tư"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 15%, biên gộp 59,8% và chi phí tài chính khoảng 234 tỷ — lãi chỉ khoảng 27 tỷ; với P/B 0,60, giá trị khoảng 7,3 nghìn (−19%). Tự doanh chiếm hơn nửa doanh thu nên một quý thị trường giảm mạnh có thể làm lỗ. Đòn bẩy vay gấp hơn 2 lần vốn chủ, trong khi lịch sử tuân thủ từng có sai phạm. Dấu hiệu cảnh báo: đợt chào bán bán được dưới một nửa, hoặc lãi quý dưới 15 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đầu tư"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ kết quả phát hành",
    "tone": "chu_y",
    "tieu_de": "Rẻ trên sổ sách hiện tại, đắt hơn trên sổ sách sau pha loãng",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 12,0 nghìn (+33%), kịch bản xấu khoảng 7,3 nghìn (−19%). Đợt chào bán sẽ quyết định: thành công thì vốn lớn hơn nhưng ROE và sổ sách mỗi cổ phiếu đều giảm trong ngắn hạn; thất bại thì kế hoạch tăng trưởng chậm lại. Luận điểm này sai nếu ROE sau tăng vốn vượt 10% trong năm 2027, hoặc lãi 2027 dưới 60 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 7%, kịch bản tốt khoảng 12,0 nghìn (+33%), kịch bản xấu khoảng 7,3 nghìn (−19%). Đợt chào bán sẽ quyết định: thành công thì vốn lớn hơn nhưng ROE và sổ sách mỗi cổ phiếu đều giảm trong ngắn hạn; thất bại thì kế hoạch tăng trưởng chậm lại. Luận điểm này mất hiệu lực nếu ROE sau tăng vốn vượt 10% trong năm 2027, hoặc lãi 2027 dưới 60 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "157 tỷ",
      "ngoai": "Quý 1 130,16 tỷ (+39,6%)",
-     "khop": "khop",
-     "nguon": "DNSE"
+     "khop": "chu_y",
+     "nguon": "DNSE",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -85,21 +86,23 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "25 tỷ",
      "ngoai": "Quý 3 giảm hơn 37%",
-     "khop": "khop",
-     "nguon": "Báo Pháp luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "81 tỷ",
      "ngoai": "6 tháng 56,01 tỷ (−16%)",
-     "khop": "khop",
-     "nguon": "DNSE"
+     "khop": "chu_y",
+     "nguon": "DNSE",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "752 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -176,7 +179,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "27",
       "136",
@@ -238,7 +241,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -251,7 +254,7 @@
   },
   "sai_khi": [
    "ROE sau tăng vốn vượt 10% trong năm 2027.",
-   "Lãi cổ đông 2027 dưới 60 tỷ."
+   "LNST công ty mẹ 2027 dưới 60 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

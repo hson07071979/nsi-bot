@@ -2,17 +2,17 @@
  "ma": "STB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
- "tieu_de": "Lãi trước dự phòng +59% nhưng 77% bị dự phòng ăn — giá đang trả trước cho đợt xử lý cổ phần Trầm Bê",
- "mot_cau": "Sacombank đang ở chặng cuối tái cơ cấu: kinh doanh cốt lõi cải thiện, nhưng nợ xấu vẫn rất cao và lợi nhuận bị trích lập ăn gần hết. Giá hiện tại đã phản ánh kịch bản tái cơ cấu thành công, thậm chí cao hơn kịch bản tốt của NSI.",
+ "nguoi_viet": "Claude (Opus 5.5)",
+ "tieu_de": "Lãi trước dự phòng +59% nhưng 77% bị dự phòng bào mòn — giá đang trả trước cho đợt xử lý cổ phần Trầm Bê",
+ "mot_cau": "Sacombank đang ở chặng cuối tái cơ cấu: kinh doanh cốt lõi cải thiện, nhưng nợ xấu vẫn rất cao và lợi nhuận phần lớn bị chi phí dự phòng bào mòn. Giá hiện tại đã phản ánh kịch bản tái cơ cấu thành công, thậm chí cao hơn kịch bản tốt của chúng tôi.",
  "muc": {
   "A": {
    "so": "7,33%",
    "nhan": "tỷ lệ nợ xấu (~51.300 tỷ)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — nợ xấu vẫn tăng, dự phòng gấp 5,5 lần",
-   "noi_dung": "Quý 3 lãi trước thuế 1.757 tỷ (−52%), 9 tháng 5.893 tỷ (−46%), đạt khoảng 73% kế hoạch — khớp giữa kho dữ liệu NSI và báo cáo của ngân hàng. Lợi nhuận trước dự phòng quý 3 tăng 59% và tổng thu nhập hoạt động đạt 10.306 tỷ (kỷ lục), nhưng chi phí dự phòng 5.729 tỷ (gấp 5,5 lần) ăn khoảng 77% số này. Nợ xấu tăng lên khoảng 51.300 tỷ (7,33% dư nợ), trong đó nợ nhóm 5 khoảng 22.567 tỷ. Thu nhập lãi thuần 9 tháng giảm 17,8%; phần tăng chủ yếu từ phí dịch vụ (quý 3: 4.255 tỷ theo kho), cần xem có lặp lại không.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · CafeF · BBW · VNBA"
+   "tieu_de": "Nợ xấu vẫn tăng, dự phòng gấp 5,5 lần",
+   "noi_dung": "Quý 3 lãi trước thuế 1.757 tỷ (−52%), 9 tháng 5.893 tỷ (−46%), đạt khoảng 73% kế hoạch. Lợi nhuận trước dự phòng quý 3 tăng 59% và tổng thu nhập hoạt động đạt 10.306 tỷ (kỷ lục), nhưng chi phí dự phòng 5.729 tỷ (gấp 5,5 lần) ăn khoảng 77% số này. Nợ xấu tăng lên khoảng 51.300 tỷ (7,33% dư nợ), trong đó nợ nhóm 5 khoảng 22.567 tỷ. Thu nhập lãi thuần 9 tháng giảm 17,8%; phần tăng chủ yếu từ phí dịch vụ (quý 3: 4.255 tỷ theo kho), cần xem có lặp lại không.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · BBW · VNBA"
   },
   "B": {
    "so": "32,5%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~1.370 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: quý 4 năm trước lỗ — nền thấp",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.370 tỷ; cùng kỳ năm trước lỗ 2.752 tỷ vì trích lập — nền rất thấp. Năm 2027 mô hình cơ sở cho thu nhập lãi +5%, dự phòng giảm về khoảng 8.566 tỷ (2026E 17.131 tỷ) — lãi cổ đông khoảng 12.589 tỷ, tức đã giả định phần lớn gánh nặng trích lập đã qua. Mốc quyết định là đấu giá cổ phần thế chấp: thời điểm và giá đấu sẽ cho biết khoản hoàn nhập lớn đến đâu. Bộ đệm dự phòng hiện khoảng 12.848 tỷ, chỉ bao phủ khoảng 25% nợ xấu.",
-   "nguon": "Mô hình NSI · VNBA"
+   "tieu_de": "Quý 4 năm trước lỗ — nền thấp",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.370 tỷ; cùng kỳ năm trước lỗ 2.752 tỷ vì trích lập — nền rất thấp. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi +5%, dự phòng giảm về khoảng 8.566 tỷ (2026E 17.131 tỷ) — LNST công ty mẹ khoảng 12.589 tỷ, tức đã giả định phần lớn gánh nặng trích lập đã qua. Mốc quyết định là đấu giá cổ phần thế chấp: thời điểm và giá đấu sẽ cho biết khoản hoàn nhập lớn đến đâu. Bộ đệm dự phòng hiện khoảng 12.848 tỷ, chỉ bao phủ khoảng 25% nợ xấu.",
+   "nguon": "Mô hình định giá của chúng tôi · VNBA"
   },
   "D": {
    "so": "−33%",
    "nhan": "giá trị hợp lý 47,6 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 2,1 — cao hơn cả ngân hàng tốt nhất ngành tính theo lãi",
-   "noi_dung": "Ở giá tham chiếu 70.700đ (10/12), STB bằng khoảng 2,08 lần sổ sách (P/B), cao hơn trung vị lịch sử 1,35 và gần bằng Vietcombank, trong khi ROE 4 quý chỉ khoảng 2%. NSI định giá bằng P/B gắn với khả năng sinh lời năm 2027 (đã giả định dự phòng giảm một nửa): chi phí vốn 16% cho P/B 1,15, nhân sổ sách cuối 2027 khoảng 41.426đ/cp = 47,6 nghìn, thấp hơn giá khoảng 33%. Kịch bản tốt (dự phòng chỉ 5.139 tỷ, P/B 1,4) cho khoảng 60,9 nghìn — vẫn thấp hơn giá khoảng 14%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 70.700đ (10/12), STB bằng khoảng 2,08 lần sổ sách (P/B), cao hơn trung vị lịch sử 1,35 và gần bằng Vietcombank, trong khi ROE 4 quý chỉ khoảng 2%. Chúng tôi định giá bằng P/B gắn với khả năng sinh lời năm 2027 (đã giả định dự phòng giảm một nửa): chi phí vốn 16% cho P/B 1,15, nhân sổ sách cuối 2027 khoảng 41.426đ/cp = 47,6 nghìn, thấp hơn giá khoảng 33%. Kịch bản tốt (dự phòng chỉ 5.139 tỷ, P/B 1,4) cho khoảng 60,9 nghìn — vẫn thấp hơn giá khoảng 14%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "33,9 nghìn",
    "nhan": "giá trị nếu tái cơ cấu kéo dài (−52%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: đấu giá chậm, nợ xấu tiếp tục tăng",
-   "noi_dung": "Kịch bản xấu: đấu giá cổ phần thế chấp chậm, thu nhập lãi 2027 giảm 5%, dự phòng vẫn khoảng 15.418 tỷ — lãi khoảng 5.543 tỷ; với P/B 0,9, giá trị khoảng 33,9 nghìn (−52%). Nợ xấu vẫn tăng qua từng quý và bao phủ thấp, nên chi phí dự phòng cao có thể kéo dài thêm 1–2 năm. Ngoài ra, nếu đấu giá thành công, lượng cổ phiếu lớn được chuyển nhượng có thể tạo áp lực cung. Dấu hiệu cần lo: nợ xấu vượt 8% hoặc đấu giá lùi sang 2028.",
-   "nguon": "Mô hình NSI · Báo Đầu tư"
+   "noi_dung": "Kịch bản xấu: đấu giá cổ phần thế chấp chậm, thu nhập lãi 2027 giảm 5%, dự phòng vẫn khoảng 15.418 tỷ — lãi khoảng 5.543 tỷ; với P/B 0,9, giá trị khoảng 33,9 nghìn (−52%). Nợ xấu vẫn tăng qua từng quý và bao phủ thấp, nên chi phí dự phòng cao có thể kéo dài thêm 1–2 năm. Ngoài ra, nếu đấu giá thành công, lượng cổ phiếu lớn được chuyển nhượng có thể tạo áp lực cung. Dấu hiệu cảnh báo: nợ xấu vượt 8% hoặc đấu giá lùi sang 2028.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đầu tư"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Câu chuyện tái cơ cấu có thật — nhưng giá đã đi trước kịch bản tốt",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 33%, kịch bản tốt cũng thấp hơn giá khoảng 14%. Thị trường đang trả trước cho một khoản hoàn nhập lớn khi đấu giá thành công; NSI không phủ nhận khả năng đó nhưng chưa thấy đủ dữ kiện để định giá nó. Luận điểm sai nếu đấu giá hoàn tất với giá cao và ngân hàng công bố hoàn nhập khiến sổ sách tăng trên 20%. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 33%, kịch bản tốt cũng thấp hơn giá khoảng 14%. Thị trường đang trả trước cho một khoản hoàn nhập lớn khi đấu giá thành công; chúng tôi không phủ nhận khả năng đó nhưng chưa thấy đủ dữ kiện để định giá nó. Luận điểm mất hiệu lực nếu đấu giá hoàn tất với giá cao và ngân hàng công bố hoàn nhập khiến sổ sách tăng trên 20%. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -70,8 +70,9 @@
      "chi_tieu": "Thu nhập lãi thuần Q3",
      "nsi": "5.228 tỷ",
      "ngoai": "9 tháng −17,8%",
-     "khop": "khop",
-     "nguon": "VNBA"
+     "khop": "chu_y",
+     "nguon": "VNBA",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi từ dịch vụ Q3",
@@ -88,13 +89,13 @@
      "nguon": "CafeF"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.347 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "4.278 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "5.543",
       "12.589",
@@ -255,7 +256,7 @@
    "Dự phòng 2026E ±20% ↔ ±9,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

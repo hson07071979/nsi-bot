@@ -2,7 +2,7 @@
  "ma": "LPB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Tín dụng +23% nhưng thu nhập lãi giảm — lãi quý 3 tăng nhờ phí dịch vụ gấp bốn, P/B 2,1 đã cao so với chất lượng lãi",
  "mot_cau": "LPBank tăng trưởng quy mô rất nhanh và chi phí vận hành thấp nhất nhóm, nhưng lợi nhuận quý 3 dựa vào phí dịch vụ đột biến trong khi thu nhập lãi giảm và dự phòng tăng gấp bốn. Giá hiện tại đã trả đủ cho tăng trưởng đó.",
  "muc": {
@@ -10,9 +10,9 @@
    "so": "×4",
    "nhan": "phí dịch vụ quý 3 so cùng kỳ",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — chất lượng lãi quý 3 cần soi kỹ",
-   "noi_dung": "Quý 3 lãi trước thuế 4.448 tỷ (+29%), 9 tháng 10.421 tỷ (+8,4%), đạt khoảng 70% kế hoạch năm 14.982 tỷ — khớp giữa kho dữ liệu NSI và báo cáo ngân hàng. Nhưng thu nhập lãi thuần quý 3 giảm 7,4% xuống 3.922,7 tỷ dù dư nợ tăng 23% từ đầu năm — biên lãi đang bị ép mạnh. Bù lại là phí dịch vụ quý 3 đạt 3.395 tỷ, gấp gần 4 lần cùng kỳ (9 tháng 5.977 tỷ, +136%), và lãi ngoại hối +241% — các nguồn khó dự báo lặp lại. Chi phí dự phòng quý 3 cũng tăng gần 4,4 lần lên 1.868 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Thị trường Tài chính Tiền tệ · VNBA · BBW"
+   "tieu_de": "Chất lượng lãi quý 3 cần xem xét kỹ",
+   "noi_dung": "Quý 3 lãi trước thuế 4.448 tỷ (+29%), 9 tháng 10.421 tỷ (+8,4%), đạt khoảng 70% kế hoạch năm 14.982 tỷ. Nhưng thu nhập lãi thuần quý 3 giảm 7,4% xuống 3.922,7 tỷ dù dư nợ tăng 23% từ đầu năm — biên lãi đang bị ép mạnh. Bù lại là phí dịch vụ quý 3 đạt 3.395 tỷ, gấp gần 4 lần cùng kỳ (9 tháng 5.977 tỷ, +136%), và lãi ngoại hối +241% — các nguồn khó dự báo lặp lại. Chi phí dự phòng quý 3 cũng tăng gần 4,4 lần lên 1.868 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Thị trường Tài chính Tiền tệ · VNBA · BBW"
   },
   "B": {
    "so": "27,8%",
@@ -26,38 +26,38 @@
    "so": "~4.560 tỷ",
    "nhan": "lãi trước thuế quý 4 cần có để đạt kế hoạch",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 cần lãi cao hơn quý 3",
-   "noi_dung": "Để đạt kế hoạch năm, LPBank cần khoảng 4.561 tỷ lãi trước thuế trong quý 4 — cao hơn cả quý 3 vốn đã được đỡ bởi phí dịch vụ đột biến. Mô hình NSI thận trọng hơn: lãi cổ đông quý 4 khoảng 3.243 tỷ (cùng kỳ 3.731 tỷ). Sang 2027, mô hình cơ sở cho lãi khoảng 12.307 tỷ với thu nhập lãi thuần +8% và dự phòng khoảng 5.016 tỷ (2025 chỉ 1.422 tỷ). Điều cần theo dõi nhất là biên lãi: nếu thu nhập lãi tiếp tục giảm trong khi dư nợ tăng nhanh, rủi ro tín dụng đang được tích lũy.",
-   "nguon": "Thương hiệu & Công luận · Mô hình NSI"
+   "tieu_de": "Quý 4 cần lãi cao hơn quý 3",
+   "noi_dung": "Để đạt kế hoạch năm, LPBank cần khoảng 4.561 tỷ lãi trước thuế trong quý 4 — cao hơn cả quý 3 vốn đã được đỡ bởi phí dịch vụ đột biến. Mô hình của chúng tôi thận trọng hơn: LNST công ty mẹ quý 4 khoảng 3.243 tỷ (cùng kỳ 3.731 tỷ). Sang 2027, kịch bản cơ sở dự phóng lãi khoảng 12.307 tỷ với thu nhập lãi thuần +8% và dự phòng khoảng 5.016 tỷ (2025 chỉ 1.422 tỷ). Điều cần theo dõi nhất là biên lãi: nếu thu nhập lãi tiếp tục giảm trong khi dư nợ tăng nhanh, rủi ro tín dụng đang được tích lũy.",
+   "nguon": "Thương hiệu & Công luận · Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "0%",
    "nhan": "giá trị hợp lý 33,3 nghìn",
    "tone": "trung",
    "tieu_de": "P/B 2,1 — đã trả đủ",
-   "noi_dung": "Ở giá tham chiếu 33.400đ (10/12), LPB bằng khoảng 2,14 lần sổ sách (P/B), cao hơn trung vị lịch sử 2,03 và cao gần gấp đôi mức của MB dù ROE tương đương. NSI định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 16% cho P/B khoảng 1,6, nhân sổ sách cuối 2027 khoảng 20.802đ/cp = 33,3 nghìn, đúng bằng giá. Thị trường đang trả thêm cho tăng trưởng quy mô và hiệu quả chi phí; NSI không trả thêm vì thu nhập lãi đang giảm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 33.400đ (10/12), LPB bằng khoảng 2,14 lần sổ sách (P/B), cao hơn trung vị lịch sử 2,03 và cao gần gấp đôi mức của MB dù ROE tương đương. Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: ROE 2027 so với chi phí vốn 16% cho P/B khoảng 1,6, nhân sổ sách cuối 2027 khoảng 20.802đ/cp = 33,3 nghìn, đúng bằng giá. Thị trường đang trả thêm cho tăng trưởng quy mô và hiệu quả chi phí; chúng tôi không trả thêm vì thu nhập lãi đang giảm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "26,6 nghìn",
    "nhan": "giá trị nếu biên lãi tiếp tục bị ép (−20%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: tăng trưởng nhanh, biên mỏng, dự phòng tăng",
-   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 giảm 2% dù dư nợ tăng, dự phòng lên khoảng 6.840 tỷ và phí dịch vụ không lặp lại — lãi khoảng 9.117 tỷ; với P/B 1,35, giá trị khoảng 26,6 nghìn (−20%). Tăng trưởng tín dụng 23%/năm trong lúc biên lãi giảm là dấu hiệu ngân hàng phải cho vay rẻ hoặc huy động đắt để giữ quy mô. Vốn chủ sở hữu cũng giảm khoảng 6.400 tỷ trong quý 2 (chia cổ tức tiền mặt lớn), làm mỏng bộ đệm vốn. Dấu hiệu cần lo: thu nhập lãi thuần quý 4 tiếp tục giảm hoặc nợ xấu tăng.",
-   "nguon": "Mô hình NSI · kho NSI"
+   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 giảm 2% dù dư nợ tăng, dự phòng lên khoảng 6.840 tỷ và phí dịch vụ không lặp lại — lãi khoảng 9.117 tỷ; với P/B 1,35, giá trị khoảng 26,6 nghìn (−20%). Tăng trưởng tín dụng 23%/năm trong lúc biên lãi giảm là dấu hiệu ngân hàng phải cho vay rẻ hoặc huy động đắt để giữ quy mô. Vốn chủ sở hữu cũng giảm khoảng 6.400 tỷ trong quý 2 (chia cổ tức tiền mặt lớn), làm mỏng bộ đệm vốn. Dấu hiệu cảnh báo: thu nhập lãi thuần quý 4 tiếp tục giảm hoặc nợ xấu tăng.",
+   "nguon": "Mô hình định giá của chúng tôi · số trên Vietcap IQ"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chưa đủ biên an toàn",
    "tone": "trung",
    "tieu_de": "Ngân hàng vận hành tốt, nhưng giá đã đi trước",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở ngang giá, kịch bản xấu thấp hơn giá khoảng 20%. Mua hợp lý hơn khi giá về khoảng 29.000đ (đủ 15% biên an toàn) hoặc khi thu nhập lãi thuần quay lại tăng cùng dư nợ. Luận điểm sai nếu thu nhập lãi thuần năm 2027 tăng trên 12% và phí dịch vụ giữ được mức quý 3 — khi đó P/B hiện tại là xứng đáng. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở ngang giá, kịch bản xấu thấp hơn giá khoảng 20%. Mức giá hấp dẫn hơn là khi giá về khoảng 29.000đ (đủ 15% biên an toàn) hoặc khi thu nhập lãi thuần quay lại tăng cùng dư nợ. Luận điểm mất hiệu lực nếu thu nhập lãi thuần năm 2027 tăng trên 12% và phí dịch vụ giữ được mức quý 3 — khi đó P/B hiện tại là xứng đáng. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -88,14 +88,14 @@
      "nguon": "Thị trường Tài chính Tiền tệ"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "3.562 tỷ",
      "ngoai": "LNST 3.561,5 tỷ (+28,9%)",
      "khop": "khop",
      "nguon": "Thị trường Tài chính Tiền tệ"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "8.362 tỷ",
      "ngoai": "LNST 9 tháng 8.361,4 tỷ (+8,7%)",
      "khop": "khop",
@@ -167,7 +167,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "9.117",
       "12.307",
@@ -251,7 +251,7 @@
    "Dự phòng 2026E ±20% ↔ ±2,0 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -302,5 +302,14 @@
    12307
   ],
   "buoc_ln": 250
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "LPBank chốt danh sách cổ đông ngày 7/1/2027 để lấy ý kiến về phương án tăng vốn điều lệ.",
+   "tac_dong": "Chưa có tỷ lệ và giá phát hành nên chưa đổi mô hình. Cần xem lại khi có phương án cụ thể.",
+   "nguon": "Index.vn 23/12/2026",
+   "url": "https://index.vn/tin-tuc/lp-bank-chuan-bi-lay-y-kien-co-dong-ve-phuong-an-tang-von-dieu-le"
+  }
+ ]
 }

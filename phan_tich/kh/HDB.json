@@ -2,17 +2,17 @@
  "ma": "HDB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "ROE 23% nhưng nợ xấu 3,4% và bao phủ chỉ 46% — lợi nhuận đang được trả trước bằng bộ đệm dự phòng",
- "mot_cau": "HDBank tăng lãi nhanh, nhưng nợ xấu gần như gấp đôi trong 9 tháng trong khi dự phòng không theo kịp. NSI định giá thấp hơn giá hiện tại vì cho rằng chi phí dự phòng sẽ phải tăng mạnh.",
+ "mot_cau": "HDBank tăng lãi nhanh, nhưng nợ xấu gần như gấp đôi trong 9 tháng trong khi dự phòng không theo kịp. Chúng tôi định giá thấp hơn giá hiện tại vì cho rằng chi phí dự phòng sẽ phải tăng mạnh.",
  "muc": {
   "A": {
    "so": "3,4%",
    "nhan": "tỷ lệ nợ xấu (đầu năm 2,43%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — nợ xấu tăng 85%, bao phủ giảm",
-   "noi_dung": "Lãi trước thuế 9 tháng 18.379 tỷ (+24,2%), quý 3 khoảng 5.191 tỷ — khớp giữa kho dữ liệu NSI và công bố của ngân hàng; mới đạt 61% kế hoạch 30.100 tỷ. Điểm đáng lo: nợ xấu tăng 85% từ đầu năm lên 24.642 tỷ (tỷ lệ 3,4%), nợ nhóm 2 tăng 48% lên 27.821 tỷ, trong khi tỷ lệ bao phủ nợ xấu giảm từ 54,8% xuống 46% — thuộc nhóm mỏng nhất hệ thống. Ở ngân hàng mẹ, nợ xấu hình thành mới quý 3 khoảng 6.200 tỷ, cao nhất lịch sử. Biên lãi thuần ngân hàng mẹ giảm từ 3,4% xuống 2,9% vì chi phí vốn tăng nhanh hơn lợi suất.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VNBA · Viettimes · 24hmoney"
+   "tieu_de": "Nợ xấu tăng 85%, bao phủ giảm",
+   "noi_dung": "Lãi trước thuế 9 tháng 18.379 tỷ (+24,2%), quý 3 khoảng 5.191 tỷ; mới đạt 61% kế hoạch 30.100 tỷ. Điểm đáng lo: nợ xấu tăng 85% từ đầu năm lên 24.642 tỷ (tỷ lệ 3,4%), nợ nhóm 2 tăng 48% lên 27.821 tỷ, trong khi tỷ lệ bao phủ nợ xấu giảm từ 54,8% xuống 46% — thuộc nhóm mỏng nhất hệ thống. Ở ngân hàng mẹ, nợ xấu hình thành mới quý 3 khoảng 6.200 tỷ, cao nhất lịch sử. Biên lãi thuần ngân hàng mẹ giảm từ 3,4% xuống 2,9% vì chi phí vốn tăng nhanh hơn lợi suất.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VNBA · Viettimes · 24hmoney"
   },
   "B": {
    "so": "1,14 triệu tỷ",
@@ -26,38 +26,38 @@
    "so": "~11.700 tỷ",
    "nhan": "lãi trước thuế quý 4 cần có để đạt kế hoạch",
    "tone": "xau",
-   "tieu_de": "Mốc gần: kế hoạch năm đòi quý 4 gấp đôi quý 3",
-   "noi_dung": "Để đạt kế hoạch 30.100 tỷ, quý 4 cần lãi trước thuế khoảng 11.700 tỷ, hơn gấp đôi quý 3; ban lãnh đạo vẫn tự tin, nhưng Vietcap đánh giá ngân hàng sẽ gặp thách thức. Mô hình NSI thận trọng hơn: lãi cổ đông quý 4 khoảng 4.900 tỷ. Phần chênh có thể đến từ IPO HDS (lãi một lần) — nếu vậy, đó là lợi nhuận không lặp lại. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +12% nhưng dự phòng tăng lên khoảng 14.418 tỷ (2026E 9.612 tỷ) để đưa bao phủ về mức an toàn hơn, nên lãi cổ đông khoảng 18.271 tỷ.",
-   "nguon": "24hmoney (Vietcap) · Mô hình NSI"
+   "tieu_de": "Kế hoạch năm đòi quý 4 gấp đôi quý 3",
+   "noi_dung": "Để đạt kế hoạch 30.100 tỷ, quý 4 cần lãi trước thuế khoảng 11.700 tỷ, hơn gấp đôi quý 3; ban lãnh đạo vẫn tự tin, nhưng Vietcap đánh giá ngân hàng sẽ gặp thách thức. Mô hình của chúng tôi thận trọng hơn: LNST công ty mẹ quý 4 khoảng 4.900 tỷ. Phần chênh có thể đến từ IPO HDS (lãi một lần) — nếu vậy, đó là lợi nhuận không lặp lại. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi thuần +12% nhưng dự phòng tăng lên khoảng 14.418 tỷ (2026E 9.612 tỷ) để đưa bao phủ về mức an toàn hơn, nên LNST công ty mẹ khoảng 18.271 tỷ.",
+   "nguon": "24hmoney (Vietcap) · Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "−17%",
    "nhan": "giá trị hợp lý 17,2 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 1,4 chưa phản ánh rủi ro nợ xấu",
-   "noi_dung": "Ở giá tham chiếu 20.650đ (10/12), HDB bằng khoảng 1,42 lần sổ sách (P/B) và 7 lần lãi 4 quý (P/E). NSI định giá bằng P/B gắn với khả năng sinh lời: vì rủi ro nợ xấu, chi phí vốn đặt ở 17,5% (cao hơn ngân hàng lớn khác), ROE 2027 sau dự phòng cao hơn cho P/B khoảng 0,95, nhân sổ sách cuối 2027 khoảng 18.054đ/cp = 17,2 nghìn, thấp hơn giá khoảng 17%. Thị trường đang định giá HDB như một ngân hàng có chất lượng tài sản bình thường.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 20.650đ (10/12), HDB bằng khoảng 1,42 lần sổ sách (P/B) và 7 lần lãi 4 quý (P/E). Chúng tôi định giá bằng P/B gắn với khả năng sinh lời: vì rủi ro nợ xấu, chi phí vốn đặt ở 17,5% (cao hơn ngân hàng lớn khác), ROE 2027 sau dự phòng cao hơn cho P/B khoảng 0,95, nhân sổ sách cuối 2027 khoảng 18.054đ/cp = 17,2 nghìn, thấp hơn giá khoảng 17%. Thị trường đang định giá HDB như một ngân hàng có chất lượng tài sản bình thường.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "12,0 nghìn",
    "nhan": "giá trị nếu phải trích lập mạnh (−42%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: dự phòng phải tăng gấp đôi",
-   "noi_dung": "Kịch bản xấu: để đưa bao phủ nợ xấu về khoảng 70%, dự phòng 2027 lên khoảng 19.224 tỷ (gấp đôi 2026), thu nhập lãi chỉ +6% — lãi khoảng 12.629 tỷ; với P/B 0,7, giá trị khoảng 12,0 nghìn (−42%). Rủi ro thứ hai là quản trị: dư nợ cho các bên liên quan lớn. Rủi ro thứ ba là biên lãi tiếp tục giảm vì ngân hàng phải huy động đắt để tăng trưởng nhanh. Dấu hiệu cần lo: nợ xấu vượt 4% hoặc bao phủ dưới 40%.",
-   "nguon": "Mô hình NSI · Viettimes"
+   "noi_dung": "Kịch bản xấu: để đưa bao phủ nợ xấu về khoảng 70%, dự phòng 2027 lên khoảng 19.224 tỷ (gấp đôi 2026), thu nhập lãi chỉ +6% — lãi khoảng 12.629 tỷ; với P/B 0,7, giá trị khoảng 12,0 nghìn (−42%). Rủi ro thứ hai là quản trị: dư nợ cho các bên liên quan lớn. Rủi ro thứ ba là biên lãi tiếp tục giảm vì ngân hàng phải huy động đắt để tăng trưởng nhanh. Dấu hiệu cảnh báo: nợ xấu vượt 4% hoặc bao phủ dưới 40%.",
+   "nguon": "Mô hình định giá của chúng tôi · Viettimes"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "tránh",
+   "nhan": "rủi ro cao",
    "tone": "xau",
    "tieu_de": "Lợi nhuận đẹp nhưng bộ đệm quá mỏng",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 17%, kịch bản xấu thấp hơn 42%. Ngay cả kịch bản tốt (22,3 nghìn) cũng chỉ cao hơn giá khoảng 8%. Luận điểm sai nếu nợ xấu giảm về dưới 2,5% và bao phủ tăng trên 60% trong khi lợi nhuận vẫn tăng — khi đó thị trường đúng khi trả P/B 1,4. Cổ đông đang nắm giữ nên theo dõi sát tỷ lệ bao phủ mỗi quý thay vì nhìn lợi nhuận. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 17%, kịch bản xấu thấp hơn 42%. Ngay cả kịch bản tốt (22,3 nghìn) cũng chỉ cao hơn giá khoảng 8%. Luận điểm mất hiệu lực nếu nợ xấu giảm về dưới 2,5% và bao phủ tăng trên 60% trong khi lợi nhuận vẫn tăng — khi đó thị trường đúng khi trả P/B 1,4. Cổ đông đang nắm giữ nên theo dõi sát tỷ lệ bao phủ mỗi quý thay vì nhìn lợi nhuận. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -86,17 +86,18 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "3.852 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "14.174 tỷ",
      "ngoai": "LNST 9 tháng 14.765 tỷ (+25%)",
-     "khop": "khop",
-     "nguon": "Viettimes"
+     "khop": "chu_y",
+     "nguon": "Viettimes",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -170,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "12.629",
       "18.271",
@@ -248,7 +249,7 @@
    "Dự phòng 2026E ±20% ↔ ±1,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -299,5 +300,14 @@
    18271
   ],
   "buoc_ln": 250
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "IPO công ty chứng khoán HDS hoàn tất: bán gần 121,8 triệu cổ phiếu, thu hơn 4.737 tỷ. HDBank còn giữ khoảng 75%.",
+   "tac_dong": "Mốc IPO đã xong. Nợ xấu và tỷ lệ bao phủ, hai điểm quyết định đánh giá, chưa có số mới.",
+   "nguon": "Tin nhanh Chứng khoán · Elibook 24/12/2026",
+   "url": "https://www.tinnhanhchungkhoan.vn/ipo-van-soi-dong-post403512.html"
+  }
+ ]
 }

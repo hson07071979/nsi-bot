@@ -2,17 +2,17 @@
  "ma": "CEO",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
- "tieu_de": "Lãi đều nhưng nhỏ, ROE khoảng 3% — đang dồn hàng nghìn tỷ vào dự án, tiền kinh doanh 9 tháng âm gần 3.000 tỷ",
- "mot_cau": "CEO Group có quỹ đất lớn ở Hà Nội, Phú Quốc và Vân Đồn, đang tăng tốc đầu tư dự án mới. Lãi hiện tại nhỏ so với vốn và giá cổ phiếu vẫn ở quanh sổ sách — cao hơn giá trị hợp lý của NSI.",
+ "nguoi_viet": "Claude (Opus 5.5)",
+ "tieu_de": "Lãi đều nhưng nhỏ, ROE khoảng 3% — đang dồn hàng nghìn tỷ vào dự án, dòng tiền kinh doanh 9 tháng âm gần 3.000 tỷ",
+ "mot_cau": "CEO Group có quỹ đất lớn ở Hà Nội, Phú Quốc và Vân Đồn, đang tăng tốc đầu tư dự án mới. Lãi hiện tại nhỏ so với vốn và giá cổ phiếu vẫn ở quanh sổ sách — cao hơn giá trị hợp lý của chúng tôi.",
  "muc": {
   "A": {
    "so": "~3.000 tỷ",
-   "nhan": "tiền kinh doanh âm 9 tháng",
+   "nhan": "dòng tiền kinh doanh âm 9 tháng",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi giảm, tiền chảy ra mạnh",
-   "noi_dung": "Quý 3 doanh thu 266 tỷ (+10%), lãi sau thuế khoảng 40,9 tỷ (−13%), lãi thuộc cổ đông khoảng 40,4 tỷ — thấp nhất 5 quý; 9 tháng lãi sau thuế khoảng 188 tỷ, đạt 63% kế hoạch 300 tỷ nhưng doanh thu mới đạt 33% kế hoạch 3.000 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Biên lãi gộp giảm từ khoảng 35% xuống 25,1%. Hàng tồn kho tăng từ gần 1.500 lên 3.775 tỷ, nợ vay tăng hơn 2.400 tỷ, và tiền kinh doanh 9 tháng âm gần 3.000 tỷ — tiền mặt chỉ còn khoảng 164 tỷ. Quý 2 lãi được hỗ trợ bởi hoàn nhập thuế hoãn lại.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp Luật · Đại biểu Nhân dân · Stockbiz"
+   "tieu_de": "Lãi giảm, tiền chảy ra mạnh",
+   "noi_dung": "Quý 3 doanh thu 266 tỷ (+10%), lãi sau thuế khoảng 40,9 tỷ (−13%), LNST công ty mẹ khoảng 40,4 tỷ — thấp nhất 5 quý; 9 tháng lãi sau thuế khoảng 188 tỷ, đạt 63% kế hoạch 300 tỷ nhưng doanh thu mới đạt 33% kế hoạch 3.000 tỷ. Biên lãi gộp giảm từ khoảng 35% xuống 25,1%. Hàng tồn kho tăng từ gần 1.500 lên 3.775 tỷ, nợ vay tăng hơn 2.400 tỷ, và dòng tiền kinh doanh 9 tháng âm gần 3.000 tỷ — tiền mặt chỉ còn khoảng 164 tỷ. Quý 2 lãi được hỗ trợ bởi hoàn nhập thuế hoãn lại.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp Luật · Đại biểu Nhân dân · Stockbiz"
   },
   "B": {
    "so": ">700 ha",
@@ -27,37 +27,37 @@
    "nhan": "mở bán các dự án đang đầu tư",
    "tone": "trung",
    "tieu_de": "Mốc quyết định: khi nào \"thu hoạch\"",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 46 tỷ, ngang cùng kỳ. Năm 2027 mô hình cơ sở cho doanh thu +10%, biên gộp 31,2% — lãi khoảng 203 tỷ; kịch bản tốt (doanh thu +50% khi mở bán dự án lớn) khoảng 316 tỷ. Khoản đầu tư hơn 2.300 tỷ vào hàng tồn kho trong 9 tháng chỉ chuyển thành lợi nhuận khi dự án mở bán và bàn giao — thời điểm chưa rõ. Kế hoạch doanh thu 3.000 tỷ của năm 2026 khó đạt.",
-   "nguon": "Mô hình NSI · Đại biểu Nhân dân"
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 46 tỷ, ngang cùng kỳ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +10%, biên gộp 31,2% — lãi khoảng 203 tỷ; kịch bản tốt (doanh thu +50% khi mở bán dự án lớn) khoảng 316 tỷ. Khoản đầu tư hơn 2.300 tỷ vào hàng tồn kho trong 9 tháng chỉ chuyển thành lợi nhuận khi dự án mở bán và bàn giao — thời điểm chưa rõ. Kế hoạch doanh thu 3.000 tỷ của năm 2026 khó đạt.",
+   "nguon": "Mô hình định giá của chúng tôi · Đại biểu Nhân dân"
   },
   "D": {
    "so": "−19%",
    "nhan": "giá trị hợp lý 8,7 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 0,96 cho ROE khoảng 3%",
-   "noi_dung": "Ở giá tham chiếu 10.700đ (10/12), CEO bằng khoảng 0,96 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,04), nhưng tới 34 lần lãi 4 quý. Vì lãi bất động sản theo đợt, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 11.538đ/cp × 0,75 = 8,7 nghìn, thấp hơn giá khoảng 19%. P/B 0,75 phản ánh ROE khoảng 3% — thấp xa chi phí vốn — trong khi lịch sử định giá cao của CEO gắn với các giai đoạn thị trường bất động sản sôi động.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 10.700đ (10/12), CEO bằng khoảng 0,96 lần sổ sách (P/B), dưới mức thấp 10% lịch sử (1,04), nhưng tới 34 lần lãi 4 quý. Vì lãi bất động sản theo đợt, chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 11.538đ/cp × 0,75 = 8,7 nghìn, thấp hơn giá khoảng 19%. P/B 0,75 phản ánh ROE khoảng 3% — thấp xa chi phí vốn — trong khi lịch sử định giá cao của CEO gắn với các giai đoạn thị trường bất động sản sôi động.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "5,7 nghìn",
    "nhan": "giá trị nếu dự án chậm (−47%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: dòng tiền và nợ vay tăng nhanh",
-   "noi_dung": "Kịch bản xấu: mở bán chậm, doanh thu 2027 giảm 30% — lãi khoảng 113 tỷ; với P/B 0,5, giá trị khoảng 5,7 nghìn (−47%). Rủi ro chính là dòng tiền: tiền mặt gần cạn, nợ vay dài hạn tăng từ khoảng 350 lên 2.549 tỷ chỉ trong 6 tháng, trong khi dự án chưa bán. Nếu thị trường nghỉ dưỡng chậm lại, công ty phải vay thêm hoặc phát hành cổ phiếu. Dấu hiệu cần lo: tiền kinh doanh tiếp tục âm và vay tăng thêm ở quý 4.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: mở bán chậm, doanh thu 2027 giảm 30% — lãi khoảng 113 tỷ; với P/B 0,5, giá trị khoảng 5,7 nghìn (−47%). Rủi ro chính là dòng tiền: tiền mặt gần cạn, nợ vay dài hạn tăng từ khoảng 350 lên 2.549 tỷ chỉ trong 6 tháng, trong khi dự án chưa bán. Nếu thị trường nghỉ dưỡng chậm lại, công ty phải vay thêm hoặc phát hành cổ phiếu. Dấu hiệu cảnh báo: dòng tiền kinh doanh tiếp tục âm và vay tăng thêm ở quý 4.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
    "nhan": "chờ",
    "tone": "xau",
    "tieu_de": "Quỹ đất tốt, nhưng đang ở giai đoạn đốt tiền",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 19%, kịch bản tốt khoảng 11,7 nghìn (+9%), kịch bản xấu khoảng 5,7 nghìn (−47%). Tỷ lệ lời/lỗ chưa thuận lợi khi công ty đang dồn tiền vào dự án mà chưa thấy doanh số. Luận điểm sai nếu công ty mở bán thành công một dự án lớn trong 2027 với tiền khách trả trước trên 1.500 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 19%, kịch bản tốt khoảng 11,7 nghìn (+9%), kịch bản xấu khoảng 5,7 nghìn (−47%). Tỷ lệ lời/lỗ chưa thuận lợi khi công ty đang dồn tiền vào dự án mà chưa thấy doanh số. Luận điểm mất hiệu lực nếu công ty mở bán thành công một dự án lớn trong 2027 với tiền khách trả trước trên 1.500 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -83,29 +83,32 @@
      "chi_tieu": "Nợ vay 30/9/2026",
      "nsi": "2.859 tỷ",
      "ngoai": "Tăng >2.400 tỷ",
-     "khop": "khop",
-     "nguon": "Đại biểu Nhân dân"
+     "khop": "chu_y",
+     "nguon": "Đại biểu Nhân dân",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "41 tỷ",
      "ngoai": "~40,4 tỷ",
      "khop": "khop",
      "nguon": "Đại biểu Nhân dân"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "146 tỷ",
      "ngoai": "LNST 9 tháng ~188 tỷ (+27%), 63% kế hoạch",
-     "khop": "khop",
-     "nguon": "Mekong ASEAN"
+     "khop": "chu_y",
+     "nguon": "Mekong ASEAN",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.855 tỷ",
      "ngoai": "9 tháng âm gần 3.000 tỷ",
-     "khop": "khop",
-     "nguon": "Đại biểu Nhân dân"
+     "khop": "chu_y",
+     "nguon": "Đại biểu Nhân dân",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -152,7 +155,7 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "Tiền kinh doanh ngừng âm",
+    "dieu_kien": "Dòng tiền kinh doanh ngừng âm",
     "tac_dong": "P/B ±0,1 ↔ ±1,2 nghìn/cp",
     "neu_tre": "Không trễ được."
    },
@@ -172,7 +175,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "113",
       "203",
@@ -234,7 +237,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

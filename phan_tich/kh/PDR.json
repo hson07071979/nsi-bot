@@ -2,17 +2,17 @@
  "ma": "PDR",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Doanh thu gần như bằng 0 trong ba quý, nợ vay tăng gấp đôi vì Thủ Thiêm — giá cao hơn giá trị hợp lý",
- "mot_cau": "Phát Đạt đang chuyển hướng sang dự án lớn ở Thủ Thiêm cùng Lotte, nhưng dự án này mất nhiều năm mới có tiền về. Trong lúc chờ, lãi chủ yếu đến từ bán bớt dự án và nợ vay tăng mạnh; NSI định giá thấp hơn giá hiện tại.",
+ "mot_cau": "Phát Đạt đang chuyển hướng sang dự án lớn ở Thủ Thiêm cùng Lotte, nhưng dự án này mất nhiều năm mới có tiền về. Trong lúc chờ, lãi chủ yếu đến từ bán bớt dự án và nợ vay tăng mạnh; chúng tôi định giá thấp hơn giá hiện tại.",
  "muc": {
   "A": {
    "so": "23,9 tỷ",
    "nhan": "doanh thu quý 3 (−95%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — lãi nhờ bán dự án, hoạt động chính gần như đứng",
-   "noi_dung": "Quý 3 doanh thu chỉ 23,9 tỷ (−95,3%), lãi gộp gần 3 tỷ, lãi sau thuế 13,7 tỷ (−84%) — thấp nhất 14 quý; lãi cổ đông trong kho dữ liệu NSI khoảng 10 tỷ. 9 tháng lãi khoảng 232 tỷ, đạt 27% kế hoạch, chủ yếu từ chuyển nhượng cổ phần dự án Thuận An. Chi phí tài chính 9 tháng 716,7 tỷ (+249%) và chi phí quản lý tăng mạnh do trích lập phải thu khó đòi. Nợ vay cuối quý 3 khoảng 13.638 tỷ, tăng gấp đôi trong một quý, vượt vốn chủ khoảng 12.600 tỷ; tiền kinh doanh quý 3 dương khoảng 2.425 tỷ nhờ tiền khách trả trước.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Báo Pháp Luật · Viettimes"
+   "tieu_de": "Lãi nhờ bán dự án, hoạt động chính gần như đứng",
+   "noi_dung": "Quý 3 doanh thu chỉ 23,9 tỷ (−95,3%), lãi gộp gần 3 tỷ, lãi sau thuế 13,7 tỷ (−84%) — thấp nhất 14 quý; LNST công ty mẹ theo Vietcap IQ khoảng 10 tỷ. 9 tháng lãi khoảng 232 tỷ, đạt 27% kế hoạch, chủ yếu từ chuyển nhượng cổ phần dự án Thuận An. Chi phí tài chính 9 tháng 716,7 tỷ (+249%) và chi phí quản lý tăng mạnh do trích lập phải thu khó đòi. Nợ vay cuối quý 3 khoảng 13.638 tỷ, tăng gấp đôi trong một quý, vượt vốn chủ khoảng 12.600 tỷ; dòng tiền kinh doanh quý 3 dương khoảng 2.425 tỷ nhờ tiền khách trả trước.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Báo Pháp Luật · Viettimes"
   },
   "B": {
    "so": "Thủ Thiêm",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~80 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: Bắc Hà Thanh và The EverRich",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 80 tỷ (cùng kỳ 314 tỷ). Năm 2027 mô hình cơ sở cho doanh thu +50% từ nền rất thấp và thu nhập tài chính – khác khoảng 866 tỷ — lãi cổ đông chỉ khoảng 96 tỷ vì chi phí lãi vay lớn. Dự án Thủ Thiêm chỉ mang lại doanh thu sau 2029, trong khi chi phí lãi vay phát sinh ngay. Lợi nhuận các năm tới vì vậy phụ thuộc vào việc tiếp tục bán dự án.",
-   "nguon": "Mô hình NSI · Viettimes"
+   "tieu_de": "Bắc Hà Thanh và The EverRich",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 80 tỷ (cùng kỳ 314 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu +50% từ nền rất thấp và thu nhập tài chính – khác khoảng 866 tỷ — LNST công ty mẹ chỉ khoảng 96 tỷ vì chi phí lãi vay lớn. Dự án Thủ Thiêm chỉ mang lại doanh thu sau 2029, trong khi chi phí lãi vay phát sinh ngay. Lợi nhuận các năm tới vì vậy phụ thuộc vào việc tiếp tục bán dự án.",
+   "nguon": "Mô hình định giá của chúng tôi · Viettimes"
   },
   "D": {
    "so": "−22%",
    "nhan": "giá trị hợp lý 8,3 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 0,84 vẫn chưa rẻ với ROE khoảng 4%",
-   "noi_dung": "Ở giá tham chiếu 10.650đ (10/12), PDR bằng khoảng 0,84 lần sổ sách (P/B), gần mức thấp 10% lịch sử (0,89), và 20 lần lãi 4 quý. NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 12.824đ/cp × 0,65 = 8,3 nghìn, thấp hơn giá khoảng 22%. P/B 0,65 phản ánh ROE khoảng 4%, nợ vay gấp hơn 1 lần vốn chủ và rủi ro trích lập phải thu; mức này tương đương các doanh nghiệp bất động sản có lãi chủ yếu từ bán dự án.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 10.650đ (10/12), PDR bằng khoảng 0,84 lần sổ sách (P/B), gần mức thấp 10% lịch sử (0,89), và 20 lần lãi 4 quý. Chúng tôi định giá bằng P/B: sổ sách cuối 2027 khoảng 12.824đ/cp × 0,65 = 8,3 nghìn, thấp hơn giá khoảng 22%. P/B 0,65 phản ánh ROE khoảng 4%, nợ vay gấp hơn 1 lần vốn chủ và rủi ro trích lập phải thu; mức này tương đương các doanh nghiệp bất động sản có lãi chủ yếu từ bán dự án.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "5,7 nghìn",
    "nhan": "giá trị nếu bán hàng chậm và lỗ (−46%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ vay, chi phí lãi và phải thu",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, không có thương vụ bán dự án — lỗ khoảng 164 tỷ; với P/B 0,45, giá trị khoảng 5,7 nghìn (−46%). Nợ vay tăng lên khoảng 13.600 tỷ khiến chi phí lãi (tính vào kết quả hoặc vốn hóa vào dự án) đè nặng nhiều năm. Trích lập phải thu khó đòi cho thấy chất lượng tài sản cần theo dõi. Dấu hiệu cần lo: lỗ quý hoặc thêm khoản trích lập lớn.",
-   "nguon": "Mô hình NSI · 24hmoney"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 30%, không có thương vụ bán dự án — lỗ khoảng 164 tỷ; với P/B 0,45, giá trị khoảng 5,7 nghìn (−46%). Nợ vay tăng lên khoảng 13.600 tỷ khiến chi phí lãi (tính vào kết quả hoặc vốn hóa vào dự án) đè nặng nhiều năm. Trích lập phải thu khó đòi cho thấy chất lượng tài sản cần theo dõi. Dấu hiệu cảnh báo: lỗ quý hoặc thêm khoản trích lập lớn.",
+   "nguon": "Mô hình định giá của chúng tôi · 24hmoney"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Quỹ đất tốt nhưng xa — giá chưa phản ánh rủi ro nợ",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 22%, kịch bản tốt khoảng 11,2 nghìn chỉ cao hơn giá khoảng 5%. Tỷ lệ lời/lỗ không thuận lợi khi lãi gần như phụ thuộc vào thương vụ bán dự án. Luận điểm sai nếu năm 2027 bàn giao lớn ở Bắc Hà Thanh và The EverRich đưa lãi vượt 400 tỷ, hoặc nợ vay giảm dưới 9.000 tỷ — khi đó P/B 0,85 là hợp lý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 22%, kịch bản tốt khoảng 11,2 nghìn chỉ cao hơn giá khoảng 5%. Tỷ lệ lời/lỗ không thuận lợi khi lãi gần như phụ thuộc vào thương vụ bán dự án. Luận điểm mất hiệu lực nếu năm 2027 bàn giao lớn ở Bắc Hà Thanh và The EverRich đưa lãi vượt 400 tỷ, hoặc nợ vay giảm dưới 9.000 tỷ — khi đó P/B 0,85 là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -74,10 +74,11 @@
     },
     {
      "chi_tieu": "Biên lãi gộp Q3",
-     "nsi": "12,5%",
+     "nsi": "11,0%",
      "ngoai": "Lãi gộp ~3 tỷ",
-     "khop": "khop",
-     "nguon": "Viettimes"
+     "khop": "chu_y",
+     "nguon": "Viettimes",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -87,22 +88,23 @@
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "10 tỷ",
      "ngoai": "LNST 13,7 tỷ (−84%)",
      "khop": "chu_y",
      "nguon": "24hmoney",
-     "ghi": "Kho NSI là lãi cổ đông mẹ ~10 tỷ."
+     "ghi": "Số trên Vietcap IQ là LNST công ty mẹ ~10 tỷ."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "223 tỷ",
      "ngoai": "9 tháng ~232 tỷ, 27% kế hoạch",
-     "khop": "khop",
-     "nguon": "Báo Pháp Luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-1.313 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -172,7 +174,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "-164",
       "96",
@@ -234,7 +236,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±1,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

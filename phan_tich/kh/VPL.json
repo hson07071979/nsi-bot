@@ -2,17 +2,17 @@
  "ma": "VPL",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng gấp 6,6 lần nhưng phần lớn từ thu nhập tài chính — P/E khoảng 50 vẫn đắt so với lợi nhuận vận hành",
- "mot_cau": "Vinpearl đang hưởng lợi rõ từ du lịch phục hồi, công suất phòng tăng mạnh. Nhưng một phần lớn lợi nhuận không đến từ khách sạn, và tài sản, nợ vay đang tăng rất nhanh; giá cổ phiếu cao hơn nhiều so với giá trị NSI ước tính.",
+ "mot_cau": "Vinpearl đang hưởng lợi rõ từ du lịch phục hồi, công suất phòng tăng mạnh. Nhưng một phần lớn lợi nhuận không đến từ khách sạn, và tài sản, nợ vay đang tăng rất nhanh; giá cổ phiếu cao hơn nhiều so với giá trị chúng tôi ước tính.",
  "muc": {
   "A": {
    "so": "2.829 tỷ",
    "nhan": "lãi sau thuế 9 tháng (×6,6)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — lãi tăng mạnh, nhưng chất lượng cần xem kỹ",
-   "noi_dung": "Quý 3 doanh thu 3.891 tỷ (+26%), lãi khoảng 650 tỷ; 9 tháng lãi sau thuế 2.829 tỷ (gấp 6,6 lần), đạt 94% kế hoạch 3.000 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Lãi gộp 9 tháng chỉ khoảng 3.240 tỷ trong khi lãi trước thuế khoảng 3.285 tỷ — tức phần lớn lợi nhuận đến từ thu nhập tài chính và các khoản ngoài hoạt động chính (quý 1 riêng lãi trước thuế 1.819 tỷ). Tổng tài sản tăng hơn 42.000 tỷ lên 129.009 tỷ trong 9 tháng; vay dài hạn tăng từ khoảng 5.700 lên 18.800 tỷ. Mảng bất động sản còn ghi nhận doanh thu âm do nghĩa vụ hỗ trợ lãi suất cho shophouse Nha Trang.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · Znews · Viettimes"
+   "tieu_de": "Lãi tăng mạnh, nhưng chất lượng cần xem kỹ",
+   "noi_dung": "Quý 3 doanh thu 3.891 tỷ (+26%), lãi khoảng 650 tỷ; 9 tháng lãi sau thuế 2.829 tỷ (gấp 6,6 lần), đạt 94% kế hoạch 3.000 tỷ. Lãi gộp 9 tháng chỉ khoảng 3.240 tỷ trong khi lãi trước thuế khoảng 3.285 tỷ — tức phần lớn lợi nhuận đến từ thu nhập tài chính và các khoản ngoài hoạt động chính (quý 1 riêng lãi trước thuế 1.819 tỷ). Tổng tài sản tăng hơn 42.000 tỷ lên 129.009 tỷ trong 9 tháng; vay dài hạn tăng từ khoảng 5.700 lên 18.800 tỷ. Mảng bất động sản còn ghi nhận doanh thu âm do nghĩa vụ hỗ trợ lãi suất cho shophouse Nha Trang.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · Znews · Viettimes"
   },
   "B": {
    "so": "64%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~1.140 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: mùa cao điểm và Cần Giờ",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.144 tỷ (cùng kỳ 674 tỷ) — cao, dựa vào mùa cao điểm cuối năm và thu nhập tài chính. Năm 2027 mô hình cơ sở cho doanh thu +12%, biên gộp 30,3% và thu nhập tài chính – khác khoảng 1.450 tỷ (giảm một nửa so với 2026) — lãi cổ đông khoảng 2.902 tỷ. VNDS kỳ vọng công suất phòng 70–73% và giá phòng tăng 12–13% năm 2026–2027. Chi phí khấu hao, lãi vay của các dự án mới (Cần Giờ, Mỹ Lâm) sẽ tăng dần.",
-   "nguon": "Mô hình NSI · Stockbiz (VNDS)"
+   "tieu_de": "Mùa cao điểm và Cần Giờ",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.144 tỷ (cùng kỳ 674 tỷ) — cao, dựa vào mùa cao điểm cuối năm và thu nhập tài chính. Năm 2027 kịch bản cơ sở dự phóng doanh thu +12%, biên gộp 30,3% và thu nhập tài chính – khác khoảng 1.450 tỷ (giảm một nửa so với 2026) — LNST công ty mẹ khoảng 2.902 tỷ. VNDS kỳ vọng công suất phòng 70–73% và giá phòng tăng 12–13% năm 2026–2027. Chi phí khấu hao, lãi vay của các dự án mới (Cần Giờ, Mỹ Lâm) sẽ tăng dần.",
+   "nguon": "Mô hình định giá của chúng tôi · Stockbiz (VNDS)"
   },
   "D": {
    "so": "−72%",
    "nhan": "giá trị hợp lý 29,1 nghìn",
    "tone": "xau",
    "tieu_de": "P/E 53 — kể cả lịch sử ngắn cũng cao",
-   "noi_dung": "Ở giá tham chiếu 103.100đ (10/12), VPL khoảng 53 lần lãi 4 quý (P/E) và 4 lần sổ sách. NSI định giá trên lãi 2027 cơ sở khoảng 1.618đ/cp nhân P/E 18 — mức hợp lý cho doanh nghiệp du lịch tăng trưởng tốt: giá trị 29,1 nghìn, thấp hơn giá khoảng 72%. P/E lịch sử (47–64) chỉ có từ khi niêm yết gần đây, phản ánh lượng cổ phiếu tự do ít và kỳ vọng hệ sinh thái Vingroup. Ngay cả kịch bản tốt (P/E 22, lãi khoảng 4.610 tỷ) cũng chỉ cho khoảng 56,6 nghìn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 103.100đ (10/12), VPL khoảng 53 lần lãi 4 quý (P/E) và 4 lần sổ sách. Chúng tôi định giá trên lãi 2027 cơ sở khoảng 1.618đ/cp nhân P/E 18 — mức hợp lý cho doanh nghiệp du lịch tăng trưởng tốt: giá trị 29,1 nghìn, thấp hơn giá khoảng 72%. P/E lịch sử (47–64) chỉ có từ khi niêm yết gần đây, phản ánh lượng cổ phiếu tự do ít và kỳ vọng hệ sinh thái Vingroup. Ngay cả kịch bản tốt (P/E 22, lãi khoảng 4.610 tỷ) cũng chỉ cho khoảng 56,6 nghìn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "9,8 nghìn",
    "nhan": "giá trị nếu du lịch chững lại (−90%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: định giá, nợ vay và giao dịch tập đoàn",
-   "noi_dung": "Kịch bản xấu: du lịch chững, doanh thu 2027 chỉ +5%, biên gộp 28,3%, không còn thu nhập tài chính lớn — lãi khoảng 1.251 tỷ; với P/E 14, giá trị khoảng 9,8 nghìn (−90%). Con số cực đoan cho thấy giá hiện tại dựa nhiều vào kỳ vọng hơn lợi nhuận. Cổ phiếu VPL được dùng làm tài sản bảo đảm cho trái phiếu quốc tế của Vingroup — áp lực bán có thể xuất hiện nếu tập đoàn cần vốn. Dấu hiệu cần lo: công suất phòng giảm hoặc vay nợ tăng tiếp nhanh hơn doanh thu.",
-   "nguon": "Mô hình NSI · Znews"
+   "noi_dung": "Kịch bản xấu: du lịch chững, doanh thu 2027 chỉ +5%, biên gộp 28,3%, không còn thu nhập tài chính lớn — lãi khoảng 1.251 tỷ; với P/E 14, giá trị khoảng 9,8 nghìn (−90%). Con số cực đoan cho thấy giá hiện tại dựa nhiều vào kỳ vọng hơn lợi nhuận. Cổ phiếu VPL được dùng làm tài sản bảo đảm cho trái phiếu quốc tế của Vingroup — áp lực bán có thể xuất hiện nếu tập đoàn cần vốn. Dấu hiệu cảnh báo: công suất phòng giảm hoặc vay nợ tăng tiếp nhanh hơn doanh thu.",
+   "nguon": "Mô hình định giá của chúng tôi · Znews"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Doanh nghiệp đang tốt lên, nhưng giá cách xa giá trị",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 72%, và kịch bản tốt khoảng 56,6 nghìn vẫn thấp hơn giá khoảng 45%. Người mua ở giá hiện tại đang trả cho tăng trưởng nhiều năm chưa xảy ra. Luận điểm sai nếu lợi nhuận từ khách sạn – vui chơi (không tính thu nhập tài chính) năm 2027 vượt 5.000 tỷ — khi đó P/E 20 cho giá trị khoảng 55.000đ, vẫn thấp hơn giá. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 72%, và kịch bản tốt khoảng 56,6 nghìn vẫn thấp hơn giá khoảng 45%. Người mua ở giá hiện tại đang trả cho tăng trưởng nhiều năm chưa xảy ra. Luận điểm mất hiệu lực nếu lợi nhuận từ khách sạn – vui chơi (không tính thu nhập tài chính) năm 2027 vượt 5.000 tỷ — khi đó P/E 20 cho giá trị khoảng 55.000đ, vẫn thấp hơn giá. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -85,21 +85,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "649 tỷ",
      "ngoai": "~650 tỷ",
      "khop": "khop",
      "nguon": "Znews"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.829 tỷ",
      "ngoai": "LNST 9 tháng 2.829 tỷ (×6,6), 94% kế hoạch",
      "khop": "khop",
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.868 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -177,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.251",
       "2.902",
@@ -239,7 +239,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±1,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {

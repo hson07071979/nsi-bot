@@ -2,17 +2,17 @@
  "ma": "DCL",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "17 phiên giảm sàn, mất hơn 70% từ 44.000đ sau khi bị cắt margin — doanh nghiệp lỗ, nợ vay 960 tỷ, tiền mặt khoảng 10 tỷ",
- "mot_cau": "Dược Cửu Long sản xuất thuốc và vỏ nang, doanh thu đi ngang nhưng lãi gần như mất hẳn và quý 3 lỗ. Giá cổ phiếu đã sập sau khi các công ty chứng khoán cắt cho vay ký quỹ; dù P/B chỉ khoảng 0,7, NSI vẫn thấy giá cao hơn giá trị hợp lý vì doanh nghiệp không tạo ra lợi nhuận.",
+ "mot_cau": "Dược Cửu Long sản xuất thuốc và vỏ nang, doanh thu đi ngang nhưng lãi gần như mất hẳn và quý 3 lỗ. Giá cổ phiếu đã sập sau khi các công ty chứng khoán cắt cho vay ký quỹ; dù P/B chỉ khoảng 0,7, chúng tôi vẫn thấy giá cao hơn giá trị hợp lý vì doanh nghiệp không tạo ra lợi nhuận.",
  "muc": {
   "A": {
    "so": "−18 tỷ",
-   "nhan": "lãi cổ đông quý 3 (lỗ)",
+   "nhan": "LNST công ty mẹ quý 3 (lỗ)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — doanh thu đi ngang, lãi biến mất",
-   "noi_dung": "Quý 3 doanh thu khoảng 339 tỷ (+19%) nhưng lỗ trước thuế 17 tỷ và lỗ cổ đông khoảng 18 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty (lỗ sau thuế 18,5 tỷ). 9 tháng doanh thu khoảng 950 tỷ, đi ngang, lãi gộp giảm 16% còn hơn 126 tỷ; 6 tháng lãi sau thuế giảm 98,5%. Nợ vay lên khoảng 960 tỷ (vay ngắn hạn 769 tỷ), chiếm hơn 88% tổng nợ. Tiền mặt chỉ còn khoảng 10,1 tỷ (−53% từ đầu năm).",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Pháp luật · vnbusiness"
+   "tieu_de": "Doanh thu đi ngang, lãi biến mất",
+   "noi_dung": "Quý 3 doanh thu khoảng 339 tỷ (+19%) nhưng lỗ trước thuế 17 tỷ và lỗ cổ đông khoảng 18 tỷ(lỗ sau thuế 18,5 tỷ). 9 tháng doanh thu khoảng 950 tỷ, đi ngang, lãi gộp giảm 16% còn hơn 126 tỷ; 6 tháng lãi sau thuế giảm 98,5%. Nợ vay lên khoảng 960 tỷ (vay ngắn hạn 769 tỷ), chiếm hơn 88% tổng nợ. Tiền mặt chỉ còn khoảng 10,1 tỷ (−53% từ đầu năm).",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Pháp luật · vnbusiness"
   },
   "B": {
    "so": "17 phiên",
@@ -24,47 +24,48 @@
   },
   "C": {
    "so": "~−1 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "xau",
-   "tieu_de": "Mốc gần: quý 4 và áp lực vốn lưu động",
-   "noi_dung": "Mô hình cho quý 4 gần hòa vốn (cùng kỳ lãi 4 tỷ), cả năm 2026 lỗ khoảng 19 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp 13,4% và chi phí lãi vay khoảng 32 tỷ — vẫn lỗ khoảng 6 tỷ. Biên gộp mảng dược khoảng 12–14% là quá mỏng để trả lãi vay gần 1.000 tỷ. Dự án nhà máy tiêu chuẩn EU-GMP có thể cải thiện biên nhưng cần thêm vốn, trong khi tiền mặt gần cạn.",
-   "nguon": "Mô hình NSI · Stockbiz"
+   "tieu_de": "Quý 4 và áp lực vốn lưu động",
+   "noi_dung": "Chúng tôi dự phóng quý 4 gần hòa vốn (cùng kỳ lãi 4 tỷ), cả năm 2026 lỗ khoảng 19 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, biên gộp 13,4% và chi phí lãi vay khoảng 32 tỷ — vẫn lỗ khoảng 6 tỷ. Biên gộp mảng dược khoảng 12–14% là quá mỏng để trả lãi vay gần 1.000 tỷ. Dự án nhà máy tiêu chuẩn EU-GMP có thể cải thiện biên nhưng cần thêm vốn, trong khi tiền mặt gần cạn.",
+   "nguon": "Mô hình định giá của chúng tôi · Stockbiz"
   },
   "D": {
    "so": "−12%",
    "nhan": "giá trị hợp lý 12,3 nghìn",
    "tone": "xau",
    "tieu_de": "P/B 0,68 vẫn chưa rẻ cho doanh nghiệp lỗ",
-   "noi_dung": "Ở giá 13.950đ trong mô hình (phiên 11/12 đóng cửa khoảng 13.000đ), DCL khoảng 0,68 lần sổ sách (P/B), dưới xa mức thấp 10% lịch sử (1,16). Nhưng các mức lịch sử hình thành khi công ty còn lãi; nay ROE âm. NSI định giá theo P/B 0,60 nhân sổ sách cuối 2027 khoảng 20.494đ/cp: giá trị 12,3 nghìn, thấp hơn giá mô hình khoảng 12% và thấp hơn giá 11/12 khoảng 5%. Không có P/E để so vì lợi nhuận âm.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá 13.950đ trong mô hình (phiên 11/12 đóng cửa khoảng 13.000đ), DCL khoảng 0,68 lần sổ sách (P/B), dưới xa mức thấp 10% lịch sử (1,16). Nhưng các mức lịch sử hình thành khi công ty còn lãi; nay ROE âm. Chúng tôi định giá theo P/B 0,60 nhân sổ sách cuối 2027 khoảng 20.494đ/cp: giá trị 12,3 nghìn, thấp hơn giá mô hình khoảng 12% và thấp hơn giá 11/12 khoảng 5%. Không có P/E để so vì lợi nhuận âm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
    "so": "9,1 nghìn",
    "nhan": "giá trị nếu lỗ kéo dài (−35%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: lỗ, thanh khoản, quản trị",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 11,4% — lỗ khoảng 33 tỷ; với P/B 0,45, giá trị khoảng 9,1 nghìn (−35%). Tiền mặt khoảng 10 tỷ so với nợ vay ngắn hạn 769 tỷ khiến công ty phụ thuộc hoàn toàn vào việc ngân hàng gia hạn. Công ty từng có sai phạm (cựu tổng giám đốc để ngoài sổ sách 3,8 triệu USD năm 2022), bị Cục Quản lý Dược phạt 189 triệu đồng tháng 7/2026 và không chia cổ tức. Dấu hiệu cần lo: lỗ quý 4 hoặc ngân hàng siết hạn mức.",
-   "nguon": "Mô hình NSI · Tinnhanhchungkhoan · Stockbiz"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 11,4% — lỗ khoảng 33 tỷ; với P/B 0,45, giá trị khoảng 9,1 nghìn (−35%). Tiền mặt khoảng 10 tỷ so với nợ vay ngắn hạn 769 tỷ khiến công ty phụ thuộc hoàn toàn vào việc ngân hàng gia hạn. Công ty từng có sai phạm (cựu tổng giám đốc để ngoài sổ sách 3,8 triệu USD năm 2022), bị Cục Quản lý Dược phạt 189 triệu đồng tháng 7/2026 và không chia cổ tức. Dấu hiệu cảnh báo: lỗ quý 4 hoặc ngân hàng siết hạn mức.",
+   "nguon": "Mô hình định giá của chúng tôi · Tinnhanhchungkhoan · Stockbiz"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không bắt đáy",
+   "nhan": "chưa có tín hiệu phục hồi",
    "tone": "xau",
    "tieu_de": "Giá giảm 70% không biến doanh nghiệp lỗ thành rẻ",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 12%, kịch bản tốt khoảng 15,7 nghìn (+13%), kịch bản xấu khoảng 9,1 nghìn (−35%). Chuỗi giảm sàn là do bán giải chấp, nên giá có thể bật mạnh khi lực bán cạn — nhưng đó là đầu cơ, không phải giá trị. Luận điểm này sai nếu công ty có lãi trở lại hai quý liên tiếp với biên gộp trên 15%, hoặc tái cơ cấu nợ dài hạn. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 12%, kịch bản tốt khoảng 15,7 nghìn (+13%), kịch bản xấu khoảng 9,1 nghìn (−35%). Chuỗi giảm sàn là do bán giải chấp, nên giá có thể bật mạnh khi lực bán cạn — nhưng đó là đầu cơ, không phải giá trị. Luận điểm này mất hiệu lực nếu công ty có lãi trở lại hai quý liên tiếp với biên gộp trên 15%, hoặc tái cơ cấu nợ dài hạn. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "339 tỷ",
      "ngoai": "9 tháng ~950 tỷ (đi ngang)",
-     "khop": "khop",
-     "nguon": "Báo Pháp luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi trước thuế Q3/2026",
@@ -74,10 +75,11 @@
     },
     {
      "chi_tieu": "Biên lãi gộp Q3",
-     "nsi": "11,8%",
+     "nsi": "11,7%",
      "ngoai": "9 tháng lãi gộp ~126 tỷ (−16%)",
-     "khop": "khop",
-     "nguon": "Báo Pháp luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -87,21 +89,22 @@
      "nguon": "Báo Pháp luật"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "-18 tỷ",
      "ngoai": "Lỗ 18,5 tỷ",
      "khop": "khop",
      "nguon": "Báo Pháp luật"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "-18 tỷ",
      "ngoai": "6 tháng LNST −98,5%",
-     "khop": "khop",
-     "nguon": "Stockbiz"
+     "khop": "chu_y",
+     "nguon": "Stockbiz",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "88 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -171,7 +174,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "-33",
       "-6",
@@ -233,7 +236,7 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
@@ -280,5 +283,15 @@
    -6
   ],
   "buoc_ln": 25
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-14",
+   "noi_dung": "Công ty giải trình lần thứ ba về chuỗi giảm sàn: thị trường giảm và các công ty chứng khoán hạ tỷ lệ cho vay ký quỹ, hoạt động nội bộ không có biến động bất thường.",
+   "tac_dong": "Giá thấp hơn giá trị hợp lý là do giá rơi, không phải do doanh nghiệp tốt lên. Luận điểm \"không mua khi giá giảm sâu\" giữ nguyên.",
+   "nguon": "VnEconomy 14/12/2026",
+   "url": "https://vneconomy.vn/dcl-giai-trinh-gia-co-phieu-giam-san-19-phien-mat-72-gia-tri.htm"
+  }
+ ],
+ "xem_lai": true
 }
