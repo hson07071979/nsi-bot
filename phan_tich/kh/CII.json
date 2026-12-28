@@ -296,5 +296,21 @@
    74
   ],
   "buoc_ln": 25
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "Giá chuyển đổi của hai lô trái phiếu (tối đa 4.500 tỷ) được giảm từ 12.500đ xuống 11.500đ cho đợt chuyển đổi 25/1/2027.",
+   "tac_dong": "Nếu chuyển đổi hết trong đợt này, số cổ phiếu tăng thêm khoảng 31 triệu so với phương án cũ. Đây là dấu hiệu \"tăng vốn pha loãng ở giá thấp\" đã nêu ở mục E. Thị giá 9.360đ thấp hơn cả giá chuyển đổi mới, nên khả năng trái chủ chuyển đổi không cao và áp lực nợ giảm chậm.",
+   "nguon": "VietTimes 12/2026",
+   "url": "https://viettimes.vn/cii-giam-gia-chuyen-doi-2-lo-trai-phieu-4500-ty-dong-trai-chu-duoc-nhan-them-co-phieu-post209950.html"
+  },
+  {
+   "ngay": "2026-12-23",
+   "noi_dung": "Phát hành xong 500 tỷ trái phiếu riêng lẻ kỳ hạn 3 năm. Tổng dư nợ theo VietTimes vượt 28.700 tỷ.",
+   "tac_dong": "Trái chiều với điều kiện nợ vay giảm dưới 20.000 tỷ trong bài.",
+   "nguon": "VietTimes 12/2026",
+   "url": "https://viettimes.vn/cii-tiep-tuc-huy-dong-von-trai-phieu-tong-du-no-vuot-28700-ty-dong-post209952.html"
+  }
+ ]
 }
