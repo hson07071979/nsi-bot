@@ -2,17 +2,17 @@
  "ma": "REE",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi đều khoảng 700 tỷ/quý từ điện, nước, văn phòng và cơ điện — P/E 10 thấp hơn mức thấp lịch sử",
- "mot_cau": "REE là tập đoàn hạ tầng có dòng tiền ổn định từ thủy điện, nước sạch và văn phòng cho thuê, nay thêm động lực từ mảng cơ điện. NSI thấy giá cổ phiếu thấp hơn giá trị hợp lý khoảng 24%.",
+ "mot_cau": "REE là tập đoàn hạ tầng có dòng tiền ổn định từ thủy điện, nước sạch và văn phòng cho thuê, nay thêm động lực từ mảng cơ điện. Chúng tôi thấy giá cổ phiếu thấp hơn giá trị hợp lý khoảng 24%.",
  "muc": {
   "A": {
    "so": "788 tỷ",
-   "nhan": "lãi cổ đông quý 3 (+17%)",
+   "nhan": "LNST công ty mẹ quý 3 (+17%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — doanh thu kỷ lục, lãi tăng có phần một lần",
-   "noi_dung": "Quý 3 doanh thu 3.270 tỷ (+28%, cao nhất lịch sử), lãi sau thuế khoảng 926 tỷ, lãi thuộc cổ đông 788 tỷ (+17%) — khớp giữa kho dữ liệu NSI và báo cáo công ty; 9 tháng lãi cổ đông vượt 2.100 tỷ. Mảng điện giữ lãi nhờ giá bán điện bình quân tăng khoảng 20%, chi phí tài chính giảm và có thêm lãi thoái vốn Thủy điện Sử Pán 2 — tức một phần tăng trưởng quý này không lặp lại. Mảng cơ điện (REE M&E) doanh thu 1.404 tỷ (+80%), lãi +62%, có hỗ trợ từ hoàn nhập dự phòng. Tiền kinh doanh dương đều các quý; vay dài hạn tăng lên khoảng 10.200 tỷ để đầu tư điện gió.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · 24hmoney · CafeF · Báo Pháp Luật"
+   "tieu_de": "Doanh thu kỷ lục, lãi tăng có phần một lần",
+   "noi_dung": "Quý 3 doanh thu 3.270 tỷ (+28%, cao nhất lịch sử), lợi nhuận sau thuế khoảng 926 tỷ, LNST công ty mẹ 788 tỷ (+17%); 9 tháng LNST công ty mẹ vượt 2.100 tỷ. Mảng điện giữ lãi nhờ giá bán điện bình quân tăng khoảng 20%, chi phí tài chính giảm và có thêm lãi thoái vốn Thủy điện Sử Pán 2 — tức một phần tăng trưởng quý này không lặp lại. Mảng cơ điện (REE M&E) doanh thu 1.404 tỷ (+80%), lãi +62%, có hỗ trợ từ hoàn nhập dự phòng. Dòng tiền kinh doanh dương đều các quý; vay dài hạn tăng lên khoảng 10.200 tỷ để đầu tư điện gió.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · 24hmoney · CafeF · Báo Pháp Luật"
   },
   "B": {
    "so": "3.204 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~830 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: điện gió mới và thủy văn 2027",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 832 tỷ (cùng kỳ 620 tỷ); kế hoạch năm là lãi sau thuế 2.814 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +6%, biên gộp 37,4% và thu nhập tài chính – liên kết khoảng 699 tỷ — lãi cổ đông khoảng 3.113 tỷ. Điện gió mới bổ sung sản lượng ổn định, bù cho rủi ro thủy văn; mảng cơ điện có lượng việc lớn cho 2027. Rủi ro gần là giá thị trường điện hạ nhiệt sau mức cao năm 2026.",
-   "nguon": "Mô hình NSI · Elibook"
+   "tieu_de": "Điện gió mới và thủy văn 2027",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 832 tỷ (cùng kỳ 620 tỷ); kế hoạch năm là lợi nhuận sau thuế 2.814 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +6%, biên gộp 37,4% và thu nhập tài chính – liên kết khoảng 699 tỷ — LNST công ty mẹ khoảng 3.113 tỷ. Điện gió mới bổ sung sản lượng ổn định, bù cho rủi ro thủy văn; mảng cơ điện có lượng việc lớn cho 2027. Rủi ro gần là giá thị trường điện hạ nhiệt sau mức cao năm 2026.",
+   "nguon": "Mô hình định giá của chúng tôi · Elibook"
   },
   "D": {
    "so": "+24%",
-   "nhan": "giá trị hợp lý 54,9 nghìn",
+   "nhan": "giá trị hợp lý 54,9 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 10, P/B 1,05 — dưới mức thấp lịch sử",
-   "noi_dung": "Ở giá tham chiếu 44.250đ (10/12), REE khoảng 10 lần lãi 4 quý (P/E) và 1,05 lần sổ sách — P/B dưới mức thấp 10% lịch sử (1,13). NSI định giá trên lãi 2027 cơ sở khoảng 4.994đ/cp nhân P/E 11 (thấp hơn trung vị lịch sử 12,4): giá trị 54,9 nghìn, cao hơn giá khoảng 24%. Cổ phiếu đã giảm gần 30% từ đỉnh trong khi lợi nhuận vẫn tăng, nên mức chiết khấu hiện nay chủ yếu đến từ tâm lý thị trường.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "noi_dung": "Ở giá tham chiếu 44.250đ (10/12), REE khoảng 10 lần lợi nhuận 4 quý gần nhất (P/E) và 1,05 lần giá trị sổ sách — P/B dưới phân vị 10% lịch sử (1,13). Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 4.994đ/cp nhân P/E 11 (thấp hơn trung vị lịch sử 12,4): giá trị hợp lý 54,9 nghìn đồng, cao hơn giá khoảng 24%. Cổ phiếu đã giảm gần 30% từ đỉnh trong khi lợi nhuận vẫn tăng, nên mức chiết khấu hiện nay chủ yếu đến từ tâm lý thị trường.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "E": {
-   "so": "40,2 nghìn",
+   "so": "40,2 nghìn đồng",
    "nhan": "giá trị nếu thủy văn xấu (−9%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: thủy văn, giá điện và nợ vay đầu tư",
-   "noi_dung": "Kịch bản xấu: thủy văn kém và giá điện hạ, doanh thu 2027 đi ngang, biên gộp 36,4% — lãi khoảng 2.785 tỷ; với P/E 9, giá trị khoảng 40,2 nghìn (−9%). Thủy điện chiếm phần lớn lợi nhuận năng lượng và phụ thuộc lượng mưa; năm El Nino có thể giảm sản lượng đáng kể. Nợ phải trả tăng khoảng 2.740 tỷ trong năm để đầu tư điện gió, kéo theo chi phí lãi. Dấu hiệu cần lo: sản lượng thủy điện giảm trên 20% hai quý liền.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "noi_dung": "Kịch bản xấu: thủy văn kém và giá điện hạ, doanh thu 2027 đi ngang, biên gộp 36,4% — lợi nhuận khoảng 2.785 tỷ; với P/E 9, giá trị hợp lý khoảng 40,2 nghìn đồng (−9%). Thủy điện chiếm phần lớn lợi nhuận năng lượng và phụ thuộc lượng mưa; năm El Nino có thể giảm sản lượng đáng kể. Nợ phải trả tăng khoảng 2.740 tỷ trong năm để đầu tư điện gió, kéo theo chi phí lãi. Dấu hiệu cảnh báo: sản lượng thủy điện giảm trên 20% hai quý liền.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
    "tieu_de": "Tài sản hạ tầng tốt, giá thấp, rủi ro giảm giá hạn chế",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản xấu chỉ thấp hơn giá khoảng 9%, kịch bản tốt khoảng 70,9 nghìn (+60%). Tỷ lệ lời/lỗ thuận lợi nhờ lợi nhuận đa dạng và ổn định qua nhiều năm. Luận điểm sai nếu lãi cổ đông 2027 dưới 2.600 tỷ hoặc điện gió mới chậm vận hành quá giữa năm 2027 — khi đó P/E 9 mới là hợp lý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 24%, kịch bản xấu chỉ thấp hơn giá khoảng 9%, kịch bản tốt khoảng 70,9 nghìn đồng (+60%). Tương quan lợi nhuận/rủi ro thuận lợi nhờ lợi nhuận đa dạng và ổn định qua nhiều năm. Luận điểm mất hiệu lực nếu LNST công ty mẹ 2027 dưới 2.600 tỷ hoặc điện gió mới chậm vận hành quá giữa năm 2027 — khi đó P/E 9 mới là hợp lý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "1.084 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "33,3%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -82,25 +82,26 @@
      "chi_tieu": "Nợ vay 30/9/2026",
      "nsi": "11.465 tỷ",
      "ngoai": "Nợ phải trả +2.740 tỷ",
-     "khop": "khop",
-     "nguon": "vnbusiness"
+     "khop": "chu_y",
+     "nguon": "vnbusiness",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "788 tỷ",
-     "ngoai": "LNST cổ đông mẹ 788 tỷ (+17%)",
+     "ngoai": "LNST công ty mẹ 788 tỷ (+17%)",
      "khop": "khop",
      "nguon": "24hmoney"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.133 tỷ",
-     "ngoai": "9 tháng lãi ròng >2.100 tỷ",
+     "ngoai": "9 tháng lợi nhuận ròng >2.100 tỷ",
      "khop": "khop",
      "nguon": "Báo Pháp Luật"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "4.309 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -114,7 +115,7 @@
     {
      "chi_tieu": "REE M&E quý 3",
      "nsi": "—",
-     "ngoai": "DT 1.404 tỷ (+80%); ký mới 3.204 tỷ (+106%)",
+     "ngoai": "Doanh thu 1.404 tỷ (+80%); ký mới 3.204 tỷ (+106%)",
      "khop": "chu_y",
      "nguon": "24hmoney"
     }
@@ -150,9 +151,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 830 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 830 tỷ",
     "tac_dong": "P/E ±1 ↔ ±5,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -170,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "2.785",
       "3.113",
@@ -207,7 +208,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 10,0 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 10,0 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "49.900",
     "so_gia": "+13%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -238,19 +239,19 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,5 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Thủy văn kém; doanh thu đi ngang; biên 36,4%; P/E 9.",
    "ung_ho": "Thủy văn; giá điện; nợ đầu tư.",
    "phan_bac": "Đa ngành ổn định; điện gió mới; cơ điện mạnh.",
-   "tac_dong": "Lãi 2027 ~2.785 tỷ, giá trị ~40,2 nghìn (−9%).",
+   "tac_dong": "Lợi nhuận 2027 ~2.785 tỷ, giá trị ~40,2 nghìn đồng (−9%).",
    "xac_nhan": "Thủy điện −20% hai quý.",
-   "bac_bo": "Lãi 2027 > 3.400 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 3.400 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 2.600 tỷ.",
+   "LNST công ty mẹ 2027 dưới 2.600 tỷ.",
    "Điện gió mới chậm vận hành quá giữa năm 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

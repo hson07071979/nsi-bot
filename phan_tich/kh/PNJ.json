@@ -2,23 +2,23 @@
  "ma": "PNJ",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
- "tieu_de": "Sự cố P-Lab: kế hoạch lỗ hơn 6.200 tỷ năm 2026 vì nghĩa vụ mua lại — giá dưới sổ sách nhưng sổ sách sắp co và cổ phiếu sắp gấp đôi",
- "mot_cau": "PNJ từng là nhà bán lẻ trang sức tốt nhất Việt Nam, nhưng vụ việc tại công ty con P-Lab khiến khách ồ ạt bán lại kim cương. Công ty phải ghi lỗ lớn và phát hành thêm hơn 100% số cổ phiếu, nên giá trị cho cổ đông hiện hữu giảm mạnh.",
+ "nguoi_viet": "Claude (Opus 5.5)",
+ "tieu_de": "Sự cố P-Lab: kế hoạch lỗ hơn 6.200 tỷ năm 2026 vì nghĩa vụ mua lại — giá dưới giá trị sổ sách nhưng sổ sách sắp co và cổ phiếu sắp gấp đôi",
+ "mot_cau": "PNJ từng là nhà bán lẻ trang sức tốt nhất Việt Nam, nhưng vụ việc tại công ty con P-Lab khiến khách hàng đồng loạt bán lại kim cương. Công ty phải ghi lỗ lớn và phát hành thêm hơn 100% số cổ phiếu, nên giá trị cho cổ đông hiện hữu giảm mạnh.",
  "muc": {
   "A": {
    "so": "−258 tỷ",
    "nhan": "lỗ quý 3 (chưa gồm dự phòng mua lại)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — lỗ quý 3, quý 4 có thể lỗ hơn 6.700 tỷ",
-   "noi_dung": "Quý 3 doanh thu 6.995 tỷ, lỗ sau thuế khoảng 258 tỷ (cùng kỳ lãi 496 tỷ) — khớp giữa kho dữ liệu NSI và công bố của PNJ; đây là số chưa gồm dự phòng cho nghĩa vụ mua lại sản phẩm trong tương lai. Riêng tháng 7, công ty đã chi hơn 7.000 tỷ mua lại trang sức kim cương và vàng sau khi cựu giám đốc P-Lab bị khởi tố, đẩy tồn kho kim cương lên khoảng 52% và làm cạn tiền mặt. Kế hoạch điều chỉnh năm 2026 là lỗ hơn 6.200 tỷ; với lãi 9 tháng khoảng 471 tỷ, quý 4 có thể ghi lỗ hơn 6.700 tỷ. Tiền kinh doanh quý 2 và quý 3 âm tổng cộng hơn 4.400 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · VnEconomy · CafeF · Thị trường Tài chính Tiền tệ"
+   "tieu_de": "Lỗ quý 3, quý 4 có thể lỗ hơn 6.700 tỷ",
+   "noi_dung": "Quý 3 doanh thu 6.995 tỷ, lỗ sau thuế khoảng 258 tỷ (cùng kỳ lãi 496 tỷ); đây là số chưa gồm dự phòng cho nghĩa vụ mua lại sản phẩm trong tương lai. Riêng tháng 7, công ty đã chi hơn 7.000 tỷ mua lại trang sức kim cương và vàng sau khi cựu giám đốc P-Lab bị khởi tố, đẩy tồn kho kim cương lên khoảng 52% và làm cạn tiền mặt. Kế hoạch điều chỉnh năm 2026 là lỗ hơn 6.200 tỷ; với lãi 9 tháng khoảng 471 tỷ, quý 4 có thể ghi lỗ hơn 6.700 tỷ. Dòng tiền kinh doanh quý 2 và quý 3 âm tổng cộng hơn 4.400 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · VnEconomy · CafeF · Thị trường Tài chính Tiền tệ"
   },
   "B": {
    "so": "550 triệu",
    "nhan": "cổ phiếu phát hành riêng lẻ (đang lưu hành 511,7 triệu)",
    "tone": "xau",
-   "tieu_de": "Nhà bán lẻ trang sức lớn nhất — đang tái thiết sau \"thiên nga đen\"",
+   "tieu_de": "Nhà bán lẻ trang sức lớn nhất — đang tái cấu trúc sau sự cố P-Lab",
    "noi_dung": "PNJ có chuỗi cửa hàng trang sức lớn nhất cả nước, nhưng uy tín – tài sản quan trọng nhất – bị ảnh hưởng nặng bởi vụ việc P-Lab. Để có khoảng 8.000 tỷ vốn mới (3.100 tỷ trong quý 4/2026, 2.800 tỷ quý 1/2027), cổ đông đã thông qua phát hành riêng lẻ tối đa 550 triệu cổ phiếu — nhiều hơn số đang lưu hành — với 15% phiếu chống; hiện chưa có nhà đầu tư cam kết. Công ty cũng hoàn nhập tối đa 4.600 tỷ từ quỹ đầu tư phát triển và dự kiến chuyển sang thu đổi kim cương theo giá thị trường. Khối ngoại nắm khoảng 46,6% và đã chịu thiệt hại nặng khi cổ phiếu giảm sàn nhiều phiên.",
    "nguon": "VnEconomy · Báo Pháp Luật · Znews · 24hmoney"
   },
@@ -26,56 +26,56 @@
    "so": "Q4/2026",
    "nhan": "ghi nhận dự phòng lớn + đợt phát hành đầu tiên",
    "tone": "xau",
-   "tieu_de": "Mốc gần: quý 4 lỗ lớn và giá phát hành",
-   "noi_dung": "Mô hình theo kế hoạch công ty: quý 4/2026 lỗ khoảng 6.700 tỷ (dự phòng nghĩa vụ mua lại và thanh lý hàng tồn), cả năm chi phí tài chính – khác khoảng 7.741 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +5%, biên gộp hồi về 14% (thấp hơn mức 17–20% trước sự cố) — lãi khoảng 1.785 tỷ trên số cổ phiếu đã tăng gấp đôi. Mốc quan trọng nhất là giá phát hành riêng lẻ: theo phương án, giá không thấp hơn bình quân 30 phiên — nếu cổ phiếu đang thấp, pha loãng sẽ rất lớn. SSI Research nhận định quá trình phục hồi sẽ kéo dài.",
-   "nguon": "Mô hình NSI · BBW (SSI Research) · Báo Pháp Luật"
+   "tieu_de": "Quý 4 lỗ lớn và giá phát hành",
+   "noi_dung": "Mô hình theo kế hoạch công ty: quý 4/2026 lỗ khoảng 6.700 tỷ (dự phòng nghĩa vụ mua lại và thanh lý hàng tồn), cả năm chi phí tài chính – khác khoảng 7.741 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, biên gộp hồi về 14% (thấp hơn mức 17–20% trước sự cố) — lợi nhuận khoảng 1.785 tỷ trên số cổ phiếu đã tăng gấp đôi. Mốc quan trọng nhất là giá phát hành riêng lẻ: theo phương án, giá không thấp hơn bình quân 30 phiên — nếu cổ phiếu đang thấp, pha loãng sẽ rất lớn. SSI Research nhận định quá trình phục hồi sẽ kéo dài.",
+   "nguon": "Mô hình định giá của chúng tôi · BBW (SSI Research) · Báo Pháp Luật"
   },
   "D": {
    "so": "−28%",
-   "nhan": "giá trị hợp lý 8,1 nghìn",
+   "nhan": "giá trị hợp lý 8,1 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 0,43 — nhưng sổ sách sắp giảm mạnh",
-   "noi_dung": "Ở giá tham chiếu 11.200đ (10/12), PNJ bằng khoảng 0,43 lần sổ sách hiện tại — trông rất rẻ so với lịch sử (trung vị 2,98). Nhưng sổ sách sẽ giảm mạnh khi ghi nhận khoản lỗ khoảng 6.700 tỷ trong quý 4, và số cổ phiếu có thể tăng gấp đôi. NSI định giá bằng P/B trên sổ sách cuối 2027 (đã tính lỗ và phát hành) khoảng 16.116đ/cp × 0,5 = 8,1 nghìn, thấp hơn giá khoảng 28%. P/B 0,5 phản ánh lãi trên vốn sau sự cố thấp hơn nhiều so với trước.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 11.200đ (10/12), PNJ bằng khoảng 0,43 lần giá trị sổ sách hiện tại — có vẻ rất thấp so với lịch sử (trung vị 2,98). Nhưng sổ sách sẽ giảm mạnh khi ghi nhận khoản lỗ khoảng 6.700 tỷ trong quý 4, và số cổ phiếu có thể tăng gấp đôi. Chúng tôi định giá bằng P/B trên giá trị sổ sách cuối 2027 (đã tính lỗ và phát hành) khoảng 16.116đ/cp × 0,5 = 8,1 nghìn đồng, thấp hơn giá khoảng 28%. P/B 0,5 phản ánh tỷ suất lợi nhuận trên vốn sau sự cố thấp hơn nhiều so với trước.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "4,5 nghìn",
+   "so": "4,5 nghìn đồng",
    "nhan": "giá trị nếu nghĩa vụ mua lại kéo dài (−60%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: niềm tin chưa hồi, phát hành giá thấp",
-   "noi_dung": "Kịch bản xấu: niềm tin khách hàng hồi chậm, doanh thu 2027 giảm 15%, chi phí xử lý kim cương tồn kéo dài — với P/B 0,3, giá trị khoảng 4,5 nghìn (−60%). Rủi ro lớn nhất là đợt phát hành không tìm được nhà đầu tư hoặc phải bán giá rất thấp, khiến cổ đông hiện hữu bị pha loãng mạnh. Công ty thừa nhận có thể mất nhiều năm để thị trường hấp thụ lượng kim cương mua lại. Dấu hiệu cần lo: đợt phát hành đầu tiên bị hoãn hoặc giá chào bán dưới 10.000đ.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "noi_dung": "Kịch bản xấu: niềm tin khách hàng hồi chậm, doanh thu 2027 giảm 15%, chi phí xử lý kim cương tồn kéo dài — với P/B 0,3, giá trị hợp lý khoảng 4,5 nghìn đồng (−60%). Rủi ro lớn nhất là đợt phát hành không tìm được nhà đầu tư hoặc phải bán giá rất thấp, khiến cổ đông hiện hữu bị pha loãng mạnh. Công ty thừa nhận có thể mất nhiều năm để thị trường hấp thụ lượng kim cương mua lại. Dấu hiệu cảnh báo: đợt phát hành đầu tiên bị hoãn hoặc giá chào bán dưới 10.000đ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "tránh",
+   "nhan": "rủi ro cao",
    "tone": "xau",
-   "tieu_de": "Không bắt đáy khi chưa biết giá phát hành và quy mô lỗ cuối cùng",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 28%, kịch bản xấu thấp hơn 60%, ngay cả kịch bản tốt (khoảng 12,7 nghìn) chỉ cao hơn giá khoảng 13%. Thương hiệu và mạng lưới vẫn còn giá trị dài hạn, nhưng cổ đông hiện hữu đang gánh phần lớn thiệt hại. Luận điểm sai nếu đợt phát hành hoàn tất ở giá cao hơn 15.000đ với nhà đầu tư chiến lược và doanh thu trang sức quay lại tăng trưởng trong 2027. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "tieu_de": "Không mua khi giá giảm sâu khi chưa biết giá phát hành và quy mô lỗ cuối cùng",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 28%, kịch bản xấu thấp hơn 60%, ngay cả kịch bản tốt (khoảng 12,7 nghìn đồng) chỉ cao hơn giá khoảng 13%. Thương hiệu và mạng lưới vẫn còn giá trị dài hạn, nhưng cổ đông hiện hữu đang gánh phần lớn thiệt hại. Luận điểm mất hiệu lực nếu đợt phát hành hoàn tất ở giá cao hơn 15.000đ với nhà đầu tư chiến lược và doanh thu trang sức quay lại tăng trưởng trong 2027. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "6.995 tỷ",
      "ngoai": "6.995 tỷ",
      "khop": "khop",
-     "nguon": "kho NSI"
+     "nguon": "số trên Vietcap IQ"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "-328 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "8,7%",
-     "ngoai": "Lãi gộp quý 3 −62%",
+     "ngoai": "Lợi nhuận gộp quý 3 −62%",
      "khop": "chu_y",
      "nguon": "24hmoney"
     },
@@ -86,21 +86,21 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "-257 tỷ",
      "ngoai": "Lỗ ~258 tỷ (cùng kỳ lãi 496 tỷ)",
      "khop": "khop",
      "nguon": "VnEconomy, BBW"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "471 tỷ",
      "ngoai": "Lãi 9 tháng ~471 tỷ",
      "khop": "khop",
      "nguon": "Thị trường Tài chính Tiền tệ"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.578 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -115,8 +115,9 @@
      "chi_tieu": "Kế hoạch 2026 điều chỉnh",
      "nsi": "Quý 4 mô hình −6.737 tỷ",
      "ngoai": "Lỗ hơn 6.200 tỷ cả năm",
-     "khop": "khop",
-     "nguon": "Báo Pháp Luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp Luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Mua lại sản phẩm tháng 7",
@@ -177,7 +178,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.245",
       "1.785",
@@ -214,7 +215,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,43 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,43 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "6.900",
     "so_gia": "−38%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -239,14 +240,14 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Niềm tin hồi chậm; doanh thu 2027 −15%; P/B 0,3.",
    "ung_ho": "Lỗ lớn; pha loãng >100%; tồn kho kim cương lớn.",
    "phan_bac": "Thương hiệu và mạng lưới lớn nhất; hoàn nhập quỹ; mảng vàng vẫn hoạt động.",
-   "tac_dong": "Giá trị ~4,5 nghìn (−60%).",
+   "tac_dong": "Giá trị ~4,5 nghìn đồng (−60%).",
    "xac_nhan": "Phát hành bị hoãn hoặc giá < 10.000đ.",
    "bac_bo": "Phát hành > 15.000đ với nhà đầu tư chiến lược."
   },

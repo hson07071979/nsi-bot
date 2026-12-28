@@ -2,62 +2,62 @@
  "ma": "SJS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Một quý lãi bằng 5 năm cộng lại nhờ Nam An Khánh — nhưng tiền khách trả trước đã gần hết và giá đang ở P/B 3,5",
- "mot_cau": "SJ Group vừa ghi nhận một lần phần lớn giá trị dự án Nam An Khánh. Lãi năm 2026 vì vậy rất cao, nhưng nguồn ghi nhận tiếp theo đã cạn dần, trong khi giá cổ phiếu đã trả gấp 3,5 lần sổ sách.",
+ "mot_cau": "SJ Group vừa ghi nhận một lần phần lớn giá trị dự án Nam An Khánh. Lãi năm 2026 vì vậy rất cao, nhưng nguồn ghi nhận tiếp theo đã cạn dần, trong khi giá cổ phiếu đã trả gấp 3,5 lần giá trị sổ sách.",
  "muc": {
   "A": {
    "so": "13,4 tỷ",
    "nhan": "tiền khách trả trước còn lại (đầu năm 679 tỷ)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi là một lần, nguồn kế tiếp gần cạn",
-   "noi_dung": "Quý 3 doanh thu 1.785 tỷ (gấp 67 lần cùng kỳ), trong đó chuyển nhượng bất động sản hơn 1.760 tỷ; lãi sau thuế 1.012 tỷ — bằng tổng lãi 5 năm trước cộng lại; số liệu khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu gần 2.543 tỷ, vượt kế hoạch lãi năm 1.195 tỷ. Điểm phải nói rõ: tiền khách trả trước tại Nam An Khánh chỉ còn 13,4 tỷ (đầu năm gần 679 tỷ) — tức phần lớn hàng đã bán đã được ghi nhận, nguồn lãi kế tiếp mỏng đi. Phải thu khách hàng liên quan dự án khoảng 328 tỷ, và tiền thu thật quý 3 (871 tỷ) thấp hơn lãi.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Viettimes · Thương hiệu & Công luận · Báo Pháp Luật"
+   "tieu_de": "Lãi là một lần, nguồn kế tiếp gần cạn",
+   "noi_dung": "Quý 3 doanh thu 1.785 tỷ (gấp 67 lần cùng kỳ), trong đó chuyển nhượng bất động sản hơn 1.760 tỷ; lợi nhuận sau thuế 1.012 tỷ — bằng tổng lãi 5 năm trước cộng lại; số liệu khớp giữa dữ liệu Vietcap IQ và báo cáo công ty. 9 tháng doanh thu gần 2.543 tỷ, vượt kế hoạch lãi năm 1.195 tỷ. Điểm cần lưu ý: tiền khách trả trước tại Nam An Khánh chỉ còn 13,4 tỷ (đầu năm gần 679 tỷ) — tức phần lớn hàng đã bán đã được ghi nhận, nguồn lãi kế tiếp mỏng đi. Phải thu khách hàng liên quan dự án khoảng 328 tỷ, và dòng tiền kinh doanh quý 3 (871 tỷ) thấp hơn lãi.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Viettimes · Thương hiệu & Công luận · Báo Pháp Luật"
   },
   "B": {
    "so": "234 ha",
    "nhan": "khu đô thị Nam An Khánh (Hà Nội)",
    "tone": "trung",
-   "tieu_de": "Doanh nghiệp bất động sản sống nhờ một dự án lớn",
-   "noi_dung": "SJ Group (Sudico) phát triển khu đô thị Nam An Khánh hơn 234 ha ở phía Tây Hà Nội, cùng các dự án Văn La, Tiến Xuân, Sông Đà – Ngọc Vừng, Hòa Hải (Đà Nẵng). Lãi đến theo từng đợt chuyển nhượng đất, nhà tại Nam An Khánh với biên lãi gộp rất cao (quý 3 khoảng 72%) vì quỹ đất có từ lâu với giá vốn thấp. Nhược điểm là phụ thuộc vào một dự án và lợi nhuận rất thất thường: cùng kỳ năm 2025, quý 3 chỉ lãi khoảng 3 tỷ. Công ty đã đưa nợ vay ngắn hạn lên 563 tỷ và dự kiến phát hành khoảng 200 triệu cổ phiếu giá 10.000đ để tăng vốn.",
-   "nguon": "Báo Pháp Luật (quý 1/2026) · Stockbiz · kho NSI"
+   "tieu_de": "Doanh nghiệp bất động sản phụ thuộc vào một dự án lớn",
+   "noi_dung": "SJ Group (Sudico) phát triển khu đô thị Nam An Khánh hơn 234 ha ở phía Tây Hà Nội, cùng các dự án Văn La, Tiến Xuân, Sông Đà – Ngọc Vừng, Hòa Hải (Đà Nẵng). Lãi đến theo từng đợt chuyển nhượng đất, nhà tại Nam An Khánh với biên lợi nhuận gộp rất cao (quý 3 khoảng 72%) vì quỹ đất có từ lâu với giá vốn thấp. Nhược điểm là phụ thuộc vào một dự án và lợi nhuận rất thất thường: cùng kỳ năm 2025, quý 3 chỉ lãi khoảng 3 tỷ. Công ty đã đưa nợ vay ngắn hạn lên 563 tỷ và dự kiến phát hành khoảng 200 triệu cổ phiếu giá 10.000đ để tăng vốn.",
+   "nguon": "Báo Pháp Luật (quý 1/2026) · Stockbiz · số trên Vietcap IQ"
   },
   "C": {
    "so": "~700 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 phải tiếp tục bán được hàng mới",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 697 tỷ để đạt dự báo năm — khó hơn nhiều vì tiền khách trả trước đã gần hết, nghĩa là phải có giao dịch chuyển nhượng mới trong quý. Năm 2027 mô hình cơ sở cho lãi khoảng 1.700 tỷ nhờ tiếp tục bán phần còn lại của Nam An Khánh mở rộng, nhưng tiến độ phụ thuộc pháp lý và thị trường đất nền Hà Nội. Mốc đáng theo dõi khác là đợt phát hành 200 triệu cổ phiếu giá 10.000đ — thấp hơn nhiều so với giá thị trường, tạo áp lực pha loãng.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "tieu_de": "Quý 4 phải tiếp tục bán được hàng mới",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 697 tỷ để đạt dự báo năm — khó hơn nhiều vì tiền khách trả trước đã gần hết, nghĩa là phải có giao dịch chuyển nhượng mới trong quý. Năm 2027 kịch bản cơ sở dự phóng lãi khoảng 1.700 tỷ nhờ tiếp tục bán phần còn lại của Nam An Khánh mở rộng, nhưng tiến độ phụ thuộc pháp lý và thị trường đất nền Hà Nội. Mốc đáng theo dõi khác là đợt phát hành 200 triệu cổ phiếu giá 10.000đ — thấp hơn nhiều so với giá thị trường, tạo áp lực pha loãng.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "D": {
    "so": "−18%",
-   "nhan": "giá trị hợp lý 26,2 nghìn",
+   "nhan": "giá trị hợp lý 26,2 nghìn đồng",
    "tone": "xau",
    "tieu_de": "Giá đang trả cho một năm lãi đột biến",
-   "noi_dung": "Ở giá tham chiếu 31.900đ (10/12), SJS khoảng 10 lần lãi 4 quý (P/E) nhưng 3,45 lần sổ sách (P/B). Vì lãi đến theo đợt, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 13.787đ/cp × 1,9 = 26,2 nghìn, thấp hơn giá khoảng 18%. P/B 1,9 vẫn cao hơn nhiều doanh nghiệp bất động sản khác, để phản ánh quỹ đất giá vốn thấp tại Nam An Khánh; nhưng không đủ để biện minh cho 3,45 lần khi nguồn ghi nhận kế tiếp chưa rõ.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 31.900đ (10/12), SJS khoảng 10 lần lợi nhuận 4 quý gần nhất (P/E) nhưng 3,45 lần giá trị sổ sách (P/B). Vì lãi đến theo đợt, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 13.787đ/cp × 1,9 = 26,2 nghìn đồng, thấp hơn giá khoảng 18%. P/B 1,9 vẫn cao hơn nhiều doanh nghiệp bất động sản khác, để phản ánh quỹ đất giá vốn thấp tại Nam An Khánh; nhưng không đủ để biện minh cho 3,45 lần khi nguồn ghi nhận kế tiếp chưa rõ.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "17,4 nghìn",
+   "so": "17,4 nghìn đồng",
    "nhan": "giá trị nếu bán hàng chậm lại (−45%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: một dự án, pha loãng và thị trường đất nền",
-   "noi_dung": "Kịch bản xấu: năm 2027 doanh thu giảm 50% vì Nam An Khánh bán chậm, lãi khoảng 980 tỷ và thị trường trả 1,4 lần sổ sách — giá trị khoảng 17,4 nghìn (−45%). Phát hành 200 triệu cổ phiếu giá 10.000đ sẽ làm giảm giá trị sổ sách mỗi cổ phiếu và tạo nguồn cung lớn. Rủi ro tập trung: gần như toàn bộ lợi nhuận đến từ một khu đô thị, nên mọi vướng mắc pháp lý hay chính sách đất đai tại Hà Nội đều tác động trực tiếp. Dấu hiệu cần lo: quý 4 lãi dưới 300 tỷ hoặc phải thu khách hàng tiếp tục tăng.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "noi_dung": "Kịch bản xấu: năm 2027 doanh thu giảm 50% vì Nam An Khánh bán chậm, lãi khoảng 980 tỷ và thị trường trả 1,4 lần giá trị sổ sách — giá trị hợp lý khoảng 17,4 nghìn đồng (−45%). Phát hành 200 triệu cổ phiếu giá 10.000đ sẽ làm giảm giá trị sổ sách mỗi cổ phiếu và tạo nguồn cung lớn. Rủi ro tập trung: gần như toàn bộ lợi nhuận đến từ một khu đô thị, nên mọi vướng mắc pháp lý hay chính sách đất đai tại Hà Nội đều tác động trực tiếp. Dấu hiệu cảnh báo: quý 4 lãi dưới 300 tỷ hoặc phải thu khách hàng tiếp tục tăng.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "F": {
    "so": "Tiêu cực",
    "nhan": "giá cao hơn giá trị",
    "tone": "xau",
-   "tieu_de": "Đừng mua vì một quý lãi kỷ lục",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 18%; kịch bản tốt chỉ cao hơn giá khoảng 18%. Đây là trường hợp điển hình của lãi một lần làm P/E trông rẻ. Mua hợp lý khi giá về khoảng 22.800đ (đủ 15% biên an toàn) hoặc khi có nguồn tiền khách trả trước mới từ dự án tiếp theo. NSI sẽ sai nếu quý 4 và 2027 tiếp tục ghi nhận trên 700 tỷ mỗi quý. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "tieu_de": "Một quý lợi nhuận kỷ lục chưa đủ làm cơ sở định giá",
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 18%; kịch bản tốt chỉ cao hơn giá khoảng 18%. Đây là trường hợp điển hình của lãi một lần làm P/E có vẻ thấp. Mua hợp lý khi giá về khoảng 22.800đ (đủ 15% biên an toàn) hoặc khi có nguồn tiền khách trả trước mới từ dự án tiếp theo. Quan điểm này không còn đúng nếu quý 4 và 2027 tiếp tục ghi nhận trên 700 tỷ mỗi quý. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,7 +67,7 @@
      "nguon": "Thương hiệu & Công luận, Viettimes"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "72,0%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -79,14 +79,14 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.012 tỷ",
      "ngoai": "LNST 1.012 tỷ",
      "khop": "khop",
      "nguon": "Viettimes"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "1.432 tỷ",
      "ngoai": "Vượt kế hoạch LNST năm 1.195 tỷ",
      "khop": "chu_y",
@@ -94,7 +94,7 @@
      "ghi": "Nguồn ngoài nêu vượt kế hoạch, không trích số 9 tháng."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "336 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -150,10 +150,10 @@
   "moc": [
    {
     "khi": "Cuối 1/2027",
-    "su_kien": "KQKD quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 700 tỷ",
+    "su_kien": "Kết quả kinh doanh quý 4/2026",
+    "dieu_kien": "LNST công ty mẹ ≈ 700 tỷ",
     "tac_dong": "P/B ±0,1 ↔ thay đổi ~1,4 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -171,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "980",
       "1.700",
@@ -208,7 +208,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 3,45 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 3,45 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "47.600",
     "so_gia": "+49%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -233,14 +233,14 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,0 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Nam An Khánh bán chậm; doanh thu 2027 −50%; lãi ~980 tỷ; P/B 1,4.",
    "ung_ho": "Tiền khách trả trước gần hết; lãi một lần; sắp phát hành cổ phiếu giá thấp.",
    "phan_bac": "Biên gộp rất cao; quỹ đất giá vốn thấp; vượt kế hoạch năm.",
-   "tac_dong": "Giá trị ~17,4 nghìn (−45%).",
+   "tac_dong": "Giá trị ~17,4 nghìn đồng (−45%).",
    "xac_nhan": "Quý 4 lãi < 300 tỷ hoặc phải thu tăng.",
    "bac_bo": "Có tiền trả trước mới từ dự án tiếp theo."
   },

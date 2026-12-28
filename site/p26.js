@@ -171,7 +171,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
       const mx = Math.max(...DS.map(x => Math.abs(x.tiem_nang || 0))) || 1;
       const dem = k => DS.filter(x => !k || x.nhan === k).length;
       const nganh = [...new Set(DS.map(x => x.nganh).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'vi'));
-      const COT = [['ma', 'Mã'], ['nganh', 'Ngành', 'tcl-an'], ['gia', 'Giá', 'r'], ['co_so', 'Giá trị cơ sở', 'r'], ['tiem_nang', 'Tiềm năng', 'r'], ['nhan', 'Nhãn']];
+      const COT = [['ma', 'Mã'], ['nganh', 'Ngành', 'tcl-an'], ['gia', 'Giá', 'r'], ['co_so', 'Giá trị cơ sở', 'r'], ['tiem_nang', 'Tiềm năng', 'r'], ['nhan', 'Đánh giá']];
       box.innerHTML = `<div class="pth" style="margin-bottom:0">Toàn bộ ${DS.length} báo cáo — lọc, sắp xếp, bấm một dòng để mở phân tích</div>
         <div class="tcl-tools"><span id="tclChip" style="display:flex;flex-wrap:wrap;gap:6px"></span>
           <select id="tclNg" aria-label="Lọc theo ngành"><option value="">Mọi ngành</option>${nganh.map(g => `<option>${esc(g)}</option>`).join('')}</select>

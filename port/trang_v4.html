@@ -57,7 +57,7 @@ function kb(m){const g=M(m).dg;if(!g||!g.co)return '<span class="miss">chưa đ�
  return `<div class="kb">${['bear','base','bull'].map(k=>`<div>${k}<b>${n2(g.kich_ban[k].gia_tri)}</b>${pct(g.kich_ban[k].so_voi_gia)}</div>`).join('')}</div>
  <div class="mut">giá ${n2(g.gia)} · ${esc(g.phuong_phap)} · tin cậy ${pill(g.tin_cay,g.tin_cay==='thap'?'mid':'')}${g.ty_le_len_xuong!=null?' · lên/xuống '+n2(g.ty_le_len_xuong):''}</div>`}
 function stack(m){const d=M(m).cham;if(!d)return '';const t=d.thanh_phan;return `<div class="stack" title="${esc(Object.entries(t).map(([k,v])=>TEN[k]+' '+v).join(' · '))}">${Object.keys(MAU).map(k=>`<i style="width:${t[k]||0}%;background:${MAU[k]}"></i>`).join('')}</div>`}
-const PTC={TICH_CUC:'good',QUAN_SAT:'mid',TIEU_CUC:'bad',KHONG_DG:''},PTN={TICH_CUC:'TÍCH CỰC',QUAN_SAT:'QUAN SÁT',TIEU_CUC:'TIÊU CỰC',KHONG_DG:'KHÔNG ĐG'};
+const PTC={TICH_CUC:'good',QUAN_SAT:'mid',TIEU_CUC:'bad',KHONG_DG:'',XEM_LAI:'mid'},PTN={TICH_CUC:'TÍCH CỰC',QUAN_SAT:'QUAN SÁT',TIEU_CUC:'TIÊU CỰC',KHONG_DG:'KHÔNG ĐG',XEM_LAI:'ĐANG XEM LẠI'};
 function ptn(m){const p=M(m).pt;if(!p||!p.co_bao_cao)return '<span class="mut">chưa có</span>';return pill(PTN[p.nhan]+(p.tiem_nang!=null&&p.nhan!=='KHONG_DG'?' '+pct(p.tiem_nang):''),PTC[p.nhan])}
 function ptVenh(m){const v=M(m).doi_chieu||[];return v.length?'<div class="q"><b>Vênh với báo cáo Phân tích</b><ul>'+v.map(x=>'<li class="mut">'+esc(x)+'</li>').join('')+'</ul></div>':''}
 function ctv(m,k){const c=((M(m).ct||{}).chi_tieu||{})[k];return c?c.v:null}

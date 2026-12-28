@@ -2,17 +2,17 @@
  "ma": "TNG",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
- "tieu_de": "Lãi quý 3 kỷ lục khoảng 152 tỷ (+30%), ROE khoảng 24%, P/E 4,3 — đổi lại tiền kinh doanh âm khoảng 700 tỷ và nợ gấp đôi vốn chủ",
- "mot_cau": "TNG là doanh nghiệp may xuất khẩu ở Thái Nguyên, tăng trưởng đều và vừa có quý lãi cao nhất từ khi niêm yết. Giá cổ phiếu chỉ khoảng 4 lần lãi; đổi lại, tăng trưởng đang dùng nhiều vốn vay. NSI thấy dư địa khoảng 60% nhưng nhấn mạnh rủi ro dòng tiền.",
+ "nguoi_viet": "Claude (Opus 5.5)",
+ "tieu_de": "Lãi quý 3 kỷ lục khoảng 152 tỷ (+30%), ROE khoảng 24%, P/E 4,3 — đổi lại dòng tiền kinh doanh âm khoảng 700 tỷ và nợ gấp đôi vốn chủ",
+ "mot_cau": "TNG là doanh nghiệp may xuất khẩu ở Thái Nguyên, tăng trưởng đều và vừa có quý lãi cao nhất từ khi niêm yết. Giá cổ phiếu chỉ khoảng 4 lần lợi nhuận; đổi lại, tăng trưởng đang dùng nhiều vốn vay. Chúng tôi thấy dư địa khoảng 60% nhưng nhấn mạnh rủi ro dòng tiền.",
  "muc": {
   "A": {
    "so": "152 tỷ",
-   "nhan": "lãi cổ đông quý 3 (+30%)",
+   "nhan": "LNST công ty mẹ quý 3 (+30%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — kỷ lục lợi nhuận, dòng tiền âm",
-   "noi_dung": "Quý 3 doanh thu khoảng 3.229 tỷ (+23%), lãi gộp 457 tỷ, lãi sau thuế 151,5 tỷ (+30%, cao nhất từ khi niêm yết) — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 8.095 tỷ (+21%), lãi sau thuế 362 tỷ (+29%), đạt 85% kế hoạch doanh thu và 80% kế hoạch lợi nhuận. Nhưng tiền kinh doanh 9 tháng âm khoảng 696 tỷ, chi phí lãi vay 220,7 tỷ (+26%) — gần 1 tỷ mỗi ngày. Nợ vay khoảng 4.194 tỷ, gấp khoảng 2,1 lần vốn chủ 2.035 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Báo Pháp luật"
+   "tieu_de": "Kỷ lục lợi nhuận, dòng tiền âm",
+   "noi_dung": "Quý 3 doanh thu khoảng 3.229 tỷ (+23%), lợi nhuận gộp 457 tỷ, lợi nhuận sau thuế 151,5 tỷ (+30%, cao nhất từ khi niêm yết). 9 tháng doanh thu 8.095 tỷ (+21%), lợi nhuận sau thuế 362 tỷ (+29%), đạt 85% kế hoạch doanh thu và 80% kế hoạch lợi nhuận. Nhưng dòng tiền kinh doanh 9 tháng âm khoảng 696 tỷ, chi phí lãi vay 220,7 tỷ (+26%) — gần 1 tỷ mỗi ngày. Nợ vay khoảng 4.194 tỷ, gấp khoảng 2,1 lần vốn chủ 2.035 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Báo Pháp luật"
   },
   "B": {
    "so": "5,3%",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~130 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "tot",
-   "tieu_de": "Mốc gần: đơn hàng mùa đông và dòng tiền",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 130 tỷ (cùng kỳ 113 tỷ), tức cả năm khoảng 492 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 13,8% và chi phí tài chính ròng khoảng 264 tỷ — lãi cổ đông khoảng 549 tỷ. Điểm then chốt là dòng tiền: quý 4 thường là mùa thu tiền hàng, nếu tiền kinh doanh cả năm vẫn âm thì tăng trưởng đang được tài trợ bằng nợ. Chi phí lãi vay 9 tháng xấp xỉ một nửa lãi trước thuế cùng kỳ.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "tieu_de": "Đơn hàng mùa đông và dòng tiền",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 130 tỷ (cùng kỳ 113 tỷ), tức cả năm khoảng 492 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 13,8% và chi phí tài chính ròng khoảng 264 tỷ — LNST công ty mẹ khoảng 549 tỷ. Điểm then chốt là dòng tiền: quý 4 thường là mùa thu tiền hàng, nếu dòng tiền kinh doanh cả năm vẫn âm thì tăng trưởng đang được tài trợ bằng nợ. Chi phí lãi vay 9 tháng xấp xỉ một nửa lợi nhuận trước thuế cùng kỳ.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "D": {
    "so": "+60%",
-   "nhan": "giá trị hợp lý 25,6 nghìn",
+   "nhan": "giá trị hợp lý 25,6 nghìn đồng",
    "tone": "tot",
    "tieu_de": "P/E 4,3 — dưới đáy lịch sử (4,9)",
-   "noi_dung": "Ở giá tham chiếu 16.000đ (11/12), TNG khoảng 4,3 lần lãi 4 quý (P/E) và 1,0 lần sổ sách, thấp hơn mức thấp 10% lịch sử về P/E (4,9) và bằng đáy về P/B (1,01). NSI định giá trên lãi 2027 cơ sở khoảng 4.263đ/cp nhân P/E 6 — vẫn dưới trung vị 7,6 vì đòn bẩy cao: giá trị 25,6 nghìn, cao hơn giá khoảng 60%. Thị trường đang chiết khấu mạnh cho rủi ro nợ và dòng tiền.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 16.000đ (11/12), TNG khoảng 4,3 lần lợi nhuận 4 quý gần nhất (P/E) và 1,0 lần giá trị sổ sách, thấp hơn phân vị 10% lịch sử về P/E (4,9) và bằng đáy về P/B (1,01). Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 4.263đ/cp nhân P/E 6 — vẫn dưới trung vị 7,6 vì đòn bẩy cao: giá trị hợp lý 25,6 nghìn đồng, cao hơn giá khoảng 60%. Thị trường đang chiết khấu mạnh cho rủi ro nợ và dòng tiền.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "12,8 nghìn",
+   "so": "12,8 nghìn đồng",
    "nhan": "giá trị nếu đơn hàng giảm (−20%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: đòn bẩy, dòng tiền, thuế Mỹ",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 12,8% và chi phí tài chính khoảng 317 tỷ — lãi cổ đông khoảng 329 tỷ; với P/E 5, giá trị khoảng 12,8 nghìn (−20%). Đòn bẩy cao khiến mỗi 1% lãi suất tăng làm mất khoảng 42 tỷ lợi nhuận. Thuế quan Mỹ và khách hàng giảm đơn có thể đồng thời kéo doanh thu và làm tồn kho, phải thu tăng. Dấu hiệu cần lo: tiền kinh doanh cả năm 2026 âm hoặc nợ vay vượt 4.500 tỷ.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 12,8% và chi phí tài chính khoảng 317 tỷ — LNST công ty mẹ khoảng 329 tỷ; với P/E 5, giá trị hợp lý khoảng 12,8 nghìn đồng (−20%). Đòn bẩy cao khiến mỗi 1% lãi suất tăng làm mất khoảng 42 tỷ lợi nhuận. Thuế quan Mỹ và khách hàng giảm đơn có thể đồng thời kéo doanh thu và làm tồn kho, phải thu tăng. Dấu hiệu cảnh báo: dòng tiền kinh doanh cả năm 2026 âm hoặc nợ vay vượt 4.500 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần, tỷ trọng vừa",
+   "nhan": "tích lũy từng phần, tỷ trọng vừa",
    "tone": "tot",
-   "tieu_de": "Tăng trưởng thật ở giá rất rẻ, đổi lại là nợ cao",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 60%, kịch bản tốt khoảng 36,5 nghìn (+128%), kịch bản xấu khoảng 12,8 nghìn (−20%). Lợi nhuận tăng đều và ROE cao, nhưng nhà đầu tư cần theo dõi chặt dòng tiền và nợ vay mỗi quý. Luận điểm này sai nếu lãi cổ đông 2027 dưới 350 tỷ, hoặc tiền kinh doanh âm cả năm 2026 lẫn nửa đầu 2027. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "tieu_de": "Tăng trưởng tốt ở định giá rất thấp, đổi lại là đòn bẩy cao",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 60%, kịch bản tốt khoảng 36,5 nghìn đồng (+128%), kịch bản xấu khoảng 12,8 nghìn đồng (−20%). Lợi nhuận tăng đều và ROE cao, nhưng nhà đầu tư cần theo dõi chặt dòng tiền và nợ vay mỗi quý. Luận điểm này mất hiệu lực nếu LNST công ty mẹ 2027 dưới 350 tỷ, hoặc dòng tiền kinh doanh âm cả năm 2026 lẫn nửa đầu 2027. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "188 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "14,2%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -85,25 +85,26 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "152 tỷ",
      "ngoai": "LNST 151,5 tỷ (kỷ lục)",
      "khop": "khop",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "362 tỷ",
      "ngoai": "9 tháng 362 tỷ (+29%)",
      "khop": "khop",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "68 tỷ",
      "ngoai": "9 tháng âm ~696 tỷ",
-     "khop": "khop",
-     "nguon": "vnbusiness"
+     "khop": "chu_y",
+     "nguon": "vnbusiness",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -150,9 +151,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 130 tỷ; tiền kinh doanh dương",
+    "dieu_kien": "Lợi nhuận ≈ 130 tỷ; dòng tiền kinh doanh dương",
     "tac_dong": "P/E ±1 ↔ ±4,3 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -170,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "329",
       "549",
@@ -207,7 +208,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 4,3 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 4,3 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "18.300",
     "so_gia": "+15%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -238,20 +239,20 @@
    "Chi phí bán hàng + QL ±5% ↔ ±1,3 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Doanh thu −5%; biên 12,8%; tài chính ~317 tỷ; P/E 5.",
    "ung_ho": "Đòn bẩy; dòng tiền; thuế Mỹ.",
    "phan_bac": "Tăng trưởng đều; ROE cao; quỹ ngoại mua.",
-   "tac_dong": "Lãi 2027 ~329 tỷ, giá trị ~12,8 nghìn (−20%).",
+   "tac_dong": "Lợi nhuận 2027 ~329 tỷ, giá trị ~12,8 nghìn đồng (−20%).",
    "xac_nhan": "Tiền năm 2026 âm.",
-   "bac_bo": "Lãi 2027 > 670 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 670 tỷ."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 dưới 350 tỷ.",
-   "Tiền kinh doanh âm cả năm 2026 lẫn nửa đầu 2027."
+   "LNST công ty mẹ 2027 dưới 350 tỷ.",
+   "Dòng tiền kinh doanh âm cả năm 2026 lẫn nửa đầu 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

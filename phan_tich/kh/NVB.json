@@ -2,17 +2,17 @@
  "ma": "NVB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng kỷ lục khoảng 1.574 tỷ sau năm lỗ, vốn chủ gần gấp đôi trong một quý — đang tái cơ cấu, ROE khoảng 6% với P/B 1,8",
- "mot_cau": "NCB đang thực hiện phương án cơ cấu lại, vừa tăng vốn rất lớn và tăng trưởng tài sản 46% trong 9 tháng. Lợi nhuận đã trở lại mạnh nhưng hiệu quả trên vốn còn thấp và quy mô vốn tiếp tục thay đổi, nên NSI chưa đưa ra giá trị hợp lý.",
+ "mot_cau": "NCB đang thực hiện phương án cơ cấu lại, vừa tăng vốn rất lớn và tăng trưởng tài sản 46% trong 9 tháng. Lợi nhuận đã trở lại mạnh nhưng hiệu quả trên vốn còn thấp và quy mô vốn tiếp tục thay đổi, nên chúng tôi chưa đưa ra giá trị hợp lý.",
  "muc": {
   "A": {
    "so": "847 tỷ",
-   "nhan": "lãi sau thuế quý 3 (+346%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (+346%)",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp — lãi kỷ lục, thu nhập lãi tăng mạnh",
-   "noi_dung": "Quý 3 lãi sau thuế khoảng 847 tỷ (+346%, cao nhất từ khi thành lập), 9 tháng gần 1.574 tỷ (gấp 2,4 lần) — khớp giữa kho dữ liệu NSI và báo cáo ngân hàng. Thu nhập lãi thuần 9 tháng khoảng 3.334 tỷ (+71%), tổng thu nhập hoạt động 3.942 tỷ (+74%); riêng quý 3 thu nhập lãi thuần khoảng 1.508 tỷ. Nhưng quý 4/2025 ngân hàng lỗ khoảng 652 tỷ, và dự phòng quý 3 tăng lại lên 370 tỷ. Tiền kinh doanh âm liên tục bốn quý.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Báo Đấu thầu · VNBA"
+   "tieu_de": "Lãi kỷ lục, thu nhập lãi tăng mạnh",
+   "noi_dung": "Quý 3 lợi nhuận sau thuế khoảng 847 tỷ (+346%, cao nhất từ khi thành lập), 9 tháng gần 1.574 tỷ (gấp 2,4 lần). Thu nhập lãi thuần 9 tháng khoảng 3.334 tỷ (+71%), tổng thu nhập hoạt động 3.942 tỷ (+74%); riêng quý 3 thu nhập lãi thuần khoảng 1.508 tỷ. Nhưng quý 4/2025 ngân hàng lỗ khoảng 652 tỷ, và dự phòng quý 3 tăng lại lên 370 tỷ. Dòng tiền kinh doanh âm liên tục bốn quý.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Báo Đấu thầu · VNBA"
   },
   "B": {
    "so": "238.221 tỷ",
@@ -24,43 +24,43 @@
   },
   "C": {
    "so": "~288 tỷ",
-   "nhan": "lãi mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: quý 4 và tiến độ tăng vốn",
-   "noi_dung": "Mô hình cần lãi quý 4 khoảng 288 tỷ (cùng kỳ lỗ 652 tỷ), tức cả năm khoảng 1.860 tỷ. Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +15%, dự phòng khoảng 1.125 tỷ và lãi khoảng 2.334 tỷ. Nhưng vốn chủ có thể tăng gấp đôi nữa nếu đạt mốc vốn điều lệ 62.280 tỷ, nên ROE 2027 có thể chỉ khoảng 5–8%. Tín dụng tăng rất nhanh tập trung vào các dự án lớn, cần theo dõi chất lượng khoản vay khi các dự án này đi vào thời kỳ trả nợ.",
-   "nguon": "Mô hình NSI · VNBA"
+   "tieu_de": "Quý 4 và tiến độ tăng vốn",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý lãi quý 4 khoảng 288 tỷ (cùng kỳ lỗ 652 tỷ), tức cả năm khoảng 1.860 tỷ. Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi thuần +15%, dự phòng khoảng 1.125 tỷ và lãi khoảng 2.334 tỷ. Nhưng vốn chủ có thể tăng gấp đôi nữa nếu đạt mốc vốn điều lệ 62.280 tỷ, nên ROE 2027 có thể chỉ khoảng 5–8%. Tín dụng tăng rất nhanh tập trung vào các dự án lớn, cần theo dõi chất lượng khoản vay khi các dự án này đi vào thời kỳ trả nợ.",
+   "nguon": "Mô hình định giá của chúng tôi · VNBA"
   },
   "D": {
    "so": "Chưa định giá",
    "nhan": "ROE ~6% < chi phí vốn",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 15.400đ (11/12), NVB bằng khoảng 1,79 lần sổ sách (P/B) và khoảng 49 lần lãi 4 quý, vì lãi 4 quý còn gồm quý lỗ năm 2025. NSI định giá ngân hàng theo P/B gắn với ROE và chi phí vốn; với ROE khoảng 6% và chi phí vốn khoảng 18%, công thức rơi xuống mức sàn (P/B 0,4) — con số không phản ánh đúng một ngân hàng đang tăng vốn và tái cơ cấu. Giá hiện tại đang phản ánh kỳ vọng về tái cơ cấu và cổ đông mới, không phải lợi nhuận hiện tại.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 15.400đ (11/12), NVB bằng khoảng 1,79 lần giá trị sổ sách (P/B) và khoảng 49 lần lợi nhuận 4 quý gần nhất, vì lãi 4 quý còn gồm quý lỗ năm 2025. Chúng tôi định giá ngân hàng theo P/B gắn với ROE và chi phí vốn; với ROE khoảng 6% và chi phí vốn khoảng 18%, công thức rơi xuống mức sàn (P/B 0,4) — con số không phản ánh đúng một ngân hàng đang tăng vốn và tái cơ cấu. Giá hiện tại đang phản ánh kỳ vọng về tái cơ cấu và cổ đông mới, không phải lợi nhuận hiện tại.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "~8,6 nghìn",
+   "so": "~8,6 nghìn đồng",
    "nhan": "giá nếu về P/B 1,0 (−44%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: pha loãng, tín dụng tập trung, nguồn vốn",
-   "noi_dung": "Rủi ro chính là pha loãng: nếu vốn điều lệ tăng lên mốc dự kiến mà lợi nhuận không tăng tương ứng, sổ sách mỗi cổ phiếu và ROE đều bị kéo xuống. Tín dụng tăng nhanh và tập trung vào dự án hạ tầng, đô thị lớn khiến rủi ro tập trung cao. Nếu thị trường định giá lại về khoảng 1,0 lần sổ sách, giá vào khoảng 8,6 nghìn (−44%). Dấu hiệu cần lo: lỗ quý trở lại hoặc dự phòng quý vượt 600 tỷ.",
-   "nguon": "Mô hình NSI · Báo Đấu thầu"
+   "noi_dung": "Rủi ro chính là pha loãng: nếu vốn điều lệ tăng lên mốc dự kiến mà lợi nhuận không tăng tương ứng, giá trị sổ sách mỗi cổ phiếu và ROE đều bị kéo xuống. Tín dụng tăng nhanh và tập trung vào dự án hạ tầng, đô thị lớn khiến rủi ro tập trung cao. Nếu thị trường định giá lại về khoảng 1,0 lần giá trị sổ sách, giá vào khoảng 8,6 nghìn đồng (−44%). Dấu hiệu cảnh báo: lỗ quý trở lại hoặc dự phòng quý vượt 600 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Đấu thầu"
   },
   "F": {
    "so": "Không định giá",
    "nhan": "chờ tái cơ cấu rõ ràng",
    "tone": "trung",
    "tieu_de": "Câu chuyện là tái cơ cấu và tăng vốn — chưa phải lợi nhuận ổn định",
-   "noi_dung": "NSI không gắn nhãn cho NVB: ROE còn quá thấp so với chi phí vốn để định giá theo phương pháp chung, và quy mô vốn còn thay đổi lớn. Nhà đầu tư nên theo dõi bốn chỉ báo: lãi mỗi quý, chi phí dự phòng, nợ xấu và tiến độ tăng vốn điều lệ. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền sau đợt tăng vốn; khi đó P/B khoảng 1,0–1,2 sẽ là vùng tham chiếu. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi chưa đưa ra đánh giá cho NVB: ROE còn quá thấp so với chi phí vốn để định giá theo phương pháp chung, và quy mô vốn còn thay đổi lớn. Nhà đầu tư nên theo dõi bốn chỉ báo: lãi mỗi quý, chi phí dự phòng, nợ xấu và tiến độ tăng vốn điều lệ. Luận điểm sẽ chuyển sang định giá khi ROE vượt 10% hai quý liền sau đợt tăng vốn; khi đó P/B khoảng 1,0–1,2 sẽ là vùng tham chiếu. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "847 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -69,8 +69,9 @@
      "chi_tieu": "Thu nhập lãi thuần Q3",
      "nsi": "1.508 tỷ",
      "ngoai": "9 tháng ~3.333,8 tỷ (+71%)",
-     "khop": "khop",
-     "nguon": "Thị trường Tài chính Tiền tệ"
+     "khop": "chu_y",
+     "nguon": "Thị trường Tài chính Tiền tệ",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Lãi từ dịch vụ Q3",
@@ -86,14 +87,14 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "847 tỷ",
      "ngoai": "Quý 3 LNST ~847 tỷ (+346%)",
      "khop": "khop",
      "nguon": "Báo Đấu thầu"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "1.574 tỷ",
      "ngoai": "9 tháng ~1.574 tỷ (+141,4%)",
      "khop": "khop",
@@ -153,7 +154,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Lãi ≈ 288 tỷ; dự phòng không tăng vọt",
     "tac_dong": "Quyết định có định giá lại",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -171,7 +172,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.604",
       "2.334",
@@ -220,11 +221,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,8 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 4,8 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 1,79 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 1,79 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "17.000",
     "so_gia": "+10%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -249,19 +250,19 @@
    "Dự phòng 2026E ±20% ↔ ±0,3 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Pha loãng mạnh; lãi không theo kịp vốn; P/B 1,0.",
    "ung_ho": "Tăng vốn lớn; tín dụng tập trung; dự phòng.",
    "phan_bac": "Lãi kỷ lục; vốn mới; dự án lớn.",
-   "tac_dong": "Giá ~8,6 nghìn (−44%).",
+   "tac_dong": "Giá ~8,6 nghìn đồng (−44%).",
    "xac_nhan": "Lỗ quý.",
    "bac_bo": "ROE > 10% hai quý."
   },
   "sai_khi": [
-   "ROE vượt 10% hai quý liền sau tăng vốn (khi đó NSI sẽ định giá).",
+   "ROE vượt 10% hai quý liền sau tăng vốn (khi đó chúng tôi sẽ định giá).",
    "Lỗ quý trở lại trong 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

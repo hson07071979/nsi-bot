@@ -156,7 +156,7 @@ function tcKhoiNgoai(K) {
 function tcBucTranh(B) {
   if (!B) return '';
   const d = B.dem || {}, tong = B.so_bao_cao || 1;
-  const thanh = ['TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'KHONG_DG'].filter(k => d[k]).map(k =>
+  const thanh = ['TICH_CUC', 'QUAN_SAT', 'TIEU_CUC', 'XEM_LAI', 'KHONG_DG'].filter(k => d[k]).map(k =>
     `<div title="${PT_NHAN[k][0]}: ${d[k]} mã" style="flex:${d[k]};background:${PT_NHAN[k][1]};color:var(--tren-mau);font-size:12px;font-weight:700;padding:6px 7px;white-space:nowrap;overflow:hidden">${d[k] / tong < 0.06 ? '' : PT_NHAN[k][0]} ${d[k]}</div>`).join('');
   const mx = Math.max(...B.theo_nganh.map(x => Math.abs(x.tiem_nang_tv || 0)), 0.01);
   const ng = `<div class="tcng">${B.theo_nganh.map(x => { const v = x.tiem_nang_tv || 0, w = Math.abs(v) / mx * 50, con = Math.max(0, x.so_ma - x.tich_cuc - x.tieu_cuc);
@@ -167,7 +167,7 @@ function tcBucTranh(B) {
       <span class="m">${x.ma.slice(0, 3).map(m => `<span class="sym">${esc(m.ma)}</span> <small>${ptPc(m.tn, 0)}</small>`).join(' ')}</span></div>`; }).join('')}</div>`;
   const top = (L, tieu) => `<div><div class="pth">${tieu}</div>${tcHang(L, x => x.tn, x => ptPc(x.tn, 0), x => `${ptNg(x.gia)} → ${ptNg(x.co_so)}`)}</div>`;
   return `<div style="display:flex;border-radius:8px;overflow:hidden;margin-bottom:10px">${thanh}</div>
-    <div class="ptnote" style="margin-bottom:12px">${tong} báo cáo · tiềm năng trung vị ${ptPc(B.tiem_nang_tv, 0)} so với giá trị cơ sở 12 tháng. Nhãn tính lại mỗi ngày theo giá đóng cửa.</div>
+    <div class="ptnote" style="margin-bottom:12px">${tong} báo cáo · tiềm năng trung vị ${ptPc(B.tiem_nang_tv, 0)} so với giá trị cơ sở 12 tháng. Đánh giá được cập nhật hằng ngày theo giá đóng cửa.</div>
     <div class="ptgrid" style="grid-template-columns:minmax(0,1fr) 380px"><div><div class="pth">Tiềm năng trung vị theo ngành</div>${ng}<div class="ptnote">Vạch dài: giá trị hợp lý cao (xanh) hay thấp (đỏ) hơn giá bao nhiêu. Vạch nhỏ: tỷ lệ mã tích cực, quan sát, tiêu cực.<span class="chimt"> Bên phải: mã tiềm năng cao nhất ngành.</span></div></div>
       <div style="display:grid;gap:12px">${top(B.tich_cuc_nhat, 'Tiềm năng cao nhất · mã từ 50 tỷ/phiên')}${top(B.tieu_cuc_nhat, 'Giá đang vượt giá trị nhiều nhất')}</div></div>
     <div class="card" id="tcAll" style="margin-top:14px"></div>`;
@@ -327,7 +327,7 @@ function pageToanCanh(root) {
       ${muc(5, 'Bức tranh 150 báo cáo phân tích', 'bấm vào mã để xem báo cáo', tcBucTranh(T.buc_tranh))}
       ${muc(6, 'Hàng hóa và ngành', 'giá thế giới tác động tới mã nào', tcHangHoa(T.vi_mo), 'nganh')}
       ${ldEnd}
-      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do bộ máy NSI tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" ${LD.tac_gia === 'nguyen-son' ? 'do Nguyễn Sơn viết từ số liệu trên trang, có AI hỗ trợ tổng hợp' : 'do AI viết tự động theo khung cố định của NSI từ chính số liệu trên trang, máy đối chiếu từng con số lúc viết'}${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
+      <div class="ptnote" style="margin-top:16px">Trang tổng hợp số liệu, không phải lời khuyên mua bán. Đèn thị trường và định giá do mô hình của Nguyễn Sơn Invest tính; lãi suất, tỷ giá, hàng hóa ghi rõ nguồn từng dòng. Mọi câu "đọc nhanh" sinh từ số theo luật cố định, không dự báo.${LD ? ` Phần "Nhận định" ${LD.tac_gia === 'nguyen-son' ? 'do Nguyễn Sơn viết từ số liệu trên trang, có AI hỗ trợ tổng hợp' : 'do AI viết tự động theo khung cố định của NSI từ chính số liệu trên trang, máy đối chiếu từng con số lúc viết'}${LD.viet_luc ? ', lúc ' + esc(LD.viet_luc.slice(11, 16) + ' ' + LD.viet_luc.slice(0, 10).split('-').reverse().join('/')) : ''}.` : ''}</div>`;
     tcGan(root);
     const a = document.getElementById('tcpt'); if (a) a.onclick = e => { e.preventDefault(); moPhanTich(null); };
   }).catch(e => {

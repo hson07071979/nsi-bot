@@ -2,17 +2,17 @@
  "ma": "CTS",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi quý 3 chỉ khoảng 5 tỷ, ROE 4% — P/B 2 không có lợi nhuận đi kèm",
- "mot_cau": "Chứng khoán VietinBank phụ thuộc nhiều vào tự doanh, và năm 2026 mảng này đi xuống trong khi chi phí lãi vay tăng. Giá cổ phiếu vẫn ở mức 2 lần sổ sách — NSI thấy rủi ro giảm giá lớn hơn cơ hội.",
+ "mot_cau": "Chứng khoán VietinBank phụ thuộc nhiều vào tự doanh, và năm 2026 mảng này đi xuống trong khi chi phí lãi vay tăng. Giá cổ phiếu vẫn ở mức 2 lần giá trị sổ sách — chúng tôi thấy rủi ro giảm giá lớn hơn cơ hội.",
  "muc": {
   "A": {
    "so": "~5 tỷ",
-   "nhan": "lãi sau thuế quý 3 (−98%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (−98%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — thấp nhất 15 quý",
-   "noi_dung": "Quý 3 doanh thu hoạt động 410,2 tỷ (−37%), lãi sau thuế chưa đến 5 tỷ (−98%), thấp nhất 15 quý — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng doanh thu 1.119 tỷ (−34%), lãi trước thuế 107 tỷ, mới đạt 23,6% kế hoạch năm. Công ty giải thích do chênh lệch đánh giá lại tài sản tự doanh giảm, lãi bán tài sản tài chính giảm và chi phí lãi vay quý tăng từ 94,6 lên 157 tỷ (+66%). Danh mục tự doanh giá gốc khoảng 3.363 tỷ đang lỗ chưa thực hiện khoảng 44 tỷ cuối quý 3.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Thị trường Tài chính Tiền tệ · VietnamFinance"
+   "tieu_de": "Thấp nhất 15 quý",
+   "noi_dung": "Quý 3 doanh thu hoạt động 410,2 tỷ (−37%), lợi nhuận sau thuế chưa đến 5 tỷ (−98%), thấp nhất 15 quý. 9 tháng doanh thu 1.119 tỷ (−34%), lợi nhuận trước thuế 107 tỷ, mới đạt 23,6% kế hoạch năm. Công ty giải thích do chênh lệch đánh giá lại tài sản tự doanh giảm, lãi bán tài sản tài chính giảm và chi phí lãi vay quý tăng từ 94,6 lên 157 tỷ (+66%). Danh mục tự doanh giá gốc khoảng 3.363 tỷ đang lỗ chưa thực hiện khoảng 44 tỷ cuối quý 3.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Thị trường Tài chính Tiền tệ · VietnamFinance"
   },
   "B": {
    "so": "3.363 tỷ",
@@ -20,44 +20,44 @@
    "tone": "xau",
    "tieu_de": "Công ty chứng khoán của VietinBank, phụ thuộc tự doanh",
    "noi_dung": "CTS thuộc hệ sinh thái VietinBank, kinh doanh môi giới, cho vay ký quỹ, tự doanh và ngân hàng đầu tư. Năm 2025 lãi tăng mạnh nhờ tự doanh khi thị trường tăng (quý 3/2025 lãi khoảng 270 tỷ), cho thấy lợi nhuận rất nhạy với thị trường. Năm 2026, mảng cho vay và đầu tư nắm giữ đến đáo hạn trở thành trụ cột doanh thu, nhưng chi phí vốn vay tăng nhanh hơn. Nợ vay ngắn hạn khoảng 7.700 tỷ, gấp 2,7 lần vốn chủ khoảng 2.860 tỷ.",
-   "nguon": "Báo Pháp Luật · Người Quan Sát · kho NSI"
+   "nguon": "Báo Pháp Luật · Người Quan Sát · số trên Vietcap IQ"
   },
   "C": {
    "so": "~14 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "xau",
-   "tieu_de": "Mốc gần: thị trường và danh mục tự doanh",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 chỉ khoảng 14 tỷ (cùng kỳ 25 tỷ) — rất thấp so với kế hoạch năm. Năm 2027 mô hình cơ sở cho doanh thu +5%, chi phí lãi vay khoảng 604 tỷ — lãi cổ đông khoảng 129 tỷ, ROE dưới 5%. Nếu thị trường tăng mạnh, danh mục tự doanh lớn có thể mang lại lãi đột biến; ngược lại, thị trường giảm sẽ làm lỗ đánh giá lại tăng thêm và kéo lãi xuống âm.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Thị trường và danh mục tự doanh",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 chỉ khoảng 14 tỷ (cùng kỳ 25 tỷ) — rất thấp so với kế hoạch năm. Năm 2027 kịch bản cơ sở dự phóng doanh thu +5%, chi phí lãi vay khoảng 604 tỷ — LNST công ty mẹ khoảng 129 tỷ, ROE dưới 5%. Nếu thị trường tăng mạnh, danh mục tự doanh lớn có thể mang lại lãi đột biến; ngược lại, thị trường giảm sẽ làm lỗ đánh giá lại tăng thêm và kéo lãi xuống âm.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "−38%",
-   "nhan": "giá trị hợp lý 13,1 nghìn",
+   "nhan": "giá trị hợp lý 13,1 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 2 cho ROE 4%",
-   "noi_dung": "Ở giá tham chiếu 20.950đ (10/12), CTS bằng khoảng 2 lần sổ sách (P/B) và hơn 50 lần lãi 4 quý. Vì lợi nhuận công ty chứng khoán biến động mạnh, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 10.888đ/cp × 1,2 = 13,1 nghìn, thấp hơn giá khoảng 38%. P/B 1,2 đã là mức hào phóng với ROE dưới 5%; thị trường đang trả thêm cho thương hiệu VietinBank và kỳ vọng thị trường phục hồi.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 20.950đ (10/12), CTS bằng khoảng 2 lần giá trị sổ sách (P/B) và hơn 50 lần lợi nhuận 4 quý gần nhất. Vì lợi nhuận công ty chứng khoán biến động mạnh, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 10.888đ/cp × 1,2 = 13,1 nghìn đồng, thấp hơn giá khoảng 38%. P/B 1,2 đã là mức cao với ROE dưới 5%; thị trường đang trả thêm cho thương hiệu VietinBank và kỳ vọng thị trường phục hồi.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "9,1 nghìn",
+   "so": "9,1 nghìn đồng",
    "nhan": "giá trị nếu thị trường giảm (−57%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: tự doanh, đòn bẩy và lãi vay",
-   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 20%, tự doanh lỗ — lỗ khoảng 161 tỷ; với P/B 0,9, giá trị khoảng 9,1 nghìn (−57%). Đòn bẩy cao (nợ vay gấp 2,7 lần vốn chủ) khuếch đại tác động của thị trường lên lợi nhuận. Chi phí lãi vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cần lo: lỗ chưa thực hiện của danh mục tăng trên 100 tỷ hoặc lỗ quý.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: thị trường giảm, doanh thu 2027 giảm 20%, tự doanh lỗ — lỗ khoảng 161 tỷ; với P/B 0,9, giá trị hợp lý khoảng 9,1 nghìn đồng (−57%). Đòn bẩy cao (nợ vay gấp 2,7 lần vốn chủ) khuếch đại tác động của thị trường lên lợi nhuận. Chi phí lãi vay tăng nhanh hơn thu nhập cho vay làm biên lãi thu hẹp. Dấu hiệu cảnh báo: lỗ chưa thực hiện của danh mục tăng trên 100 tỷ hoặc lỗ quý.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "không mua đuổi",
+   "nhan": "định giá cao",
    "tone": "xau",
    "tieu_de": "Giá cao so với khả năng sinh lời hiện tại",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 38%, kịch bản tốt khoảng 17,0 nghìn vẫn thấp hơn giá khoảng 19%. Chỉ hợp lý nếu tin vào một đợt thị trường tăng mạnh giúp tự doanh có lãi lớn — đó là đặt cược vào thị trường, không phải định giá doanh nghiệp. Luận điểm sai nếu lãi 2027 vượt 400 tỷ (ROE trên 13%) — khi đó P/B 1,8 mới có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 38%, kịch bản tốt khoảng 17,0 nghìn đồng vẫn thấp hơn giá khoảng 19%. Chỉ hợp lý nếu tin vào một đợt thị trường tăng mạnh giúp tự doanh có lãi lớn — đó là đặt kỳ vọng vào thị trường, không phải định giá doanh nghiệp. Luận điểm mất hiệu lực nếu lợi nhuận 2027 vượt 400 tỷ (ROE trên 13%) — khi đó P/B 1,8 mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "Thị trường Tài chính Tiền tệ"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "6 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "45,1%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -86,21 +86,22 @@
      "nguon": "VietnamFinance"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "5 tỷ",
      "ngoai": "LNST < 5 tỷ (−98%)",
      "khop": "khop",
      "nguon": "Thị trường Tài chính Tiền tệ"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "86 tỷ",
      "ngoai": "9 tháng LNTT 107 tỷ, 23,56% kế hoạch",
-     "khop": "khop",
-     "nguon": "Thị trường Tài chính Tiền tệ"
+     "khop": "chu_y",
+     "nguon": "Thị trường Tài chính Tiền tệ",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "379 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -150,9 +151,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 14 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 14 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,1 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -170,7 +171,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "-161",
       "129",
@@ -207,7 +208,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 2,00 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 2,00 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "21.800",
     "so_gia": "+4%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -238,16 +239,16 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,4 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Thị trường giảm; doanh thu −20%; tự doanh lỗ; P/B 0,9.",
    "ung_ho": "Lãi gần 0; đòn bẩy cao; lãi vay tăng.",
    "phan_bac": "Thương hiệu VietinBank; danh mục lớn.",
-   "tac_dong": "Lỗ 2027 ~161 tỷ, giá trị ~9,1 nghìn (−57%).",
+   "tac_dong": "Lỗ 2027 ~161 tỷ, giá trị ~9,1 nghìn đồng (−57%).",
    "xac_nhan": "Lỗ quý.",
-   "bac_bo": "Lãi 2027 > 400 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 400 tỷ."
   },
   "sai_khi": [
    "Lãi năm 2027 vượt 400 tỷ.",

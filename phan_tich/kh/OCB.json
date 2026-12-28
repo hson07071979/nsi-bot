@@ -2,17 +2,17 @@
  "ma": "OCB",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi 9 tháng +20% nhưng nợ xấu lên gần 4% và tiền gửi chỉ tăng 1,3% — ROE 13% chưa đủ để trả P/B 0,85",
- "mot_cau": "OCB tăng thu nhập tốt và kiểm soát chi phí, lãi 9 tháng tăng hơn 20%. Nhưng nợ xấu tăng nhanh, bao phủ thấp và tín dụng đang chạy trước tiền gửi; với ROE khoảng 13%, NSI thấy giá hiện tại cao hơn giá trị hợp lý.",
+ "mot_cau": "OCB tăng thu nhập tốt và kiểm soát chi phí, lãi 9 tháng tăng hơn 20%. Nhưng nợ xấu tăng nhanh, bao phủ thấp và tín dụng đang tăng nhanh hơn tiền gửi; với ROE khoảng 13%, chúng tôi thấy giá hiện tại cao hơn giá trị hợp lý.",
  "muc": {
   "A": {
    "so": "4.123 tỷ",
-   "nhan": "lãi trước thuế 9 tháng (+20%)",
+   "nhan": "lợi nhuận trước thuế 9 tháng (+20%)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — thu nhập tăng, chất lượng tài sản xấu đi",
-   "noi_dung": "Quý 3 lãi trước thuế khoảng 1.653 tỷ (+7,5%), 9 tháng 4.123 tỷ (+20%) — khớp giữa kho dữ liệu NSI và báo cáo ngân hàng. Thu nhập lãi thuần quý 3 đạt 2.768 tỷ (+14,2%), lãi dịch vụ 9 tháng khoảng 856 tỷ (+40%), chi phí hoạt động chỉ +4%. Nhưng chi phí dự phòng 9 tháng tăng 41% lên khoảng 1.888 tỷ. Nợ xấu tăng 38% lên 8.769 tỷ, tỷ lệ nợ xấu từ 3,19% lên 3,99%, bao phủ nợ xấu chỉ khoảng 58%.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · CafeF · Viettimes"
+   "tieu_de": "Thu nhập tăng, chất lượng tài sản xấu đi",
+   "noi_dung": "Quý 3 lợi nhuận trước thuế khoảng 1.653 tỷ (+7,5%), 9 tháng 4.123 tỷ (+20%). Thu nhập lãi thuần quý 3 đạt 2.768 tỷ (+14,2%), lãi dịch vụ 9 tháng khoảng 856 tỷ (+40%), chi phí hoạt động chỉ +4%. Tuy nhiên, chi phí dự phòng 9 tháng tăng 41% lên khoảng 1.888 tỷ. Nợ xấu tăng 38% lên 8.769 tỷ, tỷ lệ nợ xấu từ 3,19% lên 3,99%, bao phủ nợ xấu chỉ khoảng 58%.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · CafeF · Viettimes"
   },
   "B": {
    "so": "363.726 tỷ",
@@ -24,47 +24,48 @@
   },
   "C": {
    "so": "~1.316 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: dự phòng quý 4 và nợ xấu cuối năm",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.316 tỷ (cùng kỳ 1.277 tỷ) — khả thi nếu chi phí dự phòng không tăng đột biến như quý 4/2025 (1.029 tỷ). Năm 2027 mô hình cơ sở cho thu nhập lãi thuần +12%, chi phí dự phòng khoảng 2.771 tỷ, lãi cổ đông khoảng 5.093 tỷ. Câu hỏi lớn là nợ xấu khoảng 4% có cần trích thêm để nâng bao phủ lên mức an toàn không. Nếu bao phủ phải lên 80%, chi phí dự phòng tăng thêm khoảng 1.900 tỷ.",
-   "nguon": "Mô hình NSI · Viettimes"
+   "tieu_de": "Dự phòng quý 4 và nợ xấu cuối năm",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.316 tỷ (cùng kỳ 1.277 tỷ) — khả thi nếu chi phí dự phòng không tăng đột biến như quý 4/2025 (1.029 tỷ). Năm 2027 kịch bản cơ sở dự phóng thu nhập lãi thuần +12%, chi phí dự phòng khoảng 2.771 tỷ, LNST công ty mẹ khoảng 5.093 tỷ. Câu hỏi lớn là nợ xấu khoảng 4% có cần trích thêm để nâng bao phủ lên mức an toàn không. Nếu bao phủ phải lên 80%, chi phí dự phòng tăng thêm khoảng 1.900 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Viettimes"
   },
   "D": {
    "so": "−18%",
-   "nhan": "giá trị hợp lý 8,5 nghìn",
+   "nhan": "giá trị hợp lý 8,5 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 0,85 với ROE 13% vẫn chưa rẻ",
-   "noi_dung": "Ở giá tham chiếu 10.350đ (11/12), OCB khoảng 0,85 lần sổ sách (P/B) và 7,0 lần lãi 4 quý. NSI định giá ngân hàng theo P/B tương xứng giữa ROE và chi phí vốn: ROE khoảng 13% so với chi phí vốn chủ khoảng 16,5% cho ra P/B 0,6. Nhân với sổ sách cuối 2027 khoảng 14.214đ/cp, giá trị là 8,5 nghìn, thấp hơn giá khoảng 18%. Thị trường thường trả trung vị 0,96 lần sổ sách cho OCB, nhưng mức đó chưa tính nợ xấu gần 4%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 10.350đ (11/12), OCB khoảng 0,85 lần giá trị sổ sách (P/B) và 7,0 lần lợi nhuận 4 quý gần nhất. Chúng tôi định giá ngân hàng theo P/B tương xứng giữa ROE và chi phí vốn: ROE khoảng 13% so với chi phí vốn chủ khoảng 16,5% cho ra P/B 0,6. Nhân với giá trị sổ sách cuối 2027 khoảng 14.214đ/cp, giá trị là 8,5 nghìn đồng, thấp hơn giá khoảng 18%. Thị trường thường trả trung vị 0,96 lần giá trị sổ sách cho OCB, nhưng mức đó chưa tính nợ xấu gần 4%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "5,5 nghìn",
+   "so": "5,5 nghìn đồng",
    "nhan": "giá trị nếu nợ xấu phải trích lập mạnh (−47%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ xấu, bao phủ thấp, vốn liên ngân hàng",
-   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +5%, dự phòng khoảng 3.778 tỷ và chi phí vốn chủ 18% — lãi khoảng 3.730 tỷ, P/B 0,40, giá trị khoảng 5,5 nghìn (−47%). Nợ có khả năng mất vốn (nhóm 5) đã hơn 5.800 tỷ, nên tỷ lệ bao phủ 58% là mỏng. Tín dụng tăng 11% trong khi tiền gửi gần như đứng yên khiến ngân hàng phụ thuộc vốn liên ngân hàng. Dấu hiệu cần lo: nợ xấu vượt 4,5% hoặc dự phòng quý trên 1.000 tỷ.",
-   "nguon": "Mô hình NSI · Viettimes"
+   "noi_dung": "Kịch bản xấu: thu nhập lãi thuần 2027 chỉ +5%, dự phòng khoảng 3.778 tỷ và chi phí vốn chủ 18% — lợi nhuận khoảng 3.730 tỷ, P/B 0,40, giá trị hợp lý khoảng 5,5 nghìn đồng (−47%). Nợ có khả năng mất vốn (nhóm 5) đã hơn 5.800 tỷ, nên tỷ lệ bao phủ 58% là mỏng. Tín dụng tăng 11% trong khi tiền gửi gần như đứng yên khiến ngân hàng phụ thuộc vốn liên ngân hàng. Dấu hiệu cảnh báo: nợ xấu vượt 4,5% hoặc dự phòng quý trên 1.000 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Viettimes"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "chưa mua",
+   "nhan": "chưa đủ hấp dẫn",
    "tone": "xau",
    "tieu_de": "Thu nhập tốt, nhưng chất lượng tài sản chưa cho phép mua",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 18%, kịch bản tốt khoảng 12,3 nghìn (+19%), kịch bản xấu khoảng 5,5 nghìn (−47%). Điểm tích cực là lãi dịch vụ và chi phí được kiểm soát, nhưng rủi ro tín dụng đang lớn hơn phần thưởng. Luận điểm này sai nếu nợ xấu cuối 2027 về dưới 3% với bao phủ trên 70%, hoặc ROE vượt 15% — khi đó P/B khoảng 0,85 trở nên hợp lý. Xem lại chậm nhất 15/2/2027 sau báo cáo quý 4.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 18%, kịch bản tốt khoảng 12,3 nghìn đồng (+19%), kịch bản xấu khoảng 5,5 nghìn đồng (−47%). Điểm tích cực là lãi dịch vụ và chi phí được kiểm soát, nhưng rủi ro tín dụng đang lớn hơn phần thưởng. Luận điểm này mất hiệu lực nếu nợ xấu cuối 2027 về dưới 3% với bao phủ trên 70%, hoặc ROE vượt 15% — khi đó P/B khoảng 0,85 trở nên hợp lý. Cập nhật tiếp theo trước 15/2/2027 sau báo cáo quý 4.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "1.653 tỷ",
      "ngoai": "9 tháng 4.123 tỷ (+20,2%)",
-     "khop": "khop",
-     "nguon": "CafeF"
+     "khop": "chu_y",
+     "nguon": "CafeF",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Thu nhập lãi thuần Q3",
@@ -84,17 +85,18 @@
      "chi_tieu": "Chi phí dự phòng Q3",
      "nsi": "495 tỷ",
      "ngoai": "9 tháng ~1.888 tỷ (+41%)",
-     "khop": "khop",
-     "nguon": "Viettimes"
+     "khop": "chu_y",
+     "nguon": "Viettimes",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.314 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "3.262 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -151,9 +153,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 1.316 tỷ",
+    "dieu_kien": "LNST công ty mẹ ≈ 1.316 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,4 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -171,7 +173,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "3.730",
       "5.093",
@@ -220,11 +222,11 @@
      "dam": true
     }
    ],
-   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 5,1 lần LN 2027E — độ nhạy lợi nhuận tính theo hệ số này."
+   "ghi": "P/B cơ sở = (ROE − 6%) / (chi phí vốn − 6%), làm tròn 0,05; xấu và tốt đặt trong biên P/B lịch sử thay vì công thức (công thức cho biên quá rộng). Giá trị cơ sở tương đương P/E 5,1 lần lợi nhuận 2027E — độ nhạy lợi nhuận tính theo hệ số này."
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,85 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,85 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "12.100",
     "so_gia": "+17%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -249,14 +251,14 @@
    "Dự phòng 2026E ±20% ↔ ±0,7 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Thu nhập lãi +5%; dự phòng ~3.778 tỷ; chi phí vốn 18%; P/B 0,40.",
    "ung_ho": "Nợ xấu tăng; bao phủ mỏng; vốn liên ngân hàng.",
    "phan_bac": "Dịch vụ tăng; chi phí thấp; biên mậu.",
-   "tac_dong": "Lãi 2027 ~3.730 tỷ, giá trị ~5,5 nghìn (−47%).",
+   "tac_dong": "Lợi nhuận 2027 ~3.730 tỷ, giá trị ~5,5 nghìn đồng (−47%).",
    "xac_nhan": "Dự phòng quý > 1.000 tỷ.",
    "bac_bo": "ROE > 15%."
   },

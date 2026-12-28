@@ -101,6 +101,26 @@ def nhan(tiem_nang):
     return 'TICH_CUC' if tiem_nang >= TICH_CUC else ('TIEU_CUC' if tiem_nang < TIEU_CUC else 'QUAN_SAT')
 
 
+BAC_NHAN = dict(TIEU_CUC=0, QUAN_SAT=1, TICH_CUC=2)
+GIA_ROI = 0.20
+
+
+def nhan_ngay(r, k, gia, co_so, hs=1.0):
+    """Nhãn hiện trên trang hôm nay. 29/12/2026: giá trị cơ sở là số cố định lúc viết, nên giá rơi mạnh sẽ tự đẩy
+    nhãn LÊN (DCL giảm sàn hơn 20 phiên mà thành TÍCH CỰC). Hai trường hợp phải dừng nhãn, ghi XEM_LAI:
+      1) người viết đánh dấu kh['xem_lai'] (tin mới làm mô hình hết đúng);
+      2) giá thấp hơn giá lúc viết từ 20% VÀ nhãn tốt lên so với lúc viết.
+    Không đổi công thức nhãn cho các mã còn lại."""
+    if r['dinh_gia'].get('khong_dinh_gia'): return 'KHONG_DG'
+    if not gia or gia <= 0: return None
+    n = nhan(co_so / gia - 1)
+    if (k or {}).get('xem_lai'): return 'XEM_LAI'
+    g0 = (r.get('gia_tham_chieu') or 0) * hs
+    if g0 > 0 and gia <= g0 * (1 - GIA_ROI) and BAC_NHAN[n] > BAC_NHAN[nhan(r['dinh_gia']['co_so']['gia'] / r['gia_tham_chieu'] - 1)]:
+        return 'XEM_LAI'
+    return n
+
+
 def cao_thap52(ph, pl, pc, mc):
     """Cao/thấp 52 tuần đã điều chỉnh chia tách / cổ tức cổ phiếu.
     Giá trong fa.npz là giá chưa điều chỉnh; số cổ phiếu ngày t = vốn hóa / giá đóng cửa.
@@ -121,7 +141,7 @@ def chay(ghi=True):
     except Exception:
         nganh = {}
     ro, thang = ro_150(d)
-    bc = doc_bc()
+    bc = doc_bc(); kh = doc_kh()
     PC, TV, MC = d['PriceClose'], d['TotalValue'], d['MarketCap']
     PH, PL = d['PriceHigh'], d['PriceLow']
     ds = []
@@ -144,13 +164,12 @@ def chay(ghi=True):
             cs = round(r['dinh_gia']['co_so']['gia'] * hs, -2)
             tn = cs / gia - 1 if gia > 0 else None
             x.update(co_bao_cao=True, co_so=cs, xau=round(r['dinh_gia']['xau']['gia'] * hs, -2), tot=round(r['dinh_gia']['tot']['gia'] * hs, -2), he_so_cp=hs,
-                     tiem_nang=round(tn, 4) if tn is not None else None, nhan='KHONG_DG' if r['dinh_gia'].get('khong_dinh_gia') else nhan(tn),
+                     tiem_nang=round(tn, 4) if tn is not None else None, nhan=nhan_ngay(r, kh.get(s), gia, cs, hs),
                      khong_dg=bool(r['dinh_gia'].get('khong_dinh_gia')), tieu_de=r.get('tieu_de'),
                      cap_nhat=r.get('cap_nhat'), ban=r.get('ban'))
         else:
             x.update(co_bao_cao=False, nhan=None)
         ds.append(x)
-    kh = doc_kh()
     for x in ds:
         x['kh'] = x['ma'] in kh
     ngoai_ro = sorted(set(bc) - {S[j] for j in ro})

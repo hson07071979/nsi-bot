@@ -2,17 +2,17 @@
  "ma": "VSC",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Cảng Hải Phòng tăng sản lượng nhưng lãi quý 3 −61% vì chi phí tài chính — vốn đang chảy sang các khoản đầu tư ngoài cảng",
- "mot_cau": "Viconship có cụm cảng ở Hải Phòng chạy tốt, nhưng nợ vay tăng gần gấp đôi trong một năm và lãi bị chi phí tài chính ăn mòn. Giá hiện tại cao hơn giá trị hợp lý của NSI một chút.",
+ "mot_cau": "Viconship có cụm cảng ở Hải Phòng chạy tốt, nhưng nợ vay tăng gần gấp đôi trong một năm và lãi bị chi phí tài chính ăn mòn. Giá hiện tại cao hơn giá trị hợp lý của chúng tôi một chút.",
  "muc": {
   "A": {
    "so": "45 tỷ",
-   "nhan": "lãi sau thuế quý 3 (−61%)",
+   "nhan": "lợi nhuận sau thuế quý 3 (−61%)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — doanh thu tăng, lãi giảm sâu",
-   "noi_dung": "Quý 3 doanh thu khoảng 935 tỷ (+11%), lãi sau thuế khoảng 45 tỷ (−61%); phần thuộc cổ đông mẹ theo kho dữ liệu còn lỗ khoảng 9 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Nguyên nhân là chi phí tài chính tăng cao, chủ yếu do lãi vay và các khoản đầu tư tài chính. Sau 9 tháng, công ty đạt khoảng 59% kế hoạch lãi trước thuế 750 tỷ. Tổng nợ vay tăng từ khoảng 4.400 lên 8.500 tỷ trong 12 tháng và tiền kinh doanh quý 3 âm khoảng 2.337 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Mekong ASEAN · vnbusiness"
+   "tieu_de": "Doanh thu tăng, lãi giảm sâu",
+   "noi_dung": "Quý 3 doanh thu khoảng 935 tỷ (+11%), lợi nhuận sau thuế khoảng 45 tỷ (−61%); phần thuộc cổ đông mẹ theo Dữ liệu Vietcap IQ còn lỗ khoảng 9 tỷ. Nguyên nhân là chi phí tài chính tăng cao, chủ yếu do lãi vay và các khoản đầu tư tài chính. Sau 9 tháng, công ty đạt khoảng 59% kế hoạch lợi nhuận trước thuế 750 tỷ. Tổng nợ vay tăng từ khoảng 4.400 lên 8.500 tỷ trong 12 tháng và dòng tiền kinh doanh quý 3 âm khoảng 2.337 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Mekong ASEAN · vnbusiness"
   },
   "B": {
    "so": "2,15 triệu TEU",
@@ -26,38 +26,38 @@
    "so": "~1.900 tỷ",
    "nhan": "dự kiến huy động từ cổ đông",
    "tone": "chu_y",
-   "tieu_de": "Mốc gần: đợt huy động vốn và quý 4",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 72 tỷ (cùng kỳ 65 tỷ) — khiêm tốn. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 41,3%, chi phí tài chính ròng khoảng 328 tỷ — lãi cổ đông khoảng 294 tỷ. Đợt huy động vốn từ cổ đông có thể giúp giảm nợ, nhưng cũng pha loãng. Động lực vận hành là sản lượng container Hải Phòng tăng nhờ xuất nhập khẩu phía Bắc và giá dịch vụ tăng khoảng 6–7%.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật (MBS)"
+   "tieu_de": "Đợt huy động vốn và quý 4",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 72 tỷ (cùng kỳ 65 tỷ) — khiêm tốn. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 41,3%, chi phí tài chính ròng khoảng 328 tỷ — LNST công ty mẹ khoảng 294 tỷ. Đợt huy động vốn từ cổ đông có thể giúp giảm nợ, nhưng cũng pha loãng. Động lực vận hành là sản lượng container Hải Phòng tăng nhờ xuất nhập khẩu phía Bắc và giá dịch vụ tăng khoảng 6–7%.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật (MBS)"
   },
   "D": {
    "so": "+9%",
-   "nhan": "giá trị hợp lý 13,2 nghìn",
+   "nhan": "giá trị hợp lý 13,2 nghìn đồng",
    "tone": "trung",
    "tieu_de": "Dưới sổ sách — đúng với ROE thấp",
-   "noi_dung": "Ở giá tham chiếu 12.100đ (10/12), VSC bằng khoảng 0,62 lần sổ sách (P/B), dưới xa mức thấp 10% lịch sử (0,97). Vì lãi biến động bởi chi phí tài chính và đầu tư, NSI định giá bằng P/B: sổ sách cuối 2027 khoảng 20.287đ/cp × 0,65 = 13,2 nghìn, cao hơn giá khoảng 9%. P/B thấp phản ánh ROE chỉ khoảng 4% hiện nay, dù tài sản cảng có giá trị thật. Nếu chi phí tài chính giảm, ROE có thể về 6–7%.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 12.100đ (10/12), VSC bằng khoảng 0,62 lần giá trị sổ sách (P/B), dưới xa phân vị 10% lịch sử (0,97). Vì lãi biến động bởi chi phí tài chính và đầu tư, chúng tôi định giá bằng P/B: giá trị sổ sách cuối 2027 khoảng 20.287đ/cp × 0,65 = 13,2 nghìn đồng, cao hơn giá khoảng 9%. P/B thấp phản ánh ROE chỉ khoảng 4% hiện nay, dù tài sản cảng có giá trị thật. Nếu chi phí tài chính giảm, ROE có thể về 6–7%.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "9,0 nghìn",
+   "so": "9,0 nghìn đồng",
    "nhan": "giá trị nếu chi phí tài chính tiếp tục cao (−26%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: đòn bẩy và dùng vốn ngoài ngành",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 39,3%, chi phí tài chính khoảng 394 tỷ — lãi khoảng 185 tỷ; với P/B 0,45, giá trị khoảng 9,0 nghìn (−26%). Rủi ro lớn nhất không nằm ở cảng mà ở cách dùng vốn: nợ vay tăng nhanh để đầu tư vào các mảng ngoài ngành, làm lãi biến động theo thị trường tài chính. Cạnh tranh từ các cảng nước sâu Lạch Huyện cũng có thể ép giá ở cảng thượng lưu. Dấu hiệu cần lo: thêm một quý lãi cổ đông âm hoặc nợ vay vượt 10.000 tỷ.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 39,3%, chi phí tài chính khoảng 394 tỷ — lợi nhuận khoảng 185 tỷ; với P/B 0,45, giá trị hợp lý khoảng 9,0 nghìn đồng (−26%). Rủi ro lớn nhất không nằm ở cảng mà ở cách dùng vốn: nợ vay tăng nhanh để đầu tư vào các mảng ngoài ngành, làm lãi biến động theo thị trường tài chính. Cạnh tranh từ các cảng nước sâu Lạch Huyện cũng có thể ép giá ở cảng thượng lưu. Dấu hiệu cảnh báo: thêm một quý LNST công ty mẹ âm hoặc nợ vay vượt 10.000 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ dòng vốn rõ ràng",
    "tone": "trung",
    "tieu_de": "Cảng tốt, cách dùng vốn chưa rõ",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 9%, kịch bản tốt khoảng 17,4 nghìn (+44%), kịch bản xấu khoảng 9,0 nghìn (−26%). Mua hợp lý hơn khi giá về khoảng 11.500đ (đủ 15% biên an toàn) hoặc khi công ty công bố rõ việc dùng vốn huy động để giảm nợ. Luận điểm (thận trọng) sai nếu lãi cổ đông 2027 vượt 450 tỷ nhờ cảng và chi phí tài chính giảm. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 9%, kịch bản tốt khoảng 17,4 nghìn đồng (+44%), kịch bản xấu khoảng 9,0 nghìn đồng (−26%). Mức giá hấp dẫn hơn là khi giá về khoảng 11.500đ (đủ 15% biên an toàn) hoặc khi công ty công bố rõ việc dùng vốn huy động để giảm nợ. Luận điểm (thận trọng) mất hiệu lực nếu LNST công ty mẹ 2027 vượt 450 tỷ nhờ cảng và chi phí tài chính giảm. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "65 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "41,6%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -85,22 +85,22 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "-9 tỷ",
      "ngoai": "LNST ~45 tỷ (−61%)",
      "khop": "chu_y",
      "nguon": "Mekong ASEAN",
-     "ghi": "Kho NSI là phần cổ đông mẹ (−9 tỷ)."
+     "ghi": "Số trên Vietcap IQ là phần cổ đông mẹ (−9 tỷ)."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "190 tỷ",
      "ngoai": "~59% kế hoạch LNTT 750 tỷ",
      "khop": "chu_y",
      "nguon": "Mekong ASEAN"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "520 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -142,7 +142,7 @@
     "y": [
      "Lãi quý 3 −61%.",
      "9 tháng ~59% kế hoạch.",
-     "Tiền kinh doanh quý 3 âm."
+     "Dòng tiền kinh doanh quý 3 âm."
     ]
    }
   ],
@@ -150,9 +150,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "Lãi cổ đông dương",
+    "dieu_kien": "LNST công ty mẹ dương",
     "tac_dong": "P/B ±0,1 ↔ ±2,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -170,7 +170,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "185",
       "294",
@@ -207,7 +207,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,62 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,62 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "12.600",
     "so_gia": "+4%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -232,19 +232,19 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,6 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Doanh thu 2027 −5%; biên gộp 39,3%; chi phí tài chính cao; P/B 0,45.",
    "ung_ho": "Nợ tăng gấp đôi; đầu tư ngoài ngành; lãi biến động.",
    "phan_bac": "Cảng lấp đầy cao; sản lượng tăng; P/B thấp.",
-   "tac_dong": "Lãi 2027 ~185 tỷ, giá trị ~9,0 nghìn (−26%).",
-   "xac_nhan": "Lãi cổ đông quý âm thêm.",
+   "tac_dong": "Lợi nhuận 2027 ~185 tỷ, giá trị ~9,0 nghìn đồng (−26%).",
+   "xac_nhan": "LNST công ty mẹ quý âm thêm.",
    "bac_bo": "Nợ vay giảm."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 450 tỷ.",
+   "LNST công ty mẹ 2027 vượt 450 tỷ.",
    "Nợ vay giảm dưới 6.000 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

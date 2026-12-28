@@ -2,17 +2,17 @@
  "ma": "NVL",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Có lãi trở lại, Aqua City mở bán — nhưng còn khoảng 15.000 tỷ nợ quá hạn và dòng tiền kinh doanh vẫn âm",
- "mot_cau": "Novaland đã qua giai đoạn tệ nhất: có lãi ba quý liền và dự án lớn nhất được mở bán lại. Nhưng gánh nợ hơn 72.000 tỷ và việc phát hành thêm cổ phiếu khiến giá trị cho cổ đông hiện hữu vẫn rất bấp bênh.",
+ "mot_cau": "Novaland đã qua giai đoạn khó khăn nhất: có lãi ba quý liền và dự án lớn nhất được mở bán lại. Nhưng gánh nợ hơn 72.000 tỷ và việc phát hành thêm cổ phiếu khiến giá trị cho cổ đông hiện hữu vẫn thiếu chắc chắn.",
  "muc": {
   "A": {
    "so": "−5.364 tỷ",
-   "nhan": "tiền kinh doanh 9 tháng",
+   "nhan": "dòng tiền kinh doanh 9 tháng",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi kế toán nhưng chưa có tiền",
-   "noi_dung": "Quý 3 doanh thu 5.120 tỷ (+204%), lãi sau thuế khoảng 1.102 tỷ (cùng kỳ lỗ 1.153 tỷ), lãi thuộc cổ đông 1.119 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty; 9 tháng lãi vượt 155% kế hoạch năm. Doanh thu đến từ bàn giao tại Aqua City, Victoria Village, Sunrise Riverside, cùng phần đóng góp từ hợp tác đầu tư và chênh lệch tỷ giá. Nhưng tiền thu thật từ kinh doanh 9 tháng vẫn âm khoảng 5.364 tỷ, phải bù bằng dòng tiền đầu tư và vay. Lãi trong quý 4/2025 (3.226 tỷ) có phần lớn đến từ các khoản đánh giá lại và chuyển nhượng, không phải bán hàng thường xuyên.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · BBW · vnbusiness · Thị trường Tài chính Tiền tệ"
+   "tieu_de": "Lợi nhuận kế toán nhưng chưa có tiền",
+   "noi_dung": "Quý 3 doanh thu 5.120 tỷ (+204%), lợi nhuận sau thuế khoảng 1.102 tỷ (cùng kỳ lỗ 1.153 tỷ), LNST công ty mẹ 1.119 tỷ; 9 tháng lãi vượt 155% kế hoạch năm. Doanh thu đến từ bàn giao tại Aqua City, Victoria Village, Sunrise Riverside, cùng phần đóng góp từ hợp tác đầu tư và chênh lệch tỷ giá. Nhưng dòng tiền từ hoạt động kinh doanh 9 tháng vẫn âm khoảng 5.364 tỷ, phải bù bằng dòng tiền đầu tư và vay. Lãi trong quý 4/2025 (3.226 tỷ) có phần lớn đến từ các khoản đánh giá lại và chuyển nhượng, không phải bán hàng thường xuyên.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · BBW · vnbusiness · Thị trường Tài chính Tiền tệ"
   },
   "B": {
    "so": ">72.400 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~1.110 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: bàn giao quý 4 và đợt chào bán",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 1.106 tỷ, gần quý 3; công ty dự kiến bàn giao thêm 331 sản phẩm trong quý 4 và The Grand Manhattan bắt đầu bàn giao. Năm 2027 mô hình cơ sở cho doanh thu +30%, biên gộp 39,6% — lãi cổ đông khoảng 4.424 tỷ. Mốc quyết định là đợt chào bán 800 triệu cổ phiếu và hoán đổi nợ: thành công thì áp lực nợ giảm, nhưng số cổ phiếu tăng mạnh làm phần của cổ đông hiện hữu nhỏ đi. Aqua City được công ty kỳ vọng mang lại khoảng 219.000 tỷ doanh thu dự án — con số của doanh nghiệp, chưa kiểm chứng.",
-   "nguon": "Mô hình NSI · 24hmoney · Diễn đàn Doanh nghiệp"
+   "tieu_de": "Bàn giao quý 4 và đợt chào bán",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 1.106 tỷ, gần quý 3; công ty dự kiến bàn giao thêm 331 sản phẩm trong quý 4 và The Grand Manhattan bắt đầu bàn giao. Năm 2027 kịch bản cơ sở dự phóng doanh thu +30%, biên gộp 39,6% — LNST công ty mẹ khoảng 4.424 tỷ. Mốc quyết định là đợt chào bán 800 triệu cổ phiếu và hoán đổi nợ: thành công thì áp lực nợ giảm, nhưng số cổ phiếu tăng mạnh làm phần của cổ đông hiện hữu nhỏ đi. Aqua City được công ty kỳ vọng mang lại khoảng 219.000 tỷ doanh thu dự án — con số của doanh nghiệp, chưa kiểm chứng.",
+   "nguon": "Mô hình định giá của chúng tôi · 24hmoney · Diễn đàn Doanh nghiệp"
   },
   "D": {
    "so": "+4%",
-   "nhan": "giá trị hợp lý 10,5 nghìn",
+   "nhan": "giá trị hợp lý 10,5 nghìn đồng",
    "tone": "trung",
-   "tieu_de": "P/B 0,36 — rẻ trên giấy vì sổ sách rủi ro",
-   "noi_dung": "Ở giá tham chiếu 10.050đ (10/12), NVL chỉ bằng khoảng 0,36 lần sổ sách (P/B) và 3,9 lần lãi 4 quý; cổ phiếu đóng cửa dưới mệnh giá lần đầu từ tháng 3 vào phiên 20/11. NSI định giá bằng P/B rất thấp (0,35) vì phần lớn sổ sách là hàng tồn kho bất động sản chưa bán được và nợ vay lớn: sổ sách cuối 2027 khoảng 29.859đ/cp × 0,35 = 10,5 nghìn, gần bằng giá. Chiết khấu sâu so với sổ sách là có lý do — thị trường không tin toàn bộ giá trị hàng tồn kho sẽ chuyển thành tiền.",
-   "nguon": "Mô hình NSI · Vietbao"
+   "tieu_de": "P/B 0,36 — chiết khấu phản ánh rủi ro tài sản",
+   "noi_dung": "Ở giá tham chiếu 10.050đ (10/12), NVL chỉ bằng khoảng 0,36 lần giá trị sổ sách (P/B) và 3,9 lần lợi nhuận 4 quý gần nhất; cổ phiếu đóng cửa dưới mệnh giá lần đầu từ tháng 3 vào phiên 20/11. Chúng tôi định giá bằng P/B rất thấp (0,35) vì phần lớn sổ sách là hàng tồn kho bất động sản chưa bán được và nợ vay lớn: giá trị sổ sách cuối 2027 khoảng 29.859đ/cp × 0,35 = 10,5 nghìn đồng, gần bằng giá. Chiết khấu sâu so với giá trị sổ sách là có lý do — thị trường không tin toàn bộ giá trị hàng tồn kho sẽ chuyển thành tiền.",
+   "nguon": "Mô hình định giá của chúng tôi · Vietbao"
   },
   "E": {
-   "so": "5,8 nghìn",
+   "so": "5,8 nghìn đồng",
    "nhan": "giá trị nếu bán hàng chậm (−42%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: nợ, pha loãng và tốc độ bán hàng",
-   "noi_dung": "Kịch bản xấu: Aqua City bán chậm, doanh thu 2027 giảm 30% — lãi khoảng 2.069 tỷ; với P/B 0,2, giá trị khoảng 5,8 nghìn (−42%). Rủi ro lớn nhất là nợ: nếu không thu được tiền bán hàng đủ nhanh, công ty phải tiếp tục vay, phát hành thêm cổ phiếu hoặc bán tài sản giá thấp. Đợt chào bán ở giá 10.000đ — ngang thị giá — có thể không được hấp thụ hết. Dấu hiệu cần lo: tiền kinh doanh quý 4 tiếp tục âm hoặc đợt chào bán bị hoãn.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Kịch bản xấu: Aqua City bán chậm, doanh thu 2027 giảm 30% — lợi nhuận khoảng 2.069 tỷ; với P/B 0,2, giá trị hợp lý khoảng 5,8 nghìn đồng (−42%). Rủi ro lớn nhất là nợ: nếu không thu được tiền bán hàng đủ nhanh, công ty phải tiếp tục vay, phát hành thêm cổ phiếu hoặc bán tài sản giá thấp. Đợt chào bán ở giá 10.000đ — ngang thị giá — có thể không được hấp thụ hết. Dấu hiệu cảnh báo: dòng tiền kinh doanh quý 4 tiếp tục âm hoặc đợt chào bán bị hoãn.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chỉ dành cho người chấp nhận rủi ro cao",
    "tone": "trung",
    "tieu_de": "Câu chuyện hồi phục có thật, nhưng rủi ro nợ và pha loãng rất lớn",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở chỉ cao hơn giá khoảng 4%, kịch bản tốt khoảng 17,0 nghìn (+69%) nếu Aqua City bán tốt, kịch bản xấu khoảng 5,8 nghìn (−42%). Biên độ quá rộng để gắn nhãn tích cực. Luận điểm (thận trọng) sai nếu tiền kinh doanh dương hai quý liền và nợ vay giảm dưới 60.000 tỷ — khi đó P/B có cơ sở lên khoảng 0,5. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở chỉ cao hơn giá khoảng 4%, kịch bản tốt khoảng 17,0 nghìn đồng (+69%) nếu Aqua City bán tốt, kịch bản xấu khoảng 5,8 nghìn đồng (−42%). Biên độ quá rộng để đánh giá TÍCH CỰC. Luận điểm (thận trọng) mất hiệu lực nếu dòng tiền kinh doanh dương hai quý liền và nợ vay giảm dưới 60.000 tỷ — khi đó P/B có cơ sở lên khoảng 0,5. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,13 +67,13 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "1.602 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "34,4%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -86,25 +86,27 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "1.119 tỷ",
      "ngoai": "LNST 1.102,3 tỷ (cùng kỳ lỗ 1.153 tỷ)",
      "khop": "khop",
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "2.989 tỷ",
      "ngoai": "Vượt 155% kế hoạch",
-     "khop": "khop",
-     "nguon": "24hmoney"
+     "khop": "chu_y",
+     "nguon": "24hmoney",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-2.427 tỷ",
      "ngoai": "9 tháng −5.364 tỷ",
-     "khop": "khop",
-     "nguon": "BBW"
+     "khop": "chu_y",
+     "nguon": "BBW",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Vốn chủ sở hữu 30/9/2026",
@@ -142,7 +144,7 @@
     "tieu_de": "Tài chính",
     "y": [
      "Nợ vay >72.400 tỷ.",
-     "Tiền kinh doanh 9 tháng −5.364 tỷ.",
+     "Dòng tiền kinh doanh 9 tháng −5.364 tỷ.",
      "P/B 0,36."
     ]
    }
@@ -151,9 +153,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 1.110 tỷ; tiền kinh doanh cải thiện",
+    "dieu_kien": "Lợi nhuận ≈ 1.110 tỷ; dòng tiền kinh doanh cải thiện",
     "tac_dong": "P/B ±0,1 ↔ ±3,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -171,7 +173,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "2.069",
       "4.424",
@@ -208,7 +210,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,36 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,36 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "10.700",
     "so_gia": "+7%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -233,19 +235,19 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Aqua City bán chậm; doanh thu 2027 −30%; P/B 0,2.",
-   "ung_ho": "Nợ lớn; tiền kinh doanh âm; pha loãng mạnh.",
+   "ung_ho": "Nợ lớn; dòng tiền kinh doanh âm; pha loãng mạnh.",
    "phan_bac": "Có lãi 3 quý; Aqua City mở bán; pháp lý được tháo gỡ.",
-   "tac_dong": "Lãi 2027 ~2.069 tỷ, giá trị ~5,8 nghìn (−42%).",
-   "xac_nhan": "Tiền kinh doanh quý 4 âm.",
-   "bac_bo": "Tiền kinh doanh dương hai quý liền."
+   "tac_dong": "Lợi nhuận 2027 ~2.069 tỷ, giá trị ~5,8 nghìn đồng (−42%).",
+   "xac_nhan": "Dòng tiền kinh doanh quý 4 âm.",
+   "bac_bo": "Dòng tiền kinh doanh dương hai quý liền."
   },
   "sai_khi": [
-   "Tiền kinh doanh dương hai quý liền và nợ vay dưới 60.000 tỷ.",
+   "Dòng tiền kinh doanh dương hai quý liền và nợ vay dưới 60.000 tỷ.",
    "Aqua City bán hết các đợt mở bán trong 2027."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

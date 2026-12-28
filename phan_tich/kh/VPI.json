@@ -2,17 +2,17 @@
  "ma": "VPI",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "P/B 4 lần với ROE khoảng 5% — giá đã đi rất xa so với lợi nhuận, trong khi nợ đến hạn gấp nhiều lần tiền mặt",
- "mot_cau": "Văn Phú có quỹ đất giá vốn thấp và từng có quý lãi lớn, nhưng lợi nhuận không đều và dòng tiền âm. Giá cổ phiếu tăng mạnh trong 2 năm đưa định giá lên mức NSI cho là khó biện minh.",
+ "mot_cau": "Văn Phú có quỹ đất giá vốn thấp và từng có quý lãi lớn, nhưng lợi nhuận không đều và dòng tiền âm. Giá cổ phiếu tăng mạnh trong 2 năm đưa định giá lên mức chúng tôi cho là khó biện minh.",
  "muc": {
   "A": {
    "so": "155 tỷ",
    "nhan": "doanh thu quý 3 (−60,8%)",
    "tone": "chu_y",
-   "tieu_de": "Số liệu khớp — lãi theo đợt bàn giao, tiền âm",
-   "noi_dung": "Quý 3 doanh thu 155,1 tỷ (−60,8%), lãi gộp 57,6 tỷ (−66,9%), lãi thuộc cổ đông khoảng 21 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty; quý 2 trước đó doanh thu 849,5 tỷ và lãi khoảng 170,7 tỷ — cho thấy lãi đến theo từng đợt bàn giao. Tiền kinh doanh âm hầu hết các quý, nửa đầu năm âm gần 1.500 tỷ, trong khi tồn kho và vay ngắn hạn tăng. Nhiều lô trái phiếu và một khoản vay ngắn hạn được bảo đảm bằng cổ phiếu VPI do bên thứ ba nắm giữ. Báo chí ghi nhận nợ vay đến hạn gấp hơn 4 lần lượng tiền và tương đương tiền.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Stockbiz"
+   "tieu_de": "Lãi theo đợt bàn giao, tiền âm",
+   "noi_dung": "Quý 3 doanh thu 155,1 tỷ (−60,8%), lợi nhuận gộp 57,6 tỷ (−66,9%), LNST công ty mẹ khoảng 21 tỷ; quý 2 trước đó doanh thu 849,5 tỷ và lãi khoảng 170,7 tỷ — cho thấy lãi đến theo từng đợt bàn giao. Dòng tiền kinh doanh âm hầu hết các quý, nửa đầu năm âm gần 1.500 tỷ, trong khi tồn kho và vay ngắn hạn tăng. Nhiều lô trái phiếu và một khoản vay ngắn hạn được bảo đảm bằng cổ phiếu VPI do bên thứ ba nắm giữ. Báo chí ghi nhận nợ vay đến hạn gấp hơn 4 lần lượng tiền và tương đương tiền.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Stockbiz"
   },
   "B": {
    "so": "~2.584 tỷ",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~130 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: bàn giao cuối năm",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 130 tỷ, gần cùng kỳ (128 tỷ). Năm 2027 mô hình cơ sở cho doanh thu đi ngang, biên gộp 37,5% — lãi cổ đông khoảng 308 tỷ, tương ứng ROE khoảng 5%. Doanh nghiệp kỳ vọng các dự án trọng điểm mang lại dòng tiền lớn trong 3–5 năm, nhưng chưa có số liệu bán hàng đủ để kiểm chứng. Điều cần theo dõi là khả năng tái cấp vốn các khoản trái phiếu đến hạn.",
-   "nguon": "Mô hình NSI · Báo Pháp Luật"
+   "tieu_de": "Bàn giao cuối năm",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 130 tỷ, gần cùng kỳ (128 tỷ). Năm 2027 kịch bản cơ sở dự phóng doanh thu đi ngang, biên gộp 37,5% — LNST công ty mẹ khoảng 308 tỷ, tương ứng ROE khoảng 5%. Doanh nghiệp kỳ vọng các dự án trọng điểm mang lại dòng tiền lớn trong 3–5 năm, nhưng chưa có số liệu bán hàng đủ để kiểm chứng. Điều cần theo dõi là khả năng tái cấp vốn các khoản trái phiếu đến hạn.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp Luật"
   },
   "D": {
    "so": "−60%",
-   "nhan": "giá trị hợp lý 24,0 nghìn",
+   "nhan": "giá trị hợp lý 24,0 nghìn đồng",
    "tone": "xau",
    "tieu_de": "P/B 4 lần — khó biện minh bằng lợi nhuận",
-   "noi_dung": "Ở giá tham chiếu 59.700đ (10/12), VPI bằng khoảng 4,0 lần sổ sách (P/B) và 76 lần lãi 4 quý; cổ phiếu đã tăng mạnh từ khoảng 50.900đ đáy 52 tuần. NSI định giá bằng P/B: với ROE khoảng 5%, ngay cả P/B 1,5 đã là rộng rãi — sổ sách cuối 2027 khoảng 15.982đ/cp × 1,5 = 24,0 nghìn, thấp hơn giá khoảng 60%. Thị trường có thể đang trả cho giá trị đất đai chưa phản ánh trong sổ sách, nhưng chưa có bằng chứng dòng tiền tương ứng.",
-   "nguon": "Mô hình NSI · Stockbiz"
+   "noi_dung": "Ở giá tham chiếu 59.700đ (10/12), VPI bằng khoảng 4,0 lần giá trị sổ sách (P/B) và 76 lần lợi nhuận 4 quý gần nhất; cổ phiếu đã tăng mạnh từ khoảng 50.900đ đáy 52 tuần. Chúng tôi định giá bằng P/B: với ROE khoảng 5%, ngay cả P/B 1,5 đã là rộng rãi — giá trị sổ sách cuối 2027 khoảng 15.982đ/cp × 1,5 = 24,0 nghìn đồng, thấp hơn giá khoảng 60%. Thị trường có thể đang trả cho giá trị đất đai chưa phản ánh trong sổ sách, nhưng chưa có bằng chứng dòng tiền tương ứng.",
+   "nguon": "Mô hình định giá của chúng tôi · Stockbiz"
   },
   "E": {
-   "so": "15,6 nghìn",
+   "so": "15,6 nghìn đồng",
    "nhan": "giá trị nếu bàn giao chậm (−74%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: thanh khoản, cổ phiếu thế chấp",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 40%, biên gộp 34,5% — lãi khoảng 163 tỷ; với P/B 1,0, giá trị khoảng 15,6 nghìn (−74%). Rủi ro đặc thù là cổ phiếu VPI được dùng làm tài sản bảo đảm cho trái phiếu và khoản vay: nếu giá giảm mạnh, bên cho vay có thể yêu cầu bổ sung hoặc bán tài sản bảo đảm, tạo vòng xoáy giảm giá. Nợ đến hạn lớn so với tiền mặt khiến công ty phụ thuộc vào việc tái cấp vốn. Dấu hiệu cần lo: chậm trả trái phiếu hoặc phát hành thêm trái phiếu với lãi suất cao.",
-   "nguon": "Mô hình NSI · vnbusiness"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 40%, biên gộp 34,5% — lợi nhuận khoảng 163 tỷ; với P/B 1,0, giá trị hợp lý khoảng 15,6 nghìn đồng (−74%). Rủi ro đặc thù là cổ phiếu VPI được dùng làm tài sản bảo đảm cho trái phiếu và khoản vay: nếu giá giảm mạnh, bên cho vay có thể yêu cầu bổ sung hoặc bán tài sản bảo đảm, tạo vòng xoáy giảm giá. Nợ đến hạn lớn so với tiền mặt khiến công ty phụ thuộc vào việc tái cấp vốn. Dấu hiệu cảnh báo: chậm trả trái phiếu hoặc phát hành thêm trái phiếu với lãi suất cao.",
+   "nguon": "Mô hình định giá của chúng tôi · vnbusiness"
   },
   "F": {
    "so": "Tiêu cực",
-   "nhan": "tránh",
+   "nhan": "rủi ro cao",
    "tone": "xau",
    "tieu_de": "Định giá vượt xa lợi nhuận và dòng tiền",
-   "noi_dung": "Nhãn TIÊU CỰC: giá trị cơ sở thấp hơn giá khoảng 60%, kịch bản tốt khoảng 33,1 nghìn vẫn thấp hơn giá khoảng 45%. Giá hiện tại chỉ hợp lý nếu quỹ đất được định giá lại rất cao và chuyển thành tiền nhanh — điều chưa thấy trong báo cáo. Luận điểm sai nếu lãi cổ đông 2027 vượt 1.000 tỷ với tiền kinh doanh dương — khi đó P/B khoảng 2,5 mới có cơ sở. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi đánh giá TIÊU CỰC tại ngày phát hành: giá trị cơ sở thấp hơn giá khoảng 60%, kịch bản tốt khoảng 33,1 nghìn đồng vẫn thấp hơn giá khoảng 45%. Giá hiện tại chỉ hợp lý nếu quỹ đất được định giá lại rất cao và chuyển thành tiền nhanh — điều chưa thấy trong báo cáo. Luận điểm mất hiệu lực nếu LNST công ty mẹ 2027 vượt 1.000 tỷ với dòng tiền kinh doanh dương — khi đó P/B khoảng 2,5 mới có cơ sở. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -67,17 +67,18 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "26 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "37,4%",
-     "ngoai": "Lãi gộp 57,6 tỷ (−66,9%)",
-     "khop": "khop",
-     "nguon": "vnbusiness"
+     "ngoai": "Lợi nhuận gộp 57,6 tỷ (−66,9%)",
+     "khop": "chu_y",
+     "nguon": "vnbusiness",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Nợ vay 30/9/2026",
@@ -87,19 +88,19 @@
      "nguon": "vnbusiness"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "21 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "178 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-1.558 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -112,8 +113,8 @@
     },
     {
      "chi_tieu": "Quý 2/2026",
-     "nsi": "DT 842 / LN 130 tỷ",
-     "ngoai": "DT 849,5 / LNST 170,7 tỷ",
+     "nsi": "Doanh thu 842 / lợi nhuận 130 tỷ",
+     "ngoai": "Doanh thu 849,5 / LNST 170,7 tỷ",
      "khop": "khop",
      "nguon": "Stockbiz",
      "ghi": "LNST gồm cổ đông thiểu số."
@@ -141,7 +142,7 @@
     "y": [
      "Trái phiếu ~2.584 tỷ.",
      "Cổ phiếu VPI làm tài sản bảo đảm.",
-     "Tiền kinh doanh âm."
+     "Dòng tiền kinh doanh âm."
     ]
    },
    {
@@ -157,9 +158,9 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 130 tỷ; tiền kinh doanh dương",
+    "dieu_kien": "Lợi nhuận ≈ 130 tỷ; dòng tiền kinh doanh dương",
     "tac_dong": "P/B ±0,5 ↔ ±8,0 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -177,7 +178,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "163",
       "308",
@@ -214,7 +215,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 4,02 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 4,02 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "64.200",
     "so_gia": "+8%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -239,19 +240,19 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,9 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Doanh thu 2027 −40%; biên gộp 34,5%; P/B 1,0.",
    "ung_ho": "P/B 4; tiền âm; cổ phiếu thế chấp; nợ đến hạn lớn.",
    "phan_bac": "Quỹ đất giá vốn thấp; có quý lãi lớn; thị trường Hà Nội tốt.",
-   "tac_dong": "Lãi 2027 ~163 tỷ, giá trị ~15,6 nghìn (−74%).",
+   "tac_dong": "Lợi nhuận 2027 ~163 tỷ, giá trị ~15,6 nghìn đồng (−74%).",
    "xac_nhan": "Chậm trả trái phiếu.",
-   "bac_bo": "Tiền kinh doanh dương hai quý."
+   "bac_bo": "Dòng tiền kinh doanh dương hai quý."
   },
   "sai_khi": [
-   "Lãi cổ đông 2027 vượt 1.000 tỷ với tiền kinh doanh dương.",
+   "LNST công ty mẹ 2027 vượt 1.000 tỷ với dòng tiền kinh doanh dương.",
    "ROE 2027 vượt 15%."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",

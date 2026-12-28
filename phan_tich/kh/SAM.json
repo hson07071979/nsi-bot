@@ -2,17 +2,17 @@
  "ma": "SAM",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Doanh thu cáp điện tăng nhanh nhưng biên gộp chỉ khoảng 4–7%, ROE khoảng 3% — P/B 0,51 bằng đáy lịch sử",
- "mot_cau": "SAM Holdings sở hữu Dây và Cáp Sacom (khoảng 30% thị phần cáp quang) cùng các khoản đầu tư bất động sản, du lịch. Doanh thu tăng mạnh nhưng lãi mỏng; giá cổ phiếu chỉ khoảng nửa sổ sách và cao hơn giá trị hợp lý khoảng 11% về phía tích cực, nên NSI giữ nhãn quan sát.",
+ "mot_cau": "SAM Holdings sở hữu Dây và Cáp Sacom (khoảng 30% thị phần cáp quang) cùng các khoản đầu tư bất động sản, du lịch. Doanh thu tăng mạnh nhưng lãi mỏng; giá cổ phiếu chỉ khoảng nửa giá trị sổ sách trong khi giá trị hợp lý chỉ cao hơn giá khoảng 11%, nên chúng tôi giữ đánh giá QUAN SÁT.",
  "muc": {
   "A": {
    "so": "41 tỷ",
-   "nhan": "lãi cổ đông quý 3 (gấp ~3,4 lần)",
+   "nhan": "LNST công ty mẹ quý 3 (gấp ~3,4 lần)",
    "tone": "trung",
-   "tieu_de": "Số liệu khớp — biên cải thiện từ nền thấp",
-   "noi_dung": "Quý 3 doanh thu khoảng 1.633 tỷ (+6%), lãi gộp 116 tỷ (biên khoảng 7,1%, tăng mạnh từ 3–4% các quý trước), lãi trước thuế 61 tỷ và lãi cổ đông khoảng 41 tỷ, gấp khoảng 3,4 lần cùng kỳ — khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi cổ đông khoảng 93 tỷ. Vay ngắn hạn khoảng 1.644 tỷ so với vốn chủ 4.834 tỷ; công ty mẹ bảo lãnh cho Sacom vay vốn lưu động tại nhiều ngân hàng. Tiền kinh doanh 4 quý âm khoảng 570 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Stockbiz"
+   "tieu_de": "Biên cải thiện từ nền thấp",
+   "noi_dung": "Quý 3 doanh thu khoảng 1.633 tỷ (+6%), lợi nhuận gộp 116 tỷ (biên khoảng 7,1%, tăng mạnh từ 3–4% các quý trước), lợi nhuận trước thuế 61 tỷ và LNST công ty mẹ khoảng 41 tỷ, gấp khoảng 3,4 lần cùng kỳ. 9 tháng LNST công ty mẹ khoảng 93 tỷ. Vay ngắn hạn khoảng 1.644 tỷ so với vốn chủ 4.834 tỷ; công ty mẹ bảo lãnh cho Sacom vay vốn lưu động tại nhiều ngân hàng. Dòng tiền kinh doanh 4 quý âm khoảng 570 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Stockbiz"
   },
   "B": {
    "so": "~30%",
@@ -24,56 +24,57 @@
   },
   "C": {
    "so": "~36 tỷ",
-   "nhan": "lãi cổ đông mô hình cần ở quý 4",
+   "nhan": "LNST công ty mẹ quý 4 theo dự phóng",
    "tone": "trung",
-   "tieu_de": "Mốc gần: giữ được biên quý 3",
-   "noi_dung": "Mô hình cần lãi cổ đông quý 4 khoảng 36 tỷ (cùng kỳ 50 tỷ), tức cả năm khoảng 129 tỷ. Năm 2027 mô hình cơ sở cho doanh thu +8%, biên gộp 4,3% — lãi cổ đông khoảng 139 tỷ, ROE chỉ khoảng 2,9%. Nếu biên quý 3 (khoảng 7%) giữ được, lãi có thể cao hơn mô hình đáng kể. Các khoản đầu tư bất động sản du lịch chưa tạo dòng tiền ổn định. Vì lợi nhuận mỏng so với vốn, NSI định giá theo sổ sách.",
-   "nguon": "Mô hình NSI"
+   "tieu_de": "Giữ được biên quý 3",
+   "noi_dung": "Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 36 tỷ (cùng kỳ 50 tỷ), tức cả năm khoảng 129 tỷ. Năm 2027 kịch bản cơ sở dự phóng doanh thu +8%, biên gộp 4,3% — LNST công ty mẹ khoảng 139 tỷ, ROE chỉ khoảng 2,9%. Nếu biên quý 3 (khoảng 7%) giữ được, lãi có thể cao hơn mô hình đáng kể. Các khoản đầu tư bất động sản du lịch chưa tạo dòng tiền ổn định. Vì lợi nhuận mỏng so với vốn, chúng tôi định giá theo giá trị sổ sách.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "+11%",
-   "nhan": "giá trị hợp lý 6,8 nghìn",
+   "nhan": "giá trị hợp lý 6,8 nghìn đồng",
    "tone": "trung",
    "tieu_de": "P/B 0,51 — bằng đáy lịch sử",
-   "noi_dung": "Ở giá tham chiếu 6.150đ (11/12), SAM khoảng 0,51 lần sổ sách (P/B) và 17,4 lần lãi 4 quý, bằng mức thấp 10% lịch sử (0,50) và sát trung vị (0,55). NSI định giá theo P/B 0,55 nhân sổ sách cuối 2027 khoảng 12.436đ/cp: giá trị 6,8 nghìn, cao hơn giá khoảng 11%. Thị trường định giá SAM thấp suốt nhiều năm vì ROE thấp và cấu trúc tập đoàn đa ngành khó đánh giá.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 6.150đ (11/12), SAM khoảng 0,51 lần giá trị sổ sách (P/B) và 17,4 lần lợi nhuận 4 quý gần nhất, bằng phân vị 10% lịch sử (0,50) và sát trung vị (0,55). Chúng tôi định giá theo P/B 0,55 nhân giá trị sổ sách cuối 2027 khoảng 12.436đ/cp: giá trị hợp lý 6,8 nghìn đồng, cao hơn giá khoảng 11%. Thị trường định giá SAM thấp suốt nhiều năm vì ROE thấp và cấu trúc tập đoàn đa ngành khó đánh giá.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "4,9 nghìn",
+   "so": "4,9 nghìn đồng",
    "nhan": "giá trị nếu biên về lại 3–4% (−20%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: giá đồng, vốn lưu động, đầu tư ngoài ngành",
-   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 3,8% — lãi cổ đông khoảng 97 tỷ; với P/B 0,4, giá trị khoảng 4,9 nghìn (−20%). Biên mảng dây cáp phụ thuộc giá đồng, nhôm; doanh thu tăng nhanh kéo vốn lưu động và vay ngắn hạn tăng theo. Các dự án bất động sản du lịch ngốn vốn nhưng chưa sinh lời. Dấu hiệu cần lo: biên gộp quý dưới 4% hoặc vay ngắn hạn vượt 2.000 tỷ.",
-   "nguon": "Mô hình NSI · Báo Pháp luật"
+   "noi_dung": "Kịch bản xấu: doanh thu 2027 giảm 5%, biên gộp 3,8% — LNST công ty mẹ khoảng 97 tỷ; với P/B 0,4, giá trị hợp lý khoảng 4,9 nghìn đồng (−20%). Biên mảng dây cáp phụ thuộc giá đồng, nhôm; doanh thu tăng nhanh kéo vốn lưu động và vay ngắn hạn tăng theo. Các dự án bất động sản du lịch cần nhiều vốn nhưng chưa sinh lời. Dấu hiệu cảnh báo: biên gộp quý dưới 4% hoặc vay ngắn hạn vượt 2.000 tỷ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp luật"
   },
   "F": {
    "so": "Quan sát",
    "nhan": "chờ biên ổn định",
    "tone": "trung",
-   "tieu_de": "Rẻ trên sổ sách, nhưng ROE thấp kéo dài",
-   "noi_dung": "Nhãn QUAN SÁT: giá trị cơ sở cao hơn giá khoảng 11%, kịch bản tốt khoảng 8,8 nghìn (+43%), kịch bản xấu khoảng 4,9 nghìn (−20%). Quý 3 là tín hiệu biên cải thiện rõ (khoảng 7,1% so với 3–4% trước đó), nhưng một quý chưa đủ để kết luận. Luận điểm này sai nếu biên gộp giữ trên 6% ba quý liền (lãi 2027 có thể vượt 180 tỷ), hoặc lãi 2027 dưới 90 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "tieu_de": "Rẻ trên giá trị sổ sách, nhưng ROE thấp kéo dài",
+   "noi_dung": "Chúng tôi đánh giá QUAN SÁT tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 11%, kịch bản tốt khoảng 8,8 nghìn đồng (+43%), kịch bản xấu khoảng 4,9 nghìn đồng (−20%). Quý 3 là tín hiệu biên cải thiện rõ (khoảng 7,1% so với 3–4% trước đó), nhưng một quý chưa đủ để kết luận. Luận điểm này mất hiệu lực nếu biên gộp giữ trên 6% ba quý liền (lợi nhuận 2027 có thể vượt 180 tỷ), hoặc lợi nhuận 2027 dưới 90 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
      "nsi": "1.633 tỷ",
      "ngoai": "Quý 1 ~1.775,4 tỷ (+52,6%)",
-     "khop": "khop",
-     "nguon": "Stockbiz"
+     "khop": "chu_y",
+     "nguon": "Stockbiz",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "61 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "7,1%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -85,20 +86,20 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "41 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "93 tỷ",
      "ngoai": "Quý 1 LNST ~15,3 tỷ (gấp 2,7) — gồm cổ đông thiểu số",
      "khop": "chu_y",
      "nguon": "Stockbiz"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "-570 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -148,15 +149,15 @@
    {
     "khi": "Cuối 1/2027",
     "su_kien": "BCTC quý 4/2026",
-    "dieu_kien": "LN ≈ 36 tỷ",
+    "dieu_kien": "Lợi nhuận ≈ 36 tỷ",
     "tac_dong": "P/B ±0,1 ↔ ±1,2 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
     "su_kien": "Biên gộp",
     "dieu_kien": "≥ 5%",
-    "tac_dong": "Xem lại nhãn",
+    "tac_dong": "Xem lại đánh giá",
     "neu_tre": "Dưới 4%: kịch bản xấu."
    }
   ],
@@ -168,7 +169,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "97",
       "139",
@@ -205,7 +206,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 0,51 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 0,51 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "6.300",
     "so_gia": "+3%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -230,20 +231,20 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,3 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Doanh thu −5%; biên 3,8%; P/B 0,4.",
    "ung_ho": "Giá đồng; vốn lưu động; đầu tư ngoài ngành.",
    "phan_bac": "Cáp quang dẫn đầu; P/B đáy; vốn mới.",
-   "tac_dong": "Lãi 2027 ~97 tỷ, giá trị ~4,9 nghìn (−20%).",
+   "tac_dong": "Lợi nhuận 2027 ~97 tỷ, giá trị ~4,9 nghìn đồng (−20%).",
    "xac_nhan": "Biên < 4%.",
-   "bac_bo": "Lãi 2027 > 180 tỷ."
+   "bac_bo": "Lợi nhuận 2027 > 180 tỷ."
   },
   "sai_khi": [
    "Biên gộp giữ trên 6% ba quý liền.",
-   "Lãi cổ đông 2027 dưới 90 tỷ."
+   "LNST công ty mẹ 2027 dưới 90 tỷ."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
   "nguon": [

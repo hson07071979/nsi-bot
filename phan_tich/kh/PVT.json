@@ -2,17 +2,17 @@
  "ma": "PVT",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lãi kỷ lục nhờ cước tàu dầu tăng quanh eo Hormuz và đội tàu mới — kể cả khi cước hạ trong 2027, giá vẫn còn dư địa",
- "mot_cau": "PVTrans là doanh nghiệp vận tải dầu khí lớn nhất, đội tàu mở rộng nhanh và vừa có năm cước cao bất thường. NSI đã giả định cước giảm trong 2027 mà giá trị vẫn cao hơn giá khoảng 18%, vì cổ phiếu đang giao dịch dưới giá trị sổ sách.",
+ "mot_cau": "PVTrans là doanh nghiệp vận tải dầu khí lớn nhất, đội tàu mở rộng nhanh và vừa có năm cước cao bất thường. Chúng tôi đã giả định cước giảm trong 2027 mà giá trị vẫn cao hơn giá khoảng 18%, vì cổ phiếu đang giao dịch dưới giá trị sổ sách.",
  "muc": {
   "A": {
    "so": "~3.660 tỷ",
-   "nhan": "tiền thu thật từ kinh doanh 4 quý",
+   "nhan": "dòng tiền từ hoạt động kinh doanh 4 quý",
    "tone": "tot",
-   "tieu_de": "Số liệu khớp, tiền về tốt hơn lãi",
-   "noi_dung": "Quý 3 doanh thu 5.610 tỷ, lãi trước thuế 613 tỷ, lãi thuộc cổ đông 375 tỷ; quý 2 trước đó lãi sau thuế 678 tỷ là mức cao nhất từ khi niêm yết — các số khớp giữa kho dữ liệu NSI và báo cáo công ty. 9 tháng lãi thuộc cổ đông khoảng 1.273 tỷ, đã vượt kế hoạch lãi sau thuế cả năm 1.200 tỷ ngay từ quý 3. Tiền thu thật từ kinh doanh 4 quý khoảng 3.660 tỷ, lớn hơn nhiều so với tiền lãi — đặc trưng của ngành vận tải biển vì khấu hao tàu lớn. Quý 1 có một khoản bồi thường liên quan các tàu tại eo Hormuz ghi vào thu nhập khác, không lặp lại.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · Stockbiz (quý 1–2/2026) · Tinnhanhchungkhoan"
+   "tieu_de": "Dòng tiền tốt hơn lợi nhuận kế toán",
+   "noi_dung": "Quý 3 doanh thu 5.610 tỷ, lợi nhuận trước thuế 613 tỷ, LNST công ty mẹ 375 tỷ; quý 2 trước đó lợi nhuận sau thuế 678 tỷ là mức cao nhất từ khi niêm yết — các số khớp giữa dữ liệu Vietcap IQ và báo cáo công ty. 9 tháng LNST công ty mẹ khoảng 1.273 tỷ, đã vượt kế hoạch lợi nhuận sau thuế cả năm 1.200 tỷ ngay từ quý 3. Dòng tiền từ hoạt động kinh doanh 4 quý khoảng 3.660 tỷ, lớn hơn nhiều so với tiền lãi — đặc trưng của ngành vận tải biển vì khấu hao tàu lớn. Quý 1 có một khoản bồi thường liên quan các tàu tại eo Hormuz ghi vào thu nhập khác, không lặp lại.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · Stockbiz (quý 1–2/2026) · Tinnhanhchungkhoan"
   },
   "B": {
    "so": "64+",
@@ -24,40 +24,40 @@
   },
   "C": {
    "so": "~480 tỷ",
-   "nhan": "lãi cổ đông cần có ở quý 4",
+   "nhan": "LNST công ty mẹ cần có ở quý 4",
    "tone": "trung",
-   "tieu_de": "Mốc gần: Hormuz hỗ trợ ít nhất đến hết 2026",
-   "noi_dung": "Theo đại diện công ty, tình hình eo Hormuz mang lại tác động ròng tích cực ít nhất trong hai quý cuối năm 2026. Mô hình cần lãi cổ đông quý 4 khoảng 479 tỷ (cùng kỳ 266 tỷ), khả thi nếu cước giữ mặt bằng quý 3. Năm 2027 mô hình cơ sở cho lãi khoảng 1.501 tỷ, thấp hơn 2026 khoảng 14%, vì giả định cước hạ khi tình hình địa chính trị dịu đi nhưng có thêm tàu mới. Cổ tức 2026 dự kiến 10% và công ty vừa phát hành gần 47 triệu cổ phiếu trả cổ tức.",
-   "nguon": "Mô hình NSI · Tinnhanhchungkhoan · Tạp chí Công Thương"
+   "tieu_de": "Hormuz hỗ trợ ít nhất đến hết 2026",
+   "noi_dung": "Theo đại diện công ty, tình hình eo Hormuz mang lại tác động ròng tích cực ít nhất trong hai quý cuối năm 2026. Dự phóng của chúng tôi hàm ý LNST công ty mẹ quý 4 khoảng 479 tỷ (cùng kỳ 266 tỷ), khả thi nếu cước giữ mặt bằng quý 3. Năm 2027 kịch bản cơ sở dự phóng lãi khoảng 1.501 tỷ, thấp hơn 2026 khoảng 14%, vì giả định cước hạ khi tình hình địa chính trị dịu đi nhưng có thêm tàu mới. Cổ tức 2026 dự kiến 10% và công ty vừa phát hành gần 47 triệu cổ phiếu trả cổ tức.",
+   "nguon": "Mô hình định giá của chúng tôi · Tinnhanhchungkhoan · Tạp chí Công Thương"
   },
   "D": {
    "so": "+18%",
-   "nhan": "giá trị hợp lý 21,8 nghìn",
+   "nhan": "giá trị hợp lý 21,8 nghìn đồng",
    "tone": "tot",
    "tieu_de": "Rẻ ngay cả khi cước giảm",
-   "noi_dung": "Ở giá tham chiếu 18.400đ (10/12), PVT khoảng 6,2 lần lãi 4 quý (P/E) và chỉ 0,74 lần giá trị sổ sách (P/B), dưới mức thấp 10% lịch sử của cả hai chỉ số. NSI định giá trên lãi 2027 cơ sở khoảng 2.903đ/cp nhân P/E 7,5: giá trị 21,8 nghìn, cao hơn giá khoảng 18%. Điểm khác với các cổ phiếu chu kỳ khác như BSR là NSI đã trừ phần cước bất thường mà vẫn còn biên an toàn, vì đội tàu tăng thật và tàu cũ đã khấu hao xong.",
-   "nguon": "Mô hình NSI · Vietcap (dự báo lãi 2026 +73%)"
+   "noi_dung": "Ở giá tham chiếu 18.400đ (10/12), PVT khoảng 6,2 lần lợi nhuận 4 quý gần nhất (P/E) và chỉ 0,74 lần giá trị sổ sách (P/B), dưới phân vị 10% lịch sử của cả hai chỉ số. Chúng tôi định giá dựa trên EPS 2027 kịch bản cơ sở khoảng 2.903đ/cp nhân P/E 7,5: giá trị hợp lý 21,8 nghìn đồng, cao hơn giá khoảng 18%. Điểm khác với các cổ phiếu chu kỳ khác như BSR là chúng tôi đã trừ phần cước bất thường mà vẫn còn biên an toàn, vì đội tàu tăng thật và tàu cũ đã khấu hao xong.",
+   "nguon": "Mô hình định giá của chúng tôi · Vietcap (dự báo lãi 2026 +73%)"
   },
   "E": {
-   "so": "13,1 nghìn",
+   "so": "13,1 nghìn đồng",
    "nhan": "giá trị nếu cước về đáy (−29%)",
    "tone": "chu_y",
    "tieu_de": "Rủi ro: cước tàu quay đầu nhanh và chi phí đội tàu mới",
-   "noi_dung": "Kịch bản xấu: tình hình Trung Đông ổn định nhanh, cước tàu dầu về đáy trong khi đội tàu mới đã đặt mua phải gánh khấu hao và lãi vay; doanh thu 2027 giảm 15%, biên gộp về 12,6%, lãi khoảng 1.133 tỷ, với P/E 6 giá trị khoảng 13,1 nghìn (−29%). Đầu tư tàu mới với giá cao ở đỉnh chu kỳ là rủi ro chính của kế hoạch 100 tàu. Ngoài ra, đơn hàng phụ thuộc lớn vào Dung Quất — năm 2027 nhà máy này bảo dưỡng tổng thể nên sản lượng vận chuyển có thể giảm tạm thời. Dấu hiệu cần lo: biên gộp quý dưới 12%.",
-   "nguon": "Mô hình NSI · DNSE (BSR bảo dưỡng 2027)"
+   "noi_dung": "Kịch bản xấu: tình hình Trung Đông ổn định nhanh, cước tàu dầu về đáy trong khi đội tàu mới đã đặt mua phải gánh khấu hao và lãi vay; doanh thu 2027 giảm 15%, biên gộp về 12,6%, lãi khoảng 1.133 tỷ, với P/E 6 giá trị hợp lý khoảng 13,1 nghìn đồng (−29%). Đầu tư tàu mới với giá cao ở đỉnh chu kỳ là rủi ro chính của kế hoạch 100 tàu. Ngoài ra, đơn hàng phụ thuộc lớn vào Dung Quất — năm 2027 nhà máy này bảo dưỡng tổng thể nên sản lượng vận chuyển có thể giảm tạm thời. Dấu hiệu cảnh báo: biên gộp quý dưới 12%.",
+   "nguon": "Mô hình định giá của chúng tôi · DNSE (BSR bảo dưỡng 2027)"
   },
   "F": {
    "so": "Tích cực",
-   "nhan": "mua dần",
+   "nhan": "tích lũy từng phần",
    "tone": "tot",
-   "tieu_de": "Giá dưới sổ sách, đội tàu tăng thật — mua từng phần",
-   "noi_dung": "Nhãn TÍCH CỰC: giá trị cơ sở cao hơn giá khoảng 18% dù đã giả định cước giảm, và P/B 0,74 tạo đệm tài sản. Vì lãi vẫn mang tính chu kỳ, hợp lý là mua từng phần thay vì dồn một lần, và kiểm tra lại sau báo cáo quý 4. Luận điểm sai nếu biên gộp quý dưới 12% hai quý liền hoặc công ty đặt mua tàu mới với giá đỉnh làm nợ vay tăng mạnh. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "tieu_de": "Giá dưới giá trị sổ sách, đội tàu mở rộng — phù hợp tích lũy",
+   "noi_dung": "Chúng tôi đánh giá TÍCH CỰC tại ngày phát hành: giá trị cơ sở cao hơn giá khoảng 18% dù đã giả định cước giảm, và P/B 0,74 tạo đệm tài sản. Vì lãi vẫn mang tính chu kỳ, hợp lý là mua từng phần thay vì giải ngân một lần, và kiểm tra lại sau báo cáo quý 4. Luận điểm mất hiệu lực nếu biên gộp quý dưới 12% hai quý liền hoặc công ty đặt mua tàu mới với giá đỉnh làm nợ vay tăng mạnh. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "613 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "14,2%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -84,20 +84,20 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "375 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "1.273 tỷ",
      "ngoai": "Vượt kế hoạch LNST năm 1.200 tỷ",
      "khop": "chu_y",
      "nguon": "Tinnhanhchungkhoan"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "3.661 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -110,11 +110,11 @@
     },
     {
      "chi_tieu": "LNST quý 2/2026",
-     "nsi": "LN cổ đông 579 tỷ",
+     "nsi": "LNST công ty mẹ 579 tỷ",
      "ngoai": "678 tỷ (+88%), cao nhất từ 2007",
-     "khop": "khop",
+     "khop": "chu_y",
      "nguon": "Stockbiz",
-     "ghi": "Số ngoài là LNST hợp nhất, gồm cổ đông thiểu số."
+     "ghi": "Số ngoài là LNST hợp nhất, gồm cổ đông thiểu số. Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
      "chi_tieu": "Doanh thu quý 2/2026",
@@ -155,10 +155,10 @@
   "moc": [
    {
     "khi": "Cuối 1/2027",
-    "su_kien": "KQKD quý 4/2026",
-    "dieu_kien": "LN cổ đông ≈ 480 tỷ",
+    "su_kien": "Kết quả kinh doanh quý 4/2026",
+    "dieu_kien": "LNST công ty mẹ ≈ 480 tỷ",
     "tac_dong": "P/E ±1 ↔ ±2,9 nghìn/cp",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -183,7 +183,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "1.133",
       "1.501",
@@ -220,7 +220,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/E 6,2 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/E 6,2 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "18.000",
     "so_gia": "−2%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -245,14 +245,14 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,2 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Cước về đáy; doanh thu 2027 −15%; biên gộp 12,6%; P/E 6.",
    "ung_ho": "Cước 2026 cao bất thường; kế hoạch mua nhiều tàu; Dung Quất bảo dưỡng 2027.",
    "phan_bac": "Độc quyền với Dung Quất; tàu cũ khấu hao xong; P/B 0,74.",
-   "tac_dong": "Lãi 2027 ~1.133 tỷ, giá trị ~13,1 nghìn (−29%).",
+   "tac_dong": "Lợi nhuận 2027 ~1.133 tỷ, giá trị ~13,1 nghìn đồng (−29%).",
    "xac_nhan": "Biên gộp quý < 12%.",
    "bac_bo": "Cước giữ cao đến giữa 2027."
   },

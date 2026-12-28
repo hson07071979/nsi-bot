@@ -2,62 +2,62 @@
  "ma": "HNG",
  "cap_nhat": "2026-12-14",
  "ky_so_lieu": "BCTC Q3/2026",
- "nguoi_viet": "Claude (Opus 5.5) · khung NSI",
+ "nguoi_viet": "Claude (Opus 5.5)",
  "tieu_de": "Lỗ liên tục, lỗ lũy kế hơn 10.000 tỷ, vốn chủ chỉ còn khoảng 650 tỷ trên nợ vay hơn 11.000 tỷ — kiểm toán nghi ngờ khả năng hoạt động liên tục",
- "mot_cau": "HAGL Agrico là doanh nghiệp nông nghiệp (chuối, trái cây) ở Gia Lai và Lào do Thaco tiếp quản, sống nhờ khoản vay lớn từ Thaco Agri. Vốn chủ gần cạn và lợi nhuận âm, nên giá cổ phiếu không có cơ sở lợi nhuận để định giá; NSI không đưa ra giá trị hợp lý.",
+ "mot_cau": "HAGL Agrico là doanh nghiệp nông nghiệp (chuối, trái cây) ở Gia Lai và Lào do Thaco tiếp quản, phụ thuộc vào khoản vay lớn từ Thaco Agri. Vốn chủ gần cạn và lợi nhuận âm, nên giá cổ phiếu không có cơ sở lợi nhuận để định giá; chúng tôi không đưa ra giá trị hợp lý.",
  "muc": {
   "A": {
    "so": "−65 tỷ",
-   "nhan": "lãi cổ đông quý 3 (lỗ)",
+   "nhan": "LNST công ty mẹ quý 3 (lỗ)",
    "tone": "xau",
-   "tieu_de": "Số liệu khớp — lỗ tiếp, vốn chủ teo nhanh",
-   "noi_dung": "Quý 3 doanh thu khoảng 293 tỷ (+37%), lãi gộp 53 tỷ, nhưng lỗ trước thuế 64 tỷ và lỗ cổ đông 65 tỷ — khớp giữa kho dữ liệu NSI và báo cáo công ty. Công ty từng báo lãi 27 tỷ quý 2, nhưng sau soát xét bán niên, kiểm toán điều chỉnh chi phí lãi vay không được vốn hóa làm lỗ 6 tháng tăng thêm 152 tỷ lên khoảng 187 tỷ. Vốn chủ giảm từ 1.605 tỷ (quý 2/2025) xuống khoảng 646 tỷ, trong khi vay ngắn hạn khoảng 9.630 tỷ và vay dài hạn 1.431 tỷ. Tiền mặt chỉ còn 6 tỷ.",
-   "nguon": "BCTC Q3/2026 (kho NSI) · vnbusiness · Báo Pháp luật"
+   "tieu_de": "Lỗ tiếp, vốn chủ suy giảm nhanh",
+   "noi_dung": "Quý 3 doanh thu khoảng 293 tỷ (+37%), lợi nhuận gộp 53 tỷ, nhưng lỗ trước thuế 64 tỷ và lỗ cổ đông 65 tỷ. Công ty từng báo lãi 27 tỷ quý 2, nhưng sau soát xét bán niên, kiểm toán điều chỉnh chi phí lãi vay không được vốn hóa làm lỗ 6 tháng tăng thêm 152 tỷ lên khoảng 187 tỷ. Vốn chủ giảm từ 1.605 tỷ (quý 2/2025) xuống khoảng 646 tỷ, trong khi vay ngắn hạn khoảng 9.630 tỷ và vay dài hạn 1.431 tỷ. Tiền mặt chỉ còn 6 tỷ.",
+   "nguon": "BCTC Q3/2026 (Vietcap IQ) · vnbusiness · Báo Pháp luật"
   },
   "B": {
    "so": ">9.577 tỷ",
    "nhan": "nợ Thaco Agri",
    "tone": "xau",
-   "tieu_de": "Nông nghiệp do Thaco tiếp quản, sống nhờ khoản vay",
+   "tieu_de": "Nông nghiệp do Thaco tiếp quản, phụ thuộc vào khoản vay",
    "noi_dung": "HNG trồng chuối và cây ăn trái tại Gia Lai và Lào, từng là công ty con của Hoàng Anh Gia Lai; HAG đã bán nốt 8,24% vốn tháng 1/2026. Thaco Agri là chủ nợ lớn nhất với dư nợ hơn 9.577 tỷ, và nợ phải trả chiếm khoảng 95% tổng tài sản. Chủ tịch Trần Bá Dương cho biết cần ít nhất 3–4 năm để xử lý khoảng 10.400 tỷ lỗ lũy kế. Cổ phiếu đã bị hủy niêm yết khỏi HOSE năm 2024 vì lỗ ba năm liên tiếp và hiện giao dịch trên UPCoM.",
    "nguon": "vnbusiness · Người Quan sát · Báo Đầu tư"
   },
   "C": {
    "so": "232 tỷ",
-   "nhan": "kế hoạch lãi trước thuế 2026",
+   "nhan": "kế hoạch lợi nhuận trước thuế 2026",
    "tone": "xau",
-   "tieu_de": "Mốc gần: kế hoạch có lãi đã gần như không đạt",
-   "noi_dung": "Kế hoạch 2026 là lãi trước thuế 232 tỷ để chấm dứt chuỗi lỗ 5 năm, nhưng 9 tháng đã lỗ khoảng 251 tỷ. Mô hình NSI cho quý 4 tiếp tục lỗ khoảng 54 tỷ và năm 2027 vẫn lỗ khoảng 235 tỷ, vì chi phí lãi vay khoảng 440 tỷ/năm lớn hơn lãi gộp. Lối thoát duy nhất là Thaco hoán đổi nợ thành vốn hoặc giảm lãi suất cho vay. Nếu điều đó xảy ra, cổ phiếu sẽ bị pha loãng mạnh.",
-   "nguon": "Người Quan sát · Mô hình NSI"
+   "tieu_de": "Kế hoạch có lãi đã gần như không đạt",
+   "noi_dung": "Kế hoạch 2026 là lợi nhuận trước thuế 232 tỷ để chấm dứt chuỗi lỗ 5 năm, nhưng 9 tháng đã lỗ khoảng 251 tỷ. Chúng tôi dự phóng quý 4 tiếp tục lỗ khoảng 54 tỷ và năm 2027 vẫn lỗ khoảng 235 tỷ, vì chi phí lãi vay khoảng 440 tỷ/năm lớn hơn lợi nhuận gộp. Lối thoát duy nhất là Thaco hoán đổi nợ thành vốn hoặc giảm lãi suất cho vay. Nếu điều đó xảy ra, cổ phiếu sẽ bị pha loãng mạnh.",
+   "nguon": "Người Quan sát · Mô hình định giá của chúng tôi"
   },
   "D": {
    "so": "Chưa định giá",
    "nhan": "vốn chủ gần cạn, lợi nhuận âm",
    "tone": "trung",
    "tieu_de": "Vì sao không có con số giá trị hợp lý",
-   "noi_dung": "Ở giá tham chiếu 5.200đ (11/12), HNG bằng khoảng 8,9 lần sổ sách (P/B) vì sổ sách chỉ còn khoảng 580đ/cp, và không có P/E vì lỗ. NSI định giá theo sổ sách hoặc lợi nhuận; khi cả hai gần bằng 0 hoặc âm, công thức cho ra con số rất thấp (khoảng 600đ) — không phản ánh giá trị thật mà phản ánh rủi ro mất vốn. Giá hiện tại đang phản ánh kỳ vọng Thaco tái cấu trúc, không phải lợi nhuận.",
-   "nguon": "Mô hình NSI"
+   "noi_dung": "Ở giá tham chiếu 5.200đ (11/12), HNG bằng khoảng 8,9 lần giá trị sổ sách (P/B) vì sổ sách chỉ còn khoảng 580đ/cp, và không có P/E vì lỗ. Chúng tôi định giá theo giá trị sổ sách hoặc lợi nhuận; khi cả hai gần bằng 0 hoặc âm, công thức cho ra con số rất thấp (khoảng 600đ) — không phản ánh giá trị thật mà phản ánh rủi ro mất vốn. Giá hiện tại đang phản ánh kỳ vọng Thaco tái cấu trúc, không phải lợi nhuận.",
+   "nguon": "Mô hình định giá của chúng tôi"
   },
   "E": {
-   "so": "~1,3 nghìn",
+   "so": "~1,3 nghìn đồng",
    "nhan": "giá nếu về P/B trung vị lịch sử (−75%)",
    "tone": "xau",
    "tieu_de": "Rủi ro: mất khả năng thanh toán, pha loãng",
-   "noi_dung": "Rủi ro lớn nhất là khả năng hoạt động liên tục: kiểm toán đã nêu nghi ngờ đáng kể trong nhiều kỳ, và vốn chủ có thể âm nếu lỗ tiếp thêm vài quý. Nếu Thaco hoán nợ thành cổ phần, số cổ phiếu có thể tăng nhiều lần, giá trị mỗi cổ phiếu hiện hữu giảm mạnh. Nếu thị trường định giá về mức P/B trung vị lịch sử (2,19), giá chỉ còn khoảng 1,3 nghìn (−75%). Dấu hiệu cần lo: vốn chủ âm hoặc phương án phát hành hoán đổi nợ.",
-   "nguon": "Mô hình NSI · Báo Pháp luật"
+   "noi_dung": "Rủi ro lớn nhất là khả năng hoạt động liên tục: kiểm toán đã nêu nghi ngờ đáng kể trong nhiều kỳ, và vốn chủ có thể âm nếu lỗ tiếp thêm vài quý. Nếu Thaco hoán nợ thành cổ phần, số cổ phiếu có thể tăng nhiều lần, giá trị mỗi cổ phiếu hiện hữu giảm mạnh. Nếu thị trường định giá về mức P/B trung vị lịch sử (2,19), giá chỉ còn khoảng 1,3 nghìn đồng (−75%). Dấu hiệu cảnh báo: vốn chủ âm hoặc phương án phát hành hoán đổi nợ.",
+   "nguon": "Mô hình định giá của chúng tôi · Báo Pháp luật"
   },
   "F": {
    "so": "Không định giá",
-   "nhan": "tránh",
+   "nhan": "rủi ro cao",
    "tone": "xau",
    "tieu_de": "Câu chuyện là tái cấu trúc nợ — chưa phải doanh nghiệp có lãi",
-   "noi_dung": "NSI không gắn nhãn cho HNG: vốn chủ gần cạn và lợi nhuận âm nên không thể định giá theo phương pháp chung, và rủi ro mất vốn của cổ đông hiện hữu là có thật. Nhà đầu tư nên theo dõi ba chỉ báo: lãi gộp mỗi quý, chi phí lãi vay và mọi phương án hoán đổi nợ với Thaco. Luận điểm sẽ chuyển sang định giá khi công ty có lãi hai quý liên tiếp sau soát xét và vốn chủ tăng trở lại trên 1.000 tỷ. Xem lại chậm nhất 15/2/2027.",
-   "nguon": "NSI"
+   "noi_dung": "Chúng tôi chưa đưa ra đánh giá cho HNG: vốn chủ gần cạn và lợi nhuận âm nên không thể định giá theo phương pháp chung, và rủi ro mất vốn của cổ đông hiện hữu là có thật. Nhà đầu tư nên theo dõi ba chỉ báo: lợi nhuận gộp mỗi quý, chi phí lãi vay và mọi phương án hoán đổi nợ với Thaco. Luận điểm sẽ chuyển sang định giá khi công ty có lãi hai quý liên tiếp sau soát xét và vốn chủ tăng trở lại trên 1.000 tỷ. Cập nhật tiếp theo trước 15/2/2027.",
+   "nguon": "Tổng hợp của chúng tôi"
   }
  },
  "ct": {
   "doi_chieu": {
-   "ghi": "Đối chiếu kho BCTC NSI (Vietcap IQ) với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo CTCK. Chưa đọc bản PDF thuyết minh gốc.",
+   "ghi": "Đối chiếu dữ liệu BCTC trên Vietcap IQ với số báo chí trích BCTC hợp nhất Q3/2026, công bố của doanh nghiệp và báo cáo công ty chứng khoán. Chưa bao gồm đối chiếu với bản thuyết minh báo cáo tài chính gốc.",
    "dong": [
     {
      "chi_tieu": "Doanh thu Q3/2026",
@@ -66,13 +66,13 @@
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Lãi trước thuế Q3/2026",
+     "chi_tieu": "Lợi nhuận trước thuế Q3/2026",
      "nsi": "-64 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Biên lãi gộp Q3",
+     "chi_tieu": "Biên lợi nhuận gộp Q3",
      "nsi": "18,1%",
      "ngoai": "—",
      "khop": "chu_y"
@@ -81,24 +81,26 @@
      "chi_tieu": "Nợ vay 30/9/2026",
      "nsi": "11.061 tỷ",
      "ngoai": "Nợ Thaco Agri ~9.577 tỷ",
-     "khop": "khop",
-     "nguon": "index.vn"
+     "khop": "chu_y",
+     "nguon": "index.vn",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông Q3/2026",
+     "chi_tieu": "LNST công ty mẹ Q3/2026",
      "nsi": "-65 tỷ",
      "ngoai": "6 tháng lỗ ~187 tỷ (sau soát xét)",
-     "khop": "khop",
-     "nguon": "Báo Pháp luật"
+     "khop": "chu_y",
+     "nguon": "Báo Pháp luật",
+     "ghi": "Nguồn ngoài nói về kỳ hoặc chỉ tiêu khác, nên chưa phải đối chiếu trực tiếp."
     },
     {
-     "chi_tieu": "LN cổ đông 9 tháng 2026",
+     "chi_tieu": "LNST công ty mẹ 9 tháng 2026",
      "nsi": "-252 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
     },
     {
-     "chi_tieu": "Tiền từ kinh doanh 4 quý",
+     "chi_tieu": "Dòng tiền kinh doanh 4 quý",
      "nsi": "1.204 tỷ",
      "ngoai": "—",
      "khop": "chu_y"
@@ -157,7 +159,7 @@
     "su_kien": "BCTC quý 4/2026",
     "dieu_kien": "Không lỗ thêm; vốn chủ không âm",
     "tac_dong": "Quyết định có định giá lại",
-    "neu_tre": "Không trễ được."
+    "neu_tre": "Lịch công bố cố định."
    },
    {
     "khi": "2027",
@@ -175,7 +177,7 @@
    ],
    "dong": [
     {
-     "ten": "LN cổ đông 2027 (tỷ)",
+     "ten": "LNST công ty mẹ 2027 (tỷ)",
      "gt": [
       "-347",
       "-235",
@@ -212,7 +214,7 @@
   },
   "stress": [
    {
-    "tinh_huong": "Thị trường giữ P/B 8,92 như hôm nay, trên số cơ sở 2027",
+    "tinh_huong": "Thị trường giữ P/B 8,92 như ngày phát hành, trên số cơ sở 2027",
     "gia_tri": "2.900",
     "so_gia": "−45%",
     "ghi": "Cho thấy phần tăng đến từ lợi nhuận hay từ việc thị trường định giá lại."
@@ -237,19 +239,19 @@
    "Chi phí bán hàng + QL ±5% ↔ ±0,0 nghìn/cp"
   ],
   "ctck": {
-   "ghi": "Giá mục tiêu công bố gần nhất mà NSI tìm được. Chỉ để tham khảo; NSI không dùng làm giá trị cơ sở.",
+   "ghi": "Giá mục tiêu công bố gần nhất mà chúng tôi tìm được. Chỉ để tham khảo; chúng tôi không dùng làm giá trị cơ sở.",
    "ds": []
   },
   "bear": {
    "gia_dinh": "Lỗ kéo dài; vốn chủ âm; hoán nợ pha loãng.",
-   "ung_ho": "Nợ ~11.061 tỷ; lãi vay > lãi gộp; nghi ngờ hoạt động liên tục.",
+   "ung_ho": "Nợ ~11.061 tỷ; lãi vay > lợi nhuận gộp; nghi ngờ hoạt động liên tục.",
    "phan_bac": "Thaco hỗ trợ; quỹ đất Lào; doanh thu tăng.",
-   "tac_dong": "Giá ~1,3 nghìn (−75%).",
+   "tac_dong": "Giá ~1,3 nghìn đồng (−75%).",
    "xac_nhan": "Vốn chủ âm.",
    "bac_bo": "Lãi hai quý liền."
   },
   "sai_khi": [
-   "Có lãi hai quý liên tiếp sau soát xét và vốn chủ trên 1.000 tỷ (khi đó NSI sẽ định giá).",
+   "Có lãi hai quý liên tiếp sau soát xét và vốn chủ trên 1.000 tỷ (khi đó chúng tôi sẽ định giá).",
    "Thaco xóa hoặc giảm mạnh lãi vay mà không pha loãng."
   ],
   "xem_lai": "Sau BCTC quý 4/2026 (cuối 1/2027), chậm nhất 15/2/2027.",
@@ -284,5 +286,14 @@
    -235
   ],
   "buoc_ln": 25
- }
+ },
+ "tin_moi": [
+  {
+   "ngay": "2026-12-25",
+   "noi_dung": "Hai thành viên hội đồng quản trị và cả ba thành viên ban kiểm soát nộp đơn từ nhiệm ngày 23/12. Cổ phiếu giảm sàn hai phiên 25 và 28/12, còn 3.400đ.",
+   "tac_dong": "Rủi ro quản trị tăng thêm. Chúng tôi vẫn không gắn giá trị hợp lý.",
+   "nguon": "VietTimes 26/12/2026",
+   "url": "https://viettimes.vn/5-lanh-dao-cung-xin-tu-nhiem-chuyen-gi-dang-dien-ra-tai-hagl-agrico-cua-ong-tran-ba-duong-post210075.html"
+  }
+ ]
 }
