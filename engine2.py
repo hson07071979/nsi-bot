@@ -60,6 +60,7 @@ CFG = dict(
   stage1=None,              # two-stage entry: fraction bought at signal close w/o Cond9
   log_cands=False,          # record every same-day candidate set (ranking research)
   chot_phut=None,           # R48: chot lenh do bang nen 1 phut truoc HHMM (PROD 1425); None = dong cua nhu cu
+  chi_vao_khi_bao_tu=None,  # 30/12/2026 (ca VBB): tu phien nay khong mo lenh do ma CHUONG KHONG THE da bao (xem loc_khong_bao)
   dp_vao=None,              # R57 NGHIEN CUU (mac dinh TAT = PROD): phien khong co ma chot 14:25 ma co ma dat luat
                             # DU PHONG ATC cua chuong (KL luc chot >= dp_now x san, du phong tuyen tinh >= dp_proj x san)
                             # thi VAO LENH du dong cua hut KL. 'T3' = truot DK1-8 luc dong cua -> ban T+sell_from
@@ -361,6 +362,16 @@ def du_phong_ghi():
         try: _CACHE['_dpg']=json.load(open(_DPG_F, encoding='utf-8'))
         except Exception: _CACHE['_dpg']={}
     return _CACHE['_dpg']
+
+def loc_khong_bao(i, d, rows, C):
+    """Chuong va bo may phai la MOT (anh Son 30/12/2026, ca VBB): chuong mua do chi keu cho ma chot 14:10 hoac ma du phong
+    (co ban ghi). Ma con lai chi du dieu kien khi san da dong — khach khong duoc bao, khong mua duoc -> bo may cung khong ghi.
+    Chi bo khi BIET CHAC: co nen phut truoc gio chot cua dung ma + phien do. Thieu nen phut (Vietcap hong) -> giu cach cu,
+    de khong lam mat lenh chuong da bao that. Chi ap tu C['chi_vao_khi_bao_tu'], lich su truoc do khong doi."""
+    tu=C.get('chi_vao_khi_bao_tu'); ds=str(d['cal'][i])
+    if not tu or ds < str(tu): return rows
+    PH=phut_chot()
+    return [r for r in rows if r.get('chot') or r.get('dp') or ds not in (PH.get(r['sym']) or {})]
 
 def dp_rows_ghi(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
     """Tu phien dp_ghi_tu: bo may vao DUNG ma chuong da bao du phong, DUNG gia luc bao (khong dung lai).
@@ -940,6 +951,7 @@ def _run_core(cfg=None, log=True):
                             rows=_dp+rows      # lenh chuong da bao that -> dung truoc (khach da mua ma nay)
                         else:
                             rows=rows+_dp; rank_rows(rows, _rmode, {q.sector for q in pos.values()})
+            if C.get('chi_vao_khi_bao_tu'): rows=loc_khong_bao(i, d, rows, C)
             day_log=[] if C.get('log_cands') and rows else None
             _rot_n=[0]
             for _uu, rw in enumerate(rows, 1):

@@ -41,6 +41,9 @@ out.camPhienMoi = apCoMayChu({sym: 'PVT', level: 'THEO_DOI', miss: []}, {dang_ca
 SO = null; LIVE.server.session = '2026-12-23';
 const hh = {sym: 'PVT', level: 'SAP_DU', miss: [], dang_cam: true};
 apCoMayChu(hh, hh, {}); out.ve1 = hh.level; SO = soBan; apCoMayChu(hh, hh, {}); out.ve2 = hh.level;
+out.vbb = apCoMayChu({level: 'SAP_DU', miss: [K], realtime_mapped: true, fa: true, score: 41.4}, {mua_do: true, score: 52.9}, {});
+out.tre = apCoMayChu({level: 'SAP_DU', miss: [K], realtime_mapped: true, fa: true, score: 41.4}, {tre: true, score: 52.9, level: 'DE_MAT', miss: ['Không có chuông']}, {});
+out.faThuong = apCoMayChu({level: 'DE_MAT', miss: [K], realtime_mapped: true, fa: true, score: 41.4}, {level: 'DE_MAT', score: 42}, {});
 console.log(JSON.stringify(out));
 '''
 r = json.loads(subprocess.check_output(['node', '-e', JS]).decode())
@@ -50,6 +53,9 @@ ok = 0; T = [
   ('dang cam (may chu) -> DANG_CAM', r['cam']['level'] == 'DANG_CAM' and r['cam']['dang_cam']),
   ('dang cam (o tra cuu) -> DANG_CAM', r['camLk']['level'] == 'DANG_CAM'),
   ('MUA ma dang cam -> DANG_CAM', r['camMua']['level'] == 'DANG_CAM'),
+  ('VBB: dang bao mua thi khong con nhan chua dat co ban, diem = may chu', r['vbb']['level'] == 'MUA_DO' and not r['vbb']['fa'] and r['vbb']['score'] == 52.9),
+  ('chi du sau gio chuong -> De mat, khong phai mua', r['tre']['level'] == 'DE_MAT' and not r['tre']['mua_do'] and r['tre']['miss'] == ['Không có chuông']),
+  ('nhom chua dat co ban that su van giu nhan', r['faThuong']['fa'] is True),
   ('ma thuong khong doi', r['plain']['level'] == 'SAP_DU' and len(r['plain']['miss']) == 2),
   ('ban ghi live.json khong real-time van mua do', r['srvOnly']['level'] == 'MUA_DO'),
   ('so da ban xong phien nay -> thoi nhac ban', r['chot'].pop('daBan') is True),
