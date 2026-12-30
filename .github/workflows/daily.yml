@@ -44,14 +44,22 @@ jobs:
   # dựng thừa còn hơn bỏ mất một phiên.
   kiem:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: write        # gọi canh_toi.yml khi tối chưa có số lệnh mua/bán
     outputs:
-      bo_qua: ${{ steps.g.outputs.bo_qua }}
+      # bỏ qua khi trang đã mới, HOẶC tối nay chưa có số lệnh mua/bán (30/12/2026 — người canh sẽ gọi lại)
+      bo_qua: ${{ (steps.g.outputs.bo_qua == 'true' || steps.l.outputs.cho == 'true') && 'true' || 'false' }}
     steps:
       # Chi lay produce2.py de so cau hinh PROD trong code voi cau hinh trang dang dung (24/10/2026).
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: produce2.py
+          sparse-checkout: |
+            /produce2.py
+            /phien_xong.py
+            /cho_lenh.py
+            /sources/
           sparse-checkout-cone-mode: false
       - name: Trang đã dựng cho phiên mới nhất chưa?
         id: g
@@ -61,7 +69,7 @@ jobs:
           NGUON: ${{ github.event.inputs.nguon || 'cron' }}
         run: |
           python3 - <<'PY'
-          import datetime as dt, json, os, urllib.request
+          import datetime as dt, json, os, sys, urllib.request
 
           def get(url, timeout=30):
               req = urllib.request.Request(url, headers={
@@ -72,6 +80,9 @@ jobs:
 
           # 1. Phien moi nhat hoi THANG FireAnt, khong suy tu lich — ngay le ma
           #    doan bang lich la sai, va sai theo huong bo qua nham.
+          # 30/12/2026: phien hom nay chi tinh sau 15:15 (FireAnt tao san dong ngay moi tu truoc gio mo cua)
+          sys.path.insert(0, '.')
+          import phien_xong
           now = dt.datetime.utcnow() + dt.timedelta(hours=7)     # gio Viet Nam
           to  = now.date().isoformat()
           frm = (now.date() - dt.timedelta(days=12)).isoformat()
@@ -81,7 +92,7 @@ jobs:
                   rows = get('https://www.fireant.vn/api/Data/Companies/HistoricalQuotes'
                              f'?symbol={sym}&startDate={frm}&endDate={to}')
                   if isinstance(rows, list) and rows:
-                      phien = max(str(r.get('Date', ''))[:10] for r in rows)
+                      phien = phien_xong.moi_nhat([r.get('Date', '') for r in rows], now)
                       break
               except Exception as e:
                   print(f'  hoi {sym} khong duoc: {e}')
@@ -95,7 +106,7 @@ jobs:
                   try:
                       j = get(f'{u}&symbol=VNINDEX&from={int(time.time()) - 12 * 86400}&to={int(time.time())}')
                       if j.get('t'):
-                          vnd = dt.datetime.utcfromtimestamp(j['t'][-1]).date().isoformat()
+                          vnd = phien_xong.moi_nhat([dt.datetime.utcfromtimestamp(x).date().isoformat() for x in j['t']], now)
                           break
                   except Exception as e:
                       print(f'  {u.split("/")[2]}: {type(e).__name__}')
@@ -183,6 +194,23 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               f.write('bo_qua=%s\n' % ('true' if bo_qua else 'false'))
           PY
+
+      # 30/12/2026: tối mà nguồn chưa có số lệnh mua/bán thì đừng dựng 33 phút rồi trượt — chuyển cho người canh,
+      # có số là tự dựng. Bấm tay thì luôn chạy. Bước này hỏng thì đi tiếp như cũ.
+      - name: Tối nay đã có số lệnh mua/bán chưa?
+        id: l
+        if: (github.event.inputs.nguon || 'tay') != 'tay'
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          CHU:  ${{ vars.PAGES_OWNER }}
+          REPO: ${{ vars.PAGES_REPO }}
+        run: python3 -m pip install -q --break-system-packages requests==2.33.1; python3 cho_lenh.py mot_lan
+      - name: Gọi người canh
+        if: steps.l.outputs.cho == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run canh_toi.yml -R "$GITHUB_REPOSITORY" --ref main
 
   build:
     needs: kiem

@@ -1,0 +1,35 @@
+name: Canh số lệnh mua bán buổi tối
+
+# 30/12/2026 (anh Sơn: bản dựng tối phải tự chạy, không cần bấm). Hai đường vào:
+#   · daily.yml gọi khi 21:00 chưa có số lệnh mua/bán;
+#   · lịch của GitHub (hay trễ) — lưới đỡ khi đồng hồ Cloudflare không gọi. Nằm chờ tới 21:05 mới bắt đầu hỏi.
+# Đủ số thì gọi daily.yml. Trang đã mới thì thoát. Quá 23:50 thì để bốn lượt sáng. Không cào, không đăng gì.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * 1-5'      # 18:17 VN
+
+permissions:
+  contents: read
+  actions: write                 # gọi daily.yml
+
+concurrency:
+  group: canh-toi
+  cancel-in-progress: false
+
+jobs:
+  canh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests==2.33.1
+      - name: Chờ đủ số lệnh rồi gọi bản dựng
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHU:  ${{ vars.PAGES_OWNER }}
+          REPO: ${{ vars.PAGES_REPO }}
+        run: python cho_lenh.py canh
