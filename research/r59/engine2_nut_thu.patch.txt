@@ -1,0 +1,14 @@
+--- /tmp/w/engine2_goc.py	2026-12-30 15:15:57.474311015 +0700
++++ /tmp/w/engine2.py	2026-12-30 15:15:57.490471348 +0700
+@@ -940,6 +940,11 @@
+                             rows=_dp+rows      # lenh chuong da bao that -> dung truoc (khach da mua ma nay)
+                         else:
+                             rows=rows+_dp; rank_rows(rows, _rmode, {q.sector for q in pos.values()})
++            # --- NGHIEN CUU ca VBB 30/12 ---
++            if C.get('wl_set') is not None:
++                rows=[r for r in rows if (str(cal[i]), r['sym']) in C['wl_set']]
++            if C.get('no_close_tu') and str(cal[i])>=C['no_close_tu']:
++                rows=[r for r in rows if r.get('chot') or r.get('dp')]
+             day_log=[] if C.get('log_cands') and rows else None
+             _rot_n=[0]
+             for _uu, rw in enumerate(rows, 1):
