@@ -3,6 +3,7 @@
    Cho ra: gia dieu chinh, gia tham chieu (de bat TRAN chinh xac),
    GTGD thuc, khoi ngoai, thong ke lenh mua/ban, von hoa tung ngay."""
 import requests, json, time, os, sys
+import phien_xong
 import pandas as pd, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 
@@ -14,7 +15,7 @@ START='2017-01-01'
 ERR={}
 def daily(sym, start=START, end=None, timeout=90, lan=4):
     """-> list (co the rong neu khung ngay khong co phien) khi FireAnt tra loi; None khi hong."""
-    end = end or time.strftime('%Y-%m-%d')
+    end = end or phien_xong.het()      # 30/12/2026: khong lay dong cua phien CHUA dong (FireAnt tao san tu truoc gio mo cua)
     last=None
     for a in range(lan):
         try:

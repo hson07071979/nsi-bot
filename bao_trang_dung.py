@@ -10,6 +10,7 @@ Kenh: secret NTFY_TOPIC (va TELEGRAM_TOKEN/TELEGRAM_CHAT neu co) trong repo nsi-
 thi chi in ::error:: (GitHub van gui email "workflow failed").
 """
 import datetime as dt, json, os, urllib.request
+import phien_xong
 
 NGUONG_GIO = 10
 
@@ -33,7 +34,7 @@ def phien_moi_nhat(now):
             rows = _get('https://www.fireant.vn/api/Data/Companies/HistoricalQuotes'
                         f'?symbol={sym}&startDate={frm}&endDate={now.date().isoformat()}')
             if rows:
-                return max(str(r.get('Date', ''))[:10] for r in rows)
+                return phien_xong.moi_nhat([r.get('Date', '') for r in rows], now)
         except Exception:
             pass
     # 24/12/2026: chi hoi FireAnt thi FireAnt chet la chuong cam dung luc can keu nhat
@@ -42,7 +43,7 @@ def phien_moi_nhat(now):
         try:
             t = _get(f'{u}&symbol=VNINDEX&from={to - 12 * 86400}&to={to}').get('t')
             if t:
-                return dt.datetime.fromtimestamp(t[-1], dt.timezone.utc).date().isoformat()
+                return phien_xong.moi_nhat([dt.datetime.fromtimestamp(x, dt.timezone.utc).date().isoformat() for x in t], now)
         except Exception:
             pass
     return ''
