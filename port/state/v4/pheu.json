@@ -40,10 +40,10 @@
  },
  "doi_chieu_pt": {
   "MBS": [
-   "phiếu ghi \"không có cơ hội\" nhưng báo cáo Phân tích TÍCH CỰC (+20%)"
+   "phiếu ghi \"không có cơ hội\" nhưng báo cáo Phân tích TÍCH CỰC (+21%)"
   ],
   "PC1": [
-   "phiếu ghi \"không có cơ hội\" nhưng báo cáo Phân tích TÍCH CỰC (+15%)"
+   "phiếu ghi \"không có cơ hội\" nhưng báo cáo Phân tích TÍCH CỰC (+17%)"
   ]
  },
  "cham": {
@@ -66,17 +66,15 @@
    "ngay": "2026-11-22"
   },
   "CTG": {
-   "diem": 58.0,
+   "diem": 60.0,
    "thanh_phan": {
     "catalyst": 12.0,
     "bang_chung": 14.0,
     "dinh_gia": 17.0,
     "chat_luong": 11.0,
-    "thoi_diem": 4.0
+    "thoi_diem": 6.0
    },
-   "ha": [
-    "thời điểm 6 vượt thế nền máy đo 4 (nền 13% chưa chặt −3; khối lượng 71% — chưa cạn hẳn −1; thanh khoản lớn: hạng 28/150 −2) → 4"
-   ],
+   "ha": [],
    "du_pitch": true,
    "cu": false,
    "ky": "2026Q4",
@@ -133,7 +131,7 @@
     "thoi_diem": 6.0
    },
    "ha": [
-    "thời điểm 8 vượt thế nền máy đo 6 (khối lượng 108% mức thường — không xiết −4) → 6"
+    "thời điểm 8 vượt thế nền máy đo 6 (khối lượng 112% mức thường — không xiết −4) → 6"
    ],
    "du_pitch": true,
    "cu": false,
@@ -162,16 +160,16 @@
    "ngay": "2026-11-22"
   },
   "HPG": {
-   "diem": 44.0,
+   "diem": 46.0,
    "thanh_phan": {
     "catalyst": 10.0,
     "bang_chung": 12.0,
     "dinh_gia": 11.0,
     "chat_luong": 11.0,
-    "thoi_diem": 0.0
+    "thoi_diem": 2.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền 18% gần lỏng −5; khối lượng 83% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 340 tỷ, hạng 10/150 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 2 (nền 15% chưa chặt −3; khối lượng 83% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 340 tỷ, hạng 9/150 −4) → 2"
    ],
    "du_pitch": true,
    "cu": false,
@@ -209,7 +207,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền lỏng/thiếu −6) → 4"
+    "thời điểm 7 vượt thế nền máy đo 5 (nền 18% gần lỏng −5) → 5"
    ],
    "du_pitch": false,
    "cu": false,
@@ -229,7 +227,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 167% mức thường — không xiết −4; ĐÔNG NGƯỜI: GTGD TB20 340 tỷ, hạng 11/150 −4) → 0"
+    "thời điểm 7 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 166% mức thường — không xiết −4; ĐÔNG NGƯỜI: GTGD TB20 339 tỷ, hạng 10/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -285,7 +283,7 @@
     "thoi_diem": 4.0
    },
    "ha": [
-    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (36%) −2; khối lượng 110% mức thường — không xiết −4) → 4"
+    "thời điểm 7 vượt thế nền máy đo 4 (nền giữa biên 52 tuần (48%) −2; khối lượng 110% mức thường — không xiết −4) → 4"
    ],
    "du_pitch": true,
    "cu": false,
@@ -296,16 +294,16 @@
    "ngay": "2026-11-22"
   },
   "TCX": {
-   "diem": 38.0,
+   "diem": 37.0,
    "thanh_phan": {
     "catalyst": 7.0,
     "bang_chung": 12.0,
     "dinh_gia": 6.0,
     "chat_luong": 10.0,
-    "thoi_diem": 3.0
+    "thoi_diem": 2.0
    },
    "ha": [
-    "thời điểm 9 vượt thế nền máy đo 3 (nền lỏng/thiếu −6; khối lượng 88% — chưa cạn hẳn −1) → 3"
+    "thời điểm 9 vượt thế nền máy đo 2 (nền lỏng/thiếu −6; khối lượng 95% — gần mức thường −2) → 2"
    ],
    "du_pitch": true,
    "cu": false,
@@ -343,7 +341,7 @@
     "thoi_diem": 0.0
    },
    "ha": [
-    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 90% — gần mức thường −2; ĐÔNG NGƯỜI: GTGD TB20 464 tỷ, hạng 6/150 −4) → 0"
+    "thời điểm 3 vượt thế nền máy đo 0 (nền lỏng/thiếu −6; khối lượng 90% — chưa cạn hẳn −1; ĐÔNG NGƯỜI: GTGD TB20 458 tỷ, hạng 6/150 −4) → 0"
    ],
    "du_pitch": true,
    "cu": false,
@@ -418,18 +416,18 @@
   "BMP",
   "ORS",
   "DSE",
+  "REE",
   "IDC",
-  "VAB",
   "MZG",
   "PVP",
+  "PVT",
   "TV2",
   "PHR",
-  "REE",
-  "PVS",
-  "NT2",
-  "SAM",
-  "PVT",
   "SHB",
+  "NT2",
+  "PVS",
+  "SAM",
+  "BVS",
   "KHG",
   "TAL",
   "SJS",
@@ -439,26 +437,28 @@
   "POW",
   "KBC",
   "CTR",
-  "PAN",
   "PHP",
-  "KSB",
+  "PAN",
+  "HSG",
   "EVF",
   "HDG",
   "FPT",
+  "KSB",
+  "GEE",
   "SZC",
   "BID",
+  "LPB",
   "BSI",
-  "HSG",
-  "GEE",
   "DGC",
   "VGS",
   "MSR",
   "SSB",
   "FTS",
   "EIB",
+  "VPB",
   "GMD",
-  "PVD",
-  "LPB"
+  "VCB",
+  "PVD"
  ],
  "vuong_cong": {
   "BAF": [
