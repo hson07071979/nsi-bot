@@ -189,6 +189,9 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
 #   Moi nam 2021-26 khong kem PROD cu qua 2,6 diem; WF long OOS 2021-26 +865% (PROD cu +681%), hon 4/6 nam;
 #   Monte Carlo lo 10% lenh x100: p10 +1.146% (cu 938) · trung vi +1.662% (cu 1.291) · DD p90 10,89% (cu 10,96%).
 #   Lan can deu tot (TOP115/120 x V 17-19%) -> vung phang, khong phai dinh nhon. Doi chieu: PRESET 'truoc_r54'.
+# Moi kieu lenh bo may mo deu phai sang so ghi tien. LOI 27/11-29/12/2026: thieu 'du_phong' -> GAS 27/11 va VHM 14/12 chuong bao,
+# bo may ghi, nhung so thuc te khong bao gio co (trong khi tin nhan noi 'da ghi ca hai so').
+MODE_VAO_SO=('close','chot','du_phong','v')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -422,7 +425,7 @@ if __name__=='__main__':
                                cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
                                chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi')), _sig_v(x))
-                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in ('close','chot','v')]
+                          for x in r['signals'] if x['date']==str(cal[-1]) and x.get('mode','close') in MODE_VAO_SO]
     # 10 phien gan nhat: de so ghi tien XU LY BU dung thu tu neu lo mot dem dung trang
     _rec=[str(x) for x in cal[-30:]]
     out['light_by_date']={d_:R['light'][len(cal)-30+k] for k,d_ in enumerate(_rec)}
@@ -432,7 +435,7 @@ if __name__=='__main__':
                                 cond9_ok=bool(x['ordimb'] is not None and x['ordimb']>=PROD['ordimb_min']), probe=PROD.get('stage1') is not None,
                                 uu_tien=x.get('uu_tien'),n_ung_vien=x.get('n_ung_vien'),volr=x.get('volr'),
                                chot=x.get('chot'),dat_dk18_dong_cua=x.get('dat_dk18_dong_cua'),ban_doi=x.get('ban_doi')), _sig_v(x))
-                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in ('close','chot','v')]
+                           for x in r['signals'] if x['date'] in _rec and x.get('mode','close') in MODE_VAO_SO]
     out['blocked']={k:int(v) for k,v in r['blocked'].items()}
     # SO HE THONG (bo may) o phien cuoi: NAV HIEN TAI + tien mat + vi the. Chuong
     # Telegram va trang web tinh "vao bao nhieu % NAV / bao nhieu tien" tren CHINH

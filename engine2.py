@@ -939,7 +939,13 @@ def _run_core(cfg=None, log=True):
                     # phan con lai xep RIENG trong nhom cua no (= live_scan.danh_dau_max_unconf)
                     _rest=[r for r in rows if r['sym'] not in _cs]
                     rank_rows(_rest, _rmode, {q.sector for q in pos.values()})
-                    rows=_rc+_rest
+                    # 30/12/2026: ma chot co the bi tran nganh / tran von chan, khi do chuong bao mua ma NGOAI nhom chot -> co ban
+                    # ghi thi bo may phai xet ma do, dung SAU ma chot (ma chot vao duoc thi ma nay tu het luot).
+                    _dpr=[]
+                    if C.get('dp_vao') and C.get('dp_ghi_tu') and str(cal[i])>=str(C['dp_ghi_tu']):
+                        _dpr=[r for r in dp_rows_ghi(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG) if r['sym'] not in _cs]
+                    _rest=[r for r in _rest if r['sym'] not in {x['sym'] for x in _dpr}]
+                    rows=_rc+_dpr+_rest
                 elif C.get('dp_vao'):
                     # R57 (nghien cuu): khong ai chot 14:25 -> chuong bao du phong ATC; ma bao ma dong cua hut KL
                     # van vao (xep chung voi ung vien dong cua, cung cong thuc)
