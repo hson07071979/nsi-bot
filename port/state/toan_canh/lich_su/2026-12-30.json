@@ -1,0 +1,39 @@
+{
+ "ngay_so_lieu": "2026-12-30",
+ "tieu_de": "Thị trường vẫn Đèn Đỏ phiên thứ 29, định giá rẻ nhưng áp lực từ khối ngoại và tỷ giá chưa hạ nhiệt",
+ "tom_tat": [
+  "VN-Index ở mức 1.574,46 điểm, vẫn nằm dưới đường trung bình 50 phiên (1.682,7) và chưa thoát khỏi xu hướng bán tháo.",
+  "P/E trung vị 10,4 lần, thấp hơn nhiều so với trung vị lịch sử 15,6 lần, cho thấy cổ phiếu đang ở vùng giá rẻ.",
+  "Khối ngoại bán ròng 4.586 tỷ trong 20 phiên, tỷ giá USD/VND neo cao ở mức 25.970 đồng, gây áp lực lên dòng tiền.",
+  "Hệ thống NSI giữ Đèn Đỏ, ưu tiên giữ tiền mặt và chờ đợi tín hiệu đảo chiều rõ ràng hơn."
+ ],
+ "muc": {
+  "nhiet_do": {
+   "nhan_dinh": "VN-Index tăng nhẹ 0,18% so với phiên trước nhưng vẫn thấp hơn 6,4% so với đường trung bình 50 phiên. Chỉ 18% số mã nằm trên đường 50 phiên, cho thấy sức mạnh thị trường còn yếu. Đèn Đỏ đã duy trì 29 phiên liên tiếp, không đổi so với phiên trước.",
+   "doi_khi": "Đèn chuyển khi VN-Index vượt lên trên đường trung bình 50 phiên và số mã nằm trên đường này tăng lên đáng kể."
+  },
+  "dinh_gia": {
+   "nhan_dinh": "P/E cả rổ 10,0 lần và P/B 1,66 lần với ROE 16,5%. Lợi suất lợi nhuận 10,0% cao hơn lãi tiết kiệm 12 tháng (5,4% - 5,7%), tạo ra mức chênh lệch 4,3 điểm. Định giá đang ở vùng hấp dẫn so với lịch sử.",
+   "doi_khi": "Định giá trở thành động lực tăng khi lãi suất tiết kiệm tiếp tục duy trì ở mức thấp hoặc giảm thêm."
+  },
+  "vi_mo": {
+   "nhan_dinh": "Tỷ giá USD/VND ở mức 25.970 đồng, xu hướng tăng cùng với chỉ số DXY 106,4 điểm. Lãi suất qua đêm Fed 4,14% và lợi suất trái phiếu Mỹ 10 năm 5,04% tạo áp lực lên tỷ giá trong nước. Lạm phát 3,14% đang có xu hướng giảm.",
+   "doi_khi": "Bức tranh vĩ mô cải thiện nếu tỷ giá USD/VND hạ nhiệt và chỉ số DXY quay đầu giảm."
+  },
+  "khoi_ngoai": {
+   "nhan_dinh": "Phiên 30/12/2026 khối ngoại mua ròng 237 tỷ, nhưng tính trong 20 phiên vẫn bán ròng 4.586 tỷ. Các mã bị bán mạnh nhất gồm HDB, MCH, VIC. Dòng vốn ngoại vẫn chưa cho thấy sự ổn định.",
+   "doi_khi": "Đáng chú ý nếu khối ngoại duy trì mua ròng liên tiếp trong nhiều phiên và giảm áp lực bán ở các mã vốn hóa lớn."
+  },
+  "nganh": {
+   "nhan_dinh": "Ngân hàng (+31%) và Xây dựng (+26%) là các ngành có tiềm năng cao nhất theo trung vị. Giá hàng hóa như Cà phê (-16,6%) và Khí tự nhiên (-14,4%) giảm trong 20 phiên, ảnh hưởng trực tiếp đến các mã hưởng lợi hoặc bị thiệt tương ứng.",
+   "doi_khi": "Cần xem lại nếu giá các loại hàng hóa này đảo chiều tăng mạnh, làm thay đổi triển vọng lợi nhuận của các doanh nghiệp liên quan."
+  }
+ },
+ "ket_luan": "Thị trường đang ở vùng định giá rẻ so với lịch sử, nhưng áp lực từ tỷ giá và đà bán ròng của khối ngoại khiến xu hướng chưa thể phục hồi. Với Đèn Đỏ 29 phiên, hệ thống NSI ưu tiên giữ tiền mặt để bảo toàn vốn. VN-Index nằm dưới đường trung bình 50 phiên và khối ngoại bán ròng 4.586 tỷ trong 20 phiên là các mốc cần theo dõi để đánh giá lại.",
+ "sai_khi": [
+  "VN-Index vượt đường trung bình 50 phiên trong khi tỷ giá vẫn tăng.",
+  "Khối ngoại quay lại mua ròng mạnh mẽ liên tục trong 10 phiên."
+ ],
+ "viet_luc": "2026-12-30T21:51+07:00",
+ "tac_gia": "gemini:gemini-3.5-flash-lite"
+}
