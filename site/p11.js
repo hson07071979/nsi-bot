@@ -793,6 +793,11 @@ function apCoMayChu(h, sv, t) {
   h.n_ung_vien = (sv && sv.n_ung_vien) || null;
   // mã đã báo MUA DÒ trong phiên: không tự biến mất khi trượt 1 điều kiện (04/11/2026)
   h.da_bao_do = !!(sv && sv.da_bao_do);
+  // 30/12/2026 (ca VBB): điểm theo số máy chủ chấm trong phiên (ô tra cứu là điểm tối qua: 41,4 so với 52,9), nhãn "chưa đạt cơ
+  // bản" bỏ khi điểm đã đủ — trước đây một thẻ vừa ghi "không mua" vừa ghi "mua đủ lệnh". Mã chỉ đủ sau giờ chuông: không phải mua.
+  if (sv && sv.score != null) h.score = sv.score;
+  if (sv && (sv.mua_do || sv.level === 'MUA')) h.fa = false;
+  if (sv && sv.tre) { h.tre = true; h.fa = false; h.level = 'DE_MAT'; h.miss = sv.miss || []; }
   // CHỐT 14:25 (05/11/2026): mã chốt lúc 14:25 = lệnh dò; trước 14:25 chỉ là đang dẫn, chưa mua
   h.chot = (sv && sv.chot) || null;
   h.chot_gia = (sv && sv.chot_gia) || null;

@@ -143,6 +143,9 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # nen phut 14:25 + 14:29; tu 27/11 dung DUNG ban ghi chuong (nguyensoninvest/du_phong.json).
           # R57 (01/2025-11/2026): +144,0% DD 9,55% PF 4,62 vs PROD cu +139,7% DD 9,21% PF 4,77; truot gia 0,2%: +113,8% vs +116,2%.
           dp_vao='T3', dp_1429=True, dp_ghi_tu='2026-11-27',
+          # CHUONG = BO MAY (30/12/2026, ca VBB): ma chi du dieu kien luc san da dong, chuong khong bao -> bo may khong ghi.
+          # Ap tu phien 30/12/2026, lich su khong doi. Neu ap nguoc tu 01/2025: bot 7 lenh (thang 3, TB +0,6%/lenh).
+          chi_vao_khi_bao_tu='2026-12-30',
           # LENH THU 3 x0,5 + SAN 10 NGAY (anh Son chot 08/11/2026, R49/R49b, ap tu phien 10/11/2026,
           # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
           # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
