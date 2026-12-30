@@ -1,6 +1,6 @@
 {
  "ngay": "2026-12-30",
- "site_asof": "2026-12-28",
+ "site_asof": "2026-12-29",
  "ro": {
   "phien_ban": 2,
   "so_ma": 150,
@@ -25,7 +25,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-30T01:50:12+07:00",
+   "luc": "2026-12-30T08:16:43+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -41,8 +41,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "giá điều chỉnh (port_gia.npz)": 149,
-   "thiếu giá": 1
+   "thiếu giá": 1,
+   "giá điều chỉnh (port_gia.npz)": 149
   }
  },
  "dinh_gia": {
@@ -70,22 +70,22 @@
  "so_v4": {
   "co_du_lieu": true,
   "mo_ngay": "2026-11-22",
-  "den": "2026-12-28",
-  "nav": 994345728,
-  "lai_pct": -0.57,
+  "den": "2026-12-29",
+  "nav": 995560728,
+  "lai_pct": -0.44,
   "sut_giam_lon_nhat": -0.65,
-  "tien_mat_pct": 92.6,
-  "da_giai_ngan_pct": 7.4,
+  "tien_mat_pct": 92.4,
+  "da_giai_ngan_pct": 7.6,
   "so_lenh": 1,
   "vi_the": [
    {
     "ma": "CTG",
     "cp": 2700,
     "gia_von": 29.49,
-    "gia": 27.4,
-    "gia_tri": 73980000,
-    "ty_trong": 7.4,
-    "lai_pct": -7.1,
+    "gia": 27.85,
+    "gia_tri": 75195000,
+    "ty_trong": 7.6,
+    "lai_pct": -5.57,
     "ngay_mo": "2026-12-14",
     "ty_trong_muc_tieu": 8.0,
     "diem": 60.0
@@ -143,14 +143,14 @@
   "doi_chieu_pt": 2
  },
  "phan_tich": {
-  "ngay": "2026-12-28",
+  "ngay": "2026-12-29",
   "co_bao_cao": 148,
   "nhan": {
-   "TICH_CUC": 78,
-   "QUAN_SAT": 30,
-   "TIEU_CUC": 30,
+   "TICH_CUC": 72,
+   "QUAN_SAT": 35,
+   "TIEU_CUC": 33,
    "KHONG_DG": 6,
-   "XEM_LAI": 4
+   "XEM_LAI": 2
   }
  }
 }
