@@ -127,6 +127,9 @@ def sp_ma(d, I, tls, sect, C, i, j, next_day, MCE=None, rng=None, topn_cut=None)
         blocked, why, rmul, npg, pts = True, 'Chưa có BCTC', 0.0, None, None
     else:
         blocked, why, rmul = risk_gate(s, f)
+        if not blocked:                                   # mua duoi / thanh khoan mong (31/12/2026) = engine2.screen
+            from engine2 import chan_vao
+            why = chan_vao(d, I, C, i).get(int(j)); blocked = bool(why)
         npg = f.get('npat_yoy')
         _, p = canslim_score(f, None, 0.0, None, None, None)
         pts = {k: p.get(k, 0) for k in STATIC}

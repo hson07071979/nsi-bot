@@ -62,7 +62,7 @@ jobs:
       - name: Tối tự chờ số lệnh mua/bán, không nhận phiên chưa đóng
         run: python tests/test_cho_lenh.py
       - name: Chuông và bộ máy là một (không ghi lệnh chuông chưa báo)
-        run: python tests/test_chuong_bo_may.py
+        run: python tests/test_chuong_bo_may.py && python tests/test_khong_duoi_thanh_khoan.py
       - name: Mùa báo cáo (chờ đủ 3 phần, mượn số đêm trước, nhật ký BCTC)
         run: python tests/test_mua_bao_cao.py
       - name: Hai luồng BCTC (bot sàn 45 ngày, từ 10/11/2026 sàn 10 · Lọc port + Hồ sơ DN dùng ngay khi công bố)

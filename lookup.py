@@ -133,13 +133,14 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
         tl = tls.get(s)
         fa = as_of(tl, today) if tl else None
         if fa is None:
-            blk, why = True, 'Chưa có báo cáo tài chính'
+            blk, why, tam = True, 'Chưa có báo cáo tài chính', None
             rmul = 0.0
             sc = 0.0; fund = 0; npg_dk5 = None; tim, tim_vi = False, None
             _pts = {}; nh = None; vratio = None
         else:
             b, w, rmul = risk_gate(s, fa)
             blk, why = b, w
+            tam = None if blk else _E2.chan_vao(d, I, cfg, i).get(j)      # mua duoi / thanh khoan mong (31/12/2026)
             npg_dk5 = fa.get('npat_yoy')
             tim, tim_vi = bool(fa.get('tim')), fa.get('tim_ly_do')
             nh = float(AC[i, j] / I['hi52'][i, j] - 1) if I['hi52'][i, j] > 0 else None
@@ -260,6 +261,8 @@ def build(d, I, tls, sect, cfg, topn, light='XANH', vi_the=None, nav=None):
             state, label = 'loai', 'ĐÃ LOẠI THỦ CÔNG'
         elif blk:
             state, label = 'chan', 'CỔNG RỦI RO CHẶN'
+        elif tam:
+            state, label, blk, why = 'chan', 'TẠM KHÔNG MUA', True, tam
         elif not miss:
             # Giu state='cho' (verify_build.py va CSS dua vao no), chi doi NHAN.
             # Doi ca state se lam watchlist lech voi o tra cuu -> verify bao truot.

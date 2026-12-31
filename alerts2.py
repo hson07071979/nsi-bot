@@ -198,6 +198,7 @@ def build(cfg=None):
             blk, why, rmul = True, 'Chưa có BCTC', 0.0
         else:
             blk, why, rmul = risk_gate(s, f)
+            if not blk: why = __import__('engine2').chan_vao(d, I, C, p).get(j); blk = bool(why)
         sc, pts = 0.0, {}
         if f is not None:
             sc, pts = canslim_score(f, I['rs'][p, j], I['mom3'][p, j],

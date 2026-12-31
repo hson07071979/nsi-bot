@@ -142,6 +142,7 @@ def watch78(d, I, tls, sect, C, i, held=(), today_signals=()):
         tl = tls.get(sym); f = as_of(tl, day) if tl else None
         if f is None: stats['invalid'] += 1; continue                  # khong co BCTC
         blk, why, rmul = risk_gate(sym, f)
+        if j in __import__('engine2').chan_vao(d, I, C, i - 1): stats['invalid'] += 1; continue   # mua duoi / thanh khoan mong
         cfo_only = bool(blk and str(why).startswith('CFO'))
         if blk and not cfo_only: stats['invalid'] += 1; continue       # rui ro cung -> RISK INVALID
         g['risk'] = (not blk, _f(f.get('cfo_ttm')), 0.0 if cfo_only else None)   # CFO luon hien (ke ca khi qua)
