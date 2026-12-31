@@ -1,6 +1,6 @@
 {
- "ngay": "2026-12-28",
- "luc": "2026-12-28T08:05+07:00",
+ "ngay": "2027-01-01",
+ "luc": "2027-01-01T02:07+07:00",
  "model": "gemini-3.5-flash-lite",
  "cach": "cuc_thong_ke+rss",
  "so_tim_kiem": 0,
@@ -8,6 +8,7 @@
  "nso_url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
  "loi_model": {},
  "loai": {
+  "ls_cho_vay_vn": "thiếu",
   "tin_dung_vn": "thiếu",
   "von_ngoai_vn": "thiếu"
  },
@@ -16,10 +17,10 @@
    "ten": "Lãi suất huy động VN (12 tháng)",
    "dv": "%/năm",
    "gia_tri": 5.4,
-   "ky": "12/2026",
-   "ngay": "2026-12-28",
+   "ky": "01/2027",
+   "ngay": "2027-01-01",
    "xu_huong": "ngang",
-   "xu_huong_tu": "model",
+   "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Trung vị niêm yết tại quầy của 4 ngân hàng quốc doanh 5.4%.",
    "nguon": "Bảng niêm yết các ngân hàng"
   },
@@ -32,17 +33,18 @@
    "xu_huong": "tang",
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Lãi suất cho vay bình quân lên sát 12%/năm. — tin: \"Lãi suất cho vay bình quân lên sát 12%/năm, ngân hàng nào cho vay rẻ nhất? - Tin tức 24h\"",
-   "nguon": "Tin tức 24h 2026-12-27 (tin RSS)"
+   "nguon": "Tin tức 24h 2026-12-27 (tin RSS)",
+   "loi": "2027-01-01: thiếu — giữ số cũ"
   },
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 0.49,
-   "ky": "29/12/2026",
-   "ngay": "2026-12-29",
+   "gia_tri": 0.33,
+   "ky": "30/12/2026",
+   "ngay": "2026-12-30",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Ngân hàng Nhà nước, số ngày 29/12/2026.",
+   "ly_do": "Ngân hàng Nhà nước, số ngày 30/12/2026.",
    "nguon": "Ngân hàng Nhà nước",
    "truc_tiep": true
   },
@@ -56,18 +58,18 @@
    "xu_huong_tu": "code (so kỳ trước)",
    "ly_do": "Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng. — tin: \"Tín dụng toàn hệ thống tăng 14,4% sau 11 tháng - Doanh nghiệp và Tiếp thị\"",
    "nguon": "Doanh nghiệp và Tiếp thị 2026-12-05 (tin RSS)",
-   "loi": "2026-12-28: thiếu — giữ số cũ"
+   "loi": "2027-01-01: thiếu — giữ số cũ"
   },
   "dau_tu_cong_vn": {
    "ten": "Giải ngân đầu tư công VN",
    "dv": "% kế hoạch năm",
-   "gia_tri": 90.5,
+   "gia_tri": 93.9,
    "ky": "2026",
-   "ngay": "2026-12-27",
+   "ngay": "2026-12-30",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Giải ngân vốn đầu tư công cả nước đạt 90,5% kế hoạch. — tin: \"Giải ngân vốn đầu tư công cả nước đạt 90,5% kế hoạch - Báo Thanh Hóa\"",
-   "nguon": "Báo Thanh Hóa 2026-12-27 (tin RSS)"
+   "ly_do": "Tỷ lệ giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao. — tin: \"Giải ngân vốn đầu tư công đạt 93,9% kế hoạch Thủ tướng Chính phủ giao - baove.congly.vn\"",
+   "nguon": "baove.congly.vn 2026-12-30 (tin RSS)"
   },
   "cpi_vn": {
    "ten": "Lạm phát VN (CPI)",
@@ -77,7 +79,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "giam",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước, cao hơn mức tăng của tháng trước.",
+   "ly_do": "CPI tháng 11/2026 tăng 3,14% so với cùng kỳ năm trước.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "tieu_dung_vn": {
@@ -121,7 +123,7 @@
    "ngay": "2026-12-06",
    "xu_huong": "tang",
    "xu_huong_tu": "model",
-   "ly_do": "Vốn FDI thực hiện 11 tháng năm 2026 đạt 26,80 tỷ USD, tăng so với mức thực hiện cùng kỳ năm trước.",
+   "ly_do": "Vốn FDI thực hiện tại Việt Nam 11 tháng năm 2026 ước đạt 26,80 tỷ USD.",
    "nguon": "Cục Thống kê — Báo cáo tình hình kinh tế – xã hội tháng Mười Một và 11 tháng năm 2026"
   },
   "gdp_vn": {
@@ -157,7 +159,7 @@
    "xu_huong_tu": "code (dấu)",
    "ly_do": "Chứng khoán tuần 7-11/12, khối ngoại bán ròng hơn 2.300 tỷ đồng. — tin: \"[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử\"",
    "nguon": "Báo Nhân Dân điện tử 2026-12-11 (tin RSS)",
-   "loi": "2026-12-28: thiếu — giữ số cũ"
+   "loi": "2027-01-01: thiếu — giữ số cũ"
   }
  }
 }
