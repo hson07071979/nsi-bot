@@ -361,6 +361,7 @@ function pageHieuQua(root) {
         <li><b>Vũ trụ</b> — chỉ TOP ${cpTop()} mã thanh khoản nhất, xếp hạng lại từng phiên.</li>
         <li><b>Cổng rủi ro</b> — dòng tiền âm, không đủ trả lãi vay, nợ quá cao thì loại thẳng.</li>
         ${CP.gtgd_giua_min ? `<li><b>Loại hàng mỏng</b> — trong 20 phiên gần nhất, quá nửa số phiên giao dịch dưới ${Math.round(CP.gtgd_giua_min / 1e9)} tỷ thì không mua, dù vài phiên gần đây tăng vọt.</li>` : ''}
+        ${CP.do_nong ? `<li><b>Không mua mã đã nóng sẵn</b> — thanh khoản 20 phiên gần nhất phải bằng ${String(CP.do_nong[0]).replace('.', ',')}–${String(CP.do_nong[1]).replace('.', ',')} lần sáu tháng trước đó. Cao hơn là tiền đã vào ồ ạt trước khi bùng nổ, thấp hơn là dòng tiền đang rút.</li>` : ''}
         <li><b>Chấm điểm</b> — tăng trưởng lợi nhuận, doanh thu, ROE, sức mạnh giá. Sàn 45/100.</li>
         <li><b>Nền giá</b> — 30 phiên gần nhất phải tích luỹ trong biên độ hẹp.</li>
         <li><b>Điểm mua</b> — đủ cả 8 điều kiện trong <i>cùng một phiên</i>.</li>
