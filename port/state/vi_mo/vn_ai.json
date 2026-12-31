@@ -37,12 +37,12 @@
   "ls_lien_nh_vn": {
    "ten": "Lãi suất liên ngân hàng qua đêm VN",
    "dv": "%/năm",
-   "gia_tri": 3.07,
-   "ky": "25/12/2026",
-   "ngay": "2026-12-25",
+   "gia_tri": 0.49,
+   "ky": "29/12/2026",
+   "ngay": "2026-12-29",
    "xu_huong": "ngang",
    "xu_huong_tu": "code (so kỳ trước)",
-   "ly_do": "Ngân hàng Nhà nước, số ngày 25/12/2026.",
+   "ly_do": "Ngân hàng Nhà nước, số ngày 29/12/2026.",
    "nguon": "Ngân hàng Nhà nước",
    "truc_tiep": true
   },
