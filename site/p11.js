@@ -605,7 +605,8 @@ function apSoChotPhien(rows) {
    khong_mua = lý do; bộ máy bỏ qua mã đó, mã kế tiếp giữ lượt. Hết lượt dò ('max_unconf') giữ cách hiện cũ. */
 const LY_DO_KV = { max_unconf: 'hết lượt mua dò', sector_cap: 'trần ngành', max_total: 'trần tổng vốn', cash: 'hết tiền mặt',
   max_pos_n: 'đủ số mã tối đa', min_size: 'chỗ còn lại dưới cỡ tối thiểu', v_max_n: 'đủ số mã cửa V',
-  het_luot_v: 'hết lượt cửa V trong phiên', cho: 'không còn chỗ' };
+  het_luot_v: 'hết lượt cửa V trong phiên', cho: 'không còn chỗ',
+  dang_cam: 'đầu phiên còn cầm mã này, không mua thêm' };
 function lyDoKV(h) { return LY_DO_KV[h.khong_mua] || h.khong_mua || ''; }
 
 /* CHUÔNG CỬA V TRÊN WEB (13/11/2026). Máy chủ (live_scan) chấm cửa V 14h25–14h45 theo giá trong phiên và ghi
