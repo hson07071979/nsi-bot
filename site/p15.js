@@ -355,14 +355,16 @@ function pageHieuQua(root) {
   <b>phiên tiền lớn nhảy vào một cổ phiếu đã tích luỹ yên tĩnh</b>. Sai thì cắt trong
   3–4%, đúng thì gồng tới cùng.</p>
 
-  <details class="dt"><summary><b>Hệ thống chọn mã thế nào</b> — chín lớp lọc, trượt lớp nào là dừng</summary>
+  <details class="dt"><summary><b>Hệ thống chọn mã thế nào</b> — trượt lớp nào là dừng</summary>
     <div class="dtin">
       <ol class="dtol">
         <li><b>Vũ trụ</b> — chỉ TOP ${cpTop()} mã thanh khoản nhất, xếp hạng lại từng phiên.</li>
         <li><b>Cổng rủi ro</b> — dòng tiền âm, không đủ trả lãi vay, nợ quá cao thì loại thẳng.</li>
+        ${CP.gtgd_giua_min ? `<li><b>Loại hàng mỏng</b> — trong 20 phiên gần nhất, quá nửa số phiên giao dịch dưới ${Math.round(CP.gtgd_giua_min / 1e9)} tỷ thì không mua, dù vài phiên gần đây tăng vọt.</li>` : ''}
         <li><b>Chấm điểm</b> — tăng trưởng lợi nhuận, doanh thu, ROE, sức mạnh giá. Sàn 45/100.</li>
         <li><b>Nền giá</b> — 30 phiên gần nhất phải tích luỹ trong biên độ hẹp.</li>
         <li><b>Điểm mua</b> — đủ cả 8 điều kiện trong <i>cùng một phiên</i>.</li>
+        ${CP.cam_duoi ? `<li><b>Không mua đuổi</b> — mã đã bùng nổ phiên hôm trước mà lỡ thì bỏ, không mua phiên sau.</li>` : ''}
         <li><b>Đèn thị trường</b> — bối cảnh chung quyết định đánh mạnh cỡ nào.</li>
         <li><b>Lọc ngành</b> — không mở lệnh mới khi nhóm ngành đã chạm 30% NAV (lệnh nhồi có thể đẩy ngành vượt 30% — hiện rõ ở cột % tài khoản).</li>
         <li><b>Cỡ vị thế</b> — 42% NAV × hệ số đèn × hệ số rủi ro; đang cầm từ 2 mã thì lệnh mới ×0,5.</li><li><b>Đổi ngựa</b> — hết vốn nên lệnh mới chỉ vào được dưới nửa cỡ: bán hết mã lãi thấp nhất (lãi dưới 5%, đã về tài khoản, không phải lệnh dò đang chờ) cùng lúc chốt 14:25 để lấy tiền mua; tối đa 1 lần/phiên.</li><li><b>Cửa V (cửa vào thứ hai, từ 11/11/2026)</b> — mã vừa thủng nền giá rồi bật ngược lại từ ${Math.round((CP.v_up ?? 0.18) * 100)}% trở lên so với đáy trong vòng 2 tuần: mua thẳng ${Math.round((CP.v_size ?? 0.30) * 100)}% NAV ở giá đóng cửa (không phải lệnh dò), mỗi phiên tối đa 1 mã, cùng lúc tối đa 3 mã. Bán theo đúng các luật thoát ở trên; giữ tối đa 40 phiên (8 tuần).</li>

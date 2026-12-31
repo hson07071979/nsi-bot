@@ -60,6 +60,8 @@ CFG = dict(
   stage1=None,              # two-stage entry: fraction bought at signal close w/o Cond9
   log_cands=False,          # record every same-day candidate set (ranking research)
   chot_phut=None,           # R48: chot lenh do bang nen 1 phut truoc HHMM (PROD 1425); None = dong cua nhu cu
+  cam_duoi=0,               # 31/12/2026: n > 0 = ma da bung (gia + KL + GTGD) trong n phien gan nhat thi khong mua (mua duoi)
+  gtgd_giua_min=None,       # 31/12/2026 (ca VBB): GTGD o GIUA cua 20 phien truoc phai >= so nay (dong) -> loai hang bo cung
   chi_vao_khi_bao_tu=None,  # 30/12/2026 (ca VBB): tu phien nay khong mo lenh do ma CHUONG KHONG THE da bao (xem loc_khong_bao)
   dp_vao=None,              # R57 NGHIEN CUU (mac dinh TAT = PROD): phien khong co ma chot 14:25 ma co ma dat luat
                             # DU PHONG ATC cua chuong (KL luc chot >= dp_now x san, du phong tuyen tinh >= dp_proj x san)
@@ -363,15 +365,25 @@ def du_phong_ghi():
         except Exception: _CACHE['_dpg']={}
     return _CACHE['_dpg']
 
+_NK_F='data/live_chuong.json'
+def nhat_ky_chuong(ds):
+    """Tap khoa chuong DA GUI cua phien ds (nguyensoninvest/live.json `alerted`, daily.yml keo ve), None = khong co nhat ky phien do."""
+    if '_nk' not in _CACHE:
+        try: _CACHE['_nk']=json.load(open(_NK_F, encoding='utf-8'))
+        except Exception: _CACHE['_nk']={}
+    al=(_CACHE['_nk'] or {}).get('alerted') or {}
+    return set(al.get('syms') or []) if (al.get('session')==ds and _CACHE['_nk'].get('ntfy_cai')) else None
+
 def loc_khong_bao(i, d, rows, C):
     """Chuong va bo may phai la MOT (anh Son 30/12/2026, ca VBB): chuong mua do chi keu cho ma chot 14:10 hoac ma du phong
     (co ban ghi). Ma con lai chi du dieu kien khi san da dong — khach khong duoc bao, khong mua duoc -> bo may cung khong ghi.
-    Chi bo khi BIET CHAC: co nen phut truoc gio chot cua dung ma + phien do. Thieu nen phut (Vietcap hong) -> giu cach cu,
-    de khong lam mat lenh chuong da bao that. Chi ap tu C['chi_vao_khi_bao_tu'], lich su truoc do khong doi."""
+    Chi bo khi BIET CHAC: (a) co nen phut truoc gio chot cua dung ma + phien do; hoac (b) thieu nen phut (Vietcap hong, ban dung
+    21:01 ngay 30/12 -> VBB lot vao so) nhung co NHAT KY CHUONG cua phien do (live.json `alerted`) va khong co khoa 'D:<ma>'.
+    Thieu ca hai -> giu cach cu, de khong lam mat lenh chuong da bao that. Chi ap tu C['chi_vao_khi_bao_tu'], lich su truoc do khong doi."""
     tu=C.get('chi_vao_khi_bao_tu'); ds=str(d['cal'][i])
     if not tu or ds < str(tu): return rows
-    PH=phut_chot()
-    return [r for r in rows if r.get('chot') or r.get('dp') or ds not in (PH.get(r['sym']) or {})]
+    PH=phut_chot(); nk=nhat_ky_chuong(ds)
+    return [r for r in rows if r.get('chot') or r.get('dp') or ('D:'+r['sym'] in nk if nk is not None else ds not in (PH.get(r['sym']) or {}))]
 
 def dp_rows_ghi(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG):
     """Tu phien dp_ghi_tu: bo may vao DUNG ma chuong da bao du phong, DUNG gia luc bao (khong dung lai).
@@ -423,6 +435,32 @@ def load():
         load_sector_groups(_CACHE['sect'])
     return _CACHE['d'], _CACHE['I'], _CACHE['tls'], _CACHE['sect']
 
+_CHAN={}
+def chan_vao(d, I, C, i):
+    """{j: ly do} — ma KHONG duoc mo lenh o phien SAU phien i (chi dung so den het phien i). MOT dinh nghia cho bo may,
+    dac ta chuong (spec_export), watchlist (screener), tra cuu (lookup).
+      cam_duoi      : da du gia tang + KL + GTGD trong `cam_duoi` phien gan nhat -> mua phien sau la MUA DUOI.
+      gtgd_giua_min : GTGD o giua (trung vi) cua 20 phien. KHONG dung trung binh: VBB 30/12/2026 16/20 phien duoi 1 ty,
+                      4 phien dot bien day trung binh len 26 ty -> lot TOP120.
+    CHI ap cho cua chinh. Cua V giu nguyen (ap vao thi mat DBC 04/2020, CMG 12/2026; ca ky +2.759% -> +2.157%)."""
+    n=int(C.get('cam_duoi') or 0); g=C.get('gtgd_giua_min')
+    if i<0 or not (n or g): return {}
+    k=(int(i), n, g, C['vol_floor'], C['gtgd_min'])
+    if _CHAN.get('k')==k and _CHAN['d'] is d and _CHAN['I'] is I: return _CHAN['v']
+    out={}
+    if g:
+        x=np.median(np.nan_to_num(d['TotalValue'][max(0,i-19):i+1]),axis=0)
+        for j in np.where(x<float(g))[0]:
+            out[int(j)]=f'Thanh khoản mỏng: quá nửa số phiên trong 20 phiên giao dịch dưới {float(g)/1e9:.0f} tỷ'
+    for q in range(max(0,i-n+1), i+1) if n else ():
+        with np.errstate(invalid='ignore'):
+            b=((I['pct'][q]>=(I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])[q])
+               & (I['volr'][q]>=C['vol_floor']) & (d['TotalValue'][q]>=C['gtgd_min']))
+        ng=str(d['cal'][q])[:10]
+        for j in np.where(b)[0]: out.setdefault(int(j), f'Đã bùng nổ phiên {ng[8:10]}/{ng[5:7]}, không mua đuổi')
+    _CHAN.update(k=k, v=out, d=d, I=I)
+    return out
+
 def screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day, held=(),
            blocked=None, ignore_ordimb=False):
     """THE production entry screen for session i (every condition except capital).
@@ -437,10 +475,10 @@ def screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day, held=(),
                   & _volok & (TV[i]>=C['gtgd_min'])
                   & (I['volat20'][i]>=C['volat_min'])
                   & base_ok[i])[0]
-    rows=[]
+    rows=[]; _cv=chan_vao(d, I, C, i-1)
     for j in cand:
         sym=str(S[j])
-        if sym in held: continue
+        if sym in held or int(j) in _cv: continue
         if C['use_cond8'] and AC[i,j] < (AH[i,j]+AL_[i,j])/2: continue
         if C['use_cond6'] and I['volr'][i,j]>C['vol_ceil']: continue
         _OI = _oi_arr(d, I, C)

@@ -88,6 +88,7 @@ def screen(as_of_date=None):
             rows.append(dict(sym=s,sector=sect.get(s,'Khác'),price=round(float(PX[i,j])/1000,2),
                 mktcap=mc, score=None, blocked=True, block='Chưa có BCTC', wl=False)); continue
         blk,why,rmul=risk_gate(s,f)
+        if not blk and j in E.chan_vao(d,I,_P,i): blk,why=True,E.chan_vao(d,I,_P,i)[j]     # mua duoi / thanh khoan mong
         from_high=float(AC[i,j]/I['hi52'][i,j]-1) if I['hi52'][i,j]>0 else None
         sc,pts=canslim_score(f, I['rs'][i,j], I['mom3'][i,j], from_high,
                              float(I['volr'][i,j]), float(I['tvma20'][i,j]))

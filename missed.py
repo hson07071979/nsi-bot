@@ -92,6 +92,7 @@ def events(d, I, tls, C, start=START):
             if v_nr[i, j]: fails.append(('vol', float(I['volr'][i, j])))
             if b_nr[i, j]: fails.append(('base', float(base_rng[i, j])))
             blk, why, _ = risk_gate(sym, f)
+            if not blk: why = __import__('engine2').chan_vao(d, I, C, i - 1).get(j); blk = bool(why)
             if blk: fails.append(('cfo' if str(why).startswith('CFO') else 'risk', None))
             sc, _p = canslim_score(f, I['rs'][i, j], I['mom3'][i, j],
                                    float(AC[i, j] / I['hi52'][i, j] - 1) if I['hi52'][i, j] > 0 else None,

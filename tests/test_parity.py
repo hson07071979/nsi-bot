@@ -65,6 +65,7 @@ class Ctx:
                   base=bool(self.base_ok[t, j]), cond8=not bool(AC[t, j] < (AH[t, j] + AL[t, j]) / 2),
                   ordimb=bool(self.OI[t, j] >= C['ordimb_min']))
         blk, why, _ = risk_gate(s, f) if f is not None else (True, 'Chua co BCTC', 0)
+        if not blk and int(j) in E.chan_vao(d, I, self.C, t - 1): blk, why = True, E.chan_vao(d, I, self.C, t - 1)[int(j)]   # mua duoi / hang mong
         ok['risk'] = not blk
         npg = f.get('npat_yoy') if f else None
         ok['dk5'] = not (npg is not None and C.get('dk5_lo', 0.0) <= npg < C.get('dk5_hi', 0.25))

@@ -421,6 +421,8 @@ jobs:
           else
             rm -f data/.tmp.dp; echo "::warning::chưa lấy được du_phong.json từ trang — bộ máy dùng bản trong repo"
           fi
+          # nhật ký chuông của phiên: thiếu nến phút thì bộ máy vẫn biết mã nào chuông CHƯA báo (ca VBB 30/12/2026)
+          curl -fsSL -o data/.tmp.nk "https://raw.githubusercontent.com/${CHU}/${REPO}/main/live.json" && mv data/.tmp.nk data/live_chuong.json || { rm -f data/.tmp.nk data/live_chuong.json; echo "::warning::chưa lấy được nhật ký chuông (live.json)"; }
 
       - name: Cào nến phút lúc 14:25 (Vietcap)
         continue-on-error: true
