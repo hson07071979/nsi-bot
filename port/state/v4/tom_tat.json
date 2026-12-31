@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-31",
+ "ngay": "2027-01-01",
  "site_asof": "2026-12-31",
  "ro": {
   "phien_ban": 2,
@@ -25,7 +25,7 @@
  },
  "kho_bctc": {
   "bao_cao": {
-   "luc": "2026-12-31T22:33:09+07:00",
+   "luc": "2027-01-01T01:45:14+07:00",
    "can_lay": 0,
    "da_lay": 0,
    "loi": [],
@@ -41,8 +41,8 @@
  },
  "tin_hieu_gia": {
   "nguon": {
-   "thiếu giá": 1,
-   "giá điều chỉnh (port_gia.npz)": 149
+   "giá điều chỉnh (port_gia.npz)": 149,
+   "thiếu giá": 1
   }
  },
  "dinh_gia": {
@@ -51,8 +51,7 @@
  },
  "trang_thai": {
   "nghien_cuu": {
-   "THEO_DOI": 147,
-   "TOP20": 3
+   "THEO_DOI": 150
   },
   "bang_chung": {
    "PARTIAL": 150
@@ -122,19 +121,15 @@
   ]
  },
  "pheu": {
-  "ky_chot": "2026Q4",
-  "ngay_chot": "2026-12-11",
-  "top20": [
-   "VNM",
-   "CTG",
-   "GAS"
-  ],
+  "ky_chot": "2027Q1",
+  "ngay_chot": "2027-01-01",
+  "top20": [],
   "pitch8": [],
   "tam_soat5": [],
   "so_vuong_cong": 18,
-  "hang_cho": 51,
-  "da_cham": 18,
-  "doi_chieu_pt": 2
+  "hang_cho": 63,
+  "da_cham": 0,
+  "doi_chieu_pt": 0
  },
  "phan_tich": {
   "ngay": "2026-12-31",

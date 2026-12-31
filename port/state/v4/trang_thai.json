@@ -1,5 +1,5 @@
 {
- "ngay": "2026-12-31",
+ "ngay": "2027-01-01",
  "nguon": {
   "vi_the": "state/v4/so_gia_lap_v4.json",
   "dau_tu": "state/v4/tam_soat (Tầm soát V4)",
@@ -8,8 +8,7 @@
  },
  "thong_ke": {
   "nghien_cuu": {
-   "THEO_DOI": 147,
-   "TOP20": 3
+   "THEO_DOI": 150
   },
   "bang_chung": {
    "PARTIAL": 150
@@ -281,7 +280,7 @@
    "tam_soat_ngay": ""
   },
   "CTG": {
-   "nghien_cuu": "TOP20",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -615,7 +614,7 @@
    "tam_soat_ngay": ""
   },
   "GAS": {
-   "nghien_cuu": "TOP20",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
@@ -2145,7 +2144,7 @@
    "tam_soat_ngay": ""
   },
   "VNM": {
-   "nghien_cuu": "TOP20",
+   "nghien_cuu": "THEO_DOI",
    "bang_chung": "PARTIAL",
    "bang_chung_chi_tiet": [
     "khớp bảng của trang 4/4 quý gần nhất (nguồn thứ cấp — chưa đối chiếu BCTC gốc)"
