@@ -639,7 +639,7 @@ function baoCuaV(L) {
    (có ngay khi máy chủ ghi), lấy bản mới hơn. */
 function cuaSoChot() {
   const t = (typeof gioVN === 'function') ? gioVN() : new Date(), d = t.getDay(), p = t.getHours() * 60 + t.getMinutes();
-  return d >= 1 && d <= 5 && p >= 14 * 60 + 24 && p <= 14 * 60 + 46;
+  return d >= 1 && d <= 5 && p >= 14 * 60 + 9 && p <= 14 * 60 + 46;
 }
 async function docLiveRaw() {
   const repo = (NSI.cfg || {}).repo;
@@ -777,6 +777,7 @@ function svHitsMap() {
   ((LIVE.server || {}).hits || []).forEach(h => { if (h && h.sym) m[h.sym] = h; });
   return m;
 }
+const gioHM = x => String(x).replace(/(\d\d)$/, ':$1');
 function apCoMayChu(h, sv, t) {
   const cam = !!((sv && sv.dang_cam && !daChotSo(h.sym)) || (t && t.dang_cam));
   h.dang_cam = cam;
@@ -803,10 +804,13 @@ function apCoMayChu(h, sv, t) {
   h.chot_gia = (sv && sv.chot_gia) || null;
   h.cho_chot = (sv && sv.cho_chot) || null;
   if (h.cho_chot) h.mua_do = false;
+  // BÁO NGAY KHI ĐỦ (31/12/2026): mã chuông đã báo trong phiên — giờ đủ (HHMM), giá lúc báo, KL lúc đó và dự phóng cả phiên
+  h.ngay = (!cam && sv && sv.ngay) || null;
+  if (h.ngay) { h.ngay_gia = sv.ngay_gia; h.ngay_volr = sv.ngay_volr; h.ngay_dp = sv.ngay_dp; h.ngay_tran = !!sv.ngay_tran; }
   // mua đỏ chỉ khi giá real-time VẪN đủ mọi điều kiện đo được trong phiên (ngoài ĐK9);
   // giá tụt khỏi ngưỡng sau lần quét của máy chủ -> quay về Sắp đủ
   const conThieu = (h.miss || []).filter(k => !ODK9.test(k));
-  if (h.mua_do && h.realtime_mapped && conThieu.length) h.mua_do = false;
+  if (h.mua_do && !h.ngay && h.realtime_mapped && conThieu.length) h.mua_do = false;   // mã báo ngay: KL thật chưa đủ 2× là bình thường, vẫn giữ lượt
   if (h.level === 'MUA' && cam) h.level = 'DANG_CAM';
   else if (h.mua_do && h.level !== 'MUA') h.level = 'MUA_DO';
   else if (cam && (h.level === 'SAP_DU' || h.level === 'THEO_DOI')) h.level = 'DANG_CAM';
@@ -909,6 +913,10 @@ function batDauLive() {
   LIVE.timer = setInterval(() => { napLive(); napSo(); }, 120000);
   if (LIVE.timerNhanh) clearInterval(LIVE.timerNhanh);
   LIVE.timerNhanh = setInterval(() => { if (cuaSoChot()) napLive(); }, 15000);   // cửa sổ chốt: 15 giây/lần
+  // báo ngay khi đủ (31/12/2026): chuông có thể kêu bất cứ lúc nào trong phiên -> 45 giây nạp một lần từ 9h15 tới giờ chốt
+  if (LIVE.timerNgay) clearInterval(LIVE.timerNgay);
+  LIVE.timerNgay = setInterval(() => { const t = gioVN(), p = t.getHours() * 60 + t.getMinutes();
+    if (cpV('ngay_tu', null) && !document.hidden && phienMo() && p >= 555 && p < 850) napLive(); }, 45000);
   // quay lại tab thì nạp ngay, khỏi chờ hết chu kỳ
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) { napLive(); napSo(); if (typeof napVPS === 'function') napVPS(); }
@@ -995,7 +1003,7 @@ function pageLiveTrucTiep(root, L) {
     if (h.uu_tien || h.sym === giuLuot.sym) return;
     const a = hangPT([h, giuLuot], 'score'), b = hangPT([h, giuLuot], 'volr');
     const d = (a.get(h.sym) + b.get(h.sym)) - (a.get(giuLuot.sym) + b.get(giuLuot.sym));
-    h.so_voi_giu = { sym: giuLuot.sym, truoc: d > 0 || (d === 0 && h.sym < giuLuot.sym) };
+    h.so_voi_giu = { sym: giuLuot.sym, truoc: !giuLuot.ngay && (d > 0 || (d === 0 && h.sym < giuLuot.sym)) };   // mã báo ngay giữ lượt cả phiên, không ai vượt
   });
   const dem = L.hits.filter(h => h.level === 'DE_MAT');
   const theo = L.hits.filter(h => h.level === 'THEO_DOI');
@@ -1012,7 +1020,7 @@ function pageLiveTrucTiep(root, L) {
       <th style="text-align:center" title="Nhiều mã cùng đủ điểm mua: mua theo thứ tự này (điểm CANSLIM + Vol/TB20, giống bộ máy)">Thứ tự mua</th>
       <th>Còn thiếu</th></tr></thead><tbody>
       ${list.map(h => `<tr>
-        <td class="sym">${esc(h.sym)}${h.khong_mua ? (h.khong_mua === 'max_unconf' ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : '<div style="font-size:11px;font-weight:700" class="muted">ĐỦ ĐIỂM · KHÔNG VÀO</div>') : h.level === 'MUA_DO' ? (h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
+        <td class="sym">${esc(h.sym)}${h.khong_mua ? (h.khong_mua === 'max_unconf' ? '<div style="font-size:11px;font-weight:700" class="muted">KHÔNG MUA</div>' : '<div style="font-size:11px;font-weight:700" class="muted">ĐỦ ĐIỂM · KHÔNG VÀO</div>') : h.level === 'MUA_DO' ? (h.ngay ? `<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ · báo ${gioHM(h.ngay)}</div>` : h.chot ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">CHỐT MUA DÒ</div>' : '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA DÒ ATC</div>') : ''}${h.dang_cam ? '<div style="font-size:11px;font-weight:700" class="muted">ĐANG CẦM</div>' : ''}${h.cho_chot && h.uu_tien && !h.khong_mua ? `<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐANG DẪN · chốt ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')}</div>` : ''}${h.da_bao_do && !h.mua_do && !h.khong_mua && !h.dang_cam && h.level !== 'MUA' && h.level !== 'MUA_DO' ? '<div style="font-size:11px;font-weight:700;color:var(--warn)">ĐÃ BÁO DÒ</div>' : ''}</td>
         <td class="muted o-an" style="font-size:13px">${(h.name || '').slice(0, 34)}</td>
         <td style="text-align:right" data-l="Giá">${vn(h.price)}</td>
         <td style="text-align:right;font-weight:660" class="o-chinh ${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${vn(h.pct)}%</td>
@@ -1032,6 +1040,7 @@ function pageLiveTrucTiep(root, L) {
         <td class="muted thieu o-dai" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${dec(h.ordimb)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
           h.khong_mua && h.khong_mua !== 'max_unconf' ? `<b>Đủ điểm mua — bộ máy không vào (${esc(lyDoKV(h))}).</b> Bộ máy bỏ qua mã này, mã kế tiếp giữ lượt; sổ hệ thống không ghi, không có nhắc bán. Cỡ PROD tham khảo ${coMuaDoTxt(h.sym)} nếu tài khoản bạn còn chỗ.`
           : h.khong_mua ? `<b>Hệ thống không mua mã này.</b> Đang có lệnh dò chưa xác nhận${h.khong_mua_vi.length ? ' (' + h.khong_mua_vi.map(esc).join(', ') + ')' : ''} — mỗi lúc chỉ giữ ${cpV('max_unconf', 1)} lệnh dò chờ xác nhận, mã ưu tiên cao hơn (điểm + Vol/TB20) được vào trước.`
+          : h.level === 'MUA_DO' && h.ngay ? `<b style="color:var(--critical)">Đủ điều kiện lúc ${gioHM(h.ngay)}, giá lúc báo ${vn(+(h.ngay_gia / 1000).toFixed(2))} → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · lúc báo KL ${vn(h.ngay_volr)}×, dự phóng cả phiên ${vn(h.ngay_dp)}×${h.ngay_tran ? ' · <b>đang ở giá trần, có thể không khớp</b>' : ''} · đóng cửa hụt KL ${cpSo(cpV('vol_floor', 2))}× / hụt giá hoặc tối không đạt ĐK9 thì bán 100% ATC T+${cpV("sell_from", 3)}`
           : h.level === 'MUA_DO' && h.chot ? `<b style="color:var(--critical)">Chốt lúc ${String(cpV('chot_phut', 1410)).replace(/(\d\d)$/, ':$1')} (giá ${h.chot_gia}) → đặt lệnh LO ngay · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9; không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}`
           : h.cho_chot ? `Đang dẫn theo khối lượng dự phóng — <b>chưa mua</b>. ${String(h.cho_chot).replace(/(\d\d)$/, ':$1')} chốt bằng khối lượng khớp thật${h.miss.length ? ' · lúc này thiếu: ' + h.miss.join(' · ') : ''}`
           : h.level === 'MUA_DO' ? `<b style="color:var(--critical)">Đủ ĐK1–8 → mua đủ lệnh lúc ATC · ${coMuaDoTxt(h.sym)}</b> · tối ~18–19h xác nhận ĐK9 (cỡ lệnh mua ≥ ${String(h.ordimb_min || 1.4).replace('.', ',')}× cỡ lệnh bán); không đạt thì bán 100% ATC T+${cpV('sell_from', 3)}${h.miss.length ? ' · lưu ý: ' + h.miss.join(' · ') : ''}`

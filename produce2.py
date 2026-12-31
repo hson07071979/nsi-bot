@@ -143,6 +143,11 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # nen phut 14:25 + 14:29; tu 27/11 dung DUNG ban ghi chuong (nguyensoninvest/du_phong.json).
           # R57 (01/2025-11/2026): +144,0% DD 9,55% PF 4,62 vs PROD cu +139,7% DD 9,21% PF 4,77; truot gia 0,2%: +113,8% vs +116,2%.
           dp_vao='T3', dp_1429=True, dp_ghi_tu='2026-11-27',
+          # BAO NGAY KHI DU (R63, anh Son chot 31/12/2026: "du dieu kien luc nao bao luc do"): tu phien 04/01/2027, tu 09:15 toi 14:10,
+          # ma du DK1-8 voi KL >= 0,8x TB20 + KL du phong ca phien >= 4x + chua tran -> chuong bao mua NGAY, giu luot ca phien; bo may vao
+          # dung ban ghi chuong. Khong ai du -> chot 14:10 / du phong nhu cu. LICH SU KHONG DOI (truoc 04/01/2027 van tinh theo 14:10).
+          # Mo phong nen phut tu 01/2025: +118% DD 8,6 PF 3,23 thang 52% (14:10: +121% PF 4,05 thang 57%); hut 1/2 lenh tran +104% vs +92%.
+          ngay_tu='2027-01-04', ngay_kl=0.8, ngay_dp=4.0, ngay_hm=915,
           # CHUONG = BO MAY (30/12/2026, ca VBB): ma chi du dieu kien luc san da dong, chuong khong bao -> bo may khong ghi.
           # Ap tu phien 30/12/2026, lich su khong doi. Neu ap nguoc tu 01/2025: bot 7 lenh (thang 3, TB +0,6%/lenh).
           chi_vao_khi_bao_tu='2026-12-30',
@@ -200,7 +205,7 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
 #   Lan can deu tot (TOP115/120 x V 17-19%) -> vung phang, khong phai dinh nhon. Doi chieu: PRESET 'truoc_r54'.
 # Moi kieu lenh bo may mo deu phai sang so ghi tien. LOI 27/11-29/12/2026: thieu 'du_phong' -> GAS 27/11 va VHM 14/12 chuong bao,
 # bo may ghi, nhung so thuc te khong bao gio co (trong khi tin nhan noi 'da ghi ca hai so').
-MODE_VAO_SO=('close','chot','du_phong','v')
+MODE_VAO_SO=('close','chot','du_phong','ngay','v')
 PRESETS={
  'thucte'  : ('Có trượt giá 0,2% (thực tế)', dict(slip=0.002)),
  'toanTT'  : ('Toàn thị trường (không giới hạn thanh khoản)', dict(use_top_liquid=False)),
@@ -705,7 +710,7 @@ if __name__=='__main__':
         'cb_enable', 'stage1', 'entry_mode', 'entry_next_open', 'hs_from', 'sell_from', 'fill_ratio',
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
-        'max_unconf', 'unconf_count', 'chot_phut', 'dp_vao', 'dp_1429', 'dp_ghi_tu', 'nth_mul', 'nth_tu',
+        'max_unconf', 'unconf_count', 'chot_phut', 'dp_vao', 'dp_1429', 'dp_ghi_tu', 'ngay_tu', 'ngay_kl', 'ngay_dp', 'ngay_hm', 'nth_mul', 'nth_tu',
         'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu', 'cam_duoi', 'gtgd_giua_min', 'do_nong',
         'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
         'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}

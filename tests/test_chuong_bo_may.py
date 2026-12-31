@@ -19,11 +19,11 @@ class So(unittest.TestCase):
     def test_moi_kieu_lenh_deu_vao_so(self):
         import re, produce2 as P
         s = open('engine2.py', encoding='utf-8').read()
-        kieu = set(re.findall(r"else '?(close)|'(chot)' if|'(du_phong)' if|mode='(v)'", s)); kieu = {x for k in kieu for x in k if x} | {'close'}
-        self.assertEqual(kieu, {'close', 'chot', 'du_phong', 'v'}); self.assertTrue(kieu <= set(P.MODE_VAO_SO))
+        kieu = set(re.findall(r"else '?(close)|'(chot)' if|'(du_phong)' if|'(ngay)' if|mode='(v)'", s)); kieu = {x for k in kieu for x in k if x} | {'close'}
+        self.assertEqual(kieu, {'close', 'chot', 'du_phong', 'v', 'ngay'}); self.assertTrue(kieu <= set(P.MODE_VAO_SO))
         self.assertEqual(open('produce2.py', encoding='utf-8').read().count('in MODE_VAO_SO]'), 2)
 class ChotBiChan(unittest.TestCase):
     def test_van_xet_lenh_chuong_da_bao_khi_co_ma_chot(self):
         s = open('engine2.py', encoding='utf-8').read(); a = s.index('_rc=chot_rows('); b = s.index("elif C.get('dp_vao'):", a)
-        self.assertIn('dp_rows_ghi(', s[a:b]); self.assertIn('rows=_rc+_dpr+_rest', s[a:b])   # mã chốt trước, rồi mã chuông đã báo
+        self.assertIn('dp_rows_ghi(', s[a:b]); self.assertIn('else (_rc+_dpr+_rest)', s[a:b])   # mã chốt trước, rồi mã chuông đã báo
 if __name__ == '__main__': unittest.main()
