@@ -152,6 +152,9 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # HANG BO CUNG (anh Son 31/12/2026, ca VBB): GTGD o GIUA cua 20 phien truoc >= 10 ty. Trung binh bi 4 phien dot bien keo len
           # (VBB: TB 26 ty, giua 0,2 ty). Nguong 5-15 ty cho ket qua gan nhu nhau; tu 18 ty tro len mat lenh lon.
           gtgd_giua_min=10e9,
+          # DO NONG (anh Son duyet 31/12/2026, research R60, y 'tranh stage 3, but pha gia'): GTGD TB 20 phien / TB 120 phien truoc do
+          # phai trong 0,5-2 lan. Monte Carlo lo 10% lenh, tu 2023: +220% -> +246%, DD 10,8 -> 8,7, PF 3,35 -> 3,82; 2019-22 kem hon.
+          do_nong=(0.5, 2.0),
           # LENH THU 3 x0,5 + SAN 10 NGAY (anh Son chot 08/11/2026, R49/R49b, ap tu phien 10/11/2026,
           # giu nguyen lich su). Backtest ca ky neu ap tu 2019: +1.117% · DD 10,1% · PF 4,98 (PROD cu
           # san 45: +1.221% · DD 11,1% · PF 4,97). San ngay: prep.SAN_MOI. Lenh do cung x0,5 (anh Son
@@ -703,7 +706,7 @@ if __name__=='__main__':
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
         'max_unconf', 'unconf_count', 'chot_phut', 'dp_vao', 'dp_1429', 'dp_ghi_tu', 'nth_mul', 'nth_tu',
-        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu', 'cam_duoi', 'gtgd_giua_min',
+        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu', 'cam_duoi', 'gtgd_giua_min', 'do_nong',
         'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
         'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}
 

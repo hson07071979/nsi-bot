@@ -62,6 +62,7 @@ CFG = dict(
   chot_phut=None,           # R48: chot lenh do bang nen 1 phut truoc HHMM (PROD 1425); None = dong cua nhu cu
   cam_duoi=0,               # 31/12/2026: n > 0 = ma da bung (gia + KL + GTGD) trong n phien gan nhat thi khong mua (mua duoi)
   gtgd_giua_min=None,       # 31/12/2026 (ca VBB): GTGD o GIUA cua 20 phien truoc phai >= so nay (dong) -> loai hang bo cung
+  do_nong=None,             # 31/12/2026 (R60): (min, max) cua GTGD TB 20 phien / GTGD TB 120 phien TRUOC do; ngoai khoang -> khong mua
   chi_vao_khi_bao_tu=None,  # 30/12/2026 (ca VBB): tu phien nay khong mo lenh do ma CHUONG KHONG THE da bao (xem loc_khong_bao)
   dp_vao=None,              # R57 NGHIEN CUU (mac dinh TAT = PROD): phien khong co ma chot 14:25 ma co ma dat luat
                             # DU PHONG ATC cua chuong (KL luc chot >= dp_now x san, du phong tuyen tinh >= dp_proj x san)
@@ -442,16 +443,24 @@ def chan_vao(d, I, C, i):
       cam_duoi      : da du gia tang + KL + GTGD trong `cam_duoi` phien gan nhat -> mua phien sau la MUA DUOI.
       gtgd_giua_min : GTGD o giua (trung vi) cua 20 phien. KHONG dung trung binh: VBB 30/12/2026 16/20 phien duoi 1 ty,
                       4 phien dot bien day trung binh len 26 ty -> lot TOP120.
+      do_nong       : GTGD TB 20 phien / TB 120 phien truoc 20 phien do. Tren max = tien da vao o at TRUOC khi bung (de la
+                      stage 3 / but pha gia); duoi min = dong tien da rut.
     CHI ap cho cua chinh. Cua V giu nguyen (ap vao thi mat DBC 04/2020, CMG 12/2026; ca ky +2.759% -> +2.157%)."""
-    n=int(C.get('cam_duoi') or 0); g=C.get('gtgd_giua_min')
-    if i<0 or not (n or g): return {}
-    k=(int(i), n, g, C['vol_floor'], C['gtgd_min'])
+    n=int(C.get('cam_duoi') or 0); g=C.get('gtgd_giua_min'); h=C.get('do_nong')
+    if i<0 or not (n or g or h): return {}
+    k=(int(i), n, g, tuple(h or ()), C['vol_floor'], C['gtgd_min'])
     if _CHAN.get('k')==k and _CHAN['d'] is d and _CHAN['I'] is I: return _CHAN['v']
     out={}
     if g:
         x=np.median(np.nan_to_num(d['TotalValue'][max(0,i-19):i+1]),axis=0)
         for j in np.where(x<float(g))[0]:
             out[int(j)]=f'Thanh khoản mỏng: quá nửa số phiên trong 20 phiên giao dịch dưới {float(g)/1e9:.0f} tỷ'
+    if h and i>=139:
+        T=np.nan_to_num(d['TotalValue'][i-139:i+1]).astype('f8'); r=T[120:].mean(0)/np.maximum(T[:120].mean(0),1.0)
+        for j in np.where((r<float(h[0]))|(r>float(h[1])))[0]:
+            v=f'{r[j]:.1f}'.replace('.',',') if r[j]<100 else 'hơn 100'
+            out.setdefault(int(j), f'Thanh khoản đã quá nóng trước khi bùng nổ: gấp {v} lần 6 tháng trước đó' if r[j]>float(h[1])
+                                   else f'Dòng tiền đang rút: thanh khoản chỉ bằng {v} lần 6 tháng trước đó')
     for q in range(max(0,i-n+1), i+1) if n else ():
         with np.errstate(invalid='ignore'):
             b=((I['pct'][q]>=(I['thr_hard'] if C['hard_ceiling'] else I['thr_ls'])[q])

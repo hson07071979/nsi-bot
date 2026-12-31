@@ -12,7 +12,7 @@ def du_lieu():
     pct[23, 3] = .068; vr[23, 3] = 3                       # ma 3 bung cach 1 phien
     d = dict(cal=np.array([f'2026-12-{q+1:02d}' for q in range(N)]), TotalValue=tv)
     return d, dict(pct=pct, volr=vr, thr_ls=np.full((N, K), .056), thr_hard=np.full((N, K), .068))
-C = dict(E.CFG); C.update(P.PROD)
+C = dict(E.CFG); C.update(P.PROD); C['do_nong'] = None      # do nong co lop test rieng
 
 class T(unittest.TestCase):
     def test_prod(self): self.assertEqual((P.PROD['cam_duoi'], P.PROD['gtgd_giua_min']), (1, 10e9))
@@ -27,6 +27,19 @@ class T(unittest.TestCase):
     def test_moi_noi_deu_goi(self):
         for f in ('spec_export.py', 'screener.py', 'lookup.py', 'observability.py', 'missed.py', 'alerts2.py'):
             self.assertIn('chan_vao(', open(f, encoding='utf-8').read(), f)
+
+class DoNong(unittest.TestCase):
+    def test_prod(self): self.assertEqual(tuple(P.PROD['do_nong']), (0.5, 2.0))
+    def test_khoang(self):
+        tv = np.full((140, 5), 40e9)
+        for j, k in enumerate((1.0, 2.5, 0.4, 2.0, 0.5)): tv[120:, j] = 40e9 * k
+        d = dict(cal=np.arange(140), TotalValue=tv); I = {}; c = dict(E.CFG, cam_duoi=0, gtgd_giua_min=None, do_nong=(0.5, 2.0))
+        v = E.chan_vao(d, I, c, 139); self.assertEqual(sorted(v), [1, 2]); self.assertIn('nóng', v[1]); self.assertIn('rút', v[2])
+        self.assertEqual(E.chan_vao(d, I, c, 138), {})          # chua du 140 phien -> khong ket luan
+    def test_khong_nhin_truoc(self):
+        tv = np.random.default_rng(1).uniform(1e9, 90e9, (150, 6)); c = dict(E.CFG, cam_duoi=0, gtgd_giua_min=None, do_nong=(0.95, 1.05)); I = {}
+        a = E.chan_vao(dict(cal=np.arange(150), TotalValue=tv), I, c, 145); b = tv.copy(); b[146:] = 0
+        self.assertTrue(a); self.assertEqual(a, E.chan_vao(dict(cal=np.arange(150), TotalValue=b), I, c, 145))
 
 class ThieuNenPhut(unittest.TestCase):
     """Bản dựng 21:01 ngày 30/12: Vietcap hỏng, không có nến phút -> dựa vào nhật ký chuông."""
