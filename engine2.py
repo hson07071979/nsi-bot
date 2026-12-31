@@ -71,6 +71,7 @@ CFG = dict(
   dp_now=0.75, dp_proj=0.90, dp_frac=0.903,   # = live_scan KL_NOW_K, KL_PROJ_K, clock_frac(14:25)
   dp_1429=False, dp_frac2=0.92,               # R57: xet them moc 14:29 (data/phut_1430c.json), clock_frac(14:30)
   dp_ghi_tu=None,           # R57 PROD: tu phien nay dung lenh du phong chuong DA BAO (data/du_phong.json), khong dung lai
+  ngay_tu=None, ngay_kl=None, ngay_dp=None, ngay_hm=915,   # R63 (31/12/2026): BAO NGAY KHI DU tu phien ngay_tu (signal_spec.bao_ngay_du)
   # LENH HARD (28/10/2026, hard.py): khoa cfg 'hard_orders' — KHONG khai bao o day de prod_config_hash
   # (sha cua CFG + PROD) giu nguyen. Chi lan chay chinh cua produce2 truyen vao; preset / robustness /
   # walk-forward khong co lenh tay.
@@ -415,7 +416,7 @@ def dp_rows_ghi(i, d, I, tls, sect, C, rows_close, held, day, base_rng, MCE, RNG
                  sector=sect.get(sym,'Khác'),
                  fund=float(sum((sp.get('pts_static') or {}).get(k,0) for k in ('C1','C2','C3','A1','A2'))),
                  liq=float(I['tvma20'][i-1,j]) if not np.isnan(I['tvma20'][i-1,j]) else 0.0,_day=ds,
-                 fill_adj=gia/ar, fill_raw=gia, dp=True, dp_ghi=True, dp_luc=rec.get('luc'), wv=False,
+                 fill_adj=gia/ar, fill_raw=gia, dp=True, dp_ghi=True, dp_luc=rec.get('luc'), ngay=(rec.get('kieu')=='ngay'), wv=False,
                  dat_dk18_dong_cua=(sym in cr))]
 
 def _SYMJ(d):
@@ -990,9 +991,12 @@ def _run_core(cfg=None, log=True):
                     # ghi thi bo may phai xet ma do, dung SAU ma chot (ma chot vao duoc thi ma nay tu het luot).
                     _dpr=[]
                     if C.get('dp_vao') and C.get('dp_ghi_tu') and str(cal[i])>=str(C['dp_ghi_tu']):
-                        _dpr=[r for r in dp_rows_ghi(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG) if r['sym'] not in _cs]
+                        _dpr=dp_rows_ghi(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
+                        # R63: chuong BAO NGAY da keu truoc gio chot -> khach da mua ma do, o gia luc bao: dung TRUOC moi ma chot 14:10
+                        if _dpr and _dpr[0].get('ngay'): _rc=[r for r in _rc if r['sym']!=_dpr[0]['sym']]
+                        else: _dpr=[r for r in _dpr if r['sym'] not in _cs]
                     _rest=[r for r in _rest if r['sym'] not in {x['sym'] for x in _dpr}]
-                    rows=_rc+_dpr+_rest
+                    rows=(_dpr+_rc+_rest) if (_dpr and _dpr[0].get('ngay')) else (_rc+_dpr+_rest)
                 elif C.get('dp_vao'):
                     # R57 (nghien cuu): khong ai chot 14:25 -> chuong bao du phong ATC; ma bao ma dong cua hut KL
                     # van vao (xep chung voi ung vien dong cua, cung cong thuc)
@@ -1131,7 +1135,7 @@ def _run_core(cfg=None, log=True):
                     px=round(float(rw.get('fill_raw') or PX[i,j])/1000,2),light=R['light'][i],sector=secn,pts=pts,
                     size_pct=round(sh*px/nav*100,2),theo_pct=round(A['theoretical']/nav*100,2),
                     binding=A['binding'],ordimb=(round(rw['oi'],3) if rw['oi']==rw['oi'] else None),rmul=float(rmul),
-                    base=round(float(rw['base']),4),raw_px=float(rw.get('fill_raw') or PX[i,j]),mode=('chot' if rw.get('chot') else ('du_phong' if rw.get('dp') else mode)),
+                    base=round(float(rw['base']),4),raw_px=float(rw.get('fill_raw') or PX[i,j]),mode=('chot' if rw.get('chot') else ('ngay' if rw.get('ngay') else ('du_phong' if rw.get('dp') else mode))),
                     uu_tien=_uu,n_ung_vien=len(rows),volr=round(float(rw['volr']),2),
                     chot=rw.get('chot'), dat_dk18_dong_cua=rw.get('dat_dk18_dong_cua'), ban_doi=_doi))
             if day_log is not None: cands_log.append(dict(date=str(cal[i]),i=i,light=R['light'][i],cands=day_log))
