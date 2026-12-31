@@ -151,6 +151,18 @@ function cfgData() {
    Danh mục: giá hiện tại 13850.00, giá trị 1.522 tỷ, lãi +94.566%, tỷ trọng
    24.371% tài khoản — trong khi số thật là 13,85 · 1,52 tỷ · −5,33%.
    Chia ngay tại đây, một chỗ duy nhất, để mọi nơi gọi hàm này đều nhận cùng đơn vị. */
+/* ngày không hưởng quyền: máy chủ gửi hệ số đưa giá của tối qua về thang giá hôm nay (live.json['quyen']).
+   Chỉ dùng khi trang đang có giá của chính phiên đó, còn hiện giá đóng cửa tối qua thì hai bên đã cùng thang. */
+function heSoQuyen(sym) {
+  const L = (typeof LIVE !== 'undefined' && LIVE.server) || {}, r = (NSI.rt || {})[sym];
+  return (r && r.price && L.quyen && L.session > (D.asof || '')) ? (+L.quyen[sym] || 1) : 1;
+}
+/* số phiên đã giữ TÍNH CẢ hôm nay. Sổ ghi số của tối qua (asof); trong phiên mới thì hôm nay là một phiên nữa — thiếu bước này thì
+   đúng ngày T+3 trang ghi "chưa bán được" trong khi chuông điện thoại báo BÁN. */
+function giuHomNay(held, asof) {
+  const L = (typeof LIVE !== 'undefined' && LIVE.server && !LIVE.stale) ? LIVE.server : null;
+  return held == null ? null : +held + (L && L.session && asof && L.session > asof ? 1 : 0);
+}
 function giaMoiNhat(sym) {
   const r = (NSI.rt || {})[sym];
   if (r && r.price) return r.price / 1000;
@@ -205,7 +217,8 @@ function danhMuc() {
     const px = giaMoiNhat(p.sym) || (p.last / 1000);
     // entry_px = gia von DA GOM phi mua, theo thang gia hien tai. laiSauPhi() cong phi
     // mua lan nua -> bo phi ra truoc (truoc day lai/lo bi tru phi mua hai lan).
-    const von = p.entry_px / 1000 / (1 + PHI_MUA);
+    const hq = heSoQuyen(p.sym);
+    const von = p.entry_px * hq / 1000 / (1 + PHI_MUA);
     const kKH = heSoKH();     // trang khách: quy về tài khoản mẫu 1 tỷ đầu 2023 (=1 ở trang quản trị)
     const shK = p.shares ? (kKH === 1 ? p.shares : Math.max(100, Math.round(p.shares * kKH / 100) * 100)) : null;
     them({
@@ -214,17 +227,17 @@ function danhMuc() {
       // trang Chuông). Trước đây hiện giá khớp gốc 57,40 cạnh giá 57,20 mà lãi +9% -> trông như lỗi.
       entry: p.entry, entry_px: von, entry_goc: p.entry_raw ? p.entry_raw / 1000 : null, last: px, sh: shK,
       pnl: laiSauPhi(von, px) * 100,
-      tien: p.shares ? p.shares * px * 1000 * kKH : null,
+      tien: p.shares ? p.shares * px / hq * 1000 * kKH : null,
       // NAV của CHÍNH quyển sổ sinh ra dòng này. Sổ chạy của bộ máy xuất phát
       // 1 tỷ từ 02/01/2019 và đã lãi lên vài tỷ; sổ ghi tiến mới mở, vẫn 1 tỷ.
       // Chia chung một mẫu số thì cột "% tài khoản" vô nghĩa: BSR vào đúng 25%
       // NAV của sổ ghi tiền nhưng hiện ra 4% vì bị chia cho NAV của bộ máy.
       navGoc: ((D.prod || {}).metrics || {}).final_nav * kKH || null,   // trang khách: quy về tài khoản mẫu
-      held: p.held ?? null, peak: p.peak ?? null, nguon: 'auto', bomay: true, book_id: 'HE_THONG', probe_fail: !!p.probe_fail,
+      held: giuHomNay(p.held, D.asof), peak: p.peak ?? null, nguon: 'auto', bomay: true, book_id: 'HE_THONG', probe_fail: !!p.probe_fail,
       hard: p.hard || null,     // vị thế mở / mua thêm bằng lệnh Hard (28/10/2026)
       door: p.door || null,     // 'V' = vào bằng cửa V (11/11/2026) — có thêm trần thời gian 40 phiên
       // luật thoát (exit_rules): gain theo quy ước bộ máy = giá ÷ giá vốn đã gồm phí mua − 1
-      gainR: px ? (px * 1000) / p.entry_px - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part, light: p.light || null,
+      gainR: px ? (px * 1000) / (p.entry_px * hq) - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part, light: p.light || null,
       srv: p.action || null,
       // ĐK9 của phiên mua (số tối ngày mua) + các lần đã bán một phần (27/09/2026)
       ordimb: p.ordimb ?? null, cond9: p.probe_fail ? 'TRUOT' : (p.cond9 || null), ordimb_min: p.ordimb_min ?? null,
@@ -238,16 +251,16 @@ function danhMuc() {
   // 2. sổ ghi tiến — mã nào hệ thống có mà sổ chính chưa kịp ghi
   const F = pfData();
   (F && F.open || []).forEach(p => {
-    const px = giaMoiNhat(p.sym) || p.last || (p.entry_px / 1000);
+    const px = giaMoiNhat(p.sym) || p.last || (p.entry_px / 1000), hq = heSoQuyen(p.sym);
     them({
       sym: p.sym, name: p.name || tenCua(p.sym), sector: p.sector || nganhCua(p.sym),
-      entry: p.entry, entry_px: p.entry_px / 1000, last: px, sh: p.sh || null,
-      pnl: laiSauPhi(p.entry_px / 1000, px) * 100,
-      tien: p.sh ? p.sh * px * 1000 : null,
+      entry: p.entry, entry_px: p.entry_px * hq / 1000, last: px, sh: p.sh || null,
+      pnl: laiSauPhi(p.entry_px * hq / 1000, px) * 100,
+      tien: p.sh ? p.sh * px / hq * 1000 : null,
       navGoc: (F && F.nav) || null,      // NAV của sổ ghi tiến, không phải của bộ máy
-      held: p.held, peak: (p.peak || 0) * 100, light: p.light, nguon: 'ghitien', book_id: 'SO_GHI_TIEN', probe_fail: !!p.probe_fail,
+      held: giuHomNay(p.held, p.last_done), peak: (p.peak || 0) * 100, light: p.light, nguon: 'ghitien', book_id: 'SO_GHI_TIEN', probe_fail: !!p.probe_fail,
       hard: p.hard || null, door: p.door || null,
-      gainR: (px && p.cost_px) ? (px * 1000) / p.cost_px - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part,
+      gainR: (px && p.cost_px) ? (px * 1000) / (p.cost_px * hq) - 1 : null, b10: p.b10 || 0, b20: p.b20 || 0, part: !!p.part,
       srv: p.action || null,
       x0: p.x0 || null, xp: p.xp || null,     // sổ ghi tiến ghi sẵn phần trăm
       ordimb: p.ordimb ?? null, ordimb_min: p.ordimb_min ?? null, earliest_sell: p.earliest_sell || null,

@@ -40,10 +40,8 @@ def _f(x, nd=None):
 
 
 def next_weekday(d0):
-    d = d0 + dt.timedelta(days=1)
-    while d.weekday() >= 5:
-        d += dt.timedelta(days=1)
-    return d
+    import signal_spec as _SP        # biet ngay le: BCTC co hieu luc giua ky nghi phai tinh cho dung phien ke tiep
+    return dt.date.fromisoformat(_SP.phien_ke(d0.isoformat()))
 
 
 def export(d, I, tls, sect, C, i, next_day=None, scan_n=None, syms_extra=()):

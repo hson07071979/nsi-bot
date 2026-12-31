@@ -12,6 +12,16 @@ def sma(a,n):
     cnt=np.sum(~np.isnan(w),axis=-1)
     out[n-1:][cnt<n*0.8]=np.nan
     return out
+def sma_nen(a,n):
+    """Trung binh n PHIEN CO GIAO DICH gan nhat (= MA tren bieu do, = so thuc te va chuong). sma() dem ca phien nghi nen ma vua chuyen san
+    khong co MA10 trong ~8 phien -> luat ban theo MA mu (VTP 03/2024). Phien khong giao dich: NaN."""
+    out=np.full(a.shape,np.nan,dtype=np.float32)
+    for j in range(a.shape[1]):
+        v=np.where(~np.isnan(a[:,j]))[0]
+        if len(v)<n: continue
+        if v[-1]-v[0]+1==len(v): continue          # khong nghi phien nao giua chung -> giu so cu
+        x=a[v,j].astype(np.float64); out[v[n-1:],j]=np.convolve(x,np.ones(n)/n,'valid')
+    return out
 def sma_seq(a,n=_SP.MEAN_N,need=_SP.MEAN_NEED):
     """Trung binh n phien DUNG CHUNG voi lop quet trong phien (signal_spec.mean20):
     cong float64 TUAN TU tu phien cu nhat toi moi nhat (bo NaN), chia so phien co
@@ -61,6 +71,8 @@ def indicators(d, base_len=30):
     C=d['PriceClose']; B=d['PriceBasic']; V=d['Volume']; TV=d['TotalValue']
     I={}
     for n in (5,10,20,30,50,200): I['ma%d'%n]=sma(AC,n)
+    for n in (10,30):                              # hai duong cua luat ban
+        x=sma_nen(AC,n); m=~np.isnan(x); I['ma%d'%n][m]=x[m]
     I['vma20']=sma_seq(V,20); I['tvma20']=sma_seq(TV,20)
     I['pct']=C/np.where(B>0,B,np.nan)-1
     # Dieu kien 1 (bien do tang gia). HOSE 5,8% -> 5,6% ngay 25/09/2026 (R11: Monte

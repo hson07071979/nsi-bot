@@ -56,3 +56,6 @@ if __name__ == '__main__':
         if k.startswith('test_') and callable(f):
             f(); n += 1; print('ok', k)
     print(f'{n}/{n} test ke hoach ban dat')
+    # luat viet hai lan (Python + JavaScript cua trang) phai giong nhau — 01/01/2027
+    import subprocess
+    sys.exit(subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'test_exit_js.py')]).returncode)

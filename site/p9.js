@@ -1363,7 +1363,7 @@ function capNhatNenCuoi(sym) {
   if (!r || !(r.price > 0)) return false;
   const hn = ngayVN(), bars = CT.bars, cuoi = bars[bars.length - 1];
   const dow = new Date(hn + 'T00:00:00Z').getUTCDay();
-  if (dow === 0 || dow === 6) return false;
+  if (dow === 0 || dow === 6 || ngayNghi(hn)) return false;      // không vẽ thêm nến giả vào ngày nghỉ
   const gia = r.price / 1000;
   let i;
   if (cuoi.time === hn) i = bars.length - 1;

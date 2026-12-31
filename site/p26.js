@@ -145,15 +145,8 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
   const ioDem = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => {
     if (!x.isIntersecting) return; ioDem.unobserve(x.target); demLen(x.target);
   }), {threshold: .4}) : null;
-  function demLen(b) {
-    const goc = b.textContent, m = goc.match(/^([+−-]?)(\d[\d.]*)(?:,(\d+))?(.*)$/);
-    if (!m || tat()) return;
-    const n = m[3] ? m[3].length : 0, v = +(m[2].replace(/\./g, '') + (m[3] ? '.' + m[3] : '')), t0 = performance.now();
-    const f = t => { const k = Math.min(1, (t - t0) / 800), y = v * (1 - Math.pow(1 - k, 3));
-      b.textContent = k < 1 ? m[1] + y.toLocaleString('vi-VN', {minimumFractionDigits: n, maximumFractionDigits: n}) + m[4] : goc;
-      if (k < 1) requestAnimationFrame(f); };
-    requestAnimationFrame(f);
-  }
+  // 01/01/2027: bản cũ sửa thẳng chữ của con số nên khung hình đầu hiện số âm ("+-0,5%"); nay dùng lớp phủ của p30, số thật không bị đụng
+  function demLen(b) { if (!tat() && window.nsiDem) window.nsiDem(b, 800); }
   function ganDem(root) {
     if (!ioDem) return;
     let g = $('#tc-2', root); while (g && !(g.classList && g.classList.contains('ptgrid'))) g = g.nextElementSibling;
@@ -257,11 +250,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
       if (moc) moc.insertAdjacentElement('afterend', el); else sec.insertAdjacentElement('afterbegin', el);
     });
   }
-  // số KPI trang Hiệu suất đếm lên lần đầu nhìn thấy
-  function ganDemKpi() {
-    if (!ioDem) return;
-    $$('#pg-hieusuat .kpi .val').forEach(v => { if (v.dataset.nsi) return; v.dataset.nsi = 1; ioDem.observe(v); });
-  }
+  // bốn số trang Hiệu suất: p30 đếm cùng nhịp với đường vốn
 
   /* ---------- 6. điện thoại: ô ngắn không xuống dòng, bảng dài thu lại 15 dòng ---------- */
   const hep = () => window.matchMedia && matchMedia('(max-width:700px)').matches;
@@ -294,7 +283,7 @@ section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{content:'';posi
   let hen = 0;
   const quet = () => { hen = 0; const m = $('#main'); if (!m) return;
     const tc = $('#pg-toancanh', m); if (tc) { ganDocNhanh(tc); ganDem(tc); ganBang($('#tcAll', tc)); }
-    ganAF(m); ganMenu(); ganGioiThieu(); ganDemKpi(); ganBangDT(m); };
+    ganAF(m); ganMenu(); ganGioiThieu(); ganBangDT(m); };
   const main = $('#main');
   if (main && 'MutationObserver' in window) new MutationObserver(() => { if (!hen) hen = setTimeout(quet, 60); }).observe(main, {childList: true, subtree: true});
   setTimeout(quet, 300);

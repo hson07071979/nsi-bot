@@ -238,7 +238,7 @@ function pageKiemDinh(root) {
     return `
     <div class="note warn"><b>Backtest giả định mua đúng giá đóng cửa của phiên bắn tín hiệu.</b>
     Nhưng giá đóng cửa, giá cao nhất, giá thấp nhất và khối lượng cả phiên chỉ biết được
-    <i>sau khi</i> phiên đóng. Lúc 14h25 anh chưa biết khối lượng cuối phiên là bao nhiêu.
+    <i>sau khi</i> phiên đóng. Lúc đặt lệnh anh chưa biết khối lượng cuối phiên là bao nhiêu.
     Đây <b>không phải trượt giá — đây là biết trước</b>. Bảng dưới đo xem mất bao nhiêu khi bỏ giả định đó.</div>
     <div class="card tblwrap" style="margin-top:12px"><table><thead><tr><th>Giả định khớp lệnh</th>
       <th style="text-align:right">Lợi nhuận</th><th style="text-align:right">Sụt</th>
