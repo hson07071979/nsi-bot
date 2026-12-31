@@ -1,0 +1,23 @@
+dang chay (14:10)              bao   0 | tu 2025  +121% DD  8.5 PF 4.05 | lenh  61 (khoa som 30, gio giua 1409) thang 57% | mua gia tran 36 (59%) khoa cung 10 | hut nua lenh tran   +59%
+moc 1030, KL that 2x           bao   9 | tu 2025  +118% DD  8.5 PF 3.71 | lenh  62 (khoa som 31, gio giua 1409) thang 56% | mua gia tran 35 (56%) khoa cung 8 | hut nua lenh tran  +111%
+moc 1115, KL that 2x           bao  10 | tu 2025  +121% DD  8.5 PF 4.05 | lenh  61 (khoa som 30, gio giua 1409) thang 57% | mua gia tran 36 (59%) khoa cung 8 | hut nua lenh tran   +59%
+moc 1315, KL that 2x           bao  24 | tu 2025  +104% DD  9.1 PF 3.55 | lenh  62 (khoa som 31, gio giua 1409) thang 55% | mua gia tran 38 (61%) khoa cung 7 | hut nua lenh tran   +56%
+moc 1330, KL that 2x           bao  37 | tu 2025  +103% DD  9.1 PF 3.68 | lenh  62 (khoa som 34, gio giua 1329) thang 56% | mua gia tran 36 (58%) khoa cung 7 | hut nua lenh tran   +85%
+moc 1345, KL that 2x           bao  38 | tu 2025  +107% DD  9.1 PF 3.79 | lenh  61 (khoa som 33, gio giua 1344) thang 56% | mua gia tran 34 (56%) khoa cung 7 | hut nua lenh tran  +104%
+moc 1400, KL that 2x           bao  45 | tu 2025  +104% DD  9.1 PF 3.49 | lenh  63 (khoa som 34, gio giua 1359) thang 54% | mua gia tran 37 (59%) khoa cung 9 | hut nua lenh tran   +97%
+moc 1410, KL that 2x           bao  49 | tu 2025  +119% DD  8.5 PF 4.00 | lenh  61 (khoa som 30, gio giua 1409) thang 57% | mua gia tran 38 (62%) khoa cung 10 | hut nua lenh tran   +67%
+du la bao, KL 2x du phong 0x   bao  58 | tu 2025   +84% DD  9.5 PF 2.93 | lenh  67 (khoa som 40, gio giua 1323) thang 52% | mua gia tran 28 (42%) khoa cung 9 | hut nua lenh tran   +92%
+du la bao, KL 1.5x du phong 2.5x bao  86 | tu 2025   +73% DD 10.5 PF 2.31 | lenh  71 (khoa som 49, gio giua 1305) thang 48% | mua gia tran 27 (38%) khoa cung 8 | hut nua lenh tran   +77%
+du la bao, KL 1.2x du phong 2.5x bao 103 | tu 2025   +72% DD 10.4 PF 2.35 | lenh  72 (khoa som 55, gio giua 1111) thang 44% | mua gia tran 24 (33%) khoa cung 6 | hut nua lenh tran   +64%
+du la bao, KL 1x du phong 2.5x bao 114 | tu 2025  +101% DD 10.2 PF 2.90 | lenh  71 (khoa som 55, gio giua 1051) thang 46% | mua gia tran 22 (31%) khoa cung 4 | hut nua lenh tran   +86%
+du la bao, KL 1x du phong 3.5x bao  76 | tu 2025  +109% DD  8.7 PF 3.05 | lenh  69 (khoa som 48, gio giua 1050) thang 51% | mua gia tran 24 (35%) khoa cung 6 | hut nua lenh tran  +102%
+dang chay (14:10)              bao   0 | tu 2025  +121% DD  8.5 PF 4.05 | lenh  61 (khoa som 30, gio giua 1409) thang 57% | mua gia tran 36 (59%) khoa cung 11 | hut 1/4 (106, 64, 113) | hut 1/2 (92, 52, 111)
+moc 1330                       bao  38 | tu 2025  +103% DD  9.1 PF 3.68 | lenh  62 (khoa som 34, gio giua 1329) thang 56% | mua gia tran 36 (58%) khoa cung 8 | hut 1/4 (91, 41, 103) | hut 1/2 (70, 35, 105)
+du la bao KL 1x du phong 3x    bao  88 | tu 2025   +98% DD 10.8 PF 2.63 | lenh  70 (khoa som 51, gio giua 1050) thang 47% | mua gia tran 21 (30%) khoa cung 7 | hut 1/4 (85, 45, 92) | hut 1/2 (53, 45, 94)
+du la bao KL 0.8x du phong 3.5x bao  80 | tu 2025  +111% DD  8.6 PF 3.05 | lenh  70 (khoa som 50, gio giua 1041) thang 51% | mua gia tran 25 (36%) khoa cung 7 | hut 1/4 (100, 55, 105) | hut 1/2 (95, 55, 110)
+du la bao KL 1.5x du phong 3.5x bao  58 | tu 2025   +79% DD  9.4 PF 2.56 | lenh  71 (khoa som 46, gio giua 1302) thang 51% | mua gia tran 31 (44%) khoa cung 10 | hut 1/4 (76, 35, 88) | hut 1/2 (74, 32, 98)
+moc 1345                       bao  39 | tu 2025  +107% DD  9.1 PF 3.79 | lenh  61 (khoa som 33, gio giua 1344) thang 56% | mua gia tran 34 (56%) khoa cung 8 | hut 1/4 (100, 52, 112) | hut 1/2 (87, 43, 112)
+du la bao KL 1x du phong 3.5x  bao  77 | tu 2025  +108% DD  8.7 PF 3.01 | lenh  69 (khoa som 48, gio giua 1049) thang 51% | mua gia tran 23 (33%) khoa cung 7 | hut 1/4 (98, 54, 101) | hut 1/2 (94, 55, 106)
+du la bao KL 1x du phong 4x    bao  64 | tu 2025  +114% DD  8.8 PF 3.16 | lenh  66 (khoa som 44, gio giua 1041) thang 52% | mua gia tran 26 (39%) khoa cung 8 | hut 1/4 (96, 56, 110) | hut 1/2 (79, 46, 108)
+du la bao KL 1.2x du phong 3.5x bao  68 | tu 2025   +79% DD  9.6 PF 2.48 | lenh  71 (khoa som 48, gio giua 1082) thang 49% | mua gia tran 24 (34%) khoa cung 8 | hut 1/4 (77, 35, 82) | hut 1/2 (76, 37, 84)
+du la bao KL 1x du phong 2.5x  bao 116 | tu 2025  +100% DD 10.5 PF 2.86 | lenh  71 (khoa som 55, gio giua 1050) thang 46% | mua gia tran 21 (30%) khoa cung 5 | hut 1/4 (90, 41, 97) | hut 1/2 (41, 35, 92)
