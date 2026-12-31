@@ -1,6 +1,54 @@
 {
- "ngay": "2026-12-30",
+ "ngay": "2026-12-31",
  "so_lieu": {
+  "nhiet_do": [
+   "Đèn Đỏ, đã 30 phiên liên tiếp",
+   "VN-Index 1.579,95 (+0,35% so phiên trước; +0,56% so 5 phiên trước)",
+   "So đường trung bình 50 phiên (1.679,5): −5,9%",
+   "Chỉ số đều trọng số 4.138 so đường 200 phiên 4.567: −9,4%",
+   "8 phiên bán tháo trong 25 phiên; 19% số mã nằm trên đường 50 phiên"
+  ],
+  "dinh_gia": [
+   "P/E cả rổ 10,1 lần; P/B 1,67 lần; ROE 16,5%",
+   "P/E trung vị (số để so với lịch sử) 10,4 lần, trung vị lịch sử 15,6 lần",
+   "Lợi suất lợi nhuận (E/P) 9,9%, lãi tiết kiệm 12 tháng 5,4% ở ngân hàng quốc doanh, 5,7% ở tư nhân; cổ phiếu hơn gửi tiết kiệm 4,2 điểm"
+  ],
+  "vi_mo": [
+   "Lãi tiết kiệm 12 tháng, ngân hàng quốc doanh: đang ở mức 5,4%/năm, xu hướng đi ngang (nguồn 31/12/2026)",
+   "Lãi tiết kiệm 12 tháng, ngân hàng tư nhân: đang ở mức 5,7%/năm, xu hướng đi ngang (nguồn 31/12/2026)",
+   "Lãi suất liên ngân hàng qua đêm VN: đang ở mức 0,49%/năm, xu hướng đi ngang (nguồn 29/12/2026)",
+   "Tăng trưởng tín dụng VN: đang ở mức 14,4% từ đầu năm, xu hướng tăng (nguồn 05/12/2026)",
+   "Lạm phát VN (CPI): đang ở mức 3,14% so cùng kỳ, xu hướng giảm (nguồn 06/12/2026)",
+   "Lợi suất trái phiếu Chính phủ VN 10 năm: đang ở mức 4,39%/năm, xu hướng đi ngang (nguồn 29/12/2026)",
+   "Khối ngoại mua/bán ròng từ đầu tháng: đang ở mức −5,68 nghìn tỷ đồng, xu hướng giảm (nguồn 31/12/2026)",
+   "Lãi suất qua đêm Fed (hiệu dụng): đang ở mức 4,14%, xu hướng tăng (nguồn 29/12/2026)",
+   "Lợi suất trái phiếu Mỹ 10 năm: đang ở mức 5,07%, xu hướng tăng (nguồn 29/12/2026)",
+   "Lợi suất trái phiếu Mỹ 2 năm: đang ở mức 4,85%, xu hướng đi ngang (nguồn 29/12/2026)",
+   "Chỉ số đô la Mỹ (DXY): đang ở mức 106,81 điểm, xu hướng tăng (nguồn 29/12/2026)",
+   "Tỷ giá USD/VND: đang ở mức 25.950 đồng, xu hướng đi ngang (nguồn 30/12/2026)",
+   "Chỉ số sợ hãi VIX: đang ở mức 15,55 điểm, xu hướng giảm (nguồn 29/12/2026)",
+   "S&P 500: đang ở mức 7.393,4 điểm, xu hướng đi ngang (nguồn 29/12/2026)"
+  ],
+  "khoi_ngoai": [
+   "Phiên 31/12/2026: mua ròng 309 tỷ",
+   "20 phiên: bán ròng 3.292 tỷ",
+   "60 phiên: bán ròng 32.312 tỷ",
+   "Mua ròng nhiều nhất 20 phiên: FPT 1.344 tỷ, HPG 488 tỷ, SSI 334 tỷ, VNM 300 tỷ, CTG 287 tỷ",
+   "Bán ròng nhiều nhất 20 phiên: HDB 1.974 tỷ, MCH 1.804 tỷ, VIC 876 tỷ, VJC 610 tỷ, STB 336 tỷ"
+  ],
+  "nganh": [
+   "150 báo cáo: 69 tích cực, 37 quan sát, 32 tiêu cực",
+   "Ngành còn nhiều tiềm năng nhất (trung vị, từ 5 mã): Ngân hàng +30% (17 mã), Xây dựng và Vật liệu +27% (13 mã), Hàng & Dịch vụ Công nghiệp +17% (13 mã)",
+   "Ngành ít tiềm năng nhất: Dầu khí +6% (5 mã), Thực phẩm và đồ uống +7% (13 mã), Dịch vụ tài chính +9% (17 mã)",
+   "Hàng hóa dưới đây: (+) = mã hưởng lợi khi giá TĂNG, (−) = mã bị thiệt khi giá TĂNG; giá giảm thì ngược lại",
+   "Cà phê Robusta (IMF, tháng): 150,56 US cent/lb, 20 phiên −16,6% → HAG (+)",
+   "Sữa bột gầy (CME): 185 US cent/lb, 20 phiên −10,8% → VNM (−)",
+   "Khí tự nhiên Henry Hub: 3,08 USD/MMBtu, 20 phiên −9,0% → DCM (−), DPM (−), POW (−), NT2 (−)",
+   "Đường thô: 16,95 US cent/lb, 20 phiên −7,4% → SBT (+)",
+   "Khô đậu tương (CBOT): 342,3 USD/short ton, 20 phiên −6,9% → DBC (−), BAF (−)"
+  ]
+ },
+ "truoc": {
   "nhiet_do": [
    "Đèn Đỏ, đã 29 phiên liên tiếp",
    "VN-Index 1.574,46 (+0,18% so phiên trước; −1,94% so 5 phiên trước)",
@@ -40,54 +88,6 @@
    "150 báo cáo: 72 tích cực, 37 quan sát, 33 tiêu cực",
    "Ngành còn nhiều tiềm năng nhất (trung vị, từ 5 mã): Ngân hàng +31% (17 mã), Xây dựng và Vật liệu +26% (13 mã), Hàng & Dịch vụ Công nghiệp +17% (13 mã)",
    "Ngành ít tiềm năng nhất: Dịch vụ tài chính +6% (17 mã), Thực phẩm và đồ uống +7% (13 mã), Dầu khí +7% (5 mã)",
-   "Hàng hóa dưới đây: (+) = mã hưởng lợi khi giá TĂNG, (−) = mã bị thiệt khi giá TĂNG; giá giảm thì ngược lại",
-   "Cà phê Robusta (IMF, tháng): 150,56 US cent/lb, 20 phiên −16,6% → HAG (+)",
-   "Khí tự nhiên Henry Hub: 2,99 USD/MMBtu, 20 phiên −14,4% → DCM (−), DPM (−), POW (−), NT2 (−)",
-   "Sữa bột gầy (CME): 188 US cent/lb, 20 phiên −9,4% → VNM (−)",
-   "Khô đậu tương (CBOT): 334,1 USD/short ton, 20 phiên −8,8% → DBC (−), BAF (−)",
-   "Đường thô: 17,17 US cent/lb, 20 phiên −8,1% → SBT (+)"
-  ]
- },
- "truoc": {
-  "nhiet_do": [
-   "Đèn Đỏ, đã 28 phiên liên tiếp",
-   "VN-Index 1.571,66 (+0,95% so phiên trước; −2,96% so 5 phiên trước)",
-   "So đường trung bình 50 phiên (1.685,0): −6,7%",
-   "Chỉ số đều trọng số 4.123 so đường 200 phiên 4.573: −9,9%",
-   "8 phiên bán tháo trong 25 phiên; 18% số mã nằm trên đường 50 phiên"
-  ],
-  "dinh_gia": [
-   "P/E cả rổ 10,0 lần; P/B 1,65 lần; ROE 16,5%",
-   "P/E trung vị (số để so với lịch sử) 10,4 lần, trung vị lịch sử 15,6 lần",
-   "Lợi suất lợi nhuận (E/P) 10,0%, lãi tiết kiệm 12 tháng 5,4% ở ngân hàng quốc doanh, 5,7% ở tư nhân; cổ phiếu hơn gửi tiết kiệm 4,3 điểm"
-  ],
-  "vi_mo": [
-   "Lãi tiết kiệm 12 tháng, ngân hàng quốc doanh: đang ở mức 5,4%/năm, xu hướng đi ngang (nguồn 30/12/2026)",
-   "Lãi tiết kiệm 12 tháng, ngân hàng tư nhân: đang ở mức 5,7%/năm, xu hướng đi ngang (nguồn 30/12/2026)",
-   "Lãi suất liên ngân hàng qua đêm VN: đang ở mức 3,07%/năm, xu hướng đi ngang (nguồn 25/12/2026)",
-   "Tăng trưởng tín dụng VN: đang ở mức 14,4% từ đầu năm, xu hướng tăng (nguồn 05/12/2026)",
-   "Lạm phát VN (CPI): đang ở mức 3,14% so cùng kỳ, xu hướng giảm (nguồn 06/12/2026)",
-   "Lợi suất trái phiếu Chính phủ VN 10 năm: đang ở mức 4,39%/năm, xu hướng đi ngang (nguồn 29/12/2026)",
-   "Khối ngoại mua/bán ròng từ đầu tháng: đang ở mức −6,22 nghìn tỷ đồng, xu hướng giảm (nguồn 29/12/2026)",
-   "Lãi suất qua đêm Fed (hiệu dụng): đang ở mức 4,14%, xu hướng tăng (nguồn 28/12/2026)",
-   "Lợi suất trái phiếu Mỹ 10 năm: đang ở mức 5,04%, xu hướng đi ngang (nguồn 28/12/2026)",
-   "Lợi suất trái phiếu Mỹ 2 năm: đang ở mức 4,85%, xu hướng tăng (nguồn 28/12/2026)",
-   "Chỉ số đô la Mỹ (DXY): đang ở mức 106,4 điểm, xu hướng tăng (nguồn 28/12/2026)",
-   "Tỷ giá USD/VND: đang ở mức 25.970 đồng, xu hướng tăng (nguồn 29/12/2026)",
-   "Chỉ số sợ hãi VIX: đang ở mức 15,43 điểm, xu hướng giảm (nguồn 28/12/2026)",
-   "S&P 500: đang ở mức 7.418,97 điểm, xu hướng đi ngang (nguồn 28/12/2026)"
-  ],
-  "khoi_ngoai": [
-   "Phiên 29/12/2026: mua ròng 563 tỷ",
-   "20 phiên: bán ròng 6.270 tỷ",
-   "60 phiên: bán ròng 36.480 tỷ",
-   "Mua ròng nhiều nhất 20 phiên: FPT 1.427 tỷ, HPG 508 tỷ, CTG 352 tỷ, VNM 348 tỷ, SSI 204 tỷ",
-   "Bán ròng nhiều nhất 20 phiên: HDB 2.820 tỷ, MCH 1.822 tỷ, VIC 1.195 tỷ, VJC 588 tỷ, STB 497 tỷ"
-  ],
-  "nganh": [
-   "150 báo cáo: 73 tích cực, 35 quan sát, 34 tiêu cực",
-   "Ngành còn nhiều tiềm năng nhất (trung vị, từ 5 mã): Ngân hàng +34% (17 mã), Xây dựng và Vật liệu +24% (13 mã), Điện, nước & xăng dầu khí đốt +20% (5 mã)",
-   "Ngành ít tiềm năng nhất: Dịch vụ tài chính +4% (17 mã), Thực phẩm và đồ uống +7% (13 mã), Dầu khí +12% (5 mã)",
    "Hàng hóa dưới đây: (+) = mã hưởng lợi khi giá TĂNG, (−) = mã bị thiệt khi giá TĂNG; giá giảm thì ngược lại",
    "Cà phê Robusta (IMF, tháng): 150,56 US cent/lb, 20 phiên −16,6% → HAG (+)",
    "Khí tự nhiên Henry Hub: 2,99 USD/MMBtu, 20 phiên −14,4% → DCM (−), DPM (−), POW (−), NT2 (−)",
