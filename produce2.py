@@ -154,6 +154,9 @@ PROD=dict(base_range=0.24,   # 0.22 -> 0.24 ngay 25/09/2026 (R11, anh Son duyet)
           # KHONG MUA DUOI (anh Son chot 31/12/2026): ma da bung (gia + KL + GTGD) phien hom truoc ma lo thi bo, khong mua phien sau.
           # Tu 2023: +302% -> +250% (mat PLX 07/01/2026 +29,6%); anh Son chap nhan. engine2.chan_vao.
           cam_duoi=1,
+          # MA DANG CAM KHONG MUA THEM (anh Son 31/12/2026, ca PAN 15/12): ma con cam luc dau phien thi ca phien do khong mua, ke ca khi
+          # lo cu se ban ATC chinh phien do — lenh mua dat TRUOC ATC nen luc do dang om 2 lo. Lenh nhoi (lop 9) la luat rieng, khong doi.
+          cam_dau_phien=1,
           # HANG BO CUNG (anh Son 31/12/2026, ca VBB): GTGD o GIUA cua 20 phien truoc >= 10 ty. Trung binh bi 4 phien dot bien keo len
           # (VBB: TB 26 ty, giua 0,2 ty). Nguong 5-15 ty cho ket qua gan nhu nhau; tu 18 ty tro len mat lenh lon.
           gtgd_giua_min=10e9,
@@ -456,6 +459,7 @@ if __name__=='__main__':
     # NAV nay (anh Son 24/09: 25% la 25% NAV hien tai, khong phai 25% cua 1 ty).
     out['book']={'book_id':'HE_THONG','asof':str(cal[-1]),'nav':round(float(r['nav'])),
                  'cash':round(float(r['cash'])),
+                 'cam_dau_phien':list(r.get('cam_dau') or []),   # ma con cam luc DAU phien asof (ca PAN) — chuong toi ghi dung ly do khong mua
                  # held + probe_fail: live_scan dem lenh do treo (luat max_unconf, 03/10/2026)
                  'positions':[{'sym':p.sym,'sector':p.sector,'shares':int(p.sh),
                                'held':int(len(cal)-1-p.ei),'hard':getattr(p,'hard',None),
@@ -711,7 +715,7 @@ if __name__=='__main__':
         'trig_hose', 'trig_hnx', 'dk5_lo', 'dk5_hi', 'mo_by', 'mo_need', 'mo_window',
         'mo_stop', 'mo_stop_until', 'valve_min', 'ceil_vol_floor', 'probe_exit', 'pre_proxy', 'pre_min',
         'max_unconf', 'unconf_count', 'chot_phut', 'dp_vao', 'dp_1429', 'dp_ghi_tu', 'ngay_tu', 'ngay_kl', 'ngay_dp', 'ngay_hm', 'nth_mul', 'nth_tu',
-        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu', 'cam_duoi', 'gtgd_giua_min', 'do_nong',
+        'rot_mode', 'rot_short', 'rot_per_day', 'rot_tu', 'cam_duoi', 'cam_dau_phien', 'gtgd_giua_min', 'do_nong',
         'v_door', 'v_exit', 'v_hold_cap', 'v_size', 'v_max_n', 'v_per_day', 'v_fa', 'v_rank',
         'v_win', 'v_up', 'v_look', 'v_base', 'v_brk', 'v_low_kind')}
 

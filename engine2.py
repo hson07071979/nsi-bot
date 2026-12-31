@@ -61,6 +61,7 @@ CFG = dict(
   log_cands=False,          # record every same-day candidate set (ranking research)
   chot_phut=None,           # R48: chot lenh do bang nen 1 phut truoc HHMM (PROD 1425); None = dong cua nhu cu
   cam_duoi=0,               # 31/12/2026: n > 0 = ma da bung (gia + KL + GTGD) trong n phien gan nhat thi khong mua (mua duoi)
+  cam_dau_phien=0,          # 31/12/2026 (ca PAN 15/12): 1 = ma con cam luc DAU PHIEN thi ca phien khong mua, ke ca khi se ban ATC phien do
   gtgd_giua_min=None,       # 31/12/2026 (ca VBB): GTGD o GIUA cua 20 phien truoc phai >= so nay (dong) -> loai hang bo cung
   do_nong=None,             # 31/12/2026 (R60): (min, max) cua GTGD TB 20 phien / GTGD TB 120 phien TRUOC do; ngoai khoang -> khong mua
   chi_vao_khi_bao_tu=None,  # 30/12/2026 (ca VBB): tu phien nay khong mo lenh do ma CHUONG KHONG THE da bao (xem loc_khong_bao)
@@ -787,6 +788,9 @@ def _run_core(cfg=None, log=True):
             px=AC[i,p.j]
             mv += (px if not np.isnan(px) else p.epx)*p.sh
         nav=cash+mv
+        # MA DANG CAM KHONG MUA THEM (ca PAN 15/12/2026): lenh mua chot 14:10 / truoc ATC, lenh ban khop ATC -> luc mua, lo cu VAN CON
+        # trong tai khoan. Bo may xu ly ban truoc nen neu chi nhin `pos` thi tuong het hang -> om 2 lo cung ma. Chup tap ma tu dau phien.
+        _dau=set(pos) if C.get('cam_dau_phien') else set()
         eq.append((str(cal[i]),nav,R['light'][i],int(R['dcount'][i])))
         # ---------- TWO-STAGE ENTRY: confirm or abort yesterday's probe at today's open ----------
         for sym in [s_ for s_,p_ in pos.items() if getattr(p_,'stage',0)==1 and p_.ei==i-1]:
@@ -958,10 +962,11 @@ def _run_core(cfg=None, log=True):
         if _LQ is not None and _LQ[i] < float(C['liq_thr']):
             if C.get('liq_maxn') is not None: _mpn=int(C['liq_maxn'])
             if C.get('liq_total') is not None: _mtot=float(C['liq_total'])
+        _camp=_dau|set(pos)          # moi duong mua cua bot (dong cua, chot, du phong, bao ngay, cua V) deu loai tap nay
         if smul>0 and len(pos)<_mpn:
             two = C.get('stage1') is not None
             rows=screen(i, d, I, tls, sect, C, TOPN, base_rng, base_ok, trig, day,
-                        held=pos, blocked=blocked, ignore_ordimb=two)
+                        held=_camp, blocked=blocked, ignore_ordimb=two)
             _rmode=C.get('rank_mode','score')
             if _rmode=='score_wave' or C.get('wave_when_short'):
                 _wv2=EXTRA.get('wave_on')
@@ -980,7 +985,7 @@ def _run_core(cfg=None, log=True):
             # R48 CHOT 14:25: ung vien du DK1-8 truoc gio chot (nen phut) dung TRUOC, xep cung cong thuc;
             # ung vien chi du luc dong cua xep sau (= mua do ATC nhu cu khi khong ai du truoc gio chot).
             if C.get('chot_phut'):
-                _rc=chot_rows(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
+                _rc=chot_rows(i, d, I, tls, sect, C, rows, _camp, day, base_rng, _MCE, _RNG)
                 if _rc:
                     rank_rows(_rc, _rmode, {q.sector for q in pos.values()})
                     _cs={r['sym'] for r in _rc}
@@ -991,7 +996,7 @@ def _run_core(cfg=None, log=True):
                     # ghi thi bo may phai xet ma do, dung SAU ma chot (ma chot vao duoc thi ma nay tu het luot).
                     _dpr=[]
                     if C.get('dp_vao') and C.get('dp_ghi_tu') and str(cal[i])>=str(C['dp_ghi_tu']):
-                        _dpr=dp_rows_ghi(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
+                        _dpr=dp_rows_ghi(i, d, I, tls, sect, C, rows, _camp, day, base_rng, _MCE, _RNG)
                         # R63: chuong BAO NGAY da keu truoc gio chot -> khach da mua ma do, o gia luc bao: dung TRUOC moi ma chot 14:10
                         if _dpr and _dpr[0].get('ngay'): _rc=[r for r in _rc if r['sym']!=_dpr[0]['sym']]
                         else: _dpr=[r for r in _dpr if r['sym'] not in _cs]
@@ -1000,7 +1005,7 @@ def _run_core(cfg=None, log=True):
                 elif C.get('dp_vao'):
                     # R57 (nghien cuu): khong ai chot 14:25 -> chuong bao du phong ATC; ma bao ma dong cua hut KL
                     # van vao (xep chung voi ung vien dong cua, cung cong thuc)
-                    _dp=dp_rows(i, d, I, tls, sect, C, rows, pos, day, base_rng, _MCE, _RNG)
+                    _dp=dp_rows(i, d, I, tls, sect, C, rows, _camp, day, base_rng, _MCE, _RNG)
                     if _dp:
                         _ds={r['sym'] for r in _dp}
                         rows=[r for r in rows if r['sym'] not in _ds]
@@ -1061,6 +1066,12 @@ def _run_core(cfg=None, log=True):
                         _ch=AL.chon_doi_ngua([dict(sym=s_, gain=float(_g(q)), held=int(i-q.ei),
                                                    stage=getattr(q,'stage',0), hard=(getattr(q,'hard',None) or ('V' if _isV(q) else None)))
                                               for s_,q in pos.items() if not np.isnan(AC[i,q.j])], _cfgR, bo=(sym,))
+                        if _ch:     # ban xong ma ma moi VAN khong vao duoc (tran nganh, duoi co toi thieu) thi dung ban
+                            q=pos[_ch['sym']]
+                            _A2=AL.entry_target(nav, cash+q.sh*AC[i,q.j]*(1-C['fee_sell']-SS), sum(_dg(x) for x in pos.values() if x is not q),
+                                                sum(_dg(x) for x in pos.values() if x is not q and x.sector==secn), 0, None, risk_mul=rmul,
+                                                base_rng=rw['base'], cfg=_cfgR, light_mul=_lm)
+                            if not _A2['ok']: _ch=None
                         if _ch:
                             s_=_ch['sym']; q=pos[s_]; op=AC[i,q.j]
                             got=q.sh*op*(1-C['fee_sell']-SS); cash+=got
@@ -1147,7 +1158,7 @@ def _run_core(cfg=None, log=True):
             _vr=[]
             for j in np.where(_V['sig'][i])[0]:
                 sym=str(S[j])
-                if sym in pos or np.isnan(AC[i,j]): continue
+                if sym in _dau or sym in pos or np.isnan(AC[i,j]): continue
                 # vua ban ma nay trong CHINH phien nay (luat thoat) thi khong mua lai cung phien
                 if any(t['sym']==sym and t['exit']==str(cal[i]) for t in trades[-40:]): continue
                 rmul=1.0; sc=None
@@ -1234,7 +1245,7 @@ def _run_core(cfg=None, log=True):
             p.adds.append((i, int(add)))
             p.pyr_d=str(cal[i]); p.pyr_raw=round(float(PX[i,p.j]),2); p.pyr_adj=round(float(px),2)
             p.xp=_expo(pos, sym, p.sector, i, nav)
-    return dict(eq=eq,trades=trades,signals=sigs,R=R,blocked=blocked,pos=pos,
+    return dict(cam_dau=sorted(map(str,_dau)) if N>i0 else [],eq=eq,trades=trades,signals=sigs,R=R,blocked=blocked,pos=pos,
                 nav=nav,cash=cash,cal=cal,d=d,I=I,cfg=C,cb_log=cb_log,cands=cands_log,
                 hard=dict(fills=_HLOG, pending=_HPEND))
 
