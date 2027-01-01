@@ -28,6 +28,7 @@ function rtPhienMoi() {
   const t = new Date(), v = new Date(t.getTime() + (t.getTimezoneOffset() + 420) * 60000);
   const ngay = v.getFullYear() + '-' + String(v.getMonth() + 1).padStart(2, '0') + '-' + String(v.getDate()).padStart(2, '0');
   const d = v.getDay(), p = v.getHours() * 60 + v.getMinutes();
+  if (ngayNghi(ngay)) return false;      // ngày lễ: bảng giá vẫn trả giá phiên cũ
   return d !== 0 && d !== 6 && p >= 8 * 60 + 45 && ngay > String(D.asof || '');
 }
 /* {need_px, ref, doi}: doi = true khi tham chiếu hôm nay khác giá đóng cửa phiên trước. */

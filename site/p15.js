@@ -284,7 +284,7 @@ function pageCoHoi(root) {
           <div><b class="ccsym">${esc(h.sym)}</b>
             <span class="muted">${esc((h.name || '').slice(0, 30))}</span></div>
           <span class="ccbadge">${{ MUA: '🟢 ĐỦ ĐIỂM MUA', SAP_DU: '🟠 SẮP ĐỦ',
-            DE_MAT: '🟡 ĐANG TĂNG', THEO_DOI: '🟡 ĐỘNG ĐẬY', CHO: '⏳ CHỜ ĐIỂM MUA' }[h.level]}</span>
+            DE_MAT: '🟡 ĐANG TĂNG', THEO_DOI: '🟡 ĐỘNG ĐẬY', CHO: '⏳ CHỜ ĐIỂM MUA', MUA_DO: '🟠 MUA DÒ' }[h.level] || '🟡 THEO DÕI'}</span>
         </div>
         <div class="ccgia">${h.price != null ? h.price : '—'}
           ${h.pct ? `<span class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</span>` : ''}</div>
@@ -368,7 +368,7 @@ function pageHieuQua(root) {
         ${CP.cam_duoi ? `<li><b>Không mua đuổi</b> — mã đã bùng nổ phiên hôm trước mà lỡ thì bỏ, không mua phiên sau.</li>` : ''}
         <li><b>Đèn thị trường</b> — bối cảnh chung quyết định đánh mạnh cỡ nào.</li>
         <li><b>Lọc ngành</b> — không mở lệnh mới khi nhóm ngành đã chạm 30% NAV (lệnh nhồi có thể đẩy ngành vượt 30% — hiện rõ ở cột % tài khoản).</li>
-        <li><b>Cỡ vị thế</b> — 42% NAV × hệ số đèn × hệ số rủi ro; đang cầm từ 2 mã thì lệnh mới ×0,5.</li><li><b>Đổi ngựa</b> — hết vốn nên lệnh mới chỉ vào được dưới nửa cỡ: bán hết mã lãi thấp nhất (lãi dưới 5%, đã về tài khoản, không phải lệnh dò đang chờ) cùng lúc chốt 14:25 để lấy tiền mua; tối đa 1 lần/phiên.</li><li><b>Cửa V (cửa vào thứ hai, từ 11/11/2026)</b> — mã vừa thủng nền giá rồi bật ngược lại từ ${Math.round((CP.v_up ?? 0.18) * 100)}% trở lên so với đáy trong vòng 2 tuần: mua thẳng ${Math.round((CP.v_size ?? 0.30) * 100)}% NAV ở giá đóng cửa (không phải lệnh dò), mỗi phiên tối đa 1 mã, cùng lúc tối đa 3 mã. Bán theo đúng các luật thoát ở trên; giữ tối đa 40 phiên (8 tuần).</li>
+        <li><b>Cỡ vị thế</b> — 42% NAV × hệ số đèn × hệ số rủi ro; đang cầm từ 2 mã thì lệnh mới ×0,5.</li><li><b>Đổi ngựa</b> — hết vốn nên lệnh mới chỉ vào được dưới nửa cỡ: bán hết mã lãi thấp nhất (lãi dưới 5%, đã về tài khoản, không phải lệnh dò đang chờ) cùng lúc chốt ${String(CP.chot_phut || 1410).replace(/(\d\d)$/, ':$1')} để lấy tiền mua; tối đa 1 lần/phiên.</li><li><b>Cửa V (cửa vào thứ hai, từ 11/11/2026)</b> — mã vừa thủng nền giá rồi bật ngược lại từ ${Math.round((CP.v_up ?? 0.18) * 100)}% trở lên so với đáy trong vòng 2 tuần: mua thẳng ${Math.round((CP.v_size ?? 0.30) * 100)}% NAV ở giá đóng cửa (không phải lệnh dò), mỗi phiên tối đa 1 mã, cùng lúc tối đa 3 mã. Bán theo đúng các luật thoát ở trên; giữ tối đa 40 phiên (8 tuần).</li>
         <li><b>Bộ thoát</b> — bảy luật, kiểm theo thứ tự mỗi phiên.</li>
       </ol>
       <p class="muted">Chi tiết đầy đủ từng lớp: <a href="#hethong">Hệ thống 9 lớp →</a></p>

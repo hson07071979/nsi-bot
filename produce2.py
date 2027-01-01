@@ -457,6 +457,9 @@ if __name__=='__main__':
     # SO HE THONG (bo may) o phien cuoi: NAV HIEN TAI + tien mat + vi the. Chuong
     # Telegram va trang web tinh "vao bao nhieu % NAV / bao nhieu tien" tren CHINH
     # NAV nay (anh Son 24/09: 25% la 25% NAV hien tai, khong phai 25% cua 1 ty).
+    _AVc=E.lap_gia(r['d']['AdjClose'])[-1]      # ma dang nghi giao dich: gia gan nhat, khong phai gia von
+    import signal_spec as _SPn
+    out['nghi']=sorted(_SPn.NGHI)                # ngay nghi giao dich: trang web dem phien ke tiep (p11, p18, p21)
     out['book']={'book_id':'HE_THONG','asof':str(cal[-1]),'nav':round(float(r['nav'])),
                  'cash':round(float(r['cash'])),
                  'cam_dau_phien':list(r.get('cam_dau') or []),   # ma con cam luc DAU phien asof (ca PAN) — chuong toi ghi dung ly do khong mua
@@ -475,7 +478,7 @@ if __name__=='__main__':
                                            if (r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] and r['d']['AdjClose'][-1,p.j]>0) else None),
                                'gain':(round(float(r['d']['AdjClose'][-1,p.j]*(1-_CF['fee_sell']-(_CF['slip'] if _CF.get('slip_sell') is None else float(_CF['slip_sell'])))/p.epx-1),5)
                                        if r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] else None),
-                               'value':round(float(r['d']['AdjClose'][-1,p.j] if r['d']['AdjClose'][-1,p.j]==r['d']['AdjClose'][-1,p.j] else p.epx)*int(p.sh))}
+                               'value':round(float(_AVc[p.j] if _AVc[p.j]==_AVc[p.j] else p.epx)*int(p.sh))}
                               for p in r['pos'].values()]}
     # ---- KE HOACH BAN PHIEN TOI (03/10/2026, anh Son): moi ma dang cam, phien toi gia dong cua
     # bao nhieu thi BAN HET ATC. Dung exit_rules.decide (khong them luat). Gia thuc = gia dieu

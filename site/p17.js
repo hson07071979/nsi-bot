@@ -57,6 +57,7 @@
     function trangThai(t) {
       const d = t.getDay(), p = t.getHours() * 60 + t.getMinutes();
       if (d === 0 || d === 6) return { l: 'dong', t: 'ĐÓNG CỬA', m: d === 6 ? 'thứ Bảy' : 'Chủ nhật' };
+      if (typeof ngayNghi === 'function' && ngayNghi(t)) return { l: 'dong', t: 'NGHỈ LỄ', m: 'nghỉ lễ' };
       if (p < 540)             return { l: 'dong', t: 'CHƯA MỞ',  moLuc: 540 };
       if (p < 555)             return { l: 'atc',  t: 'ATO' };
       if (p < 690)             return { l: 'mo',   t: 'ĐANG MỞ' };

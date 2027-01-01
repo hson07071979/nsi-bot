@@ -132,8 +132,8 @@ function pageChanDoan(root) {
   ${(A.cond9_obs || []).length ? _tbl(A.cond9_obs, [
     { t: 'Thời điểm', f: r => esc(r.at) },
     { t: 'Nhận', r: 1, f: r => `${r.received}/${r.expected}` },
-    { t: 'Có BuyCount', r: 1, f: r => r.has_BuyCount },
-    { t: 'Có SellCount', r: 1, f: r => r.has_SellCount },
+    { t: 'Có BuyCount', r: 1, f: r => r.has_BuyCount ?? '—' },
+    { t: 'Có SellCount', r: 1, f: r => r.has_SellCount ?? '—' },
     { t: 'OrdImb tính được', r: 1, f: r => `${r.ordimb_avail} (${_pc1(r.ordimb_cov)})` },
   ]) : '<div class="note">Chưa có số đo trong phiên. live_scan.py ghi obs/flow_YYYY-MM.jsonl mỗi lần quét.</div>'}`;
   root.innerHTML = h;
@@ -150,7 +150,7 @@ function pageChanDoan(root) {
 function _ngayVN(d) { return new Date(d.getTime() + 7 * 3600e3).toISOString().slice(0, 10); }
 function _phienSau(iso) {               // ngày giao dịch kế tiếp (bỏ T7/CN; lễ thì anh sửa tay)
   const d = new Date(iso + 'T00:00:00Z');
-  do { d.setUTCDate(d.getUTCDate() + 1); } while ([0, 6].includes(d.getUTCDay()));
+  do { d.setUTCDate(d.getUTCDate() + 1); } while ([0, 6].includes(d.getUTCDay()) || (D.nghi || []).includes(d.toISOString().slice(0, 10)));
   return d.toISOString().slice(0, 10);
 }
 

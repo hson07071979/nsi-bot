@@ -554,14 +554,14 @@ function benPhai(sym, bars) {
     ['P/E', F && cuoi(F.pe) != null ? dec(cuoi(F.pe) * tlGia, 2) : '—'],
     ['P/B', F && cuoi(F.pb) != null ? dec(cuoi(F.pb) * tlGia, 2) : '—'],
     ['ROE', F && cuoi(F.roe) != null ? dec(cuoi(F.roe), 1) + '%' : '—'],
-    ['RS (sức mạnh giá)', x && x.rs != null ? x.rs : '—'],
-    ['RSI(14)', bars ? (rsi14(bars) ?? '—') : '—'],
+    ['RS (sức mạnh giá)', x && x.rs != null ? dec(x.rs, 1) : '—'],
+    ['RSI(14)', bars && rsi14(bars) != null ? dec(+rsi14(bars), 1) : '—'],
     // Thang diem THAT la 100, khong phai 105. Cong lai: C1 15 + C2 15 + C3 5 +
     // A1 10 + A2 10 + N 10 + S 5 + L 15 + I 10 = 95 co dinh, cong Mom toi da 5
     // (Mom = round(5 x mom3) ma mom3 = pct_rank nam trong [0,1]). Truoc day ghi
     // 105 vi tuong Mom toi da 10. Diem cao nhat thuc te trong 1.213 ma la 89,2.
-    ['Điểm CANSLIM', x ? `${x.score}/100` : '—'],
-    ['Nền 30 phiên', x && x.base != null ? x.base + '%' : '—'],
+    ['Điểm CANSLIM', x ? `${dec(x.score, 1)}/100` : '—'],
+    ['Nền 30 phiên', x && x.base != null ? dec(x.base, 1) + '%' : '—'],
     ['+/− Doanh thu (cùng kỳ)', F && cuoi(F.ry) != null ? `<span class="${cls(cuoi(F.ry))}">${cuoi(F.ry) >= 0 ? '+' : ''}${dec(cuoi(F.ry), 1)}%</span>` : '—'],
     ['+/− LNST (cùng kỳ)', F && cuoi(F.ny) != null ? `<span class="${cls(cuoi(F.ny))}">${cuoi(F.ny) >= 0 ? '+' : ''}${dec(cuoi(F.ny), 1)}%</span>` : '—'],
   ];
@@ -1363,7 +1363,7 @@ function capNhatNenCuoi(sym) {
   if (!r || !(r.price > 0)) return false;
   const hn = ngayVN(), bars = CT.bars, cuoi = bars[bars.length - 1];
   const dow = new Date(hn + 'T00:00:00Z').getUTCDay();
-  if (dow === 0 || dow === 6) return false;
+  if (dow === 0 || dow === 6 || ngayNghi(hn)) return false;      // không vẽ thêm nến giả vào ngày nghỉ
   const gia = r.price / 1000;
   let i;
   if (cuoi.time === hn) i = bars.length - 1;

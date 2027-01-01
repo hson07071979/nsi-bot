@@ -438,6 +438,11 @@ def load():
         load_sector_groups(_CACHE['sect'])
     return _CACHE['d'], _CACHE['I'], _CACHE['tls'], _CACHE['sect']
 
+def lap_gia(A):
+    """Gia gan nhat con giao dich (lap cac phien trong o giua / cuoi)."""
+    k=np.where(np.isnan(A),0,np.arange(A.shape[0])[:,None]); np.maximum.accumulate(k,axis=0,out=k)
+    return np.take_along_axis(A,k,axis=0)
+
 _CHAN={}
 def chan_vao(d, I, C, i):
     """{j: ly do} — ma KHONG duoc mo lenh o phien SAU phien i (chi dung so den het phien i). MOT dinh nghia cho bo may,
@@ -637,7 +642,7 @@ def _run_core(cfg=None, log=True):
     PX=d['PriceClose']; AC=d['AdjClose']; AH=d['AdjHigh']; AL_=d['AdjLow']; AO=d['AdjOpen']
     def _expo(pos, sym, sec, i, nav, extra=0.0):
         # (vi the, nganh, tong) / NAV sau khi khop — chi de GHI NHAN (x0 luc vao, xp luc nhoi)
-        _v = lambda q: (AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+        _v = lambda q: (AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh
         me = extra + sum(_v(q) for s_, q in pos.items() if s_ == sym)
         se = extra + sum(_v(q) for q in pos.values() if q.sector == sec)
         to = extra + sum(_v(q) for q in pos.values())
@@ -687,7 +692,7 @@ def _run_core(cfg=None, log=True):
             if o.get('tran') is not None and o.get('san') is not None and not (o['san']*1000-1e-6<=raw<=o['tran']*1000+1e-6):
                 _ghi(o,i,False,'giá ngoài biên độ trang đã kiểm lúc bấm'); continue
             fill=raw/float(ar)                         # gia DIEU CHINH tuong ung gia tho anh dien
-            _dg=lambda q:(AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+            _dg=lambda q:(AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh
             p=pos.get(o['sym'])
             if o['loai']=='ban':
                 if p is None:
@@ -749,6 +754,9 @@ def _run_core(cfg=None, log=True):
                  rang_buoc=(None if binding=='muon' else AL.REASON_VI.get(binding,binding)))
         return cash
     TV=d['TotalValue']; MC=mc_hieu_luc(d); V=d['Volume']
+    # DINH GIA ma dang cam trong nhung phien NGHI GIAO DICH (chuyen san, dinh chi): gia dong cua GAN NHAT, khong phai gia von.
+    # Truoc 01/01/2027 lay gia von -> NAV tut gia tao, co lenh va tran sai (VTP 01-11/03/2024 dang lai hon 40%). AC giu nguyen cho tin hieu / khop lenh.
+    AV=lap_gia(AC)
     base_rng=(I['base_hi']-I['base_lo'])/np.where(I['base_lo']>0,I['base_lo'],np.nan)
     _MCE=mc_gan_nhat(d) if C.get('chot_phut') else None          # R48 chot 14:25 (spec_export.sp_ma)
     _RNG=((AH-AL_)/np.where(AC>0,AC,np.nan)) if C.get('chot_phut') else None
@@ -785,7 +793,7 @@ def _run_core(cfg=None, log=True):
         day=dt.date.fromisoformat(str(cal[i]))
         mv=0.0
         for p in pos.values():
-            px=AC[i,p.j]
+            px=AV[i,p.j]
             mv += (px if not np.isnan(px) else p.epx)*p.sh
         nav=cash+mv
         # MA DANG CAM KHONG MUA THEM (ca PAN 15/12/2026): lenh mua chot 14:10 / truoc ATC, lenh ban khop ATC -> luc mua, lo cu VAN CON
@@ -798,7 +806,7 @@ def _run_core(cfg=None, log=True):
             if np.isnan(op) or op<=0: op=AC[i-1,p.j]
             if p.oi_ok:
                 c2=op*(1+SB)*(1+C['fee_buy'])
-                _v=lambda q:(AC[i-1,q.j] if not np.isnan(AC[i-1,q.j]) else q.epx)*q.sh
+                _v=lambda q:(AV[i-1,q.j] if AV[i-1,q.j]==AV[i-1,q.j] else q.epx)*q.sh
                 room,_=AL.addon_capacity(nav,cash,sum(_v(q) for q in pos.values()),
                                          sum(_v(q) for q in pos.values() if q.sector==p.sector),
                                          _v(p),cfg=C)
@@ -978,7 +986,7 @@ def _run_core(cfg=None, log=True):
                     _A0=AL.entry_target(nav, 1e30, 0.0, 0.0, 0, None, risk_mul=_r['rmul'], base_rng=_r['base'],
                                         cfg=dict(C, max_pos_n=10**9), light_mul=smul)
                     _need+=_A0['actual']
-                _inv=sum((AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh for q in pos.values())
+                _inv=sum((AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh for q in pos.values())
                 if _need > min(cash, nav*C['max_total']-_inv): _rmode='score_wave'
             _RANK_SEED[0]=int(C.get('rank_seed',0) or 0); _VW[0]=C.get('rank_w')
             rank_rows(rows, _rmode, {q.sector for q in pos.values()})
@@ -1036,7 +1044,7 @@ def _run_core(cfg=None, log=True):
                 # Ma bi treo / khong co du lieu phien nay thi AC = NaN. Mot NaN lam
                 # ca tong thanh NaN, va tu do HAI tran ngung ap dung AM THAM.
                 # Mot ma bi treo KHONG co nghia la no dang co gia 0: thieu gia thi lay gia von.
-                _dg = lambda q: (AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+                _dg = lambda q: (AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh
                 if C.get('nan_tot_fix', True):
                     tot=sum(_dg(q) for q in pos.values())
                     sec=sum(_dg(q) for q in pos.values() if q.sector==secn)
@@ -1186,7 +1194,7 @@ def _run_core(cfg=None, log=True):
                 if _vn>=int(C.get('v_per_day',1)): break
                 if len(pos)>=C['max_pos_n']: break
                 if sum(1 for q in pos.values() if _isV(q))>=int(C.get('v_max_n',3)): break
-                _dg = lambda q: (AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+                _dg = lambda q: (AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh
                 tot=sum(_dg(q) for q in pos.values()); sec=sum(_dg(q) for q in pos.values() if q.sector==rw['sector'])
                 _cfgV=dict(C, max_pos_n=10**9, base_size=float(C.get('v_size',0.20)), nth_mul=None)
                 A=AL.entry_target(nav, cash, tot, sec, 0, None, risk_mul=rw['rmul'], base_rng=None, cfg=_cfgV,
@@ -1234,7 +1242,7 @@ def _run_core(cfg=None, log=True):
             if C.get('pyr_caps'):
                 # Shared allocator: an add-on must respect max_pos, max_total,
                 # sector_cap and cash — not only max_pos and cash (audit 23/09/2026).
-                _v = lambda q: (AC[i,q.j] if not np.isnan(AC[i,q.j]) else q.epx)*q.sh
+                _v = lambda q: (AV[i,q.j] if AV[i,q.j]==AV[i,q.j] else q.epx)*q.sh
                 room,_why=AL.addon_capacity(nav, cash, sum(_v(q) for q in pos.values()),
                                             sum(_v(q) for q in pos.values() if q.sector==p.sector),
                                             px*p.sh, cfg=C)

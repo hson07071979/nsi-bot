@@ -33,7 +33,7 @@ function _hardHomNay() {
 function hardPhien() {
   const v = gioVN(), d = v.getDay(), p = v.getHours() * 60 + v.getMinutes();
   const homNay = _hardHomNay();
-  if (d !== 0 && d !== 6 && p >= 8 * 60 + 45) return homNay;
+  if (d !== 0 && d !== 6 && !(typeof ngayNghi === 'function' && ngayNghi(v)) && p >= 8 * 60 + 45) return homNay;
   const lv = (typeof LIVE !== 'undefined' && LIVE.server && LIVE.server.session) ? String(LIVE.server.session) : '';
   const a = String(D.asof || '');
   const ganNhat = lv > a ? lv : a;

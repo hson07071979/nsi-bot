@@ -19,7 +19,7 @@ const DICH = [
   [/OrdImb ([\d.,]+) < ([\d.,]+)/g, 'lệnh mua chỉ gấp $1 lần lệnh bán (cần ≥ $2)'],
   [/OrdImb ([\d.,]+)/g, 'lệnh mua gấp $1 lần lệnh bán'],
   [/Cond9: ❌ \(kể cả đủ cổng cũng chỉ là lệnh dò, bán T\+3\)/g,
-   'Lệnh mua lớn hơn lệnh bán: ❌ (chỉ mua thử)'],
+   'Lệnh mua lớn hơn lệnh bán: chưa đạt (chỉ mua thử)'],
   [/XÁC NHẬN ĐK9/g, 'XÁC NHẬN LỆNH MUA LỚN HƠN LỆNH BÁN'],
   [/ĐK9 TỐI NGÀY MUA/g, 'MUA > BÁN TỐI NGÀY MUA'],
   [/(?:Cond9|ĐK9|DK9|Điều kiện 9|OrdImb)/g, 'Lệnh mua lớn hơn lệnh bán'],

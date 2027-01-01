@@ -234,7 +234,7 @@ function phienLamViecTu(iso) {
   let n = 0;
   for (let t = new Date(a); t < b; t.setDate(t.getDate() + 1)) {
     const d = t.getDay();
-    if (d !== 0 && d !== 6) n++;
+    if (d !== 0 && d !== 6 && !(D.nghi || []).includes(t.toLocaleDateString('sv'))) n++;
   }
   return n - 1;                       // chính phiên nền không tính là trễ
 }
@@ -245,7 +245,7 @@ function noiSoLieuCu() {
   // 24/12/2026: hàm này từng trả về chuỗi rỗng nên trang kẹt mà không ai thấy. So với phiên bộ quét ĐÃ THẤY giao dịch
   // (live.json) nên ngày lễ không báo nhầm: nền 23/12, đang quét phiên 24/12 là bình thường; đang quét 25/12 là thiếu một phiên.
   const ses = String((LIVE.server || {}).session || ''), nen = String(D.asof || '');
-  const ngay = (a, b) => { let n = 0; for (let t = new Date(a + 'T00:00:00Z'); (t.setUTCDate(t.getUTCDate() + 1), t.toISOString().slice(0, 10) <= b);) { const d = t.getUTCDay(); if (d && d !== 6) n++; } return n; };
+  const ngay = (a, b) => { let n = 0; for (let t = new Date(a + 'T00:00:00Z'); (t.setUTCDate(t.getUTCDate() + 1), t.toISOString().slice(0, 10) <= b);) { const d = t.getUTCDay(); if (d && d !== 6 && !(D.nghi || []).includes(t.toISOString().slice(0, 10))) n++; } return n; };
   const thieu = /^\d{4}-\d\d-\d\d$/.test(ses) && ses > nen ? ngay(nen, ses) >= 2 : phienLamViecTu(nen) > 7;
   if (!thieu) return '';
   return `<div class="note bangcu" role="status" style="margin-bottom:14px"><b>Phần phân tích đang dừng ở phiên ${esc(nen.split('-').reverse().join('/'))}.</b>
@@ -259,6 +259,11 @@ function renderLiveBar() {
 
   if (LIVE.stale && !LIVE.rtOn) {
     el2.className = 'livebar off';
+    if (GON) {      // khách không cần biết mã cấu hình; cần biết khi nào có tín hiệu mới
+      const ke = phienKeTiep([String((LIVE.server || {}).session || ''), String(D.asof || '')].sort().pop());
+      el2.innerHTML = `<span class="ldot"></span><b>Chờ phiên ${ddmm(ke)}</b><span class="lmuted">Bộ quét chạy lại từ 9:00, có tín hiệu thì chuông kêu.</span>`;
+      return;
+    }
     el2.innerHTML = `<span class="ldot"></span><b>CẤU HÌNH CŨ — CHỜ PHIÊN QUÉT MỚI</b>
       <span class="lmuted">bản quét gần nhất (${esc(String((LIVE.server || {}).session || '?'))}) chạy bằng cấu hình
       ${esc(String((LIVE.server || {}).prod_config_hash || '?'))}, trang đang ở ${esc(String((D.cfg_prod || {}).prod_config_hash || '?'))} — không dùng làm tín hiệu</span>`;
@@ -269,7 +274,7 @@ function renderLiveBar() {
   // Đồng hồ ảo (Cloudflare) gọi 5'/lần trong 14:00–14:45; im lâu nghĩa là chuông MUA DÒ / luật thoát có thể không tới.
   const _sv = LIVE.server || {};
   const _vn = new Date(Date.now() + 7 * 3600e3), _p = _vn.getUTCHours() * 60 + _vn.getUTCMinutes();
-  if (_vn.getUTCDay() >= 1 && _vn.getUTCDay() <= 5 && _p >= 13 * 60 && _p <= 14 * 60 + 45) {
+  if (_vn.getUTCDay() >= 1 && _vn.getUTCDay() <= 5 && !ngayNghi(_vn.toISOString().slice(0, 10)) && _p >= 13 * 60 && _p <= 14 * 60 + 45) {
     const _t = _sv.asof ? new Date(_sv.asof + '+07:00') : null;
     const _tuoi = _t ? (Date.now() - _t.getTime()) / 60000 : 1e9;
     if (_tuoi > 20) {
@@ -318,7 +323,7 @@ function renderLiveBar() {
   }
 
   if (mua.length) {
-    el2.className = 'livebar alert';
+    el2.className = 'livebar alert mua';
     el2.innerHTML = `<span class="ldot"></span>
       <b>${mua.length} mã đủ điểm mua</b>
       <span>${mua.map(h => h.sym).join(' · ')}</span>
@@ -425,10 +430,10 @@ function bangBao(list, loai) {
   }
   const mua = loai === 'mua';
   box.innerHTML = `
-    <div class="toastin ${mua ? '' : 'heads'}">
+    <div class="toastin ${mua ? 'mua' : 'heads'}">
       <div class="tttl">${mua
-        ? `🔴 ${list.length} mã vừa đủ điểm mua`
-        : `🟡 ${list.length} mã trong watchlist đang tăng mạnh`}</div>
+        ? `${GON ? '' : '🔴 '}${list.length} mã vừa đủ điểm mua`
+        : `${GON ? '' : '🟡 '}${list.length} mã trong watchlist đang tăng mạnh`}</div>
       ${mua ? '' : '<div class="tsub">Chỉ để anh ngó chừng — chưa đủ điều kiện vào lệnh.</div>'}
       ${list.map(h => `<div class="trow"><b>${esc(h.sym)}</b> ${h.price}
         <span class="${h.pct >= 0 ? 'pos' : 'neg'}">${h.pct >= 0 ? '+' : ''}${h.pct}%</span>
@@ -609,7 +614,7 @@ const LY_DO_KV = { max_unconf: 'hết lượt mua dò', sector_cap: 'trần ngà
   dang_cam: 'đầu phiên còn cầm mã này, không mua thêm' };
 function lyDoKV(h) { return LY_DO_KV[h.khong_mua] || h.khong_mua || ''; }
 
-/* CHUÔNG CỬA V TRÊN WEB (13/11/2026). Máy chủ (live_scan) chấm cửa V 14h25–14h45 theo giá trong phiên và ghi
+/* CHUÔNG CỬA V TRÊN WEB (13/11/2026). Máy chủ (live_scan) chấm cửa V từ giờ chốt tới 14h45 theo giá trong phiên và ghi
    live.json['cua_v'].dat (mã đạt giá, duoc_mua = còn lượt). Trước đây chỉ có tin điện thoại; nay trang cũng kêu.
    Cỡ = v_size × NAV (cửa V không nhân hệ số đèn); trần ngành / tiền mặt có thể cắt bớt — tin điện thoại ghi số chính xác. */
 function baoCuaV(L) {
@@ -617,7 +622,8 @@ function baoCuaV(L) {
   if (!cv.bat || !(cv.dat || []).length || L.session !== cv.session) return;
   if (typeof phienMo !== 'function' || !phienMo() || typeof reoChuong !== 'function' || (typeof cauHinhCu === 'function' && cauHinhCu(L))) return;
   const t = gioVN(), ph = t.getHours() * 60 + t.getMinutes();
-  if (ph < 14 * 60 + 25 || ph > 14 * 60 + 46) return;
+  const gc = +cpV('chot_phut', 1410) || 1410;      // cùng giờ chốt với máy chủ (trước 01/01/2027 ghi cứng 14h25: chuông trễ 15 phút)
+  if (ph < Math.floor(gc / 100) * 60 + gc % 100 || ph > 14 * 60 + 46) return;
   LIVE.vKeu = LIVE.vKeu || new Set();
   const vs = cpV('v_size', 0.3), nav = navHienTai();
   const moi = cv.dat.filter(x => x.duoc_mua && !LIVE.vKeu.has(cv.session + ':' + x.sym));
@@ -640,7 +646,7 @@ function baoCuaV(L) {
    (có ngay khi máy chủ ghi), lấy bản mới hơn. */
 function cuaSoChot() {
   const t = (typeof gioVN === 'function') ? gioVN() : new Date(), d = t.getDay(), p = t.getHours() * 60 + t.getMinutes();
-  return d >= 1 && d <= 5 && p >= 14 * 60 + 9 && p <= 14 * 60 + 46;
+  return d >= 1 && d <= 5 && !ngayNghi(t) && p >= 14 * 60 + 9 && p <= 14 * 60 + 46;
 }
 async function docLiveRaw() {
   const repo = (NSI.cfg || {}).repo;
@@ -1035,7 +1041,7 @@ function pageLiveTrucTiep(root, L) {
         <td style="text-align:center;white-space:nowrap" data-l="Thứ tự mua"${h.uu_tien || h.uu_tien_du_kien ? '' : ' class="o-an"'}>${
           h.uu_tien ? (h.khong_mua
             ? `<span class="muted" style="font-weight:700">#${h.uu_tien}/${h.n_ung_vien}</span><div class="muted" style="font-size:11px">${h.khong_mua === 'max_unconf' ? 'hết lượt' : esc(lyDoKV(h))}</div>`
-            : `<span style="font-size:17px;font-weight:780;color:var(--critical)">#${h.uu_tien}</span><span class="muted">/${h.n_ung_vien}</span>${h.uu_tien === 1 ? '<div style="font-size:11px;font-weight:700;color:var(--critical)">MUA TRƯỚC</div>' : ''}`)
+            : `<span style="font-size:17px;font-weight:780;color:var(--accent)">#${h.uu_tien}</span><span class="muted">/${h.n_ung_vien}</span>${h.uu_tien === 1 ? '<div style="font-size:11px;font-weight:700;color:var(--accent)">MUA TRƯỚC</div>' : ''}`)
           : h.uu_tien_du_kien ? `<span style="font-weight:700">#${h.uu_tien_du_kien}</span><span class="muted">/${h.n_du_kien}</span><div class="muted" style="font-size:11px">dự kiến</div>${h.so_voi_giu ? `<div style="font-size:11px;font-weight:650${h.so_voi_giu.truoc ? ';color:var(--critical)' : ''}" class="${h.so_voi_giu.truoc ? '' : 'muted'}">nếu đủ: ${h.so_voi_giu.truoc ? 'vượt ' + esc(h.so_voi_giu.sym) : 'sau ' + esc(h.so_voi_giu.sym)}</div>` : ''}`
           : '<span class="muted">—</span>'}</td>
         <td class="muted thieu o-dai" style="font-size:12.5px">${h.ordimb != null ? `<span class="${h.ordimb >= (h.ordimb_min || 1.2) ? 'pos' : 'neg'}" title="Cỡ lệnh mua ÷ cỡ lệnh bán — hệ đòi ≥ ${cpDTvi()}">Mua ÷ bán ${dec(h.ordimb)}×</span> · ` : ''}${h.fa ? '<b style="color:var(--warn)">chưa đạt cơ bản — không mua</b> · ' : ''}${
@@ -1052,7 +1058,7 @@ function pageLiveTrucTiep(root, L) {
     </tbody></table></div>${GON && _rong() && list.length > 14 && !veLaiTrang.het ? `<button type="button" class="btn ghost xemhet" onclick="veLaiTrang.het=1;document.querySelectorAll('.cat12').forEach(o=>o.classList.remove('cat12'));this.remove()">Xem cả ${list.length} mã</button>` : ''}`;
 
   root.innerHTML = `
-  <h1>Hệ thống hôm nay</h1>
+  <h1>${GON ? 'Chuông báo' : 'Hệ thống hôm nay'}</h1>
   ${bangSoLieuCu()}
   <div class="chtren"><div class="chphu">
   ${typeof bangLenhBan === 'function' ? bangLenhBan() : bangThoat()}
@@ -1077,7 +1083,7 @@ function pageLiveTrucTiep(root, L) {
     </div>
     <div style="border-left:1px solid var(--line);padding-left:26px">
       <div class="muted" style="text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:12px">Tín hiệu</div>
-      <div style="font-size:34px;font-weight:750;color:${mua.length ? 'var(--critical)' : 'var(--text-muted)'}">${mua.length}</div>
+      <div style="font-size:34px;font-weight:750;color:${mua.length ? 'var(--accent)' : 'var(--text-muted)'}">${mua.length}</div>
       <div class="muted">${sap.length} sắp đủ · ${dem.length} để mắt · ${theo.length} động đậy</div>
     </div>
   </div></div>
@@ -1100,6 +1106,10 @@ function pageLiveTrucTiep(root, L) {
   ${bang(theo, '🟡 Đang động đậy', 'Đã qua mọi cổng nhưng còn xa điểm mua. Để đây theo dõi.')}
 
   `;
-  if (GON) root.querySelectorAll('h2').forEach(h => { const m = h.textContent.match(/^\s*(🔴|🟠|🟡|⚪|⛔|🔻)\s*/u); if (!m) return;      // khách: chấm màu của web thay cho emoji
-    h.innerHTML = `<i class="chm" style="background:var(${{ '🔴': '--critical', '🔻': '--critical', '🟠': '--serious', '🟡': '--warn' }[m[1]] || '--text-muted'})"></i>` + h.innerHTML.replace(m[0].trim(), '').trimStart(); });
+  chamMau(root);
+}
+/* khách: chấm màu của web thay cho emoji. MUA = xanh thương hiệu, BÁN = đỏ: trước đây cả hai đều đỏ, liếc qua không phân biệt được */
+function chamMau(root) {
+  if (GON) root.querySelectorAll('h2').forEach(h => { const m = h.textContent.match(/^\s*(🔴|🟠|🟡|⚪|⛔|🔻|⚠️)\s*/u); if (!m) return;
+    h.innerHTML = `<i class="chm" style="background:var(${{ '🔴': '--accent', '🔻': '--critical', '🟠': '--serious', '🟡': '--warn' }[m[1]] || '--text-muted'})"></i>` + h.innerHTML.replace(m[0].trim(), '').trimStart(); });
 }

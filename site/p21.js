@@ -9,13 +9,20 @@ const LB = { keu: new Set() };
 
 function phienKeTiep(d) {               // ngày làm việc kế tiếp sau d (bỏ T7, CN)
   const t = new Date(d + 'T00:00:00Z');
-  do { t.setUTCDate(t.getUTCDate() + 1); } while (t.getUTCDay() === 0 || t.getUTCDay() === 6);
+  do { t.setUTCDate(t.getUTCDate() + 1); } while (t.getUTCDay() === 0 || t.getUTCDay() === 6 || (D.nghi || []).includes(t.toISOString().slice(0, 10)));
   return t.toISOString().slice(0, 10);
 }
 
+/* ngày không hưởng quyền: giá vốn, ngưỡng và các mốc của tối qua về thang giá hôm nay (cùng phép với live_scan.quy_doi_quyen) */
+function quyDoi(k) {
+  const q = heSoQuyen(k.sym); if (q === 1) return {};
+  const n = v => v == null ? v : v * q, m = {};
+  Object.keys(k.moc || {}).forEach(a => { m[a] = n(k.moc[a]); });
+  return { nguong: n(k.nguong), gia_von: n(k.gia_von), moc: m };
+}
 function dongKeHoach() {
   const out = [], co = new Set();
-  const them = (k, nguon, sh) => { if (!k || co.has(nguon + k.sym)) return; co.add(nguon + k.sym); out.push(Object.assign({ nguon, sh }, k)); };
+  const them = (k, nguon, sh) => { if (!k || co.has(nguon + k.sym)) return; co.add(nguon + k.sym); out.push(Object.assign({ nguon, sh }, k, quyDoi(k))); };
   (((D.book || {}).positions) || []).forEach(p => them(p.ke_hoach, 'he', p.shares));
   (D.open_positions || []).forEach(p => them(p.ke_hoach, 'he', p.shares));
   if (typeof laQuanTri === 'function' && laQuanTri()) (D.ke_hoach_so_tay || []).forEach(k => them(k, 'sotay', k.sh));
@@ -173,6 +180,15 @@ function dongNhoi() {
     vt: Object.assign({}, v, { sh: heSoKH() === 1 ? v.sh : Math.max(100, Math.round((v.sh || 0) * heSoKH() / 100) * 100) }) }); });
   return out;
 }
+/* NAV và tiền mặt lúc này (01/01/2027, ca GAS 06/01/2026): bộ máy xét trần 50% NAV bằng NAV của chính phiên đó,
+   và lệnh mua mới trong phiên được dùng tiền trước lệnh nhồi. */
+function navHomNay(x) {
+  const F = pfData(), rt = NSI.rt || {}; let nav = x.nav, cash = x.cash;
+  if (x.nguon === 'so' && F && nav) ((F.open) || []).forEach(p => { const r = rt[p.sym]; if (r && r.price && r.ref && p.last && p.sh) nav += p.sh * p.last * 1000 * (r.price / r.ref - 1); });
+  const sv = (typeof LIVE !== 'undefined' && LIVE.server && !LIVE.stale) ? LIVE.server : null;
+  if (cash != null && nav && sv && sv.session > (D.asof || '')) cash += (x.nav || 0) * (+sv.ban_nay || 0) - nav * (+sv.mua_nay || 0);
+  return { nav, cash };
+}
 function denNhoi() {
   const sv = (typeof LIVE !== 'undefined' && LIVE.server && !LIVE.stale) ? LIVE.server : null;
   const tt = (sv && sv.session > (D.asof || '') && sv.den_tam_tinh) ? sv.den_tam_tinh.light : null;
@@ -181,12 +197,13 @@ function denNhoi() {
 function kiemTraNhoi() {
   if (typeof phienMo !== 'function' || !phienMo() || typeof reoChuong !== 'function') return;
   const t = gioVN(), ph = t.getHours() * 60 + t.getMinutes();
-  if (ph < 14 * 60 + 25 || ph > 14 * 60 + 45) return;
+  const gc = +cpV('chot_phut', 1410);      // cùng giờ chốt với máy chủ
+  if (ph < Math.floor(gc / 100) * 60 + gc % 100 || ph > 14 * 60 + 45) return;
   const hom = t.toISOString().slice(0, 10), den = denNhoi(), moi = [];
   dongNhoi().forEach(x => {
     const r = (NSI.rt || {})[x.vt.sym]; if (!r || !r.price) return;
     const h9 = (((D.nhoi || {}).gia || {})[x.vt.sym] || {}).h9;
-    const k = nhoiXet(x.vt, r.price, r.hi, h9, den, x.nav, x.cash);
+    const hq = heSoQuyen(x.vt.sym), nn = navHomNay(x), k = nhoiXet(Object.assign({}, x.vt, { last_raw: x.vt.last_raw * hq, sh: Math.floor((x.vt.sh || 0) / hq) }), r.price, r.hi, h9 && h9 * hq, den, nn.nav, nn.cash);
     const key = 'NH:' + x.vt.sym + ':' + hom;
     if (k.ok && !NHOI.keu.has(key)) {
       NHOI.keu.add(key);

@@ -105,8 +105,8 @@ function obsWatch78Section() {
       <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:17px">${esc(r.symbol)}</b>
         <span class="muted" style="font-weight:700">${r.passed}/${r.total} CỔNG</span></div>
       <div style="font-size:13px;line-height:1.6;margin-top:4px">
-        <div>CANSLIM <b>${String(r.score).replace('.', ',')}</b> ✅</div>
-        ${miss.map(t => `<div>Thiếu: <b style="color:var(--critical)">${esc(t.lab)}</b> ❌</div><div class="muted">${t.v}</div>`).join('')}
+        <div>CANSLIM <b>${String(r.score).replace('.', ',')}</b> <span class="ck y" style="display:inline-grid">✓</span></div>
+        ${miss.map(t => `<div>Thiếu: <b style="color:var(--critical)">${esc(t.lab)}</b> <span class="ck n" style="display:inline-grid">✕</span></div><div class="muted">${t.v}</div>`).join('')}
         <div>Cond9: ${r.cond9 == null ? 'chưa có số' : (r.cond9 ? '✅' : '❌ (kể cả đủ cổng cũng chỉ là lệnh dò, bán T+3)')} · TOP hạng ${r.liquidity_rank} · đèn ${LIGHTNAME[den] || '—'}</div>
       </div>
       ${warn ? `<div style="margin-top:6px;color:var(--critical);font-weight:700">⚠ THIẾU COND9 — KHÔNG MUA</div>` : ''}

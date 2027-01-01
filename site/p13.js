@@ -57,9 +57,16 @@ function gioVN() {
   const t = new Date();
   return new Date(t.getTime() + (t.getTimezoneOffset() + 420) * 60000);
 }
+/* ngày nghỉ lễ của sở (danh sách ở signal_spec.NGHI, máy chủ gửi kèm trang). Sở có thể hoán đổi lịch: máy chủ đã thấy giá của chính
+   ngày đó thì là ngày CÓ giao dịch, không được tắt chuông. t = Date giờ VN hoặc chuỗi 'YYYY-MM-DD' */
+function ngayNghi(t) {
+  const d = typeof t === 'string' ? t : (t || gioVN()).toLocaleDateString('sv');
+  if (!(D.nghi || []).includes(d)) return false;
+  return !(typeof LIVE !== 'undefined' && LIVE.server && LIVE.server.session === d);
+}
 function phienMo() {
   const t = gioVN(), d = t.getDay(), p = t.getHours() * 60 + t.getMinutes();
-  if (d === 0 || d === 6) return false;
+  if (d === 0 || d === 6 || ngayNghi(t)) return false;
   return (p >= 9 * 60 && p <= 11 * 60 + 35) || (p >= 13 * 60 && p <= 14 * 60 + 50);
 }
 /* Phiên đã đi bao nhiêu phần — dùng để dự phóng khối lượng cuối phiên.

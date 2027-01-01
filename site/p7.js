@@ -116,7 +116,7 @@ function pageEvidence(root){
         <td style="text-align:right" class="neg">−${pct(m.maxdd)}</td>
         <td style="text-align:right">${pct(m.winrate)}</td></tr>`;}).join('');
   }
-  document.getElementById('optTbl').innerHTML=Object.entries(op).map(([k,m])=>{
+  document.getElementById('optTbl').innerHTML=Object.entries(op).filter(([k,m])=>k[0]!=='_'&&m&&m.total_return!=null).map(([k,m])=>{
     const ok=m.maxdd<=0.155, cur=Math.abs(m.total_return-M.total_return)<0.01;
     return `<tr><td class="sym">${k.replace('size','Cỡ ').replace('_n',' · ').replace('_tot',' mã · tổng ')}${cur?' ← đang chạy':''}</td>
       <td style="text-align:right" class="${cls(m.total_return)}">${sg(m.total_return)}</td>

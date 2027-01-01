@@ -15,6 +15,9 @@ assert(/if \(init && L\[init\] && !hep\(\)\) setTimeout\(/.test(p('p10.js')), 'm
 assert(/const GON = !laQuanTri\(\)/.test(p('part2.js')) && /body\.gon \.chiqt\{display:none!important\}/.test(p('part1.html')), 'chiqt chỉ ẩn dưới body.gon');
 for (const [f, m] of [['p9.js', 'id="lenhthat"'], ['p12.js', 'Nhật ký sổ giao dịch thực tế'], ['p8.js', 'Nhật ký thay đổi']]) assert(p(f).includes(m) && p(f).includes('class="chiqt"'), f + ': bảng vẫn phải còn cho quản trị');
 assert(!/LIVE\.data\s*=(?!=)|D\.\w+\s*=(?!=)|RTV\./.test(p('p29.js')), 'p29 chỉ là giao diện');
+// p30 (hiệu ứng, 01/01/2027): chỉ hiển thị, nạp trước p7, và KHÔNG được sửa chữ của con số thật
+assert(g.indexOf("'p30.js'") > g.indexOf("'p27.js'") && g.indexOf("'p30.js'") < g.indexOf("'p7.js'"), 'p30 phải nạp sau p27, trước p7');
+assert(!/LIVE\.\w+\s*=(?!=)|D\.\w+\s*=(?!=)|RTV\.|\bb\.(textContent|innerHTML)\s*=(?!=)/.test(p('p30.js')) && /prefers-reduced-motion/.test(p('p30.js')) && /itChuyenDong/.test(p('p30.js')), 'p30 chỉ là giao diện');
 const vl = p('p11.js'), hv = vl.slice(vl.indexOf('function veLaiTrang('), vl.indexOf('\n}\n', vl.indexOf('function veLaiTrang(')));
 assert(hv.includes('veLaiTrang.cuon') && !/reoChuong|tinhLai|bao\(/.test(hv), 'hoãn vẽ trang tách khỏi chuông');
 // 7 MB dữ liệu nằm lại trong trang làm Chrome đứng hình 12–14 giây khi có tiện ích đọc trang (đo 24/12/2026)

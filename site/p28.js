@@ -11,7 +11,8 @@
 const KHOA_KHACH = false, SO_BAI_THU = 3, HANG_THU = 3;
 const laKhach = () => !!document.querySelector('a[href="/mo-tai-khoan"]:not([data-bd])');
 const nutDK = (chu, phu) => `<a class="btn bdnut${phu ? ' ghost' : ''}" data-bd="1" href="/mo-tai-khoan">${chu || 'Mở tài khoản miễn phí'}</a>`;
-const _hitKhach = lv => ((typeof LIVE !== 'undefined' && LIVE.data && LIVE.data.hits) || []).filter(h => lv.includes(h.level)).length;
+// chưa có phiên quét mới thì lấy bảng chấm sau phiên gần nhất (cùng bảng trang Chuông báo đang hiện)
+const _hitKhach = lv => ((typeof LIVE !== 'undefined' && LIVE.data && LIVE.data.hits) || (D.alerts || {}).alerts || []).filter(h => lv.includes(h.level)).length;
 const DEN_DE = {
   XANH: ['Thuận lợi', 'Hệ thống được mua bình thường.'],
   VANG: ['Cẩn thận', 'Hệ thống chỉ mua ít.'],
@@ -50,7 +51,7 @@ function pageBatDau(root) {
   <div class="card bdnay">
     ${den ? `<div><span>Đèn thị trường${L.date ? ', phiên ' + L.date.slice(8) + '/' + L.date.slice(5, 7) : ''}</span><b style="color:var(${LIGHTVAR[L.light]})">${den[0]}</b><small>${den[1]}</small>
       <div class="bdden" aria-hidden="true">${['XANH', 'VANG', 'CAM', 'DO'].map(m => `<i class="${m === L.light ? 'on' : ''}" style="--m:var(${LIGHTVAR[m]})"><u></u>${DEN_DE[m][0]}</i>`).join('')}</div></div>` : ''}
-    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data ? sap : '…'}</b><small>Xem ở Chuông báo.</small></div>
+    <div><span>Mã sắp đủ hoặc đủ điều kiện mua</span><b id="bdSap">${LIVE.data || (D.alerts || {}).alerts ? sap : '…'}</b><small>Xem ở Chuông báo.</small></div>
     <div><span>Mã tốt đang chờ điểm mua</span><b>${wl}</b><small>Xem ở trang Theo dõi.</small></div>
   </div>
   </div>
