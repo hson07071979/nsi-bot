@@ -482,8 +482,7 @@ function nganhSoLieu(cf) {
 
 /* ---------- 1. PHÂN TÁN — ít nét nhất có thể ---------- */
 function nganhPhanTan(host, ds, cf) {
-  // điện thoại: khung hẹp riêng, không thu nhỏ khung máy tính (chữ chỉ còn 5px)
-  const hep = (host.clientWidth || 999) < 560, W = hep ? 360 : 760, H = hep ? 400 : 440, PL = 46, PR = hep ? 20 : 34, PT = 26, PB = 40;
+  const W = 760, H = 440, PL = 46, PR = 34, PT = 26, PB = 40;
   const co = ds.filter(d => so(d.x) && so(d.y));
   if (co.length < 2) { host.innerHTML = '<p class="muted" style="margin:0">Không đủ mã có số liệu để vẽ.</p>'; return; }
   const xs = co.map(d => d.x), ys = co.map(d => d.y);
