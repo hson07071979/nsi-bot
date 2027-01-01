@@ -58,6 +58,10 @@ if __name__ == '__main__':
         print('data_health:', e)
     if not (co_vs or co_cf):
         sys.exit('HONG: ca hai nguon ngay cong bo deu khong tra du lieu — giu file cu')
+    if os.path.exists(OUT):
+        import bctc_lich_su
+        try: print('giu lai', bctc_lich_su.bu_ngay(out, json.load(open(OUT, encoding='utf-8'))), 'ngay cong bo cu ma nguon khong tra nua')
+        except ValueError as e: print('file ngay cong bo dem truoc hong, bo qua:', e)
     tmp = OUT + '.tmp'
     json.dump(out, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     os.replace(tmp, OUT)

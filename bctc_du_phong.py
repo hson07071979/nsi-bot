@@ -98,6 +98,8 @@ def chay(hom=None):
     if not os.path.exists(F):
         sys.exit('HỎNG: Vietcap không trả lời và không có bản BCTC đêm trước — không có gì để dùng.')
     raw = json.load(open(F, encoding='utf-8'))
+    import bctc_lich_su
+    print('BCTC cũ giữ lại:', bctc_lich_su.bu(raw), 'dòng', flush=True)      # cache đêm trước có thể đã mất năm 2018
     doc = lambda f: json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
     tuoi, nf, uni = doc(AGE), doc('data/ngay_cong_bo.json'), set(json.load(open('data/universe.json')))
     ma = {s: d for s, d in raw.items() if s in uni and cuoi(d)}
@@ -155,6 +157,9 @@ def chay(hom=None):
             print(f'::notice::Vietcap ra chậm: {len(moi)} mã dùng quý mới từ nguồn dự phòng')
     if lech:
         bao('BCTC: hai nguồn báo số khác nhau', ' | '.join(lech[:8]) + ' — chưa dùng quý này, cần xem tay.')
+    thieu = bctc_lich_su.thieu_nam(raw, hom.year - 2)
+    if thieu:       # chỉ báo, không chặn: trang đứng thì chuông phiên sau cũng đứng
+        bao('BCTC cũ bị hụt, số backtest sẽ lệch', ' · '.join(f'năm {y} chỉ còn {n} mã' for y, n in thieu.items()))
     for f, x in ((F, raw), (AGE, tuoi)):
         json.dump(x, open(f + '.tmp', 'w', encoding='utf-8'), ensure_ascii=False); os.replace(f + '.tmp', f)
     return kq
