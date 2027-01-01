@@ -196,10 +196,10 @@ function pageLive(root){
   const A=D.alerts||{alerts:[],counts:{},asof:'',light:'DO',scanned:0,universe:0};
   const last=D.regime[D.regime.length-1];
   const ICON={MUA:'🔴',SAP_DU:'🟠',THEO_DOI:'🟡',CHAN:'⚠️'};
-  const NAME={MUA:'ĐỦ ĐIỀU KIỆN NGAY BÂY GIỜ — đặt lệnh trước ATC',
-              SAP_DU:'SẮP ĐỦ — dự phóng sẽ đạt lúc đóng cửa, theo sát',
-              THEO_DOI:'THEO DÕI — đang động đậy nhưng còn thiếu nhiều',
-              CHAN:'CHẶN — bắt trần nhưng cổng rủi ro phủ quyết'};
+  // bảng này chấm SAU phiên (A.asof), không phải "ngay bây giờ": tên mục nói đúng như vậy
+  const NAME={MUA:'Đủ điều kiện mua',SAP_DU:'Sắp đủ',THEO_DOI:'Để mắt, còn thiếu nhiều',CHAN:'Tăng mạnh nhưng bị cổng rủi ro chặn'};
+  const NGAN={MUA:'đủ điều kiện',SAP_DU:'sắp đủ',THEO_DOI:'để mắt',CHAN:'bị chặn'};
+  const s1=(v,n=1)=>v==null||v===''||isNaN(v)?'—':(+v).toLocaleString('vi-VN',{maximumFractionDigits:n});
   const by=k=>A.alerts.filter(a=>a.level===k);
   root.innerHTML=`
   <h1>Chuông báo</h1>
@@ -208,42 +208,44 @@ function pageLive(root){
   <div class="card" style="display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-bottom:16px">
     <div><div class="muted" style="text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:12px">Đèn thị trường</div>
       <div style="font-size:34px;font-weight:750;color:var(${LIGHTVAR[A.light||last.light]})">${LIGHTNAME[A.light||last.light].toUpperCase()}</div>
-      <div class="muted">Cỡ vị thế × ${A.size_mul ?? '—'}</div></div>
+      <div class="muted">Cỡ vị thế × ${s1(A.size_mul,2)}</div></div>
     <div style="border-left:1px solid var(--line);padding-left:26px;display:grid;gap:9px">
-      <div><span class="muted">G1 · chỉ số đều trọng số vs MA200</span><br><b style="font-size:17px">${last.g1.toFixed(0)}</b>
-        <span class="${last.g1>=(last.g1ma||0)?'pos':'neg'}">${last.g1ma?(last.g1>=last.g1ma?'trên':'dưới'):'—'} ${last.g1ma?last.g1ma.toFixed(0):''}</span></div>
-      <div><span class="muted">G2 · VN-Index vs MA50</span><br><b style="font-size:17px">${last.vni.toFixed(1)}</b>
-        <span class="${last.vni>=(last.vma50||0)?'pos':'neg'}">${last.vma50?(last.vni>=last.vma50?'trên':'dưới'):'—'} ${last.vma50?last.vma50.toFixed(0):''}</span></div>
+      <div><span class="muted">G1 · chỉ số đều trọng số so MA200</span><br><b style="font-size:17px">${s1(last.g1,0)}</b>
+        <span class="${last.g1>=(last.g1ma||0)?'pos':'neg'}">${last.g1ma?(last.g1>=last.g1ma?'trên':'dưới'):'—'} ${last.g1ma?s1(last.g1ma,0):''}</span></div>
+      <div><span class="muted">G2 · VN-Index so MA50</span><br><b style="font-size:17px">${s1(last.vni)}</b>
+        <span class="${last.vni>=(last.vma50||0)?'pos':'neg'}">${last.vma50?(last.vni>=last.vma50?'trên':'dưới'):'—'} ${last.vma50?s1(last.vma50):''}</span></div>
       <div><span class="muted">G3 · ngày phân phối / 25 phiên</span><br><b style="font-size:17px" class="${last.dd>=5?'neg':last.dd>=3?'':'pos'}">${last.dd}</b>
         <span class="muted"> · độ rộng ${pct(last.br50,0)} số mã trên MA50</span></div></div>
     <div style="border-left:1px solid var(--line);padding-left:26px">
-      ${['MUA','SAP_DU','THEO_DOI','CHAN'].map(k=>`<div style="font-size:15px;margin:3px 0">${ICON[k]} <b>${(A.counts||{})[k]||0}</b> <span class="muted">${k.replace('_',' ').toLowerCase()}</span></div>`).join('')}
+      ${['MUA','SAP_DU','THEO_DOI','CHAN'].map(k=>`<div style="font-size:15px;margin:3px 0">${GON?`<i class="chm" style="background:var(${{MUA:'--accent',SAP_DU:'--serious',THEO_DOI:'--warn'}[k]||'--text-muted'})"></i>`:ICON[k]} <b>${(A.counts||{})[k]||0}</b> <span class="muted">${NGAN[k]}</span></div>`).join('')}
     </div>
   </div>
 
   ${['MUA','SAP_DU','THEO_DOI','CHAN'].map(k=>{
     const list=by(k);
+    if(!list.length) return k==='MUA'&&!by('SAP_DU').length?`<h2>${ICON.MUA} Đủ điều kiện mua</h2><div class="card"><p style="margin:0">Phiên ${ddmm(D.asof)} chưa có mã nào đủ hoặc sắp đủ điều kiện.</p></div>`:k==='MUA'?`<h2>${ICON.MUA} Đủ điều kiện mua</h2><div class="card"><p style="margin:0">Phiên ${ddmm(D.asof)} chưa có mã nào đủ điều kiện.</p></div>`:'';
     return `<h2>${ICON[k]} ${NAME[k]} <span class="muted" style="font-size:15px;font-weight:400">(${list.length})</span></h2>
-    ${list.length? `<div class="tblwrap" style="max-height:none"><table><thead><tr><th>Mã</th><th>Ngành</th>
+    ${list.length? `<div class="tblwrap" style="max-height:none"><table class="the"><thead><tr><th>Mã</th><th>Ngành</th>
       <th style="text-align:right">Giá</th><th style="text-align:right">%</th><th style="text-align:right">Vol/TB20</th>
       <th style="text-align:right">GTGD</th><th style="text-align:right">Nền</th><th style="text-align:right">Dòng tiền</th>
       <th style="text-align:right">Điểm</th><th>Điều kiện</th><th>Còn thiếu / ghi chú</th></tr></thead><tbody>
       ${list.map(a=>`<tr><td class="sym">${esc(a.sym)}${a.watchlist?' <span class="pill XANH" style="font-size:10px">WL</span>':''}</td>
-        <td>${esc(a.sector)}</td><td style="text-align:right">${a.price}</td>
-        <td style="text-align:right;font-weight:650" class="${cls(a.pct)}">${a.pct>=0?'+':''}${a.pct}%</td>
-        <td style="text-align:right">${a.volr}×<span class="muted" style="font-size:11.5px"> → ${a.volr_proj??a.volr}×</span></td>
-        <td style="text-align:right">${a.gtgd} tỷ<span class="muted" style="font-size:11.5px"> → ${a.gtgd_proj??a.gtgd}</span></td>
-        <td style="text-align:right">${a.base}%</td>
-        <td style="text-align:right" class="${(a.ordimb||0)>=1.2?'pos':''}">${a.ordimb!=null?a.ordimb:(a.ordimb_prev!=null?'<span class="muted">'+a.ordimb_prev+' (hôm qua)</span>':'—')}</td>
-        <td style="text-align:right;color:var(--text-primary);font-weight:640">${a.score}</td>
+        <td class="muted o-an">${esc(a.sector)}</td><td style="text-align:right" data-l="Giá">${s1(a.price,2)}</td>
+        <td style="text-align:right;font-weight:650" class="o-chinh ${cls(a.pct)}">${a.pct>=0?'+':''}${s1(a.pct,2)}%</td>
+        <td style="text-align:right" data-l="Khối lượng">${s1(a.volr,2)}×</td>
+        <td style="text-align:right" data-l="Giao dịch">${s1(a.gtgd)} tỷ</td>
+        <td style="text-align:right" data-l="Nền">${s1(a.base)}%</td>
+        <td style="text-align:right" class="${(a.ordimb||0)>=1.2?'pos':''}" data-l="Mua ÷ bán">${a.ordimb!=null?s1(a.ordimb,2):(a.ordimb_prev!=null?'<span class="muted">'+s1(a.ordimb_prev,2)+' (hôm qua)</span>':'—')}</td>
+        <td style="text-align:right;color:var(--text-primary);font-weight:640" data-l="Điểm">${s1(a.score)}</td>
         <td>${Object.entries(a.cond).map(([kk,v])=>`<span class="ck ${v?'y':'n'}" title="${kk}" style="display:inline-grid;margin-right:2px">${v?'✓':'✕'}</span>`).join('')}</td>
-        <td class="muted" style="font-size:12.5px">${a.blocked? '<span class="pill DO">'+a.block+'</span>' : (a.level==='SAP_DU'&&a.need&&a.need.length? a.need.join(' · ') : (a.missing&&a.missing.length? 'thiếu: '+a.missing.join(', ') : '—'))}${a.locked?' <span class="pill CAM">trần cứng, khó khớp</span>':''}</td></tr>`).join('')}
+        <td class="muted" style="font-size:12.5px">${a.blocked? '<span class="pill DO">'+a.block+'</span>' : (a.level==='SAP_DU'&&a.need&&a.need.length? a.need.join(' · ').replace(/(\d)\.(\d+)(?= tỷ)/g,'$1,$2') : (a.missing&&a.missing.length? 'thiếu: '+a.missing.join(', ') : '—'))}${a.locked?' <span class="pill CAM">trần cứng, khó khớp</span>':''}</td></tr>`).join('')}
       </tbody></table></div>`
     : `<div class="card"><p style="margin:0">Không có mã nào ở mức này tại lần quét gần nhất.</p></div>`}`;
   }).join('')}
 
   <h2>Danh mục hệ thống đang mở</h2>
   <div class="card" id="openbox"></div>`;
+  if (typeof chamMau === 'function') chamMau(root);
   const ob=document.getElementById('openbox');
   ob.innerHTML = D.open_positions.length
     ? '<table><thead><tr><th>Mã</th><th>Ngành</th><th>Ngày mua</th><th style="text-align:right">Giá vốn</th><th style="text-align:right">Hiện tại</th><th style="text-align:right">Lãi/lỗ</th></tr></thead><tbody>'+

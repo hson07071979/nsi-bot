@@ -31,6 +31,14 @@ section.page.on{animation:none!important}
 .kpi:hover{transform:translateY(-3px)}
 .btn:hover{transform:translateY(-1px)}}
 .btn:active{transform:scale(.97)}}`;
+  st.textContent += `
+.chm{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:10px;vertical-align:1px}.livebar.off b{flex:none}
+section.page>h2::before,section.page>div>h2:not(.ptk h2)::before{top:.5em;top:calc(.5lh - 5px)}
+.livebar.alert.mua{border-color:color-mix(in srgb,var(--accent) 35%,transparent);background:color-mix(in srgb,var(--accent) 13%,transparent)}.livebar.alert.mua b{color:var(--accent)}.livebar.alert.mua .ldot{background:var(--accent)}
+.toastin.mua{border-color:var(--accent)}.toastin.mua .tttl{color:var(--accent)}
+.bkbox summary::before{margin-right:8px}.ck{vertical-align:middle}
+@media(min-width:1340px) and (max-width:1499px){body.gon.lhtren .brand{font-size:15px;gap:10px}}
+@media(max-width:700px){div:has(>#sq){display:grid!important;grid-template-columns:1fr 1fr;gap:8px}div:has(>#sq)>*{width:100%;min-width:0!important;max-width:none!important;min-height:44px}#sq{grid-column:1/-1}.cbar{transition:transform .24s cubic-bezier(.2,.7,.2,1)}body.cuonxuong .cbar{transform:translateY(110%)}}\n@media(min-width:1240px){body.gon #pg-hieusuat table.lsl th,body.gon #pg-hieusuat table.lsl td{padding-left:6px;padding-right:6px}body.gon #pg-hieusuat table.lsl td.lsn{max-width:132px}}`;
   document.head.appendChild(st);
 
   /* số đếm lên. SỐ THẬT KHÔNG BAO GIỜ BỊ SỬA: nó chỉ ẩn trong lúc một lớp phủ đếm lên, rồi hiện lại.
@@ -109,6 +117,10 @@ section.page.on{animation:none!important}
     const c = t.querySelector('svg'); if (c && /chuông/i.test(t.textContent + (t.getAttribute('aria-label') || '')) && !t.closest('#tabs,.dnav')) { c.style.transformOrigin = '50% 10%';
       dong(c, [{ transform: 'none' }, { transform: 'rotate(16deg)' }, { transform: 'rotate(-12deg)' }, { transform: 'rotate(7deg)' }, { transform: 'none' }], 620, 0, 'ease-in-out'); }
   });
+
+  /* điện thoại: kéo xuống đọc thì thanh gọi / Zalo lùi đi, kéo lên lại hiện. Đang ở đầu hoặc cuối trang thì luôn hiện */
+  let yc = 0; addEventListener('scroll', () => { const y = scrollY, cuoi = y + innerHeight > document.documentElement.scrollHeight - 120;
+    if (Math.abs(y - yc) < 8 && !cuoi) return; document.body.classList.toggle('cuonxuong', y > yc && y > 160 && !cuoi); yc = y; }, { passive: true });
 
   /* giá đổi: nháy ô giá của mã đó trên trang đang mở */
   const gia = {};

@@ -260,10 +260,15 @@ function bieuDoVon(host, dl) {
 /* ---------- 4. menu, nút Chuông, phím tắt ---------- */
 function sauDoiTrang(id) {
   const tabs = document.getElementById('tabs'); if (!tabs) return;
-  let v = tabs.querySelector('.vachon'); if (!v) { v = document.createElement('span'); v.className = 'vachon'; v.setAttribute('aria-hidden', 'true'); tabs.appendChild(v); }
+  let v = tabs.querySelector('.vachon'); if (!v) { v = document.createElement('span'); v.className = 'vachon'; v.setAttribute('aria-hidden', 'true'); tabs.appendChild(v);
+    // chữ tải xong, huy hiệu hiện ra, cửa sổ đổi cỡ đều làm nút xê dịch: đo lại, không thì sáng hai chỗ
+    if ('ResizeObserver' in window) { const ro = new ResizeObserver(() => datVachon(tabs, v)); ro.observe(tabs); tabs.querySelectorAll('button').forEach(o => ro.observe(o)); } }
+  datVachon(tabs, v);
+  anTheNoi(); requestAnimationFrame(doDinh);
+}
+function datVachon(tabs, v) {
   const b = tabs.querySelector('button.on');
   if (b && b.offsetWidth) { v.style.width = b.offsetWidth + 'px'; v.style.transform = `translateX(${b.offsetLeft}px)`; v.style.opacity = 1; } else v.style.opacity = 0;
-  anTheNoi(); requestAnimationFrame(doDinh);
 }
 function doDinh() {      // chiều cao phần dính trên đầu, để nhảy tới mục không bị che
   const h = document.querySelector('header.top'), l = document.querySelector('.lookbar'); if (!h) return;
