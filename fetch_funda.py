@@ -673,6 +673,10 @@ if __name__ == "__main__":
     # Chi toi day moi cho phep thay file production.
     # --------------------------------------------------------
 
+    # nguon chi tra ~8 nam: quy cu hon giu lai tu dem truoc / ban cat cung (01/01/2027)
+    import bctc_lich_su
+    print(f"  giu lai {bctc_lich_su.bu(res, truoc)} dong BCTC cu ma nguon khong tra nua", flush=True)
+
     with open(
         TEMP_FILE,
         "w",
