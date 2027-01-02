@@ -49,6 +49,8 @@ def ghep(data):
         'p29.js',
         # p30 = hiệu ứng vào trang, đường vốn tự chạy, giá nháy khi đổi (01/01/2027). Chỉ hiển thị. Sau p27 (nối sauDoiTrang), trước p7
         'p30.js',
+        # p31 = hành trình "Hệ thống có hợp với bạn?" (02/01/2027), đang chỉ mở ở trang quản trị. Trước p7
+        'p31.js',
         'p7.js',
         # p17 = lop dien thoai + cai thanh app (service worker, thanh dieu huong duoi).
         #       Day la file DUY NHAT duoc nam SAU p7.js: no DOC `secs` va `go` ma p7

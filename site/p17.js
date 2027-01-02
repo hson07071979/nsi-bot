@@ -147,6 +147,7 @@
   ];
   // Ngăn "Thêm": những trang vẫn cần nhưng không phải thứ mở mỗi ngày.
   const THEM = [
+    ...(typeof laQuanTri === 'function' && laQuanTri() ? [['hopkhong', 'Có hợp với bạn?', 'bản chờ anh Sơn duyệt, khách chưa thấy']] : []),
     ['batdau',    'Bắt đầu',             'web này dùng để làm gì, xem gì trước'],
     // 20/12/2026 (audit): Toàn cảnh mở cho khách từ 11/12 nhưng điện thoại không có đường vào — thêm lên đầu ngăn
     ['toancanh',  'Toàn cảnh thị trường', 'đèn NSI, định giá, lãi suất, khối ngoại, 147 báo cáo'],

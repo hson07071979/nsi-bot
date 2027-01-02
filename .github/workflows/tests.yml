@@ -63,6 +63,8 @@ jobs:
         run: python tests/test_cho_lenh.py
       - name: BCTC cũ không rơi mất khi nguồn cắt năm (01/01/2027)
         run: python tests/test_bctc_lich_su.py
+      - name: Trang "Có hợp với bạn?" (chạy lại khớp đường vốn, chỉ quản trị thấy)
+        run: python tests/test_hanh_trinh.py
       - name: Mã đang cầm không mua thêm (ca PAN)
         run: python tests/test_dang_cam.py
       - name: Chuông và bộ máy là một (không ghi lệnh chuông chưa báo)
