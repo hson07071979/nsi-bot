@@ -783,5 +783,17 @@ if __name__=='__main__':
         out['cong_khai'] = cong_khai(out, '2023-01-01')
     except Exception as _e:
         print('CONG KHAI HONG:', _e, flush=True)
+    # ---- 02/01/2027: du lieu trang "He thong co hop voi ban?" (site/p31.js) — chi goi lai ket qua, khong thuoc PROD ----
+    try:
+        import hanh_trinh as _HT
+        _hd = r['d']; _hj = {str(s_): j_ for j_, s_ in enumerate(_hd['sym'])}; _hi = {str(c_)[:10]: i_ for i_, c_ in enumerate(cal)}
+        _hc = out['prod']['curve']
+        def _hgia(ma, i):
+            j, k = _hj.get(ma), _hi.get(_hc[i][0])
+            return None if j is None or k is None else float(_hd['AdjClose'][k, j])
+        out['hanh_trinh'] = _HT.khoi(out['prod']['trades'], _hc, _hgia)
+    except Exception as _e:
+        out['hanh_trinh'] = None      # trang tu hien "cho ban dung toi", khong lam hong ban dung
+        print('HANH TRINH HONG:', type(_e).__name__, _e, flush=True)
     json.dump(cv(out),open('data/site_data2.json','w'),ensure_ascii=False)
     print('SAVED trades',len(out['prod']['trades']),'signals',len(out['signals']))

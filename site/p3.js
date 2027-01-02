@@ -89,6 +89,8 @@ const PAGES = [
  ['chandoan','Chẩn đoán', pageChanDoan, 'qt'],
  // 26/11/2026 (anh Sơn): luật + toàn bộ lệnh từ 2023 theo cửa vào + vị thế real-time — chỉ trang quản trị
  ['hethonggd','Hệ thống giao dịch', pageHeThongGD, 'qt'],
+ // 02/01/2027 (anh Sơn): hành trình cho khách — chỉ trang quản trị tới khi anh duyệt, rồi bỏ 'qt' để mở cho khách
+ ['hopkhong','Có hợp với bạn?', pageHopKhong, 'qt'],
  // 10/12/2026 (anh Sơn): Phân tích chuyên sâu rổ 150 mã — tạm chỉ trang quản trị tới khi anh duyệt format, rồi mở cho khách
  // 11/12/2026 (anh Sơn): Toàn cảnh thị trường cho khách — đèn NSI, định giá rổ 150, lãi suất, khối ngoại, hàng hóa
  ['toancanh','Toàn cảnh', pageToanCanh],
