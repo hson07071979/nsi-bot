@@ -29,12 +29,15 @@ thu = '''const D=%s, dates=%s, benchCurve=dates.map(()=>1);
 const CP={base_size:.42,sector_cap:.3,max_pos:.5,size_map:{XANH:1,VANG:.6,CAM:.35,DO:.2},v_size:.3}, cpV=(k,m)=>CP[k]??m;
 %s
 const a=htChay(0,10,null,true), b=htChay(1,9,null), N=htNav();
-console.log(JSON.stringify({dau:a.duong,sau:b.cuoi,N,S:[htS(12345),htT(1500),htT(8.4),htT(100),htP(-.059),htT(100000)]}));'''
+CP.size_map.CAM=.6; const LIGHTNAME={XANH:'Xanh',VANG:'Vàng',CAM:'Cam',DO:'Đỏ'}, N6=htNav();
+console.log(JSON.stringify({N6,cau:[htCauDen(N),htCauDen(N6)],dau:a.duong,sau:b.cuoi,N,S:[htS(12345),htT(1500),htT(8.4),htT(100),htP(-.059),htT(100000)]}));'''
 ra = subprocess.run(['node', '-e', thu % (json.dumps({'hanh_trinh': H}), json.dumps(ngay), js)], capture_output=True, text=True)
 assert ra.returncode == 0, ra.stderr
 o = json.loads(ra.stdout)
 assert all(abs(x - y) < 1e-9 for x, y in zip(o['dau'], nav)), o['dau']            # vào từ đầu = đúng đường vốn
 assert abs(o['sau'] - (-.03)) < 1e-9, o['sau']                                    # vào sau ngày mua A: không được hưởng lãi của A
 assert o['N']['prod'] and [round(o['N'][k], 1) for k in ('XANH', 'VANG', 'CAM', 'DO', 'V')] == [30, 25.2, 14.7, 8.4, 30]
+assert round(o['N6']['CAM'], 1) == round(o['N6']['VANG'], 1) == 25.2, 'PROD đổi cỡ đèn Cam thì trang phải tự theo'
+assert 'càng nhỏ' in o['cau'][0] and 'Đèn Vàng và Cam vào cùng cỡ' in o['cau'][1], o['cau']
 assert o['S'] == ['12.345', '1,5 tỷ', '8,4 triệu', '100 triệu', '−5,9%', '100 tỷ'], o['S']
 print('OK hành trình khách')

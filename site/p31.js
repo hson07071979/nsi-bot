@@ -78,6 +78,14 @@ function htNav() {
   return o;
 }
 
+// câu giải thích đi theo số thật: hai đèn cùng cỡ thì nói cùng cỡ (R66: Cam có thể lên bằng Vàng)
+function htCauDen(N) {
+  const k = ['XANH', 'VANG', 'CAM', 'DO'], bang = k.filter((x, i) => (i && Math.abs(N[x] - N[k[i - 1]]) < .05) || (i < 3 && Math.abs(N[x] - N[k[i + 1]]) < .05));
+  if (!bang.length) return 'Mức này đi theo đèn thị trường. Thị trường càng xấu, mỗi lệnh càng nhỏ.';
+  if (bang.length === 4) return 'Hiện mọi màu đèn vào cùng cỡ.';
+  return `Mức này đi theo đèn thị trường. Đèn ${bang.map(x => LIGHTNAME[x]).join(' và ')} vào cùng cỡ.`;
+}
+
 /* ---------- xét hợp hay chưa. Ngưỡng lỗ lấy từ chính kết quả chạy lại, không gõ tay ---------- */
 function htXet() {
   const B = htPhanBo(12, 1), sau = Math.ceil(-B.dayNhat * 100), chan = [], can = [], ok = [];
@@ -256,7 +264,7 @@ function htB4() {
   const li = (a, k) => a.map(([t, m]) => `<li class="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${HT_IC[k]}</svg><span><b>${t}</b>${m}</span></li>`).join('');
   const nth = cpV('nth_mul', null);
   return `<h1>${HT_CHU[X.muc][0]}</h1><p>${HT_CHU[X.muc][1]}</p><ul class="htly">${li(X.chan, 'k')}${li(X.can, 'c')}${li(X.ok, 'o')}</ul>
-    <div class="htnav"><h2>% NAV khuyến nghị cho mỗi lệnh</h2><p>${X.muc === 'chua' ? 'Đây là mức hệ thống đang dùng, để bạn tham khảo. Bạn chưa nên áp dụng lúc này.' : 'Mức này đi theo đèn thị trường. Thị trường càng xấu, mỗi lệnh càng nhỏ.'}</p>
+    <div class="htnav"><h2>% NAV khuyến nghị cho mỗi lệnh</h2><p>${X.muc === 'chua' ? 'Đây là mức hệ thống đang dùng, để bạn tham khảo. Bạn chưa nên áp dụng lúc này.' : htCauDen(N)}</p>
       <div class="htden"><table class="htbang"><tbody>${['XANH', 'VANG', 'CAM', 'DO'].map(k => `<tr class="${k === den ? 'nay' : ''}"><td><i style="background:var(${LIGHTVAR[k]})"></i>Đèn ${LIGHTNAME[k]}${k === den ? ' (hiện tại)' : ''}</td><td>${pc(N[k])}</td><td>${tien(N[k])}</td></tr>`).join('')}
         <tr><td>Mã bật lại sau cú rơi mạnh<small>Mọi màu đèn</small></td><td>${pc(N.V)}</td><td>${tien(N.V)}</td></tr></tbody></table>
         <div class="htnay"><div class="htso">${pc(N[den])}</div><p>tài khoản cho một lệnh mới, khoảng <b>${tien(N[den])}</b>. Đèn đang ${LIGHTNAME[den]}${L.date ? `, phiên ${L.date.split('-').reverse().join('/')}` : ''}.</p></div></div>
